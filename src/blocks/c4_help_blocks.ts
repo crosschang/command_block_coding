@@ -55,6 +55,50 @@ namespace Command {
             action ? action.fadeOut : undefined));
     }
 
+    //% group="TELLRAW" weight=110
+    //% blockId=command_tellraw
+    //% block="TELLRAW player $target message $message"
+    //% target.shadow="mcfunction_target_selector" message.shadow="mcresource_text_raw"
+    export function tellRaw(target: MCFunctionFields.TargetValue, message: ResourceText.Value): void {
+        executeAudioCommand({
+            kind: MCFunctionAST.CommandKind.TellRaw,
+            target: target ? target.target : undefined,
+            message: rawCommandMessage(message)
+        } as MCFunctionAST.TellRawCommand);
+    }
+
+    //% group="TITLERAW" weight=110
+    //% blockId=command_titleraw_set
+    //% block="TITLERAW player $target show $location message $message"
+    //% target.shadow="mcfunction_target_selector" message.shadow="mcresource_text_raw"
+    export function titleRawSet(target: MCFunctionFields.TargetValue, location: TitleLocationChoice,
+        message: ResourceText.Value): void {
+        executeAudioCommand({
+            kind: MCFunctionAST.CommandKind.TitleRaw,
+            target: target ? target.target : undefined,
+            action: MCFunctionAST.TitleAction.Show,
+            location: <MCFunctionAST.TitleLocation><number>location,
+            message: rawCommandMessage(message)
+        } as MCFunctionAST.TitleRawCommand);
+    }
+
+    //% group="TITLERAW" weight=109
+    //% blockId=command_titleraw_control
+    //% block="TITLERAW player $target action $action"
+    //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_title_clear"
+    export function titleRawControl(target: MCFunctionFields.TargetValue, action: TitleActionValue): void {
+        let command = MCFunctionAST.createTitleCommand(target ? target.target : undefined,
+            action ? action.action : <MCFunctionAST.TitleAction>-1, undefined, undefined,
+            action ? action.fadeIn : undefined, action ? action.stay : undefined,
+            action ? action.fadeOut : undefined);
+        command.kind = MCFunctionAST.CommandKind.TitleRaw;
+        executeAudioCommand(command);
+    }
+
+    function rawCommandMessage(message: ResourceText.Value): MCFunctionResource.TextValue {
+        return message && message.text ? MCFunctionResource.join(message.text, undefined) : undefined;
+    }
+
     export class ReplaceItemHandlingValue {
         handling: MCFunctionAST.ReplaceItemHandling;
         constructor(handling: MCFunctionAST.ReplaceItemHandling) { this.handling = handling; }

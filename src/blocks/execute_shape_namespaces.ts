@@ -42,6 +42,7 @@ namespace ExecuteC {
     export function captureRunCommand(issues: MCFunctionValidator.ValidationIssue[],
         command?: MCFunctionAST.CommandNode): boolean {
         if (!active) return false;
+        if (command && command.kind == MCFunctionAST.CommandKind.Comment) return true;
         if (!active.collectingRun) {
             fail("Minecraft command blocks belong inside RUN C, not beside EXECUTE clauses.");
             return true;

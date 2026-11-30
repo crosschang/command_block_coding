@@ -6,6 +6,7 @@ namespace MCFunctionResource {
         value: string;
         objective?: string;
         withValues?: string[];
+        withRawText?: TextValue;
     }
     /** Plain string and RawText object are distinct JSON field types. */
     export interface TextValue { plain?: string; parts?: TextPart[]; }

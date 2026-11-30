@@ -33,9 +33,7 @@ namespace MCFunctionParser {
     }
 
     function isComment(text: string): boolean {
-        let i = 0;
-        while (i < text.length && (text.charAt(i) == " " || text.charAt(i) == "\t")) i++;
-        return i < text.length && text.charAt(i) == "#";
+        return text.charAt(MCFunctionAST.commandLineStart(text)) == "#";
     }
 
     /** Conservative path token: unknown or ambiguous input stays Raw. */

@@ -47,3 +47,14 @@ namespace MCFunctionAST {
         return {kind: CommandKind.ImmutableWorld, value: value};
     }
 }
+
+/** Commands using the same RawText structure as dialogue resources. */
+namespace MCFunctionAST {
+    export interface TellRawCommand extends CommandNode {
+        target: PlayerTarget;
+        message: MCFunctionResource.TextValue;
+    }
+    export interface TitleRawCommand extends TitleCommand {
+        message?: MCFunctionResource.TextValue;
+    }
+}

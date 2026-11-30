@@ -11,6 +11,7 @@
         "src/ast/command.ts",
         "commands/c3_execute.ts",
         "src/ast/raw_command.ts",
+        "src/ast/command_comment.ts",
         "src/ast/range.ts",
         "src/ast/slot.ts",
         "src/ast/selector.ts",

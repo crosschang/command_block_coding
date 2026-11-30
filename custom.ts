@@ -11,9 +11,10 @@
  * .mcfunction output keeps the real `=` syntax.
  */
 //% color=#4C97FF weight=100 icon="\uf1b2"
-//% groups='["EXECUTE", "SCOREBOARD", "RIDE", "DIALOGUE", "TITLE", "REPLACEITEM", "ABILITY", "WORLDBUILDER", "IMMUTABLEWORLD", "PLAYANIMATION", "FOG", "DAMAGE", "EVENT", "CONTROLSCHEME", "AIMASSIST", "SETBLOCK", "FILL", "CLONE", "PARTICLE", "SOUND", "MUSIC", "ENCHANT", "TELL", "TIME", "WEATHER", "DIFFICULTY", "CAMERASHAKE", "CAMERA", "HUD", "INPUTPERMISSION", "SPAWNPOINT", "SETWORLDSPAWN", "GAMERULE", "TAG", "GAMEMODE", "KILL", "CLEAR", "SUMMON", "EFFECT", "TELEPORT", "GIVE", "SAY", "FUNCTION", "RAW COMMAND"]'
+//% groups='["EXECUTE", "SCOREBOARD", "RIDE", "DIALOGUE", "TELLRAW", "TITLERAW", "TITLE", "REPLACEITEM", "ABILITY", "WORLDBUILDER", "IMMUTABLEWORLD", "PLAYANIMATION", "FOG", "DAMAGE", "EVENT", "CONTROLSCHEME", "AIMASSIST", "SETBLOCK", "FILL", "CLONE", "PARTICLE", "SOUND", "MUSIC", "ENCHANT", "TELL", "TIME", "WEATHER", "DIFFICULTY", "CAMERASHAKE", "CAMERA", "HUD", "INPUTPERMISSION", "SPAWNPOINT", "SETWORLDSPAWN", "GAMERULE", "TAG", "GAMEMODE", "KILL", "CLEAR", "SUMMON", "EFFECT", "TELEPORT", "GIVE", "SAY", "FUNCTION", "COMMENT", "RAW COMMAND"]'
 namespace Command {
     function executeValidatedCommandNow(command: MCFunctionAST.CommandNode): void {
+        if (command.kind == MCFunctionAST.CommandKind.Comment) return;
         RuntimeBridge.initializePreview();
         // P2c-3: AUTO typed TAG LIST direct display.
         if (MCFunctionTagListDirect.tryDisplay(command)) return;
@@ -54,7 +55,38 @@ namespace Command {
         }
     }
 
+    /** Remove standalone comments from the RAW COMMAND Preview input. */
+    function rawPreviewText(raw: string): string {
+        let result = "";
+        let start = 0;
+        let hasComment = false;
+        for (let i = 0; i <= raw.length; i++) {
+            let ch = raw.charAt(i);
+            if (i < raw.length && ch != "\r" && ch != "\n") continue;
+            let line = raw.substr(start, i - start);
+            let contentStart = MCFunctionAST.commandLineStart(line);
+            if (line.charAt(contentStart) == "#") {
+                hasComment = true;
+            } else if (contentStart < line.length) {
+                if (result.length > 0) result += "\n";
+                result += line;
+            }
+            if (ch == "\r" && raw.charAt(i + 1) == "\n") i++;
+            start = i + 1;
+        }
+        return hasComment ? result : raw;
+    }
+
     function executeCommand(command: MCFunctionAST.CommandNode): void {
+        if (command.kind == MCFunctionAST.CommandKind.Raw) {
+            let raw = (<MCFunctionAST.RawCommand>command).raw;
+            if (raw && raw.indexOf("#") >= 0) {
+                let preview = rawPreviewText(raw);
+                if (preview.length == 0) command = MCFunctionAST.createCommandComment(raw);
+                else if (preview != raw) command = MCFunctionAST.createRawCommand(preview);
+            }
+        }
+
         if (!FunctionFile.allowCommandExecution()) {
             return;
         }
@@ -78,6 +110,16 @@ namespace Command {
     /** Internal shared entry for audio blocks, preserving FunctionFile validation/capture. */
     export function executeAudioCommand(command: MCFunctionAST.CommandNode): void {
         executeCommand(command);
+    }
+
+    /** Add a note without running a Minecraft command. */
+    //% blockId=command_comment
+    //% group="COMMENT" weight=100
+    //% block="# 주석 %text"
+    //% text.shadow="text"
+    //% text.defl="스코어보드 테스트 준비"
+    export function comment(text: string): void {
+        executeCommand(MCFunctionAST.createCommandComment(text));
     }
 
     /** Execute a command line that is not yet represented by a structured block. */

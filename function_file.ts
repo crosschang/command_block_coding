@@ -420,6 +420,7 @@ namespace FunctionFile {
         let nodes = functionCommands[index];
         for (let j = 0; j < nodes.length; j++) {
             let node = nodes[j];
+            if (node.kind == MCFunctionAST.CommandKind.Comment) continue;
             if (node.kind == MCFunctionAST.CommandKind.McFunction) {
                 let targetName = (<MCFunctionAST.McFunctionCommand>node).functionId;
                 let found = false;

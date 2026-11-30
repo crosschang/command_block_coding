@@ -4,6 +4,15 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.Comment:
+                return compileComment(<MCFunctionAST.CommandComment>command);
+            case MCFunctionAST.CommandKind.TellRaw:
+                let tellRaw = <MCFunctionAST.TellRawCommand>command;
+                return "tellraw " + compilePlayerTarget(tellRaw.target) + " " + MCFunctionResourceCodec.text(tellRaw.message);
+            case MCFunctionAST.CommandKind.TitleRaw:
+                let titleRaw = <MCFunctionAST.TitleRawCommand>command;
+                return compileTitleAction("titleraw", titleRaw,
+                    titleRaw.action == MCFunctionAST.TitleAction.Show ? MCFunctionResourceCodec.text(titleRaw.message) : "");
             case MCFunctionAST.CommandKind.Title:
                 return compileTitle(<MCFunctionAST.TitleCommand>command);
             case MCFunctionAST.CommandKind.ReplaceItem:
@@ -492,16 +501,18 @@ namespace MCFunctionCompiler {
             (command.state == MCFunctionAST.InputPermissionState.Enabled ? " enabled" : " disabled");
     }
 
-    /** TITLE has plain text; TITLERAW remains a separate RawText task. */
     function compileTitle(command: MCFunctionAST.TitleCommand): string {
-        let prefix = "title " + compilePlayerTarget(command.target);
+        return compileTitleAction("title", command, command.text);
+    }
+    function compileTitleAction(name: string, command: MCFunctionAST.TitleCommand, message: string): string {
+        let prefix = name + " " + compilePlayerTarget(command.target);
         if (command.action == MCFunctionAST.TitleAction.Clear) return prefix + " clear";
         if (command.action == MCFunctionAST.TitleAction.Reset) return prefix + " reset";
         if (command.action == MCFunctionAST.TitleAction.Times)
             return prefix + " times " + command.fadeIn + " " + command.stay + " " + command.fadeOut;
         let loc = command.location == MCFunctionAST.TitleLocation.Subtitle ? "subtitle" :
             command.location == MCFunctionAST.TitleLocation.Actionbar ? "actionbar" : "title";
-        return prefix + " " + loc + " " + command.text;
+        return prefix + " " + loc + " " + message;
     }
     function compileReplaceItem(command: MCFunctionAST.ReplaceItemCommand): string {
         let result = command.destination == MCFunctionAST.ReplaceItemDestination.Block ?
@@ -530,6 +541,28 @@ namespace MCFunctionCompiler {
     function compileImmutableWorld(command: MCFunctionAST.ImmutableWorldCommand): string {
         return command.value == undefined ? "immutableworld" :
             command.value ? "immutableworld true" : "immutableworld false";
+    }
+
+    function compileComment(command: MCFunctionAST.CommandComment): string {
+        let text = command.text;
+        let result = "";
+        let start = 0;
+        for (let i = 0; i <= text.length; i++) {
+            let ch = text.charAt(i);
+            if (i < text.length && ch != "\r" && ch != "\n") continue;
+            if (start > 0) result += "\n";
+            let line = text.substr(start, i - start);
+            let contentStart = MCFunctionAST.commandLineStart(line);
+            if (line.charAt(contentStart) == "#") {
+                // Emit the comment marker in column one.
+                result += line.substr(contentStart, line.length - contentStart);
+            } else {
+                result += line.length == 0 ? "#" : "# " + line;
+            }
+            if (ch == "\r" && text.charAt(i + 1) == "\n") i++;
+            start = i + 1;
+        }
+        return result;
     }
 
     function compileRaw(command: MCFunctionAST.RawCommand): string {

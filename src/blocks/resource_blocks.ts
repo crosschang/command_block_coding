@@ -42,6 +42,17 @@ namespace ResourceText {
         return new Value(MCFunctionResource.raw({
             kind: MCFunctionResource.TextPartKind.Translate, value: key, withValues: args}));
     }
+    //% blockId=mcresource_text_translate_with_raw
+    //% group="Translate" weight=98
+    //% block="translate $key with RawText $args"
+    //% key.shadow="text" key.defl="chat.type.announcement"
+    //% args.shadow="mcresource_text_raw"
+    export function translateWithRaw(key: string, args: Value): Value {
+        return new Value(MCFunctionResource.raw({
+            kind: MCFunctionResource.TextPartKind.Translate, value: key,
+            withRawText: args && args.text ? MCFunctionResource.join(args.text, undefined) : undefined
+        }));
+    }
     //% blockId=mcresource_text_selector
     //% group="Dynamic" weight=100
     //% block="RawText selector $selector"

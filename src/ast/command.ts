@@ -49,7 +49,10 @@ namespace MCFunctionAST {
         ReplaceItem = 42,
         Ability = 43,
         WorldBuilder = 44,
-        ImmutableWorld = 45
+        ImmutableWorld = 45,
+        Comment = 46,
+        TellRaw = 47,
+        TitleRaw = 48
     }
 
     export interface CommandNode {

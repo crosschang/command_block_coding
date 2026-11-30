@@ -30,7 +30,9 @@ namespace MCFunctionResourceCodec {
             return "{\"score\":{\"name\":" + quote(p.value) +
                 ",\"objective\":" + quote(p.objective) + "}}";
         let s = "{\"translate\":" + quote(p.value);
-        if (p.withValues && p.withValues.length > 0) {
+        if (p.withRawText) {
+            s += ",\"with\":" + text(p.withRawText);
+        } else if (p.withValues && p.withValues.length > 0) {
             s += ",\"with\":[";
             for (let i = 0; i < p.withValues.length; i++) {
                 if (i > 0) s += ",";

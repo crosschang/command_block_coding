@@ -2595,6 +2595,18 @@ namespace MCFunctionValidator {
         } else addIssue(a,ValidationLevel.Error,"TITLE_ACTION_INVALID","Unknown title action.");
         return a;
     }
+    function validateRawMessage(issues: ValidationIssue[], message: MCFunctionResource.TextValue): void {
+        if (!message || !message.parts || message.parts.length == 0) {
+            addIssue(issues, ValidationLevel.Error, "RAWTEXT_MESSAGE_REQUIRED", "Choose at least one RawText part.");
+        }
+    }
+    function validateTitleRawCommand(command: MCFunctionAST.TitleRawCommand): ValidationIssue[] {
+        let issues = validateTitleCommand(MCFunctionAST.createTitleCommand(command.target, command.action,
+            command.location, command.action == MCFunctionAST.TitleAction.Show && command.message ? "rawtext" : undefined,
+            command.fadeIn, command.stay, command.fadeOut));
+        if (command.action == MCFunctionAST.TitleAction.Show) validateRawMessage(issues, command.message);
+        return issues;
+    }
     export function validateReplaceItemCommand(c: MCFunctionAST.ReplaceItemCommand): ValidationIssue[] {
         let a: ValidationIssue[] = [];
         if (c.destination == MCFunctionAST.ReplaceItemDestination.Block) {
@@ -2656,6 +2668,13 @@ namespace MCFunctionValidator {
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return validateExecuteCommand(<MCFunctionAST.ExecuteCommand>command);
         let issues: ValidationIssue[] = [];
+        if (command.kind == MCFunctionAST.CommandKind.TellRaw) {
+            let tellRaw = <MCFunctionAST.TellRawCommand>command;
+            appendIssues(issues, validatePlayerReference(tellRaw.target));
+            validateRawMessage(issues, tellRaw.message);
+        }
+        if (command.kind == MCFunctionAST.CommandKind.TitleRaw)
+            appendIssues(issues, validateTitleRawCommand(<MCFunctionAST.TitleRawCommand>command));
         if (command.kind == MCFunctionAST.CommandKind.Title) appendIssues(issues,validateTitleCommand(<MCFunctionAST.TitleCommand>command));
         if (command.kind == MCFunctionAST.CommandKind.ReplaceItem) appendIssues(issues,validateReplaceItemCommand(<MCFunctionAST.ReplaceItemCommand>command));
         if (command.kind == MCFunctionAST.CommandKind.Ability) appendIssues(issues,validateAbilityCommand(<MCFunctionAST.AbilityCommand>command));
