@@ -4,6 +4,10 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.TickingArea:
+                return compileTickingArea(<MCFunctionAST.TickingAreaCommand>command);
+            case MCFunctionAST.CommandKind.Schedule:
+                return compileSchedule(<MCFunctionAST.ScheduleCommand>command);
             case MCFunctionAST.CommandKind.Structure:
                 return compileStructure(<MCFunctionAST.StructureCommand>command);
             case MCFunctionAST.CommandKind.Xp:
@@ -383,6 +387,62 @@ namespace MCFunctionCompiler {
     function compileClearSpawnPoint(command: MCFunctionAST.ClearSpawnPointCommand): string {
         return command.mode == MCFunctionAST.ClearSpawnPointMode.Target && command.target
             ? "clearspawnpoint " + compilePlayerTarget(command.target) : "clearspawnpoint";
+    }
+
+    function compileAreaName(name: string): string {
+        return name.indexOf(" ") >= 0 || name.indexOf('"') >= 0 || name.indexOf("\\") >= 0 ?
+            quoteCommandString(name) : name;
+    }
+
+    function compileAreaSpec(area: MCFunctionAST.AreaSpec): string {
+        if (area.kind == MCFunctionAST.AreaKind.Named) return "tickingarea " + compileAreaName(area.name);
+        let start = compilePosition(area.origin);
+        if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
+        return start + " " + compilePosition(area.end);
+    }
+
+    function compileTickingArea(command: MCFunctionAST.TickingAreaCommand): string {
+        let prefix = "tickingarea ";
+        if (command.action == MCFunctionAST.TickingAreaAction.RemoveAll) return prefix + "remove_all";
+        if (command.action == MCFunctionAST.TickingAreaAction.List) {
+            return prefix + "list" + (command.allDimensions ? " all-dimensions" : "");
+        }
+        let result: string;
+        if (command.action == MCFunctionAST.TickingAreaAction.Add) {
+            result = prefix + "add " + compileAreaSpec(command.area);
+            if (command.name != undefined) result += " " + compileAreaName(command.name);
+        } else {
+            let reference = command.reference;
+            let target = reference.position ? compilePosition(reference.position) : compileAreaName(reference.name);
+            if (command.action == MCFunctionAST.TickingAreaAction.Remove) return prefix + "remove " + target;
+            result = prefix + "preload " + target;
+        }
+        if (command.preload != undefined) result += command.preload ? " true" : " false";
+        return result;
+    }
+
+    function compileSchedule(command: MCFunctionAST.ScheduleCommand): string {
+        switch (command.action) {
+            case MCFunctionAST.ScheduleAction.DelayAdd:
+                let units = ["", "T", "S", "D"];
+                let result = "schedule delay add " + command.functionId + " " + command.time + units[command.unit];
+                if (command.mode != undefined)
+                    result += command.mode == MCFunctionAST.ScheduleDelayMode.Replace ? " replace" : " append";
+                return result;
+            case MCFunctionAST.ScheduleAction.DelayClear:
+                return "schedule delay clear " + command.functionId;
+            case MCFunctionAST.ScheduleAction.Clear:
+                return "schedule clear " + command.functionId;
+            case MCFunctionAST.ScheduleAction.AreaAdd:
+                return "schedule on_area_loaded add " + compileAreaSpec(command.area) + " " + command.functionId;
+            case MCFunctionAST.ScheduleAction.AreaClearFunction:
+                return "schedule on_area_loaded clear function " + command.functionId;
+            case MCFunctionAST.ScheduleAction.AreaClearNamed:
+                return "schedule on_area_loaded clear tickingarea " + compileAreaName(command.name) +
+                    (command.functionId != undefined ? " " + command.functionId : "");
+            default:
+                return "";
+        }
     }
 
     function compileStructure(command: MCFunctionAST.StructureCommand): string {

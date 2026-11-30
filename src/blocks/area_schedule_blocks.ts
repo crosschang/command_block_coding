@@ -1,0 +1,170 @@
+/** Typed option blocks shared by the area commands. */
+namespace Command {
+    export class AreaValue {
+        area: MCFunctionAST.AreaSpec;
+        constructor(area: MCFunctionAST.AreaSpec) { this.area = area; }
+    }
+    export class TickingAreaReferenceValue {
+        reference: MCFunctionAST.TickingAreaReference;
+        constructor(reference: MCFunctionAST.TickingAreaReference) { this.reference = reference; }
+    }
+    export class AreaPreloadValue {
+        enabled: boolean;
+        constructor(enabled: boolean) { this.enabled = enabled; }
+    }
+    export class ScheduleDelayModeValue {
+        mode: MCFunctionAST.ScheduleDelayMode;
+        constructor(mode: MCFunctionAST.ScheduleDelayMode) { this.mode = mode; }
+    }
+
+    //% blockId=mcfunction_area_preload_value group="TICKINGAREA"
+    //% block="preload $enabled"
+    export function areaPreloadValue(enabled: boolean): AreaPreloadValue {
+        return new AreaPreloadValue(enabled);
+    }
+
+    //% blockId=mcfunction_area_reference_name group="TICKINGAREA"
+    //% block="ticking area named $name"
+    //% name.defl="lesson"
+    export function areaReferenceName(name: string): TickingAreaReferenceValue {
+        return new TickingAreaReferenceValue({name: name});
+    }
+
+    //% blockId=mcfunction_area_reference_position group="TICKINGAREA"
+    //% block="ticking area at $position"
+    //% position.shadow="mcfunction_position_relative"
+    export function areaReferencePosition(position: MCFunctionPositionFields.PositionValue): TickingAreaReferenceValue {
+        return new TickingAreaReferenceValue({position: MCFunctionBlocks.areaPosition(position)});
+    }
+
+    //% blockId=mcfunction_schedule_box group="SCHEDULE"
+    //% block="area from $from to $to"
+    //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
+    export function scheduleBox(from: MCFunctionPositionFields.PositionValue,
+        to: MCFunctionPositionFields.PositionValue): AreaValue {
+        return new AreaValue(MCFunctionBlocks.createBoxArea(from, to));
+    }
+
+    //% blockId=mcfunction_schedule_circle group="SCHEDULE"
+    //% block="area circle at $center radius $radius chunks"
+    //% center.shadow="mcfunction_position_relative" radius.defl=1
+    export function scheduleCircle(center: MCFunctionPositionFields.PositionValue, radius: number): AreaValue {
+        return new AreaValue(MCFunctionBlocks.createCircleArea(center, radius));
+    }
+
+    //% blockId=mcfunction_schedule_named_area group="SCHEDULE"
+    //% block="ticking area name $name"
+    //% name.defl="lesson"
+    export function scheduleNamedArea(name: string): AreaValue {
+        return new AreaValue({kind: MCFunctionAST.AreaKind.Named, name: name});
+    }
+
+    //% blockId=mcfunction_schedule_delay_mode group="SCHEDULE"
+    //% block="delay mode $mode"
+    export function scheduleDelayMode(mode: MCFunctionAST.ScheduleDelayMode): ScheduleDelayModeValue {
+        return new ScheduleDelayModeValue(mode);
+    }
+
+    //% blockId=command_ticking_area_add group="TICKINGAREA"
+    //% block="TICKINGAREA ADD from $from to $to || name $name | $preload"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
+    //% name.defl="lesson"
+    export function tickingAreaAdd(from: MCFunctionPositionFields.PositionValue, to: MCFunctionPositionFields.PositionValue,
+        name?: string, preload?: Command.AreaPreloadValue): void {
+        executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Add,
+            MCFunctionBlocks.createBoxArea(from, to), name, undefined, preload ? preload.enabled : undefined));
+    }
+
+    //% blockId=command_ticking_area_add_circle group="TICKINGAREA"
+    //% block="TICKINGAREA ADD CIRCLE at $center radius $radius chunks || name $name | $preload"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% center.shadow="mcfunction_position_relative" radius.defl=1
+    //% name.defl="lesson"
+    export function tickingAreaAddCircle(center: MCFunctionPositionFields.PositionValue, radius: number,
+        name?: string, preload?: Command.AreaPreloadValue): void {
+        executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Add,
+            MCFunctionBlocks.createCircleArea(center, radius), name, undefined, preload ? preload.enabled : undefined));
+    }
+
+    //% blockId=command_ticking_area_remove group="TICKINGAREA"
+    //% block="TICKINGAREA REMOVE $reference"
+    //% reference.shadow="mcfunction_area_reference_name"
+    export function tickingAreaRemove(reference: Command.TickingAreaReferenceValue): void {
+        executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Remove,
+            undefined, undefined, reference ? reference.reference : undefined));
+    }
+
+    //% blockId=command_ticking_area_preload group="TICKINGAREA"
+    //% block="TICKINGAREA PRELOAD $reference || $preload"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% reference.shadow="mcfunction_area_reference_name"
+    export function tickingAreaPreload(reference: Command.TickingAreaReferenceValue, preload?: Command.AreaPreloadValue): void {
+        executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Preload,
+            undefined, undefined, reference ? reference.reference : undefined, preload ? preload.enabled : undefined));
+    }
+
+    //% blockId=command_ticking_area_list group="TICKINGAREA"
+    //% block="TICKINGAREA LIST || all dimensions $allDimensions"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    export function tickingAreaList(allDimensions?: boolean): void {
+        executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.List,
+            undefined, undefined, undefined, undefined, allDimensions));
+    }
+
+    //% blockId=command_ticking_area_remove_all group="TICKINGAREA"
+    //% block="TICKINGAREA REMOVE ALL"
+    export function tickingAreaRemoveAll(): void {
+        executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.RemoveAll));
+    }
+
+    /** Schedule a function file available to Minecraft in the active behavior pack. */
+    //% blockId=command_schedule_delay_add group="SCHEDULE"
+    //% block="SCHEDULE DELAY ADD $functionId after $time $unit || $mode"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% functionId.defl="lesson/init" time.defl=20
+    export function scheduleDelayAdd(functionId: string, time: number,
+        unit: MCFunctionAST.ScheduleTimeUnit, mode?: Command.ScheduleDelayModeValue): void {
+        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.DelayAdd, functionId,
+            time, unit, mode ? mode.mode : undefined));
+    }
+
+    //% blockId=command_schedule_delay_clear group="SCHEDULE"
+    //% block="SCHEDULE DELAY CLEAR $functionId"
+    //% functionId.defl="lesson/init"
+    export function scheduleDelayClear(functionId: string): void {
+        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.DelayClear, functionId));
+    }
+
+    //% blockId=command_schedule_clear group="SCHEDULE"
+    //% block="SCHEDULE CLEAR $functionId"
+    //% functionId.defl="lesson/init"
+    export function scheduleClear(functionId: string): void {
+        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.Clear, functionId));
+    }
+
+    /** Schedule a function file available to Minecraft in the active behavior pack. */
+    //% blockId=command_schedule_area_add group="SCHEDULE"
+    //% block="SCHEDULE ON AREA LOADED $area run $functionId"
+    //% area.shadow="mcfunction_schedule_named_area" functionId.defl="lesson/init"
+    export function scheduleAreaAdd(area: AreaValue, functionId: string): void {
+        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaAdd, functionId,
+            undefined, undefined, undefined, area ? area.area : undefined));
+    }
+
+    //% blockId=command_schedule_area_clear_function group="SCHEDULE"
+    //% block="SCHEDULE ON AREA LOADED CLEAR FUNCTION $functionId"
+    //% functionId.defl="lesson/init"
+    export function scheduleAreaClearFunction(functionId: string): void {
+        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaClearFunction, functionId));
+    }
+
+    //% blockId=command_schedule_area_clear_named group="SCHEDULE"
+    //% block="SCHEDULE ON AREA LOADED CLEAR TICKING AREA $name || function $functionId"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% name.defl="lesson" functionId.defl="lesson/init"
+    export function scheduleAreaClearNamed(name: string, functionId?: string): void {
+        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaClearNamed, functionId,
+            undefined, undefined, undefined, undefined, name));
+    }
+}

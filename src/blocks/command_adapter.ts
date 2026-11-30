@@ -1,5 +1,32 @@
 /** MakeCode block input -> Minecraft command AST adapter. */
 namespace MCFunctionBlocks {
+    export function areaPosition(value: MCFunctionPositionFields.PositionValue): MCFunctionAST.Position {
+        return value ? value.position : undefined;
+    }
+
+    export function createBoxArea(from: MCFunctionPositionFields.PositionValue,
+        to: MCFunctionPositionFields.PositionValue): MCFunctionAST.AreaSpec {
+        return {kind: MCFunctionAST.AreaKind.Box, origin: areaPosition(from), end: areaPosition(to)};
+    }
+
+    export function createCircleArea(center: MCFunctionPositionFields.PositionValue, radius: number): MCFunctionAST.AreaSpec {
+        return {kind: MCFunctionAST.AreaKind.Circle, origin: areaPosition(center), radius: radius};
+    }
+
+    export function createTickingAreaCommand(action: MCFunctionAST.TickingAreaAction, area?: MCFunctionAST.AreaSpec,
+        name?: string, reference?: MCFunctionAST.TickingAreaReference, preload?: boolean,
+        allDimensions?: boolean): MCFunctionAST.TickingAreaCommand {
+        return {kind: MCFunctionAST.CommandKind.TickingArea, action: action, area: area, name: name,
+            reference: reference, preload: preload, allDimensions: allDimensions};
+    }
+
+    export function createScheduleCommand(action: MCFunctionAST.ScheduleAction, functionId?: string,
+        time?: number, unit?: MCFunctionAST.ScheduleTimeUnit, mode?: MCFunctionAST.ScheduleDelayMode,
+        area?: MCFunctionAST.AreaSpec, name?: string): MCFunctionAST.ScheduleCommand {
+        return {kind: MCFunctionAST.CommandKind.Schedule, action: action, functionId: functionId,
+            time: time, unit: unit, mode: mode, area: area, name: name};
+    }
+
     export function createStructureSaveCommand(name: string, from: MCFunctionPositionFields.PositionValue,
         to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureSaveOptions): MCFunctionAST.StructureCommand {
         return MCFunctionAST.createStructureCommand(MCFunctionAST.StructureAction.Save, name,

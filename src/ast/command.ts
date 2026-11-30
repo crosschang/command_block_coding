@@ -54,7 +54,9 @@ namespace MCFunctionAST {
         TellRaw = 47,
         TitleRaw = 48,
         Xp = 49,
-        Structure = 50
+        Structure = 50,
+        TickingArea = 51,
+        Schedule = 52
     }
 
     export interface CommandNode {

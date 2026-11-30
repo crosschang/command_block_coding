@@ -2569,6 +2569,88 @@ namespace MCFunctionValidator {
     function validC4Int(v: number): boolean {
         return v != undefined && v % 1 == 0 && v >= -2147483648 && v <= 2147483647;
     }
+    function validateAreaName(name: string, issues: ValidationIssue[]): void {
+        if (!name || !name.trim() || hasControlCharacters(name))
+            addIssue(issues, ValidationLevel.Error, "TICKINGAREA_NAME_INVALID", "Enter a nonempty ticking area name on one line.");
+    }
+
+    function validateAreaPosition(position: MCFunctionAST.Position, issues: ValidationIssue[]): void {
+        if (position) appendIssues(issues, validatePosition(position));
+        else addIssue(issues, ValidationLevel.Error, "AREA_POSITION_REQUIRED", "Choose a position.");
+    }
+
+    function validateAreaSpec(area: MCFunctionAST.AreaSpec, allowNamed: boolean, issues: ValidationIssue[]): void {
+        if (!area || (area.kind != MCFunctionAST.AreaKind.Box && area.kind != MCFunctionAST.AreaKind.Circle &&
+            !(allowNamed && area.kind == MCFunctionAST.AreaKind.Named))) {
+            addIssue(issues, ValidationLevel.Error, "AREA_FORM_INVALID", "Choose an area form for this command.");
+            return;
+        }
+        if (area.kind == MCFunctionAST.AreaKind.Named) {
+            validateAreaName(area.name, issues);
+            return;
+        }
+        validateAreaPosition(area.origin, issues);
+        if (area.kind == MCFunctionAST.AreaKind.Box) validateAreaPosition(area.end, issues);
+        else if (!validC4Int(area.radius) || area.radius < 0 || (!allowNamed && area.radius > 4)) {
+            addIssue(issues, ValidationLevel.Error, "AREA_RADIUS_INVALID", allowNamed ?
+                "Enter a nonnegative integer radius in chunks." : "Ticking area radius must be between 0 and 4 chunks.");
+        }
+    }
+
+    export function validateTickingAreaCommand(command: MCFunctionAST.TickingAreaCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (command.action == MCFunctionAST.TickingAreaAction.Add) {
+            validateAreaSpec(command.area, false, issues);
+            if (command.name != undefined) validateAreaName(command.name, issues);
+            else if (command.preload != undefined)
+                addIssue(issues, ValidationLevel.Error, "TICKINGAREA_PRELOAD_NEEDS_NAME", "Enter a name before setting preload.");
+        } else if (command.action == MCFunctionAST.TickingAreaAction.Remove || command.action == MCFunctionAST.TickingAreaAction.Preload) {
+            let reference = command.reference;
+            if (!reference || (reference.position && reference.name != undefined)) {
+                addIssue(issues, ValidationLevel.Error, "TICKINGAREA_REFERENCE_INVALID", "Choose either a name or a position.");
+            } else if (reference.position) {
+                validateAreaPosition(reference.position, issues);
+            } else {
+                validateAreaName(reference.name, issues);
+            }
+        } else if (command.action != MCFunctionAST.TickingAreaAction.RemoveAll && command.action != MCFunctionAST.TickingAreaAction.List) {
+            addIssue(issues, ValidationLevel.Error, "TICKINGAREA_ACTION_INVALID", "Unknown ticking area action.");
+        }
+        return issues;
+    }
+
+    export function validateScheduleCommand(command: MCFunctionAST.ScheduleCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (command.action == MCFunctionAST.ScheduleAction.AreaClearNamed) validateAreaName(command.name, issues);
+        if (command.action != MCFunctionAST.ScheduleAction.AreaClearNamed || command.functionId != undefined) {
+            if (!isSafeIdToken(command.functionId) || hasControlCharacters(command.functionId) ||
+                command.functionId.charAt(0) == "/")
+                addIssue(issues, ValidationLevel.Error, "SCHEDULE_FUNCTION_INVALID", "Enter a function path like lesson/init.");
+        }
+        switch (command.action) {
+            case MCFunctionAST.ScheduleAction.DelayAdd:
+                if (!validC4Int(command.time) || command.time < 0)
+                    addIssue(issues, ValidationLevel.Error, "SCHEDULE_TIME_INVALID", "Enter a nonnegative integer delay.");
+                if (!validC4Int(command.unit) || command.unit < 0 || command.unit > MCFunctionAST.ScheduleTimeUnit.Days)
+                    addIssue(issues, ValidationLevel.Error, "SCHEDULE_UNIT_INVALID", "Choose ticks, seconds or days.");
+                if (command.mode != undefined && command.mode != MCFunctionAST.ScheduleDelayMode.Replace &&
+                    command.mode != MCFunctionAST.ScheduleDelayMode.Append)
+                    addIssue(issues, ValidationLevel.Error, "SCHEDULE_MODE_INVALID", "Choose replace or append.");
+                break;
+            case MCFunctionAST.ScheduleAction.AreaAdd:
+                validateAreaSpec(command.area, true, issues);
+                break;
+            case MCFunctionAST.ScheduleAction.Clear:
+            case MCFunctionAST.ScheduleAction.DelayClear:
+            case MCFunctionAST.ScheduleAction.AreaClearFunction:
+            case MCFunctionAST.ScheduleAction.AreaClearNamed:
+                break;
+            default:
+                addIssue(issues, ValidationLevel.Error, "SCHEDULE_ACTION_INVALID", "Unknown schedule action.");
+        }
+        return issues;
+    }
+
     export function validateStructureCommand(command: MCFunctionAST.StructureCommand): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
         if (!isSafeIdToken(command.name) || hasControlCharacters(command.name)) {
@@ -2761,6 +2843,10 @@ namespace MCFunctionValidator {
     }
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
+        if (command.kind == MCFunctionAST.CommandKind.TickingArea)
+            return validateTickingAreaCommand(<MCFunctionAST.TickingAreaCommand>command);
+        if (command.kind == MCFunctionAST.CommandKind.Schedule)
+            return validateScheduleCommand(<MCFunctionAST.ScheduleCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.Structure)
             return validateStructureCommand(<MCFunctionAST.StructureCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.Xp)
