@@ -7,6 +7,7 @@ namespace Command {
     //% name.shadow="text" name.defl="my_build"
     //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
     //% inlineInputMode=external
+    //% options.shadow="mcfunction_structure_save_mode"
     export function structureSave(name: string, from: MCFunctionPositionFields.PositionValue,
         to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureSaveOptions): void {
         executeAudioCommand(MCFunctionBlocks.createStructureSaveCommand(name, from, to, options));
@@ -19,6 +20,7 @@ namespace Command {
     //% name.shadow="text" name.defl="my_build"
     //% to.shadow="mcfunction_position_relative"
     //% inlineInputMode=external
+    //% options.shadow="mcfunction_structure_load_options"
     export function structureLoad(name: string, to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureLoadOptions): void {
         executeAudioCommand(MCFunctionBlocks.createStructureLoadCommand(name, to, options));
     }

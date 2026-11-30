@@ -14,6 +14,7 @@ namespace MCFunctionExecuteRun {
     //% name.shadow="text" name.defl="my_build"
     //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
     //% inlineInputMode=external
+    //% options.shadow="mcfunction_structure_save_mode"
     export function structureSave(name: string, from: MCFunctionPositionFields.PositionValue,
         to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureSaveOptions): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureSaveCommand(name, from, to, options));
@@ -26,6 +27,7 @@ namespace MCFunctionExecuteRun {
     //% expandableArgumentMode="enabled"
     //% name.shadow="text" name.defl="my_build"
     //% to.shadow="mcfunction_position_relative"
+    //% options.shadow="mcfunction_structure_load_options"
     export function structureLoad(name: string, to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureLoadOptions): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureLoadCommand(name, to, options));
     }

@@ -25,7 +25,7 @@ namespace Command {
 
     //% blockId=mcfunction_area_reference_name group="TICKINGAREA"
     //% block="ticking area named $name"
-    //% name.defl="lesson"
+    //% name.shadow="text" name.defl="lesson"
     export function areaReferenceName(name: string): TickingAreaReferenceValue {
         return new TickingAreaReferenceValue({name: name});
     }
@@ -54,7 +54,7 @@ namespace Command {
 
     //% blockId=mcfunction_schedule_named_area group="SCHEDULE"
     //% block="ticking area name $name"
-    //% name.defl="lesson"
+    //% name.shadow="text" name.defl="lesson"
     export function scheduleNamedArea(name: string): AreaValue {
         return new AreaValue({kind: MCFunctionAST.AreaKind.Named, name: name});
     }
@@ -69,7 +69,8 @@ namespace Command {
     //% block="TICKINGAREA ADD from $from to $to || name $name | $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
-    //% name.defl="lesson"
+    //% name.shadow="text" name.defl="lesson"
+    //% preload.shadow="mcfunction_area_preload_value"
     export function tickingAreaAdd(from: MCFunctionPositionFields.PositionValue, to: MCFunctionPositionFields.PositionValue,
         name?: string, preload?: Command.AreaPreloadValue): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Add,
@@ -80,7 +81,8 @@ namespace Command {
     //% block="TICKINGAREA ADD CIRCLE at $center radius $radius chunks || name $name | $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% center.shadow="mcfunction_position_relative" radius.defl=1
-    //% name.defl="lesson"
+    //% name.shadow="text" name.defl="lesson"
+    //% preload.shadow="mcfunction_area_preload_value"
     export function tickingAreaAddCircle(center: MCFunctionPositionFields.PositionValue, radius: number,
         name?: string, preload?: Command.AreaPreloadValue): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Add,
@@ -99,6 +101,7 @@ namespace Command {
     //% block="TICKINGAREA PRELOAD $reference || $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% reference.shadow="mcfunction_area_reference_name"
+    //% preload.shadow="mcfunction_area_preload_value"
     export function tickingAreaPreload(reference: Command.TickingAreaReferenceValue, preload?: Command.AreaPreloadValue): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Preload,
             undefined, undefined, reference ? reference.reference : undefined, preload ? preload.enabled : undefined));
@@ -122,7 +125,8 @@ namespace Command {
     //% blockId=command_schedule_delay_add group="SCHEDULE"
     //% block="SCHEDULE DELAY ADD $functionId after $time $unit || $mode"
     //% expandableArgumentMode="enabled" inlineInputMode=external
-    //% functionId.defl="lesson/init" time.defl=20
+    //% functionId.shadow="text" functionId.defl="lesson/init" time.defl=20
+    //% mode.shadow="mcfunction_schedule_delay_mode"
     export function scheduleDelayAdd(functionId: string, time: number,
         unit: MCFunctionAST.ScheduleTimeUnit, mode?: Command.ScheduleDelayModeValue): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.DelayAdd, functionId,
@@ -131,14 +135,14 @@ namespace Command {
 
     //% blockId=command_schedule_delay_clear group="SCHEDULE"
     //% block="SCHEDULE DELAY CLEAR $functionId"
-    //% functionId.defl="lesson/init"
+    //% functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleDelayClear(functionId: string): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.DelayClear, functionId));
     }
 
     //% blockId=command_schedule_clear group="SCHEDULE"
     //% block="SCHEDULE CLEAR $functionId"
-    //% functionId.defl="lesson/init"
+    //% functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleClear(functionId: string): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.Clear, functionId));
     }
@@ -146,7 +150,7 @@ namespace Command {
     /** Schedule a function file available to Minecraft in the active behavior pack. */
     //% blockId=command_schedule_area_add group="SCHEDULE"
     //% block="SCHEDULE ON AREA LOADED $area run $functionId"
-    //% area.shadow="mcfunction_schedule_named_area" functionId.defl="lesson/init"
+    //% area.shadow="mcfunction_schedule_named_area" functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleAreaAdd(area: AreaValue, functionId: string): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaAdd, functionId,
             undefined, undefined, undefined, area ? area.area : undefined));
@@ -154,7 +158,7 @@ namespace Command {
 
     //% blockId=command_schedule_area_clear_function group="SCHEDULE"
     //% block="SCHEDULE ON AREA LOADED CLEAR FUNCTION $functionId"
-    //% functionId.defl="lesson/init"
+    //% functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleAreaClearFunction(functionId: string): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaClearFunction, functionId));
     }
@@ -162,7 +166,7 @@ namespace Command {
     //% blockId=command_schedule_area_clear_named group="SCHEDULE"
     //% block="SCHEDULE ON AREA LOADED CLEAR TICKING AREA $name || function $functionId"
     //% expandableArgumentMode="enabled" inlineInputMode=external
-    //% name.defl="lesson" functionId.defl="lesson/init"
+    //% name.shadow="text" name.defl="lesson" functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleAreaClearNamed(name: string, functionId?: string): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaClearNamed, functionId,
             undefined, undefined, undefined, undefined, name));
