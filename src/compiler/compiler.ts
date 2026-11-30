@@ -4,6 +4,8 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.Structure:
+                return compileStructure(<MCFunctionAST.StructureCommand>command);
             case MCFunctionAST.CommandKind.Xp:
                 return compileXp(<MCFunctionAST.XpCommand>command);
             case MCFunctionAST.CommandKind.Comment:
@@ -381,6 +383,14 @@ namespace MCFunctionCompiler {
     function compileClearSpawnPoint(command: MCFunctionAST.ClearSpawnPointCommand): string {
         return command.mode == MCFunctionAST.ClearSpawnPointMode.Target && command.target
             ? "clearspawnpoint " + compilePlayerTarget(command.target) : "clearspawnpoint";
+    }
+
+    function compileStructure(command: MCFunctionAST.StructureCommand): string {
+        let prefix = "structure ";
+        if (command.action == MCFunctionAST.StructureAction.Save) {
+            return prefix + "save " + command.name + " " + compilePosition(command.from) + " " + compilePosition(command.to);
+        }
+        return prefix + "load " + command.name + " " + compilePosition(command.to);
     }
 
     function compileXp(command: MCFunctionAST.XpCommand): string {

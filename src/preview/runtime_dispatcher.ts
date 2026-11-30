@@ -128,6 +128,7 @@ namespace MCFunctionRuntime {
         // matrix. This means ONLY the recorded variants are proven, not every
         // future argument combination of a command family.
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.Structure:
             case MCFunctionAST.CommandKind.Say:
             case MCFunctionAST.CommandKind.Tell:
             case MCFunctionAST.CommandKind.McFunction:

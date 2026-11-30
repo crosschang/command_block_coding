@@ -4,8 +4,30 @@
  * Do not serialize .mcfunction strings here.
  */
 //% color="#7651A8" weight=95 icon="\uf04b" block="EXECUTE RUN"
-//% groups='["EXECUTE", "SCOREBOARD", "RIDE", "DIALOGUE", "PLAYANIMATION", "FOG", "DAMAGE", "EVENT", "CONTROLSCHEME", "AIMASSIST", "SETBLOCK", "FILL", "CLONE", "PARTICLE", "SOUND", "MUSIC", "ENCHANT", "TELL", "TIME", "WEATHER", "DIFFICULTY", "CAMERASHAKE", "CAMERA", "HUD", "INPUTPERMISSION", "SPAWNPOINT", "SETWORLDSPAWN", "GAMERULE", "TAG", "GAMEMODE", "KILL", "CLEAR", "SUMMON", "EFFECT", "TELEPORT", "GIVE", "XP", "SAY", "FUNCTION", "RAW COMMAND"]'
+//% groups='["EXECUTE", "SCOREBOARD", "RIDE", "DIALOGUE", "PLAYANIMATION", "FOG", "DAMAGE", "EVENT", "CONTROLSCHEME", "AIMASSIST", "SETBLOCK", "FILL", "CLONE", "STRUCTURE", "PARTICLE", "SOUND", "MUSIC", "ENCHANT", "TELL", "TIME", "WEATHER", "DIFFICULTY", "CAMERASHAKE", "CAMERA", "HUD", "INPUTPERMISSION", "SPAWNPOINT", "SETWORLDSPAWN", "GAMERULE", "TAG", "GAMEMODE", "KILL", "CLEAR", "SUMMON", "EFFECT", "TELEPORT", "GIVE", "XP", "SAY", "FUNCTION", "RAW COMMAND"]'
 namespace MCFunctionExecuteRun {
+    //% group="STRUCTURE" weight=100
+    //% blockId=mcfunction_execute_run_group_structure_save
+    //% blockNamespace=ExecuteOne
+    //% block="run STRUCTURE SAVE $name from $from to $to"
+    //% name.shadow="text" name.defl="my_build"
+    //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
+    //% inlineInputMode=external
+    export function structureSave(name: string, from: MCFunctionPositionFields.PositionValue,
+        to: MCFunctionPositionFields.PositionValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureSaveCommand(name, from, to));
+    }
+
+    //% group="STRUCTURE" weight=99
+    //% blockId=mcfunction_execute_run_group_structure_load
+    //% blockNamespace=ExecuteOne
+    //% block="run STRUCTURE LOAD $name at $to"
+    //% name.shadow="text" name.defl="my_build"
+    //% to.shadow="mcfunction_position_relative"
+    export function structureLoad(name: string, to: MCFunctionPositionFields.PositionValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureLoadCommand(name, to));
+    }
+
     //% group="XP" weight=100
     //% blockId=mcfunction_execute_run_group_xp
     //% blockNamespace=ExecuteOne

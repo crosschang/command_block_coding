@@ -2569,6 +2569,25 @@ namespace MCFunctionValidator {
     function validC4Int(v: number): boolean {
         return v != undefined && v % 1 == 0 && v >= -2147483648 && v <= 2147483647;
     }
+    export function validateStructureCommand(command: MCFunctionAST.StructureCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (!isSafeIdToken(command.name)) {
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_NAME_INVALID",
+                "Enter a structure name without spaces, such as my_build or lesson:room.");
+        }
+        if (command.action == MCFunctionAST.StructureAction.Save) {
+            if (command.from) appendIssues(issues, validatePosition(command.from));
+            else addIssue(issues, ValidationLevel.Error, "STRUCTURE_FROM_REQUIRED", "Choose the first corner to save.");
+        } else if (command.action != MCFunctionAST.StructureAction.Load) {
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_ACTION_INVALID", "Choose save or load.");
+        } else if (command.from != undefined) {
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_LOAD_FROM_INVALID", "LOAD takes only its destination position.");
+        }
+        if (command.to) appendIssues(issues, validatePosition(command.to));
+        else addIssue(issues, ValidationLevel.Error, "STRUCTURE_TO_REQUIRED", "Choose the end or destination position.");
+        return issues;
+    }
+
     export function validateXpCommand(command: MCFunctionAST.XpCommand): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
         if (!validC4Int(command.amount)) {
@@ -2681,6 +2700,8 @@ namespace MCFunctionValidator {
     }
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
+        if (command.kind == MCFunctionAST.CommandKind.Structure)
+            return validateStructureCommand(<MCFunctionAST.StructureCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.Xp)
             return validateXpCommand(<MCFunctionAST.XpCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.Execute) return validateExecuteCommand(<MCFunctionAST.ExecuteCommand>command);

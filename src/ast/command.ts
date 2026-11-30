@@ -53,7 +53,8 @@ namespace MCFunctionAST {
         Comment = 46,
         TellRaw = 47,
         TitleRaw = 48,
-        Xp = 49
+        Xp = 49,
+        Structure = 50
     }
 
     export interface CommandNode {

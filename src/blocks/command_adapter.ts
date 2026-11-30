@@ -1,5 +1,17 @@
 /** MakeCode block input -> Minecraft command AST adapter. */
 namespace MCFunctionBlocks {
+    export function createStructureSaveCommand(name: string, from: MCFunctionPositionFields.PositionValue,
+        to: MCFunctionPositionFields.PositionValue): MCFunctionAST.StructureCommand {
+        return MCFunctionAST.createStructureCommand(MCFunctionAST.StructureAction.Save, name,
+            to ? to.position : undefined, from ? from.position : undefined);
+    }
+
+    export function createStructureLoadCommand(name: string,
+        to: MCFunctionPositionFields.PositionValue): MCFunctionAST.StructureCommand {
+        return MCFunctionAST.createStructureCommand(MCFunctionAST.StructureAction.Load, name,
+            to ? to.position : undefined);
+    }
+
     export function createXpCommand(amount: number, unit: MCFunctionAST.XpUnit,
         target?: MCFunctionFields.TargetValue): MCFunctionAST.XpCommand {
         return MCFunctionAST.createXpCommand(amount, unit, target ? target.target : undefined);
