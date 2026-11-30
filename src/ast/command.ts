@@ -52,7 +52,8 @@ namespace MCFunctionAST {
         ImmutableWorld = 45,
         Comment = 46,
         TellRaw = 47,
-        TitleRaw = 48
+        TitleRaw = 48,
+        Xp = 49
     }
 
     export interface CommandNode {

@@ -4,8 +4,20 @@
  * Do not serialize .mcfunction strings here.
  */
 //% color="#7651A8" weight=95 icon="\uf04b" block="EXECUTE RUN"
-//% groups='["EXECUTE", "SCOREBOARD", "RIDE", "DIALOGUE", "PLAYANIMATION", "FOG", "DAMAGE", "EVENT", "CONTROLSCHEME", "AIMASSIST", "SETBLOCK", "FILL", "CLONE", "PARTICLE", "SOUND", "MUSIC", "ENCHANT", "TELL", "TIME", "WEATHER", "DIFFICULTY", "CAMERASHAKE", "CAMERA", "HUD", "INPUTPERMISSION", "SPAWNPOINT", "SETWORLDSPAWN", "GAMERULE", "TAG", "GAMEMODE", "KILL", "CLEAR", "SUMMON", "EFFECT", "TELEPORT", "GIVE", "SAY", "FUNCTION", "RAW COMMAND"]'
+//% groups='["EXECUTE", "SCOREBOARD", "RIDE", "DIALOGUE", "PLAYANIMATION", "FOG", "DAMAGE", "EVENT", "CONTROLSCHEME", "AIMASSIST", "SETBLOCK", "FILL", "CLONE", "PARTICLE", "SOUND", "MUSIC", "ENCHANT", "TELL", "TIME", "WEATHER", "DIFFICULTY", "CAMERASHAKE", "CAMERA", "HUD", "INPUTPERMISSION", "SPAWNPOINT", "SETWORLDSPAWN", "GAMERULE", "TAG", "GAMEMODE", "KILL", "CLEAR", "SUMMON", "EFFECT", "TELEPORT", "GIVE", "XP", "SAY", "FUNCTION", "RAW COMMAND"]'
 namespace MCFunctionExecuteRun {
+    //% group="XP" weight=100
+    //% blockId=mcfunction_execute_run_group_xp
+    //% blockNamespace=ExecuteOne
+    //% block="run XP $amount $unit || target $target"
+    //% expandableArgumentMode="enabled"
+    //% inlineInputMode=external
+    //% amount.defl=10 target.shadow="mcfunction_target_selector"
+    export function xp(amount: number, unit: MCFunctionAST.XpUnit,
+        target?: MCFunctionFields.TargetValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createXpCommand(amount, unit, target));
+    }
+
     //% group="SAY" weight=110
     //% blockId=mcfunction_execute_run_group_say
     //% blockNamespace=ExecuteOne

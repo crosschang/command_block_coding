@@ -4,6 +4,8 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.Xp:
+                return compileXp(<MCFunctionAST.XpCommand>command);
             case MCFunctionAST.CommandKind.Comment:
                 return compileComment(<MCFunctionAST.CommandComment>command);
             case MCFunctionAST.CommandKind.TellRaw:
@@ -379,6 +381,13 @@ namespace MCFunctionCompiler {
     function compileClearSpawnPoint(command: MCFunctionAST.ClearSpawnPointCommand): string {
         return command.mode == MCFunctionAST.ClearSpawnPointMode.Target && command.target
             ? "clearspawnpoint " + compilePlayerTarget(command.target) : "clearspawnpoint";
+    }
+
+    function compileXp(command: MCFunctionAST.XpCommand): string {
+        let result = "xp " + command.amount;
+        if (command.unit == MCFunctionAST.XpUnit.Levels) result += "L";
+        if (command.target) result += " " + compilePlayerTarget(command.target);
+        return result;
     }
 
     /** Common target serializer for selectors and literal player names. */

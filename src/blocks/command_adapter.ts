@@ -1,5 +1,10 @@
 /** MakeCode block input -> Minecraft command AST adapter. */
 namespace MCFunctionBlocks {
+    export function createXpCommand(amount: number, unit: MCFunctionAST.XpUnit,
+        target?: MCFunctionFields.TargetValue): MCFunctionAST.XpCommand {
+        return MCFunctionAST.createXpCommand(amount, unit, target ? target.target : undefined);
+    }
+
     export function createExecuteCommand(clauses: MCFunctionAST.ExecuteClause[],
         run: MCFunctionAST.CommandNode): MCFunctionAST.ExecuteCommand {
         return MCFunctionAST.createExecuteCommand(clauses, run);

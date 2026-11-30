@@ -2569,6 +2569,21 @@ namespace MCFunctionValidator {
     function validC4Int(v: number): boolean {
         return v != undefined && v % 1 == 0 && v >= -2147483648 && v <= 2147483647;
     }
+    export function validateXpCommand(command: MCFunctionAST.XpCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (!validC4Int(command.amount)) {
+            addIssue(issues, ValidationLevel.Error, "XP_AMOUNT_INVALID", "XP requires a signed 32-bit integer.");
+        } else if (command.unit == MCFunctionAST.XpUnit.Points && command.amount < 0) {
+            addIssue(issues, ValidationLevel.Error, "XP_NEGATIVE_POINTS_UNSUPPORTED",
+                "XP points cannot be negative in the tested Education command; use levels to remove experience.");
+        }
+        if (command.unit != MCFunctionAST.XpUnit.Points && command.unit != MCFunctionAST.XpUnit.Levels) {
+            addIssue(issues, ValidationLevel.Error, "XP_UNIT_INVALID", "Choose points or levels.");
+        }
+        if (command.target) appendIssues(issues, validatePlayerReference(command.target));
+        return issues;
+    }
+
     export function validateTitleCommand(c: MCFunctionAST.TitleCommand): ValidationIssue[] {
         let a: ValidationIssue[] = [];
         appendIssues(a, validatePlayerReference(c.target));
@@ -2666,6 +2681,8 @@ namespace MCFunctionValidator {
     }
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
+        if (command.kind == MCFunctionAST.CommandKind.Xp)
+            return validateXpCommand(<MCFunctionAST.XpCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.Execute) return validateExecuteCommand(<MCFunctionAST.ExecuteCommand>command);
         let issues: ValidationIssue[] = [];
         if (command.kind == MCFunctionAST.CommandKind.TellRaw) {
