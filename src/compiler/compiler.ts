@@ -386,11 +386,41 @@ namespace MCFunctionCompiler {
     }
 
     function compileStructure(command: MCFunctionAST.StructureCommand): string {
-        let prefix = "structure ";
+        let name = command.name;
+        if (command.action == MCFunctionAST.StructureAction.Delete) return "structure delete " + name;
         if (command.action == MCFunctionAST.StructureAction.Save) {
-            return prefix + "save " + command.name + " " + compilePosition(command.from) + " " + compilePosition(command.to);
+            let result = "structure save " + name + " " + compilePosition(command.from) + " " + compilePosition(command.to);
+            let options = command.saveOptions;
+            if (options) {
+                if (options.includeEntities != undefined) result += options.includeEntities ? " true" : " false";
+                if (options.mode != undefined) result += options.mode == MCFunctionAST.StructureSaveMode.Disk ? " disk" : " memory";
+                if (options.includeBlocks != undefined) result += options.includeBlocks ? " true" : " false";
+            }
+            return result;
         }
-        return prefix + "load " + command.name + " " + compilePosition(command.to);
+        let result = "structure load " + name + " " + compilePosition(command.to);
+        let options = command.loadOptions;
+        if (!options) return result;
+
+        let rotations = ["0_degrees", "90_degrees", "180_degrees", "270_degrees"];
+        let mirrors = ["none", "x", "z", "xz"];
+        result += " " + rotations[options.rotation];
+        if (options.mirror != undefined) result += " " + mirrors[options.mirror];
+        if (options.animationMode != undefined) {
+            result += options.animationMode == MCFunctionAST.StructureAnimationMode.BlockByBlock ?
+                " block_by_block" : " layer_by_layer";
+            if (options.animationSeconds != undefined) result += " " + options.animationSeconds;
+        }
+        if (options.includeEntities != undefined) result += options.includeEntities ? " true" : " false";
+        if (options.includeBlocks != undefined) result += options.includeBlocks ? " true" : " false";
+        if (options.waterlogged != undefined) result += options.waterlogged ? " true" : " false";
+        if (options.integrity != undefined) result += " " + options.integrity;
+        if (options.seed != undefined) {
+            let seed = options.seed;
+            let quote = seed.indexOf(" ") >= 0 || seed.indexOf('"') >= 0 || seed.indexOf("\\") >= 0;
+            result += " " + (quote ? quoteCommandString(seed) : seed);
+        }
+        return result;
     }
 
     function compileXp(command: MCFunctionAST.XpCommand): string {

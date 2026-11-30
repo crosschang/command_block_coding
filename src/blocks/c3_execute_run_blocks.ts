@@ -9,23 +9,34 @@ namespace MCFunctionExecuteRun {
     //% group="STRUCTURE" weight=100
     //% blockId=mcfunction_execute_run_group_structure_save
     //% blockNamespace=ExecuteOne
-    //% block="run STRUCTURE SAVE $name from $from to $to"
+    //% block="run STRUCTURE SAVE $name from $from to $to || options $options"
+    //% expandableArgumentMode="enabled"
     //% name.shadow="text" name.defl="my_build"
     //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
     //% inlineInputMode=external
     export function structureSave(name: string, from: MCFunctionPositionFields.PositionValue,
-        to: MCFunctionPositionFields.PositionValue): Command.ExecuteRunValue {
-        return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureSaveCommand(name, from, to));
+        to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureSaveOptions): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureSaveCommand(name, from, to, options));
     }
 
     //% group="STRUCTURE" weight=99
     //% blockId=mcfunction_execute_run_group_structure_load
     //% blockNamespace=ExecuteOne
-    //% block="run STRUCTURE LOAD $name at $to"
+    //% block="run STRUCTURE LOAD $name at $to || options $options"
+    //% expandableArgumentMode="enabled"
     //% name.shadow="text" name.defl="my_build"
     //% to.shadow="mcfunction_position_relative"
-    export function structureLoad(name: string, to: MCFunctionPositionFields.PositionValue): Command.ExecuteRunValue {
-        return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureLoadCommand(name, to));
+    export function structureLoad(name: string, to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureLoadOptions): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureLoadCommand(name, to, options));
+    }
+
+    //% group="STRUCTURE" weight=98
+    //% blockId=mcfunction_execute_run_group_structure_delete
+    //% blockNamespace=ExecuteOne
+    //% block="run STRUCTURE DELETE $name"
+    //% name.shadow="text" name.defl="my_build"
+    export function structureDelete(name: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureDeleteCommand(name));
     }
 
     //% group="XP" weight=100

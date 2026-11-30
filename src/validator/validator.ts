@@ -2571,21 +2571,82 @@ namespace MCFunctionValidator {
     }
     export function validateStructureCommand(command: MCFunctionAST.StructureCommand): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
-        if (!isSafeIdToken(command.name)) {
+        if (!isSafeIdToken(command.name) || hasControlCharacters(command.name)) {
             addIssue(issues, ValidationLevel.Error, "STRUCTURE_NAME_INVALID",
                 "Enter a structure name without spaces, such as my_build or lesson:room.");
+        }
+        if (command.action == MCFunctionAST.StructureAction.Delete) {
+            if (command.from || command.to || command.saveOptions || command.loadOptions)
+                addIssue(issues, ValidationLevel.Error, "STRUCTURE_DELETE_EXTRA", "DELETE takes only a structure name.");
+            return issues;
         }
         if (command.action == MCFunctionAST.StructureAction.Save) {
             if (command.from) appendIssues(issues, validatePosition(command.from));
             else addIssue(issues, ValidationLevel.Error, "STRUCTURE_FROM_REQUIRED", "Choose the first corner to save.");
-        } else if (command.action != MCFunctionAST.StructureAction.Load) {
-            addIssue(issues, ValidationLevel.Error, "STRUCTURE_ACTION_INVALID", "Choose save or load.");
-        } else if (command.from != undefined) {
-            addIssue(issues, ValidationLevel.Error, "STRUCTURE_LOAD_FROM_INVALID", "LOAD takes only its destination position.");
+            if (command.loadOptions)
+                addIssue(issues, ValidationLevel.Error, "STRUCTURE_SAVE_EXTRA", "Use SAVE options with SAVE.");
+            if (command.saveOptions) validateStructureSaveOptions(command.saveOptions, issues);
+        } else if (command.action == MCFunctionAST.StructureAction.Load) {
+            if (command.from || command.saveOptions)
+                addIssue(issues, ValidationLevel.Error, "STRUCTURE_LOAD_EXTRA", "LOAD takes a destination and LOAD options.");
+            if (command.loadOptions) validateStructureLoadOptions(command.loadOptions, issues);
+        } else {
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_ACTION_INVALID", "Choose save, load or delete.");
         }
         if (command.to) appendIssues(issues, validatePosition(command.to));
         else addIssue(issues, ValidationLevel.Error, "STRUCTURE_TO_REQUIRED", "Choose the end or destination position.");
         return issues;
+    }
+
+    function validateStructureSaveOptions(options: MCFunctionAST.StructureSaveOptions, issues: ValidationIssue[]): void {
+        if (options.mode != undefined && options.mode != MCFunctionAST.StructureSaveMode.Disk &&
+            options.mode != MCFunctionAST.StructureSaveMode.Memory) {
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_SAVE_MODE_INVALID", "Choose disk or memory.");
+        }
+        if (options.includeBlocks != undefined && (options.includeEntities == undefined || options.mode == undefined)) {
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_SAVE_OPTION_GAP",
+                "Set include entities and save mode before include blocks.");
+        }
+    }
+
+    function validateStructureLoadOptions(options: MCFunctionAST.StructureLoadOptions, issues: ValidationIssue[]): void {
+        if (!validC4Int(options.rotation) || options.rotation < 0 || options.rotation > MCFunctionAST.StructureRotation.Deg270)
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_ROTATION_INVALID", "Choose 0, 90, 180 or 270 degrees.");
+        if (options.mirror != undefined &&
+            (!validC4Int(options.mirror) || options.mirror < 0 || options.mirror > MCFunctionAST.StructureMirror.XZ))
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_MIRROR_INVALID", "Choose none, X, Z or XZ.");
+
+        let animated = options.animationMode != undefined;
+        let presence: boolean[] = [options.mirror != undefined];
+        if (animated) {
+            if (options.animationMode != MCFunctionAST.StructureAnimationMode.BlockByBlock &&
+                options.animationMode != MCFunctionAST.StructureAnimationMode.LayerByLayer)
+                addIssue(issues, ValidationLevel.Error, "STRUCTURE_ANIMATION_MODE_INVALID", "Choose an animation mode.");
+            presence.push(true);
+            presence.push(options.animationSeconds != undefined);
+        }
+        if (options.animationSeconds != undefined &&
+            (!animated || !(options.animationSeconds >= 0) || options.animationSeconds - options.animationSeconds != 0))
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_ANIMATION_SECONDS_INVALID", "Animation needs a mode and finite, nonnegative seconds.");
+
+        presence.push(options.includeEntities != undefined);
+        presence.push(options.includeBlocks != undefined);
+        presence.push(options.waterlogged != undefined);
+        presence.push(options.integrity != undefined);
+        presence.push(options.seed != undefined);
+        let omitted = false;
+        for (let i = 0; i < presence.length; i++) {
+            if (!presence[i]) omitted = true;
+            else if (omitted) {
+                addIssue(issues, ValidationLevel.Error, "STRUCTURE_LOAD_OPTION_GAP",
+                    "Fill earlier LOAD options before adding later ones.");
+                break;
+            }
+        }
+        if (options.integrity != undefined && !(options.integrity >= 0 && options.integrity <= 100))
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_INTEGRITY_INVALID", "Integrity must be between 0 and 100.");
+        if (options.seed != undefined && (options.seed.length == 0 || hasControlCharacters(options.seed)))
+            addIssue(issues, ValidationLevel.Error, "STRUCTURE_SEED_INVALID", "Enter a nonempty seed on one line.");
     }
 
     export function validateXpCommand(command: MCFunctionAST.XpCommand): ValidationIssue[] {

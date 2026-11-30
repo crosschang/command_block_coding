@@ -124,11 +124,18 @@ namespace MCFunctionRuntime {
             return EvidenceClass.Direct;
         }
 
+        if (command.kind == MCFunctionAST.CommandKind.Structure) {
+            let structure = <MCFunctionAST.StructureCommand>command;
+            // Education 26.32 confirmed basic save/load only.
+            if (structure.action == MCFunctionAST.StructureAction.Delete || structure.saveOptions || structure.loadOptions)
+                return EvidenceClass.ReviewNeeded;
+            return EvidenceClass.Direct;
+        }
+
         // Directly tested command families in the 2026-10-07 Education 26.32
         // matrix. This means ONLY the recorded variants are proven, not every
         // future argument combination of a command family.
         switch (command.kind) {
-            case MCFunctionAST.CommandKind.Structure:
             case MCFunctionAST.CommandKind.Say:
             case MCFunctionAST.CommandKind.Tell:
             case MCFunctionAST.CommandKind.McFunction:
