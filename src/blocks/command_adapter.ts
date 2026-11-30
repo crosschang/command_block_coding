@@ -30,13 +30,13 @@ namespace MCFunctionBlocks {
     export function createStructureSaveCommand(name: string, from: MCFunctionPositionFields.PositionValue,
         to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureSaveOptions): MCFunctionAST.StructureCommand {
         return MCFunctionAST.createStructureCommand(MCFunctionAST.StructureAction.Save, name,
-            to ? to.position : undefined, from ? from.position : undefined, options);
+            to ? to.position : undefined, from ? from.position : undefined, options && !options.omitted ? options : undefined);
     }
 
     export function createStructureLoadCommand(name: string,
         to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureLoadOptions): MCFunctionAST.StructureCommand {
         return MCFunctionAST.createStructureCommand(MCFunctionAST.StructureAction.Load, name,
-            to ? to.position : undefined, undefined, undefined, options);
+            to ? to.position : undefined, undefined, undefined, options && !options.omitted ? options : undefined);
     }
 
     export function createStructureDeleteCommand(name: string): MCFunctionAST.StructureCommand {

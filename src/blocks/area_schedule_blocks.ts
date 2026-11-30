@@ -9,12 +9,26 @@ namespace Command {
         constructor(reference: MCFunctionAST.TickingAreaReference) { this.reference = reference; }
     }
     export class AreaPreloadValue {
-        enabled: boolean;
-        constructor(enabled: boolean) { this.enabled = enabled; }
+        enabled?: boolean;
+        constructor(enabled?: boolean) { this.enabled = enabled; }
     }
     export class ScheduleDelayModeValue {
-        mode: MCFunctionAST.ScheduleDelayMode;
-        constructor(mode: MCFunctionAST.ScheduleDelayMode) { this.mode = mode; }
+        mode?: MCFunctionAST.ScheduleDelayMode;
+        constructor(mode?: MCFunctionAST.ScheduleDelayMode) { this.mode = mode; }
+    }
+
+    //% blockId=mcfunction_area_preload_none
+    //% blockHidden=true
+    //% block="preload 사용 안 함"
+    export function areaPreloadNone(): AreaPreloadValue {
+        return new AreaPreloadValue();
+    }
+
+    //% blockId=mcfunction_schedule_delay_mode_none
+    //% blockHidden=true
+    //% block="예약 방식 사용 안 함"
+    export function scheduleDelayModeNone(): ScheduleDelayModeValue {
+        return new ScheduleDelayModeValue();
     }
 
     //% blockId=mcfunction_area_preload_value group="TICKINGAREA"
@@ -70,7 +84,7 @@ namespace Command {
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
     //% name.shadow="text" name.defl="lesson"
-    //% preload.shadow="mcfunction_area_preload_value"
+    //% preload.shadow="mcfunction_area_preload_none"
     export function tickingAreaAdd(from: MCFunctionPositionFields.PositionValue, to: MCFunctionPositionFields.PositionValue,
         name?: string, preload?: Command.AreaPreloadValue): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Add,
@@ -82,7 +96,7 @@ namespace Command {
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% center.shadow="mcfunction_position_relative" radius.defl=1
     //% name.shadow="text" name.defl="lesson"
-    //% preload.shadow="mcfunction_area_preload_value"
+    //% preload.shadow="mcfunction_area_preload_none"
     export function tickingAreaAddCircle(center: MCFunctionPositionFields.PositionValue, radius: number,
         name?: string, preload?: Command.AreaPreloadValue): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Add,
@@ -101,7 +115,7 @@ namespace Command {
     //% block="TICKINGAREA PRELOAD $reference || $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% reference.shadow="mcfunction_area_reference_name"
-    //% preload.shadow="mcfunction_area_preload_value"
+    //% preload.shadow="mcfunction_area_preload_none"
     export function tickingAreaPreload(reference: Command.TickingAreaReferenceValue, preload?: Command.AreaPreloadValue): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Preload,
             undefined, undefined, reference ? reference.reference : undefined, preload ? preload.enabled : undefined));
@@ -126,7 +140,7 @@ namespace Command {
     //% block="SCHEDULE DELAY ADD $functionId after $time $unit || $mode"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% functionId.shadow="text" functionId.defl="lesson/init" time.defl=20
-    //% mode.shadow="mcfunction_schedule_delay_mode"
+    //% mode.shadow="mcfunction_schedule_delay_mode_none"
     export function scheduleDelayAdd(functionId: string, time: number,
         unit: MCFunctionAST.ScheduleTimeUnit, mode?: Command.ScheduleDelayModeValue): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.DelayAdd, functionId,

@@ -7,7 +7,7 @@ namespace Command {
     //% name.shadow="text" name.defl="my_build"
     //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
     //% inlineInputMode=external
-    //% options.shadow="mcfunction_structure_save_mode"
+    //% options.shadow="mcfunction_structure_save_options_none"
     export function structureSave(name: string, from: MCFunctionPositionFields.PositionValue,
         to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureSaveOptions): void {
         executeAudioCommand(MCFunctionBlocks.createStructureSaveCommand(name, from, to, options));
@@ -20,7 +20,7 @@ namespace Command {
     //% name.shadow="text" name.defl="my_build"
     //% to.shadow="mcfunction_position_relative"
     //% inlineInputMode=external
-    //% options.shadow="mcfunction_structure_load_options"
+    //% options.shadow="mcfunction_structure_load_options_none"
     export function structureLoad(name: string, to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureLoadOptions): void {
         executeAudioCommand(MCFunctionBlocks.createStructureLoadCommand(name, to, options));
     }
@@ -30,6 +30,24 @@ namespace Command {
     //% name.shadow="text" name.defl="my_build"
     export function structureDelete(name: string): void {
         executeAudioCommand(MCFunctionBlocks.createStructureDeleteCommand(name));
+    }
+
+    //% blockId=mcfunction_structure_save_options_none
+    //% blockHidden=true
+    //% block="SAVE 옵션 사용 안 함"
+    export function structureSaveOptionsNone(): MCFunctionAST.StructureSaveOptions {
+        let options = new MCFunctionAST.StructureSaveOptions();
+        options.omitted = true;
+        return options;
+    }
+
+    //% blockId=mcfunction_structure_load_options_none
+    //% blockHidden=true
+    //% block="LOAD 옵션 사용 안 함"
+    export function structureLoadOptionsNone(): MCFunctionAST.StructureLoadOptions {
+        let options = new MCFunctionAST.StructureLoadOptions(MCFunctionAST.StructureRotation.None);
+        options.omitted = true;
+        return options;
     }
 
     //% group="STRUCTURE" weight=94

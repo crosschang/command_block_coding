@@ -35,6 +35,7 @@ namespace MCFunctionAST {
     }
 
     export class StructureSaveOptions {
+        omitted?: boolean;
         mode?: StructureSaveMode;
         includeEntities?: boolean;
         includeBlocks?: boolean;
@@ -47,6 +48,7 @@ namespace MCFunctionAST {
     }
 
     export class StructureLoadOptions {
+        omitted?: boolean;
         rotation: StructureRotation;
         mirror?: StructureMirror;
         includeEntities?: boolean;
