@@ -59,7 +59,10 @@ namespace MCFunctionAST {
         Schedule = 52,
         Loot = 53,
         SpreadPlayers = 54,
-        Locate = 55
+        Locate = 55,
+        Recipe = 56,
+        Place = 57,
+        SetMaxPlayers = 58
     }
 
     export interface CommandNode {

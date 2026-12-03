@@ -4,8 +4,60 @@
  * Do not serialize .mcfunction strings here.
  */
 //% color="#7651A8" weight=95 icon="\uf04b" block="EXECUTE RUN"
-//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "MUSIC", "PARTICLE", "PLAYANIMATION", "RAW COMMAND", "RIDE", "SAY", "SCOREBOARD", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
+//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "MUSIC", "PARTICLE", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RIDE", "SAY", "SCOREBOARD", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
 namespace MCFunctionExecuteRun {
+    //% blockId=mcfunction_execute_run_group_recipe group="RECIPE" weight=110
+    //% blockNamespace=ExecuteOne
+    //% block="run RECIPE $action player $target recipe $recipe"
+    //% target.shadow="mcfunction_target_selector"
+    //% recipe.shadow="text" recipe.defl="minecraft:wooden_pickaxe"
+    //% inlineInputMode=external
+    export function recipe(action: MCFunctionAST.RecipeAction, target: MCFunctionFields.TargetValue,
+        recipe: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createRecipeCommand(action, target, recipe));
+    }
+
+    //% blockId=mcfunction_execute_run_group_place_feature group="PLACE" weight=110
+    //% blockNamespace=ExecuteOne
+    //% block="run PLACE FEATURE $feature || position $position"
+    //% feature.shadow="text" feature.defl="minecraft:undecorated_jungle_tree_feature"
+    //% expandableArgumentMode="enabled" position.shadow="mcfunction_place_position_none"
+    export function placeFeature(feature: string, position?: MCFunctionPositionFields.PositionValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createPlaceCommand(MCFunctionAST.PlaceKind.Feature,
+            feature, { position: MCFunctionBlocks.areaPosition(position) }));
+    }
+
+    //% blockId=mcfunction_execute_run_group_place_featurerule group="PLACE" weight=109
+    //% blockNamespace=ExecuteOne
+    //% block="run PLACE FEATURERULE $rule || position $position"
+    //% rule.shadow="text" rule.defl="minecraft:warped_fungus_feature"
+    //% expandableArgumentMode="enabled" position.shadow="mcfunction_place_position_none"
+    export function placeFeatureRule(rule: string, position?: MCFunctionPositionFields.PositionValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createPlaceCommand(MCFunctionAST.PlaceKind.FeatureRule,
+            rule, { position: MCFunctionBlocks.areaPosition(position) }));
+    }
+
+    //% blockId=mcfunction_execute_run_group_place_jigsaw group="PLACE" weight=108
+    //% blockNamespace=ExecuteOne
+    //% block="run PLACE JIGSAW pool $pool target $jigsawTarget max depth $maxDepth || options $options"
+    //% pool.shadow="text" jigsawTarget.shadow="text" maxDepth.defl=1
+    //% inlineInputMode=external expandableArgumentMode="enabled"
+    //% options.shadow="mcfunction_place_options_none"
+    export function placeJigsaw(pool: string, jigsawTarget: string, maxDepth: number, options?: Command.PlaceOptionsValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createPlaceCommand(MCFunctionAST.PlaceKind.Jigsaw,
+            pool, options ? options.options : undefined, jigsawTarget, maxDepth));
+    }
+
+    //% blockId=mcfunction_execute_run_group_place_structure group="PLACE" weight=107
+    //% blockNamespace=ExecuteOne
+    //% block="run PLACE STRUCTURE $structure || options $options"
+    //% structure.shadow="text" structure.defl="minecraft:trial_chambers"
+    //% expandableArgumentMode="enabled" options.shadow="mcfunction_place_options_none"
+    export function placeStructure(structure: string, options?: Command.PlaceOptionsValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createPlaceCommand(MCFunctionAST.PlaceKind.Structure,
+            structure, options ? options.options : undefined));
+    }
+
     //% blockId=mcfunction_execute_run_group_loot group="LOOT" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run LOOT destination $destination source $source"

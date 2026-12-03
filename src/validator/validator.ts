@@ -2575,6 +2575,97 @@ namespace MCFunctionValidator {
             slot >= MCFunctionAST.SlotLocation.WeaponMainhand && slot <= MCFunctionAST.SlotLocation.Equippable;
     }
 
+    function validateRecipeCommand(command: MCFunctionAST.RecipeCommand): ValidationIssue[] {
+        let issues = validatePlayerReference(command.target);
+        if (command.action != MCFunctionAST.RecipeAction.Give && command.action != MCFunctionAST.RecipeAction.Take)
+            addIssue(issues, ValidationLevel.Error, "RECIPE_ACTION", "Choose GIVE or TAKE.");
+        if (command.recipe != "*" && !isSafeCommandId(command.recipe))
+            addIssue(issues, ValidationLevel.Error, "RECIPE_ID", "Enter a recipe ID or choose all recipes.");
+        return issues;
+    }
+
+    function validPlaceArgument(value: string): boolean {
+        return !!value && !!value.trim() && !hasControlCharacters(value);
+    }
+
+    function validatePlaceOptionOrder(issues: ValidationIssue[], options: MCFunctionAST.PlaceOptions,
+        structure: boolean): void {
+        let names = ["position"];
+        let provided = [!!options.position];
+        if (structure) {
+            names.push("ignore start height");
+            provided.push(options.ignoreStartHeight != undefined);
+        }
+        names.push("keep jigsaws");
+        names.push("include entities");
+        names.push("liquid");
+        provided.push(options.keepJigsaws != undefined);
+        provided.push(options.includeEntities != undefined);
+        provided.push(options.liquid != undefined);
+
+        let missing = "";
+        for (let i = 0; i < names.length; i++) {
+            if (provided[i] && missing) {
+                addIssue(issues, ValidationLevel.Error, "PLACE_OPTION_ORDER",
+                    "Set " + missing + " before using " + names[i] + ".");
+                return;
+            }
+            if (!provided[i] && !missing) missing = names[i];
+        }
+    }
+
+    function validatePlaceCommand(command: MCFunctionAST.PlaceCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        let jigsaw = command.placement == MCFunctionAST.PlaceKind.Jigsaw;
+        let structure = command.placement == MCFunctionAST.PlaceKind.Structure;
+        let feature = command.placement == MCFunctionAST.PlaceKind.Feature ||
+            command.placement == MCFunctionAST.PlaceKind.FeatureRule;
+        if (!jigsaw && !structure && !feature) {
+            addIssue(issues, ValidationLevel.Error, "PLACE_KIND", "Choose a placement type.");
+            return issues;
+        }
+        if (jigsaw) {
+            if (!validPlaceArgument(command.id) || !validPlaceArgument(command.jigsawTarget))
+                addIssue(issues, ValidationLevel.Error, "PLACE_JIGSAW_INPUT", "Enter a pool path and jigsaw target.");
+            if (!validC4Int(command.maxDepth) || command.maxDepth < 0)
+                addIssue(issues, ValidationLevel.Error, "PLACE_MAX_DEPTH", "Maximum depth must be a nonnegative integer.");
+        } else if (!isSafeCommandId(command.id)) {
+            addIssue(issues, ValidationLevel.Error, "PLACE_ID", "Enter a feature, feature rule, or structure ID.");
+        }
+
+        let options = command.options;
+        if (!options) return issues;
+        if (options.position) {
+            appendIssues(issues, validatePosition(options.position));
+            if (!isFiniteCommandNumber(options.position.x.value) ||
+                !isFiniteCommandNumber(options.position.y.value) ||
+                !isFiniteCommandNumber(options.position.z.value))
+                addIssue(issues, ValidationLevel.Error, "PLACE_POSITION", "Position coordinates must be finite.");
+        }
+        if ((!structure && options.ignoreStartHeight != undefined) || (feature &&
+            (options.keepJigsaws != undefined || options.includeEntities != undefined || options.liquid != undefined))) {
+            addIssue(issues, ValidationLevel.Error, "PLACE_OPTION_KIND", "These options do not apply to this placement type.");
+            return issues;
+        }
+        let flags = [options.ignoreStartHeight, options.keepJigsaws, options.includeEntities];
+        for (let i = 0; i < flags.length; i++) {
+            if (flags[i] != undefined && typeof flags[i] != "boolean")
+                addIssue(issues, ValidationLevel.Error, "PLACE_FLAG", "Placement flags must be true or false.");
+        }
+        if (options.liquid != undefined && options.liquid != MCFunctionAST.PlaceLiquid.ApplyWaterlogging &&
+            options.liquid != MCFunctionAST.PlaceLiquid.IgnoreWaterlogging)
+            addIssue(issues, ValidationLevel.Error, "PLACE_LIQUID", "Choose a valid waterlogging mode.");
+        if (jigsaw || structure) validatePlaceOptionOrder(issues, options, structure);
+        return issues;
+    }
+
+    function validateSetMaxPlayersCommand(command: MCFunctionAST.SetMaxPlayersCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (!validC4Int(command.maxPlayers) || command.maxPlayers < 1)
+            addIssue(issues, ValidationLevel.Error, "SETMAXPLAYERS_COUNT", "Maximum players must be a positive integer.");
+        return issues;
+    }
+
     function validateLootDestination(destination: MCFunctionAST.LootDestination, issues: ValidationIssue[]): void {
         if (!destination) {
             addIssue(issues, ValidationLevel.Error, "LOOT_DESTINATION_REQUIRED", "Choose a LOOT destination.");
@@ -2942,6 +3033,12 @@ namespace MCFunctionValidator {
     }
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
+        if (command.kind == MCFunctionAST.CommandKind.Recipe)
+            return validateRecipeCommand(<MCFunctionAST.RecipeCommand>command);
+        if (command.kind == MCFunctionAST.CommandKind.Place)
+            return validatePlaceCommand(<MCFunctionAST.PlaceCommand>command);
+        if (command.kind == MCFunctionAST.CommandKind.SetMaxPlayers)
+            return validateSetMaxPlayersCommand(<MCFunctionAST.SetMaxPlayersCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.Loot)
             return validateLootCommand(<MCFunctionAST.LootCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.SpreadPlayers)

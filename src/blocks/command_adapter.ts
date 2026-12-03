@@ -1,5 +1,21 @@
 /** MakeCode block input -> Minecraft command AST adapter. */
 namespace MCFunctionBlocks {
+    export function createRecipeCommand(action: MCFunctionAST.RecipeAction,
+        target: MCFunctionFields.TargetValue, recipe: string): MCFunctionAST.RecipeCommand {
+        return { kind: MCFunctionAST.CommandKind.Recipe, action: action,
+            target: target ? target.target : undefined, recipe: recipe };
+    }
+
+    export function createPlaceCommand(placement: MCFunctionAST.PlaceKind, id: string,
+        options?: MCFunctionAST.PlaceOptions, jigsawTarget?: string, maxDepth?: number): MCFunctionAST.PlaceCommand {
+        return { kind: MCFunctionAST.CommandKind.Place, placement: placement, id: id,
+            options: options, jigsawTarget: jigsawTarget, maxDepth: maxDepth };
+    }
+
+    export function createSetMaxPlayersCommand(maxPlayers: number): MCFunctionAST.SetMaxPlayersCommand {
+        return { kind: MCFunctionAST.CommandKind.SetMaxPlayers, maxPlayers: maxPlayers };
+    }
+
     export function createLootCommand(destination: Command.LootDestinationValue,
         source: Command.LootSourceValue): MCFunctionAST.LootCommand {
         return {kind: MCFunctionAST.CommandKind.Loot,

@@ -4,6 +4,12 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.Recipe:
+                return compileRecipe(<MCFunctionAST.RecipeCommand>command);
+            case MCFunctionAST.CommandKind.Place:
+                return compilePlace(<MCFunctionAST.PlaceCommand>command);
+            case MCFunctionAST.CommandKind.SetMaxPlayers:
+                return "setmaxplayers " + (<MCFunctionAST.SetMaxPlayersCommand>command).maxPlayers;
             case MCFunctionAST.CommandKind.Loot:
                 return compileLoot(<MCFunctionAST.LootCommand>command);
             case MCFunctionAST.CommandKind.SpreadPlayers:
@@ -405,6 +411,43 @@ namespace MCFunctionCompiler {
         let start = compilePosition(area.origin);
         if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
         return start + " " + compilePosition(area.end);
+    }
+
+    function compileRecipe(command: MCFunctionAST.RecipeCommand): string {
+        let action = command.action == MCFunctionAST.RecipeAction.Give ? "give" : "take";
+        return "recipe " + action + " " + compilePlayerTarget(command.target) + " " + command.recipe;
+    }
+
+    function compilePlace(command: MCFunctionAST.PlaceCommand): string {
+        let result: string;
+        switch (command.placement) {
+            case MCFunctionAST.PlaceKind.Feature:
+                result = "place feature " + command.id;
+                break;
+            case MCFunctionAST.PlaceKind.FeatureRule:
+                result = "place featurerule " + command.id;
+                break;
+            case MCFunctionAST.PlaceKind.Jigsaw:
+                result = "place jigsaw " + compileAreaName(command.id) +
+                    " " + compileAreaName(command.jigsawTarget) + " " + command.maxDepth;
+                break;
+            case MCFunctionAST.PlaceKind.Structure:
+                result = "place structure " + command.id;
+                break;
+            default:
+                return "";
+        }
+        let options = command.options;
+        if (!options) return result;
+        if (options.position) result += " " + compilePosition(options.position);
+        if (options.ignoreStartHeight != undefined) result += options.ignoreStartHeight ? " true" : " false";
+        if (options.keepJigsaws != undefined) result += options.keepJigsaws ? " true" : " false";
+        if (options.includeEntities != undefined) result += options.includeEntities ? " true" : " false";
+        if (options.liquid != undefined) {
+            result += options.liquid == MCFunctionAST.PlaceLiquid.ApplyWaterlogging
+                ? " apply_waterlogging" : " ignore_waterlogging";
+        }
+        return result;
     }
 
     function compileLootDestination(destination: MCFunctionAST.LootDestination): string {

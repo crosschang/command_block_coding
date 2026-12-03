@@ -1,0 +1,133 @@
+namespace Command {
+    //% blockId=command_recipe group="RECIPE" weight=110
+    //% block="RECIPE $action player $target recipe $recipe"
+    //% target.shadow="mcfunction_target_selector"
+    //% recipe.shadow="text" recipe.defl="minecraft:wooden_pickaxe"
+    //% inlineInputMode=external
+    export function recipe(action: MCFunctionAST.RecipeAction, target: MCFunctionFields.TargetValue,
+        recipe: string): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createRecipeCommand(action, target, recipe));
+    }
+
+    //% blockId=mcfunction_recipe_all group="RECIPE" weight=100
+    //% block="all recipes"
+    export function recipeAll(): string { return "*"; }
+
+    //% blockId=command_setmaxplayers group="SETMAXPLAYERS" weight=110
+    //% block="SETMAXPLAYERS maximum players $maxPlayers"
+    //% maxPlayers.defl=8
+    export function setMaxPlayers(maxPlayers: number): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createSetMaxPlayersCommand(maxPlayers));
+    }
+
+    export class PlaceOptionsValue {
+        options?: MCFunctionAST.PlaceOptions;
+        constructor(options?: MCFunctionAST.PlaceOptions) { this.options = options; }
+    }
+
+    export class PlaceFlagValue {
+        value?: boolean;
+        constructor(value?: boolean) { this.value = value; }
+    }
+
+    export class PlaceLiquidValue {
+        value?: MCFunctionAST.PlaceLiquid;
+        constructor(value?: MCFunctionAST.PlaceLiquid) { this.value = value; }
+    }
+
+    //% blockId=command_place_feature group="PLACE" weight=110
+    //% block="PLACE FEATURE $feature || position $position"
+    //% feature.shadow="text" feature.defl="minecraft:undecorated_jungle_tree_feature"
+    //% expandableArgumentMode="enabled" position.shadow="mcfunction_place_position_none"
+    export function placeFeature(feature: string, position?: MCFunctionPositionFields.PositionValue): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createPlaceCommand(MCFunctionAST.PlaceKind.Feature,
+            feature, { position: MCFunctionBlocks.areaPosition(position) }));
+    }
+
+    //% blockId=command_place_featurerule group="PLACE" weight=109
+    //% block="PLACE FEATURERULE $rule || position $position"
+    //% rule.shadow="text" rule.defl="minecraft:warped_fungus_feature"
+    //% expandableArgumentMode="enabled" position.shadow="mcfunction_place_position_none"
+    export function placeFeatureRule(rule: string, position?: MCFunctionPositionFields.PositionValue): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createPlaceCommand(MCFunctionAST.PlaceKind.FeatureRule,
+            rule, { position: MCFunctionBlocks.areaPosition(position) }));
+    }
+
+    //% blockId=command_place_jigsaw group="PLACE" weight=108
+    //% block="PLACE JIGSAW pool $pool target $jigsawTarget max depth $maxDepth || options $options"
+    //% pool.shadow="text" jigsawTarget.shadow="text" maxDepth.defl=1
+    //% inlineInputMode=external expandableArgumentMode="enabled"
+    //% options.shadow="mcfunction_place_options_none"
+    export function placeJigsaw(pool: string, jigsawTarget: string, maxDepth: number, options?: PlaceOptionsValue): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createPlaceCommand(MCFunctionAST.PlaceKind.Jigsaw,
+            pool, options ? options.options : undefined, jigsawTarget, maxDepth));
+    }
+
+    //% blockId=command_place_structure group="PLACE" weight=107
+    //% block="PLACE STRUCTURE $structure || options $options"
+    //% structure.shadow="text" structure.defl="minecraft:trial_chambers"
+    //% expandableArgumentMode="enabled" options.shadow="mcfunction_place_options_none"
+    export function placeStructure(structure: string, options?: PlaceOptionsValue): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createPlaceCommand(MCFunctionAST.PlaceKind.Structure,
+            structure, options ? options.options : undefined));
+    }
+
+    //% blockId=mcfunction_place_jigsaw_options group="PLACE" weight=100
+    //% block="PLACE JIGSAW options position $position || keep jigsaws $keepJigsaws include entities $includeEntities liquid $liquid"
+    //% position.shadow="mcfunction_place_position_none"
+    //% keepJigsaws.shadow="mcfunction_place_flag_none" includeEntities.shadow="mcfunction_place_flag_none"
+    //% liquid.shadow="mcfunction_place_liquid_none"
+    //% inlineInputMode=external expandableArgumentMode="enabled"
+    export function placeJigsawOptions(position?: MCFunctionPositionFields.PositionValue,
+        keepJigsaws?: PlaceFlagValue, includeEntities?: PlaceFlagValue, liquid?: PlaceLiquidValue): PlaceOptionsValue {
+        return placeStructureOptions(position, undefined, keepJigsaws, includeEntities, liquid);
+    }
+
+    //% blockId=mcfunction_place_structure_options group="PLACE" weight=99
+    //% block="PLACE STRUCTURE options position $position || ignore start height $ignoreStartHeight keep jigsaws $keepJigsaws include entities $includeEntities liquid $liquid"
+    //% position.shadow="mcfunction_place_position_none" ignoreStartHeight.shadow="mcfunction_place_flag_none"
+    //% keepJigsaws.shadow="mcfunction_place_flag_none" includeEntities.shadow="mcfunction_place_flag_none"
+    //% liquid.shadow="mcfunction_place_liquid_none"
+    //% inlineInputMode=external expandableArgumentMode="enabled"
+    export function placeStructureOptions(position?: MCFunctionPositionFields.PositionValue,
+        ignoreStartHeight?: PlaceFlagValue, keepJigsaws?: PlaceFlagValue,
+        includeEntities?: PlaceFlagValue, liquid?: PlaceLiquidValue): PlaceOptionsValue {
+        return new PlaceOptionsValue({
+            position: MCFunctionBlocks.areaPosition(position),
+            ignoreStartHeight: ignoreStartHeight ? ignoreStartHeight.value : undefined,
+            keepJigsaws: keepJigsaws ? keepJigsaws.value : undefined,
+            includeEntities: includeEntities ? includeEntities.value : undefined,
+            liquid: liquid ? liquid.value : undefined
+        });
+    }
+
+    //% blockId=mcfunction_place_flag group="PLACE" weight=98
+    //% block="PLACE option $value"
+    export function placeFlag(value: MCFunctionFields.BooleanLiteral): PlaceFlagValue {
+        return new PlaceFlagValue(MCFunctionFields.booleanLiteralValue(value));
+    }
+
+    //% blockId=mcfunction_place_liquid group="PLACE" weight=97
+    //% block="PLACE liquid $value"
+    export function placeLiquid(value: MCFunctionAST.PlaceLiquid): PlaceLiquidValue {
+        return new PlaceLiquidValue(value);
+    }
+
+    //% blockId=mcfunction_place_position_none blockHidden=true
+    //% block="position 사용 안 함"
+    export function placePositionNone(): MCFunctionPositionFields.PositionValue {
+        return new MCFunctionPositionFields.PositionValue(undefined);
+    }
+
+    //% blockId=mcfunction_place_options_none blockHidden=true
+    //% block="options 사용 안 함"
+    export function placeOptionsNone(): PlaceOptionsValue { return new PlaceOptionsValue(); }
+
+    //% blockId=mcfunction_place_flag_none blockHidden=true
+    //% block="사용 안 함"
+    export function placeFlagNone(): PlaceFlagValue { return new PlaceFlagValue(); }
+
+    //% blockId=mcfunction_place_liquid_none blockHidden=true
+    //% block="liquid 사용 안 함"
+    export function placeLiquidNone(): PlaceLiquidValue { return new PlaceLiquidValue(); }
+}
