@@ -4,8 +4,47 @@
  * Do not serialize .mcfunction strings here.
  */
 //% color="#7651A8" weight=95 icon="\uf04b" block="EXECUTE RUN"
-//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "MUSIC", "PARTICLE", "PLAYANIMATION", "RAW COMMAND", "RIDE", "SAY", "SCOREBOARD", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
+//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "MUSIC", "PARTICLE", "PLAYANIMATION", "RAW COMMAND", "RIDE", "SAY", "SCOREBOARD", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
 namespace MCFunctionExecuteRun {
+    //% blockId=mcfunction_execute_run_group_loot group="LOOT" weight=110
+    //% blockNamespace=ExecuteOne
+    //% block="run LOOT destination $destination source $source"
+    //% destination.shadow="mcfunction_loot_give" source.shadow="mcfunction_loot_table"
+    //% inlineInputMode=external
+    export function loot(destination: Command.LootDestinationValue, source: Command.LootSourceValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createLootCommand(destination, source));
+    }
+
+    //% blockId=mcfunction_execute_run_group_spreadplayers group="SPREADPLAYERS" weight=110
+    //% blockNamespace=ExecuteOne
+    //% block="run SPREADPLAYERS center x $x z $z minimum distance $minimumDistance max range $maxRange target $target || max height $maxHeight"
+    //% x.shadow="mcfunction_spread_coordinate_absolute" z.shadow="mcfunction_spread_coordinate_absolute"
+    //% minimumDistance.defl=5 maxRange.defl=20 target.shadow="mcfunction_target_selector"
+    //% inlineInputMode=external expandableArgumentMode="enabled"
+    //% maxHeight.shadow="mcfunction_spread_height_none"
+    export function spreadPlayers(x: Command.SpreadCoordinateValue, z: Command.SpreadCoordinateValue,
+        minimumDistance: number, maxRange: number, target: MCFunctionFields.TargetValue,
+        maxHeight?: Command.SpreadCoordinateValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createSpreadPlayersCommand(x, z, minimumDistance, maxRange, target, maxHeight));
+    }
+
+    //% blockId=mcfunction_execute_run_group_locate_biome group="LOCATE" weight=110
+    //% blockNamespace=ExecuteOne
+    //% block="run LOCATE BIOME $biome"
+    //% biome.shadow="text" biome.defl="minecraft:plains"
+    export function locateBiome(biome: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createLocateCommand(MCFunctionAST.LocateKind.Biome, biome));
+    }
+
+    //% blockId=mcfunction_execute_run_group_locate_structure group="LOCATE" weight=109
+    //% blockNamespace=ExecuteOne
+    //% block="run LOCATE STRUCTURE $structure || $options"
+    //% structure.shadow="text" structure.defl="minecraft:village"
+    //% expandableArgumentMode="enabled" options.shadow="mcfunction_locate_chunks_none"
+    export function locateStructure(structure: string, options?: Command.LocateNewChunksValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createLocateCommand(MCFunctionAST.LocateKind.Structure, structure, options));
+    }
+
     //% group="STRUCTURE" weight=100
     //% blockId=mcfunction_execute_run_group_structure_save
     //% blockNamespace=ExecuteOne

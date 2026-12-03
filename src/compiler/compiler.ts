@@ -4,6 +4,12 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.Loot:
+                return compileLoot(<MCFunctionAST.LootCommand>command);
+            case MCFunctionAST.CommandKind.SpreadPlayers:
+                return compileSpreadPlayers(<MCFunctionAST.SpreadPlayersCommand>command);
+            case MCFunctionAST.CommandKind.Locate:
+                return compileLocate(<MCFunctionAST.LocateCommand>command);
             case MCFunctionAST.CommandKind.TickingArea:
                 return compileTickingArea(<MCFunctionAST.TickingAreaCommand>command);
             case MCFunctionAST.CommandKind.Schedule:
@@ -399,6 +405,50 @@ namespace MCFunctionCompiler {
         let start = compilePosition(area.origin);
         if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
         return start + " " + compilePosition(area.end);
+    }
+
+    function compileLootDestination(destination: MCFunctionAST.LootDestination): string {
+        switch (destination.kind) {
+            case MCFunctionAST.LootDestinationKind.Give:
+                return "give " + compilePlayerTarget(destination.target);
+            case MCFunctionAST.LootDestinationKind.Insert:
+                return "insert " + compilePosition(destination.position);
+            case MCFunctionAST.LootDestinationKind.Spawn:
+                return "spawn " + compilePosition(destination.position);
+        }
+        let owner = destination.kind == MCFunctionAST.LootDestinationKind.ReplaceBlock
+            ? "block " + compilePosition(destination.position) + " slot.container"
+            : "entity " + compilePlayerTarget(destination.target) + " " + MCFunctionAST.slotLocationToken(destination.slot);
+        let result = "replace " + owner + " " + destination.slotId;
+        return destination.count == undefined ? result : result + " " + destination.count;
+    }
+
+    function compileLootSource(source: MCFunctionAST.LootSource): string {
+        switch (source.kind) {
+            case MCFunctionAST.LootSourceKind.Kill:
+                return "kill " + compilePlayerTarget(source.entity);
+            case MCFunctionAST.LootSourceKind.Table:
+                return "loot " + quoteCommandString(source.table);
+            default:
+                return "mine " + compilePosition(source.position);
+        }
+    }
+
+    function compileLoot(command: MCFunctionAST.LootCommand): string {
+        let result = "loot " + compileLootDestination(command.destination) + " " + compileLootSource(command.source);
+        return command.source.tool == undefined ? result : result + " " + command.source.tool;
+    }
+
+    function compileSpreadPlayers(command: MCFunctionAST.SpreadPlayersCommand): string {
+        let result = "spreadplayers " + compileCoordinate(command.x) + " " + compileCoordinate(command.z) +
+            " " + command.minimumDistance + " " + command.maxRange + " " + compilePlayerTarget(command.target);
+        return command.maxHeight == undefined ? result : result + " " + compileCoordinate(command.maxHeight);
+    }
+
+    function compileLocate(command: MCFunctionAST.LocateCommand): string {
+        if (command.locateKind == MCFunctionAST.LocateKind.Biome) return "locate biome " + command.id;
+        let result = "locate structure " + command.id;
+        return command.newChunksOnly == undefined ? result : result + (command.newChunksOnly ? " true" : " false");
     }
 
     function compileTickingArea(command: MCFunctionAST.TickingAreaCommand): string {

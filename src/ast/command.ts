@@ -56,7 +56,10 @@ namespace MCFunctionAST {
         Xp = 49,
         Structure = 50,
         TickingArea = 51,
-        Schedule = 52
+        Schedule = 52,
+        Loot = 53,
+        SpreadPlayers = 54,
+        Locate = 55
     }
 
     export interface CommandNode {

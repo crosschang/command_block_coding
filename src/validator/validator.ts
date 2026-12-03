@@ -2569,6 +2569,105 @@ namespace MCFunctionValidator {
     function validC4Int(v: number): boolean {
         return v != undefined && v % 1 == 0 && v >= -2147483648 && v <= 2147483647;
     }
+
+    function validEquipmentSlot(slot: MCFunctionAST.SlotLocation): boolean {
+        return slot != undefined && slot % 1 == 0 &&
+            slot >= MCFunctionAST.SlotLocation.WeaponMainhand && slot <= MCFunctionAST.SlotLocation.Equippable;
+    }
+
+    function validateLootDestination(destination: MCFunctionAST.LootDestination, issues: ValidationIssue[]): void {
+        if (!destination) {
+            addIssue(issues, ValidationLevel.Error, "LOOT_DESTINATION_REQUIRED", "Choose a LOOT destination.");
+            return;
+        }
+        switch (destination.kind) {
+            case MCFunctionAST.LootDestinationKind.Give:
+                appendIssues(issues, validatePlayerReference(destination.target));
+                return;
+            case MCFunctionAST.LootDestinationKind.Insert:
+            case MCFunctionAST.LootDestinationKind.Spawn:
+                validateAreaPosition(destination.position, issues);
+                return;
+            case MCFunctionAST.LootDestinationKind.ReplaceBlock:
+                validateAreaPosition(destination.position, issues);
+                break;
+            case MCFunctionAST.LootDestinationKind.ReplaceEntity:
+                appendIssues(issues, validatePlayerReference(destination.target, true));
+                if (!validEquipmentSlot(destination.slot))
+                    addIssue(issues, ValidationLevel.Error, "LOOT_EQUIPMENT_SLOT", "Choose an entity equipment slot.");
+                break;
+            default:
+                addIssue(issues, ValidationLevel.Error, "LOOT_DESTINATION_INVALID", "Unknown LOOT destination.");
+                return;
+        }
+        if (!validC4Int(destination.slotId) || destination.slotId < 0)
+            addIssue(issues, ValidationLevel.Error, "LOOT_SLOT_ID", "Slot ID must be a nonnegative integer.");
+        if (destination.count != undefined && (!validC4Int(destination.count) || destination.count < 0))
+            addIssue(issues, ValidationLevel.Error, "LOOT_SLOT_COUNT", "Slot count must be a nonnegative integer.");
+    }
+
+    function validateLootCommand(command: MCFunctionAST.LootCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        validateLootDestination(command.destination, issues);
+        let source = command.source;
+        if (!source) {
+            addIssue(issues, ValidationLevel.Error, "LOOT_SOURCE_REQUIRED", "Choose a LOOT source.");
+            return issues;
+        }
+        switch (source.kind) {
+            case MCFunctionAST.LootSourceKind.Kill:
+                appendIssues(issues, validatePlayerReference(source.entity, true));
+                break;
+            case MCFunctionAST.LootSourceKind.Table:
+                if (!source.table || !source.table.trim() || hasControlCharacters(source.table))
+                    addIssue(issues, ValidationLevel.Error, "LOOT_TABLE_INVALID", "Enter a nonempty loot table path on one line.");
+                break;
+            case MCFunctionAST.LootSourceKind.Mine:
+                validateAreaPosition(source.position, issues);
+                break;
+            default:
+                addIssue(issues, ValidationLevel.Error, "LOOT_SOURCE_INVALID", "Unknown LOOT source.");
+        }
+        if (source.tool != undefined && source.tool != "mainhand" && source.tool != "offhand")
+            appendIssues(issues, validateItemStack(MCFunctionAST.createItemStack(source.tool)));
+        return issues;
+    }
+
+    function validSpreadCoordinate(coordinate: MCFunctionAST.Coordinate): boolean {
+        return !!coordinate &&
+            (coordinate.mode == MCFunctionAST.CoordinateMode.Absolute || coordinate.mode == MCFunctionAST.CoordinateMode.Relative) &&
+            isFiniteCommandNumber(coordinate.value);
+    }
+
+    function isFiniteCommandNumber(value: number): boolean {
+        return typeof value == "number" && value - value == 0;
+    }
+
+    function validateSpreadPlayersCommand(command: MCFunctionAST.SpreadPlayersCommand): ValidationIssue[] {
+        let issues = validatePlayerReference(command.target, true);
+        if (!validSpreadCoordinate(command.x) || !validSpreadCoordinate(command.z))
+            addIssue(issues, ValidationLevel.Error, "SPREADPLAYERS_CENTER", "Choose absolute or relative X and Z coordinates.");
+        if (!isFiniteCommandNumber(command.minimumDistance) || command.minimumDistance < 0)
+            addIssue(issues, ValidationLevel.Error, "SPREADPLAYERS_MINIMUM_DISTANCE", "Minimum distance must be nonnegative.");
+        if (!isFiniteCommandNumber(command.maxRange) || command.maxRange <= 0)
+            addIssue(issues, ValidationLevel.Error, "SPREADPLAYERS_MAX_RANGE", "Maximum range must be positive.");
+        if (command.maxHeight != undefined && !validSpreadCoordinate(command.maxHeight))
+            addIssue(issues, ValidationLevel.Error, "SPREADPLAYERS_MAX_HEIGHT", "Maximum height must be an absolute or relative value.");
+        return issues;
+    }
+
+    function validateLocateCommand(command: MCFunctionAST.LocateCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (command.locateKind != MCFunctionAST.LocateKind.Biome && command.locateKind != MCFunctionAST.LocateKind.Structure)
+            addIssue(issues, ValidationLevel.Error, "LOCATE_KIND", "Choose a biome or a structure.");
+        if (!isSafeCommandId(command.id))
+            addIssue(issues, ValidationLevel.Error, "LOCATE_ID", "Enter a biome or structure ID.");
+        if (command.newChunksOnly != undefined &&
+            (command.locateKind != MCFunctionAST.LocateKind.Structure || typeof command.newChunksOnly != "boolean"))
+            addIssue(issues, ValidationLevel.Error, "LOCATE_NEW_CHUNKS", "New chunks only is a Boolean option for structures.");
+        return issues;
+    }
+
     function validateAreaName(name: string, issues: ValidationIssue[]): void {
         if (!name || !name.trim() || hasControlCharacters(name))
             addIssue(issues, ValidationLevel.Error, "TICKINGAREA_NAME_INVALID", "Enter a nonempty ticking area name on one line.");
@@ -2795,7 +2894,7 @@ namespace MCFunctionValidator {
             appendIssues(a,validatePlayerReference(c.target,true));
             if (c.position != undefined)
                 addIssue(a,ValidationLevel.Error,"REPLACEITEM_ENTITY_POSITION","Entity form cannot contain block position.");
-            if (c.slot == undefined || c.slot % 1 != 0 || c.slot < 0 || c.slot > 13)
+            if (!validEquipmentSlot(c.slot))
                 addIssue(a,ValidationLevel.Error,"REPLACEITEM_EQUIPMENT_SLOT","Unsupported entity equipment slot.");
         } else addIssue(a,ValidationLevel.Error,"REPLACEITEM_TARGET_KIND","Choose block or entity.");
         if (!validC4Int(c.slotId) || c.slotId < 0)
@@ -2843,6 +2942,12 @@ namespace MCFunctionValidator {
     }
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
+        if (command.kind == MCFunctionAST.CommandKind.Loot)
+            return validateLootCommand(<MCFunctionAST.LootCommand>command);
+        if (command.kind == MCFunctionAST.CommandKind.SpreadPlayers)
+            return validateSpreadPlayersCommand(<MCFunctionAST.SpreadPlayersCommand>command);
+        if (command.kind == MCFunctionAST.CommandKind.Locate)
+            return validateLocateCommand(<MCFunctionAST.LocateCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.TickingArea)
             return validateTickingAreaCommand(<MCFunctionAST.TickingAreaCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.Schedule)

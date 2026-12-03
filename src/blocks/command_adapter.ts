@@ -1,5 +1,26 @@
 /** MakeCode block input -> Minecraft command AST adapter. */
 namespace MCFunctionBlocks {
+    export function createLootCommand(destination: Command.LootDestinationValue,
+        source: Command.LootSourceValue): MCFunctionAST.LootCommand {
+        return {kind: MCFunctionAST.CommandKind.Loot,
+            destination: destination ? destination.destination : undefined,
+            source: source ? source.source : undefined};
+    }
+
+    export function createSpreadPlayersCommand(x: Command.SpreadCoordinateValue, z: Command.SpreadCoordinateValue,
+        minimumDistance: number, maxRange: number, target: MCFunctionFields.TargetValue,
+        maxHeight?: Command.SpreadCoordinateValue): MCFunctionAST.SpreadPlayersCommand {
+        return {kind: MCFunctionAST.CommandKind.SpreadPlayers, x: x ? x.coordinate : undefined,
+            z: z ? z.coordinate : undefined, minimumDistance: minimumDistance, maxRange: maxRange,
+            target: target ? target.target : undefined, maxHeight: maxHeight ? maxHeight.coordinate : undefined};
+    }
+
+    export function createLocateCommand(kind: MCFunctionAST.LocateKind, id: string,
+        options?: Command.LocateNewChunksValue): MCFunctionAST.LocateCommand {
+        return {kind: MCFunctionAST.CommandKind.Locate, locateKind: kind, id: id,
+            newChunksOnly: options ? options.newChunksOnly : undefined};
+    }
+
     export function areaPosition(value: MCFunctionPositionFields.PositionValue): MCFunctionAST.Position {
         return value ? value.position : undefined;
     }
