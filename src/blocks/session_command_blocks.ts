@@ -1,4 +1,40 @@
 namespace Command {
+    //% blockId=command_wsserver group="WSSERVER" weight=110
+    //% block="CONNECT / WSSERVER server $serverUri"
+    //% serverUri.shadow="text" serverUri.defl=""
+    export function wsServer(serverUri: string): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createWsServerCommand(serverUri));
+    }
+
+    //% blockId=command_resourceuri group="RESOURCEURI" weight=110
+    //% block="RESOURCEURI"
+    export function resourceUri(): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Show));
+    }
+
+    //% blockId=command_resourceuri_clear group="RESOURCEURI" weight=109
+    //% block="RESOURCEURI CLEAR"
+    export function resourceUriClear(): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Clear));
+    }
+
+    //% blockId=command_resourceuri_default group="RESOURCEURI" weight=108
+    //% block="RESOURCEURI DEFAULT || URI $uri"
+    //% expandableArgumentMode="enabled" uri.shadow="text" uri.defl=""
+    export function resourceUriDefault(uri?: string): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Default,
+            undefined, uri));
+    }
+
+    //% blockId=command_resourceuri_named group="RESOURCEURI" weight=107
+    //% block="RESOURCEURI NAMED $name || URI $uri"
+    //% expandableArgumentMode="enabled" uri.shadow="text" uri.defl=""
+    //% name.shadow="text" name.defl="Lesson"
+    export function resourceUriNamed(name: string, uri?: string): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Named,
+            name, uri));
+    }
+
     //% blockId=command_toggledownfall group="WEATHER" weight=90
     //% block="TOGGLEDOWNFALL"
     export function toggleDownfall(): void {

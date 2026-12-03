@@ -1,4 +1,21 @@
 namespace MCFunctionAST {
+    export interface WsServerCommand extends CommandNode {
+        serverUri: string;
+    }
+
+    export enum ResourceUriAction {
+        Show,
+        Clear,
+        Default,
+        Named
+    }
+
+    export interface ResourceUriCommand extends CommandNode {
+        action: ResourceUriAction;
+        name?: string;
+        uri?: string;
+    }
+
     export enum MobEvent {
         //% block="Pillager patrols"
         PillagerPatrols,

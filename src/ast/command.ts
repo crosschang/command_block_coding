@@ -69,7 +69,9 @@ namespace MCFunctionAST {
         ScriptEvent = 62,
         Me = 63,
         Kick = 64,
-        Operator = 65
+        Operator = 65,
+        WsServer = 66,
+        ResourceUri = 67
     }
 
     export interface CommandNode {

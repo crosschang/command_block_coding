@@ -2575,6 +2575,33 @@ namespace MCFunctionValidator {
             slot >= MCFunctionAST.SlotLocation.WeaponMainhand && slot <= MCFunctionAST.SlotLocation.Equippable;
     }
 
+    function validateWsServerCommand(command: MCFunctionAST.WsServerCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (!validSingleLineArgument(command.serverUri) || command.serverUri.indexOf(" ") >= 0 ||
+            command.serverUri.indexOf('"') >= 0) {
+            addIssue(issues, ValidationLevel.Error, "WSSERVER_URI", "Enter a server address without spaces or quotes.");
+        }
+        return issues;
+    }
+
+    function validateResourceUriCommand(command: MCFunctionAST.ResourceUriCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        let action = command.action;
+        if (action != MCFunctionAST.ResourceUriAction.Show && action != MCFunctionAST.ResourceUriAction.Clear &&
+            action != MCFunctionAST.ResourceUriAction.Default && action != MCFunctionAST.ResourceUriAction.Named) {
+            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_ACTION", "Choose a RESOURCEURI action.");
+        }
+        if (action == MCFunctionAST.ResourceUriAction.Named ?
+            !validSingleLineArgument(command.name) : command.name != undefined) {
+            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_NAME", "Only RESOURCEURI NAMED takes a name, and it is required.");
+        }
+        if (command.uri != undefined && ((action != MCFunctionAST.ResourceUriAction.Default &&
+            action != MCFunctionAST.ResourceUriAction.Named) || !validSingleLineArgument(command.uri))) {
+            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_URI", "Only DEFAULT and NAMED take an optional single-line URI.");
+        }
+        return issues;
+    }
+
     function validateOptionalCommandFlag(issues: ValidationIssue[], value: MCFunctionAST.OptionalCommandFlag): void {
         if (value != undefined && value != MCFunctionAST.OptionalCommandFlag.Omitted &&
             value != MCFunctionAST.OptionalCommandFlag.True && value != MCFunctionAST.OptionalCommandFlag.False) {
@@ -3062,6 +3089,10 @@ namespace MCFunctionValidator {
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.WsServer:
+                return validateWsServerCommand(<MCFunctionAST.WsServerCommand>command);
+            case MCFunctionAST.CommandKind.ResourceUri:
+                return validateResourceUriCommand(<MCFunctionAST.ResourceUriCommand>command);
             case MCFunctionAST.CommandKind.ToggleDownfall:
                 return [];
             case MCFunctionAST.CommandKind.MobEvent:

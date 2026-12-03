@@ -4,6 +4,10 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.WsServer:
+                return "wsserver " + (<MCFunctionAST.WsServerCommand>command).serverUri;
+            case MCFunctionAST.CommandKind.ResourceUri:
+                return compileResourceUri(<MCFunctionAST.ResourceUriCommand>command);
             case MCFunctionAST.CommandKind.ToggleDownfall:
                 return "toggledownfall";
             case MCFunctionAST.CommandKind.MobEvent:
@@ -429,6 +433,18 @@ namespace MCFunctionCompiler {
         let start = compilePosition(area.origin);
         if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
         return start + " " + compilePosition(area.end);
+    }
+
+    function compileResourceUri(command: MCFunctionAST.ResourceUriCommand): string {
+        let uri = command.uri == undefined ? "" : " " + command.uri;
+        switch (command.action) {
+            case MCFunctionAST.ResourceUriAction.Show: return "resourceuri";
+            case MCFunctionAST.ResourceUriAction.Clear: return "resourceuri clear";
+            case MCFunctionAST.ResourceUriAction.Default: return "resourceuri default" + uri;
+            case MCFunctionAST.ResourceUriAction.Named:
+                return "resourceuri named " + quoteCommandString(command.name) + uri;
+        }
+        return "";
     }
 
     function compileOptionalCommandFlag(flag: MCFunctionAST.OptionalCommandFlag): string {

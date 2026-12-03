@@ -23,6 +23,19 @@ const player = fields.namedPlayerTarget('Alex Smith');
 const payload = '{"message":"수업 시작"}';
 
 const cases = [
+    ['wsserver wss://example.invalid:443/session?lesson=one', 'wsServer',
+        ['wss://example.invalid:443/session?lesson=one']],
+    ['wsserver 127.0.0.1:19131', 'wsServer', ['127.0.0.1:19131']],
+    ['resourceuri', 'resourceUri', []],
+    ['resourceuri clear', 'resourceUriClear', []],
+    ['resourceuri default', 'resourceUriDefault', []],
+    ['resourceuri default', 'resourceUriDefault', ['']],
+    ['resourceuri default https://example.invalid/lesson', 'resourceUriDefault',
+        ['https://example.invalid/lesson']],
+    ['resourceuri named "Lesson One"', 'resourceUriNamed', ['Lesson One']],
+    ['resourceuri named "Lesson One"', 'resourceUriNamed', ['Lesson One', '']],
+    ['resourceuri named "Lesson One" https://example.invalid/lesson', 'resourceUriNamed',
+        ['Lesson One', 'https://example.invalid/lesson']],
     ['toggledownfall', 'toggleDownfall', []],
     ['mobevent minecraft:pillager_patrols_event', 'mobEvent', [event.PillagerPatrols]],
     ['mobevent minecraft:wandering_trader_event true', 'mobEvent', [event.WanderingTrader, flag.True]],
@@ -53,6 +66,12 @@ for (const [expected, block, args] of cases) {
 }
 
 const invalid = [
+    ['WSSERVER_URI', 'wsServer', ['']],
+    ['WSSERVER_URI', 'wsServer', ['wss://example.invalid\nlist']],
+    ['WSSERVER_URI', 'wsServer', ['wss://example.invalid path']],
+    ['RESOURCEURI_NAME', 'resourceUriNamed', ['']],
+    ['RESOURCEURI_URI', 'resourceUriDefault', ['   ']],
+    ['RESOURCEURI_URI', 'resourceUriNamed', ['Lesson', 'https://example.invalid\nlist']],
     ['MOBEVENT_EVENT', 'mobEvent', [99]],
     ['OPTIONAL_COMMAND_FLAG', 'mobEvent', [event.All, 99]],
     ['OPTIONAL_COMMAND_FLAG', 'dayLock', [99]],

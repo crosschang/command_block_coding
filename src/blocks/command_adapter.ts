@@ -1,5 +1,15 @@
 /** MakeCode block input -> Minecraft command AST adapter. */
 namespace MCFunctionBlocks {
+    export function createWsServerCommand(serverUri: string): MCFunctionAST.WsServerCommand {
+        return { kind: MCFunctionAST.CommandKind.WsServer, serverUri: serverUri };
+    }
+
+    export function createResourceUriCommand(action: MCFunctionAST.ResourceUriAction,
+        name?: string, uri?: string): MCFunctionAST.ResourceUriCommand {
+        return { kind: MCFunctionAST.CommandKind.ResourceUri, action: action,
+            name: name, uri: uri === "" ? undefined : uri };
+    }
+
     export function createToggleDownfallCommand(): MCFunctionAST.CommandNode {
         return { kind: MCFunctionAST.CommandKind.ToggleDownfall };
     }
