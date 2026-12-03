@@ -2575,6 +2575,34 @@ namespace MCFunctionValidator {
             slot >= MCFunctionAST.SlotLocation.WeaponMainhand && slot <= MCFunctionAST.SlotLocation.Equippable;
     }
 
+    function validateOptionalCommandFlag(issues: ValidationIssue[], value: MCFunctionAST.OptionalCommandFlag): void {
+        if (value != undefined && value != MCFunctionAST.OptionalCommandFlag.Omitted &&
+            value != MCFunctionAST.OptionalCommandFlag.True && value != MCFunctionAST.OptionalCommandFlag.False) {
+            addIssue(issues, ValidationLevel.Error, "OPTIONAL_COMMAND_FLAG", "Choose true, false, or omit the value.");
+        }
+    }
+
+    function validateMobEventCommand(command: MCFunctionAST.MobEventCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (!MCFunctionAST.mobEventTokens[command.event])
+            addIssue(issues, ValidationLevel.Error, "MOBEVENT_EVENT", "Choose a mob event.");
+        validateOptionalCommandFlag(issues, command.value);
+        return issues;
+    }
+
+    function validateScriptEventCommand(command: MCFunctionAST.ScriptEventCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        let id = command.messageId;
+        let separator = id ? id.indexOf(":") : -1;
+        if (!isSafeCommandId(id) || separator <= 0 || separator == id.length - 1 ||
+            id.substr(separator + 1).indexOf(":") >= 0 || id.substr(0, separator) == "minecraft") {
+            addIssue(issues, ValidationLevel.Error, "SCRIPTEVENT_ID", "Enter an event ID with a custom namespace, such as lesson:start.");
+        }
+        if (!validSingleLineArgument(command.message) || command.message.length > 2048)
+            addIssue(issues, ValidationLevel.Error, "SCRIPTEVENT_MESSAGE", "Enter a single-line message of up to 2048 characters.");
+        return issues;
+    }
+
     function validateRecipeCommand(command: MCFunctionAST.RecipeCommand): ValidationIssue[] {
         let issues = validatePlayerReference(command.target);
         if (command.action != MCFunctionAST.RecipeAction.Give && command.action != MCFunctionAST.RecipeAction.Take)
@@ -2584,7 +2612,7 @@ namespace MCFunctionValidator {
         return issues;
     }
 
-    function validPlaceArgument(value: string): boolean {
+    function validSingleLineArgument(value: string): boolean {
         return !!value && !!value.trim() && !hasControlCharacters(value);
     }
 
@@ -2625,7 +2653,7 @@ namespace MCFunctionValidator {
             return issues;
         }
         if (jigsaw) {
-            if (!validPlaceArgument(command.id) || !validPlaceArgument(command.jigsawTarget))
+            if (!validSingleLineArgument(command.id) || !validSingleLineArgument(command.jigsawTarget))
                 addIssue(issues, ValidationLevel.Error, "PLACE_JIGSAW_INPUT", "Enter a pool path and jigsaw target.");
             if (!validC4Int(command.maxDepth) || command.maxDepth < 0)
                 addIssue(issues, ValidationLevel.Error, "PLACE_MAX_DEPTH", "Maximum depth must be a nonnegative integer.");
@@ -3033,6 +3061,32 @@ namespace MCFunctionValidator {
     }
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
+        switch (command.kind) {
+            case MCFunctionAST.CommandKind.ToggleDownfall:
+                return [];
+            case MCFunctionAST.CommandKind.MobEvent:
+                return validateMobEventCommand(<MCFunctionAST.MobEventCommand>command);
+            case MCFunctionAST.CommandKind.DayLock:
+                let dayLockIssues: ValidationIssue[] = [];
+                validateOptionalCommandFlag(dayLockIssues, (<MCFunctionAST.DayLockCommand>command).lock);
+                return dayLockIssues;
+            case MCFunctionAST.CommandKind.ScriptEvent:
+                return validateScriptEventCommand(<MCFunctionAST.ScriptEventCommand>command);
+            case MCFunctionAST.CommandKind.Me:
+                let meIssues: ValidationIssue[] = [];
+                if (!validSingleLineArgument((<MCFunctionAST.MeCommand>command).message))
+                    addIssue(meIssues, ValidationLevel.Error, "ME_MESSAGE", "Enter a nonempty single-line message.");
+                return meIssues;
+            case MCFunctionAST.CommandKind.Kick:
+                let kick = <MCFunctionAST.KickCommand>command;
+                let kickIssues = validatePlayerReference(kick.target);
+                if (!validSingleLineArgument(kick.reason))
+                    addIssue(kickIssues, ValidationLevel.Error, "KICK_REASON", "Enter a nonempty single-line reason.");
+                return kickIssues;
+            case MCFunctionAST.CommandKind.Operator:
+                return validatePlayerReference((<MCFunctionAST.OperatorCommand>command).target);
+        }
+
         if (command.kind == MCFunctionAST.CommandKind.Recipe)
             return validateRecipeCommand(<MCFunctionAST.RecipeCommand>command);
         if (command.kind == MCFunctionAST.CommandKind.Place)

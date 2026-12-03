@@ -4,8 +4,50 @@
  * Do not serialize .mcfunction strings here.
  */
 //% color="#7651A8" weight=95 icon="\uf04b" block="EXECUTE RUN"
-//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "MUSIC", "PARTICLE", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RIDE", "SAY", "SCOREBOARD", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
+//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "PARTICLE", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RIDE", "SAY", "SCOREBOARD", "SCRIPTEVENT", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
 namespace MCFunctionExecuteRun {
+    //% blockId=mcfunction_execute_run_group_toggledownfall group="WEATHER" weight=90
+    //% blockNamespace=ExecuteOne
+    //% block="run TOGGLEDOWNFALL"
+    export function toggleDownfall(): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createToggleDownfallCommand());
+    }
+
+    //% blockId=mcfunction_execute_run_group_mobevent group="MOBEVENT" weight=110
+    //% blockNamespace=ExecuteOne
+    //% block="run MOBEVENT $event || value $value"
+    //% expandableArgumentMode="enabled"
+    export function mobEvent(event: MCFunctionAST.MobEvent,
+        value?: MCFunctionAST.OptionalCommandFlag): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createMobEventCommand(event, value));
+    }
+
+    //% blockId=mcfunction_execute_run_group_daylock group="TIME" weight=90
+    //% blockNamespace=ExecuteOne
+    //% block="run DAYLOCK || lock $lock"
+    //% expandableArgumentMode="enabled"
+    export function dayLock(lock?: MCFunctionAST.OptionalCommandFlag): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createDayLockCommand(lock));
+    }
+
+    //% blockId=mcfunction_execute_run_group_scriptevent group="SCRIPTEVENT" weight=110
+    //% blockNamespace=ExecuteOne
+    //% block="run SCRIPTEVENT ID $messageId message $message"
+    //% messageId.shadow="text" messageId.defl="lesson:start"
+    //% message.shadow="text" message.defl="ready"
+    //% inlineInputMode=external
+    export function scriptEvent(messageId: string, message: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createScriptEventCommand(messageId, message));
+    }
+
+    //% blockId=mcfunction_execute_run_group_me group="ME" weight=110
+    //% blockNamespace=ExecuteOne
+    //% block="run ME $message"
+    //% message.shadow="text" message.defl="is ready"
+    export function me(message: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createMeCommand(message));
+    }
+
     //% blockId=mcfunction_execute_run_group_recipe group="RECIPE" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run RECIPE $action player $target recipe $recipe"

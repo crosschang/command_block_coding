@@ -1,5 +1,34 @@
 /** MakeCode block input -> Minecraft command AST adapter. */
 namespace MCFunctionBlocks {
+    export function createToggleDownfallCommand(): MCFunctionAST.CommandNode {
+        return { kind: MCFunctionAST.CommandKind.ToggleDownfall };
+    }
+
+    export function createMobEventCommand(event: MCFunctionAST.MobEvent,
+        value?: MCFunctionAST.OptionalCommandFlag): MCFunctionAST.MobEventCommand {
+        return { kind: MCFunctionAST.CommandKind.MobEvent, event: event, value: value };
+    }
+
+    export function createDayLockCommand(lock?: MCFunctionAST.OptionalCommandFlag): MCFunctionAST.DayLockCommand {
+        return { kind: MCFunctionAST.CommandKind.DayLock, lock: lock };
+    }
+
+    export function createScriptEventCommand(messageId: string, message: string): MCFunctionAST.ScriptEventCommand {
+        return { kind: MCFunctionAST.CommandKind.ScriptEvent, messageId: messageId, message: message };
+    }
+
+    export function createMeCommand(message: string): MCFunctionAST.MeCommand {
+        return { kind: MCFunctionAST.CommandKind.Me, message: message };
+    }
+
+    export function createKickCommand(target: MCFunctionFields.TargetValue, reason: string): MCFunctionAST.KickCommand {
+        return { kind: MCFunctionAST.CommandKind.Kick, target: target ? target.target : undefined, reason: reason };
+    }
+
+    export function createOperatorCommand(target: MCFunctionFields.TargetValue, grant: boolean): MCFunctionAST.OperatorCommand {
+        return { kind: MCFunctionAST.CommandKind.Operator, target: target ? target.target : undefined, grant: grant };
+    }
+
     export function createRecipeCommand(action: MCFunctionAST.RecipeAction,
         target: MCFunctionFields.TargetValue, recipe: string): MCFunctionAST.RecipeCommand {
         return { kind: MCFunctionAST.CommandKind.Recipe, action: action,

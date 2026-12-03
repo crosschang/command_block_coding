@@ -62,7 +62,14 @@ namespace MCFunctionAST {
         Locate = 55,
         Recipe = 56,
         Place = 57,
-        SetMaxPlayers = 58
+        SetMaxPlayers = 58,
+        ToggleDownfall = 59,
+        MobEvent = 60,
+        DayLock = 61,
+        ScriptEvent = 62,
+        Me = 63,
+        Kick = 64,
+        Operator = 65
     }
 
     export interface CommandNode {

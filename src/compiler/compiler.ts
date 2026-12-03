@@ -4,6 +4,24 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.ToggleDownfall:
+                return "toggledownfall";
+            case MCFunctionAST.CommandKind.MobEvent:
+                let mobEvent = <MCFunctionAST.MobEventCommand>command;
+                return "mobevent " + MCFunctionAST.mobEventTokens[mobEvent.event] + compileOptionalCommandFlag(mobEvent.value);
+            case MCFunctionAST.CommandKind.DayLock:
+                return "daylock" + compileOptionalCommandFlag((<MCFunctionAST.DayLockCommand>command).lock);
+            case MCFunctionAST.CommandKind.ScriptEvent:
+                let scriptEvent = <MCFunctionAST.ScriptEventCommand>command;
+                return "scriptevent " + scriptEvent.messageId + " " + scriptEvent.message;
+            case MCFunctionAST.CommandKind.Me:
+                return "me " + (<MCFunctionAST.MeCommand>command).message;
+            case MCFunctionAST.CommandKind.Kick:
+                let kick = <MCFunctionAST.KickCommand>command;
+                return "kick " + compilePlayerTarget(kick.target) + " " + kick.reason;
+            case MCFunctionAST.CommandKind.Operator:
+                let operator = <MCFunctionAST.OperatorCommand>command;
+                return (operator.grant ? "op " : "deop ") + compilePlayerTarget(operator.target);
             case MCFunctionAST.CommandKind.Recipe:
                 return compileRecipe(<MCFunctionAST.RecipeCommand>command);
             case MCFunctionAST.CommandKind.Place:
@@ -411,6 +429,12 @@ namespace MCFunctionCompiler {
         let start = compilePosition(area.origin);
         if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
         return start + " " + compilePosition(area.end);
+    }
+
+    function compileOptionalCommandFlag(flag: MCFunctionAST.OptionalCommandFlag): string {
+        if (flag == MCFunctionAST.OptionalCommandFlag.True) return " true";
+        if (flag == MCFunctionAST.OptionalCommandFlag.False) return " false";
+        return "";
     }
 
     function compileRecipe(command: MCFunctionAST.RecipeCommand): string {
