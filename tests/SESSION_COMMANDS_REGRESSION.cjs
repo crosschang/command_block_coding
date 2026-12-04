@@ -22,6 +22,14 @@ const flag = ast.OptionalCommandFlag;
 const player = fields.namedPlayerTarget('Alex Smith');
 const self = fields.targetSelector(fields.self(fields.noSelectorCondition()));
 const nearestPlayer = fields.targetSelector(fields.nearestPlayer(fields.noSelectorCondition()));
+const noCondition = fields.noSelectorCondition();
+const agentCondition = fields.addEntityTypeCondition(fields.entity('minecraft:agent'), undefined, noCondition);
+const nearestAgent = fields.nearestEntity(agentCondition).selector;
+assert.equal(compiler.compileSelector(fields.nearestEntity(noCondition).selector), '@n');
+assert.equal(compiler.compileSelector(nearestAgent), '@n[type=minecraft:agent]');
+assert.equal(validator.hasError(validator.validateSelector(nearestAgent)), false);
+assert.ok(validator.validatePlayerReference(ast.createSelectorPlayerTarget(nearestAgent))
+    .some(issue => issue.code === 'PLAYER_TARGET_SELECTOR_CONTEXT'));
 const lock = ast.CodeBuilderLock;
 const editor = ast.CodeBuilderEditor;
 const language = ast.CodeBuilderLanguage;

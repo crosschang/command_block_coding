@@ -1187,7 +1187,7 @@ namespace MCFunctionFields {
     // ---------------------------------------------------------------------
     // Selector 대상
     //
-    // @a, @e, @p, @r, @s → 조건 체인 사용 가능
+    // @a, @e, @n, @p, @r, @s → 조건 체인 사용 가능
     // @initiator            → Dialogue 전용, 조건 사용 불가
     // ---------------------------------------------------------------------
 
@@ -1235,6 +1235,16 @@ namespace MCFunctionFields {
         return new SelectorValue(
             selector
         );
+    }
+
+    //% group="Selector Targets"
+    //% blockId=mcfunction_selector_nearest_entity
+    //% block="nearest entity @n $conditions"
+    //% conditions.shadow="mcfunction_selector_no_condition"
+    export function nearestEntity(conditions: SelectorConditionValue): SelectorValue {
+        let selector = MCFunctionAST.createSelector(MCFunctionAST.SelectorBase.NearestEntity);
+        applySelectorConditions(selector, conditions);
+        return new SelectorValue(selector);
     }
 
     //% group="Selector Targets"

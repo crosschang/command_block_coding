@@ -58,6 +58,10 @@ namespace MCFunctionValidator {
         }
     }
 
+    function selectorMayIncludeNonplayers(base: MCFunctionAST.SelectorBase): boolean {
+        return base == MCFunctionAST.SelectorBase.AllEntities || base == MCFunctionAST.SelectorBase.NearestEntity;
+    }
+
     export function validateSelector(selector: MCFunctionAST.Selector): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
 
@@ -304,7 +308,7 @@ namespace MCFunctionValidator {
             addIssue(issues, ValidationLevel.Error, "ENCHANT_TARGET_MISSING", "ENCHANT requires a player target Selector.");
         } else {
             appendIssues(issues, validateSelector(command.target));
-            if (command.target.base == MCFunctionAST.SelectorBase.AllEntities ||
+            if (selectorMayIncludeNonplayers(command.target.base) ||
                 command.target.base == MCFunctionAST.SelectorBase.Initiator) {
                 addIssue(issues, ValidationLevel.Warning, "ENCHANT_TARGET_PLAYER_REQUIRED",
                     "ENCHANT acts on players holding an eligible item; target must resolve to a player.");
@@ -1785,7 +1789,7 @@ namespace MCFunctionValidator {
         }
         if (command.target) {
             appendIssues(issues, validateSelector(command.target));
-            if (command.target.base == MCFunctionAST.SelectorBase.AllEntities ||
+            if (selectorMayIncludeNonplayers(command.target.base) ||
                 command.target.base == MCFunctionAST.SelectorBase.Initiator) {
                 addIssue(issues, ValidationLevel.Warning, "CAMERASHAKE_PLAYER_TARGET",
                     "CAMERASHAKE requires players. This selector may select non-player entities or depend on NPC context.");
@@ -1826,7 +1830,7 @@ namespace MCFunctionValidator {
             return;
         }
         appendIssues(issues, validateSelector(target));
-        if (target.base == MCFunctionAST.SelectorBase.AllEntities ||
+        if (selectorMayIncludeNonplayers(target.base) ||
             target.base == MCFunctionAST.SelectorBase.Initiator) {
             addIssue(issues, ValidationLevel.Warning, name + "_PLAYER_SELECTOR",
                 name + " expects a player target; chosen selector may include nonplayers or require special context.");
@@ -1906,7 +1910,7 @@ namespace MCFunctionValidator {
                 addIssue(issues, ValidationLevel.Error, "PLAYER_TARGET_SELECTOR_INVALID", "Selector player target must contain only a Selector.");
             } else {
                 appendIssues(issues, validateSelector(target.selector));
-                if ((target.selector.base == MCFunctionAST.SelectorBase.AllEntities && !allowEntitySelectors) ||
+                if ((selectorMayIncludeNonplayers(target.selector.base) && !allowEntitySelectors) ||
                     target.selector.base == MCFunctionAST.SelectorBase.Initiator) {
                     addIssue(issues, ValidationLevel.Warning, "PLAYER_TARGET_SELECTOR_CONTEXT", "The selector must resolve to players and may need a special execution context.");
                 }

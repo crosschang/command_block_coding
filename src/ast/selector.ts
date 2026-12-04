@@ -1,7 +1,7 @@
 /**
  * Minecraft Selector AST
  *
- * @a, @e, @p, @r, @s, @initiator와
+ * @a, @e, @n, @p, @r, @s, @initiator와
  * Selector Filter를 구조화해서 표현한다.
  */
 
@@ -16,7 +16,8 @@ namespace MCFunctionAST {
         NearestPlayer = 2,   // @p
         RandomPlayer = 3,    // @r
         Self = 4,            // @s
-        Initiator = 5        // @initiator
+        Initiator = 5,       // @initiator
+        NearestEntity = 6    // @n
     }
 
     /**
@@ -74,6 +75,9 @@ namespace MCFunctionAST {
 
             case SelectorBase.AllEntities:
                 return "@e";
+
+            case SelectorBase.NearestEntity:
+                return "@n";
 
             case SelectorBase.NearestPlayer:
                 return "@p";
