@@ -4,6 +4,8 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.Agent:
+                return compileAgentCommand(<MCFunctionAST.AgentCommand>command);
             case MCFunctionAST.CommandKind.CodeBuilderNavigate:
                 let navigate = <MCFunctionAST.CodeBuilderNavigateCommand>command;
                 return "codebuilder navigate " + compilePlayerTarget(navigate.target) +
@@ -439,6 +441,51 @@ namespace MCFunctionCompiler {
         let start = compilePosition(area.origin);
         if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
         return start + " " + compilePosition(area.end);
+    }
+
+    function compileAgentCommand(command: MCFunctionAST.AgentCommand): string {
+        let tokens = MCFunctionAST.agentActionTokens;
+        let name = tokens[command.action];
+        if (!name) return "";
+
+        let result = "agent " + name;
+        let args = command.args;
+        let direction = MCFunctionAST.agentDirectionTokens[args.direction];
+        switch (command.action) {
+            case MCFunctionAST.AgentAction.Move:
+            case MCFunctionAST.AgentAction.Interact:
+            case MCFunctionAST.AgentAction.Attack:
+            case MCFunctionAST.AgentAction.Destroy:
+            case MCFunctionAST.AgentAction.Till:
+            case MCFunctionAST.AgentAction.DropAll:
+            case MCFunctionAST.AgentAction.Detect:
+            case MCFunctionAST.AgentAction.DetectRedstone:
+            case MCFunctionAST.AgentAction.Inspect:
+            case MCFunctionAST.AgentAction.InspectData:
+                return result + " " + direction;
+            case MCFunctionAST.AgentAction.Turn:
+                return result + " " + MCFunctionAST.agentTurnTokens[args.turn];
+            case MCFunctionAST.AgentAction.Teleport:
+                return result + " " + compilePosition(args.position);
+            case MCFunctionAST.AgentAction.Place:
+                return result + " " + args.slot + " " + direction;
+            case MCFunctionAST.AgentAction.Collect:
+                return result + " " + args.itemId;
+            case MCFunctionAST.AgentAction.Transfer:
+                return result + " " + args.slot + " " + args.count + " " + args.destinationSlot;
+            case MCFunctionAST.AgentAction.SetItem:
+                return result + " " + args.slot + " " + args.itemId + " " + args.count + " " + args.data;
+            case MCFunctionAST.AgentAction.Drop:
+                return result + " " + args.slot + " " + args.count + " " + direction;
+            case MCFunctionAST.AgentAction.GetItemCount:
+            case MCFunctionAST.AgentAction.GetItemSpace:
+            case MCFunctionAST.AgentAction.GetItemDetail:
+                return result + " " + args.slot;
+            case MCFunctionAST.AgentAction.GetPosition:
+            case MCFunctionAST.AgentAction.Create:
+                return result;
+        }
+        return "";
     }
 
     function compileCodeBuilderUrl(command: MCFunctionAST.CodeBuilderNavigateCommand): string {

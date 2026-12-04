@@ -191,6 +191,7 @@ namespace MCFunctionRuntime {
      * that Education Script API has already passed the variant's game test.
      */
     export function resolve(command: MCFunctionAST.CommandNode): Route {
+        if (command.kind == MCFunctionAST.CommandKind.Agent) return Route.MakeCode;
         if (!automatic) {
             return MCFunctionCBX12Bridge.isEnabled() ? Route.Bridge : Route.MakeCode;
         }

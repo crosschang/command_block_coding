@@ -1187,7 +1187,7 @@ namespace MCFunctionFields {
     // ---------------------------------------------------------------------
     // Selector 대상
     //
-    // @a, @e, @n, @p, @r, @s → 조건 체인 사용 가능
+    // @a, @c, @e, @n, @p, @r, @s, @v → 조건 체인 사용 가능
     // @initiator            → Dialogue 전용, 조건 사용 불가
     // ---------------------------------------------------------------------
 
@@ -1235,6 +1235,27 @@ namespace MCFunctionFields {
         return new SelectorValue(
             selector
         );
+    }
+
+    //% group="Selector Targets"
+    //% blockId=mcfunction_selector_own_agent
+    //% block="my agent @c $conditions"
+    //% conditions.shadow="mcfunction_selector_no_condition"
+    export function ownAgent(conditions: SelectorConditionValue): SelectorValue {
+        let selector = MCFunctionAST.createSelector(MCFunctionAST.SelectorBase.OwnAgent);
+        applySelectorConditions(selector, conditions);
+        return new SelectorValue(selector);
+    }
+
+    /** 다른 플레이어의 에이전트까지 선택하려면 월드 빌더 권한이 필요합니다. */
+    //% group="Selector Targets"
+    //% blockId=mcfunction_selector_all_agents
+    //% block="all agents @v $conditions"
+    //% conditions.shadow="mcfunction_selector_no_condition"
+    export function allAgents(conditions: SelectorConditionValue): SelectorValue {
+        let selector = MCFunctionAST.createSelector(MCFunctionAST.SelectorBase.AllAgents);
+        applySelectorConditions(selector, conditions);
+        return new SelectorValue(selector);
     }
 
     //% group="Selector Targets"

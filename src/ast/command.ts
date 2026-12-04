@@ -73,7 +73,8 @@ namespace MCFunctionAST {
         WsServer = 66,
         ResourceUri = 67,
         CodeBuilderNavigate = 68,
-        CodeBuilderReset = 69
+        CodeBuilderReset = 69,
+        Agent = 70
     }
 
     export interface CommandNode {

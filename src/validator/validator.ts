@@ -58,8 +58,13 @@ namespace MCFunctionValidator {
         }
     }
 
+    function isAgentSelector(base: MCFunctionAST.SelectorBase): boolean {
+        return base == MCFunctionAST.SelectorBase.OwnAgent || base == MCFunctionAST.SelectorBase.AllAgents;
+    }
+
     function selectorMayIncludeNonplayers(base: MCFunctionAST.SelectorBase): boolean {
-        return base == MCFunctionAST.SelectorBase.AllEntities || base == MCFunctionAST.SelectorBase.NearestEntity;
+        return base == MCFunctionAST.SelectorBase.AllEntities || base == MCFunctionAST.SelectorBase.NearestEntity ||
+            isAgentSelector(base);
     }
 
     export function validateSelector(selector: MCFunctionAST.Selector): ValidationIssue[] {
@@ -105,6 +110,10 @@ namespace MCFunctionValidator {
                 "SELECTOR_TYPE_BASE",
                 "type cannot be used with @a or @p."
             );
+        }
+        if (isAgentSelector(selector.base) && countFilter(selector, "type") > 0) {
+            addIssue(issues, ValidationLevel.Error, "SELECTOR_AGENT_TYPE",
+                "@c and @v already select agents and do not accept type conditions.");
         }
 
         if (countFilter(selector, "type") > 1 && countPositiveFilter(selector, "type") > 0) {
@@ -2579,6 +2588,96 @@ namespace MCFunctionValidator {
             slot >= MCFunctionAST.SlotLocation.WeaponMainhand && slot <= MCFunctionAST.SlotLocation.Equippable;
     }
 
+    function validateAgentSlot(issues: ValidationIssue[], slot: number): void {
+        if (!validC4Int(slot) || slot < 1 || slot > 27) {
+            addIssue(issues, ValidationLevel.Error, "AGENT_SLOT", "Choose an Agent inventory slot from 1 to 27.");
+        }
+    }
+
+    function validateAgentCount(issues: ValidationIssue[], count: number): void {
+        if (!validC4Int(count) || count < 1) {
+            addIssue(issues, ValidationLevel.Error, "AGENT_COUNT", "Enter a positive whole number of items.");
+        }
+    }
+
+    function validateAgentDirection(issues: ValidationIssue[], direction: MCFunctionAST.AgentDirection): void {
+        if (!MCFunctionAST.agentDirectionTokens[direction]) {
+            addIssue(issues, ValidationLevel.Error, "AGENT_DIRECTION", "Choose a direction for the Agent.");
+        }
+    }
+
+    function validateAgentItem(issues: ValidationIssue[], itemId: string): void {
+        if (!isSafeIdToken(itemId)) {
+            addIssue(issues, ValidationLevel.Error, "AGENT_ITEM", "Choose a valid Agent item ID.");
+        } else {
+            validateItemRegistryId(itemId, issues);
+        }
+    }
+
+    function validateAgentCommand(command: MCFunctionAST.AgentCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        let args = command.args;
+        if (!args || !MCFunctionAST.agentActionTokens[command.action]) {
+            addIssue(issues, ValidationLevel.Error, "AGENT_ACTION", "Choose a valid Agent action.");
+            return issues;
+        }
+
+        switch (command.action) {
+            case MCFunctionAST.AgentAction.Move:
+            case MCFunctionAST.AgentAction.Interact:
+            case MCFunctionAST.AgentAction.Attack:
+            case MCFunctionAST.AgentAction.Destroy:
+            case MCFunctionAST.AgentAction.Till:
+            case MCFunctionAST.AgentAction.DropAll:
+            case MCFunctionAST.AgentAction.Detect:
+            case MCFunctionAST.AgentAction.DetectRedstone:
+            case MCFunctionAST.AgentAction.Inspect:
+            case MCFunctionAST.AgentAction.InspectData:
+                validateAgentDirection(issues, args.direction);
+                break;
+            case MCFunctionAST.AgentAction.Turn:
+                if (!MCFunctionAST.agentTurnTokens[args.turn]) {
+                    addIssue(issues, ValidationLevel.Error, "AGENT_TURN", "Choose left or right.");
+                }
+                break;
+            case MCFunctionAST.AgentAction.Teleport:
+                if (args.position) appendIssues(issues, validatePosition(args.position));
+                else addIssue(issues, ValidationLevel.Error, "AGENT_POSITION", "Choose an Agent destination position.");
+                break;
+            case MCFunctionAST.AgentAction.Place:
+                validateAgentSlot(issues, args.slot);
+                validateAgentDirection(issues, args.direction);
+                break;
+            case MCFunctionAST.AgentAction.Collect:
+                if (args.itemId != "all") validateAgentItem(issues, args.itemId);
+                break;
+            case MCFunctionAST.AgentAction.Transfer:
+                validateAgentSlot(issues, args.slot);
+                validateAgentCount(issues, args.count);
+                validateAgentSlot(issues, args.destinationSlot);
+                break;
+            case MCFunctionAST.AgentAction.SetItem:
+                validateAgentSlot(issues, args.slot);
+                validateAgentItem(issues, args.itemId);
+                validateAgentCount(issues, args.count);
+                if (!validC4Int(args.data) || args.data < 0) {
+                    addIssue(issues, ValidationLevel.Error, "AGENT_ITEM_DATA", "Enter a nonnegative whole number for item data.");
+                }
+                break;
+            case MCFunctionAST.AgentAction.Drop:
+                validateAgentSlot(issues, args.slot);
+                validateAgentCount(issues, args.count);
+                validateAgentDirection(issues, args.direction);
+                break;
+            case MCFunctionAST.AgentAction.GetItemCount:
+            case MCFunctionAST.AgentAction.GetItemSpace:
+            case MCFunctionAST.AgentAction.GetItemDetail:
+                validateAgentSlot(issues, args.slot);
+                break;
+        }
+        return issues;
+    }
+
     function validateCodeBuilderNavigateCommand(command: MCFunctionAST.CodeBuilderNavigateCommand): ValidationIssue[] {
         let issues = validatePlayerReference(command.target);
         let url = command.url;
@@ -3120,6 +3219,8 @@ namespace MCFunctionValidator {
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.Agent:
+                return validateAgentCommand(<MCFunctionAST.AgentCommand>command);
             case MCFunctionAST.CommandKind.CodeBuilderNavigate:
                 return validateCodeBuilderNavigateCommand(<MCFunctionAST.CodeBuilderNavigateCommand>command);
             case MCFunctionAST.CommandKind.CodeBuilderReset:
