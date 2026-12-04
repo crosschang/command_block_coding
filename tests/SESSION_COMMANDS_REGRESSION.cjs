@@ -20,9 +20,35 @@ Command.executeAudioCommand = command => { captured = command; };
 const event = ast.MobEvent;
 const flag = ast.OptionalCommandFlag;
 const player = fields.namedPlayerTarget('Alex Smith');
+const self = fields.targetSelector(fields.self(fields.noSelectorCondition()));
+const nearestPlayer = fields.targetSelector(fields.nearestPlayer(fields.noSelectorCondition()));
+const lock = ast.CodeBuilderLock;
+const editor = ast.CodeBuilderEditor;
+const language = ast.CodeBuilderLanguage;
+const lesson = 'https://minecraft.makecode.com/';
+const tutorial = 'github:example/course/intro';
 const payload = '{"message":"수업 시작"}';
 
 const cases = [
+    ['codebuilder reset @s', 'codeBuilderReset', [self]],
+    ['codebuilder reset "Alex Smith"', 'codeBuilderReset', [player]],
+    ['codebuilder navigate @s false ' + lesson + '#tutorial:' + tutorial, 'codeBuilderNavigate',
+        [self, false, lesson + '#tutorial:' + tutorial]],
+    ['codebuilder navigate @p true ' + lesson + '?lockedEditor=1&lang=ko#tutorial:blocks:' + tutorial,
+        'codeBuilderNavigate', [nearestPlayer, true, lesson + '#tutorial:' + tutorial,
+            lock.On, editor.Blocks, language.Korean]],
+    ['codebuilder navigate @s true ' + lesson + '?lesson=first&lang=en#tutorial:py:' + tutorial,
+        'codeBuilderNavigate', [self, true,
+            lesson + '?lockedEditor=1&lesson=first&LANG=ko&lang=ja#tutorial:js:' + tutorial,
+            lock.Off, editor.Python, language.English]],
+    ['codebuilder navigate @s true ' + lesson + '?lockedEditor=1&lang=en#tutorial:ts:' + tutorial,
+        'codeBuilderNavigate', [self, true, lesson + '?lockedEditor=1&lang=en#tutorial:ts:' + tutorial,
+            lock.Preserve, editor.Preserve, language.Preserve]],
+    ['codebuilder navigate @s true ' + lesson + '?lang=ko#tutorial:js:/tutorials/intro',
+        'codeBuilderNavigate', [self, true, lesson + '?lang=ko#tutorial:/tutorials/intro',
+            undefined, editor.JavaScript]],
+    ['codebuilder navigate @s true ' + lesson + '#tutorial:' + tutorial,
+        'codeBuilderNavigate', [self, true, lesson + '?lockedEditor=1#tutorial:' + tutorial, lock.Off]],
     ['wsserver wss://example.invalid:443/session?lesson=one', 'wsServer',
         ['wss://example.invalid:443/session?lesson=one']],
     ['wsserver 127.0.0.1:19131', 'wsServer', ['127.0.0.1:19131']],
@@ -66,6 +92,15 @@ for (const [expected, block, args] of cases) {
 }
 
 const invalid = [
+    ['PLAYER_TARGET_MISSING', 'codeBuilderReset', [undefined]],
+    ['CODEBUILDER_URL', 'codeBuilderNavigate', [self, true, '']],
+    ['CODEBUILDER_URL', 'codeBuilderNavigate', [self, true, lesson + '\ncodebuilder reset @a']],
+    ['CODEBUILDER_URL', 'codeBuilderNavigate', [self, true, lesson + 'bad url']],
+    ['CODEBUILDER_AUTO_OPEN', 'codeBuilderNavigate', [self, undefined, lesson]],
+    ['CODEBUILDER_TUTORIAL_URL', 'codeBuilderNavigate', [self, true, lesson + '#editor', undefined, editor.Blocks]],
+    ['CODEBUILDER_LOCK', 'codeBuilderNavigate', [self, true, lesson, 99]],
+    ['CODEBUILDER_EDITOR', 'codeBuilderNavigate', [self, true, lesson + '#tutorial:' + tutorial, undefined, 99]],
+    ['CODEBUILDER_LANGUAGE', 'codeBuilderNavigate', [self, true, lesson, undefined, undefined, 99]],
     ['WSSERVER_URI', 'wsServer', ['']],
     ['WSSERVER_URI', 'wsServer', ['wss://example.invalid\nlist']],
     ['WSSERVER_URI', 'wsServer', ['wss://example.invalid path']],

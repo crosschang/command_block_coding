@@ -71,7 +71,9 @@ namespace MCFunctionAST {
         Kick = 64,
         Operator = 65,
         WsServer = 66,
-        ResourceUri = 67
+        ResourceUri = 67,
+        CodeBuilderNavigate = 68,
+        CodeBuilderReset = 69
     }
 
     export interface CommandNode {

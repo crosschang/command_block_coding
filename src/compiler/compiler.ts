@@ -4,6 +4,12 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.CodeBuilderNavigate:
+                let navigate = <MCFunctionAST.CodeBuilderNavigateCommand>command;
+                return "codebuilder navigate " + compilePlayerTarget(navigate.target) +
+                    (navigate.autoOpen ? " true " : " false ") + compileCodeBuilderUrl(navigate);
+            case MCFunctionAST.CommandKind.CodeBuilderReset:
+                return "codebuilder reset " + compilePlayerTarget((<MCFunctionAST.CodeBuilderResetCommand>command).target);
             case MCFunctionAST.CommandKind.WsServer:
                 return "wsserver " + (<MCFunctionAST.WsServerCommand>command).serverUri;
             case MCFunctionAST.CommandKind.ResourceUri:
@@ -433,6 +439,50 @@ namespace MCFunctionCompiler {
         let start = compilePosition(area.origin);
         if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
         return start + " " + compilePosition(area.end);
+    }
+
+    function compileCodeBuilderUrl(command: MCFunctionAST.CodeBuilderNavigateCommand): string {
+        let url = command.url;
+        let hashIndex = url.indexOf("#");
+        let address = hashIndex >= 0 ? url.substr(0, hashIndex) : url;
+        let fragment = hashIndex >= 0 ? url.substr(hashIndex) : "";
+
+        if (command.lock || command.language) {
+            let queryIndex = address.indexOf("?");
+            let parameters = queryIndex >= 0 ? address.substr(queryIndex + 1).split("&") : [];
+            if (command.lock) {
+                parameters = replaceCodeBuilderParameter(parameters, "lockedEditor",
+                    command.lock == MCFunctionAST.CodeBuilderLock.On ? "1" : "");
+            }
+            if (command.language) {
+                parameters = replaceCodeBuilderParameter(parameters, "lang",
+                    command.language == MCFunctionAST.CodeBuilderLanguage.Korean ? "ko" : "en");
+            }
+            let base = queryIndex >= 0 ? address.substr(0, queryIndex) : address;
+            address = parameters.length > 0 ? base + "?" + parameters.join("&") : base;
+        }
+
+        if (command.editor && fragment.substr(0, 10) == "#tutorial:") {
+            let tutorial = fragment.substr(10);
+            let separator = tutorial.indexOf(":");
+            let prefix = separator >= 0 ? tutorial.substr(0, separator).toLowerCase() : "";
+            if (prefix == "block" || prefix == "blocks" || prefix == "js" || prefix == "ts" || prefix == "py") {
+                tutorial = tutorial.substr(separator + 1);
+            }
+            let editors = ["", "blocks", "js", "py"];
+            fragment = "#tutorial:" + editors[command.editor] + ":" + tutorial;
+        }
+        return address + fragment;
+    }
+
+    function replaceCodeBuilderParameter(parameters: string[], name: string, value: string): string[] {
+        let updated: string[] = [];
+        let key = name.toLowerCase();
+        for (let parameter of parameters) {
+            if (parameter && parameter.split("=")[0].toLowerCase() != key) updated.push(parameter);
+        }
+        if (value) updated.push(name + "=" + value);
+        return updated;
     }
 
     function compileResourceUri(command: MCFunctionAST.ResourceUriCommand): string {

@@ -1,5 +1,24 @@
 /** MakeCode block input -> Minecraft command AST adapter. */
 namespace MCFunctionBlocks {
+    export function createCodeBuilderNavigateCommand(target: MCFunctionFields.TargetValue,
+        autoOpen: boolean, url: string, lock?: MCFunctionAST.CodeBuilderLock,
+        editor?: MCFunctionAST.CodeBuilderEditor, language?: MCFunctionAST.CodeBuilderLanguage
+    ): MCFunctionAST.CodeBuilderNavigateCommand {
+        return {
+            kind: MCFunctionAST.CommandKind.CodeBuilderNavigate,
+            target: target ? target.target : undefined,
+            autoOpen: autoOpen,
+            url: url,
+            lock: lock,
+            editor: editor,
+            language: language
+        };
+    }
+
+    export function createCodeBuilderResetCommand(target: MCFunctionFields.TargetValue): MCFunctionAST.CodeBuilderResetCommand {
+        return { kind: MCFunctionAST.CommandKind.CodeBuilderReset, target: target ? target.target : undefined };
+    }
+
     export function createWsServerCommand(serverUri: string): MCFunctionAST.WsServerCommand {
         return { kind: MCFunctionAST.CommandKind.WsServer, serverUri: serverUri };
     }

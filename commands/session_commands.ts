@@ -1,4 +1,46 @@
 namespace MCFunctionAST {
+    export enum CodeBuilderLock {
+        //% block="URL 설정 유지"
+        Preserve,
+        //% block="켜기"
+        On,
+        //% block="끄기"
+        Off
+    }
+
+    export enum CodeBuilderEditor {
+        //% block="URL 설정 유지"
+        Preserve,
+        //% block="블록"
+        Blocks,
+        //% block="JavaScript"
+        JavaScript,
+        //% block="Python"
+        Python
+    }
+
+    export enum CodeBuilderLanguage {
+        //% block="URL 설정 유지"
+        Preserve,
+        //% block="한국어"
+        Korean,
+        //% block="영어"
+        English
+    }
+
+    export interface CodeBuilderResetCommand extends CommandNode {
+        target: PlayerTarget;
+    }
+
+    export interface CodeBuilderNavigateCommand extends CommandNode {
+        target: PlayerTarget;
+        autoOpen: boolean;
+        url: string;
+        lock?: CodeBuilderLock;
+        editor?: CodeBuilderEditor;
+        language?: CodeBuilderLanguage;
+    }
+
     export interface WsServerCommand extends CommandNode {
         serverUri: string;
     }

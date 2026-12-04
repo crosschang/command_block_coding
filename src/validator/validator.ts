@@ -2575,6 +2575,33 @@ namespace MCFunctionValidator {
             slot >= MCFunctionAST.SlotLocation.WeaponMainhand && slot <= MCFunctionAST.SlotLocation.Equippable;
     }
 
+    function validateCodeBuilderNavigateCommand(command: MCFunctionAST.CodeBuilderNavigateCommand): ValidationIssue[] {
+        let issues = validatePlayerReference(command.target);
+        let url = command.url;
+        let fragment = url ? url.indexOf("#") : -1;
+        if (!validSingleLineArgument(url) || url.indexOf(" ") >= 0 || url.indexOf('"') >= 0) {
+            addIssue(issues, ValidationLevel.Error, "CODEBUILDER_URL", "Enter a MakeCode URL without spaces or quotes.");
+        } else if (command.editor && (fragment < 0 || url.substr(fragment, 10) != "#tutorial:" || url.length == fragment + 10)) {
+            addIssue(issues, ValidationLevel.Error, "CODEBUILDER_TUTORIAL_URL", "Selecting a start editor requires a #tutorial: URL.");
+        }
+        if (command.autoOpen !== true && command.autoOpen !== false) {
+            addIssue(issues, ValidationLevel.Error, "CODEBUILDER_AUTO_OPEN", "Choose whether to open Code Builder immediately.");
+        }
+        if (command.lock != undefined && (!validC4Int(command.lock) ||
+            command.lock < MCFunctionAST.CodeBuilderLock.Preserve || command.lock > MCFunctionAST.CodeBuilderLock.Off)) {
+            addIssue(issues, ValidationLevel.Error, "CODEBUILDER_LOCK", "Choose a tutorial lock setting.");
+        }
+        if (command.editor != undefined && (!validC4Int(command.editor) ||
+            command.editor < MCFunctionAST.CodeBuilderEditor.Preserve || command.editor > MCFunctionAST.CodeBuilderEditor.Python)) {
+            addIssue(issues, ValidationLevel.Error, "CODEBUILDER_EDITOR", "Choose a start editor.");
+        }
+        if (command.language != undefined && (!validC4Int(command.language) ||
+            command.language < MCFunctionAST.CodeBuilderLanguage.Preserve || command.language > MCFunctionAST.CodeBuilderLanguage.English)) {
+            addIssue(issues, ValidationLevel.Error, "CODEBUILDER_LANGUAGE", "Choose an editor display language.");
+        }
+        return issues;
+    }
+
     function validateWsServerCommand(command: MCFunctionAST.WsServerCommand): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
         if (!validSingleLineArgument(command.serverUri) || command.serverUri.indexOf(" ") >= 0 ||
@@ -3089,6 +3116,10 @@ namespace MCFunctionValidator {
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.CodeBuilderNavigate:
+                return validateCodeBuilderNavigateCommand(<MCFunctionAST.CodeBuilderNavigateCommand>command);
+            case MCFunctionAST.CommandKind.CodeBuilderReset:
+                return validatePlayerReference((<MCFunctionAST.CodeBuilderResetCommand>command).target);
             case MCFunctionAST.CommandKind.WsServer:
                 return validateWsServerCommand(<MCFunctionAST.WsServerCommand>command);
             case MCFunctionAST.CommandKind.ResourceUri:

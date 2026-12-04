@@ -1,4 +1,30 @@
 namespace Command {
+    /**
+     * 플레이어에게 MakeCode 튜토리얼을 지정합니다. 커맨드 블록에서 직접 실행할 때는
+     * 대상에 @p 등을, NPC 버튼에서는 @initiator를 사용합니다.
+     * @param autoOpen 켜면 즉시 열고, 끄면 플레이어가 C 키를 눌러 열 수 있습니다.
+     * @param url MakeCode 튜토리얼 URL
+     * @param language MakeCode 편집기의 표시 언어
+     */
+    //% blockId=command_codebuilder_navigate group="CODEBUILDER" weight=110
+    //% block="CODEBUILDER 튜토리얼 지정 대상 $target | 즉시 열기 $autoOpen | URL $url || 튜토리얼 잠금 $lock | 시작 편집기 $editor | 편집기 표시 언어 $language"
+    //% target.shadow="mcfunction_target_selector" autoOpen.shadow="toggleOnOff" autoOpen.defl=true
+    //% url.shadow="text" url.defl="" inlineInputMode=external expandableArgumentMode="toggle"
+    export function codeBuilderNavigate(target: MCFunctionFields.TargetValue, autoOpen: boolean, url: string,
+        lock?: MCFunctionAST.CodeBuilderLock, editor?: MCFunctionAST.CodeBuilderEditor,
+        language?: MCFunctionAST.CodeBuilderLanguage): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createCodeBuilderNavigateCommand(
+            target, autoOpen, url, lock, editor, language));
+    }
+
+    /** 지정한 플레이어의 Code Builder 세션을 초기화합니다. */
+    //% blockId=command_codebuilder_reset group="CODEBUILDER" weight=109
+    //% block="CODEBUILDER 초기화 대상 $target"
+    //% target.shadow="mcfunction_target_selector"
+    export function codeBuilderReset(target: MCFunctionFields.TargetValue): void {
+        Command.executeAudioCommand(MCFunctionBlocks.createCodeBuilderResetCommand(target));
+    }
+
     //% blockId=command_wsserver group="WSSERVER" weight=110
     //% block="CONNECT / WSSERVER server $serverUri"
     //% serverUri.shadow="text" serverUri.defl=""
