@@ -59,10 +59,10 @@ namespace Command {
 
     /** 아이템을 펼쳐 지정하면 해당 종류만 수집합니다. */
     //% blockId=command_agent_collect group="AGENT" weight=110
-    //% block="AGENT 아이템 수집 || 아이템 $item"
-    //% expandableArgumentMode="enabled" item.shadow="mcfunction_item_registry_minecraft_white_wool"
-    export function agentCollect(item?: MCFunctionFields.ItemValue): void {
-        executeAgent(MCFunctionAST.AgentAction.Collect, { itemId: item ? item.itemId : "all" });
+    //% block="AGENT 아이템 수집 || 아이템 $itemId"
+    //% expandableArgumentMode="enabled" itemId.shadow="mcfunction_item_registry_minecraft_white_wool"
+    export function agentCollect(itemId?: string): void {
+        executeAgent(MCFunctionAST.AgentAction.Collect, { itemId: itemId == undefined ? "all" : itemId });
     }
 
     //% blockId=command_agent_transfer group="AGENT" weight=109
@@ -74,12 +74,12 @@ namespace Command {
     }
 
     //% blockId=command_agent_setitem group="AGENT" weight=108
-    //% block="AGENT 아이템 넣기 슬롯 $slot | 아이템 $item | 개수 $count 데이터 값 $data"
+    //% block="AGENT 아이템 넣기 슬롯 $slot | 아이템 $itemId | 개수 $count 데이터 값 $data"
     //% slot.min=1 slot.max=27 slot.defl=1 count.min=1 count.defl=1 data.min=0 data.defl=0
-    //% item.shadow="mcfunction_item_registry_minecraft_orange_wool" inlineInputMode=external
-    export function agentSetItem(slot: number, item: MCFunctionFields.ItemValue, count: number, data: number): void {
+    //% itemId.shadow="mcfunction_item_registry_minecraft_orange_wool" inlineInputMode=external
+    export function agentSetItem(slot: number, itemId: string, count: number, data: number): void {
         executeAgent(MCFunctionAST.AgentAction.SetItem,
-            { slot: slot, itemId: item ? item.itemId : undefined, count: count, data: data });
+            { slot: slot, itemId: itemId, count: count, data: data });
     }
 
     //% blockId=command_agent_drop group="AGENT" weight=107

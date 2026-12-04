@@ -18,12 +18,13 @@ vm.runInContext(ts.transpileModule(source, {
 
 const { Command, FunctionFile, MCFunctionAST: ast, MCFunctionCompiler: compiler,
     MCFunctionValidator: validator, MCFunctionFields: fields, MCFunctionPositionFields: positions,
+    MCFunctionItemLibrary: items,
     MCFunctionOrderedPreview: ordered, MCFunctionCBX12Bridge: bridge } = context;
 const directEntry = Command.executeAudioCommand;
 let captured;
 Command.executeAudioCommand = command => { captured = command; };
 const direction = ast.AgentDirection;
-const wool = fields.item('minecraft:orange_wool');
+const wool = items.orangeWool();
 const cases = [
     ['agentMove', [direction.Forward], 'move forward'],
     ['agentTurn', [ast.AgentTurn.Left], 'turn left'],
@@ -64,6 +65,7 @@ const invalid = [
     ['agentGetItemDetail', [1.5], 'AGENT_SLOT'],
     ['agentTransfer', [1, 1, 0], 'AGENT_SLOT'],
     ['agentDrop', [1, 0, direction.Down], 'AGENT_COUNT'],
+    ['agentCollect', [''], 'AGENT_ITEM'],
     ['agentSetItem', [1, undefined, 1, 0], 'AGENT_ITEM'],
     ['agentSetItem', [1, wool, 1, -1], 'AGENT_ITEM_DATA']
 ];
