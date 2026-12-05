@@ -44,6 +44,13 @@ namespace MCFunctionCompiler {
             case MCFunctionAST.CommandKind.Operator:
                 let operator = <MCFunctionAST.OperatorCommand>command;
                 return (operator.grant ? "op " : "deop ") + compilePlayerTarget(operator.target);
+            case MCFunctionAST.CommandKind.PermissionSet:
+                let permission = <MCFunctionAST.PermissionSetCommand>command;
+                let levels = ["visitor", "member", "operator"];
+                return "permission set " + compilePlayerTarget(permission.target) +
+                    (permission.permission == undefined ? "" : " " + levels[permission.permission]);
+            case MCFunctionAST.CommandKind.TakePicture:
+                return compileTakePicture(<MCFunctionAST.TakePictureCommand>command);
             case MCFunctionAST.CommandKind.Recipe:
                 return compileRecipe(<MCFunctionAST.RecipeCommand>command);
             case MCFunctionAST.CommandKind.Place:
@@ -451,6 +458,15 @@ namespace MCFunctionCompiler {
         let start = compilePosition(area.origin);
         if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
         return start + " " + compilePosition(area.end);
+    }
+
+    function compileTakePicture(command: MCFunctionAST.TakePictureCommand): string {
+        let result = "takepicture ";
+        if (command.mode == MCFunctionAST.TakePictureMode.Position)
+            result += compilePosition(command.position) + " ";
+        else if (command.mode == MCFunctionAST.TakePictureMode.Camera)
+            result += compileSelector(command.camera) + " ";
+        return result + compilePlayerTarget(command.player);
     }
 
     function compileScriptDebugger(command: MCFunctionAST.ScriptDebuggerCommand): string {
@@ -865,7 +881,10 @@ namespace MCFunctionCompiler {
     }
 
     function compileTell(command: MCFunctionAST.TellCommand): string {
-        return "tell " + compileSelector(command.target) + " " + command.message;
+        let name = "tell";
+        if (command.alias == MCFunctionAST.TellAlias.Msg) name = "msg";
+        else if (command.alias == MCFunctionAST.TellAlias.W) name = "w";
+        return name + " " + compileSelector(command.target) + " " + command.message;
     }
     function compileTime(command: MCFunctionAST.TimeCommand): string {
         if (command.action == MCFunctionAST.TimeAction.Query) {

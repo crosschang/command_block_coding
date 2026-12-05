@@ -177,6 +177,8 @@
         "src/blocks/loot_blocks.ts",
         "src/blocks/world_search_blocks.ts",
         "src/blocks/session_command_blocks.ts",
+        "src/blocks/education_namespace.ts",
+        "src/blocks/takepicture_blocks.ts",
         "src/blocks/agent_blocks.ts",
         "src/blocks/gametest_blocks.ts",
         "src/blocks/world_setup_blocks.ts",

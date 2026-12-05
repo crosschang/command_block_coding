@@ -355,8 +355,9 @@ namespace MCFunctionBlocks {
     }
 
     /** Simple structured blocks use the common AST and Selector. */
-    export function createTellCommand(target: MCFunctionAST.Selector, message: string): MCFunctionAST.TellCommand {
-        return MCFunctionAST.createTellCommand(target, message);
+    export function createTellCommand(target: MCFunctionAST.Selector, message: string,
+        alias?: MCFunctionAST.TellAlias): MCFunctionAST.TellCommand {
+        return MCFunctionAST.createTellCommand(target, message, alias);
     }
     export function createTimeCommand(action: MCFunctionAST.TimeAction, preset?: MCFunctionAST.TimePreset,
         ticks?: number, queryKind?: MCFunctionAST.TimeQueryKind): MCFunctionAST.TimeCommand {

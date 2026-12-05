@@ -629,14 +629,14 @@ namespace MCFunctionExecuteRun {
     //% group="TELL" weight=110
     //% blockId=mcfunction_execute_run_group_tell
     //% blockNamespace=ExecuteOne
-    //% block="run TELL $target message $message"
+    //% block="run TELL $target message $message || 명령어 $alias"
     //% target.shadow="mcfunction_selector_self"
     //% message.shadow="text" message.defl="Hello!"
-    //% inlineInputMode=external
+    //% inlineInputMode=external expandableArgumentMode="enabled"
     export function tell(target: MCFunctionFields.SelectorValue,
-        message: string): Command.ExecuteRunValue {
+        message: string, alias?: MCFunctionAST.TellAlias): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createTellCommand(
-            target ? target.selector : undefined, message));
+            target ? target.selector : undefined, message, alias));
     }
 
     //% group="TIME" weight=110

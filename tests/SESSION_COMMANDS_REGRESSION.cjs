@@ -12,7 +12,7 @@ vm.runInContext(ts.transpileModule(source, {
     compilerOptions: { target: ts.ScriptTarget.ES5 }
 }).outputText, context);
 const { Command, MCFunctionAST: ast, MCFunctionCompiler: compiler, MCFunctionValidator: validator,
-    MCFunctionExecuteRun: run, MCFunctionFields: fields } = context;
+    MCFunctionExecuteRun: run, MCFunctionFields: fields, MCFunctionPositionFields: positions } = context;
 
 let captured;
 Command.executeAudioCommand = command => { captured = command; };
@@ -20,7 +20,8 @@ Command.executeAudioCommand = command => { captured = command; };
 const event = ast.MobEvent;
 const flag = ast.OptionalCommandFlag;
 const player = fields.namedPlayerTarget('Alex Smith');
-const self = fields.targetSelector(fields.self(fields.noSelectorCondition()));
+const selfSelector = fields.self(fields.noSelectorCondition());
+const self = fields.targetSelector(selfSelector);
 const nearestPlayer = fields.targetSelector(fields.nearestPlayer(fields.noSelectorCondition()));
 const noCondition = fields.noSelectorCondition();
 const agentCondition = fields.addEntityTypeCondition(fields.entity('minecraft:agent'), undefined, noCondition);
@@ -38,6 +39,18 @@ const tutorial = 'github:example/course/intro';
 const payload = '{"message":"수업 시작"}';
 
 const cases = [
+    ['takepicture @s', 'takePicturePlayer', [self]],
+    ['takepicture ~ ~2 ~1 "Alex Smith"', 'takePictureAt', [positions.relative(0, 2, 1), player]],
+    ['takepicture @n[type=minecraft:tripod_camera] @p', 'takePictureWithCamera',
+        [Command.takePictureNearestCamera(), nearestPlayer]],
+    ['permission set @s', 'permissionSet', [self]],
+    ['permission set "Alex Smith" visitor', 'permissionSet', [player, ast.PermissionLevel.Visitor]],
+    ['permission set @p member', 'permissionSet', [nearestPlayer, ast.PermissionLevel.Member]],
+    ['permission set @p operator', 'permissionSet', [nearestPlayer, ast.PermissionLevel.Operator]],
+    ['tell @s Hello!', 'tell', [selfSelector, 'Hello!']],
+    ['tell @s Hello!', 'tell', [selfSelector, 'Hello!', ast.TellAlias.Tell]],
+    ['msg @s 수업 시작', 'tell', [selfSelector, '수업 시작', ast.TellAlias.Msg]],
+    ['w @s Hello again!', 'tell', [selfSelector, 'Hello again!', ast.TellAlias.W]],
     ['codebuilder reset @s', 'codeBuilderReset', [self]],
     ['codebuilder reset "Alex Smith"', 'codeBuilderReset', [player]],
     ['codebuilder navigate @s false ' + lesson + '#tutorial:' + tutorial, 'codeBuilderNavigate',
@@ -99,7 +112,16 @@ for (const [expected, block, args] of cases) {
     if (run[block]) check(run[block](...args).command, expected);
 }
 
+check(ast.createExecuteCommand([{ kind: ast.ExecuteClauseKind.As, target: self.target }],
+    run.tell(selfSelector, 'Private reply', ast.TellAlias.W).command), 'execute as @s run w @s Private reply');
+
 const invalid = [
+    ['PLAYER_TARGET_MISSING', 'takePicturePlayer', []],
+    ['TAKEPICTURE_POSITION', 'takePictureAt', [undefined, self]],
+    ['TAKEPICTURE_CAMERA', 'takePictureWithCamera', [undefined, self]],
+    ['PLAYER_TARGET_MISSING', 'permissionSet', [undefined, ast.PermissionLevel.Member]],
+    ['PERMISSION_LEVEL', 'permissionSet', [self, 99]],
+    ['TELL_ALIAS_INVALID', 'tell', [selfSelector, 'Hello!', 99]],
     ['PLAYER_TARGET_MISSING', 'codeBuilderReset', [undefined]],
     ['CODEBUILDER_URL', 'codeBuilderNavigate', [self, true, '']],
     ['CODEBUILDER_URL', 'codeBuilderNavigate', [self, true, lesson + '\ncodebuilder reset @a']],

@@ -1237,8 +1237,7 @@ namespace MCFunctionFields {
         );
     }
 
-    //% group="Selector Targets"
-    //% blockId=mcfunction_selector_own_agent
+    //% blockId=mcfunction_selector_own_agent blockNamespace=Education group="AGENT SELECTORS"
     //% block="my agent @c $conditions"
     //% conditions.shadow="mcfunction_selector_no_condition"
     export function ownAgent(conditions: SelectorConditionValue): SelectorValue {
@@ -1248,8 +1247,7 @@ namespace MCFunctionFields {
     }
 
     /** 다른 플레이어의 에이전트까지 선택하려면 월드 빌더 권한이 필요합니다. */
-    //% group="Selector Targets"
-    //% blockId=mcfunction_selector_all_agents
+    //% blockId=mcfunction_selector_all_agents blockNamespace=Education group="AGENT SELECTORS"
     //% block="all agents @v $conditions"
     //% conditions.shadow="mcfunction_selector_no_condition"
     export function allAgents(conditions: SelectorConditionValue): SelectorValue {

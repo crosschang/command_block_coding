@@ -112,4 +112,27 @@ namespace MCFunctionAST {
         target: PlayerTarget;
         grant: boolean;
     }
+
+    export enum TakePictureMode { Player, Position, Camera }
+
+    export interface TakePictureCommand extends CommandNode {
+        mode: TakePictureMode;
+        player: PlayerTarget;
+        position?: Position;
+        camera?: Selector;
+    }
+
+    export enum PermissionLevel {
+        //% block="방문자"
+        Visitor,
+        //% block="구성원"
+        Member,
+        //% block="운영자"
+        Operator
+    }
+
+    export interface PermissionSetCommand extends CommandNode {
+        target: PlayerTarget;
+        permission?: PermissionLevel;
+    }
 }

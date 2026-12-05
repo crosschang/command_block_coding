@@ -78,7 +78,9 @@ namespace MCFunctionAST {
         GameTest = 71,
         ScriptDiagnostics = 72,
         ScriptDebugger = 73,
-        ScriptProfiler = 74
+        ScriptProfiler = 74,
+        TakePicture = 75,
+        PermissionSet = 76
     }
 
     export interface CommandNode {

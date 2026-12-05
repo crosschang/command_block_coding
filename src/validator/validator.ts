@@ -1848,6 +1848,10 @@ namespace MCFunctionValidator {
     export function validateTellCommand(command: MCFunctionAST.TellCommand): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
         validatePlayerTarget(command.target, "TELL", issues);
+        if (command.alias != undefined && command.alias !== MCFunctionAST.TellAlias.Tell &&
+            command.alias !== MCFunctionAST.TellAlias.Msg && command.alias !== MCFunctionAST.TellAlias.W) {
+            addIssue(issues, ValidationLevel.Error, "TELL_ALIAS_INVALID", "Choose tell, msg or w.");
+        }
         if (!command.message || command.message.length == 0 || command.message.indexOf("\n") >= 0 ||
             command.message.indexOf("\r") >= 0) {
             addIssue(issues, ValidationLevel.Error, "TELL_MESSAGE_INVALID", "TELL message must be one nonempty line.");
@@ -3260,6 +3264,39 @@ namespace MCFunctionValidator {
         return issues;
     }
 
+    function validateTakePictureCommand(command: MCFunctionAST.TakePictureCommand): ValidationIssue[] {
+        let issues = validatePlayerReference(command.player);
+        switch (command.mode) {
+            case MCFunctionAST.TakePictureMode.Player:
+                break;
+            case MCFunctionAST.TakePictureMode.Position:
+                if (command.position)
+                    appendIssues(issues, validatePosition(command.position));
+                else
+                    addIssue(issues, ValidationLevel.Error, "TAKEPICTURE_POSITION", "Choose a camera position.");
+                break;
+            case MCFunctionAST.TakePictureMode.Camera:
+                if (command.camera)
+                    appendIssues(issues, validateSelector(command.camera));
+                else
+                    addIssue(issues, ValidationLevel.Error, "TAKEPICTURE_CAMERA", "Choose a camera selector.");
+                break;
+            default:
+                addIssue(issues, ValidationLevel.Error, "TAKEPICTURE_MODE", "Choose a takepicture form.");
+        }
+        return issues;
+    }
+
+    function validatePermissionSetCommand(command: MCFunctionAST.PermissionSetCommand): ValidationIssue[] {
+        let issues = validatePlayerReference(command.target);
+        if (command.permission != undefined && command.permission !== MCFunctionAST.PermissionLevel.Visitor &&
+            command.permission !== MCFunctionAST.PermissionLevel.Member &&
+            command.permission !== MCFunctionAST.PermissionLevel.Operator) {
+            addIssue(issues, ValidationLevel.Error, "PERMISSION_LEVEL", "Choose visitor, member or operator.");
+        }
+        return issues;
+    }
+
     function validateScriptDebuggerCommand(command: MCFunctionAST.ScriptDebuggerCommand): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
         switch (command.action) {
@@ -3334,6 +3371,10 @@ namespace MCFunctionValidator {
                 return kickIssues;
             case MCFunctionAST.CommandKind.Operator:
                 return validatePlayerReference((<MCFunctionAST.OperatorCommand>command).target);
+            case MCFunctionAST.CommandKind.PermissionSet:
+                return validatePermissionSetCommand(<MCFunctionAST.PermissionSetCommand>command);
+            case MCFunctionAST.CommandKind.TakePicture:
+                return validateTakePictureCommand(<MCFunctionAST.TakePictureCommand>command);
         }
 
         if (command.kind == MCFunctionAST.CommandKind.Recipe)

@@ -6,7 +6,7 @@ namespace Command {
      * @param url MakeCode 튜토리얼 URL
      * @param language MakeCode 편집기의 표시 언어
      */
-    //% blockId=command_codebuilder_navigate group="CODEBUILDER" weight=110
+    //% blockId=command_codebuilder_navigate blockNamespace=Education group="CODEBUILDER" weight=110
     //% block="CODEBUILDER 튜토리얼 지정 대상 $target | 즉시 열기 $autoOpen | URL $url || 튜토리얼 잠금 $lock | 시작 편집기 $editor | 편집기 표시 언어 $language"
     //% target.shadow="mcfunction_target_selector" autoOpen.shadow="toggleOnOff" autoOpen.defl=true
     //% url.shadow="text" url.defl="" inlineInputMode=external expandableArgumentMode="toggle"
@@ -18,7 +18,7 @@ namespace Command {
     }
 
     /** 지정한 플레이어의 Code Builder 세션을 초기화합니다. */
-    //% blockId=command_codebuilder_reset group="CODEBUILDER" weight=109
+    //% blockId=command_codebuilder_reset blockNamespace=Education group="CODEBUILDER" weight=109
     //% block="CODEBUILDER 초기화 대상 $target"
     //% target.shadow="mcfunction_target_selector"
     export function codeBuilderReset(target: MCFunctionFields.TargetValue): void {
@@ -32,19 +32,19 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createWsServerCommand(serverUri));
     }
 
-    //% blockId=command_resourceuri group="RESOURCEURI" weight=110
+    //% blockId=command_resourceuri blockNamespace=Education group="RESOURCEURI" weight=110
     //% block="RESOURCEURI"
     export function resourceUri(): void {
         Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Show));
     }
 
-    //% blockId=command_resourceuri_clear group="RESOURCEURI" weight=109
+    //% blockId=command_resourceuri_clear blockNamespace=Education group="RESOURCEURI" weight=109
     //% block="RESOURCEURI CLEAR"
     export function resourceUriClear(): void {
         Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Clear));
     }
 
-    //% blockId=command_resourceuri_default group="RESOURCEURI" weight=108
+    //% blockId=command_resourceuri_default blockNamespace=Education group="RESOURCEURI" weight=108
     //% block="RESOURCEURI DEFAULT || URI $uri"
     //% expandableArgumentMode="enabled" uri.shadow="text" uri.defl=""
     export function resourceUriDefault(uri?: string): void {
@@ -52,7 +52,7 @@ namespace Command {
             undefined, uri));
     }
 
-    //% blockId=command_resourceuri_named group="RESOURCEURI" weight=107
+    //% blockId=command_resourceuri_named blockNamespace=Education group="RESOURCEURI" weight=107
     //% block="RESOURCEURI NAMED $name || URI $uri"
     //% expandableArgumentMode="enabled" uri.shadow="text" uri.defl=""
     //% name.shadow="text" name.defl="Lesson"
@@ -118,5 +118,19 @@ namespace Command {
     //% target.shadow="mcfunction_target_named_player"
     export function deop(target: MCFunctionFields.TargetValue): void {
         Command.executeAudioCommand(MCFunctionBlocks.createOperatorCommand(target, false));
+    }
+
+    /** 플레이어의 권한을 설정합니다. 권한 값은 Education의 명령 문법을 따릅니다. */
+    //% blockId=command_permission_set group="PERMISSION" weight=110
+    //% block="PERMISSION SET 플레이어 $target || 권한 $permission"
+    //% target.shadow="mcfunction_target_named_player"
+    //% expandableArgumentMode="enabled"
+    export function permissionSet(target: MCFunctionFields.TargetValue, permission?: MCFunctionAST.PermissionLevel): void {
+        let command: MCFunctionAST.PermissionSetCommand = {
+            kind: MCFunctionAST.CommandKind.PermissionSet,
+            target: target ? target.target : undefined,
+            permission: permission
+        };
+        executeAudioCommand(command);
     }
 }

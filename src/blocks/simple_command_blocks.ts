@@ -128,12 +128,12 @@ namespace Command {
     }
     //% blockId=command_tell
     //% group="TELL" weight=100
-    //% block="TELL $target message $message"
+    //% block="TELL $target message $message || 명령어 $alias"
     //% target.shadow="mcfunction_selector_self"
     //% message.shadow="text" message.defl="Hello!"
-    //% inlineInputMode=external
-    export function tell(target: MCFunctionFields.SelectorValue, message: string): void {
-        executeAudioCommand(MCFunctionBlocks.createTellCommand(target ? target.selector : undefined, message));
+    //% inlineInputMode=external expandableArgumentMode="enabled"
+    export function tell(target: MCFunctionFields.SelectorValue, message: string, alias?: MCFunctionAST.TellAlias): void {
+        executeAudioCommand(MCFunctionBlocks.createTellCommand(target ? target.selector : undefined, message, alias));
     }
     //% blockId=command_time_set_preset
     //% group="TIME" weight=100

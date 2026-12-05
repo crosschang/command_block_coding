@@ -169,7 +169,7 @@ namespace Command {
             this.action = action; this.ability = ability; this.value = value;
         }
     }
-    //% group="ABILITY" weight=100
+    //% blockNamespace=Education group="ABILITY" weight=100
     //% blockId=mcfunction_ability_set
     //% block="set ability $ability to $value"
     //% ability.shadow="text" ability.defl="mayfly"
@@ -177,7 +177,7 @@ namespace Command {
         return new AbilityActionValue(MCFunctionAST.AbilityAction.Set, ability,
             MCFunctionFields.booleanLiteralValue(value));
     }
-    //% group="ABILITY" weight=99
+    //% blockNamespace=Education group="ABILITY" weight=99
     //% blockId=mcfunction_ability_query
     //% block="query abilities || name $ability"
     //% expandableArgumentMode="enabled"
@@ -185,7 +185,7 @@ namespace Command {
     export function abilityQuery(ability?: string): AbilityActionValue {
         return new AbilityActionValue(MCFunctionAST.AbilityAction.Query, ability);
     }
-    //% group="ABILITY" weight=110
+    //% blockNamespace=Education group="ABILITY" weight=110
     //% blockId=command_ability
     //% block="ABILITY player $target action $action"
     //% target.shadow="mcfunction_target_selector"
@@ -196,13 +196,13 @@ namespace Command {
             action ? action.action : <MCFunctionAST.AbilityAction>-1,
             action ? action.ability : undefined, action ? action.value : undefined));
     }
-    //% group="WORLDBUILDER" weight=110
+    //% blockNamespace=Education group="WORLDBUILDER" weight=110
     //% blockId=command_worldbuilder
     //% block="WORLDBUILDER toggle for executor"
     export function worldBuilder(): void {
         executeAudioCommand(MCFunctionBlocks.createWorldBuilderCommand());
     }
-    //% group="IMMUTABLEWORLD" weight=110
+    //% blockNamespace=Education group="IMMUTABLEWORLD" weight=110
     //% blockId=command_immutableworld
     //% block="IMMUTABLEWORLD || value $value"
     //% expandableArgumentMode="enabled"

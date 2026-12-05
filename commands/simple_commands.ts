@@ -1,12 +1,22 @@
 /** First-batch native commands. Structured AST, separate from Preview. */
 namespace MCFunctionAST {
+    export enum TellAlias {
+        //% block="tell"
+        Tell,
+        //% block="msg"
+        Msg,
+        //% block="w"
+        W
+    }
+
     export interface TellCommand extends CommandNode {
         kind: CommandKind;
         target: Selector;
         message: string;
+        alias?: TellAlias;
     }
-    export function createTellCommand(target: Selector, message: string): TellCommand {
-        return {kind: CommandKind.Tell, target: target, message: message};
+    export function createTellCommand(target: Selector, message: string, alias?: TellAlias): TellCommand {
+        return {kind: CommandKind.Tell, target: target, message: message, alias: alias};
     }
     export enum TimeAction { SetPreset = 0, SetTicks = 1, AddTicks = 2, Query = 3 }
     export enum TimeQueryKind { DayTime = 0, GameTime = 1, Day = 2 }
