@@ -105,6 +105,17 @@ namespace MCFunctionOrderedPreview {
     const ACK_ERROR = "cbxo2d_error_";
     const ACK_POLL_PAUSE = 100;
     const ACK_POLL_LIMIT = 13; // first quick poll + 12 standard fallback polls
+    const SLOW_REQUEST_NOTICE_MS = 3000;
+    let progressRequestId = "";
+
+    function startProgressNotice(name: string, id: string): void {
+        progressRequestId = id;
+        loops.runInBackground(function () {
+            loops.pause(SLOW_REQUEST_NOTICE_MS);
+            if (progressRequestId != id) return;
+            MCFunctionPreview.previewSay("INFO [P4O2H_WAITING] Minecraft 응답 대기 중 · " + name);
+        });
+    }
 
     export function setReceiptMode(value: boolean): void {
         if (inFlight) return;
@@ -298,6 +309,8 @@ namespace MCFunctionOrderedPreview {
             loops.pause(attempt == 0 ? 1 : ACK_POLL_PAUSE);
             let status = readAck(id);
             if (status == AckStatus.Submitted) continue;
+            let showProgress = progressRequestId == id;
+            if (showProgress) progressRequestId = "";
             if (ackTransport == AckTransport.Scoreboard) {
                 if (!resetScoreboardAck(id)) {
                     MCFunctionPreview.previewSay("ERROR [P4O2F_SCORE_CLEANUP] id=" + id);
@@ -316,18 +329,20 @@ namespace MCFunctionOrderedPreview {
             MCFunctionPreview.previewSay((status == AckStatus.Done
                 ? "INFO [P4O2D_ACK_DONE] " : status == AckStatus.ZeroResult
                 ? "WARNING [P4O2H_ACK_ZERO_RESULT] " : "ERROR [P4O2D_ACK_ERROR] ") +
-                name + " id=" + id + " poll=" + (attempt + 1));
+                name + " id=" + id + " poll=" + (attempt + 1) +
+                (showProgress && status == AckStatus.Done ? " · 실행 완료" : ""));
             return status;
         }
         // A late server completion after timeout can still change world state.
         // Clear our PENDING participant; the pack may write a late terminal
         // receipt and independently expires Scoreboard results after 2 min.
+        if (progressRequestId == id) progressRequestId = "";
         if (ackTransport == AckTransport.Scoreboard)
             resetScoreboardAck(id);
         else if (ackTransport == AckTransport.PlayerScoreboard)
             resetPlayerScoreboardAck();
-        MCFunctionPreview.previewSay("ERROR [P4O2D_ACK_TIMEOUT] " + name +
-            " id=" + id + " after=" + ACK_POLL_LIMIT + " polls.");
+        MCFunctionPreview.previewSay("WARNING [P4O2D_ACK_TIMEOUT] " + name +
+            " id=" + id + " · 아직 완료 응답을 받지 못했습니다.");
         return AckStatus.Timeout;
     }
 
@@ -341,7 +356,11 @@ namespace MCFunctionOrderedPreview {
 
     export function maxSteps(): number {
         // Zero means no configured command-count cap on the chunked player-ACK route.
-        return receiptMode && ackTransport == AckTransport.PlayerScoreboard ? 0 : LEGACY_MAX_STEPS;
+        return usesChunkTransport() ? 0 : LEGACY_MAX_STEPS;
+    }
+
+    export function usesChunkTransport(): boolean {
+        return receiptMode && ackTransport == AckTransport.PlayerScoreboard;
     }
 
     function encodeUtf16(input: string): string {
@@ -372,6 +391,7 @@ namespace MCFunctionOrderedPreview {
         recordExecutionStage(stage + "_CLOCK_RETURN");
     }
     function chunkFailure(status: AckStatus, reason: string): void {
+        progressRequestId = "";
         lastReceipt = status;
         recordExecutionStage("ERROR " + reason);
         MCFunctionPreview.previewSay("ERROR [P4O2H_CHUNK_" + reason + "] id=" + lastId);
@@ -401,10 +421,60 @@ namespace MCFunctionOrderedPreview {
         for (let i = 0; i < plan.length; i++) n = (n * 31 + plan.charCodeAt(i)) % 2147483647;
         return n;
     }
-    /** Freeze all canonical command strings before the first clock/native yield.
-     * Later edits to AST objects cannot change an assembling request.
-     * World selectors/scores are still evaluated by Minecraft at execution time. */
-    function submitChunk(name: string, nodes: MCFunctionAST.CommandNode[]): void {
+    export interface PreparedChunk {
+        encoded: string;
+        hash: number;
+        steps: number;
+        error: string;
+    }
+
+    /** Preview-only preparation. World arguments are evaluated at execution. */
+    function prepareChunk(nodes: MCFunctionAST.CommandNode[]): PreparedChunk {
+        const payload: PreparedChunk = { encoded: "", hash: 0, steps: 0, error: "" };
+        if (!nodes || nodes.length == 0) {
+            payload.error = "STEP_LIMIT";
+            return payload;
+        }
+        for (let i = 0; i < nodes.length; i++) {
+            let issues = MCFunctionValidator.validateCommand(nodes[i]);
+            if (MCFunctionValidator.hasError(issues)) {
+                payload.error = "VALIDATION";
+                return payload;
+            }
+            let line = MCFunctionCompiler.compileCommand(nodes[i]);
+            if (!line || line != line.trim() || line.charAt(0) == "/" ||
+                line.indexOf("\n") >= 0 || line.indexOf("\r") >= 0 ||
+                line.indexOf("\u0000") >= 0 || line.indexOf("@initiator") >= 0) {
+                payload.error = "BAD_LINE";
+                return payload;
+            }
+            // Only a full line beginning # is a mcfunction comment.
+            // Embedded # (fake player names etc.) is preserved verbatim.
+            if (line.charAt(0) == "#") continue;
+            if (payload.steps > 0) payload.encoded += ".";
+            payload.encoded += encodeUtf16(line);
+            payload.steps++;
+        }
+        if (payload.steps == 0) payload.error = "EMPTY";
+        payload.hash = chunkHash(payload.encoded);
+        return payload;
+    }
+
+    export function prepareFunctionChunk(nodes: MCFunctionAST.CommandNode[]): PreparedChunk {
+        for (let i = 0; i < nodes.length; i++) {
+            if (MCFunctionRuntime.hasDeferredReadback(nodes[i])) return undefined;
+        }
+        const payload = prepareChunk(nodes);
+        if (payload.error) return undefined;
+        return payload;
+    }
+
+    export function submitPrepared(name: string, payload: PreparedChunk, showProgress: boolean): void {
+        submitChunk(name, undefined, payload, showProgress);
+    }
+
+    function submitChunk(name: string, nodes: MCFunctionAST.CommandNode[],
+        prepared: PreparedChunk, showProgress: boolean): void {
         if (inFlight) {
             MCFunctionPreview.previewSay("ERROR [P4O2D_ACK_BUSY] " + name);
             return;
@@ -414,47 +484,21 @@ namespace MCFunctionOrderedPreview {
         nativeFrameIndex = 0;
         lastId = "";
         lastReceipt = AckStatus.Rejected;
-        recordExecutionStage("COMPILE_BEGIN " + name);
-        if (!nodes || nodes.length == 0) {
-            chunkFailure(AckStatus.Rejected, "STEP_LIMIT");
+        if (!prepared) recordExecutionStage("COMPILE_BEGIN " + name);
+        const payload = prepared || prepareChunk(nodes);
+        if (payload.error) {
+            chunkFailure(AckStatus.Rejected, payload.error);
             return;
         }
-        let lines: string[] = [];
-        for (let i = 0; i < nodes.length; i++) {
-            let issues = MCFunctionValidator.validateCommand(nodes[i]);
-            if (MCFunctionValidator.hasError(issues)) {
-                chunkFailure(AckStatus.Rejected, "VALIDATION");
-                return;
-            }
-            let line = MCFunctionCompiler.compileCommand(nodes[i]);
-            if (!line || line != line.trim() || line.charAt(0) == "/" ||
-                line.indexOf("\n") >= 0 || line.indexOf("\r") >= 0 ||
-                line.indexOf("\u0000") >= 0 || line.indexOf("@initiator") >= 0) {
-                chunkFailure(AckStatus.Rejected, "BAD_LINE");
-                return;
-            }
-            // Only a full line beginning # is a mcfunction comment.
-            // Embedded # (fake player names etc.) is preserved verbatim.
-            if (line.charAt(0) == "#") continue;
-            lines.push(line);
-        }
-        if (lines.length == 0) {
-            chunkFailure(AckStatus.Rejected, "EMPTY");
-            return;
-        }
-        recordExecutionStage("COMPILE_RETURN steps=" + lines.length);
-        clockMark("ENTER");
-        recordExecutionStage("ENCODE_BEGIN");
-        let plan = "";
-        for (let i = 0; i < lines.length; i++) {
-            if (i > 0) plan += ".";
-            plan += encodeUtf16(lines[i]);
-        }
-        let hash = chunkHash(plan);
+        recordExecutionStage("COMPILE_RETURN steps=" + payload.steps);
         sequence++;
         if (sequence > 999999) sequence = 1;
         let id = "q" + sessionToken + "_" + sequence;
         lastId = id;
+        if (showProgress) startProgressNotice(name, id);
+        clockMark("ENTER");
+        const plan = payload.encoded;
+        const hash = payload.hash;
         recordExecutionStage("ENCODE_RETURN chars=" + plan.length);
         clockMark("PLAN_READY");
         recordExecutionStage("READBACK_BEGIN");
@@ -491,15 +535,15 @@ namespace MCFunctionOrderedPreview {
     }
 
     /** Fail closed; no fallback to per-line execution after an uncertain submit. */
-    export function submit(name: string, nodes: MCFunctionAST.CommandNode[]): void {
+    export function submit(name: string, nodes: MCFunctionAST.CommandNode[], showProgress = false): void {
         for (let i = 0; nodes && i < nodes.length; i++) {
             if (MCFunctionPreview.skipDeferredReadback(nodes[i])) {
                 markRejected();
                 return;
             }
         }
-        if (receiptMode && ackTransport == AckTransport.PlayerScoreboard) {
-            submitChunk(name, nodes);
+        if (usesChunkTransport()) {
+            submitChunk(name, nodes, undefined, showProgress);
             return;
         }
         trace("SUBMIT_ENTER " + name, "pending");

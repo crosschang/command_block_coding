@@ -35,6 +35,10 @@ namespace FunctionFile {
     let functionValid: boolean[] = [];
     let functionCommands: MCFunctionAST.CommandNode[][] = [];
     let functionPlanComplete: boolean[] = [];
+    let preparedChunks: MCFunctionOrderedPreview.PreparedChunk[] = [];
+    let chunkPreparationScheduled = false;
+    let definitionRevision = 0;
+    let chunkReadyNoticeShown = false;
     let registeredChatFunctionNames: string[] = [];
     let registeredChatDiagnosticNames: string[] = [];
 
@@ -123,7 +127,7 @@ namespace FunctionFile {
      * Invalid definitions also return true so Preview never falls through to an
      * unrelated Behavior Pack function with the same ID.
      */
-    export function runPreview(name: string): boolean {
+    export function runPreview(name: string, showProgress = false): boolean {
         MCFunctionOrderedPreview.recordExecutionStage("RESOLVE " + name);
         for (let i = 0; i < functionNames.length; i++) {
             if (functionNames[i] == name) {
@@ -135,10 +139,15 @@ namespace FunctionFile {
 
                 RuntimeBridge.initializePreview();
                 if (MCFunctionOrderedPreview.isEnabled()) {
+                    const prepared = preparedChunks[i];
+                    if (prepared && MCFunctionOrderedPreview.usesChunkTransport()) {
+                        MCFunctionOrderedPreview.submitPrepared(name, prepared, showProgress);
+                        return true;
+                    }
                     MCFunctionOrderedPreview.recordExecutionStage("FLATTEN_BEGIN " + name);
-                    let ordered = buildOrderedPlan(name);
+                    let ordered = buildOrderedPlan(name, MCFunctionOrderedPreview.maxSteps(), true);
                     MCFunctionOrderedPreview.recordExecutionStage("FLATTEN_RETURN steps=" + (ordered ? ordered.length : 0));
-                    if (ordered) MCFunctionOrderedPreview.submit(name, ordered);
+                    if (ordered) MCFunctionOrderedPreview.submit(name, ordered, showProgress);
                     else MCFunctionOrderedPreview.markRejected();
                     // Never silently fall back to the legacy handler.
                     return true;
@@ -390,17 +399,18 @@ namespace FunctionFile {
      * Preview only, but do not turn legitimate Minecraft recursion into a
      * canonical AST/Validator error.
      */
-    function buildOrderedPlan(name: string): MCFunctionAST.CommandNode[] {
+    function buildOrderedPlan(name: string, limit: number, reportErrors: boolean): MCFunctionAST.CommandNode[] {
         let result: MCFunctionAST.CommandNode[] = [];
         let stack: string[] = [];
-        if (!appendOrdered(name, result, stack)) return undefined;
+        if (!appendOrdered(name, result, stack, limit, reportErrors)) return undefined;
         return result;
     }
 
     function appendOrdered(name: string, result: MCFunctionAST.CommandNode[],
-        stack: string[]): boolean {
+        stack: string[], limit: number, reportErrors: boolean): boolean {
         if (stack.length >= 8 || stack.indexOf(name) >= 0) {
-            MCFunctionPreview.previewSay("ERROR [P4O2C_RECURSIVE] " + name + " cannot be flattened.");
+            if (reportErrors)
+                MCFunctionPreview.previewSay("ERROR [P4O2C_RECURSIVE] " + name + " cannot be flattened.");
             return false;
         }
         let index = -1;
@@ -408,12 +418,13 @@ namespace FunctionFile {
             if (functionNames[i] == name) { index = i; break; }
         }
         if (index < 0) {
-            MCFunctionPreview.previewSay("ERROR [P4O2C_LOCAL_NOT_FOUND] " + name);
+            if (reportErrors) MCFunctionPreview.previewSay("ERROR [P4O2C_LOCAL_NOT_FOUND] " + name);
             return false;
         }
         if (!functionValid[index] || !functionPlanComplete[index]) {
-            MCFunctionPreview.previewSay("ERROR [P4O2C_INCOMPLETE] " + name +
-                " invalid or missing captured AST.");
+            if (reportErrors)
+                MCFunctionPreview.previewSay("ERROR [P4O2C_INCOMPLETE] " + name +
+                    " invalid or missing captured AST.");
             return false;
         }
         stack.push(name);
@@ -428,14 +439,13 @@ namespace FunctionFile {
                     if (functionNames[k] == targetName) { found = true; break; }
                 }
                 if (found) {
-                    if (!appendOrdered(targetName, result, stack)) return false;
+                    if (!appendOrdered(targetName, result, stack, limit, reportErrors)) return false;
                     continue;
                 }
             }
             result.push(node);
-            let limit = MCFunctionOrderedPreview.maxSteps();
             if (limit > 0 && result.length > limit) {
-                MCFunctionPreview.previewSay("ERROR [P4O2C_PLAN_LIMIT] " + name);
+                if (reportErrors) MCFunctionPreview.previewSay("ERROR [P4O2C_PLAN_LIMIT] " + name);
                 return false;
             }
         }
@@ -483,6 +493,9 @@ namespace FunctionFile {
         // Structural errors captured inside a FunctionFile are also inserted into
         // definitionIssues by reportStructureError(), so do not double-count them.
         let valid = !structureError && errorCount == 0;
+        // Chunked Preview emits one ready notice after preparation. The detail
+        // viewer still exposes warnings and information from individual definitions.
+        if (valid && RuntimeBridge.willUseChunkedFunctionPreview()) return;
 
         if (errorCount == 0 && warningCount == 0 && infoCount == 0) {
             MCFunctionPreview.previewSay(name + ": OK.");
@@ -575,7 +588,7 @@ namespace FunctionFile {
                 // Only functionName? and ? show diagnostics.
                 // This avoids delayed tellraw lines interleaving with the
                 // actual function output, without changing Validator policy.
-                runPreview(name);
+                runPreview(name, true);
                 return;
             }
         });
@@ -597,6 +610,10 @@ namespace FunctionFile {
 
     function register(name: string, handler: () => void, valid: boolean,
         commands: MCFunctionAST.CommandNode[], complete: boolean): void {
+        // A later definition can change any caller's flattened local function list.
+        preparedChunks = [];
+        definitionRevision++;
+        scheduleChunkPreparation();
         // If Blocks <-> JavaScript is refreshed, replace an existing definition
         // rather than keeping duplicate entries in our own preview registry.
         for (let i = 0; i < functionNames.length; i++) {
@@ -614,6 +631,36 @@ namespace FunctionFile {
         functionValid.push(valid);
         functionCommands.push(commands);
         functionPlanComplete.push(complete);
+    }
+
+    function scheduleChunkPreparation(): void {
+        if (chunkPreparationScheduled) return;
+        chunkPreparationScheduled = true;
+        loops.runInBackground(function () {
+            // Coalesce consecutive declarations before resolving forward references.
+            let revision = definitionRevision;
+            loops.pause(100);
+            while (revision != definitionRevision) {
+                revision = definitionRevision;
+                loops.pause(100);
+            }
+            chunkPreparationScheduled = false;
+            if (!RuntimeBridge.willUseChunkedFunctionPreview()) return;
+            let anyPrepared = false;
+            for (let i = 0; i < functionNames.length; i++) {
+                const nodes = buildOrderedPlan(functionNames[i], 0, false);
+                if (!nodes) continue;
+                const prepared = MCFunctionOrderedPreview.prepareFunctionChunk(nodes);
+                if (prepared) {
+                    preparedChunks[i] = prepared;
+                    anyPrepared = true;
+                }
+            }
+            if (anyPrepared && !chunkReadyNoticeShown) {
+                chunkReadyNoticeShown = true;
+                MCFunctionPreview.previewSay("INFO [P4O2H_READY] 실행 준비 완료");
+            }
+        });
     }
 
     function reportInvalidFunctionRun(name: string): void {

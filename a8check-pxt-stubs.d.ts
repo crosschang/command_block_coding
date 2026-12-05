@@ -6,6 +6,7 @@ declare const player: {
 };
 declare const loops: {
     forever(handler: () => void): void;
+    runInBackground(handler: () => void): void;
     pause(milliseconds: number): void;
 };
 declare enum TimeQuery { DayTime, GameTime, Day }

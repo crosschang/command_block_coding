@@ -13,7 +13,7 @@ program.emit(undefined,(file,data)=>{if(file.endsWith('.js'))compiled=data});ass
 const receiverPath=process.argv[2];assert(receiverPath,'Pass local BP execution.js path (not included in git)');
 const receiver=fs.readFileSync(receiverPath,'utf8').replace(/^import .*?;\s*$/m,'');
 function fixture(options={}){
- const chats={},out=[],native=[],executed=[],jobs=[],events=[],objectives=new Map(),clockStages=[];
+ const chats={},out=[],native=[],executed=[],jobs=[],background=[],events=[],objectives=new Map(),clockStages=[];
  const world={scoreboard:{getObjective:id=>objectives.get(id),addObjective:id=>{const scores=new Map();const o={getScore:p=>scores.get(p.id||p),setScore:(p,n)=>scores.set(p.id||p,n),removeParticipant:p=>scores.delete(p.id||p)};objectives.set(id,o);return o}}};
  const system={currentTick:100,run:f=>jobs.push(f),runTimeout:()=>{},afterEvents:{scriptEventReceive:{subscribe:f=>events.push(f)}}};
  const p={id:'owner',typeId:'minecraft:player',tags:new Set(),sendMessage:s=>out.push(s),hasTag:t=>p.tags.has(t),addTag:t=>p.tags.add(t),removeTag:t=>p.tags.delete(t),runCommand:line=>{executed.push(line);return {successCount:command(line,true)?1:0}}};
@@ -21,7 +21,7 @@ function fixture(options={}){
  function command(line,fromReceiver=false){
   if(!fromReceiver){native.push(line);assert(line.length<=200,'all submitted native commands <=200 chars');}
   let m=/^scriptevent (\S+) (.*)$/.exec(line);
-  if(m){if(options.failPart&&m[1].endsWith(':part'))return false;events.forEach(f=>f({id:m[1],message:m[2],sourceEntity:p}));assert.equal(executed.length,options.executedBefore||0,'no partial execution');return true;}
+  if(m){if(options.failPart&&m[1].endsWith(':part'))return false;if(options.holdReceipt&&m[1].endsWith(':commit'))return true;events.forEach(f=>f({id:m[1],message:m[2],sourceEntity:p}));assert.equal(executed.length,options.executedBefore||0,'no partial execution');return true;}
   if(line.startsWith('tellraw ')){out.push(line);return true}
   if(line.startsWith('say ')){out.push(line);return true}
   m=/^scoreboard players (set|add|test|reset) (\S+) (\S+)(?: (-?\d+)(?: (-?\d+))?)?$/.exec(line);
@@ -40,10 +40,11 @@ function fixture(options={}){
   throw Error('unexpected command '+line);
  }
  function flush(){while(jobs.length){system.currentTick++;jobs.shift()()}}
- const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native);return system.currentTick}},loops:{pause:()=>flush(),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
+ function flushBackground(){while(background.length)background.shift()()}
+ const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native,flushBackground);return system.currentTick}},loops:{pause:()=>flush(),runInBackground:f=>background.push(f),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
  vm.runInContext(receiver,ctx);flush();world.scoreboard.addObjective('cbx_ff1');
  vm.runInContext(compiled,ctx);assert.equal(executed.length,0,'definition capture never executes authored commands');
- return{ctx,chats,out,native,executed,clockStages,p,objectives,flush,run(name){options.executedBefore=executed.length;chats[name]();flush();return ctx.MCFunctionOrderedPreview.lastAckStatus()}};
+ return{ctx,chats,out,native,executed,clockStages,p,objectives,flush,flushBackground,run(name){options.executedBefore=executed.length;chats[name]();flush();return ctx.MCFunctionOrderedPreview.lastAckStatus()}};
 }
 const f=fixture();assert.equal(f.run('ffready'),2);assert.equal(f.run('ffreset'),2);assert.equal(f.executed.length,4);
 const before=f.executed.length;assert.equal(f.run('ffflow'),2,f.out.join('\n'));
@@ -63,5 +64,50 @@ const largeBegin=f.native.filter(s=>s.startsWith('scriptevent cbxp4o2h:begin '))
 const cap=fixture();cap.ctx.RuntimeBridge.initializePreview();cap.ctx.MCFunctionOrderedPreview.submit('long_line',[cap.ctx.MCFunctionAST.createSayCommand('x'.repeat(360))]);assert.equal(cap.ctx.MCFunctionOrderedPreview.lastAckStatus(),2);assert.equal(cap.executed.length,1,'single command encoded >1400 accepted');
 const comments=fixture();comments.ctx.RuntimeBridge.initializePreview();comments.ctx.MCFunctionOrderedPreview.submit('comments',[comments.ctx.MCFunctionAST.createRawCommand('# full line comment'),comments.ctx.MCFunctionAST.createSayCommand('HASH # preserved')]);assert.equal(comments.ctx.MCFunctionOrderedPreview.lastAckStatus(),2);assert.deepEqual(comments.executed,['say HASH # preserved']);
 const integrity=fixture();integrity.ctx.RuntimeBridge.initializePreview();integrity.ctx.MCFunctionOrderedPreview.submit('bad_line',[integrity.ctx.MCFunctionAST.createRawCommand('say a\nb')]);assert.equal(integrity.ctx.MCFunctionOrderedPreview.lastAckStatus(),7);assert.equal(integrity.executed.length,0);
+
+const prepared=fixture();
+vm.runInContext(`
+    FunctionFile.define("caller", function () { Command.mcFunction("target") })
+    FunctionFile.define("target", function () { Command.say("ORIGINAL") })
+`,prepared.ctx);
+prepared.flushBackground();
+assert.equal(prepared.out.filter(s=>s.includes("P4O2H_READY")).length,1);
+assert.equal(prepared.executed.length,0,"preparation never executes the authored commands");
+const compile=prepared.ctx.MCFunctionCompiler.compileCommand;
+prepared.ctx.MCFunctionCompiler.compileCommand=()=>{throw Error("must reuse prepared packet")};
+assert.equal(prepared.run("caller"),2);
+prepared.flushBackground();
+assert.deepEqual(prepared.executed,["say ORIGINAL"]);
+assert(prepared.out.some(s=>s.includes("ACK_DONE")&&s.includes("실행 완료")));
+assert(!prepared.out.some(s=>s.includes("P4O2H_WAITING")));
+prepared.ctx.MCFunctionCompiler.compileCommand=compile;
+vm.runInContext('FunctionFile.define("target", function () { Command.say("REDEFINED") })',prepared.ctx);
+assert.equal(prepared.run("caller"),2,"a request before the second preparation still sees the latest definition");
+prepared.flushBackground();
+assert.equal(prepared.run("caller"),2);
+assert.deepEqual(prepared.executed,["say ORIGINAL","say REDEFINED","say REDEFINED"]);
+assert.equal(prepared.out.filter(s=>s.includes("P4O2H_READY")).length,1);
+
+let ranTimer=false;
+const delayed=fixture({onClock(_ctx,_native,runTimers){
+ if(ranTimer)return;
+ ranTimer=true;
+ runTimers();
+}});
+delayed.flushBackground();
+assert.equal(delayed.run("ffready"),2);
+delayed.flushBackground();
+assert.equal(delayed.out.filter(s=>s.includes("P4O2H_WAITING")).length,1);
+assert(delayed.out.findIndex(s=>s.includes("P4O2H_WAITING")) < delayed.out.findIndex(s=>s.includes("ACK_DONE")));
+assert.equal(delayed.run("fffalse"),9);
+assert(!delayed.out.some(s=>s.includes("ACK_ZERO_RESULT")&&s.includes("실행 완료")));
+
+const pending=fixture({holdReceipt:true});
+pending.flushBackground();
+assert.equal(pending.run("ffready"),4);
+pending.flushBackground();
+assert(pending.out.some(s=>s.includes("WARNING [P4O2D_ACK_TIMEOUT]")&&s.includes("아직 완료 응답을 받지 못했습니다")));
+assert(!pending.out.some(s=>s.includes("실행 완료")||s.includes("P4O2H_WAITING")));
+assert.equal(pending.native.filter(s=>s.startsWith("scriptevent cbxp4o2h:commit ")).length,1);
 fs.rmSync(temp,{recursive:true,force:true});
 console.log('PASS TypeScript 5.9 ES5 compile + full public FunctionFile/Command path + real local BP receiver/mock Minecraft: definition capture, local call flattening, five-command flow, # fake scores=17, three-level execute, ACK2/9, six ON points/request, query-free status, frozen inputs/re-entry, incomplete-send failure, 66-command >1400 plan, one long command, full-line comment/embedded # preservation, malformed line rejection. max native chars='+Math.max(...f.native.map(s=>s.length))+'; large frames='+largeBegin[3]+' encoded='+largeBegin[4]+'. PXT and in-game integration pending.');

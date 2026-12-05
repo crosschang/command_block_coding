@@ -15,6 +15,11 @@ namespace RuntimeBridge {
         select(Transport.NativePlayerAck);
     }
 
+    export function willUseChunkedFunctionPreview(): boolean {
+        return !previewConfigured ||
+            (MCFunctionOrderedPreview.isEnabled() && MCFunctionOrderedPreview.usesChunkTransport());
+    }
+
     export enum Transport {
         //% block="MakeCode original (bridge OFF)"
         Original = 0,
