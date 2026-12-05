@@ -3369,8 +3369,13 @@ namespace MCFunctionValidator {
                 if (!validSingleLineArgument(kick.reason))
                     addIssue(kickIssues, ValidationLevel.Error, "KICK_REASON", "Enter a nonempty single-line reason.");
                 return kickIssues;
-            case MCFunctionAST.CommandKind.Operator:
-                return validatePlayerReference((<MCFunctionAST.OperatorCommand>command).target);
+            case MCFunctionAST.CommandKind.Operator: {
+                let operator = <MCFunctionAST.OperatorCommand>command;
+                let issues = validatePlayerReference(operator.target);
+                if (operator.grant !== true && operator.grant !== false)
+                    addIssue(issues, ValidationLevel.Error, "OPERATOR_ACTION", "Choose whether to grant or revoke operator permissions.");
+                return issues;
+            }
             case MCFunctionAST.CommandKind.PermissionSet:
                 return validatePermissionSetCommand(<MCFunctionAST.PermissionSetCommand>command);
             case MCFunctionAST.CommandKind.TakePicture:

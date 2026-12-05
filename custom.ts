@@ -343,11 +343,39 @@ namespace Command {
     }
 
     /**
+     * 엔티티를 소환합니다. 방향을 지정할 때 위치를 생략하면 현재 위치를 사용합니다.
+     * @param spawnEvent 생성 이벤트를 쓰려면 회전이나 바라볼 대상을 지정하세요.
+     */
+    //% blockId=mcfunction_summon_unified
+    //% group="SUMMON" weight=110
+    //% block="SUMMON 엔티티 $entity || 이름표 $nameTag | 위치 $spawnPosition | 방향 $orientation | 생성 이벤트 $spawnEvent"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% entity.shadow="mcfunction_entity_custom_id" spawnPosition.shadow="mcfunction_position_relative"
+    //% orientation.shadow="mcfunction_summon_orientation_none"
+    //% nameTag.shadow="text" nameTag.defl="" spawnEvent.shadow="text" spawnEvent.defl=""
+    export function summon(
+        entity: MCFunctionFields.EntityValue,
+        nameTag?: string,
+        spawnPosition?: MCFunctionPositionFields.PositionValue,
+        orientation?: SummonOrientationValue,
+        spawnEvent?: string
+    ): void {
+        if (spawnEvent || (orientation && orientation.orientation.kind !== MCFunctionAST.SummonOrientationKind.None)) {
+            summonAdvanced(
+                entity, spawnPosition || MCFunctionPositionFields.relative(0, 0, 0),
+                orientation || summonNoOrientation(), spawnEvent, nameTag
+            );
+        } else {
+            summonSimple(entity, nameTag, spawnPosition);
+        }
+    }
+
+    /**
      * Simple summon form.
      * Optional arguments expand in Bedrock syntax order: name tag, then position.
      * Empty name is omitted, so position-only syntax remains possible.
      */
-    //% blockId=mcfunction_summon_simple
+    //% blockId=mcfunction_summon_simple blockHidden=true
     //% group="SUMMON" weight=100
     //% block="SUMMON entity $entity || name $nameTag at $spawnPosition"
     //% expandableArgumentMode="enabled"
@@ -376,7 +404,7 @@ namespace Command {
      * A visible `no orientation` reporter represents the intentional no-orientation case;
      * a physically empty Orientation socket is a validation ERROR.
      */
-    //% blockId=mcfunction_summon_advanced
+    //% blockId=mcfunction_summon_advanced blockHidden=true
     //% group="SUMMON" weight=90
     //% block="SUMMON ADVANCED entity $entity at $spawnPosition orientation $orientation || spawn event $spawnEvent name $nameTag"
     //% expandableArgumentMode="enabled"

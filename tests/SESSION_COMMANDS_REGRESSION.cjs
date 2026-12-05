@@ -23,6 +23,7 @@ const player = fields.namedPlayerTarget('Alex Smith');
 const selfSelector = fields.self(fields.noSelectorCondition());
 const self = fields.targetSelector(selfSelector);
 const nearestPlayer = fields.targetSelector(fields.nearestPlayer(fields.noSelectorCondition()));
+const operatorAction = Command.OperatorAction;
 const noCondition = fields.noSelectorCondition();
 const agentCondition = fields.addEntityTypeCondition(fields.entity('minecraft:agent'), undefined, noCondition);
 const nearestAgent = fields.nearestEntity(agentCondition).selector;
@@ -39,6 +40,11 @@ const tutorial = 'github:example/course/intro';
 const payload = '{"message":"수업 시작"}';
 
 const cases = [
+    ['takepicture @s', 'takePicture', [self]],
+    ['takepicture ~ ~2 ~1 "Alex Smith"', 'takePicture',
+        [player, Command.takePictureSourcePosition(positions.relative(0, 2, 1))]],
+    ['takepicture @n[type=minecraft:tripod_camera] @p', 'takePicture',
+        [nearestPlayer, Command.takePictureSourceCamera(Command.takePictureNearestCamera())]],
     ['takepicture @s', 'takePicturePlayer', [self]],
     ['takepicture ~ ~2 ~1 "Alex Smith"', 'takePictureAt', [positions.relative(0, 2, 1), player]],
     ['takepicture @n[type=minecraft:tripod_camera] @p', 'takePictureWithCamera',
@@ -95,6 +101,8 @@ const cases = [
     ['scriptevent lesson:start ' + payload, 'scriptEvent', ['lesson:start', payload]],
     ['me is ready to start', 'me', ['is ready to start']],
     ['kick "Alex Smith" Session ended', 'kick', [player, 'Session ended']],
+    ['op "Alex Smith"', 'setOperator', [player, operatorAction.Grant]],
+    ['deop "Alex Smith"', 'setOperator', [player, operatorAction.Revoke]],
     ['op "Alex Smith"', 'op', [player]],
     ['deop "Alex Smith"', 'deop', [player]]
 ];
@@ -116,6 +124,9 @@ check(ast.createExecuteCommand([{ kind: ast.ExecuteClauseKind.As, target: self.t
     run.tell(selfSelector, 'Private reply', ast.TellAlias.W).command), 'execute as @s run w @s Private reply');
 
 const invalid = [
+    ['PLAYER_TARGET_MISSING', 'takePicture', []],
+    ['TAKEPICTURE_POSITION', 'takePicture', [self, Command.takePictureSourcePosition()]],
+    ['TAKEPICTURE_CAMERA', 'takePicture', [self, Command.takePictureSourceCamera()]],
     ['PLAYER_TARGET_MISSING', 'takePicturePlayer', []],
     ['TAKEPICTURE_POSITION', 'takePictureAt', [undefined, self]],
     ['TAKEPICTURE_CAMERA', 'takePictureWithCamera', [undefined, self]],
@@ -147,6 +158,7 @@ const invalid = [
     ['SCRIPTEVENT_MESSAGE', 'scriptEvent', ['lesson:start', 'x'.repeat(2049)]],
     ['ME_MESSAGE', 'me', ['ready\nstart']],
     ['KICK_REASON', 'kick', [player, '']],
+    ['OPERATOR_ACTION', 'setOperator', [player, 99]],
     ['PLAYER_TARGET_MISSING', 'op', [undefined]],
     ['PLAYER_TARGET_USE_SELECTOR', 'deop', [fields.namedPlayerTarget('@a')]]
 ];
@@ -159,3 +171,41 @@ for (const [code, block, args] of invalid) {
 }
 
 console.log('PASS: ' + cases.length + ' command cases and ' + invalid.length + ' invalid inputs.');
+
+context.MCFunctionPreview.executeSummon = command => { captured = command; };
+const zombie = fields.entity('minecraft:zombie');
+const offset = positions.relative(0, 2, 1);
+const origin = positions.relative(0, 0, 0);
+const noOrientation = Command.summonNoOrientation();
+const facing = Command.summonFacingEntityOption(fields.nearestPlayer(noCondition));
+const rotation = Command.summonRotation(context.MCFunctionRotationFields.relative(90, 0));
+
+const summonCases = [
+    ['summon minecraft:zombie', [zombie], () => Command.summonSimple(zombie)],
+    ['summon minecraft:zombie "경비병"', [zombie, '경비병'],
+        () => Command.summonSimple(zombie, '경비병')],
+    ['summon minecraft:zombie ~ ~2 ~1', [zombie, '', offset],
+        () => Command.summonSimple(zombie, '', offset)],
+    ['summon minecraft:zombie "경비병" ~ ~2 ~1', [zombie, '경비병', offset, noOrientation],
+        () => Command.summonAdvanced(zombie, offset, noOrientation, '', '경비병')],
+    ['summon minecraft:zombie ~ ~ ~ facing @p " " "경비병"', [zombie, '경비병', undefined, facing],
+        () => Command.summonAdvanced(zombie, origin, facing, '', '경비병')],
+    ['summon minecraft:zombie ~ ~2 ~1 facing @p', [zombie, '', offset, facing],
+        () => Command.summonAdvanced(zombie, offset, facing)],
+    ['summon minecraft:zombie ~ ~2 ~1 ~90 ~ minecraft:as_baby "경비병"',
+        [zombie, '경비병', offset, rotation, 'minecraft:as_baby'],
+        () => Command.summonAdvanced(zombie, offset, rotation, 'minecraft:as_baby', '경비병')]
+];
+
+for (const [expected, args, legacy] of summonCases) {
+    captured = undefined;
+    legacy();
+    check(captured, expected);
+    captured = undefined;
+    Command.summon(...args);
+    check(captured, expected);
+}
+
+Command.summon(zombie, '', offset, noOrientation, 'minecraft:as_baby');
+assert.ok(validator.validateCommand(captured).some(issue => issue.code === 'SUMMON_ORIENTATION_REQUIRED_FOR_EVENT'));
+console.log('PASS: ' + summonCases.length + ' matching SUMMON outputs and spawn-event validation.');

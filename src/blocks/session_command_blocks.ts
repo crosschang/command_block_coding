@@ -106,14 +106,35 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createKickCommand(target, reason));
     }
 
-    //% blockId=command_op group="OP / DEOP" weight=110
+    export enum OperatorAction {
+        //% block="부여"
+        Grant,
+        //% block="해제"
+        Revoke
+    }
+
+    /** 지정한 플레이어에게 운영자 권한을 부여하거나 해제합니다. */
+    //% blockId=command_operator_unified group="OP / DEOP" weight=111
+    //% block="OP / DEOP 플레이어 $target 운영자 권한 $action"
+    //% target.shadow="mcfunction_target_named_player" action.defl=Command.OperatorAction.Grant
+    export function setOperator(target: MCFunctionFields.TargetValue, action: OperatorAction): void {
+        let grant: boolean = undefined;
+        if (action === OperatorAction.Grant) {
+            grant = true;
+        } else if (action === OperatorAction.Revoke) {
+            grant = false;
+        }
+        executeAudioCommand(MCFunctionBlocks.createOperatorCommand(target, grant));
+    }
+
+    //% blockId=command_op group="OP / DEOP" weight=110 blockHidden=true
     //% block="OP player $target"
     //% target.shadow="mcfunction_target_named_player"
     export function op(target: MCFunctionFields.TargetValue): void {
         Command.executeAudioCommand(MCFunctionBlocks.createOperatorCommand(target, true));
     }
 
-    //% blockId=command_deop group="OP / DEOP" weight=109
+    //% blockId=command_deop group="OP / DEOP" weight=109 blockHidden=true
     //% block="DEOP player $target"
     //% target.shadow="mcfunction_target_named_player"
     export function deop(target: MCFunctionFields.TargetValue): void {
