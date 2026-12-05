@@ -49,12 +49,30 @@ namespace MCFunctionRuntime {
         return automatic;
     }
 
+    /** Commands whose blocks can be generated before their live readback is implemented. */
+    export function hasDeferredReadback(command: MCFunctionAST.CommandNode): boolean {
+        let seen: MCFunctionAST.CommandNode[] = [];
+        while (command && command.kind === MCFunctionAST.CommandKind.Execute) {
+            if (seen.indexOf(command) >= 0) return false;
+            seen.push(command);
+            command = (<MCFunctionAST.ExecuteCommand>command).run;
+        }
+        if (!command) return false;
+        return command.kind === MCFunctionAST.CommandKind.WeatherQuery ||
+            command.kind === MCFunctionAST.CommandKind.ListPlayers ||
+            command.kind === MCFunctionAST.CommandKind.PackStack ||
+            command.kind === MCFunctionAST.CommandKind.TestFor ||
+            (command.kind === MCFunctionAST.CommandKind.InputPermission &&
+                (<MCFunctionAST.InputPermissionCommand>command).query === true);
+    }
+
     /**
      * Read-only evidence category. Never changes a command or its export.
      * Return conservative classifications instead of asserting blanket PASS.
      */
     export function classify(command: MCFunctionAST.CommandNode): EvidenceClass {
         if (!command) return EvidenceClass.ReviewNeeded;
+        if (hasDeferredReadback(command)) return EvidenceClass.ReadbackPending;
 
         if (command.kind == MCFunctionAST.CommandKind.Execute) {
             return EvidenceClass.BridgeRequired;

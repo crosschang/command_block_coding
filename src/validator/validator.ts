@@ -1904,9 +1904,21 @@ namespace MCFunctionValidator {
         validatePlayerTarget(command.target, "INPUTPERMISSION", issues);
         if (command.permission < 0 || command.permission > 10 || command.permission != Math.floor(command.permission))
             addIssue(issues, ValidationLevel.Error, "INPUTPERMISSION_TYPE_INVALID", "Invalid permission.");
-        if (command.state != MCFunctionAST.InputPermissionState.Enabled &&
+        if ((command.query !== true || command.state != undefined) &&
+            command.state != MCFunctionAST.InputPermissionState.Enabled &&
             command.state != MCFunctionAST.InputPermissionState.Disabled)
             addIssue(issues, ValidationLevel.Error, "INPUTPERMISSION_STATE_INVALID", "Invalid state.");
+        return issues;
+    }
+
+    function validatePackStackCommand(command: MCFunctionAST.PackStackCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (command.stackType !== MCFunctionAST.PackStackType.Server && command.stackType !== MCFunctionAST.PackStackType.Client)
+            addIssue(issues, ValidationLevel.Error, "PACKSTACK_TYPE_INVALID", "Choose a server or client pack stack.");
+        if (command.details != undefined && command.details !== MCFunctionAST.PackStackDetails.Default &&
+            command.details !== MCFunctionAST.PackStackDetails.Verbose &&
+            command.details !== MCFunctionAST.PackStackDetails.VerboseWithoutVanilla)
+            addIssue(issues, ValidationLevel.Error, "PACKSTACK_DETAILS_INVALID", "Choose valid pack stack details.");
         return issues;
     }
 
@@ -2948,6 +2960,39 @@ namespace MCFunctionValidator {
         return issues;
     }
 
+    function validateTestFor(check: MCFunctionAST.TestForCheck): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (!check) {
+            addIssue(issues, ValidationLevel.Error, "TESTFOR_KIND_INVALID", "Choose a TESTFOR check.");
+            return issues;
+        }
+
+        switch (check.kind) {
+            case MCFunctionAST.TestForKind.Entity:
+                return validatePlayerReference(check.target, true);
+            case MCFunctionAST.TestForKind.Block:
+                if (check.position) appendIssues(issues, validatePosition(check.position));
+                else addIssue(issues, ValidationLevel.Error, "TESTFORBLOCK_POSITION_REQUIRED", "Choose the block position.");
+                if (!isSafeIdToken(check.blockId))
+                    addIssue(issues, ValidationLevel.Error, "TESTFORBLOCK_ID_INVALID", "Enter a block ID.");
+                else
+                    validateBlockRegistryId(check.blockId, issues);
+                if (check.blockStates) appendIssues(issues, validateBlockStates(check.blockStates, check.blockId));
+                break;
+            case MCFunctionAST.TestForKind.Blocks:
+                validateAreaPosition(check.begin, issues);
+                validateAreaPosition(check.end, issues);
+                validateAreaPosition(check.destination, issues);
+                if (check.scan != undefined && check.scan !== MCFunctionAST.ExecuteScan.All &&
+                    check.scan !== MCFunctionAST.ExecuteScan.Masked)
+                    addIssue(issues, ValidationLevel.Error, "TESTFORBLOCKS_SCAN_INVALID", "Choose all or masked.");
+                break;
+            default:
+                addIssue(issues, ValidationLevel.Error, "TESTFOR_KIND_INVALID", "Choose a TESTFOR check.");
+        }
+        return issues;
+    }
+
     function validateAreaName(name: string, issues: ValidationIssue[]): void {
         if (!name || !name.trim() || hasControlCharacters(name))
             addIssue(issues, ValidationLevel.Error, "TICKINGAREA_NAME_INVALID", "Enter a nonempty ticking area name on one line.");
@@ -3328,6 +3373,17 @@ namespace MCFunctionValidator {
 
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.WeatherQuery:
+            case MCFunctionAST.CommandKind.ListPlayers:
+                return [];
+            case MCFunctionAST.CommandKind.PackStack:
+                return validatePackStackCommand(<MCFunctionAST.PackStackCommand>command);
+            case MCFunctionAST.CommandKind.Remove:
+                let target = (<MCFunctionAST.RemoveCommand>command).target;
+                if (target) return validateSelector(target);
+                return [{ level: ValidationLevel.Error, code: "REMOVE_TARGET_REQUIRED", message: "Choose an entity selector." }];
+            case MCFunctionAST.CommandKind.TestFor:
+                return validateTestFor((<MCFunctionAST.TestForCommand>command).check);
             case MCFunctionAST.CommandKind.GameTest:
                 return validateGameTestCommand(<MCFunctionAST.GameTestCommand>command);
             case MCFunctionAST.CommandKind.ScriptDiagnostics:

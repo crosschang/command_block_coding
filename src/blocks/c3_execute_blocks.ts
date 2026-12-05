@@ -39,6 +39,7 @@ namespace Command {
     }
     /** The same route as other Command AST blocks; legacy OFF stays unchanged. */
     function executeC3ThroughRuntime(command: MCFunctionAST.ExecuteCommand): void {
+        if (MCFunctionPreview.skipDeferredReadback(command)) return;
         // P2c-3: preserve existing Execute AST.
         if (MCFunctionTagListDirect.tryDisplay(command)) return;
         if (MCFunctionRuntime.resolve(command) == MCFunctionRuntime.Route.Bridge) {

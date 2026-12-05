@@ -15,6 +15,7 @@ const { Command, MCFunctionAST: ast, MCFunctionCompiler: compiler, MCFunctionVal
     MCFunctionExecuteRun: run, MCFunctionFields: fields, MCFunctionPositionFields: positions } = context;
 
 let captured;
+const executeAudioCommand = Command.executeAudioCommand;
 Command.executeAudioCommand = command => { captured = command; };
 
 const event = ast.MobEvent;
@@ -40,6 +41,12 @@ const tutorial = 'github:example/course/intro';
 const payload = '{"message":"수업 시작"}';
 
 const cases = [
+    ['remove @c', 'removeEntity', [fields.ownAgent(noCondition)]],
+    ['remove @v', 'removeEntity', [fields.allAgents(noCondition)]],
+    ['remove @e[type=minecraft:agent]', 'removeEntity', [fields.allEntities(agentCondition)]],
+    ['weather rain 42', 'weatherSet', [Command.WeatherChoice.Rain, Command.weatherDuration(42)]],
+    ['inputpermission set @s camera enabled', 'inputPermissionSet',
+        [selfSelector, Command.InputPermissionChoice.Camera, Command.InputStateChoice.Enabled]],
     ['takepicture @s', 'takePicture', [self]],
     ['takepicture ~ ~2 ~1 "Alex Smith"', 'takePicture',
         [player, Command.takePictureSourcePosition(positions.relative(0, 2, 1))]],
@@ -124,6 +131,21 @@ check(ast.createExecuteCommand([{ kind: ast.ExecuteClauseKind.As, target: self.t
     run.tell(selfSelector, 'Private reply', ast.TellAlias.W).command), 'execute as @s run w @s Private reply');
 
 const invalid = [
+    ['REMOVE_TARGET_REQUIRED', 'removeEntity', []],
+    ['TESTFOR_KIND_INVALID', 'testFor', []],
+    ['PLAYER_TARGET_MISSING', 'testFor', [Command.testForEntityCheck()]],
+    ['TESTFORBLOCK_POSITION_REQUIRED', 'testFor', [Command.testForBlockCheck(undefined, fields.block('minecraft:stone'))]],
+    ['TESTFORBLOCK_ID_INVALID', 'testFor', [Command.testForBlockCheck(positions.relative(0, 0, 0), fields.block('bad id'))]],
+    ['AREA_POSITION_REQUIRED', 'testFor', [Command.testForBlocksCheck(positions.absolute(0, 64, 0))]],
+    ['TESTFORBLOCKS_SCAN_INVALID', 'testFor', [Command.testForBlocksCheck(
+        positions.absolute(0, 64, 0), positions.absolute(2, 64, 2), positions.absolute(10, 64, 0), 99)]],
+    ['INPUTPERMISSION_STATE_INVALID', 'inputPermissionSet',
+        [selfSelector, Command.InputPermissionChoice.Camera]],
+    ['INPUTPERMISSION_TARGET_REQUIRED', 'inputPermissionQuery', [undefined, Command.InputPermissionChoice.Camera]],
+    ['INPUTPERMISSION_TYPE_INVALID', 'inputPermissionQuery', [selfSelector, 99]],
+    ['INPUTPERMISSION_STATE_INVALID', 'inputPermissionQuery', [selfSelector, Command.InputPermissionChoice.Camera, 99]],
+    ['PACKSTACK_TYPE_INVALID', 'packStack', [99]],
+    ['PACKSTACK_DETAILS_INVALID', 'packStack', [ast.PackStackType.Server, 99]],
     ['PLAYER_TARGET_MISSING', 'takePicture', []],
     ['TAKEPICTURE_POSITION', 'takePicture', [self, Command.takePictureSourcePosition()]],
     ['TAKEPICTURE_CAMERA', 'takePicture', [self, Command.takePictureSourceCamera()]],
@@ -209,3 +231,79 @@ for (const [expected, args, legacy] of summonCases) {
 Command.summon(zombie, '', offset, noOrientation, 'minecraft:as_baby');
 assert.ok(validator.validateCommand(captured).some(issue => issue.code === 'SUMMON_ORIENTATION_REQUIRED_FOR_EVENT'));
 console.log('PASS: ' + summonCases.length + ' matching SUMMON outputs and spawn-event validation.');
+
+const blockStates = context.MCFunctionBlockStateFields;
+const testForArea = [positions.absolute(0, 64, 0), positions.absolute(2, 64, 2), positions.absolute(10, 64, 0)];
+const testForPosition = positions.relative(0, -1, 0);
+const testForLog = fields.block('minecraft:oak_log');
+const horizontalLog = blockStates.text('pillar_axis', 'x', blockStates.none());
+const deferred = [
+    ['testfor @p', 'testFor', [Command.testForEntityCheck(Command.testForNearestPlayer())]],
+    ['testfor "Alex Smith"', 'testFor', [Command.testForEntityCheck(player)]],
+    ['testfor @e[type=minecraft:agent]', 'testFor',
+        [Command.testForEntityCheck(fields.targetSelector(fields.allEntities(agentCondition)))]],
+    ['testforblock ~ ~-1 ~ minecraft:stone', 'testFor',
+        [Command.testForBlockCheck(testForPosition, fields.block('minecraft:stone'), blockStates.none())]],
+    ['testforblock ~ ~-1 ~ minecraft:oak_log ["pillar_axis"="x"]', 'testFor',
+        [Command.testForBlockCheck(testForPosition, testForLog, horizontalLog)]],
+    ['testforblocks 0 64 0 2 64 2 10 64 0', 'testFor', [Command.testForBlocksCheck(...testForArea)]],
+    ['testforblocks 0 64 0 2 64 2 10 64 0 all', 'testFor',
+        [Command.testForBlocksCheck(...testForArea, Command.TestForScanChoice.All)]],
+    ['testforblocks 0 64 0 2 64 2 10 64 0 masked', 'testFor',
+        [Command.testForBlocksCheck(...testForArea, Command.TestForScanChoice.Masked)]],
+    ['weather query', 'weatherQuery', []],
+    ['inputpermission query @s camera', 'inputPermissionQuery', [selfSelector, Command.InputPermissionChoice.Camera]],
+    ['inputpermission query @s movement enabled', 'inputPermissionQuery',
+        [selfSelector, Command.InputPermissionChoice.Movement, Command.InputStateChoice.Enabled]],
+    ['inputpermission query @s movement disabled', 'inputPermissionQuery',
+        [selfSelector, Command.InputPermissionChoice.Movement, Command.InputStateChoice.Disabled]],
+    ['list', 'listPlayers', []],
+    ['packstack server', 'packStack', [ast.PackStackType.Server]],
+    ['packstack client', 'packStack', [ast.PackStackType.Client, ast.PackStackDetails.Default]],
+    ['packstack server verbose', 'packStack', [ast.PackStackType.Server, ast.PackStackDetails.Verbose]],
+    ['packstack client verbose exclude-vanilla', 'packStack',
+        [ast.PackStackType.Client, ast.PackStackDetails.VerboseWithoutVanilla]]
+];
+
+const { FunctionFile, MCFunctionPreview: preview, MCFunctionRuntime: runtime, MCFunctionOrderedPreview: ordered } = context;
+Command.executeAudioCommand = executeAudioCommand;
+const notices = [];
+preview.previewSay = message => notices.push(message);
+FunctionFile.allowCommandExecution = () => true;
+context.player = { execute(line) { assert.fail('Deferred query submitted to Minecraft: ' + line); } };
+
+let activeNode;
+FunctionFile.capturePreviewAction = (issues, replay, node) => {
+    assert.equal(validator.hasError(issues), false, JSON.stringify(issues));
+    activeNode = node;
+    return true;
+};
+for (const [expected, block, args] of deferred) {
+    activeNode = undefined;
+    Command[block](...args);
+    check(activeNode, expected);
+    assert.equal(runtime.classify(activeNode), runtime.EvidenceClass.ReadbackPending);
+}
+assert.equal(notices.length, 0);
+
+const nested = ast.createExecuteCommand([{ kind: ast.ExecuteClauseKind.As, target: self.target }], activeNode);
+check(nested, 'execute as @s run packstack client verbose exclude-vanilla');
+assert.equal(runtime.hasDeferredReadback(nested), true);
+
+FunctionFile.capturePreviewAction = () => false;
+context.MCFunctionCBX12Bridge.execute = () => assert.fail('Deferred query submitted to bridge');
+for (const [, block, args] of deferred) Command[block](...args);
+Command.executeAudioCommand(nested);
+Command.execute(Command.executeIfEntity(Command.ExecutePolarity.If, self, Command.executeEnd()),
+    new Command.ExecuteRunValue(activeNode));
+ordered.submit('query_plan', [nested]);
+assert.equal(notices.length, deferred.length + 3);
+assert.ok(notices.every(message => message.includes('QUERY_BRIDGE_PENDING')));
+console.log('PASS: ' + deferred.length + ' generated query forms with live preview deferred.');
+
+const reloadCases = [Command.ReloadChoice.Default, Command.ReloadChoice.All, 99];
+FunctionFile.capturePreviewAction = () => assert.fail('Disabled reload generated a command');
+const notificationsBeforeReload = notices.length;
+for (const scope of reloadCases) Command.reload(scope);
+assert.equal(notices.length, notificationsBeforeReload);
+console.log('PASS: disabled RELOAD never generates or executes a command.');

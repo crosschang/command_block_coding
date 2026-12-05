@@ -492,6 +492,12 @@ namespace MCFunctionOrderedPreview {
 
     /** Fail closed; no fallback to per-line execution after an uncertain submit. */
     export function submit(name: string, nodes: MCFunctionAST.CommandNode[]): void {
+        for (let i = 0; nodes && i < nodes.length; i++) {
+            if (MCFunctionPreview.skipDeferredReadback(nodes[i])) {
+                markRejected();
+                return;
+            }
+        }
         if (receiptMode && ackTransport == AckTransport.PlayerScoreboard) {
             submitChunk(name, nodes);
             return;

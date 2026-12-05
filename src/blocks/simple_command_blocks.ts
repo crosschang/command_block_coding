@@ -202,6 +202,13 @@ namespace Command {
     export function weatherSet(weather: WeatherChoice, duration?: WeatherDurationValue): void {
         executeAudioCommand(MCFunctionBlocks.createWeatherCommand(<MCFunctionAST.WeatherType><number>weather, duration ? duration.duration : undefined));
     }
+
+    /** 현재 날씨 조회 명령을 생성합니다. 미리보기 결과는 브릿지 연결 작업에서 지원합니다. */
+    //% blockId=command_weather_query group="WEATHER" weight=99
+    //% block="WEATHER 현재 날씨 조회"
+    export function weatherQuery(): void {
+        executeAudioCommand({ kind: MCFunctionAST.CommandKind.WeatherQuery });
+    }
     //% blockId=command_difficulty_set
     //% group="DIFFICULTY" weight=100
     //% block="DIFFICULTY $difficulty"
@@ -228,6 +235,18 @@ namespace Command {
     export function inputPermissionSet(target: MCFunctionFields.SelectorValue,
         permission: InputPermissionChoice, state: InputStateChoice): void {
         executeAudioCommand(MCFunctionBlocks.createInputPermissionCommand(
+            target ? target.selector : undefined, <MCFunctionAST.InputPermissionType><number>permission,
+            <MCFunctionAST.InputPermissionState><number>state));
+    }
+
+    /** 플레이어의 입력 권한 조회 명령을 생성합니다. 미리보기 결과는 브릿지 연결 작업에서 지원합니다. */
+    //% blockId=command_inputpermission_query group="INPUTPERMISSION" weight=99
+    //% block="INPUTPERMISSION 조회 대상 $target 권한 $permission || 상태 필터 $state"
+    //% target.shadow="mcfunction_selector_self"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    export function inputPermissionQuery(target: MCFunctionFields.SelectorValue,
+        permission: InputPermissionChoice, state?: InputStateChoice): void {
+        executeAudioCommand(MCFunctionAST.createInputPermissionQueryCommand(
             target ? target.selector : undefined, <MCFunctionAST.InputPermissionType><number>permission,
             <MCFunctionAST.InputPermissionState><number>state));
     }

@@ -74,10 +74,16 @@ namespace MCFunctionAST {
         kind: CommandKind;
         target: Selector;
         permission: InputPermissionType;
-        state: InputPermissionState;
+        state?: InputPermissionState;
+        query?: boolean;
     }
     export function createInputPermissionCommand(target: Selector, permission: InputPermissionType,
         state: InputPermissionState): InputPermissionCommand {
         return {kind: CommandKind.InputPermission, target: target, permission: permission, state: state};
+    }
+
+    export function createInputPermissionQueryCommand(target: Selector, permission: InputPermissionType,
+        state?: InputPermissionState): InputPermissionCommand {
+        return {kind: CommandKind.InputPermission, target: target, permission: permission, state: state, query: true};
     }
 }

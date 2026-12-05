@@ -21,6 +21,12 @@ namespace MCFunctionPreview {
     let previewQueryBusy = false;
     let spawnPointPreviewNoticeShown = false;
 
+    export function skipDeferredReadback(command: MCFunctionAST.CommandNode): boolean {
+        if (!MCFunctionRuntime.hasDeferredReadback(command)) return false;
+        previewSay("INFO [QUERY_BRIDGE_PENDING] Live query results are pending bridge support.");
+        return true;
+    }
+
     /**
      * Definition-time diagnostics about the MakeCode Preview bridge only.
      * Keep these separate from canonical command validation: valid Bedrock

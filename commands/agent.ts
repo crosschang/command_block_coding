@@ -1,4 +1,8 @@
 namespace MCFunctionAST {
+    export interface RemoveCommand extends CommandNode {
+        target: Selector;
+    }
+
     export enum AgentAction {
         Move,
         Turn,

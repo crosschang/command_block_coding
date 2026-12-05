@@ -80,7 +80,12 @@ namespace MCFunctionAST {
         ScriptDebugger = 73,
         ScriptProfiler = 74,
         TakePicture = 75,
-        PermissionSet = 76
+        PermissionSet = 76,
+        WeatherQuery = 77,
+        ListPlayers = 78,
+        PackStack = 79,
+        Remove = 80,
+        TestFor = 81
     }
 
     export interface CommandNode {

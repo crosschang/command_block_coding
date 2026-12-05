@@ -201,4 +201,37 @@ namespace Command {
         };
         executeAudioCommand(command);
     }
+
+    /** 접속자 목록 명령을 생성합니다. 미리보기 결과는 브릿지 연결 작업에서 지원합니다. */
+    //% blockId=command_list_players group="LIST" weight=110
+    //% block="LIST 접속자 목록"
+    export function listPlayers(): void {
+        executeAudioCommand({ kind: MCFunctionAST.CommandKind.ListPlayers });
+    }
+
+    /** 적용된 팩 목록 명령을 생성합니다. 미리보기 결과는 브릿지 연결 작업에서 지원합니다. */
+    //% blockId=command_packstack group="PACKSTACK" weight=110
+    //% block="PACKSTACK $stackType 팩 목록 || $details"
+    //% expandableArgumentMode="enabled"
+    export function packStack(stackType: MCFunctionAST.PackStackType, details?: MCFunctionAST.PackStackDetails): void {
+        let command: MCFunctionAST.PackStackCommand = {
+            kind: MCFunctionAST.CommandKind.PackStack, stackType: stackType, details: details
+        };
+        executeAudioCommand(command);
+    }
+
+    export enum ReloadChoice {
+        //% block="기본"
+        Default,
+        //% block="전체 (all)"
+        All
+    }
+
+    /** 표시 전용입니다. 어떤 옵션을 선택해도 실행하거나 명령어로 내보내지 않습니다. */
+    //% blockId=command_reload_disabled group="RELOAD" weight=110
+    //% block="RELOAD $scope (실행 비활성)"
+    //% scope.defl=Command.ReloadChoice.Default
+    export function reload(scope: ReloadChoice): void {
+        // Keep the selected option in the editor without adding a command to any execution or export path.
+    }
 }

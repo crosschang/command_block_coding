@@ -135,4 +135,25 @@ namespace MCFunctionAST {
         target: PlayerTarget;
         permission?: PermissionLevel;
     }
+
+    export enum PackStackType {
+        //% block="서버"
+        Server,
+        //% block="클라이언트"
+        Client
+    }
+
+    export enum PackStackDetails {
+        //% block="기본 목록"
+        Default,
+        //% block="상세 목록"
+        Verbose,
+        //% block="상세 목록 (기본 팩 제외)"
+        VerboseWithoutVanilla
+    }
+
+    export interface PackStackCommand extends CommandNode {
+        stackType: PackStackType;
+        details?: PackStackDetails;
+    }
 }

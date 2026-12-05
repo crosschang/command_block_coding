@@ -82,4 +82,71 @@ namespace Command {
     export function locateNewChunksNone(): LocateNewChunksValue {
         return new LocateNewChunksValue();
     }
+
+    export enum TestForScanChoice {
+        //% block="공기 포함"
+        All = MCFunctionAST.ExecuteScan.All,
+        //% block="기준 영역의 공기 무시"
+        Masked = MCFunctionAST.ExecuteScan.Masked
+    }
+
+    export class TestForCheckValue {
+        check: MCFunctionAST.TestForCheck;
+        constructor(check: MCFunctionAST.TestForCheck) { this.check = check; }
+    }
+
+    /** 연결한 검사에 맞는 Minecraft 명령을 생성합니다. */
+    //% blockId=command_testfor_unified group="TESTFOR" weight=110
+    //% block="TESTFOR 검사 $check"
+    //% check.shadow="mcfunction_testfor_entity_check"
+    export function testFor(check: TestForCheckValue): void {
+        let command: MCFunctionAST.TestForCommand = {
+            kind: MCFunctionAST.CommandKind.TestFor, check: check ? check.check : undefined
+        };
+        executeAudioCommand(command);
+    }
+
+    //% blockId=mcfunction_testfor_entity_check group="TESTFOR" weight=109
+    //% block="TESTFOR 대상 확인 $target"
+    //% target.shadow="mcfunction_testfor_nearest_player"
+    export function testForEntityCheck(target: MCFunctionFields.TargetValue): TestForCheckValue {
+        return new TestForCheckValue({ kind: MCFunctionAST.TestForKind.Entity, target: target ? target.target : undefined });
+    }
+
+    //% blockId=mcfunction_testfor_nearest_player group="TESTFOR" blockHidden=true
+    //% block="가장 가까운 플레이어 @p"
+    export function testForNearestPlayer(): MCFunctionFields.TargetValue {
+        return MCFunctionFields.targetSelector(MCFunctionFields.nearestPlayer(MCFunctionFields.noSelectorCondition()));
+    }
+
+    //% blockId=mcfunction_testforblock_check group="TESTFOR" weight=108
+    //% block="TESTFORBLOCK 좌표 $position 블록 $block || 상태 $states"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% position.shadow="mcfunction_position_relative" block.shadow="mcfunction_block_custom_id"
+    //% states.shadow="mcfunction_block_states_none"
+    export function testForBlockCheck(position: MCFunctionPositionFields.PositionValue,
+        block: MCFunctionFields.BlockValue, states?: MCFunctionBlockStateFields.BlockStatesValue): TestForCheckValue {
+        return new TestForCheckValue({
+            kind: MCFunctionAST.TestForKind.Block,
+            position: MCFunctionBlocks.areaPosition(position),
+            blockId: block ? block.blockId : undefined,
+            blockStates: states ? states.states : undefined
+        });
+    }
+
+    //% blockId=mcfunction_testforblocks_check group="TESTFOR" weight=107
+    //% block="TESTFORBLOCKS 기준 영역 시작 $begin 끝 $end | 비교 영역 시작 $destination || 비교 방식 $scan"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% begin.shadow="mcfunction_position_absolute" end.shadow="mcfunction_position_absolute"
+    //% destination.shadow="mcfunction_position_absolute" scan.defl=Command.TestForScanChoice.All
+    export function testForBlocksCheck(begin: MCFunctionPositionFields.PositionValue,
+        end: MCFunctionPositionFields.PositionValue, destination: MCFunctionPositionFields.PositionValue,
+        scan?: TestForScanChoice): TestForCheckValue {
+        return new TestForCheckValue({
+            kind: MCFunctionAST.TestForKind.Blocks,
+            begin: MCFunctionBlocks.areaPosition(begin), end: MCFunctionBlocks.areaPosition(end),
+            destination: MCFunctionBlocks.areaPosition(destination),
+            scan: <MCFunctionAST.ExecuteScan><number>scan
+        });
+    }
 }

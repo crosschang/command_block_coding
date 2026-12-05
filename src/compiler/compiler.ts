@@ -4,6 +4,16 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.WeatherQuery:
+                return "weather query";
+            case MCFunctionAST.CommandKind.ListPlayers:
+                return "list";
+            case MCFunctionAST.CommandKind.PackStack:
+                return compilePackStack(<MCFunctionAST.PackStackCommand>command);
+            case MCFunctionAST.CommandKind.Remove:
+                return "remove " + compileSelector((<MCFunctionAST.RemoveCommand>command).target);
+            case MCFunctionAST.CommandKind.TestFor:
+                return compileTestFor((<MCFunctionAST.TestForCommand>command).check);
             case MCFunctionAST.CommandKind.GameTest:
                 return compileGameTest(<MCFunctionAST.GameTestCommand>command);
             case MCFunctionAST.CommandKind.ScriptDiagnostics:
@@ -706,6 +716,25 @@ namespace MCFunctionCompiler {
         return command.newChunksOnly == undefined ? result : result + (command.newChunksOnly ? " true" : " false");
     }
 
+    function compileTestFor(check: MCFunctionAST.TestForCheck): string {
+        switch (check.kind) {
+            case MCFunctionAST.TestForKind.Entity:
+                return "testfor " + compilePlayerTarget(check.target);
+            case MCFunctionAST.TestForKind.Block:
+                let block = "testforblock " + compilePosition(check.position) + " " + check.blockId;
+                if (check.blockStates && check.blockStates.entries.length > 0)
+                    block += " " + compileBlockStates(check.blockStates);
+                return block;
+            case MCFunctionAST.TestForKind.Blocks:
+                let area = "testforblocks " + compilePosition(check.begin) + " " +
+                    compilePosition(check.end) + " " + compilePosition(check.destination);
+                if (check.scan != undefined)
+                    area += check.scan === MCFunctionAST.ExecuteScan.Masked ? " masked" : " all";
+                return area;
+        }
+        return "";
+    }
+
     function compileTickingArea(command: MCFunctionAST.TickingAreaCommand): string {
         let prefix = "tickingarea ";
         if (command.action == MCFunctionAST.TickingAreaAction.RemoveAll) return prefix + "remove_all";
@@ -900,6 +929,15 @@ namespace MCFunctionCompiler {
         let names = ["clear", "rain", "thunder"];
         return "weather " + names[command.weather] + (command.duration == undefined ? "" : " " + command.duration);
     }
+
+    function compilePackStack(command: MCFunctionAST.PackStackCommand): string {
+        let stack = command.stackType === MCFunctionAST.PackStackType.Server ? "server" : "client";
+        let result = "packstack " + stack;
+        if (command.details === MCFunctionAST.PackStackDetails.Verbose) return result + " verbose";
+        if (command.details === MCFunctionAST.PackStackDetails.VerboseWithoutVanilla)
+            return result + " verbose exclude-vanilla";
+        return result;
+    }
     function compileDifficulty(command: MCFunctionAST.DifficultyCommand): string {
         let names = ["peaceful", "easy", "normal", "hard"];
         return "difficulty " + names[command.difficulty];
@@ -914,8 +952,12 @@ namespace MCFunctionCompiler {
     function compileInputPermission(command: MCFunctionAST.InputPermissionCommand): string {
         let names = ["movement", "camera", "jump", "lateral_movement", "sneak", "dismount",
             "mount", "move_backward", "move_forward", "move_left", "move_right"];
-        return "inputpermission set " + compileSelector(command.target) + " " + names[command.permission] +
-            (command.state == MCFunctionAST.InputPermissionState.Enabled ? " enabled" : " disabled");
+        let query = command.query === true;
+        let result = "inputpermission " + (query ? "query " : "set ") +
+            compileSelector(command.target) + " " + names[command.permission];
+        if (!query || command.state != undefined)
+            result += command.state === MCFunctionAST.InputPermissionState.Enabled ? " enabled" : " disabled";
+        return result;
     }
 
     function compileTitle(command: MCFunctionAST.TitleCommand): string {

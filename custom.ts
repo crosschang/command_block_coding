@@ -11,10 +11,11 @@
  * .mcfunction output keeps the real `=` syntax.
  */
 //% color=#4C97FF weight=100 icon="\uf1b2"
-//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "COMMENT", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GAMETEST", "GIVE", "HUD", "INPUTPERMISSION", "KICK", "KILL", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "OP / DEOP", "PARTICLE", "PERMISSION", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "REPLACEITEM", "RIDE", "SAY", "SCHEDULE", "SCOREBOARD", "SCRIPT", "SCRIPTEVENT", "SETBLOCK", "SETMAXPLAYERS", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TELLRAW", "TICKINGAREA", "TIME", "TITLE", "TITLERAW", "WEATHER", "WSSERVER", "XP"]'
+//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "COMMENT", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GAMETEST", "GIVE", "HUD", "INPUTPERMISSION", "KICK", "KILL", "LIST", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "OP / DEOP", "PACKSTACK", "PARTICLE", "PERMISSION", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RELOAD", "REPLACEITEM", "RIDE", "SAY", "SCHEDULE", "SCOREBOARD", "SCRIPT", "SCRIPTEVENT", "SETBLOCK", "SETMAXPLAYERS", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TELLRAW", "TESTFOR", "TICKINGAREA", "TIME", "TITLE", "TITLERAW", "WEATHER", "WSSERVER", "XP"]'
 namespace Command {
     function executeValidatedCommandNow(command: MCFunctionAST.CommandNode): void {
         if (command.kind == MCFunctionAST.CommandKind.Comment) return;
+        if (MCFunctionPreview.skipDeferredReadback(command)) return;
         RuntimeBridge.initializePreview();
         // P2c-3: AUTO typed TAG LIST direct display.
         if (MCFunctionTagListDirect.tryDisplay(command)) return;

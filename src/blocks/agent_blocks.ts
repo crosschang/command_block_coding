@@ -217,4 +217,15 @@ namespace Command {
     export function agentCreate(): void {
         executeAgent(MCFunctionAST.AgentAction.Create);
     }
+
+    /** 선택한 엔티티를 제거합니다. 기본 대상은 내 에이전트(@c)입니다. */
+    //% blockId=command_remove_entity blockNamespace=Education group="REMOVE" weight=110
+    //% block="REMOVE 대상 $target"
+    //% target.shadow="mcfunction_selector_own_agent"
+    export function removeEntity(target: MCFunctionFields.SelectorValue): void {
+        let command: MCFunctionAST.RemoveCommand = {
+            kind: MCFunctionAST.CommandKind.Remove, target: target ? target.selector : undefined
+        };
+        executeAudioCommand(command);
+    }
 }
