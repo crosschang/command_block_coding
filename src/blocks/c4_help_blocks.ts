@@ -11,6 +11,7 @@ namespace Command {
     export class TitleActionValue {
         action: MCFunctionAST.TitleAction; location?: MCFunctionAST.TitleLocation;
         text?: string; fadeIn?: number; stay?: number; fadeOut?: number;
+        rawMessage?: MCFunctionResource.TextValue;
         constructor(action: MCFunctionAST.TitleAction, location?: MCFunctionAST.TitleLocation,
             text?: string, fadeIn?: number, stay?: number, fadeOut?: number) {
             this.action = action; this.location = location; this.text = text;
@@ -67,8 +68,36 @@ namespace Command {
         } as MCFunctionAST.TellRawCommand);
     }
 
+    /** 지우기, 초기화, 시간 설정은 TITLE의 동작 블록을 함께 사용합니다. */
+    //% blockId=command_titleraw_unified group="TITLERAW" weight=111
+    //% block="TITLERAW 플레이어 $target 동작 $action"
+    //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_titleraw_show"
+    //% inlineInputMode=external
+    export function titleRaw(target: MCFunctionFields.TargetValue, action: TitleActionValue): void {
+        let command: MCFunctionAST.TitleRawCommand = {
+            kind: MCFunctionAST.CommandKind.TitleRaw,
+            target: target ? target.target : undefined,
+            action: action ? action.action : <MCFunctionAST.TitleAction>-1,
+            location: action ? action.location : undefined,
+            message: action ? action.rawMessage : undefined,
+            fadeIn: action ? action.fadeIn : undefined,
+            stay: action ? action.stay : undefined,
+            fadeOut: action ? action.fadeOut : undefined
+        };
+        executeAudioCommand(command);
+    }
+
+    //% blockId=mcfunction_titleraw_show group="TITLERAW" weight=100
+    //% block="표시 위치 $location 메시지 $message"
+    //% message.shadow="mcresource_text_raw"
+    export function titleRawShow(location: TitleLocationChoice, message: ResourceText.Value): TitleActionValue {
+        let action = new TitleActionValue(MCFunctionAST.TitleAction.Show, <MCFunctionAST.TitleLocation><number>location);
+        action.rawMessage = rawCommandMessage(message);
+        return action;
+    }
+
     //% group="TITLERAW" weight=110
-    //% blockId=command_titleraw_set
+    //% blockId=command_titleraw_set blockHidden=true
     //% block="TITLERAW player $target show $location message $message"
     //% target.shadow="mcfunction_target_selector" message.shadow="mcresource_text_raw"
     export function titleRawSet(target: MCFunctionFields.TargetValue, location: TitleLocationChoice,
@@ -83,7 +112,7 @@ namespace Command {
     }
 
     //% group="TITLERAW" weight=109
-    //% blockId=command_titleraw_control
+    //% blockId=command_titleraw_control blockHidden=true
     //% block="TITLERAW player $target action $action"
     //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_title_clear"
     export function titleRawControl(target: MCFunctionFields.TargetValue, action: TitleActionValue): void {
@@ -122,8 +151,62 @@ namespace Command {
         if (components) stack.components = components.components;
         return stack;
     }
+    export class ReplaceItemDestinationValue {
+        kind: MCFunctionAST.ReplaceItemDestination;
+        slotId: number;
+        position?: MCFunctionAST.Position;
+        target?: MCFunctionAST.PlayerTarget;
+        slot?: MCFunctionAST.SlotLocation;
+        constructor(kind: MCFunctionAST.ReplaceItemDestination, slotId: number) {
+            this.kind = kind;
+            this.slotId = slotId;
+        }
+    }
+
+    //% blockId=command_replaceitem_unified group="REPLACEITEM" weight=111
+    //% block="REPLACEITEM 위치 $destination 아이템 $item || 기존 아이템 $handling | 개수 $count | 데이터 $data | 구성 요소 $components"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% destination.shadow="mcfunction_replaceitem_destination_block" item.shadow="mcfunction_item_custom_id"
+    //% handling.shadow="mcfunction_replaceitem_destroy" count.shadow="mcfunction_give_count"
+    //% data.shadow="mcfunction_give_data" components.shadow="mcfunction_item_components"
+    export function replaceItem(destination: ReplaceItemDestinationValue, item: string, handling?: ReplaceItemHandlingValue,
+        count?: GiveCountValue, data?: GiveDataValue, components?: MCFunctionFields.ItemComponentsValue): void {
+        let command: MCFunctionAST.ReplaceItemCommand = {
+            kind: MCFunctionAST.CommandKind.ReplaceItem,
+            destination: destination ? destination.kind : <MCFunctionAST.ReplaceItemDestination>-1,
+            slotId: destination ? destination.slotId : undefined,
+            position: destination ? destination.position : undefined,
+            target: destination ? destination.target : undefined,
+            slot: destination ? destination.slot : undefined,
+            item: replaceStack(item, count, data, components),
+            handling: handling ? handling.handling : undefined
+        };
+        executeAudioCommand(command);
+    }
+
+    //% blockId=mcfunction_replaceitem_destination_block group="REPLACEITEM" weight=102
+    //% block="블록 좌표 $position 슬롯 $slotId"
+    //% position.shadow="mcfunction_position_absolute" slotId.defl=0
+    export function replaceItemDestinationBlock(position: MCFunctionPositionFields.PositionValue,
+        slotId: number): ReplaceItemDestinationValue {
+        let destination = new ReplaceItemDestinationValue(MCFunctionAST.ReplaceItemDestination.Block, slotId);
+        destination.position = position ? position.position : undefined;
+        return destination;
+    }
+
+    //% blockId=mcfunction_replaceitem_destination_entity group="REPLACEITEM" weight=101
+    //% block="엔티티 $target 장비 $slot 슬롯 $slotId"
+    //% target.shadow="mcfunction_target_selector" slotId.defl=0
+    export function replaceItemDestinationEntity(target: MCFunctionFields.TargetValue,
+        slot: MCFunctionAST.SlotLocation, slotId: number): ReplaceItemDestinationValue {
+        let destination = new ReplaceItemDestinationValue(MCFunctionAST.ReplaceItemDestination.Entity, slotId);
+        destination.target = target ? target.target : undefined;
+        destination.slot = slot;
+        return destination;
+    }
+
     //% group="REPLACEITEM" weight=110
-    //% blockId=command_replaceitem_block
+    //% blockId=command_replaceitem_block blockHidden=true
     //% block="REPLACEITEM BLOCK at $position slot $slotId item $item || handling $handling count $count data $data components $components"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
@@ -143,7 +226,7 @@ namespace Command {
             handling ? handling.handling : undefined));
     }
     //% group="REPLACEITEM" weight=109
-    //% blockId=command_replaceitem_entity
+    //% blockId=command_replaceitem_entity blockHidden=true
     //% block="REPLACEITEM ENTITY target $target equipment $slot slot $slotId item $item || handling $handling count $count data $data components $components"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external

@@ -32,19 +32,66 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createWsServerCommand(serverUri));
     }
 
-    //% blockId=command_resourceuri blockNamespace=Education group="RESOURCEURI" weight=110
+    export enum ResourceUriManageAction {
+        //% block="조회"
+        Show = MCFunctionAST.ResourceUriAction.Show,
+        //% block="초기화"
+        Clear = MCFunctionAST.ResourceUriAction.Clear
+    }
+
+    export class ResourceUriTargetValue {
+        action: MCFunctionAST.ResourceUriAction;
+        name?: string;
+        constructor(action: MCFunctionAST.ResourceUriAction, name?: string) {
+            this.action = action;
+            this.name = name;
+        }
+    }
+
+    //% blockId=command_resourceuri_manage blockNamespace=Education group="RESOURCEURI" weight=112
+    //% block="RESOURCEURI $action"
+    export function resourceUriManage(action: ResourceUriManageAction): void {
+        let manage = action === ResourceUriManageAction.Show || action === ResourceUriManageAction.Clear
+            ? <MCFunctionAST.ResourceUriAction><number>action : <MCFunctionAST.ResourceUriAction>-1;
+        executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(manage));
+    }
+
+    /** URI 입력을 생략한 형태도 생성할 수 있습니다. */
+    //% blockId=command_resourceuri_configure blockNamespace=Education group="RESOURCEURI" weight=111
+    //% block="RESOURCEURI 설정 대상 $target || URI $uri"
+    //% expandableArgumentMode="enabled" target.shadow="mcfunction_resourceuri_target_default"
+    //% uri.shadow="text" uri.defl=""
+    export function resourceUriConfigure(target: ResourceUriTargetValue, uri?: string): void {
+        executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(
+            target ? target.action : <MCFunctionAST.ResourceUriAction>-1, target ? target.name : undefined, uri));
+    }
+
+    //% blockId=mcfunction_resourceuri_target_default blockNamespace=Education group="RESOURCEURI" weight=106
+    //% block="기본 리소스"
+    export function resourceUriTargetDefault(): ResourceUriTargetValue {
+        return new ResourceUriTargetValue(MCFunctionAST.ResourceUriAction.Default);
+    }
+
+    //% blockId=mcfunction_resourceuri_target_named blockNamespace=Education group="RESOURCEURI" weight=105
+    //% block="이름 $name"
+    //% name.shadow="text" name.defl="Lesson"
+    export function resourceUriTargetNamed(name: string): ResourceUriTargetValue {
+        return new ResourceUriTargetValue(MCFunctionAST.ResourceUriAction.Named, name);
+    }
+
+    //% blockId=command_resourceuri blockNamespace=Education group="RESOURCEURI" weight=110 blockHidden=true
     //% block="RESOURCEURI"
     export function resourceUri(): void {
         Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Show));
     }
 
-    //% blockId=command_resourceuri_clear blockNamespace=Education group="RESOURCEURI" weight=109
+    //% blockId=command_resourceuri_clear blockNamespace=Education group="RESOURCEURI" weight=109 blockHidden=true
     //% block="RESOURCEURI CLEAR"
     export function resourceUriClear(): void {
         Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Clear));
     }
 
-    //% blockId=command_resourceuri_default blockNamespace=Education group="RESOURCEURI" weight=108
+    //% blockId=command_resourceuri_default blockNamespace=Education group="RESOURCEURI" weight=108 blockHidden=true
     //% block="RESOURCEURI DEFAULT || URI $uri"
     //% expandableArgumentMode="enabled" uri.shadow="text" uri.defl=""
     export function resourceUriDefault(uri?: string): void {
@@ -52,7 +99,7 @@ namespace Command {
             undefined, uri));
     }
 
-    //% blockId=command_resourceuri_named blockNamespace=Education group="RESOURCEURI" weight=107
+    //% blockId=command_resourceuri_named blockNamespace=Education group="RESOURCEURI" weight=107 blockHidden=true
     //% block="RESOURCEURI NAMED $name || URI $uri"
     //% expandableArgumentMode="enabled" uri.shadow="text" uri.defl=""
     //% name.shadow="text" name.defl="Lesson"

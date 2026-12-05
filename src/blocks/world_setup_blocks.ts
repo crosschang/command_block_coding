@@ -35,7 +35,26 @@ namespace Command {
         constructor(value?: MCFunctionAST.PlaceLiquid) { this.value = value; }
     }
 
-    //% blockId=command_place_feature group="PLACE" weight=110
+    export enum PlaceFeatureKind {
+        //% block="기능"
+        Feature = MCFunctionAST.PlaceKind.Feature,
+        //% block="기능 규칙"
+        FeatureRule = MCFunctionAST.PlaceKind.FeatureRule
+    }
+
+    //% blockId=command_place_feature_unified group="PLACE" weight=111
+    //% block="PLACE $kind ID $id || 위치 $position"
+    //% id.shadow="text" id.defl="minecraft:undecorated_jungle_tree_feature"
+    //% expandableArgumentMode="enabled" position.shadow="mcfunction_place_position_none"
+    export function placeFeatureByKind(kind: PlaceFeatureKind, id: string,
+        position?: MCFunctionPositionFields.PositionValue): void {
+        let placement = kind === PlaceFeatureKind.Feature || kind === PlaceFeatureKind.FeatureRule
+            ? <MCFunctionAST.PlaceKind><number>kind : <MCFunctionAST.PlaceKind>-1;
+        executeAudioCommand(MCFunctionBlocks.createPlaceCommand(placement,
+            id, { position: MCFunctionBlocks.areaPosition(position) }));
+    }
+
+    //% blockId=command_place_feature group="PLACE" weight=110 blockHidden=true
     //% block="PLACE FEATURE $feature || position $position"
     //% feature.shadow="text" feature.defl="minecraft:undecorated_jungle_tree_feature"
     //% expandableArgumentMode="enabled" position.shadow="mcfunction_place_position_none"
@@ -44,7 +63,7 @@ namespace Command {
             feature, { position: MCFunctionBlocks.areaPosition(position) }));
     }
 
-    //% blockId=command_place_featurerule group="PLACE" weight=109
+    //% blockId=command_place_featurerule group="PLACE" weight=109 blockHidden=true
     //% block="PLACE FEATURERULE $rule || position $position"
     //% rule.shadow="text" rule.defl="minecraft:warped_fungus_feature"
     //% expandableArgumentMode="enabled" position.shadow="mcfunction_place_position_none"

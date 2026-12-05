@@ -109,7 +109,8 @@ assert.equal(FunctionFile.runPreview('agent_probe'), true);
 assert.deepEqual(orderedLines, ['agent turn left', 'agent move forward']);
 
 const blockFile = fs.readFileSync('src/blocks/agent_blocks.ts', 'utf8');
-const ids = Array.from(blockFile.matchAll(/blockId=(command_agent_\w+)/g), match => match[1]);
-assert.equal(new Set(ids).size, 22);
-assert.equal(ids.length, 22);
+const definitions = Array.from(blockFile.matchAll(/blockId=(command_agent_\w+)([^\n]*)/g));
+assert.equal(new Set(definitions.map(match => match[1])).size, 25);
+assert.equal(definitions.length, 25);
+assert.equal(definitions.filter(match => !match[2].includes('blockHidden=true')).length, 13);
 console.log('PASS Agent command serialization, validation, selector blocks, native routing and function capture.');

@@ -747,6 +747,35 @@ namespace Command {
 
 
 
+    /** 대상을 생략하면 이 명령을 실행하는 자신을 이동합니다. */
+    //% blockId=mcfunction_tp_unified group="TELEPORT" weight=101
+    //% block="TP 목적지 $destination 블록 충돌 검사 $checkForBlocks || 이동 대상 $victim | 방향 $orientation"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% destination.shadow="mcfunction_tp_destination_position"
+    //% victim.shadow="mcfunction_tp_victim_self" orientation.shadow="mcfunction_tp_orientation_none"
+    export function teleportUnified(destination: TeleportDestinationValue,
+        checkForBlocks: MCFunctionFields.BooleanLiteral, victim?: MCFunctionFields.TargetValue,
+        orientation?: TeleportOrientationValue): void {
+        let to = destination ? destination.destination : undefined;
+        let facing = orientation ? orientation.orientation : undefined;
+        let check = MCFunctionFields.booleanLiteralValue(checkForBlocks);
+        executeCommand(victim && victim.target
+            ? MCFunctionBlocks.createTeleportReferenceCommand(victim.target, to, facing, check)
+            : MCFunctionBlocks.createTeleportSelfCommand(to, facing, check));
+    }
+
+    //% blockId=mcfunction_tp_victim_self group="TELEPORT" weight=94 blockHidden=true
+    //% block="실행자 자신 (대상 생략)"
+    export function teleportImplicitVictim(): MCFunctionFields.TargetValue {
+        return new MCFunctionFields.TargetValue(undefined);
+    }
+
+    //% blockId=mcfunction_tp_orientation_none group="TELEPORT" weight=93
+    //% block="방향 유지"
+    export function teleportNoOrientation(): TeleportOrientationValue {
+        return new TeleportOrientationValue(undefined);
+    }
+
     /**
      * TP the command executor itself.
      *
@@ -757,7 +786,7 @@ namespace Command {
      * Orientation is valid only for a position destination and is checked by
      * the shared Teleport validator.
      */
-    //% blockId=mcfunction_tp_self
+    //% blockId=mcfunction_tp_self blockHidden=true
     //% group="TELEPORT" weight=100
     //% block="TP destination $destination check blocks $checkForBlocks || $orientation"
     //% expandableArgumentMode="enabled"
@@ -810,7 +839,7 @@ namespace Command {
     }
 
     /** New TP TARGET: victim may be a named player or any valid selector. */
-    //% blockId=mcfunction_tp_target_reference
+    //% blockId=mcfunction_tp_target_reference blockHidden=true
     //% group="TELEPORT" weight=99
     //% block="TP TARGET victim $victim destination $destination check blocks $checkForBlocks || $orientation"
     //% expandableArgumentMode="enabled"
@@ -836,8 +865,7 @@ namespace Command {
 
     /**
      * Previous unified TP API retained so JavaScript/Blocks created during the
-     * first GIVE/TP unification pass can still load. New toolbox code should
-     * use teleportSelf() or teleportTarget().
+     * first GIVE/TP unification pass can still load.
      */
     //% blockId=mcfunction_tp
     //% blockHidden=true
@@ -857,8 +885,7 @@ namespace Command {
         );
     }
 
-    // Legacy API wrappers remain for JavaScript compatibility, but are hidden
-    // from the toolbox. New code should use Command.teleportSelf(...) or Command.teleportTarget(...).
+    // Legacy API wrappers remain for JavaScript compatibility.
 
     //% blockHidden=true
     export function teleportToPosition(

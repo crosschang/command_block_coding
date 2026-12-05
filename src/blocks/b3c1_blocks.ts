@@ -37,7 +37,22 @@ namespace Command {
     export function damageCauseCustom(id: string): DamageCauseValue {
         return new DamageCauseValue(id);
     }
-    //% blockId=command_damage_apply
+    /** 공격자를 지정할 때는 피해 원인도 지정하세요. */
+    //% blockId=command_damage_unified group="DAMAGE" weight=111
+    //% block="DAMAGE 대상 $target 피해량 $amount || 원인 $cause | 공격자 $damager"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% target.shadow="mcfunction_target_selector" amount.defl=1
+    //% cause.shadow="mcfunction_damage_cause_choice" damager.shadow="mcfunction_target_selector"
+    export function damage(target: MCFunctionFields.TargetValue, amount: number,
+        cause?: DamageCauseValue, damager?: MCFunctionFields.TargetValue): void {
+        if (damager) {
+            damageFromEntity(target, amount, cause, damager);
+        } else {
+            damageApply(target, amount, cause);
+        }
+    }
+
+    //% blockId=command_damage_apply blockHidden=true
     //% group="DAMAGE" weight=110
     //% block="DAMAGE target $target amount $amount || cause $cause"
     //% expandableArgumentMode="enabled"
@@ -50,7 +65,7 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createDamageCommand(
             target ? target.target : undefined, amount, cause ? cause.id : undefined));
     }
-    //% blockId=command_damage_from_entity
+    //% blockId=command_damage_from_entity blockHidden=true
     //% group="DAMAGE" weight=105
     //% block="DAMAGE target $target amount $amount cause $cause from entity $damager"
     //% inlineInputMode=external
@@ -94,7 +109,33 @@ namespace Command {
         //% block="locked player relative strafe"
         LockedPlayerRelativeStrafe = 4
     }
-    //% blockId=command_controlscheme_set
+    export enum ControlSchemeSetting {
+        //% block="카메라 기준"
+        CameraRelative = ControlSchemeChoice.CameraRelative,
+        //% block="카메라 기준 스트레이프"
+        CameraRelativeStrafe = ControlSchemeChoice.CameraRelativeStrafe,
+        //% block="플레이어 기준"
+        PlayerRelative = ControlSchemeChoice.PlayerRelative,
+        //% block="플레이어 기준 스트레이프"
+        PlayerRelativeStrafe = ControlSchemeChoice.PlayerRelativeStrafe,
+        //% block="고정 플레이어 기준 스트레이프"
+        LockedPlayerRelativeStrafe = ControlSchemeChoice.LockedPlayerRelativeStrafe,
+        //% block="초기화"
+        Clear = 5
+    }
+
+    //% blockId=command_controlscheme_unified group="CONTROLSCHEME" weight=111
+    //% block="CONTROLSCHEME 플레이어 $target 조작 방식 $setting"
+    //% target.shadow="mcfunction_target_selector" inlineInputMode=external
+    export function controlScheme(target: MCFunctionFields.TargetValue, setting: ControlSchemeSetting): void {
+        if (setting === ControlSchemeSetting.Clear) {
+            controlSchemeClear(target);
+        } else {
+            controlSchemeSet(target, <ControlSchemeChoice><number>setting);
+        }
+    }
+
+    //% blockId=command_controlscheme_set blockHidden=true
     //% group="CONTROLSCHEME" weight=110
     //% block="CONTROLSCHEME player $target set $scheme"
     //% inlineInputMode=external
@@ -105,7 +146,7 @@ namespace Command {
             target ? target.target : undefined, MCFunctionAST.ControlSchemeAction.Set,
             <MCFunctionAST.ControlSchemeType><number>scheme));
     }
-    //% blockId=command_controlscheme_clear
+    //% blockId=command_controlscheme_clear blockHidden=true
     //% group="CONTROLSCHEME" weight=109
     //% block="CONTROLSCHEME player $target clear"
     //% inlineInputMode=external
@@ -149,7 +190,51 @@ namespace Command {
         return new AimAssistOptionsValue(xAngle, yAngle, distance,
             <MCFunctionAST.AimAssistTargetMode><number>mode, presetId);
     }
-    //% blockId=command_aimassist_set
+    export class AimAssistActionValue {
+        action: MCFunctionAST.AimAssistAction;
+        options?: AimAssistOptionsValue;
+        presetId?: string;
+        constructor(action: MCFunctionAST.AimAssistAction, options?: AimAssistOptionsValue, presetId?: string) {
+            this.action = action;
+            this.options = options;
+            this.presetId = presetId;
+        }
+    }
+
+    //% blockId=command_aimassist_unified group="AIMASSIST" weight=111
+    //% block="AIMASSIST 플레이어 $target 동작 $action"
+    //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_aimassist_action_set"
+    //% inlineInputMode=external
+    export function aimAssist(target: MCFunctionFields.TargetValue, action: AimAssistActionValue): void {
+        let options = action ? action.options : undefined;
+        executeAudioCommand(MCFunctionBlocks.createAimAssistCommand(
+            target ? target.target : undefined, action ? action.action : <MCFunctionAST.AimAssistAction>-1,
+            options ? options.xAngle : undefined, options ? options.yAngle : undefined,
+            options ? options.maxDistance : undefined, options ? options.mode : undefined,
+            options ? options.presetId : action ? action.presetId : undefined));
+    }
+
+    //% blockId=mcfunction_aimassist_action_set group="AIMASSIST" weight=105
+    //% block="설정 || $options"
+    //% expandableArgumentMode="enabled" options.shadow="mcfunction_aimassist_options"
+    export function aimAssistActionSet(options?: AimAssistOptionsValue): AimAssistActionValue {
+        return new AimAssistActionValue(MCFunctionAST.AimAssistAction.Set, options);
+    }
+
+    //% blockId=mcfunction_aimassist_action_preset group="AIMASSIST" weight=104
+    //% block="프리셋 ID $presetId"
+    //% presetId.shadow="text" presetId.defl="example:my_preset"
+    export function aimAssistActionPreset(presetId: string): AimAssistActionValue {
+        return new AimAssistActionValue(MCFunctionAST.AimAssistAction.Set, undefined, presetId);
+    }
+
+    //% blockId=mcfunction_aimassist_action_clear group="AIMASSIST" weight=103
+    //% block="해제"
+    export function aimAssistActionClear(): AimAssistActionValue {
+        return new AimAssistActionValue(MCFunctionAST.AimAssistAction.Clear);
+    }
+
+    //% blockId=command_aimassist_set blockHidden=true
     //% group="AIMASSIST" weight=110
     //% block="AIMASSIST player $target set || $options"
     //% expandableArgumentMode="enabled"
@@ -167,7 +252,7 @@ namespace Command {
             options ? options.presetId : undefined));
     }
     /** A bare preset ID is a documented optional /aimassist set argument. */
-    //% blockId=command_aimassist_set_preset
+    //% blockId=command_aimassist_set_preset blockHidden=true
     //% group="AIMASSIST" weight=108
     //% block="AIMASSIST player $target set preset ID $presetId"
     //% inlineInputMode=external
@@ -179,7 +264,7 @@ namespace Command {
             target ? target.target : undefined, MCFunctionAST.AimAssistAction.Set,
             undefined, undefined, undefined, undefined, presetId));
     }
-    //% blockId=command_aimassist_clear
+    //% blockId=command_aimassist_clear blockHidden=true
     //% group="AIMASSIST" weight=109
     //% block="AIMASSIST player $target clear"
     //% inlineInputMode=external

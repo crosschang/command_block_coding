@@ -135,13 +135,45 @@ namespace Command {
     export function tell(target: MCFunctionFields.SelectorValue, message: string, alias?: MCFunctionAST.TellAlias): void {
         executeAudioCommand(MCFunctionBlocks.createTellCommand(target ? target.selector : undefined, message, alias));
     }
-    //% blockId=command_time_set_preset
+    export class TimeSetValue {
+        action: MCFunctionAST.TimeAction;
+        preset?: MCFunctionAST.TimePreset;
+        ticks?: number;
+        constructor(action: MCFunctionAST.TimeAction, preset?: MCFunctionAST.TimePreset, ticks?: number) {
+            this.action = action;
+            this.preset = preset;
+            this.ticks = ticks;
+        }
+    }
+
+    //% blockId=command_time_set_unified group="TIME" weight=101
+    //% block="TIME 설정 $value"
+    //% value.shadow="mcfunction_time_value_preset"
+    export function timeSet(value: TimeSetValue): void {
+        executeAudioCommand(MCFunctionBlocks.createTimeCommand(
+            value ? value.action : <MCFunctionAST.TimeAction>-1,
+            value ? value.preset : undefined, value ? value.ticks : undefined));
+    }
+
+    //% blockId=mcfunction_time_value_preset group="TIME" weight=96
+    //% block="시간대 $preset"
+    export function timeValuePreset(preset: TimePresetChoice): TimeSetValue {
+        return new TimeSetValue(MCFunctionAST.TimeAction.SetPreset, <MCFunctionAST.TimePreset><number>preset);
+    }
+
+    //% blockId=mcfunction_time_value_ticks group="TIME" weight=95
+    //% block="틱 $ticks" ticks.defl=6000
+    export function timeValueTicks(ticks: number): TimeSetValue {
+        return new TimeSetValue(MCFunctionAST.TimeAction.SetTicks, undefined, ticks);
+    }
+
+    //% blockId=command_time_set_preset blockHidden=true
     //% group="TIME" weight=100
     //% block="TIME set $preset"
     export function timeSetPreset(preset: TimePresetChoice): void {
         executeAudioCommand(MCFunctionBlocks.createTimeCommand(MCFunctionAST.TimeAction.SetPreset, <MCFunctionAST.TimePreset><number>preset));
     }
-    //% blockId=command_time_set_ticks
+    //% blockId=command_time_set_ticks blockHidden=true
     //% group="TIME" weight=99
     //% block="TIME set ticks $ticks" ticks.defl=6000
     export function timeSetTicks(ticks: number): void {

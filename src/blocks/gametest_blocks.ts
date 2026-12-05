@@ -34,8 +34,44 @@ namespace Command {
         executeAudioCommand(command);
     }
 
+    export class GameTestRunModeValue {
+        repeated: boolean;
+        stopOnFailure?: boolean;
+        repeatCount?: number;
+        constructor(repeated: boolean, stopOnFailure?: boolean, repeatCount?: number) {
+            this.repeated = repeated;
+            this.stopOnFailure = stopOnFailure;
+            this.repeatCount = repeatCount;
+        }
+    }
+
+    //% blockId=command_gametest_run_unified group="GAMETEST" weight=109
+    //% block="GAMETEST 실행 $name 방식 $mode || 회전 단계 $rotationSteps"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% name.shadow="text" name.defl="lesson:test" mode.shadow="mcfunction_gametest_run_once" rotationSteps.defl=0
+    export function runGameTest(name: string, mode: GameTestRunModeValue, rotationSteps?: number): void {
+        if (mode && mode.repeated) {
+            gameTestRunRepeated(name, mode.stopOnFailure, mode.repeatCount, rotationSteps);
+        } else {
+            gameTestRun(name, rotationSteps);
+        }
+    }
+
+    //% blockId=mcfunction_gametest_run_once group="GAMETEST" weight=99
+    //% block="한 번 실행"
+    export function gameTestRunOnceMode(): GameTestRunModeValue {
+        return new GameTestRunModeValue(false);
+    }
+
+    //% blockId=mcfunction_gametest_run_repeat group="GAMETEST" weight=98
+    //% block="반복 횟수 $repeatCount 실패 시 중단 $stopOnFailure"
+    //% stopOnFailure.shadow="toggleOnOff" stopOnFailure.defl=true repeatCount.defl=2
+    export function gameTestRunRepeatMode(repeatCount: number, stopOnFailure: boolean): GameTestRunModeValue {
+        return new GameTestRunModeValue(true, stopOnFailure, repeatCount);
+    }
+
     /** 지정한 GameTest를 한 번 실행합니다. */
-    //% blockId=command_gametest_run group="GAMETEST" weight=109
+    //% blockId=command_gametest_run group="GAMETEST" weight=109 blockHidden=true
     //% block="GAMETEST 실행 $name || 회전 단계 $rotationSteps"
     //% expandableArgumentMode="enabled" name.shadow="text" name.defl="lesson:test" rotationSteps.defl=0
     export function gameTestRun(name: string, rotationSteps?: number): void {
@@ -47,7 +83,7 @@ namespace Command {
     }
 
     /** 같은 테스트를 지정한 횟수만큼 실행합니다. */
-    //% blockId=command_gametest_run_repeated group="GAMETEST" weight=108
+    //% blockId=command_gametest_run_repeated group="GAMETEST" weight=108 blockHidden=true
     //% block="GAMETEST 반복 실행 $name | 실패 시 중단 $stopOnFailure | 횟수 $repeatCount || 회전 단계 $rotationSteps"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% name.shadow="text" name.defl="lesson:test" stopOnFailure.shadow="toggleOnOff" stopOnFailure.defl=true
@@ -110,8 +146,26 @@ namespace Command {
         executeAudioCommand(command);
     }
 
+    export enum ScriptCaptureKind {
+        //% block="진단 기록"
+        Diagnostics,
+        //% block="성능 측정"
+        Profiler
+    }
+
+    /** 스크립트 진단 기록 또는 성능 측정을 시작하거나 종료합니다. */
+    //% blockId=command_script_capture group="SCRIPT" weight=111
+    //% block="SCRIPT $kind $action"
+    export function scriptCapture(kind: ScriptCaptureKind, action: MCFunctionAST.ScriptCaptureAction): void {
+        if (kind === ScriptCaptureKind.Profiler) {
+            scriptProfiler(action);
+        } else {
+            scriptDiagnostics(kind === ScriptCaptureKind.Diagnostics ? action : <MCFunctionAST.ScriptCaptureAction>-1);
+        }
+    }
+
     /** 스크립트 진단 기록을 시작하거나 종료합니다. 관리자 권한이 필요합니다. */
-    //% blockId=command_script_diagnostics group="SCRIPT" weight=110
+    //% blockId=command_script_diagnostics group="SCRIPT" weight=110 blockHidden=true
     //% block="SCRIPT 진단 기록 $action"
     export function scriptDiagnostics(action: MCFunctionAST.ScriptCaptureAction): void {
         let command: MCFunctionAST.ScriptDiagnosticsCommand = {
@@ -156,7 +210,7 @@ namespace Command {
     }
 
     /** 스크립트 성능 측정을 시작하거나 종료합니다. 관리자 권한이 필요합니다. */
-    //% blockId=command_script_profiler group="SCRIPT" weight=106
+    //% blockId=command_script_profiler group="SCRIPT" weight=106 blockHidden=true
     //% block="SCRIPT 성능 측정 $action"
     export function scriptProfiler(action: MCFunctionAST.ScriptCaptureAction): void {
         let command: MCFunctionAST.ScriptProfilerCommand = {

@@ -47,8 +47,44 @@ namespace Command {
             target ? target.target : undefined, position ? position.position : undefined));
     }
 
-    /** New compact block uses the common TARGET reporters in SELECTOR. */
-    //% blockId=command_spawnpoint_shared
+    export class SpawnPointActionValue {
+        clear: boolean;
+        position?: MCFunctionPositionFields.PositionValue;
+        constructor(clear: boolean, position?: MCFunctionPositionFields.PositionValue) {
+            this.clear = clear;
+            this.position = position;
+        }
+    }
+
+    /** 플레이어의 개인 스폰 지점을 설정하거나 초기화합니다. */
+    //% blockId=command_spawnpoint_unified group="SPAWNPOINT" weight=111
+    //% block="SPAWNPOINT $action || 대상 $target"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% action.shadow="mcfunction_spawnpoint_action_set" target.shadow="mcfunction_target_selector"
+    export function playerSpawnPoint(action: SpawnPointActionValue, target?: MCFunctionFields.TargetValue): void {
+        if (action && action.clear) {
+            clearSpawnPoint(target);
+        } else {
+            spawnpointShared(target, action ? action.position : undefined);
+        }
+    }
+
+    /** 위치를 명시하면 대상 플레이어도 지정해야 합니다. */
+    //% blockId=mcfunction_spawnpoint_action_set group="SPAWNPOINT" weight=103
+    //% block="설정 || 위치 $position"
+    //% expandableArgumentMode="enabled" position.shadow="mcfunction_position_absolute"
+    export function spawnPointActionSet(position?: MCFunctionPositionFields.PositionValue): SpawnPointActionValue {
+        return new SpawnPointActionValue(false, position);
+    }
+
+    //% blockId=mcfunction_spawnpoint_action_clear group="SPAWNPOINT" weight=102
+    //% block="초기화"
+    export function spawnPointActionClear(): SpawnPointActionValue {
+        return new SpawnPointActionValue(true);
+    }
+
+    /** Uses the common TARGET reporters in SELECTOR. */
+    //% blockId=command_spawnpoint_shared blockHidden=true
     //% group="SPAWNPOINT" weight=110
     //% block="SPAWNPOINT || target $target position $position"
     //% expandableArgumentMode="enabled"
@@ -64,7 +100,7 @@ namespace Command {
     }
 
     /** Omitted target clears the executor's checkpoint where that form is supported. */
-    //% blockId=command_clearspawnpoint
+    //% blockId=command_clearspawnpoint blockHidden=true
     //% group="SPAWNPOINT" weight=105
     //% block="CLEARSPAWNPOINT || target $target"
     //% expandableArgumentMode="enabled"

@@ -79,7 +79,18 @@ namespace Command {
         return new ScheduleDelayModeValue(mode);
     }
 
-    //% blockId=command_ticking_area_add group="TICKINGAREA"
+    /** SCHEDULE의 사각형 또는 원형 범위 블록을 연결하세요. */
+    //% blockId=command_ticking_area_add_unified group="TICKINGAREA" weight=101
+    //% block="TICKINGAREA 추가 $area || 이름 $name | $preload"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% area.shadow="mcfunction_schedule_box" name.shadow="text" name.defl="lesson"
+    //% preload.shadow="mcfunction_area_preload_none"
+    export function tickingAreaAddRegion(area: AreaValue, name?: string, preload?: AreaPreloadValue): void {
+        executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Add,
+            area ? area.area : undefined, name, undefined, preload ? preload.enabled : undefined));
+    }
+
+    //% blockId=command_ticking_area_add group="TICKINGAREA" blockHidden=true
     //% block="TICKINGAREA ADD from $from to $to || name $name | $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% from.shadow="mcfunction_position_relative" to.shadow="mcfunction_position_relative"
@@ -91,7 +102,7 @@ namespace Command {
             MCFunctionBlocks.createBoxArea(from, to), name, undefined, preload ? preload.enabled : undefined));
     }
 
-    //% blockId=command_ticking_area_add_circle group="TICKINGAREA"
+    //% blockId=command_ticking_area_add_circle group="TICKINGAREA" blockHidden=true
     //% block="TICKINGAREA ADD CIRCLE at $center radius $radius chunks || name $name | $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% center.shadow="mcfunction_position_relative" radius.defl=1
@@ -147,14 +158,32 @@ namespace Command {
             time, unit, mode ? mode.mode : undefined));
     }
 
-    //% blockId=command_schedule_delay_clear group="SCHEDULE"
+    export enum ScheduleCancelScope {
+        //% block="함수의 모든 예약"
+        All = MCFunctionAST.ScheduleAction.Clear,
+        //% block="지연 실행"
+        Delay = MCFunctionAST.ScheduleAction.DelayClear,
+        //% block="구역 로드 시 실행"
+        Area = MCFunctionAST.ScheduleAction.AreaClearFunction
+    }
+
+    //% blockId=command_schedule_cancel group="SCHEDULE" weight=101
+    //% block="SCHEDULE 취소 $scope 함수 $functionId"
+    //% functionId.shadow="text" functionId.defl="lesson/init"
+    export function scheduleCancel(scope: ScheduleCancelScope, functionId: string): void {
+        let action = scope === ScheduleCancelScope.All || scope === ScheduleCancelScope.Delay ||
+            scope === ScheduleCancelScope.Area ? <MCFunctionAST.ScheduleAction><number>scope : <MCFunctionAST.ScheduleAction>-1;
+        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(action, functionId));
+    }
+
+    //% blockId=command_schedule_delay_clear group="SCHEDULE" blockHidden=true
     //% block="SCHEDULE DELAY CLEAR $functionId"
     //% functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleDelayClear(functionId: string): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.DelayClear, functionId));
     }
 
-    //% blockId=command_schedule_clear group="SCHEDULE"
+    //% blockId=command_schedule_clear group="SCHEDULE" blockHidden=true
     //% block="SCHEDULE CLEAR $functionId"
     //% functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleClear(functionId: string): void {
@@ -170,7 +199,7 @@ namespace Command {
             undefined, undefined, undefined, area ? area.area : undefined));
     }
 
-    //% blockId=command_schedule_area_clear_function group="SCHEDULE"
+    //% blockId=command_schedule_area_clear_function group="SCHEDULE" blockHidden=true
     //% block="SCHEDULE ON AREA LOADED CLEAR FUNCTION $functionId"
     //% functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleAreaClearFunction(functionId: string): void {

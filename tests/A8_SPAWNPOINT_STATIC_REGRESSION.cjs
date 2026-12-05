@@ -121,20 +121,19 @@ const blocks = fs.readFileSync('src/blocks/spawnpoint_blocks.ts', 'utf8');
 const compilerSource = fs.readFileSync('src/compiler/compiler.ts', 'utf8');
 assert.strictEqual(compilerSource.includes('name.replace(/'), false,
     'MakeCode/PXT does not support RegExp in String.replace');
-assert.strictEqual((blocks.match(/\/\/% blockId=command_(spawnpoint|setworldspawn)_(?!compact|shared)/g) || []).length, 7,
+assert.strictEqual((blocks.match(/\/\/% blockId=command_(spawnpoint|setworldspawn)_(?!compact|shared|unified)/g) || []).length, 7,
     'A8 public block IDs changed unexpectedly');
 assert.strictEqual((blocks.match(/\/\/% blockId=(?:command_spawnpoint_compact|command_setworldspawn_compact|mcfunction_spawnpoint_target_selector|mcfunction_spawnpoint_target_named)/g) || []).length, 4,
     'Previous compact A8 block IDs must remain defined');
 assert.strictEqual((blocks.match(/\/\/% blockHidden=true/g) || []).length, 10,
     'Seven legacy blocks and three previous compact A8 blocks must remain hidden');
-assert.ok(blocks.includes('//% blockId=command_spawnpoint_shared') &&
+assert.ok(blocks.includes('//% blockId=command_spawnpoint_unified group="SPAWNPOINT"') &&
     blocks.includes('target.shadow="mcfunction_target_selector"'),
-    'New SPAWNPOINT block must accept SELECTOR common target reporter');
-assert.ok(blocks.includes('//% blockId=command_clearspawnpoint') &&
-    blocks.includes('//% block="CLEARSPAWNPOINT || target $target"') &&
-    blocks.includes('//% group="SPAWNPOINT" weight=105'),
-    'CLEARSPAWNPOINT must be one visible block in the existing SPAWNPOINT group');
-assert.strictEqual((blocks.match(/\/\/% expandableArgumentMode="enabled"/g) || []).length, 4,
+    'Unified SPAWNPOINT block must accept SELECTOR common target reporter');
+assert.ok(blocks.includes('//% blockId=command_spawnpoint_shared blockHidden=true') &&
+    blocks.includes('//% blockId=command_clearspawnpoint blockHidden=true'),
+    'Previous set and clear block IDs must remain hidden for compatibility');
+assert.strictEqual((blocks.match(/\/\/% expandableArgumentMode="enabled"/g) || []).length, 6,
     'New and legacy expandable A8 blocks must remain defined');
 
 // Public block dispatch regression: make sure compact wrappers still produce

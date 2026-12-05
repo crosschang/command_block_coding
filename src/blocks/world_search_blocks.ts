@@ -40,14 +40,30 @@ namespace Command {
         constructor(newChunksOnly?: boolean) { this.newChunksOnly = newChunksOnly; }
     }
 
-    //% blockId=command_locate_biome group="LOCATE" weight=110
+    export enum LocateChoice {
+        //% block="바이옴"
+        Biome = MCFunctionAST.LocateKind.Biome,
+        //% block="구조물"
+        Structure = MCFunctionAST.LocateKind.Structure
+    }
+
+    /** 새 청크 제한은 구조물을 찾을 때만 사용할 수 있습니다. */
+    //% blockId=command_locate_unified group="LOCATE" weight=111
+    //% block="LOCATE $kind ID $id || $options"
+    //% id.shadow="text" id.defl="minecraft:plains"
+    //% expandableArgumentMode="enabled" options.shadow="mcfunction_locate_chunks_none"
+    export function locate(kind: LocateChoice, id: string, options?: LocateNewChunksValue): void {
+        executeAudioCommand(MCFunctionBlocks.createLocateCommand(<MCFunctionAST.LocateKind><number>kind, id, options));
+    }
+
+    //% blockId=command_locate_biome group="LOCATE" weight=110 blockHidden=true
     //% block="LOCATE BIOME $biome"
     //% biome.shadow="text" biome.defl="minecraft:plains"
     export function locateBiome(biome: string): void {
         Command.executeAudioCommand(MCFunctionBlocks.createLocateCommand(MCFunctionAST.LocateKind.Biome, biome));
     }
 
-    //% blockId=command_locate_structure group="LOCATE" weight=109
+    //% blockId=command_locate_structure group="LOCATE" weight=109 blockHidden=true
     //% block="LOCATE STRUCTURE $structure || $options"
     //% structure.shadow="text" structure.defl="minecraft:village"
     //% expandableArgumentMode="enabled" options.shadow="mcfunction_locate_chunks_none"
