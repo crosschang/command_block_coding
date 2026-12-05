@@ -3217,8 +3217,90 @@ namespace MCFunctionValidator {
         return a;
     }
 
+    function validateGameTestCommand(command: MCFunctionAST.GameTestCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        switch (command.action) {
+            case MCFunctionAST.GameTestAction.Create:
+            case MCFunctionAST.GameTestAction.Run:
+            case MCFunctionAST.GameTestAction.RunRepeated:
+                if (!validSingleLineArgument(command.name))
+                    addIssue(issues, ValidationLevel.Error, "GAMETEST_NAME", "Enter a nonempty single-line test name.");
+                break;
+            case MCFunctionAST.GameTestAction.RunSet:
+            case MCFunctionAST.GameTestAction.RunSetUntilFail:
+                if ((command.tag != undefined || command.rotationSteps != undefined) &&
+                    !validSingleLineArgument(command.tag))
+                    addIssue(issues, ValidationLevel.Error, "GAMETEST_TAG", "Enter a tag before specifying rotation steps.");
+                break;
+            case MCFunctionAST.GameTestAction.RunThis:
+            case MCFunctionAST.GameTestAction.RunThese:
+            case MCFunctionAST.GameTestAction.Position:
+            case MCFunctionAST.GameTestAction.StopAll:
+            case MCFunctionAST.GameTestAction.ClearAll:
+                break;
+            default:
+                addIssue(issues, ValidationLevel.Error, "GAMETEST_ACTION", "Choose a GameTest action.");
+        }
+        if (command.action == MCFunctionAST.GameTestAction.Create) {
+            let dimensions = [command.width, command.height, command.depth];
+            for (let i = 0; i < dimensions.length; i++) {
+                let value = dimensions[i];
+                if (value != undefined && (!isScoreInteger(value) || value <= 0))
+                    addIssue(issues, ValidationLevel.Error, "GAMETEST_SIZE", "Test dimensions must be positive integers.");
+                if (i > 0 && value != undefined && dimensions[i - 1] == undefined)
+                    addIssue(issues, ValidationLevel.Error, "GAMETEST_SIZE_ORDER", "Enter width, height and depth in order.");
+            }
+        }
+        if (command.action == MCFunctionAST.GameTestAction.RunRepeated &&
+            ((command.stopOnFailure !== true && command.stopOnFailure !== false) ||
+                !isScoreInteger(command.repeatCount) || command.repeatCount <= 0))
+            addIssue(issues, ValidationLevel.Error, "GAMETEST_REPEAT", "Choose whether to stop on failure and enter a positive repeat count.");
+        if (command.rotationSteps != undefined && !isScoreInteger(command.rotationSteps))
+            addIssue(issues, ValidationLevel.Error, "GAMETEST_ROTATION", "Rotation steps must be an integer.");
+        return issues;
+    }
+
+    function validateScriptDebuggerCommand(command: MCFunctionAST.ScriptDebuggerCommand): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        switch (command.action) {
+            case MCFunctionAST.ScriptDebuggerAction.Connect:
+                if ((command.host != undefined || command.port != undefined) && !validSingleLineArgument(command.host))
+                    addIssue(issues, ValidationLevel.Error, "SCRIPT_DEBUGGER_HOST", "Enter a host before specifying a port.");
+                break;
+            case MCFunctionAST.ScriptDebuggerAction.Listen:
+                if (command.port == undefined)
+                    addIssue(issues, ValidationLevel.Error, "SCRIPT_DEBUGGER_PORT", "Enter a port for the debugger listener.");
+                break;
+            case MCFunctionAST.ScriptDebuggerAction.Close:
+                break;
+            default:
+                addIssue(issues, ValidationLevel.Error, "SCRIPT_DEBUGGER_ACTION", "Choose a debugger action.");
+        }
+        if (command.port != undefined &&
+            (!isScoreInteger(command.port) || command.port < 1 || command.port > 65535))
+            addIssue(issues, ValidationLevel.Error, "SCRIPT_DEBUGGER_PORT", "Enter an integer port between 1 and 65535.");
+        return issues;
+    }
+
+    function validateScriptCaptureAction(action: MCFunctionAST.ScriptCaptureAction, code: string): ValidationIssue[] {
+        let issues: ValidationIssue[] = [];
+        if (action != MCFunctionAST.ScriptCaptureAction.Start && action != MCFunctionAST.ScriptCaptureAction.Stop)
+            addIssue(issues, ValidationLevel.Error, code, "Choose start or stop.");
+        return issues;
+    }
+
     export function validateCommand(command: MCFunctionAST.CommandNode): ValidationIssue[] {
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.GameTest:
+                return validateGameTestCommand(<MCFunctionAST.GameTestCommand>command);
+            case MCFunctionAST.CommandKind.ScriptDiagnostics:
+                return validateScriptCaptureAction((<MCFunctionAST.ScriptDiagnosticsCommand>command).action,
+                    "SCRIPT_CAPTURE_ACTION");
+            case MCFunctionAST.CommandKind.ScriptDebugger:
+                return validateScriptDebuggerCommand(<MCFunctionAST.ScriptDebuggerCommand>command);
+            case MCFunctionAST.CommandKind.ScriptProfiler:
+                return validateScriptCaptureAction((<MCFunctionAST.ScriptProfilerCommand>command).action,
+                    "SCRIPT_PROFILER_ACTION");
             case MCFunctionAST.CommandKind.Agent:
                 return validateAgentCommand(<MCFunctionAST.AgentCommand>command);
             case MCFunctionAST.CommandKind.CodeBuilderNavigate:

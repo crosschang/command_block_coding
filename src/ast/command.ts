@@ -74,7 +74,11 @@ namespace MCFunctionAST {
         ResourceUri = 67,
         CodeBuilderNavigate = 68,
         CodeBuilderReset = 69,
-        Agent = 70
+        Agent = 70,
+        GameTest = 71,
+        ScriptDiagnostics = 72,
+        ScriptDebugger = 73,
+        ScriptProfiler = 74
     }
 
     export interface CommandNode {

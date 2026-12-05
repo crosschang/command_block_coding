@@ -4,6 +4,16 @@ namespace MCFunctionCompiler {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
         switch (command.kind) {
+            case MCFunctionAST.CommandKind.GameTest:
+                return compileGameTest(<MCFunctionAST.GameTestCommand>command);
+            case MCFunctionAST.CommandKind.ScriptDiagnostics:
+                return (<MCFunctionAST.ScriptDiagnosticsCommand>command).action == MCFunctionAST.ScriptCaptureAction.Start
+                    ? "script diagnostics startcapture" : "script diagnostics stopcapture";
+            case MCFunctionAST.CommandKind.ScriptDebugger:
+                return compileScriptDebugger(<MCFunctionAST.ScriptDebuggerCommand>command);
+            case MCFunctionAST.CommandKind.ScriptProfiler:
+                return (<MCFunctionAST.ScriptProfilerCommand>command).action == MCFunctionAST.ScriptCaptureAction.Start
+                    ? "script profiler start" : "script profiler stop";
             case MCFunctionAST.CommandKind.Agent:
                 return compileAgentCommand(<MCFunctionAST.AgentCommand>command);
             case MCFunctionAST.CommandKind.CodeBuilderNavigate:
@@ -441,6 +451,55 @@ namespace MCFunctionCompiler {
         let start = compilePosition(area.origin);
         if (area.kind == MCFunctionAST.AreaKind.Circle) return "circle " + start + " " + area.radius;
         return start + " " + compilePosition(area.end);
+    }
+
+    function compileScriptDebugger(command: MCFunctionAST.ScriptDebuggerCommand): string {
+        switch (command.action) {
+            case MCFunctionAST.ScriptDebuggerAction.Connect:
+                let connect = "script debugger connect";
+                if (command.host != undefined) connect += " " + compileB4String(command.host);
+                if (command.port != undefined) connect += " " + command.port;
+                return connect;
+            case MCFunctionAST.ScriptDebuggerAction.Listen:
+                return "script debugger listen " + command.port;
+            case MCFunctionAST.ScriptDebuggerAction.Close:
+                return "script debugger close";
+        }
+        return "";
+    }
+
+    function compileGameTest(command: MCFunctionAST.GameTestCommand): string {
+        switch (command.action) {
+            case MCFunctionAST.GameTestAction.Create:
+                let create = "gametest create " + compileB4String(command.name);
+                if (command.width != undefined) create += " " + command.width;
+                if (command.height != undefined) create += " " + command.height;
+                if (command.depth != undefined) create += " " + command.depth;
+                return create;
+            case MCFunctionAST.GameTestAction.Run:
+            case MCFunctionAST.GameTestAction.RunRepeated:
+                let run = "gametest run " + compileB4String(command.name);
+                if (command.action == MCFunctionAST.GameTestAction.RunRepeated)
+                    run += " " + command.stopOnFailure + " " + command.repeatCount;
+                return command.rotationSteps == undefined ? run : run + " " + command.rotationSteps;
+            case MCFunctionAST.GameTestAction.RunSet:
+            case MCFunctionAST.GameTestAction.RunSetUntilFail:
+                let set = command.action == MCFunctionAST.GameTestAction.RunSetUntilFail
+                    ? "gametest runsetuntilfail" : "gametest runset";
+                if (command.tag != undefined) set += " " + compileB4String(command.tag);
+                return command.rotationSteps == undefined ? set : set + " " + command.rotationSteps;
+            case MCFunctionAST.GameTestAction.RunThis:
+                return "gametest runthis";
+            case MCFunctionAST.GameTestAction.RunThese:
+                return "gametest runthese";
+            case MCFunctionAST.GameTestAction.Position:
+                return "gametest pos";
+            case MCFunctionAST.GameTestAction.StopAll:
+                return "gametest stopall";
+            case MCFunctionAST.GameTestAction.ClearAll:
+                return "gametest clearall";
+        }
+        return "";
     }
 
     function compileAgentCommand(command: MCFunctionAST.AgentCommand): string {
