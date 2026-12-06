@@ -58,10 +58,12 @@ function testContext(){
    validateCommand:cmd=>cmd.run && cmd.run.invalid
      ? [{level:0,code:'INVALID_RUN'}] : []
  };
- const C=new Function('Command','MCFunctionPreview','MCFunctionBlocks','MCFunctionValidator',
+ const C=new Function('Command','MCFunctionPreview','MCFunctionBlocks','MCFunctionValidator','MCFunctionAST','FunctionFile',
      body+'\nreturn {execute,asEntity,atEntity,ifEntity,clause,run,runC,captureRunCommand};')(
      c,{previewSay:message=>errors.push(message)},
-     {createExecuteCommand:(clauses,run)=>({kind:'Execute',clauses,run})},validation);
+     {createExecuteCommand:(clauses,run)=>({kind:'Execute',clauses,run})},validation,
+     {CommandKind:{Comment:'Comment'}},
+     {allowCommandExecution:()=>true, reportStructureError:(code,message)=>errors.push(code+' '+message)});
  return {C,c,errors,dispatched};
 }
 function compileResource(state,errors){
@@ -93,7 +95,6 @@ test('namespace/toolbox metadata preserves original Execute and RUN IDs',()=>{
  assert.match(executeUI,/namespace ExecuteOne \{/);
  assert.ok(pxt.files.includes('src/blocks/execute_shape_namespaces.ts'));
  assert.ok(pxt.files.includes('src/blocks/dialogue_execute_run_blocks.ts'));
- assert.equal(pxt.version,'0.0.25');
  assert.match(executeUI,/blockId=mcfunction_execute_c_root/);
  assert.match(executeUI,/handlerStatement=1/);
  assert.match(executeUI,/blockId=mcfunction_execute_one_command/);

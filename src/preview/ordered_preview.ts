@@ -366,7 +366,7 @@ namespace MCFunctionOrderedPreview {
         return receiptMode && ackTransport == AckTransport.PlayerScoreboard;
     }
 
-    function encodeUtf16(input: string): string {
+    export function encodeUtf16(input: string): string {
         let encoded = "";
         for (let i = 0; i < input.length; i++) {
             let code = input.charCodeAt(i);
@@ -419,7 +419,7 @@ namespace MCFunctionOrderedPreview {
         }
         return true;
     }
-    function chunkHash(plan: string): number {
+    export function chunkHash(plan: string): number {
         let n = 0;
         for (let i = 0; i < plan.length; i++) n = (n * 31 + plan.charCodeAt(i)) % 2147483647;
         return n;

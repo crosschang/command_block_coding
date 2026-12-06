@@ -40,7 +40,7 @@ test('scene and button are nested statement callbacks, not top-level event block
 test('existing AST and runtime validation keep nesting hierarchy and do not execute commands during definition',()=>{
     assert.match(ast,/buttons: DialogueButton\[\]/);
     assert.match(ast,/commands: MCFunctionAST\.CommandNode\[\]/);
-    assert.match(project,/if \(!activeScene \|\| activeButton\)/);
+    assert.match(project,/if \(!activeScene \|\| activeButton \|\| activeSceneSection != 0\)/);
     assert.match(project,/activeScene\.buttons\.push\(button\)/);
     assert.match(project,/if \(!activeButton\)/);
     assert.match(project,/activeButton\.commands\.push\(command\(line\)\)/);

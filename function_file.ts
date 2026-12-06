@@ -82,6 +82,8 @@ namespace FunctionFile {
     //% blockAllowMultiple=1
     //% topblock=true
     export function define(name: string, handler: () => void): void {
+        if (MCFunctionResourceProject.rejectInDefinition("FunctionFile definition")) return;
+        if (ExecuteC.rejectNestedDefinition()) return;
         // Human-facing diagnostics viewer. Multiple define() calls are safe because
         // the runtime registers this chat command only once per program run.
         MCFunctionDiagnostics.ensureChatRegistered();
@@ -128,6 +130,8 @@ namespace FunctionFile {
      * unrelated Behavior Pack function with the same ID.
      */
     export function runPreview(name: string, showProgress = false): boolean {
+        if (MCFunctionResourceProject.rejectInDefinition("FunctionFile execution")) return true;
+        if (ExecuteC.rejectNestedDefinition()) return true;
         MCFunctionOrderedPreview.recordExecutionStage("RESOLVE " + name);
         for (let i = 0; i < functionNames.length; i++) {
             if (functionNames[i] == name) {
@@ -175,6 +179,8 @@ namespace FunctionFile {
     //% block="tick.json"
     //% topblock=true
     export function tickJson(handler: () => void): void {
+        if (MCFunctionResourceProject.rejectInDefinition("tick.json definition")) return;
+        if (ExecuteC.rejectNestedDefinition()) return;
         if (collectingTickValues) {
             reportStructureError(
                 "TICK_JSON_NESTED",
@@ -234,6 +240,7 @@ namespace FunctionFile {
      * Commands are valid in mcfunction files, but not in tick.json metadata.
      */
     export function allowCommandExecution(): boolean {
+        if (MCFunctionResourceProject.rejectInDefinition("Minecraft command")) return false;
         if (!collectingTickValues) {
             return true;
         }
@@ -299,6 +306,8 @@ namespace FunctionFile {
 
     /** Bridge route configuration is Preview metadata, not function/tick content. */
     export function allowBridgeConfiguration(): boolean {
+        if (MCFunctionResourceProject.rejectInDefinition("Preview control")) return false;
+        if (ExecuteC.rejectNestedDefinition()) return false;
         if (collectingTickValues) {
             reportStructureError(
                 "BRIDGE_CONFIG_IN_TICK_JSON",
@@ -676,18 +685,20 @@ namespace FunctionFile {
         );
     }
 
-    function reportStructureError(code: string, message: string): void {
-        // Structural errors reached while preparing a FunctionFile invalidate the
-        // definition even when the visible message for that code was already shown.
-        if (collectingDefinitionActions) {
-            definitionStructureError = true;
-            addDefinitionIssueUnique({
-                level: MCFunctionValidator.ValidationLevel.Error,
-                code: code,
-                message: message
-            });
-            return;
-        }
+    export function captureDefinitionStructureError(code: string, message: string): boolean {
+        if (!collectingDefinitionActions) return false;
+        definitionStructureError = true;
+        addDefinitionIssueUnique({
+            level: MCFunctionValidator.ValidationLevel.Error,
+            code: code,
+            message: message
+        });
+        return true;
+    }
+
+    export function reportStructureError(code: string, message: string): void {
+        if (captureDefinitionStructureError(code, message)) return;
+        if (MCFunctionResourceProject.captureStructureError(code, message)) return;
 
         // Avoid flooding chat when invalid project structure is reached from a
         // tick function. One message per structural error code is enough for Preview.

@@ -184,8 +184,17 @@ namespace DialogueFile {
 }
 /** Export plan is pure data. File creation/packaging is a separate Converter step. */
 //% color=#607D8B weight=82 icon="\uf1c5" block="RESOURCE OUTPUT"
-//% groups='["Inspect", "Diagnostics"]'
+//% groups='["Preview", "Inspect", "Diagnostics"]'
 namespace ResourceFiles {
+    //% group="Preview" weight=100
+    //% blockId=mcresource_preview_dialogue
+    //% block="preview dialogue scene $sceneTag in $locale"
+    //% sceneTag.shadow="text" sceneTag.defl="intro"
+    //% locale.shadow="text" locale.defl="ko_KR"
+    export function previewDialogue(sceneTag: string, locale: string): void {
+        MCFunctionResourcePreview.show(sceneTag, locale);
+    }
+
     /** Compiler-ready records for the future pack exporter; no files written yet. */
     export function outputs(): MCFunctionResource.ResourceOutput[] {
         return MCFunctionResourceProject.outputPlan();

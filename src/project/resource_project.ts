@@ -14,15 +14,32 @@ namespace MCFunctionResourceProject {
     let structureErrors: string[] = [];
 
     function record(message: string): void {
+        if (FunctionFile.captureDefinitionStructureError("RESOURCE_DEFINITION_CONTEXT", message)) return;
+        if (activeLanguage) message = "LANG " + activeLanguage.locale + ": " + message;
+        if (activeDialogue) {
+            message = "DIALOGUE " + activeDialogue.fileId +
+                (activeScene ? "/" + activeScene.sceneTag : "") + ": " + message;
+        }
         structureErrors.push(message);
     }
+    export function captureStructureError(code: string, message: string): boolean {
+        if (!activeLanguage && !activeDialogue) return false;
+        record(code + ": " + message);
+        return true;
+    }
+    /** Called before command dispatch or starting another file definition. */
+    export function rejectInDefinition(block: string): boolean {
+        if (!activeLanguage && !activeDialogue) return false;
+        const allowed = activeLanguage ? "Use language entries inside LANG." :
+            "Use a Dialogue command block inside BUTTON, OPEN or CLOSE.";
+        return captureStructureError("RESOURCE_BLOCK_CONTEXT", block + " is misplaced. " + allowed);
+    }
     function canDefine(label: string): boolean {
-        if (!FunctionFile.allowBridgeConfiguration()) return false;
         if (activeLanguage || activeDialogue) {
             record(label + " definitions cannot be nested in another resource definition.");
             return false;
         }
-        return true;
+        return FunctionFile.allowBridgeConfiguration();
     }
     export function defineLanguage(locale: string, handler: () => void): void {
         if (!canDefine("LANG")) return;
@@ -175,14 +192,14 @@ namespace MCFunctionResourceProject {
     }
 
     export function onOpen(line: string): void {
-        if (!activeScene || activeButton) {
+        if (!activeScene || activeButton || activeSceneSection != 0) {
             record("DIALOGUE_ON_OPEN_CONTEXT: On-open command belongs inside a scene.");
             return;
         }
         activeScene.onOpenCommands.push(command(line));
     }
     export function onClose(line: string): void {
-        if (!activeScene || activeButton) {
+        if (!activeScene || activeButton || activeSceneSection != 0) {
             record("DIALOGUE_ON_CLOSE_CONTEXT: On-close command belongs inside a scene.");
             return;
         }

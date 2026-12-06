@@ -29,8 +29,14 @@ namespace ExecuteC {
         if (active) {
             if (!active.error) active.error = message;
         } else {
-            MCFunctionPreview.previewSay("ERROR [EXECUTE_C_CONTEXT] " + message);
+            FunctionFile.reportStructureError("EXECUTE_C_CONTEXT", message);
         }
+    }
+
+    export function rejectNestedDefinition(): boolean {
+        if (!active) return false;
+        fail("Move the file definition outside EXECUTE C.");
+        return true;
     }
 
     /**
@@ -84,16 +90,17 @@ namespace ExecuteC {
     //% handlerStatement=1
     export function execute(handler: () => void): void {
         if (active) { fail("Nested EXECUTE C blocks are not supported; use RUN EXECUTE."); return; }
+        if (!FunctionFile.allowCommandExecution()) return;
         let draft = new Draft();
         active = draft;
         handler();
         active = undefined;
         if (draft.error) {
-            MCFunctionPreview.previewSay("ERROR [EXECUTE_C_STRUCTURE] " + draft.error);
+            FunctionFile.reportStructureError("EXECUTE_C_STRUCTURE", draft.error);
             return;
         }
         if (!draft.hasRun || draft.runs.length == 0) {
-            MCFunctionPreview.previewSay("ERROR [EXECUTE_C_RUN_MISSING] A RUN command is required.");
+            FunctionFile.reportStructureError("EXECUTE_C_RUN_MISSING", "A RUN command is required.");
             return;
         }
         // Each RUN child is one canonical execute ... run <command> AST.
@@ -103,7 +110,7 @@ namespace ExecuteC {
         for (let i = 0; i < draft.runs.length; i++) {
             let candidate = MCFunctionBlocks.createExecuteCommand(draft.clauses, draft.runs[i]);
             if (MCFunctionValidator.hasError(MCFunctionValidator.validateCommand(candidate))) {
-                MCFunctionPreview.previewSay("ERROR [EXECUTE_C_VALIDATION] Invalid RUN command; all RUN actions blocked.");
+                FunctionFile.reportStructureError("EXECUTE_C_VALIDATION", "Invalid RUN command; all RUN actions blocked.");
                 return;
             }
         }

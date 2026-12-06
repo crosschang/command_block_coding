@@ -24,7 +24,7 @@ namespace MCFunctionResourceValidator {
         }
         return true;
     }
-    function localeValid(s: string): boolean {
+    export function localeValid(s: string): boolean {
         if (!s || s.length != 5 || s.charAt(2) != "_") return false;
         for (let i = 0; i < 5; i++) {
             if (i == 2) continue;

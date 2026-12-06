@@ -15,6 +15,8 @@ const receiver=fs.readFileSync(receiverPath,'utf8').replace(/^import .*?;\s*$/gm
 const queryPath=path.join(path.dirname(receiverPath),'preview_queries.js');
 const queries=fs.existsSync(queryPath) ? fs.readFileSync(queryPath,'utf8')
  .replace(/^import .*?;\s*$/gm,'').replace(/^export function /gm,'function ') : '';
+const resourcePath=process.argv[3];
+const resourceReceiver=resourcePath ? fs.readFileSync(resourcePath,'utf8').replace(/^import .*?;\s*$/gm,'') : '';
 function fixture(options={}){
  const chats={},out=[],native=[],executed=[],jobs=[],background=[],events=[],objectives=new Map(),clockStages=[];
  let weatherChanged;
@@ -22,7 +24,7 @@ function fixture(options={}){
  const dimension={id:'minecraft:overworld',getWeather:options.missingWeatherApi ? undefined : ()=> 'Rain',
   getEntities:({tags})=>tags.every(t=>p.tags.has(t))?[p]:[]};
  const world={getAllPlayers:()=>[p],getDimension:name=>name==='overworld'?dimension:{getEntities:()=>[]},
-  afterEvents:{weatherChange:{subscribe:handler=>{weatherChanged=handler}}},
+  afterEvents:{weatherChange:{subscribe:handler=>{weatherChanged=handler}},playerLeave:{subscribe:()=>{}}},
   getDynamicProperty:id=>properties.get(id),setDynamicProperty:(id,value)=>properties.set(id,value),
   getDay:()=>12,getTimeOfDay:()=>123,getAbsoluteTime:()=>288123,gameRules:{keepInventory:true},
   scoreboard:{getObjectives:()=>[...objectives.values()],getObjective:id=>objectives.get(id),
@@ -34,7 +36,7 @@ function fixture(options={}){
    objectives.set(id,o);return o
   }}};
  const system={currentTick:100,run:f=>jobs.push(f),runTimeout:()=>{},afterEvents:{scriptEventReceive:{subscribe:f=>events.push(f)}}};
- const p={id:'owner',name:'Owner',dimension,scoreboardIdentity:{id:'owner'},
+ const p={id:'owner',name:'Owner',isValid:true,dimension,scoreboardIdentity:{id:'owner'},
   inputPermissions:{isPermissionCategoryEnabled:category=>category===1},
   typeId:'minecraft:player',tags:new Set(),getTags:()=>[...p.tags],sendMessage:s=>out.push(s),hasTag:t=>p.tags.has(t),addTag:t=>p.tags.add(t),removeTag:t=>p.tags.delete(t),runCommand:line=>{
    executed.push(line);
@@ -44,7 +46,7 @@ function fixture(options={}){
  function command(line,fromReceiver=false){
   if(!fromReceiver){native.push(line);assert(line.length<=200,'all submitted native commands <=200 chars');}
   let m=/^scriptevent (\S+) (.*)$/.exec(line);
-  if(m){if(options.failPart&&m[1].endsWith(':part'))return false;if(options.holdReceipt&&m[1].endsWith(':commit'))return true;events.forEach(f=>f({id:m[1],message:m[2],sourceEntity:p}));assert.equal(executed.length,options.executedBefore||0,'no partial execution');return true;}
+  if(m){if(options.dropResourcePart&&m[1]==='cbxresource:part')return true;if(options.failPart&&m[1].endsWith(':part'))return false;if(options.holdReceipt&&m[1].endsWith(':commit'))return true;events.forEach(f=>f({id:m[1],message:m[2],sourceEntity:p}));assert.equal(executed.length,options.executedBefore||0,'no partial execution');return true;}
   if(line.startsWith('tellraw ')){out.push(line);return true}
   if(line.startsWith('say ')){out.push(line);return true}
   m=/^scoreboard players (set|add|test|reset) (\S+) (\S+)(?: (-?\d+)(?: (-?\d+))?)?$/.exec(line);
@@ -74,6 +76,7 @@ function fixture(options={}){
  function flushBackground(){while(background.length)background.shift()()}
  const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,InputPermissionCategory:{Camera:1},TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native,flushBackground);return system.currentTick}},loops:{pause:()=>flush(),runInBackground:f=>background.push(f),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
  vm.runInContext(queries,ctx);
+ if(resourceReceiver) vm.runInContext("(function () {\n" + resourceReceiver + "\n})();", ctx);
  vm.runInContext(receiver,ctx);flush();world.scoreboard.addObjective('cbx_ff1');
  vm.runInContext(compiled,ctx);assert.equal(executed.length,0,'definition capture never executes authored commands');
  return{ctx,chats,out,native,executed,clockStages,p,objectives,flush,flushBackground,
@@ -268,4 +271,75 @@ assert(pending.out.some(s=>s.includes("WARNING [P4O2D_ACK_TIMEOUT]")&&s.includes
 assert(!pending.out.some(s=>s.includes("실행 완료")||s.includes("P4O2H_WAITING")));
 assert.equal(pending.native.filter(s=>s.startsWith("scriptevent cbxp4o2h:commit ")).length,1);
 fs.rmSync(temp,{recursive:true,force:true});
+const malformed=fixture();
+const bad=malformed.ctx;
+bad.FunctionFile.define('badshape',()=>{
+    bad.Command.say('BEFORE_INVALID');
+    bad.ExecuteC.execute(()=>bad.Command.say('OUTSIDE_RUN'));
+    bad.Command.say('AFTER_INVALID');
+});
+malformed.run('badshape');
+assert(bad.FunctionFile.runPreview('badshape'));
+assert.equal(bad.MCFunctionOrderedPreview.lastAckStatus(),7);
+assert.equal(malformed.executed.length,0);
+assert(!malformed.native.some(line=>line.startsWith('scriptevent cbxp4o2h:begin ')));
+bad.FunctionFile.define('res_nested',()=>{
+    bad.DialogueFile.button(bad.ResourceText.plain('orphan'),()=>{});
+    bad.Command.say('AFTER_ORPHAN');
+});
+malformed.run('res_nested');
+assert(!malformed.native.some(line=>line.startsWith('scriptevent cbxp4o2h:begin ')));
+assert.equal(malformed.executed.length,0);
+
+function defineResourceExample(ctx) {
+    ctx.LanguageFile.define('en_US',()=>ctx.LanguageFile.entry('npc.name','Guide'));
+    ctx.LanguageFile.define('ko_KR',()=>ctx.LanguageFile.entry('npc.message','어서 오세요 😀'));
+    ctx.DialogueFile.define('demo','1.17',()=>ctx.DialogueFile.scene('intro',
+        ctx.ResourceText.translate('npc.name'),ctx.ResourceText.translate('npc.message'),()=>{
+            ctx.DialogueFile.button(ctx.ResourceText.translate('npc.missing'),
+                ()=>ctx.DialogueFile.buttonCommand('say NEVER_DURING_PREVIEW'));
+        }));
+}
+const invalidResource=fixture();
+const res=invalidResource.ctx;
+defineResourceExample(res);
+res.DialogueFile.define('wrong','1.17',()=>res.DialogueFile.scene('wrong',
+    res.ResourceText.plain('title'),res.ResourceText.plain('body'),()=>{
+        res.Command.say('DO_NOT_EXECUTE_IN_SCENE');
+    }));
+assert.equal(res.ResourceFiles.outputs().length,0);
+assert.match(res.ResourceFiles.diagnostics(),/DIALOGUE wrong\/wrong: RESOURCE_BLOCK_CONTEXT/);
+res.ResourceFiles.previewDialogue('intro','ko_KR');
+assert.equal(invalidResource.executed.length,0);
+assert(!invalidResource.native.some(line=>line.startsWith('scriptevent cbxresource:')));
+const invalidLang=fixture();
+invalidLang.ctx.LanguageFile.define('en_US',()=>{
+    invalidLang.ctx.Command.say('DO_NOT_EXECUTE_IN_LANG');
+});
+assert.equal(invalidLang.executed.length,0);
+assert.match(invalidLang.ctx.ResourceFiles.diagnostics(),/LANG en_US: RESOURCE_BLOCK_CONTEXT/);
+
+if (resourceReceiver) {
+    const options={};
+    const preview=fixture(options);
+    defineResourceExample(preview.ctx);
+    preview.ctx.ResourceFiles.previewDialogue('intro','ko_KR');
+    assert(preview.out.some(line=>line.includes('RECEIVED')));
+    assert(preview.out.some(line=>line.includes('DISPLAYED')));
+    assert(preview.out.some(line=>line.includes('Guide') && line.includes('어서 오세요 😀') &&
+        line.includes('[번역 없음: npc.missing]')));
+    assert.equal(preview.executed.length,0,'dialogue button commands are display-only');
+    options.dropResourcePart=true;
+    preview.ctx.ResourceFiles.previewDialogue('intro','en_US');
+    assert(preview.out.some(line=>line.includes('REJECTED')&&line.includes('INCOMPLETE')));
+    assert.equal(preview.out.filter(line=>line.includes('DISPLAYED')).length,1);
+    options.dropResourcePart=false;
+    preview.ctx.ResourceFiles.previewDialogue('intro','en_US');
+    assert.equal(preview.out.filter(line=>line.includes('DISPLAYED')).length,2);
+    assert(preview.out.some(line=>line.includes('intro (en_US)') && line.includes('Guide') &&
+        line.includes('[번역 없음: npc.message]')));
+    console.log('PASS resource bridge: assembly, locale fallback, Unicode, missing translation and incomplete transfer.');
+}
+console.log('PASS structural placement: malformed Execute and resource definitions send no authored commands.');
+
 console.log('PASS TypeScript 5.9 ES5 compile + full public FunctionFile/Command path + real local BP receiver/mock Minecraft: definition capture, local call flattening, five-command flow, # fake scores=17, three-level execute, ACK2/9, six ON points/request, query-free status, frozen inputs/re-entry, incomplete-send failure, 66-command >1400 plan, one long command, full-line comment/embedded # preservation, malformed line rejection. max native chars='+Math.max(...f.native.map(s=>s.length))+'; large frames='+largeBegin[3]+' encoded='+largeBegin[4]+'. PXT and in-game integration pending.');
