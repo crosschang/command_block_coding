@@ -176,6 +176,12 @@ namespace MCFunctionLiveQuery {
         return player.execute("scriptevent cbxq4:ping MAKECODE");
     }
 
+    /** Ask the receiver to display the full list directly to the requester. */
+    export function requestPlayerListDisplay(): boolean {
+        const token = sourceToken();
+        return player.execute("scriptevent cbxq4:req " + token + "|players_display|0");
+    }
+
     /** Requests a snapshot. No read or waiting occurs in this call. */
     //% blockId=cbxq2_begin
     //% block="LIVE QUERY request $kind page $page"

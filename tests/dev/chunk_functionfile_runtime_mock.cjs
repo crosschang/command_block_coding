@@ -11,12 +11,35 @@ const errors=ts.getPreEmitDiagnostics(program).filter(d=>d.category===ts.Diagnos
 assert.equal(errors.length,0,ts.formatDiagnosticsWithColorAndContext(errors,{getCanonicalFileName:f=>f,getCurrentDirectory:()=>root,getNewLine:()=> '\n'}));
 program.emit(undefined,(file,data)=>{if(file.endsWith('.js'))compiled=data});assert(compiled);
 const receiverPath=process.argv[2];assert(receiverPath,'Pass local BP execution.js path (not included in git)');
-const receiver=fs.readFileSync(receiverPath,'utf8').replace(/^import .*?;\s*$/m,'');
+const receiver=fs.readFileSync(receiverPath,'utf8').replace(/^import .*?;\s*$/gm,'');
+const queryPath=path.join(path.dirname(receiverPath),'preview_queries.js');
+const queries=fs.existsSync(queryPath) ? fs.readFileSync(queryPath,'utf8')
+ .replace(/^import .*?;\s*$/gm,'').replace(/^export function /gm,'function ') : '';
 function fixture(options={}){
  const chats={},out=[],native=[],executed=[],jobs=[],background=[],events=[],objectives=new Map(),clockStages=[];
- const world={scoreboard:{getObjective:id=>objectives.get(id),addObjective:id=>{const scores=new Map();const o={getScore:p=>scores.get(p.id||p),setScore:(p,n)=>scores.set(p.id||p,n),removeParticipant:p=>scores.delete(p.id||p)};objectives.set(id,o);return o}}};
+ let weatherChanged;
+ const properties=options.properties || new Map();
+ const dimension={id:'minecraft:overworld',getWeather:options.missingWeatherApi ? undefined : ()=> 'Rain',
+  getEntities:({tags})=>tags.every(t=>p.tags.has(t))?[p]:[]};
+ const world={getAllPlayers:()=>[p],getDimension:name=>name==='overworld'?dimension:{getEntities:()=>[]},
+  afterEvents:{weatherChange:{subscribe:handler=>{weatherChanged=handler}}},
+  getDynamicProperty:id=>properties.get(id),setDynamicProperty:(id,value)=>properties.set(id,value),
+  getDay:()=>12,getTimeOfDay:()=>123,getAbsoluteTime:()=>288123,gameRules:{keepInventory:true},
+  scoreboard:{getObjectives:()=>[...objectives.values()],getObjective:id=>objectives.get(id),
+    getParticipants:()=>[...new Map([...objectives.values()].flatMap(o=>o.getScores())
+        .map(entry=>[entry.participant.id,entry.participant])).values()],
+    addObjective:id=>{
+   const scores=new Map(),o={id,displayName:id,getScore:p=>scores.get(p.id||p),setScore:(p,n)=>scores.set(p.id||p,n),
+    removeParticipant:p=>scores.delete(p.id||p),getScores:()=>[...scores].map(([id,score])=>({participant:{id,displayName:id},score}))};
+   objectives.set(id,o);return o
+  }}};
  const system={currentTick:100,run:f=>jobs.push(f),runTimeout:()=>{},afterEvents:{scriptEventReceive:{subscribe:f=>events.push(f)}}};
- const p={id:'owner',typeId:'minecraft:player',tags:new Set(),sendMessage:s=>out.push(s),hasTag:t=>p.tags.has(t),addTag:t=>p.tags.add(t),removeTag:t=>p.tags.delete(t),runCommand:line=>{executed.push(line);return {successCount:command(line,true)?1:0}}};
+ const p={id:'owner',name:'Owner',dimension,scoreboardIdentity:{id:'owner'},
+  inputPermissions:{isPermissionCategoryEnabled:category=>category===1},
+  typeId:'minecraft:player',tags:new Set(),getTags:()=>[...p.tags],sendMessage:s=>out.push(s),hasTag:t=>p.tags.has(t),addTag:t=>p.tags.add(t),removeTag:t=>p.tags.delete(t),runCommand:line=>{
+   executed.push(line);
+   return {successCount:line.startsWith('packstack ') ? 2 : command(line,true)?1:0}
+  }};
  const score=(obj,who)=>objectives.get(obj)?.getScore(who==='@s'?p:who);
  function command(line,fromReceiver=false){
   if(!fromReceiver){native.push(line);assert(line.length<=200,'all submitted native commands <=200 chars');}
@@ -30,6 +53,14 @@ function fixture(options={}){
   if(m){let n=score(m[2],m[1]),r=score(m[5],m[4]);if(r===undefined)return false;objectives.get(m[2]).setScore(m[1],m[3]==='='?r:n+r);return true}
   m=/^tag @s (add|remove) (\S+)$/.exec(line);if(m){if(m[1]==='add')p.tags.add(m[2]);else p.tags.delete(m[2]);return true}
   m=/^testfor @s\[tag=(\S+)\]$/.exec(line);if(m)return p.tags.has(m[1]);
+  if(line==='testfor @s')return true;
+  if(line==='weather rain')return true;
+  m=/^execute as @s run tag @s add (\S+)$/.exec(line);if(m){p.tags.add(m[1]);return true}
+  m=/^execute if (entity|blocks?) (.*) run scoreboard objectives list$/.exec(line);
+  if(m)return m[2]==='@s'||m[2].endsWith('stone')||m[2].endsWith('masked');
+  if(line==='scoreboard objectives list')return true;
+  if(line.startsWith('execute as @s positioned 8 80 8 run '))
+   return command(line.slice('execute as @s positioned 8 80 8 run '.length),true);
   if(line.startsWith('execute ')){
    let t=line.split(' '),pass=true;
    while(t[0]==='execute'){
@@ -41,10 +72,13 @@ function fixture(options={}){
  }
  function flush(){while(jobs.length){system.currentTick++;jobs.shift()()}}
  function flushBackground(){while(background.length)background.shift()()}
- const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native,flushBackground);return system.currentTick}},loops:{pause:()=>flush(),runInBackground:f=>background.push(f),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
+ const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,InputPermissionCategory:{Camera:1},TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native,flushBackground);return system.currentTick}},loops:{pause:()=>flush(),runInBackground:f=>background.push(f),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
+ vm.runInContext(queries,ctx);
  vm.runInContext(receiver,ctx);flush();world.scoreboard.addObjective('cbx_ff1');
  vm.runInContext(compiled,ctx);assert.equal(executed.length,0,'definition capture never executes authored commands');
- return{ctx,chats,out,native,executed,clockStages,p,objectives,flush,flushBackground,run(name){options.executedBefore=executed.length;chats[name]();flush();return ctx.MCFunctionOrderedPreview.lastAckStatus()}};
+ return{ctx,chats,out,native,executed,clockStages,p,objectives,flush,flushBackground,
+  weatherChanged:(dimension,newWeather)=>weatherChanged({dimension,newWeather}),
+  run(name){options.executedBefore=executed.length;chats[name]();flush();return ctx.MCFunctionOrderedPreview.lastAckStatus()}};
 }
 const f=fixture();assert.equal(f.run('ffready'),2);assert.equal(f.run('ffreset'),2);assert.equal(f.executed.length,4);
 const before=f.executed.length;assert.equal(f.run('ffflow'),2,f.out.join('\n'));
@@ -64,6 +98,130 @@ const largeBegin=f.native.filter(s=>s.startsWith('scriptevent cbxp4o2h:begin '))
 const cap=fixture();cap.ctx.RuntimeBridge.initializePreview();cap.ctx.MCFunctionOrderedPreview.submit('long_line',[cap.ctx.MCFunctionAST.createSayCommand('x'.repeat(360))]);assert.equal(cap.ctx.MCFunctionOrderedPreview.lastAckStatus(),2);assert.equal(cap.executed.length,1,'single command encoded >1400 accepted');
 const comments=fixture();comments.ctx.RuntimeBridge.initializePreview();comments.ctx.MCFunctionOrderedPreview.submit('comments',[comments.ctx.MCFunctionAST.createRawCommand('# full line comment'),comments.ctx.MCFunctionAST.createSayCommand('HASH # preserved')]);assert.equal(comments.ctx.MCFunctionOrderedPreview.lastAckStatus(),2);assert.deepEqual(comments.executed,['say HASH # preserved']);
 const integrity=fixture();integrity.ctx.RuntimeBridge.initializePreview();integrity.ctx.MCFunctionOrderedPreview.submit('bad_line',[integrity.ctx.MCFunctionAST.createRawCommand('say a\nb')]);assert.equal(integrity.ctx.MCFunctionOrderedPreview.lastAckStatus(),7);assert.equal(integrity.executed.length,0);
+
+const execute = fixture();
+vm.runInContext(`
+    function compareScore(value) {
+        return Command.executeIfScore(Command.ExecutePolarity.If,
+            Command.scoreboardFakePlayer("#r"), "cbx_ff1",
+            MCFunctionFields.rangeMinMax(value, value), Command.executeEnd());
+    }
+    FunctionFile.define("zero_then_run", function () {
+        Command.execute(compareScore(99), MCFunctionExecuteRun.nestedExecute(compareScore(0),
+            MCFunctionExecuteRun.tag(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), "never")));
+        Command.execute(compareScore(0), MCFunctionExecuteRun.tag(
+            MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), "did_run"));
+        Command.say("AFTER_ZERO");
+    });
+    FunctionFile.define("zero_then_error", function () {
+        Command.execute(compareScore(99), MCFunctionExecuteRun.tag(
+            MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), "never"));
+        Command.execute(compareScore(0), MCFunctionExecuteRun.tag(
+            MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), "did_run"));
+        Command.say("NEVER_AFTER_ERROR");
+    });
+    FunctionFile.define("ordinary_zero", function () {
+        Command.raw("testfor @s[tag=never]");
+        Command.say("NEVER_AFTER_ORDINARY_ZERO");
+    });
+`, execute.ctx);
+execute.objectives.get('cbx_ff1').setScore('#r', 0);
+assert.equal(execute.run('zero_then_run'), 9, 'uncached preview retains the zero result');
+assert(!execute.p.hasTag('never'));
+assert(execute.p.hasTag('did_run'));
+assert(execute.executed.includes('say AFTER_ZERO'));
+assert(execute.out.some(s => /firstStep=1 zeroSteps=1 completed=2 laterSteps=PROCESSED/.test(s)));
+execute.flushBackground();
+assert.equal(execute.run('zero_then_run'), 9, 'prepared packet retains the same policy');
+const nativeRun = execute.p.runCommand;
+execute.p.runCommand = line => {
+    if (line.endsWith('tag @s add did_run')) throw Error('native command exception');
+    return nativeRun(line);
+};
+assert.equal(execute.run('zero_then_error'), 3);
+assert(!execute.executed.includes('say NEVER_AFTER_ERROR'));
+assert(execute.out.some(s => /ERROR id=\S+ atStep=2 completed=0 laterSteps=BLOCKED/.test(s)));
+assert.equal(execute.run('ordinary_zero'), 9);
+assert(!execute.executed.includes('say NEVER_AFTER_ORDINARY_ZERO'));
+
+if (queries) {
+ const readback=fixture();
+ vm.runInContext(`
+    FunctionFile.define("live_readback", function () {
+        Command.say("BEFORE_QUERIES");
+        Command.listPlayers();
+        Command.testFor(Command.testForEntityCheck(MCFunctionFields.targetSelector(
+            MCFunctionFields.self(MCFunctionFields.noSelectorCondition()))));
+        Command.testFor(Command.testForEntityCheck(MCFunctionFields.namedPlayerTarget("Missing")));
+        Command.weatherQuery();
+        Command.inputPermissionQuery(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()),
+            Command.InputPermissionChoice.Camera, Command.InputStateChoice.Enabled);
+        Command.gamerule(Command.gameruleListAction());
+        Command.tag(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), Command.tagList());
+        Command.scoreboard(Command.scoreboardObjectiveList());
+        Command.scoreboard(Command.scoreboardPlayersList());
+        Command.scoreboard(Command.scoreboardPlayersList(Command.scoreboardFakePlayer("fake holder")));
+        Command.say("AFTER_QUERIES");
+    });
+ `,readback.ctx);
+ readback.p.addTag('outside_extension');
+ readback.objectives.get('cbx_ff1').setScore('fake holder',0);
+ assert.equal(readback.run('live_readback'),2,readback.out.join('\n'));
+ const lines=readback.out.join('\n');
+ for(const part of ['LIST 접속자 · Owner','TESTFOR · 일치','TESTFOR · 불일치',
+  'WEATHER QUERY · Rain','camera · Owner=enabled (일치)','keepInventory=true',
+  'TAG LIST · Owner = [outside_extension]','cbx_ff1 (cbx_ff1)','fake holder / cbx_ff1=0'])
+  assert(lines.includes(part),part);
+ assert(lines.indexOf('BEFORE_QUERIES')<lines.indexOf('LIST 접속자'));
+ assert(lines.indexOf('TAG LIST')<lines.indexOf('AFTER_QUERIES'));
+ assert.deepEqual([...readback.p.tags],['outside_extension']);
+ assert.deepEqual(JSON.parse(JSON.stringify(readback.ctx.parsePreviewQuery('scoreboard players test "fake holder" cbx_ff1 -1 0'))),
+  {type:'score-test',target:'"fake holder"',name:'cbx_ff1',minimum:'-1',maximum:'0'});
+
+ const properties=new Map();
+ const weather=fixture({missingWeatherApi:true,properties});
+ vm.runInContext(`
+    FunctionFile.define("weather_query", function () { Command.weatherQuery(); });
+    FunctionFile.define("weather_set_query", function () {
+        Command.raw("weather rain");
+        Command.weatherQuery();
+    });
+ `,weather.ctx);
+ assert.equal(weather.run('weather_query'),10);
+ assert(weather.out.some(s=>s.includes('/weather query')));
+ assert.equal(weather.run('weather_set_query'),10);
+ weather.weatherChanged('overworld','Rain');
+ assert.equal(weather.run('weather_query'),2);
+ assert(weather.out.some(s=>s.includes('WEATHER QUERY (관측값) · Rain')));
+ weather.weatherChanged('overworld','Thunder');
+ assert.equal(weather.run('weather_query'),2);
+ assert(weather.out.some(s=>s.includes('WEATHER QUERY (관측값) · Thunder')));
+ const reopened=fixture({missingWeatherApi:true,properties});
+ reopened.ctx.RuntimeBridge.initializePreview();
+ reopened.ctx.Command.weatherQuery();
+ assert.equal(reopened.ctx.MCFunctionOrderedPreview.lastAckStatus(),10);
+ assert(reopened.out.some(s=>s.includes('마지막 저장 관측값 Thunder')));
+
+ const scoped=fixture();
+ vm.runInContext(`
+    FunctionFile.define("scoped_query", function () {
+        Command.execute(Command.executeAs(MCFunctionFields.targetSelector(MCFunctionFields.self(
+            MCFunctionFields.noSelectorCondition())), Command.executePositioned(
+            MCFunctionPositionFields.absolute(8, 80, 8), Command.executeEnd())),
+            MCFunctionExecuteRun.tagList(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())));
+        Command.packStack(MCFunctionAST.PackStackType.Client, MCFunctionAST.PackStackDetails.VerboseWithoutVanilla);
+        Command.say("AFTER_PACKSTACK");
+    });
+ `,scoped.ctx);
+ scoped.p.addTag('in_scope');
+ assert.equal(scoped.run('scoped_query'),10,scoped.out.join('\n'));
+ assert(scoped.executed.some(s=>s.startsWith('execute as @s positioned 8 80 8 run execute as @s run tag @s add ')));
+ assert(scoped.out.some(s=>s.includes('TAG LIST · Owner = [in_scope]')));
+ assert(scoped.out.some(s=>s.includes('/packstack client verbose exclude-vanilla')));
+ assert(scoped.out.some(s=>s.includes('팩 2개')));
+ assert(scoped.out.some(s=>s.includes('say AFTER_PACKSTACK')));
+ assert(scoped.out.some(s=>s.includes('ACK_READBACK_UNAVAILABLE')));
+}
 
 const prepared=fixture();
 vm.runInContext(`

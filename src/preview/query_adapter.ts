@@ -21,9 +21,33 @@ namespace MCFunctionPreview {
     let previewQueryBusy = false;
     let spawnPointPreviewNoticeShown = false;
 
-    export function skipDeferredReadback(command: MCFunctionAST.CommandNode): boolean {
-        if (!MCFunctionRuntime.hasDeferredReadback(command)) return false;
-        previewSay("INFO [QUERY_BRIDGE_PENDING] Live query results are pending bridge support.");
+    /** Standalone LIST is displayed by the receiver from one world snapshot. */
+    export function tryDisplayPlayerList(command: MCFunctionAST.CommandNode): boolean {
+        if (command.kind != MCFunctionAST.CommandKind.ListPlayers) return false;
+        RuntimeBridge.initializePreview();
+        if (!MCFunctionCBX12Bridge.isEnabled()) return false;
+        if (!MCFunctionLiveQuery.requestPlayerListDisplay()) {
+            previewSay("WARNING [LIST_QUERY_SEND_FAILED] 접속자 목록을 요청하지 못했습니다. 조회 브릿지 행동 팩을 확인하세요.");
+        }
+        return true;
+    }
+
+    export function tryDisplayLiveQuery(command: MCFunctionAST.CommandNode): boolean {
+        if (!MCFunctionRuntime.isBridgeDisplayQuery(command)) return false;
+        if (command.kind == MCFunctionAST.CommandKind.Time)
+            return handleTimeQueryPreview(<MCFunctionAST.TimeCommand>command).handled;
+        if (MCFunctionCBX12Bridge.isPlayerScoped() && MCFunctionOrderedPreview.usesChunkTransport()) {
+            MCFunctionOrderedPreview.submit("query", [command]);
+            return true;
+        }
+        // Preserve the legacy diagnostic mode's adapters where they exist.
+        if (command.kind == MCFunctionAST.CommandKind.Gamerule ||
+            command.kind == MCFunctionAST.CommandKind.Scoreboard || command.kind == MCFunctionAST.CommandKind.Tag)
+            return false;
+        const hint = command.kind === MCFunctionAST.CommandKind.PackStack ?
+            "게임 채팅에서 /" + MCFunctionCompiler.compileCommand(command) + "을 실행하세요." :
+            "조회 결과를 보려면 통합 브릿지 행동 팩을 사용하세요.";
+        previewSay("INFO [QUERY_BRIDGE_UNAVAILABLE] " + hint);
         return true;
     }
 
@@ -36,6 +60,8 @@ namespace MCFunctionPreview {
         command: MCFunctionAST.CommandNode
     ): MCFunctionValidator.ValidationIssue[] {
         let issues: MCFunctionValidator.ValidationIssue[] = [];
+        if (RuntimeBridge.willUseChunkedFunctionPreview() && MCFunctionRuntime.isBridgeDisplayQuery(command))
+            return issues;
         if (command.kind == MCFunctionAST.CommandKind.SpawnPoint) {
             issues.push({
                 level: MCFunctionValidator.ValidationLevel.Info,

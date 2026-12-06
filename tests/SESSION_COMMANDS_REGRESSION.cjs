@@ -282,24 +282,57 @@ for (const [expected, block, args] of deferred) {
     activeNode = undefined;
     Command[block](...args);
     check(activeNode, expected);
-    assert.equal(runtime.classify(activeNode), runtime.EvidenceClass.ReadbackPending);
+    assert.equal(runtime.isBridgeDisplayQuery(activeNode), true);
 }
 assert.equal(notices.length, 0);
 
 const nested = ast.createExecuteCommand([{ kind: ast.ExecuteClauseKind.As, target: self.target }], activeNode);
 check(nested, 'execute as @s run packstack client verbose exclude-vanilla');
-assert.equal(runtime.hasDeferredReadback(nested), true);
+assert.equal(runtime.displayQueryLeaf(nested), activeNode);
+assert.ok(ordered.prepareFunctionChunk([nested]).encoded.startsWith('0000003f'));
 
 FunctionFile.capturePreviewAction = () => false;
-context.MCFunctionCBX12Bridge.execute = () => assert.fail('Deferred query submitted to bridge');
-for (const [, block, args] of deferred) Command[block](...args);
-Command.executeAudioCommand(nested);
+assert.equal(context.MCFunctionCBX12Bridge.isEnabled(), false);
+const firstRoutes = [];
+context.MCFunctionCBX12Bridge.execute = node => firstRoutes.push(compiler.compileCommand(node));
+context.MCFunctionExecutePreview.execute = () => assert.fail('First modern EXECUTE used the direct preview');
 Command.execute(Command.executeIfEntity(Command.ExecutePolarity.If, self, Command.executeEnd()),
-    new Command.ExecuteRunValue(activeNode));
-ordered.submit('query_plan', [nested]);
-assert.equal(notices.length, deferred.length + 3);
-assert.ok(notices.every(message => message.includes('QUERY_BRIDGE_PENDING')));
-console.log('PASS: ' + deferred.length + ' generated query forms with live preview deferred.');
+    new Command.ExecuteRunValue(ast.createSayCommand('FIRST_EXECUTE')));
+assert.deepEqual(firstRoutes, ['execute if entity @s run say FIRST_EXECUTE']);
+assert.equal(context.MCFunctionCBX12Bridge.isPlayerScoped(), true);
+console.log('PASS: modern EXECUTE uses the player-scoped bridge on the first command.');
+
+const listRequests = [];
+context.TimeQuery = { GameTime: 1 };
+context.gameplay = { timeQuery: () => 42 };
+context.player.execute = line => { listRequests.push(line); return true; };
+const noticesBeforeList = notices.length;
+Command.listPlayers();
+assert.equal(listRequests.length, 1);
+assert.match(listRequests[0], /^scriptevent cbxq4:req cbxq442x\d+x\d{6}\|players_display\|0$/);
+assert.equal(notices.length, noticesBeforeList, 'submission alone does not say the list was read');
+context.player.execute = () => false;
+Command.listPlayers();
+assert.match(notices.at(-1), /LIST_QUERY_SEND_FAILED/);
+const blockedList = { kind: ast.CommandKind.ListPlayers };
+assert.equal(runtime.displayQueryLeaf(blockedList), blockedList);
+assert.ok(ordered.prepareFunctionChunk([blockedList]).encoded.startsWith('0000003f'));
+const querySubmits = [];
+const submit = ordered.submit;
+ordered.submit = (name, nodes) => querySubmits.push(nodes.map(compiler.compileCommand).join('\n'));
+for (const [, block, args] of deferred.filter(([, block]) => block !== 'listPlayers'))
+    Command[block](...args);
+assert.deepEqual(querySubmits, deferred.filter(([, block]) => block !== 'listPlayers')
+    .map(([expected]) => expected));
+Command.timeQuery(Command.TimeQueryChoice.GameTime);
+assert.match(notices.at(-1), /TIME QUERY gametime: 42 ticks/);
+assert.equal(querySubmits.length, deferred.length - 1);
+ordered.submit = submit;
+context.RuntimeBridge.select(context.RuntimeBridge.Transport.Original);
+context.player.execute = line => assert.fail('LIST requested with bridge disabled: ' + line);
+Command.listPlayers();
+assert.match(notices.at(-1), /QUERY_BRIDGE_UNAVAILABLE/);
+console.log('PASS: standalone and ordered query blocks select the correct bridge protocol.');
 
 const reloadCases = [Command.ReloadChoice.Default, Command.ReloadChoice.All, 99];
 FunctionFile.capturePreviewAction = () => assert.fail('Disabled reload generated a command');

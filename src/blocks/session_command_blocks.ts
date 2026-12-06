@@ -202,7 +202,7 @@ namespace Command {
         executeAudioCommand(command);
     }
 
-    /** 접속자 목록 명령을 생성합니다. 미리보기 결과는 브릿지 연결 작업에서 지원합니다. */
+    /** 접속자 목록을 표시합니다. 미리보기에서 조회 브릿지 행동 팩을 사용합니다. */
     //% blockId=command_list_players group="LIST" weight=110
     //% block="LIST 접속자 목록"
     export function listPlayers(): void {

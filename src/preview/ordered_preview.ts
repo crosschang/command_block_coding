@@ -37,7 +37,8 @@ namespace MCFunctionOrderedPreview {
         Busy = 8,
         // Receiver returned successCount=0, without an API exception.
         // Not DONE and not proof that an EXECUTE condition was false.
-        ZeroResult = 9
+        ZeroResult = 9,
+        ReadbackUnavailable = 10
     }
 
 
@@ -253,6 +254,7 @@ namespace MCFunctionOrderedPreview {
         if (player.execute(base + "3 3")) return AckStatus.Error;
         if (player.execute(base + "9 9")) return AckStatus.ZeroResult;
         if (player.execute(base + "0 0")) return AckStatus.Submitted;
+        if (player.execute(base + "10 10")) return AckStatus.ReadbackUnavailable;
         MCFunctionPreview.previewSay("ERROR [P4O2H_UNKNOWN_PLAYER_SCORE] id=" + id);
         return AckStatus.Error;
     }
@@ -328,7 +330,8 @@ namespace MCFunctionOrderedPreview {
             }
             MCFunctionPreview.previewSay((status == AckStatus.Done
                 ? "INFO [P4O2D_ACK_DONE] " : status == AckStatus.ZeroResult
-                ? "WARNING [P4O2H_ACK_ZERO_RESULT] " : "ERROR [P4O2D_ACK_ERROR] ") +
+                ? "WARNING [P4O2H_ACK_ZERO_RESULT] " : status == AckStatus.ReadbackUnavailable
+                ? "WARNING [P4O2H_ACK_READBACK_UNAVAILABLE] " : "ERROR [P4O2D_ACK_ERROR] ") +
                 name + " id=" + id + " poll=" + (attempt + 1) +
                 (showProgress && status == AckStatus.Done ? " · 실행 완료" : ""));
             return status;
@@ -429,12 +432,14 @@ namespace MCFunctionOrderedPreview {
     }
 
     /** Preview-only preparation. World arguments are evaluated at execution. */
-    function prepareChunk(nodes: MCFunctionAST.CommandNode[]): PreparedChunk {
+    function prepareChunk(nodes: MCFunctionAST.CommandNode[], functionPreview: boolean): PreparedChunk {
         const payload: PreparedChunk = { encoded: "", hash: 0, steps: 0, error: "" };
         if (!nodes || nodes.length == 0) {
             payload.error = "STEP_LIMIT";
             return payload;
         }
+        let previousLine = "";
+        let previousWasExecute = false;
         for (let i = 0; i < nodes.length; i++) {
             let issues = MCFunctionValidator.validateCommand(nodes[i]);
             if (MCFunctionValidator.hasError(issues)) {
@@ -451,20 +456,33 @@ namespace MCFunctionOrderedPreview {
             // Only a full line beginning # is a mcfunction comment.
             // Embedded # (fake player names etc.) is preserved verbatim.
             if (line.charAt(0) == "#") continue;
-            if (payload.steps > 0) payload.encoded += ".";
-            payload.encoded += encodeUtf16(line);
+            if (previousLine) {
+                // This prefix is metadata for non-final EXECUTE steps. Old
+                // receivers reject the packet before running any commands.
+                if (previousWasExecute) payload.encoded += "0000";
+                payload.encoded += previousLine + ".";
+            }
+            const query = MCFunctionRuntime.displayQueryLeaf(nodes[i]);
+            let prefix = "";
+            if (query) {
+                prefix = "\u0000?";
+                if (query !== nodes[i]) {
+                    const leafLength = MCFunctionCompiler.compileCommand(query).length;
+                    prefix += leafLength + ":";
+                }
+            }
+            previousLine = encodeUtf16(prefix + line);
+            previousWasExecute = !query && functionPreview && nodes[i].kind == MCFunctionAST.CommandKind.Execute;
             payload.steps++;
         }
         if (payload.steps == 0) payload.error = "EMPTY";
+        payload.encoded += previousLine;
         payload.hash = chunkHash(payload.encoded);
         return payload;
     }
 
     export function prepareFunctionChunk(nodes: MCFunctionAST.CommandNode[]): PreparedChunk {
-        for (let i = 0; i < nodes.length; i++) {
-            if (MCFunctionRuntime.hasDeferredReadback(nodes[i])) return undefined;
-        }
-        const payload = prepareChunk(nodes);
+        const payload = prepareChunk(nodes, true);
         if (payload.error) return undefined;
         return payload;
     }
@@ -474,7 +492,7 @@ namespace MCFunctionOrderedPreview {
     }
 
     function submitChunk(name: string, nodes: MCFunctionAST.CommandNode[],
-        prepared: PreparedChunk, showProgress: boolean): void {
+        prepared: PreparedChunk, showProgress: boolean, functionPreview = false): void {
         if (inFlight) {
             MCFunctionPreview.previewSay("ERROR [P4O2D_ACK_BUSY] " + name);
             return;
@@ -485,7 +503,7 @@ namespace MCFunctionOrderedPreview {
         lastId = "";
         lastReceipt = AckStatus.Rejected;
         if (!prepared) recordExecutionStage("COMPILE_BEGIN " + name);
-        const payload = prepared || prepareChunk(nodes);
+        const payload = prepared || prepareChunk(nodes, functionPreview);
         if (payload.error) {
             chunkFailure(AckStatus.Rejected, payload.error);
             return;
@@ -535,15 +553,18 @@ namespace MCFunctionOrderedPreview {
     }
 
     /** Fail closed; no fallback to per-line execution after an uncertain submit. */
-    export function submit(name: string, nodes: MCFunctionAST.CommandNode[], showProgress = false): void {
+    export function submit(name: string, nodes: MCFunctionAST.CommandNode[], showProgress = false,
+        functionPreview = false): void {
+        const chunked = usesChunkTransport();
         for (let i = 0; nodes && i < nodes.length; i++) {
-            if (MCFunctionPreview.skipDeferredReadback(nodes[i])) {
+            if (!chunked && MCFunctionRuntime.displayQueryLeaf(nodes[i])) {
+                MCFunctionPreview.previewSay("INFO [QUERY_BRIDGE_UNAVAILABLE] 통합 브릿지 행동 팩이 필요합니다.");
                 markRejected();
                 return;
             }
         }
-        if (usesChunkTransport()) {
-            submitChunk(name, nodes, undefined, showProgress);
+        if (chunked) {
+            submitChunk(name, nodes, undefined, showProgress, functionPreview);
             return;
         }
         trace("SUBMIT_ENTER " + name, "pending");

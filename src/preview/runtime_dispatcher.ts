@@ -49,21 +49,41 @@ namespace MCFunctionRuntime {
         return automatic;
     }
 
-    /** Commands whose blocks can be generated before their live readback is implemented. */
-    export function hasDeferredReadback(command: MCFunctionAST.CommandNode): boolean {
+    /** Typed queries displayed by the ordered receiver in the caller's context. */
+    export function isBridgeDisplayQuery(command: MCFunctionAST.CommandNode): boolean {
+        switch (command.kind) {
+            case MCFunctionAST.CommandKind.WeatherQuery:
+            case MCFunctionAST.CommandKind.ListPlayers:
+            case MCFunctionAST.CommandKind.TestFor:
+            case MCFunctionAST.CommandKind.PackStack:
+                return true;
+            case MCFunctionAST.CommandKind.InputPermission:
+                return (<MCFunctionAST.InputPermissionCommand>command).query === true;
+            case MCFunctionAST.CommandKind.Time:
+                return (<MCFunctionAST.TimeCommand>command).action === MCFunctionAST.TimeAction.Query;
+            case MCFunctionAST.CommandKind.Gamerule:
+                let rule = (<MCFunctionAST.GameRuleCommand>command).action;
+                return rule === MCFunctionAST.GameRuleAction.Query || rule === MCFunctionAST.GameRuleAction.List;
+            case MCFunctionAST.CommandKind.Tag:
+                return (<MCFunctionAST.TagCommand>command).action === MCFunctionAST.TagActionKind.List;
+            case MCFunctionAST.CommandKind.Scoreboard:
+                let score = (<MCFunctionAST.ScoreboardCommand>command).action;
+                return score === MCFunctionAST.ScoreboardAction.ObjectiveList ||
+                    score === MCFunctionAST.ScoreboardAction.PlayerList ||
+                    score === MCFunctionAST.ScoreboardAction.PlayerTest;
+        }
+        return false;
+    }
+
+    /** Determine the typed query leaf without reparsing command strings. */
+    export function displayQueryLeaf(command: MCFunctionAST.CommandNode): MCFunctionAST.CommandNode {
         let seen: MCFunctionAST.CommandNode[] = [];
         while (command && command.kind === MCFunctionAST.CommandKind.Execute) {
-            if (seen.indexOf(command) >= 0) return false;
+            if (seen.indexOf(command) >= 0) return undefined;
             seen.push(command);
             command = (<MCFunctionAST.ExecuteCommand>command).run;
         }
-        if (!command) return false;
-        return command.kind === MCFunctionAST.CommandKind.WeatherQuery ||
-            command.kind === MCFunctionAST.CommandKind.ListPlayers ||
-            command.kind === MCFunctionAST.CommandKind.PackStack ||
-            command.kind === MCFunctionAST.CommandKind.TestFor ||
-            (command.kind === MCFunctionAST.CommandKind.InputPermission &&
-                (<MCFunctionAST.InputPermissionCommand>command).query === true);
+        return command && isBridgeDisplayQuery(command) ? command : undefined;
     }
 
     /**
@@ -72,11 +92,10 @@ namespace MCFunctionRuntime {
      */
     export function classify(command: MCFunctionAST.CommandNode): EvidenceClass {
         if (!command) return EvidenceClass.ReviewNeeded;
-        if (hasDeferredReadback(command)) return EvidenceClass.ReadbackPending;
-
         if (command.kind == MCFunctionAST.CommandKind.Execute) {
             return EvidenceClass.BridgeRequired;
         }
+        if (isBridgeDisplayQuery(command)) return EvidenceClass.ReadbackPending;
 
         if (command.kind == MCFunctionAST.CommandKind.Raw) {
             // Raw remains an opaque source-of-truth line. We never reparse or

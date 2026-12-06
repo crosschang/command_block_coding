@@ -15,8 +15,8 @@
 namespace Command {
     function executeValidatedCommandNow(command: MCFunctionAST.CommandNode): void {
         if (command.kind == MCFunctionAST.CommandKind.Comment) return;
-        if (MCFunctionPreview.skipDeferredReadback(command)) return;
         RuntimeBridge.initializePreview();
+        if (MCFunctionPreview.tryDisplayPlayerList(command) || MCFunctionPreview.tryDisplayLiveQuery(command)) return;
         // P2c-3: AUTO typed TAG LIST direct display.
         if (MCFunctionTagListDirect.tryDisplay(command)) return;
         // P1a shared route; no worker, queue, or extra delay is introduced.

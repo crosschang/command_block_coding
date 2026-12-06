@@ -147,7 +147,7 @@ namespace FunctionFile {
                     MCFunctionOrderedPreview.recordExecutionStage("FLATTEN_BEGIN " + name);
                     let ordered = buildOrderedPlan(name, MCFunctionOrderedPreview.maxSteps(), true);
                     MCFunctionOrderedPreview.recordExecutionStage("FLATTEN_RETURN steps=" + (ordered ? ordered.length : 0));
-                    if (ordered) MCFunctionOrderedPreview.submit(name, ordered, showProgress);
+                    if (ordered) MCFunctionOrderedPreview.submit(name, ordered, showProgress, true);
                     else MCFunctionOrderedPreview.markRejected();
                     // Never silently fall back to the legacy handler.
                     return true;
