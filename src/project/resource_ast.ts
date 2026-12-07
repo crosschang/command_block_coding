@@ -39,6 +39,7 @@ namespace MCFunctionResource {
     export interface DialogueButton {
         name: TextValue;
         commands: MCFunctionAST.CommandNode[];
+        nextScene?: string;
     }
     export interface DialogueScene {
         sceneTag: string;

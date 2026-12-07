@@ -34,6 +34,10 @@ namespace MCFunctionResourceProject {
             "Use a Dialogue command block inside BUTTON, OPEN or CLOSE.";
         return captureStructureError("RESOURCE_BLOCK_CONTEXT", block + " is misplaced. " + allowed);
     }
+    export function allowDialoguePreview(): boolean {
+        if (!FunctionFile.allowBridgeConfiguration()) return false;
+        return !captureStructureError("DIALOGUE_PREVIEW_CONTEXT", "대화 미리보기는 장면이나 언어 정의 밖에서 실행하세요.");
+    }
     function canDefine(label: string): boolean {
         if (activeLanguage || activeDialogue) {
             record(label + " definitions cannot be nested in another resource definition.");
@@ -211,6 +215,18 @@ namespace MCFunctionResourceProject {
             return;
         }
         activeButton.commands.push(command(line));
+    }
+    export function buttonNextScene(sceneTag: string): void {
+        if (!activeButton) {
+            record("DIALOGUE_NEXT_SCENE_CONTEXT: 다음 장면은 버튼 안에 넣으세요.");
+            return;
+        }
+        if (activeButton.nextScene !== undefined) {
+            record("DIALOGUE_NEXT_SCENE_DUPLICATE: " + activeScene.sceneTag +
+                " 장면의 " + activeScene.buttons.length + "번 버튼에 다음 장면을 하나만 지정하세요.");
+            return;
+        }
+        activeButton.nextScene = sceneTag || "";
     }
     /**
      * Shared AST-only entry point for RUN reporters used in Dialogue resources.

@@ -72,13 +72,17 @@ namespace MCFunctionResourceCodec {
         return s + "]\n";
     }
     /** NPC dialogue JSON commands use a leading slash, unlike .mcfunction. */
-    function commandList(items: MCFunctionAST.CommandNode[]): string {
+    function commandList(items: MCFunctionAST.CommandNode[], nextScene?: string): string {
         let s = "[";
         for (let i = 0; i < items.length; i++) {
             if (i > 0) s += ",";
             let value = MCFunctionCompiler.compileCommand(items[i]);
             if (value.length > 0 && value.charAt(0) != "/") value = "/" + value;
             s += quote(value);
+        }
+        if (nextScene !== undefined) {
+            if (items.length > 0) s += ",";
+            s += quote("/dialogue open @s @initiator " + nextScene);
         }
         return s + "]";
     }
@@ -101,7 +105,7 @@ namespace MCFunctionResourceCodec {
                     if (j > 0) s += ",";
                     let b = scene.buttons[j];
                     s += "{\"name\":" + text(b.name) +
-                        ",\"commands\":" + commandList(b.commands) + "}";
+                        ",\"commands\":" + commandList(b.commands, b.nextScene) + "}";
                 }
                 s += "]";
             }

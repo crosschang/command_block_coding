@@ -161,7 +161,7 @@ namespace MCFunctionResourceValidator {
                 if (s.buttons[j].name == undefined)
                     issue(out,MCFunctionValidator.ValidationLevel.Error,"DIALOGUE_BUTTON_NAME_MISSING",
                         "Button needs a name.");
-                if (s.buttons[j].commands.length == 0)
+                if (s.buttons[j].commands.length == 0 && s.buttons[j].nextScene === undefined)
                     issue(out,MCFunctionValidator.ValidationLevel.Warning,"DIALOGUE_BUTTON_NO_COMMANDS",
                         "Button has no command and only closes the dialogue.");
                 checkCommands(s.buttons[j].commands,out);
@@ -202,6 +202,23 @@ namespace MCFunctionResourceValidator {
                         if (dialogues[i].scenes[a].sceneTag == dialogues[j].scenes[b].sceneTag)
                             issue(out,MCFunctionValidator.ValidationLevel.Error,"DIALOGUE_SCENE_TAG_PROJECT_DUPLICATE",
                                 "Duplicate project scene_tag " + dialogues[i].scenes[a].sceneTag + ".");
+                    }
+                }
+            }
+        }
+        let sceneTags: string[] = [];
+        for (let i = 0; i < dialogues.length; i++) {
+            for (let j = 0; j < dialogues[i].scenes.length; j++)
+                sceneTags.push(dialogues[i].scenes[j].sceneTag);
+        }
+        for (let i = 0; i < dialogues.length; i++) {
+            for (let j = 0; j < dialogues[i].scenes.length; j++) {
+                const scene = dialogues[i].scenes[j];
+                for (let b = 0; b < scene.buttons.length; b++) {
+                    const next = scene.buttons[b].nextScene;
+                    if (next !== undefined && (!token(next,false) || sceneTags.indexOf(next) < 0)) {
+                        issue(out,MCFunctionValidator.ValidationLevel.Error,"DIALOGUE_NEXT_SCENE_MISSING",
+                            scene.sceneTag + " 장면의 " + (b + 1) + "번 버튼이 연결한 장면을 찾을 수 없습니다. " + next);
                     }
                 }
             }

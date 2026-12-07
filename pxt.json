@@ -28,6 +28,7 @@
         "src/project/resource_validator.ts",
         "src/project/resource_project.ts",
         "src/preview/resource_preview.ts",
+        "src/preview/resource_dialogue_preview.ts",
         "src/fields/value_input.ts",
         "commands/audio.ts",
         "commands/gamerule.ts",

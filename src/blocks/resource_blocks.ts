@@ -118,6 +118,9 @@ namespace LanguageFile {
 //% color=#C17A38 weight=83 icon="\uf086" block="DIALOGUE FILE"
 //% groups='["DIALOGUE FILE", "Structured Scene", "Scene", "Button", "Commands"]'
 namespace DialogueFile {
+    export function nextScene(sceneTag: string): void {
+        MCFunctionResourceProject.buttonNextScene(sceneTag);
+    }
     //% blockId=mcresource_dialogue_file_define
     //% blockHidden=true
     //% group="DIALOGUE FILE" weight=100

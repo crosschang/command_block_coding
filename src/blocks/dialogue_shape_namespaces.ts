@@ -41,6 +41,14 @@ namespace DialogueC {
         DialogueFile.button(name,handler);
     }
 
+    //% group="버튼"
+    //% blockId=mcresource_shape_c_button_next_scene
+    //% block="다음 장면 $sceneTag"
+    //% sceneTag.shadow="text" sceneTag.defl="next_scene"
+    export function nextScene(sceneTag: string): void {
+        DialogueFile.nextScene(sceneTag);
+    }
+
     //% group="이벤트"
     //% blockId=mcresource_shape_c_open_section
     //% block="OPEN (C자형) — when NPC dialogue opens"

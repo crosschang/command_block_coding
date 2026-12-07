@@ -22,6 +22,7 @@ const blockMeta=(s,id)=>{
   return ls.slice(j,k).join('\n');
 };
 const cIds=['file','scene','button','open_section','close_section'].map(x=>'mcresource_shape_c_'+x);
+const nextSceneId='mcresource_shape_c_button_next_scene';
 const oneIds=['scene_choices','scene_typed','button_choice','button_none','open_slot','close_slot','open_none','close_none','button_command','section_command','on_open','on_close'].map(x=>'mcresource_shape_one_'+x);
 test('the Dialogue toolbox is split by block shape into exactly two new namespaces',()=>{
   assert.match(source,/namespace DialogueC \{/);
@@ -29,9 +30,10 @@ test('the Dialogue toolbox is split by block shape into exactly two new namespac
   assert.doesNotMatch(source,/namespace Dialogue(?:Scene|Button|Event) \{/);
   assert.ok(source.includes('block="DIALOGUE C자형"'));
   assert.ok(source.includes('block="DIALOGUE 원블록"'));
-  assert.equal(ids(source).length,17);
-  assert.deepEqual(ids(source).slice(0,5),cIds);
-  assert.deepEqual(ids(source).slice(5),oneIds);
+  const existing=ids(source).filter(id=>id!==nextSceneId);
+  assert.equal(ids(source).length,18);
+  assert.deepEqual(existing.slice(0,5),cIds);
+  assert.deepEqual(existing.slice(5),oneIds);
 });
 test('C-shaped blocks have handler callbacks; one-block items never do',()=>{
   for(const id of cIds){
@@ -44,6 +46,7 @@ test('C-shaped blocks have handler callbacks; one-block items never do',()=>{
     assert.doesNotMatch(metadata,/handlerStatement=1/);
   }
   const all=ids(source).concat(ids(facade)).concat(ids(old));
+  assert.doesNotMatch(blockMeta(source,nextSceneId),/handlerStatement=1/);
   assert.equal(all.length,new Set(all).size,'Blockly ids must be globally unique');
 });
 test('old APIs stay registered, hidden and available for decompilation',()=>{
@@ -56,7 +59,7 @@ test('old APIs stay registered, hidden and available for decompilation',()=>{
   assert.ok(pxt.files.includes('src/blocks/resource_blocks.ts'));
   assert.match(pxt.version,/^\d+\.\d+\.\d+$/);
 });
-test('all 17 wrappers forward the arguments and return values to DialogueFile only',()=>{
+test('all 18 wrappers forward the arguments and return values to DialogueFile only',()=>{
   const rx=/export function (\w+)\(/g;
   let match,count=0;
   while((match=rx.exec(source))!==null){
@@ -87,7 +90,7 @@ test('all 17 wrappers forward the arguments and return values to DialogueFile on
     count++;
     rx.lastIndex=bodyEnd+1;
   }
-  assert.equal(count,17);
+  assert.equal(count,18);
 });
 test('all typed shadow blocks resolve to blocks in the single-block category',()=>{
   const allIds=ids(source);
