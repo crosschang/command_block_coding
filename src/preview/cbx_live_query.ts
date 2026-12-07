@@ -62,7 +62,10 @@ namespace MCFunctionLiveQuery {
         //% block="Boolean gamerule (use request gamerule block)"
         GameruleBoolean = 8,
         //% block="integer gamerule (use request gamerule block)"
-        GameruleInteger = 9
+        GameruleInteger = 9,
+        PackCount = 10,
+        Weather = 11,
+        ClosestBiome = 12
     }
 
     export class Ticket {
@@ -207,6 +210,38 @@ namespace MCFunctionLiveQuery {
         return new Ticket(token, kind, page, sent, sent ? "" : "SEND_FAILED");
     }
 
+    function requestPreviewValue(kind: Kind, op: string, argument?: string): Ticket {
+        if (!FunctionFile.allowBridgeConfiguration())
+            return new Ticket("", kind, 0, false, "OUTSIDE_PREVIEW_CONTEXT");
+        if (!calibrated && !calibrate())
+            return new Ticket("", kind, 0, false, "NOT_CALIBRATED");
+        const token = sourceToken();
+        const message = token + "|" + op + "|0" + (argument !== undefined ? "|" + argument : "");
+        const sent = player.execute("scriptevent cbxq4:req " + message);
+        return new Ticket(token, kind, 0, sent, sent ? "" : "SEND_FAILED");
+    }
+
+    export function requestPackCount(stack: MCFunctionAST.PackStackType, details: MCFunctionAST.PackStackDetails): Ticket {
+        const command: MCFunctionAST.PackStackCommand = { kind: MCFunctionAST.CommandKind.PackStack, stackType: stack, details };
+        if (MCFunctionValidator.hasError(MCFunctionValidator.validateCommand(command)))
+            return new Ticket("", Kind.PackCount, 0, false, "BAD_ARGUMENT");
+        return requestPreviewValue(Kind.PackCount, "packstack_count",
+            MCFunctionCompiler.compileCommand(command).substr("packstack ".length));
+    }
+
+    export function requestWeather(): Ticket {
+        return requestPreviewValue(Kind.Weather, "weather_state");
+    }
+
+    export function requestClosestBiome(biome: string): Ticket {
+        const command: MCFunctionAST.LocateCommand = {
+            kind: MCFunctionAST.CommandKind.Locate, locateKind: MCFunctionAST.LocateKind.Biome, id: biome
+        };
+        if (!biome || biome.length > 64 || MCFunctionValidator.hasError(MCFunctionValidator.validateCommand(command)))
+            return new Ticket("", Kind.ClosestBiome, 0, false, "BAD_ARGUMENT");
+        return requestPreviewValue(Kind.ClosestBiome, "closest_biome", biome);
+    }
+
     /** Query-only metadata, not command-string construction or a new command AST.
      * Phase 1 supports unfiltered @s and an exact literal score holder.
      * Never replace a filtered/multiple target with unfiltered @s. */
@@ -340,6 +375,30 @@ namespace MCFunctionLiveQuery {
             return completed(result, ticket, started);
         }
         let base = ticket.token + "_";
+
+        if (ticket.kind == Kind.PackCount || ticket.kind == Kind.Weather) {
+            const weather = ticket.kind == Kind.Weather;
+            const value = bits(base + "v", weather ? 4 : 16);
+            if (bits(base + "h", 8) != (value * 31 + 73) % 256 || (weather && value > 9)) {
+                result.status = "INVALID_QUERY_PACKET";
+            } else if (!weather) {
+                result.numberValue = value;
+                result.total = 1;
+                result.items.push("" + value);
+                result.status = "OK";
+                result.ok = true;
+            } else if (value == 0) {
+                result.status = "UNAVAILABLE";
+            } else {
+                const sources = ["CURRENT", "OBSERVED", "SAVED"];
+                const conditions = ["맑음", "비", "뇌우"];
+                result.status = sources[Math.floor((value - 1) / 3)];
+                result.items.push(conditions[(value - 1) % 3]);
+                result.total = 1;
+                result.ok = true;
+            }
+            return completed(result, ticket, started);
+        }
 
         if (ticket.kind == Kind.ScoreboardValue || ticket.kind == Kind.GameruleInteger) {
             if (ticket.kind == Kind.ScoreboardValue) {
@@ -495,6 +554,31 @@ namespace MCFunctionLiveQuery {
             result.status = "PAGE_OUT_OF_RANGE";
             return completed(result, ticket, started);
         }
+        if (ticket.kind == Kind.ClosestBiome) {
+            const value = result.items[0];
+            const seedResult = result.items.length == 2 && result.items[1] == "SEED";
+            if (seedResult ? total != 2 : result.items.length != 1 || total != 1) {
+                result.status = "INVALID_BIOME_PACKET";
+                return completed(result, ticket, started);
+            }
+            if (value == "UNSUPPORTED" || value == "NOT_FOUND") {
+                result.status = value;
+                return completed(result, ticket, started);
+            }
+            const coordinates = value.split(" ");
+            if (coordinates.length != 3 || coordinates.some(coordinate => {
+                const parsed = parseInt(coordinate, 10);
+                return parsed != parsed || "" + parsed != coordinate;
+            })) {
+                result.status = "INVALID_BIOME_PACKET";
+                return completed(result, ticket, started);
+            }
+            if (seedResult) {
+                result.status = "SEED";
+                result.ok = true;
+                return completed(result, ticket, started);
+            }
+        }
         result.status = "OK";
         result.ok = true;
         return completed(result, ticket, started);
@@ -542,7 +626,8 @@ namespace MCFunctionLiveQuery {
     //% blockHidden=true
     //% hidden=true
     export function numberValue(result: Result): number {
-        return result && result.ok && (result.kind == Kind.Daytime || result.kind == Kind.ScoreboardValue)
+        return result && result.ok && (result.kind == Kind.Daytime || result.kind == Kind.ScoreboardValue ||
+            result.kind == Kind.PackCount)
             ? result.numberValue : 0;
     }
     //% blockId=cbxq2_boolean

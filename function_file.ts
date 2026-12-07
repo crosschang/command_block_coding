@@ -735,4 +735,65 @@ namespace Preview {
             MCFunctionDiagnostics.showReadyGuide();
         }
     }
+
+    /** 서버나 클라이언트 팩의 개수를 요청합니다. 이름·UUID·버전은 게임 채팅의 /packstack verbose에서 확인합니다. */
+    //% blockId=cbx_preview_request_pack_count group="조회"
+    //% block="팩 개수 조회 요청 $stack | $details"
+    export function requestPackCount(stack: MCFunctionAST.PackStackType,
+        details: MCFunctionAST.PackStackDetails = MCFunctionAST.PackStackDetails.Default): MCFunctionLiveQuery.Ticket {
+        return MCFunctionLiveQuery.requestPackCount(stack, details);
+    }
+
+    /** 날씨와 함께 실측값, 이벤트 관측값, 저장 관측값 중 어느 것인지 돌려줍니다. */
+    //% blockId=cbx_preview_request_weather group="조회"
+    //% block="날씨 조회 요청"
+    export function requestWeather(): MCFunctionLiveQuery.Ticket {
+        return MCFunctionLiveQuery.requestWeather();
+    }
+
+    /** 내 위치를 기준으로 가까운 바이옴을 찾습니다. Minecraft Education 26.32에서는 Beta APIs가 필요합니다. */
+    //% blockId=cbx_preview_request_biome group="조회"
+    //% block="가까운 바이옴 좌표 조회 요청 $biome"
+    //% biome.defl="minecraft:plains"
+    export function requestClosestBiome(biome: string): MCFunctionLiveQuery.Ticket {
+        return MCFunctionLiveQuery.requestClosestBiome(biome);
+    }
+
+    /** 요청 후 다른 이벤트에서 읽습니다. PENDING은 서버 응답 대기 상태입니다. */
+    //% blockId=cbx_preview_read_query group="조회"
+    //% block="조회 요청 $ticket 결과 읽기"
+    export function readQuery(ticket: MCFunctionLiveQuery.Ticket): MCFunctionLiveQuery.Result {
+        if (FunctionFile.allowBridgeConfiguration()) return MCFunctionLiveQuery.tryRead(ticket);
+        return MCFunctionLiveQuery.tryRead(undefined);
+    }
+
+    //% blockId=cbx_preview_query_status group="조회"
+    //% block="조회 결과 $result 의 상태"
+    export function queryStatus(result: MCFunctionLiveQuery.Result): string {
+        return MCFunctionLiveQuery.status(result);
+    }
+
+    /** 결과가 없으면 -1을 반환합니다. 팩 개수 0과 구별됩니다. */
+    //% blockId=cbx_preview_pack_count group="조회"
+    //% block="조회 결과 $result 의 팩 개수"
+    export function packCount(result: MCFunctionLiveQuery.Result): number {
+        return result && result.ok && result.kind == MCFunctionLiveQuery.Kind.PackCount ? result.numberValue : -1;
+    }
+
+    /** 맑음, 비, 뇌우를 반환합니다. 값이 없으면 빈 문자열입니다. */
+    //% blockId=cbx_preview_weather_text group="조회"
+    //% block="조회 결과 $result 의 날씨"
+    export function weatherText(result: MCFunctionLiveQuery.Result): string {
+        return result && result.ok && result.kind == MCFunctionLiveQuery.Kind.Weather ? result.items[0] : "";
+    }
+
+    /** 성공 상태를 확인한 뒤 사용합니다. 좌표는 요청한 플레이어의 차원 기준입니다. */
+    //% blockId=cbx_preview_biome_position group="조회"
+    //% block="조회 결과 $result 의 바이옴 위치"
+    export function biomePosition(result: MCFunctionLiveQuery.Result): MCFunctionPositionFields.PositionValue {
+        if (!result || !result.ok || result.kind != MCFunctionLiveQuery.Kind.ClosestBiome) return undefined;
+        const coordinates = result.items[0].split(" ");
+        return MCFunctionPositionFields.absolute(parseInt(coordinates[0], 10),
+            parseInt(coordinates[1], 10), parseInt(coordinates[2], 10));
+    }
 }

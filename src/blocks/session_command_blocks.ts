@@ -209,7 +209,7 @@ namespace Command {
         executeAudioCommand({ kind: MCFunctionAST.CommandKind.ListPlayers });
     }
 
-    /** 적용된 팩 목록 명령을 생성합니다. 미리보기 결과는 브릿지 연결 작업에서 지원합니다. */
+    /** 미리보기에서 팩 개수를 표시합니다. 이름·UUID·버전은 게임 채팅에서 상세 명령으로 확인하세요. */
     //% blockId=command_packstack group="PACKSTACK" weight=110
     //% block="PACKSTACK $stackType 팩 목록 || $details"
     //% expandableArgumentMode="enabled"
