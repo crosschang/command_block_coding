@@ -156,6 +156,9 @@ namespace MCFunctionResourceValidator {
             checkText(s.text,"text",languages,out);
             checkCommands(s.onOpenCommands,out);
             checkCommands(s.onCloseCommands,out);
+            if (s.buttons.length > 6)
+                issue(out,MCFunctionValidator.ValidationLevel.Error,"DIALOGUE_BUTTON_LIMIT",
+                    s.sceneTag + " 장면에는 버튼을 최대 6개까지 넣을 수 있습니다. 현재 " + s.buttons.length + "개입니다.");
             for (let j = 0; j < s.buttons.length; j++) {
                 checkText(s.buttons[j].name,"button",languages,out);
                 if (s.buttons[j].name == undefined)

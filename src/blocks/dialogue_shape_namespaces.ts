@@ -32,6 +32,7 @@ namespace DialogueC {
     }
 
     //% group="버튼"
+    /** 장면 한 개에 버튼을 최대 6개까지 넣을 수 있습니다. */
     //% blockId=mcresource_shape_c_button
     //% block="BUTTON (C자형) name $name"
     //% name.shadow="mcresource_text_plain"
