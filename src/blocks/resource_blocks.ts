@@ -206,7 +206,7 @@ namespace ResourceFiles {
     }
 
     //% group="Preview" weight=100
-    //% blockId=mcresource_preview_dialogue
+    //% blockId=mcresource_preview_dialogue blockHidden=true
     //% block="preview dialogue scene $sceneTag in $locale"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
     //% locale.shadow="mcresource_dialogue_locale"

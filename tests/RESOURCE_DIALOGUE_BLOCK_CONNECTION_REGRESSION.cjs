@@ -62,3 +62,8 @@ test('NPC dialogue and chat preview share the language selection shadow with str
         assert.match(annotationBefore(id, signature), /locale\.shadow="mcresource_dialogue_locale"/);
     }
 });
+
+test('only NPC dialogue is offered for new dialogue blocks', () => {
+    assert.doesNotMatch(annotationBefore('mcresource_open_npc_dialogue', 'export function openNpcDialogue('), /blockHidden/);
+    assert.match(annotationBefore('mcresource_preview_dialogue', 'export function previewDialogue('), /\bblockHidden=true\b/);
+});

@@ -18,7 +18,7 @@
 
 ### NPC 대화 언어 선택
 
-**RESOURCE OUTPUT**의 **NPC 대화 열기**에서 장면 ID를 입력하고 한국어 또는 영어를 선택합니다. **preview dialogue scene** 채팅 미리보기에도 같은 선택 메뉴가 있습니다. 다른 언어는 텍스트 블록으로 `ja_JP`와 같은 코드를 입력할 수 있습니다.
+**RESOURCE OUTPUT**의 **NPC 대화 열기**에서 장면 ID를 입력하고 한국어 또는 영어를 선택합니다. 다른 언어는 텍스트 블록으로 `ja_JP`와 같은 코드를 입력할 수 있습니다.
 
 실제 NPC 창은 설치한 **CBX Runtime Unified DEV 0.0.12** 행동팩의 장면과 번역을 표시합니다. 이 팩의 시험 장면은 [MakeCode 예제](tests/NPC_DIALOGUE_LANGUAGE_MAIN.ts)를 붙여넣고 NPC 가까이에서 `npcscene 1` 또는 `npcscene 2`로 확인할 수 있습니다. 자신의 장면과 번역을 바꾸려면 MakeCode에서 편집한 뒤 해당 장면을 포함한 행동팩을 다시 생성합니다.
 
