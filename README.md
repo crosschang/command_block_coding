@@ -16,6 +16,12 @@
 
 분할 전송·단계별 ON 처리와 기존 12명령/1,400자 제한 해제를 통합했습니다. 새 행동팩 **0.0.6** 및 실제 FunctionFile 시험 순서는 [통합·검증 안내](docs/CHUNK_FUNCTIONFILE_INTEGRATION_2026-11-14_KO.md)를 참고하세요. 새 통합본의 실게임 검증은 진행 전입니다.
 
+### NPC 대화 언어 선택
+
+**RESOURCE OUTPUT**의 **NPC 대화 열기**에서 장면 ID를 입력하고 한국어 또는 영어를 선택합니다. **preview dialogue scene** 채팅 미리보기에도 같은 선택 메뉴가 있습니다. 다른 언어는 텍스트 블록으로 `ja_JP`와 같은 코드를 입력할 수 있습니다.
+
+실제 NPC 창은 설치한 **CBX Runtime Unified DEV 0.0.12** 행동팩의 장면과 번역을 표시합니다. 이 팩의 시험 장면은 [MakeCode 예제](tests/NPC_DIALOGUE_LANGUAGE_MAIN.ts)를 붙여넣고 NPC 가까이에서 `npcscene 1` 또는 `npcscene 2`로 확인할 수 있습니다. 자신의 장면과 번역을 바꾸려면 MakeCode에서 편집한 뒤 해당 장면을 포함한 행동팩을 다시 생성합니다.
+
 ## 현재 개발 기준
 
 2026-11-15 사용자 지시에 따라 분할 전송·FunctionFile·단계별 ON 통합 시점의 런타임으로 복원했습니다. 시작 지연 최적화 및 StartupProbe 실험은 보류하고 기존 기록을 보존합니다. 현재 적용 범위와 검증은 [개발 기준 복원 기록](docs/DEVELOPMENT_BASELINE_RESTORED_2026-11-15_KO.md)을 확인하세요. PXT 버전은 MakeCode에서 관리하며 이번 복원에서는 변경하지 않습니다.

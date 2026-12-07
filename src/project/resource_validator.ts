@@ -24,6 +24,10 @@ namespace MCFunctionResourceValidator {
         }
         return true;
     }
+    export function sceneTagValid(sceneTag: string): boolean {
+        return token(sceneTag, false);
+    }
+
     export function localeValid(s: string): boolean {
         if (!s || s.length != 5 || s.charAt(2) != "_") return false;
         for (let i = 0; i < 5; i++) {
@@ -140,7 +144,7 @@ namespace MCFunctionResourceValidator {
                 "Dialogue file needs at least one scene.");
         for (let i = 0; i < doc.scenes.length; i++) {
             let s = doc.scenes[i];
-            if (!token(s.sceneTag,false))
+            if (!sceneTagValid(s.sceneTag))
                 issue(out,MCFunctionValidator.ValidationLevel.Error,"DIALOGUE_SCENE_TAG_INVALID",
                     "Scene tag is required and must be one safe token.");
             for (let j = 0; j < i; j++) {

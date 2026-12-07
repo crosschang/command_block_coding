@@ -6,7 +6,9 @@ const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict'),pat
 const root=path.resolve(__dirname,'../..'),config=JSON.parse(fs.readFileSync(path.join(root,'pxt.json')));
 const files=config.files.filter(f=>f.endsWith('.ts')&&f!=='main.ts').map(f=>path.join(root,f));
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'cbx-chunk-'));let compiled='';
-const program=ts.createProgram([...files,path.join(__dirname,'chunk_preview_api.d.ts'),path.join(root,'tests/CHUNK_FUNCTIONFILES_ON_MAIN.ts')],{target:ts.ScriptTarget.ES5,module:ts.ModuleKind.None,outFile:path.join(temp,'all.js'),skipLibCheck:true});
+const program=ts.createProgram([...files,path.join(__dirname,'chunk_preview_api.d.ts'),
+ path.join(root,'tests/CHUNK_FUNCTIONFILES_ON_MAIN.ts'),path.join(root,'tests/NPC_DIALOGUE_LANGUAGE_MAIN.ts')],
+ {target:ts.ScriptTarget.ES5,module:ts.ModuleKind.None,outFile:path.join(temp,'all.js'),skipLibCheck:true});
 const errors=ts.getPreEmitDiagnostics(program).filter(d=>d.category===ts.DiagnosticCategory.Error);
 assert.equal(errors.length,0,ts.formatDiagnosticsWithColorAndContext(errors,{getCanonicalFileName:f=>f,getCurrentDirectory:()=>root,getNewLine:()=> '\n'}));
 program.emit(undefined,(file,data)=>{if(file.endsWith('.js'))compiled=data});assert(compiled);
@@ -319,18 +321,39 @@ invalidLang.ctx.LanguageFile.define('en_US',()=>{
 assert.equal(invalidLang.executed.length,0);
 assert.match(invalidLang.ctx.ResourceFiles.diagnostics(),/LANG en_US: RESOURCE_BLOCK_CONTEXT/);
 
+const npc=fixture();
+const npcFiles=npc.ctx.ResourceFiles;
+npc.chats.npcscene(0);
+assert(npc.out.some(line=>line.includes('npcscene 1')));
+npc.chats.npcscene(1);
+npc.chats.npcscene(2);
+npcFiles.openNpcDialogue('Story:Intro','ja_JP');
+npcFiles.openNpcDialogue('bad tag','en_US');
+npcFiles.openNpcDialogue('cbx_config_welcome','en_US\nsay bad');
+npcFiles.openNpcDialogue('cbx_config_welcome',npcFiles.dialogueLocale(99));
+npc.ctx.LanguageFile.define('en_US',()=>npcFiles.openNpcDialogue('cbx_config_welcome','en_US'));
+assert.deepEqual(npc.native.filter(line=>line.startsWith('scriptevent cbxnpcconfig:')),[
+    'scriptevent cbxnpcconfig:open cbx_config_welcome ko_KR',
+    'scriptevent cbxnpcconfig:open cbx_config_welcome en_US',
+    'scriptevent cbxnpcconfig:open Story:Intro ja_JP',
+]);
+assert.equal(npc.out.filter(line=>line.includes('NPC_DIALOGUE_INPUT')).length,3);
+assert.match(npcFiles.diagnostics(),/LANG en_US: RESOURCE_BLOCK_CONTEXT/);
+console.log('PASS NPC language chooser: selector mapping, custom code, invalid input and definition guards.');
+
 if (resourceReceiver) {
     const options={};
     const preview=fixture(options);
     defineResourceExample(preview.ctx);
-    preview.ctx.ResourceFiles.previewDialogue('intro','ko_KR');
+    const previewFiles=preview.ctx.ResourceFiles;
+    previewFiles.previewDialogue('intro',previewFiles.dialogueLocale(previewFiles.DialogueLanguage.Korean));
     assert(preview.out.some(line=>line.includes('RECEIVED')));
     assert(preview.out.some(line=>line.includes('DISPLAYED')));
     assert(preview.out.some(line=>line.includes('Guide') && line.includes('어서 오세요 😀') &&
         line.includes('[번역 없음: npc.missing]')));
     assert.equal(preview.executed.length,0,'dialogue button commands are display-only');
     options.dropResourcePart=true;
-    preview.ctx.ResourceFiles.previewDialogue('intro','en_US');
+    previewFiles.previewDialogue('intro',previewFiles.dialogueLocale(previewFiles.DialogueLanguage.English));
     assert(preview.out.some(line=>line.includes('REJECTED')&&line.includes('INCOMPLETE')));
     assert.equal(preview.out.filter(line=>line.includes('DISPLAYED')).length,1);
     options.dropResourcePart=false;

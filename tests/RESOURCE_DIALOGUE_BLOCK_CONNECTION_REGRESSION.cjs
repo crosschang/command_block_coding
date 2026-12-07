@@ -51,3 +51,14 @@ test('keep current PXT configuration and uniquely registered Block IDs',()=>{
     const ids=[...src.matchAll(/blockId=([a-z0-9_]+)/g)].map(a=>a[1]);
     assert.equal(new Set(ids).size,ids.length);
 });
+
+test('NPC dialogue and chat preview share the language selection shadow with string inputs', () => {
+    assert.match(annotationBefore('mcresource_dialogue_locale', 'export function dialogueLocale('), /block="\$language"/);
+    for (const [id, name] of [
+        ['mcresource_open_npc_dialogue', 'openNpcDialogue'],
+        ['mcresource_preview_dialogue', 'previewDialogue'],
+    ]) {
+        const signature = 'export function ' + name + '(sceneTag: string, locale: string)';
+        assert.match(annotationBefore(id, signature), /locale\.shadow="mcresource_dialogue_locale"/);
+    }
+});

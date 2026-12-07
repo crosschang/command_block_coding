@@ -186,13 +186,42 @@ namespace DialogueFile {
 //% color=#607D8B weight=82 icon="\uf1c5" block="RESOURCE OUTPUT"
 //% groups='["Preview", "Inspect", "Diagnostics"]'
 namespace ResourceFiles {
+    export enum DialogueLanguage {
+        //% block="한국어 (ko_KR)"
+        Korean,
+        //% block="English (en_US)"
+        English
+    }
+
+    /** 언어를 선택하세요. 다른 언어는 텍스트 블록으로 코드를 입력할 수 있습니다. */
+    //% group="Preview" weight=98
+    //% blockId=mcresource_dialogue_locale
+    //% block="$language"
+    export function dialogueLocale(language: DialogueLanguage): string {
+        switch (language) {
+            case DialogueLanguage.Korean: return "ko_KR";
+            case DialogueLanguage.English: return "en_US";
+        }
+        return "";
+    }
+
     //% group="Preview" weight=100
     //% blockId=mcresource_preview_dialogue
     //% block="preview dialogue scene $sceneTag in $locale"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
-    //% locale.shadow="text" locale.defl="ko_KR"
+    //% locale.shadow="mcresource_dialogue_locale"
     export function previewDialogue(sceneTag: string, locale: string): void {
         MCFunctionResourcePreview.show(sceneTag, locale);
+    }
+
+    /** 설치한 CBX 행동팩에서 지정한 언어의 실제 NPC 대화창을 엽니다. */
+    //% group="Preview" weight=99
+    //% blockId=mcresource_open_npc_dialogue
+    //% block="NPC 대화 열기 $sceneTag 언어 $locale"
+    //% sceneTag.shadow="text" sceneTag.defl="intro"
+    //% locale.shadow="mcresource_dialogue_locale"
+    export function openNpcDialogue(sceneTag: string, locale: string): void {
+        MCFunctionResourcePreview.openNpcDialogue(sceneTag, locale);
     }
 
     /** Compiler-ready records for the future pack exporter; no files written yet. */

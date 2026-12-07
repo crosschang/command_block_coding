@@ -1,4 +1,4 @@
-/** Explicit visual preview. Its wire format contains display data only. */
+/** Dialogue preview and installed NPC scene opening use distinct bridge events. */
 namespace MCFunctionResourcePreview {
     const frameSize = 96;
     const maxFrames = 256;
@@ -44,6 +44,18 @@ namespace MCFunctionResourcePreview {
 
     function frame(event: string, message: string): boolean {
         return player.execute("scriptevent cbxresource:" + event + " " + message);
+    }
+
+    export function openNpcDialogue(sceneTag: string, locale: string): void {
+        if (!FunctionFile.allowBridgeConfiguration()) return;
+        if (!MCFunctionResourceValidator.sceneTagValid(sceneTag) ||
+            !MCFunctionResourceValidator.localeValid(locale)) {
+            MCFunctionPreview.previewSay("ERROR [NPC_DIALOGUE_INPUT] 장면 ID와 언어 코드(예: ko_KR)를 확인하세요.");
+            return;
+        }
+        if (!player.execute("scriptevent cbxnpcconfig:open " + sceneTag + " " + locale)) {
+            MCFunctionPreview.previewSay("WARNING [NPC_DIALOGUE_SEND] CBX 행동팩과 대화 열기 요청을 확인하세요.");
+        }
     }
 
     export function show(sceneTag: string, locale: string): void {
