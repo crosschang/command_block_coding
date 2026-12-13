@@ -1,0 +1,437 @@
+﻿케이스 ID,단계,명령,하위 동작·옵션,게임 도움말 페이지 또는 근거,시험 환경,실행 경로,예상 관찰,판정,시작 상태·실제 입력,실제 결과,증거·시간
+QA-02-001,2,say,전체 방송,26,다인,MakeCode 블록,두 참여자가 동일 메시지를 받음,통과,"qa2message / SAY QA02-001 broadcast / 접속 인원 1명 / 다인 재시험 qa2multi: QA2M 001, 전체 방송",실행자 화면에 전체 메시지 표시. 두 번째 클라이언트 수신 미검증. 12-10 다인 재시험: 호스트와 두 번째 기기에 같은 방송이 표시됨.,messages.png · baseline.png · cbx-qa-chat-host-complete.jpg · cbx-qa-chat-recipient.png
+QA-02-002,2,tell,tell,"22,35,40",다인,MakeCode 블록,선택한 별칭으로 생성되고 지정 수신자만 메시지를 받음,통과,"qa2message / TELL @s / 별칭 tell / 다인 재시험 qa2multi: QA2M 002, 두 번째 플레이어 지정",블록 선택값 tell 유지. 실행자에게 자기 귓속말 표시. 서로 다른 송신·수신 대상과 다른 플레이어의 미수신 여부 미검증. 12-10 다인 재시험: 두 번째 기기에서 QA2M 002 tell 수신 확인. 호스트에게 동일 메시지 미표시. 제3 접속자는 없었음.,blocks.png · messages.png · messages-final.png · cbx-qa-chat-host-complete.jpg · cbx-qa-chat-recipient.png
+QA-02-003,2,tell,msg,"22,35,40",다인,MakeCode 블록,선택한 별칭으로 생성되고 지정 수신자만 메시지를 받음,통과,"qa2message / TELL @s / 별칭 msg / 다인 재시험 qa2multi: QA2M 003, 두 번째 플레이어 지정",블록 선택값 msg 유지. 실행자에게 자기 귓속말 표시. 서로 다른 송신·수신 대상과 다른 플레이어의 미수신 여부 미검증. 12-10 다인 재시험: 두 번째 기기에서 QA2M 003 msg 수신 확인. 호스트에게 동일 메시지 미표시. 제3 접속자는 없었음.,blocks.png · messages.png · messages-final.png · cbx-qa-chat-host-complete.jpg · cbx-qa-chat-recipient.png
+QA-02-004,2,tell,w,"22,35,40",다인,MakeCode 블록,선택한 별칭으로 생성되고 지정 수신자만 메시지를 받음,통과,"qa2message / TELL @s / 별칭 w / 다인 재시험 qa2multi: QA2M 004, 두 번째 플레이어 지정",블록 선택값 w 유지. 실행자에게 자기 귓속말 표시. 서로 다른 송신·수신 대상과 다른 플레이어의 미수신 여부 미검증. 12-10 다인 재시험: 두 번째 기기에서 QA2M 004 w 수신 확인. 호스트에게 동일 메시지 미표시. 제3 접속자는 없었음.,blocks.png · messages.png · messages-final.png · cbx-qa-chat-host-complete.jpg · cbx-qa-chat-recipient.png
+QA-02-005,2,me,행동 메시지,22,안정 QA 월드,MakeCode 블록,실행자 이름과 메시지 표시,통과,qa2message / ME QA02-005 acting,실행자 이름과 행동 메시지가 함께 표시됨.,messages-final.png
+QA-02-006,2,tellraw,일반·결합,35,다인,MakeCode 블록,대상 화면의 실제 렌더링 확인,통과,"qa2message / TELLRAW @s / QA02-006 + joined / 다인 재시험 qa2multi: QA2M 006, 두 번째 플레이어 지정",실행자에게 합쳐진 텍스트 QA02-006 joined 표시. 원격 수신자 제외 여부 미검증. 12-10 다인 재시험: 두 번째 기기에서 QA2M 006 joined 표시. 호스트에게 동일 메시지 미표시.,messages-final.png · cbx-qa-chat-host-complete.jpg · cbx-qa-chat-recipient.png
+QA-02-007,2,tellraw,선택자·점수·번역,35,다인,MakeCode 블록,대상 화면의 실제 렌더링 확인,통과,"qa2message / TELLRAW @s / 셀렉터 @s + #qa2 점수 37 + item.apple.name / 다인 재시험 qa2multi: QA2M 007, 두 번째 플레이어 지정",플레이어 이름·37·사과가 게임 채팅에 렌더링됨. 두 번째 플레이어 수신 범위 미검증. 12-10 다인 재시험: 두 번째 기기의 첫 실행에서는 호스트 이름과 사과만 표시. 기본 조회 결과 시험 점수 미설정. 37을 설정한 뒤 동일 입력 재실행 및 브릿지 DONE 확인. 호스트 재시작과 두 계정 재접속 뒤 기본 조회에서 37을 확인하고 동일 입력 재실행. 브릿지 ACK_DONE. 두 번째 기기에서 QA2M 007 nl1 37 사과 수신 확인(사용자 보고). QA용 목표 제거.,messages-final.png · cbx-qa-chat-host-complete.jpg · cbx-qa-chat-recipient.png · cbx-qa-chat-007-score-set.jpg · cbx-qa-chat-007-replay.jpg · cbx-qa-chat-007-reopened-score.jpg · cbx-qa-chat-007-reopened-done.jpg · 참가자 수신 확인(대화)
+QA-02-008,2,title,title,38,안정 QA 월드,MakeCode 블록,해당 위치에 표시되거나 사라지고 지정한 타이밍을 따름,통과,qa2a8 / TITLE title,QA02-008 제목이 화면 중앙에 표시됨.,008.png
+QA-02-009,2,title,subtitle,38,안정 QA 월드,MakeCode 블록,해당 위치에 표시되거나 사라지고 지정한 타이밍을 따름,통과,qa2a9 / TITLE subtitle 후 제목 표시,QA02-009 부제목이 제목 아래 표시됨.,009-early.png · 009-later.png
+QA-02-010,2,title,actionbar,38,안정 QA 월드,MakeCode 블록,해당 위치에 표시되거나 사라지고 지정한 타이밍을 따름,통과,qa2a10 / TITLE actionbar,QA02-010 액션바가 단축바 위에 표시됨.,010.png
+QA-02-011,2,title,clear,38,안정 QA 월드,MakeCode 블록,해당 위치에 표시되거나 사라지고 지정한 타이밍을 따름,통과,qa2a8 표시 중 qa2a11 / TITLE clear,표시 중이던 제목이 사라짐.,011-before.png · 011-after.png
+QA-02-012,2,title,reset,38,안정 QA 월드,MakeCode 블록,해당 위치에 표시되거나 사라지고 지정한 타이밍을 따름,통과,qa2z12 후 qa2a12 / TITLE reset,유지 시간 0에서는 숨겨졌고 reset한 뒤 새 제목이 화면에 표시됨.,012-zero.png · 012-reset.png
+QA-02-013,2,title,times,38,안정 QA 월드,MakeCode 블록,해당 위치에 표시되거나 사라지고 지정한 타이밍을 따름,통과,qa2a13 / TITLE times 0 120 0,설정한 유지 시간 내 화면에 표시됐고 이후 사라짐.,013-start.png · 013-held.png · 013-ended.png
+QA-02-014,2,titleraw,title,38–39,안정 QA 월드,MakeCode 블록,RawText 렌더링과 화면 위치·시간 확인,통과,qa2a14 / TITLERAW title,QA02-014 제목이 화면 중앙에 표시됨.,014.png
+QA-02-015,2,titleraw,subtitle,38–39,안정 QA 월드,MakeCode 블록,RawText 렌더링과 화면 위치·시간 확인,통과,qa2rawsubafter / TITLERAW title → subtitle / 기본 채팅도 같은 순서로 대조,제목을 먼저 표시하면 QA02-015 부제목이 제목 아래 표시됨. 부제목을 먼저 보낸 경우에는 블록과 기본 채팅 모두 화면에 부제목이 남지 않았음.,015-title-first.png · 015-later.png · 015-native-sub-first.png · 015-native-title-first.png
+QA-02-016,2,titleraw,actionbar,38–39,안정 QA 월드,MakeCode 블록,RawText 렌더링과 화면 위치·시간 확인,통과,qa2a16 / TITLERAW actionbar,QA02-016 액션바가 단축바 위에 표시됨.,016.png
+QA-02-017,2,titleraw,clear,38–39,안정 QA 월드,MakeCode 블록,RawText 렌더링과 화면 위치·시간 확인,통과,qa2a14 표시 중 qa2a17 / TITLERAW clear,표시 중이던 제목이 사라짐.,017-before.png · 017-after.png
+QA-02-018,2,titleraw,reset,38–39,안정 QA 월드,MakeCode 블록,RawText 렌더링과 화면 위치·시간 확인,통과,qa2z18 후 qa2a18 / TITLERAW reset,유지 시간 0에서는 숨겨졌고 reset한 뒤 새 제목이 화면에 표시됨.,018-zero.png · 018-reset.png
+QA-02-019,2,titleraw,times,38–39,안정 QA 월드,MakeCode 블록,RawText 렌더링과 화면 위치·시간 확인,통과,qa2a19 / TITLERAW times 0 120 0,설정한 유지 시간 내 화면에 표시됐고 이후 사라짐.,019-start.png · 019-held.png · 019-ended.png
+QA-02-020,2,time,이름으로 set,37–38,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,시간 조회값과 월드 시간 변화 확인,통과,일광 주기 정지 / qa2time / TIME set night,게임 낮 시간 조회값 13000.,020-022.png
+QA-02-021,2,time,틱으로 set,37–38,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,시간 조회값과 월드 시간 변화 확인,통과,일광 주기 정지 / qa2time / TIME set 6000,게임 낮 시간 조회값 6000.,020-022.png
+QA-02-022,2,time,add,37–38,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,시간 조회값과 월드 시간 변화 확인,통과,직전 6000 / qa2time / TIME add 1200,게임 낮 시간 조회값 7200.,020-022.png
+QA-02-023,2,weather,clear,41,안정 QA 월드,MakeCode 블록,날씨와 지속 시간 확인,통과,qa2clearweather / WEATHER clear / 지속 시간 생략,게임 기본 날씨 조회가 맑음을 반환.,023.png
+QA-02-024,2,weather,rain,41,안정 QA 월드,MakeCode 블록,날씨와 지속 시간 확인,통과,qa2rain / WEATHER rain / 지속 시간 생략,화면에 빗방울이 표시되고 게임 기본 날씨 조회가 비를 반환.,024.png
+QA-02-025,2,weather,thunder,41,안정 QA 월드,MakeCode 블록,날씨와 지속 시간 확인,통과,맑음 상태에서 wqthunder / WEATHER thunder 600 / 게임 채팅 weather thunder 600과 대조,두 실행 경로에서 600 지정 뒤 게임 기본 날씨 조회가 천둥을 반환.,weather-retest/ native-thunder-early.png · native-thunder-middle.png · block-thunder-early.png · block-thunder-middle.png
+QA-02-026,2,weather,지속 시간 생략·명시,41,안정 QA 월드,MakeCode 블록,날씨와 지속 시간 확인,실패,지속 시간 생략과 wqrain(600) 비교 / 게임 채팅 weather rain 600 및 월드 저장 시간 대조,생략 시 비가 표시됨. 명시 입력 600은 블록의 seconds 표기와 달리 정확히 600틱으로 적용됨(184틱 경과 + 416틱 남음).,weather-retest/ blocks.png · native-rain-middle.png · block-rain-middle.png · block-rain-late.png · level-watch.txt
+QA-02-027,2,difficulty,이름 선택으로 설정,10,안정 QA 월드,MakeCode 블록,월드 난이도 확인,통과,qa2difficulty / DIFFICULTY Hard / 초기 평화로움,브릿지 완료 후 QA 월드에 저장된 난이도 값이 0에서 3으로 변경됨.,027.png · QA 월드 level.dat 비교
+QA-02-028,2,gamerule,Boolean 설정 true·false,15,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,게임 규칙 재조회 후 복원,통과,qa2keepinventory0 → 1 / GAMERULE keepinventory true → false,게임 기본 조회값 true → false를 확인.,028-true.png · 028-false.png
+QA-02-029,2,gamerule,정수 설정 0·양수,15,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,게임 규칙 재조회 후 복원,통과,qa2randomtickspeed0 → 1 / GAMERULE randomtickspeed 0 → 3,게임 기본 조회값 0 → 3을 확인. 초기값 1로 복원.,029-zero.png · 029-three.png
+QA-02-030,2,gamerule,playerwaypoints 열거값 설정,15,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,게임 규칙 재조회 후 복원,실패,qa2playerwaypoints0 및 1 / everyone·off / 게임 기본 채팅과 대조,두 블록 호출 모두 브릿지에서 playerwaypoints 구문 오류(P4O2D_ACK_ERROR).,030.png · 030-native-off.png · 030-native-everyone.png
+QA-02-031,2,daylock,생략,"1,9",안정 QA 월드,MakeCode 블록,"낮밤 주기 중지·재개 확인, alwaysday 기본 명령과 대조",통과,일광 주기 true에서 qa2lock / DAYLOCK 인수 생략,블록 실행 후 dodaylightcycle=false.,031.png · 031-native.png
+QA-02-032,2,daylock,true,"1,9",안정 QA 월드,MakeCode 블록,"낮밤 주기 중지·재개 확인, alwaysday 기본 명령과 대조",통과,일광 주기 true에서 qa2locked / DAYLOCK true,블록 실행 후 dodaylightcycle=false.,032.png · 032-native.png
+QA-02-033,2,daylock,false,"1,9",안정 QA 월드,MakeCode 블록,"낮밤 주기 중지·재개 확인, alwaysday 기본 명령과 대조",통과,일광 주기 false에서 qa2unlocked / DAYLOCK false,블록 실행 후 dodaylightcycle=true.,033.png · 033-native.png
+QA-02-034,2,toggledownfall,두 번 전환,39,안정 QA 월드,MakeCode 블록,기존 날씨에서 바뀌고 다시 전환됨,통과,맑음 확인 → qa2toggle → 조회 → qa2toggle → 조회,전환 시간을 두고 조회한 결과 맑음 → 비 → 맑음.,034-baseline.png · 034-first.png · 034-second.png
+QA-02-035,2,mobevent,값 생략 조회,22,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,같은 이벤트를 재조회해 값 확인,실패,qa2mob / MOBEVENT minecraft:wandering_trader_event / 값 생략,실행 완료 응답은 있었으나 MakeCode 경로에 조회값이 표시되지 않음. 게임 기본 명령에서는 값 확인.,035.png · 036.png · 037.png
+QA-02-036,2,mobevent,true 설정,22,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,같은 이벤트를 재조회해 값 확인,통과,이벤트 false 상태에서 qa2mobon / MOBEVENT true / 기본 채팅 재조회,게임 기본 채팅 재조회에서 true 확인.,036.png
+QA-02-037,2,mobevent,false 설정,22,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,같은 이벤트를 재조회해 값 확인,통과,이벤트 true 상태에서 qa2moboff / MOBEVENT false / 기본 채팅 재조회,게임 기본 채팅 재조회에서 false 확인.,037.png
+QA-03-001,3,setblock,기본,31,안정 QA 월드,MakeCode 블록,좌표의 ID·상태와 드롭 또는 기존 블록 유지 확인,통과,"오버월드 6 202 31 / 공기 / qa3set: SETBLOCK stone, 옵션 생략",돌 배치. 게임의 블록 상태 대조 통과. 시험 칸 공기 원복 확인.,setblock-bridge.jpg · setblock-world.jpg · setblock-restored.jpg
+QA-03-002,3,setblock,replace,31,안정 QA 월드,MakeCode 블록,좌표의 ID·상태와 드롭 또는 기존 블록 유지 확인,통과,"오버월드 8 202 31 / 흙 / qa3set: SETBLOCK glass, replace",유리로 교체. 교체 지점에서 아이템이 발견되지 않음. 시험 칸 공기 원복 확인.,setblock-bridge.jpg · setblock-world.jpg · setblock-restored.jpg
+QA-03-003,3,setblock,destroy,31,안정 QA 월드,MakeCode 블록,좌표의 ID·상태와 드롭 또는 기존 블록 유지 확인,통과,"오버월드 10 202 31 / 흙 / qa3set: SETBLOCK glass, destroy",유리로 교체. 게임 testfor에서 흙 아이템이 검색됨. 시험 칸 공기 원복 확인.,setblock-bridge.jpg · setblock-world.jpg · setblock-restored.jpg
+QA-03-004,3,setblock,keep,31,안정 QA 월드,MakeCode 블록,좌표의 ID·상태와 드롭 또는 기존 블록 유지 확인,통과,"오버월드 12 202 31 / 첫 실행 흙, 재실행 공기 / qa3set 및 qa3keepair: SETBLOCK glass, keep",흙 유지 및 ZERO_RESULT. 같은 기본 명령도 배치 거절. 빈칸에서는 ACK_DONE 뒤 조회에서 유리 확인. 시험 칸 공기 원복 확인.,setblock-bridge.jpg · setblock-world.jpg · setblock-restored.jpg · setblock-keep-final.jpg
+QA-03-005,3,setblock,블록 상태 지정,31,안정 QA 월드,MakeCode 블록,좌표의 ID·상태와 드롭 또는 기존 블록 유지 확인,통과,"오버월드 14 202 31 / 공기 / qa3set: SETBLOCK oak_log, pillar_axis=""x"", 모드 생략",게임 testforblock으로 참나무 원목의 x축 상태 일치 확인. 시험 칸 공기 원복 확인.,setblock-bridge.jpg · setblock-world.jpg · setblock-restored.jpg · setblock-keep-final.jpg
+QA-03-006,3,fill,기본,14,안정 QA 월드,MakeCode 블록,내부·외곽·교체 대상과 드롭 상태 확인,통과,"오버월드 6 202 29~8 204 31 / 공기 27칸 / qa3f6: FILL stone, 옵션 생략",27칸 모두 돌로 채워졌다. 게임 기본 명령으로 27칸 대조 및 공기 원복 확인.,fill-case-6.jpg · fill-restored.jpg
+QA-03-007,3,fill,replace 필터,14,안정 QA 월드,MakeCode 블록,내부·외곽·교체 대상과 드롭 상태 확인,통과,"오버월드 6 202 29~8 204 31 / A 흙, B 돌 / qa3f7: FILL glass, 흙만 replace",A만 유리로 바뀌고 B의 돌과 나머지 공기 칸이 유지됐다. 게임 기본 명령으로 27칸 대조 및 공기 원복 확인.,fill-case-7.jpg · fill-restored.jpg
+QA-03-008,3,fill,keep,14,안정 QA 월드,MakeCode 블록,내부·외곽·교체 대상과 드롭 상태 확인,통과,"오버월드 6 202 29~8 204 31 / A 흙, B 돌 / qa3f8: FILL glass, keep",흙과 돌이 유지되고 나머지 25칸이 유리로 채워졌다. 게임 기본 명령으로 27칸 대조 및 공기 원복 확인.,fill-case-8.jpg · fill-restored.jpg
+QA-03-009,3,fill,outline,14,안정 QA 월드,MakeCode 블록,내부·외곽·교체 대상과 드롭 상태 확인,통과,"오버월드 6 202 29~8 204 31 / A 흙, M 금 블록 / qa3f9: FILL glass, outline",겉면 26칸이 유리로 채워지고 중심의 금 블록이 유지됐다. 게임 기본 명령으로 27칸 대조 및 공기 원복 확인.,fill-case-9.jpg · fill-restored.jpg
+QA-03-010,3,fill,hollow,14,안정 QA 월드,MakeCode 블록,내부·외곽·교체 대상과 드롭 상태 확인,통과,"오버월드 6 202 29~8 204 31 / A 흙, M 금 블록 / qa3f10: FILL glass, hollow",겉면 26칸이 유리로 채워지고 중심은 공기가 됐다. 게임 기본 명령으로 27칸 대조 및 공기 원복 확인.,fill-case-10.jpg · fill-restored.jpg
+QA-03-011,3,fill,destroy,14,안정 QA 월드,MakeCode 블록,내부·외곽·교체 대상과 드롭 상태 확인,통과,"오버월드 6 202 29~8 204 31 / A와 B 흙 / qa3f11: FILL glass, destroy",27칸이 유리로 채워졌다. 게임 testfor가 시험 구역에서 흙 아이템 두 개를 찾았다. 게임 기본 명령으로 27칸 대조 및 공기 원복 확인.,fill-case-11.jpg · fill-restored.jpg · fill-destroy-drop.jpg
+QA-03-012,3,fill,블록 상태 필터,14,안정 QA 월드,MakeCode 블록,내부·외곽·교체 대상과 드롭 상태 확인,통과,"오버월드 6 202 29~8 204 31 / A 원목 축 x, B 원목 축 y, C 돌 / qa3f12: FILL glass, oak_log [""pillar_axis""=""x""]만 replace",A만 유리로 바뀌고 B의 원목 축 y와 C의 돌이 유지됐다. 게임 기본 명령으로 27칸 대조 및 공기 원복 확인.,fill-case-12.jpg · fill-restored.jpg
+QA-03-013,3,clone,replace,8,안정 QA 월드,MakeCode 블록,목적지의 블록과 원본의 보존·이동 비교,통과,"오버월드 원본 6 202 31~8 202 31, D=12 202 31, O=7 202 31 / D, 돌·공기·흙 → 금 블록 세 칸 / qa3cr, replace 마스크",목적지가 돌·공기·흙으로 바뀌고 원본은 유지됐다. 시험 줄 공기 원복 확인.,clone-case-13.jpg · clone-case-restored.jpg
+QA-03-014,3,clone,masked,8,안정 QA 월드,MakeCode 블록,목적지의 블록과 원본의 보존·이동 비교,통과,"오버월드 원본 6 202 31~8 202 31, D=12 202 31, O=7 202 31 / D, 돌·공기·흙 → 금 블록 세 칸 / qa3cm, masked",목적지가 돌·금·흙으로 바뀌었다. 원본 공기에 대응하는 금 블록과 원본이 유지됐다. 시험 줄 공기 원복 확인.,clone-case-14.jpg · clone-case-restored.jpg
+QA-03-015,3,clone,filtered,8,안정 QA 월드,MakeCode 블록,목적지의 블록과 원본의 보존·이동 비교,통과,"오버월드 원본 6 202 31~8 202 31, D=12 202 31, O=7 202 31 / D, 돌·공기·흙 → 금 블록 세 칸 / qa3cf, filtered dirt, normal",목적지가 금·금·흙이 됐다. 원본은 유지됐다. 시험 줄 공기 원복 확인.,clone-case-15.jpg · clone-case-restored.jpg
+QA-03-016,3,clone,normal,8,안정 QA 월드,MakeCode 블록,목적지의 블록과 원본의 보존·이동 비교,통과,"오버월드 원본 6 202 31~8 202 31, D=12 202 31, O=7 202 31 / D는 공통 상태, O는 돌·공기·흙·공기 / qa3cn·qa3co, replace normal","D에 돌·공기·흙이 복사되고 원본이 유지됐다. O에서는 브릿지가 ZERO_RESULT를 반환했다. 게임 기본 명령도 원본과 대상의 겹침을 거절했고, 양쪽 실행 후 아홉 칸 모두 시작 상태와 일치했다. 시험 줄 공기 원복 확인.",clone-case-16a.jpg · clone-case-16b.jpg · clone-case-restored.jpg
+QA-03-017,3,clone,force,8,안정 QA 월드,MakeCode 블록,목적지의 블록과 원본의 보존·이동 비교,통과,"오버월드 원본 6 202 31~8 202 31, D=12 202 31, O=7 202 31 / O, 돌·공기·흙·공기 / qa3cu, replace force",겹친 상태에서 6~9번 X 좌표의 네 칸이 돌·돌·공기·흙이 됐다. 시험 줄 공기 원복 확인.,clone-case-17.jpg · clone-case-restored.jpg
+QA-03-018,3,clone,move,8,안정 QA 월드,MakeCode 블록,목적지의 블록과 원본의 보존·이동 비교,통과,"오버월드 원본 6 202 31~8 202 31, D=12 202 31, O=7 202 31 / D, 돌·공기·흙 → 금 블록 세 칸 / qa3cv, replace move",목적지가 돌·공기·흙이 됐고 원본 세 칸이 모두 공기로 바뀌었다. 시험 줄 공기 원복 확인.,clone-case-18.jpg · clone-case-restored.jpg
+QA-03-019,3,structure,save 간단형,32,구조물,MakeCode 블록,"배치된 블록·엔티티·회전·애니메이션 확인, 삭제 후 재로드 실패",통과,"오버월드 원본 6 202 29~8 203 31 / 목적지 12 206 29~14 207 31 / qa3s19, 저장 모드 memory",저장 후 원본의 금 표식을 흙으로 바꿨다. 게임 기본 LOAD에서는 저장 시점의 금과 나머지 표식이 나타났다.,structure-case-19.jpg · structure-final-restore.jpg
+QA-03-020,3,structure,save 포함 옵션,32,구조물,MakeCode 블록,"배치된 블록·엔티티·회전·애니메이션 확인, 삭제 후 재로드 실패",통과,"오버월드 원본 6 202 29~8 203 31 / 목적지 12 206 29~14 207 31 / qa3s20, 엔티티 false / memory / 블록 true",불러온 블록 18칸이 원본과 일치했고 거치대는 생성되지 않았다.,structure-case-20.jpg · structure-final-restore.jpg
+QA-03-021,3,structure,load 기본,32,구조물,MakeCode 블록,"배치된 블록·엔티티·회전·애니메이션 확인, 삭제 후 재로드 실패",통과,"오버월드 원본 6 202 29~8 203 31 / 목적지 12 206 29~14 207 31 / qa3s21, LOAD 옵션 생략",기본 LOAD 후 블록 18칸이 원본과 일치했고 거치대가 생성됐다.,structure-case-21.jpg · structure-final-restore.jpg
+QA-03-022,3,structure,load 회전·반전,32,구조물,MakeCode 블록,"배치된 블록·엔티티·회전·애니메이션 확인, 삭제 후 재로드 실패",실패,"오버월드 원본 6 202 29~8 203 31 / 목적지 12 206 29~14 207 31 / qa3s22 및 qa3struct 22, 90도·X 반전",게임 기본 명령은 회전·반전된 구조물과 거치대를 배치했다. MakeCode는 분기 진입 뒤 반환 표시와 브릿지 요청이 없었고 목적지에 배치되지 않았다.,structure-case-22.jpg · structure-case-22-final.jpg · structure-diagnostic.jpg · structure-final-restore.jpg
+QA-03-023,3,structure,load 엔티티·블록 옵션,32,구조물,MakeCode 블록,"배치된 블록·엔티티·회전·애니메이션 확인, 삭제 후 재로드 실패",실패,"오버월드 원본 6 202 29~8 203 31 / 목적지 12 206 29~14 207 31 / qa3struct 231·232, 엔티티/블록 false true 및 true false","개별 재시작 뒤에도 옵션형 LOAD가 브릿지로 전송되지 않았다. 기본 명령은 블록만 배치하거나, 기존 에메랄드 표식을 유지하며 거치대만 생성했다.",structure-isolated-231.jpg · structure-isolated-232.jpg · structure-case-23a-final.jpg · structure-case-23b-final.jpg · structure-final-restore.jpg
+QA-03-024,3,structure,load 무결성·시드·물 채움,32,구조물,MakeCode 블록,"배치된 블록·엔티티·회전·애니메이션 확인, 삭제 후 재로드 실패",통과,"오버월드 원본 6 202 29~8 203 31 / 목적지 12 206 29~14 207 31 / qa3struct 241~244, 무결성 100·50과 QA 시드, 물 채움 false·true","무결성 100은 표식 네 개, 50은 세 개를 배치했다. 같은 위치와 시드로 50을 반복해 18칸의 결과가 일치했다. 울타리 위 스펀지는 물 채움 false에서 마른 상태, true에서 젖은 상태였고 기본 명령에서도 동일했다.",structure-case-24a.jpg · structure-case-24b.jpg · structure-case-24c.jpg · structure-isolated-243.jpg · structure-isolated-244.jpg · structure-native-integrity.jpg · structure-water-native-false.jpg · structure-water-native-true.jpg · structure-final-restore.jpg
+QA-03-025,3,structure,load 애니메이션,32,구조물,MakeCode 블록,"배치된 블록·엔티티·회전·애니메이션 확인, 삭제 후 재로드 실패",실패,"오버월드 원본 6 202 29~8 203 31 / 목적지 12 206 29~14 207 31 / qa3anim 1·2 및 qa3struct 251·252, block_by_block 및 layer_by_layer, 3초",블록별·층별 3초 입력 모두 최소형과 엔티티·블록 지정형에서 트리거 진입 뒤 브릿지 요청과 반환 표시가 없었고 결과가 배치되지 않았다. 게임 기본 명령은 두 형식 모두 진행 장면이 보였고 최종 18칸이 원본과 일치했다.,structure-isolated-251.jpg · structure-isolated-252.jpg · structure-anim-minimal-1.jpg · structure-anim-minimal-2.jpg · structure-animation-native.jpg · structure-final-restore.jpg
+QA-03-026,3,structure,delete,32,구조물,MakeCode 블록,"배치된 블록·엔티티·회전·애니메이션 확인, 삭제 후 재로드 실패",통과,"오버월드 원본 6 202 29~8 203 31 / 목적지 12 206 29~14 207 31 / qa3struct 26, DELETE qa03d10_delete",삭제 전 기본 LOAD에 성공했다. MakeCode 재시작 직후 삭제를 실행하니 ACK_DONE과 콜백 반환이 확인됐다. 이후 같은 이름은 찾을 수 없었고 목적지 18칸이 공기로 유지됐다.,structure-case-26-early.jpg · structure-case-26.jpg · structure-final-restore.jpg
+QA-03-027,3,place,feature,23–24,일반 지형·구조물,MakeCode 블록,일반 지형에서 배치 및 옵션 생략·명시 결과 확인,실패,"qa3place 271·272 / minecraft:undecorated_jungle_tree_feature / -982 92 -965에서 생략 및 -1006 92 -965 지정",기본 명령은 두 위치에 정글나무 원목을 배치했다. MakeCode는 두 입력 모두 브릿지 ZERO_RESULT와 콜백 반환을 확인했고 시험 위치는 공기였다.,place/makecode-feature-omitted.jpg · place/makecode-feature-explicit.jpg · place/native-feature-omitted.jpg · place/native-feature-explicit.jpg
+QA-03-028,3,place,featurerule,23–24,일반 지형·구조물,MakeCode 블록,일반 지형에서 배치 및 옵션 생략·명시 결과 확인,실패,"qa3place 281·282 / 네더 뒤틀린 숲 · minecraft:warped_roots_feature / -664 96 -728에서 생략 및 같은 좌표 지정",기본 명령에서 두 형식 모두 뿌리 29개를 확인했다. MakeCode에서 두 입력 모두 브릿지 ZERO_RESULT와 콜백 반환을 확인했고 뿌리는 0개였다.,place/makecode-rule-roots-omitted.jpg · place/makecode-rule-roots-explicit.jpg · place/native-rule-roots-count.jpg
+QA-03-029,3,place,jigsaw,23–24,일반 지형·구조물,MakeCode 블록,일반 지형에서 배치 및 옵션 생략·명시 결과 확인,실패,"qa3place 291·292 / minecraft:trail_ruins/buildings minecraft:building_anchor 1 / -946 111 -814에서 옵션 생략 및 -912 111 -814 false false ignore_waterlogging",기본 명령에서는 두 위치에 조각을 배치했다. MakeCode는 두 입력 모두 브릿지 ZERO_RESULT와 콜백 반환을 확인했고 배치가 보이지 않았다.,place/makecode-jigsaw-omitted.jpg · place/makecode-jigsaw-explicit.jpg · place/native-jigsaw-anchor-omitted.jpg · place/native-jigsaw-anchor-explicit.jpg
+QA-03-030,3,place,structure,23–24,일반 지형·구조물,MakeCode 블록,일반 지형에서 배치 및 옵션 생략·명시 결과 확인,실패,"qa3place 301·302 / minecraft:trial_chambers / -790 117 -990에서 옵션 생략 및 -580 117 -990 true false false ignore_waterlogging",기본 명령에서 지하·공중 배치를 확인했다. MakeCode는 두 입력 모두 브릿지 ZERO_RESULT와 콜백 반환을 확인했고 지하 응회암 벽돌 0개 및 공중 미배치를 확인했다.,place/makecode-structure-omitted.jpg · place/makecode-structure-explicit.jpg · place/native-structure-underground-proof.jpg · place/native-structure-explicit.jpg
+QA-04-001,4,summon,기본,33,안정 QA 월드,MakeCode 블록,생성 개수·이름·위치·방향 확인,통과,qa4 1 / minecraft:cow / A=8 220 30 / 이름·방향·이벤트 생략,브릿지 ACK_DONE. 비어 있던 A에서 소 한 마리를 확인했다.,case-01.jpg
+QA-04-002,4,summon,이름,33,안정 QA 월드,MakeCode 블록,생성 개수·이름·위치·방향 확인,통과,qa4 2 / minecraft:cow / 이름 QA 04 Cow / A,브릿지 ACK_DONE. A의 소 한 마리와 공백을 포함한 이름이 선택자 검사에 일치했다.,case-02.jpg
+QA-04-003,4,summon,스폰 이벤트,33,안정 QA 월드,MakeCode 블록,생성 개수·이름·위치·방향 확인,통과,qa4 3 / minecraft:cow / 회전 0 0 / minecraft:entity_born / 이름 없음 / A,브릿지 ACK_DONE. A에서 새끼 소 한 마리를 확인했고 같은 입력의 게임 기본 명령에서도 같은 외형이 나타났다.,case-03.jpg · native-case-03.jpg
+QA-04-004,4,summon,이벤트 생략과 이름,33,안정 QA 월드,MakeCode 블록,생성 개수·이름·위치·방향 확인,통과,qa4 4 / minecraft:cow / 회전 0 0 / 이벤트 생략 / QA 04 Cow / A,브릿지 ACK_DONE. A에서 일반 외형의 소 한 마리와 공백을 포함한 이름을 확인했다. 컴파일러는 이벤트 자리에 공백 한 글자를 인용부호로 감싸 출력한다.,case-04.jpg
+QA-04-005,4,summon,회전,33,안정 QA 월드,MakeCode 블록,생성 개수·이름·위치·방향 확인,통과,qa4 5 / 갑옷 거치대 / A / yaw 90° pitch 0°,브릿지 ACK_DONE. A에서 거치대 한 개를 찾았고 좌우 회전 85°~95° 조건에 일치했다.,case-05.jpg
+QA-04-006,4,summon,좌표를 바라보기,33,안정 QA 월드,MakeCode 블록,생성 개수·이름·위치·방향 확인,통과,qa4 6 / 갑옷 거치대 / A / 좌표 F=20 220 35 바라보기,브릿지 ACK_DONE. A의 거치대가 F를 향하는 좌우 회전 −74°~−60° 조건에 일치했다.,case-06.jpg
+QA-04-007,4,summon,대상을 바라보기,33,안정 QA 월드,MakeCode 블록,생성 개수·이름·위치·방향 확인,통과,qa4 7 / 갑옷 거치대 / A / F의 태그 qa04m 거치대 바라보기,브릿지 ACK_DONE. A의 새 거치대가 F의 대상을 향하는 좌우 회전 −74°~−60° 조건에 일치했다.,case-07.jpg
+QA-04-008,4,tp,자기→좌표,"34–35,39–40",안정 QA 월드,MakeCode 블록,"최종 좌표와 방향 확인, 충돌 조건 대조. teleport는 기본 도움말의 별칭",통과,qa4 8 / 이동 대상 생략 / B=20 220 30 / 충돌 검사 false,브릿지 ACK_DONE. P1이 B의 20.50 220.00 30.50에 도착했다.,case-08.jpg
+QA-04-009,4,tp,타인→좌표,"34–35,39–40",안정 QA 월드,MakeCode 블록,"최종 좌표와 방향 확인, 충돌 조건 대조. teleport는 기본 도움말의 별칭",통과,"qa4 9 / 이름으로 P2 지정 / 11 220 31 → 20 220 30 / 충돌 검사 false",두 명 접속 상태에서 브릿지 ACK_DONE. 좌표 조건으로 P1이 A에 남고 P2만 B에 도착한 것을 확인했다.,case-09.jpg
+QA-04-010,4,tp,자기→엔티티,"34–35,39–40",안정 QA 월드,MakeCode 블록,"최종 좌표와 방향 확인, 충돌 조건 대조. teleport는 기본 도움말의 별칭",실패,"qa4 10 / 이동 대상 생략 / 목적지 B의 태그 qa04m 거치대 / 충돌 검사 false",브릿지 ZERO_RESULT와 P1의 A 유지를 확인했다. 채팅에서도 생성형 tp @e[tag=qa04m] false는 실패했다. 충돌 검사 생략형과 @s 명시형은 모두 B로 이동했다.,case-10.jpg · native-case-10.jpg
+QA-04-011,4,tp,타인→엔티티,"34–35,39–40",안정 QA 월드,MakeCode 블록,"최종 좌표와 방향 확인, 충돌 조건 대조. teleport는 기본 도움말의 별칭",통과,"qa4 11 / 이름으로 P2 지정 / 11 220 31 → B의 태그 qa04m 갑옷 거치대 / 충돌 검사 false",두 명 접속 상태에서 브릿지 ACK_DONE. P1은 A에 남고 P2만 거치대 위치 B에 도착했다. P2를 시험 출발점으로 돌렸다.,case-11.jpg
+QA-04-012,4,tp,회전,"34–35,39–40",안정 QA 월드,MakeCode 블록,"최종 좌표와 방향 확인, 충돌 조건 대조. teleport는 기본 도움말의 별칭",통과,qa4 12 / 실행자 자신 / 좌표 B / yaw 90° pitch 0° / 충돌 검사 false,브릿지 ACK_DONE. B에 도착했고 좌우 회전 85°~95° 및 상하 회전 −2°~2° 조건에 일치했다.,case-12.jpg
+QA-04-013,4,tp,좌표를 바라보기,"34–35,39–40",안정 QA 월드,MakeCode 블록,"최종 좌표와 방향 확인, 충돌 조건 대조. teleport는 기본 도움말의 별칭",통과,qa4 13 / 실행자 자신 / 좌표 B / 좌표 F 바라보기 / 충돌 검사 false,브릿지 ACK_DONE. B에 도착했고 F 표식이 시야 가운데에 들어왔으며 좌우 회전 −6°~6° 조건에 일치했다.,case-13.jpg
+QA-04-014,4,tp,대상을 바라보기,"34–35,39–40",안정 QA 월드,MakeCode 블록,"최종 좌표와 방향 확인, 충돌 조건 대조. teleport는 기본 도움말의 별칭",통과,qa4 14 / 실행자 자신 / 좌표 B / F의 태그 qa04m 거치대 바라보기 / 충돌 검사 false,브릿지 ACK_DONE. B에 도착했고 F의 거치대가 시야 가운데에 들어왔으며 좌우 회전 −6°~6° 조건에 일치했다.,case-14.jpg
+QA-04-015,4,tp,블록 충돌 검사 생략·false·true,"34–35,39–40",안정 QA 월드,MakeCode 블록,"최종 좌표와 방향 확인, 충돌 조건 대조. teleport는 기본 도움말의 별칭",통과,qa4 152·151 / A의 태그 qa04e 거치대 → 발 위치에 돌이 있는 B / true·false 및 기본 채팅에서 생략,true에서는 ZERO_RESULT와 A 유지. false에서는 ACK_DONE과 B 부근 이동을 확인했다. 채팅 생략형도 B 부근으로 이동했다.,case-15-152.jpg · case-15-151.jpg · case-15-native.jpg
+QA-04-016,4,remove,시험 엔티티 지정,24,안정 QA 월드,MakeCode 블록,엔티티 제거·드롭 발생 여부 및 실패 확인,통과,qa4m 16 / 8 220 47의 태그 qa04victim 소 / 대조 거치대 유지,ACK_DONE 뒤 대상만 사라졌다. doMobLoot=true에서 날소고기를 확인했다.,group2/case-16.jpg
+QA-04-017,4,remove,일치 대상 없음,24,안정 QA 월드,MakeCode 블록,엔티티 제거·드롭 발생 여부 및 실패 확인,통과,qa4m 17 / 존재하지 않는 태그 qa04missing / 대조 거치대,ZERO_RESULT를 반환했고 대조 거치대는 남았다.,group2/case-17.jpg
+QA-04-018,4,kill,태그 대상,18,안정 QA 월드,MakeCode 블록,"대상 사망 확인, 생략은 시험 플레이어에서만 수행",통과,qa4m 18 / 8 220 47의 태그 qa04victim 소 / doMobLoot=true,ACK_DONE 뒤 대상 소만 사라지고 가죽과 날소고기가 떨어졌다. 대조 거치대는 남았다.,group2/case-18.jpg
+QA-04-019,4,kill,대상 없음,18,안정 QA 월드,MakeCode 블록,"대상 사망 확인, 생략은 시험 플레이어에서만 수행",통과,qa4m 19 / 존재하지 않는 태그 qa04missing / 대조 거치대,ZERO_RESULT를 반환했고 대조 거치대는 남았다.,group2/case-19.jpg
+QA-04-020,4,kill,대상 생략,18,안정 QA 월드,MakeCode 블록,"대상 사망 확인, 생략은 시험 플레이어에서만 수행",통과,qa4m 20 / CBX Stage 04 KILL QA 단독 복제본 / 빈 인벤토리의 생존 실행자 / 대상 생략,실행자가 사망했고 리스폰에 성공했다. 부활 후 채팅에서 ACK_DONE도 확인했다.,group2/case-20-before.jpg · group2/case-20-death.jpg · group2/case-20-respawn.jpg
+QA-04-021,4,ride,start_riding,26,안정 QA 월드,MakeCode 블록,실제 탑승 관계와 생성 엔티티 확인,통과,qa4m 21 / 실행자 @s / 태그 qa04b 보트,ACK_DONE 후 보트 내부 시야와 하차 안내를 확인했다.,group2/case-21.jpg · group2/case-21-hud.jpg
+QA-04-022,4,ride,stop_riding,26,안정 QA 월드,MakeCode 블록,실제 탑승 관계와 생성 엔티티 확인,통과,qa4m 22 / qa04b에 탑승한 실행자 @s,하차 후 안내가 사라지고 시점이 바깥으로 이동했다. 보트는 남았다.,group2/case-22.jpg · group2/case-22-hud.jpg
+QA-04-023,4,ride,evict_riders,26,안정 QA 월드,MakeCode 블록,실제 탑승 관계와 생성 엔티티 확인,통과,qa4m 23 / 같은 qa04b 보트에 P1과 P2를 태운 뒤 전체 하차,ACK_DONE과 보트 유지를 확인했다. 이후 개별 stop_riding으로 추가 하차한 플레이어가 없었다.,group2/case-23-before.jpg · group2/case-23.jpg
+QA-04-024,4,ride,summon_ride,26,안정 QA 월드,MakeCode 블록,실제 탑승 관계와 생성 엔티티 확인,통과,qa4m 24 / 하차 상태의 @s / minecraft:boat를 탈것으로 소환,새 보트가 생성되고 실행자가 탔다. 시야 및 stop_riding 성공으로 확인했다.,group2/case-24.jpg · group2/case-24-hud.jpg · group2/native-mount.jpg
+QA-04-025,4,ride,summon_rider,26,안정 QA 월드,MakeCode 블록,실제 탑승 관계와 생성 엔티티 확인,통과,qa4m 25 / 빈 qa04b 보트 / minecraft:pig를 탑승자로 소환,새 돼지 생성과 보트 탑승을 확인했다. 돼지의 기본 stop_riding이 성공했다.,group2/case-25.jpg · group2/case-25-hud.jpg · group2/native-rider-unmount.jpg
+QA-04-026,4,damage,원인 생략,9,안정 QA 월드,MakeCode 블록,체력과 가능한 가해자 표기 비교,통과,qa4m 26 / 생존 실행자 / 자연 회복 끔 / 피해 4 / 원인 생략,ACK_DONE 뒤 체력이 하트 10개에서 8개로 감소했다.,group2/case-26.jpg · group2/case-26-before.jpg · group2/case-26-after.jpg
+QA-04-027,4,damage,원인 지정,9,안정 QA 월드,MakeCode 블록,체력과 가능한 가해자 표기 비교,통과,qa4m 27 / 같은 체력 기준 / 피해 4 / fire,ACK_DONE 뒤 체력이 하트 10개에서 8개로 감소했다.,group2/case-27.jpg · group2/case-27-before.jpg · group2/case-27-after.jpg
+QA-04-028,4,damage,가해자 지정,9,안정 QA 월드,MakeCode 블록,체력과 가능한 가해자 표기 비교,조건부 통과,qa4m 28 / 생존 실행자 / 피해 4 entity_attack entity / 태그 qa04attacker 거치대,평화로움에서 채팅과 블록 모두 피해를 적용하지 못했다. 보통에서 같은 입력으로 하트 10개에서 8개로 감소했고 블록 ACK_DONE이 확인됐다.,group2/case-28.jpg · group2/native-28-stand.jpg · group2/native-28-normal.jpg · group2/case-28-normal.jpg · group2/case-28-normal-hud.jpg
+QA-04-029,4,event,유효 이벤트,11,시험 엔티티 팩,MakeCode 블록,시험 엔티티 상태와 실패 결과 확인,실패,qa4m 29 및 qa4n 29 / 태그 qa04victim의 새끼 소 / minecraft:ageable_grow_up / 개체 유형 힌트 생략·minecraft:cow 명시,생략형은 새로 실행해도 브릿지 요청과 콜백 반환 없이 멈췄다. 유형 명시형은 ACK_DONE 뒤 기본 명령과 같이 성체로 변했다.,group2/case-29-retry.jpg · group2/case-29-explicit.jpg · group2/native-event-before.jpg · group2/native-event-after.jpg
+QA-04-030,4,event,알 수 없는 이벤트,11,시험 엔티티 팩,MakeCode 블록,시험 엔티티 상태와 실패 결과 확인,실패,qa4m 30 및 qa4n 30 / 같은 초기 외형의 새끼 소 / qa4:missing / 개체 유형 힌트 생략·minecraft:cow 명시,생략형은 브릿지 요청과 콜백 반환 없이 멈췄다. 유형 명시형은 ZERO_RESULT와 콜백 반환을 확인했고 채팅과 같이 새끼 소 외형이 유지됐다.,group2/case-30.jpg · group2/case-30-explicit.jpg · group2/native-case-30.jpg
+QA-04-031,4,effect,유한,10,안정 QA 월드,MakeCode 블록,효과 및 표시 확인 후 복원,통과,qa4p 31 / @s 신속 5초 / 강도 0,효과 창에 남은 시간 0:03이 표시됐고 만료 후 목록이 비었다.,group3/case-31-active.jpg · group3/case-31-expired.jpg · group3/case-31.jpg
+QA-04-032,4,effect,무한,10,안정 QA 월드,MakeCode 블록,효과 및 표시 확인 후 복원,통과,qa4p 32 / @s 야간 투시 무한 / 강도 0,효과 창에서 무한 표시를 확인했고 8초 뒤에도 유지됐다.,group3/case-32-active.jpg · group3/case-32-later.jpg · group3/case-32.jpg
+QA-04-033,4,effect,지정 효과 제거,10,안정 QA 월드,MakeCode 블록,효과 및 표시 확인 후 복원,통과,qa4p 33 / @s 신속과 야간 투시 / 신속만 제거,신속만 목록에서 사라졌고 야간 투시는 유지됐다.,group3/case-33-before.jpg · group3/case-33-after.jpg
+QA-04-034,4,effect,전체 제거,10,안정 QA 월드,MakeCode 블록,효과 및 표시 확인 후 복원,통과,qa4p 34 / @s 신속과 야간 투시 / 제거할 효과 생략,ACK_DONE 뒤 두 효과 아이콘이 모두 사라졌다.,group3/case-34-before.jpg · group3/case-34-after.jpg
+QA-04-035,4,effect,파티클 숨김,10,안정 QA 월드,MakeCode 블록,효과 및 표시 확인 후 복원,통과,qa4p 351·352 / @s 신속 15초 강도 0 / 파티클 숨김 false·true,두 입력 모두 신속 타이머가 표시됐다. 같은 3인칭 시점에서 false만 파란 파티클을 표시했다.,group3/case-351-particle-2.jpg · group3/case-352-particle-2.jpg · group3/case-352-active.jpg
+QA-04-036,4,give,기본,17,안정 QA 월드,MakeCode 블록,아이템 수량과 속성 확인,통과,qa4p 36 / @s에게 minecraft:apple / 옵션 접힘,ACK_DONE 뒤 clear의 최대 수량 0 조회로 사과 1개를 확인했다.,group3/case-36.jpg
+QA-04-037,4,give,수량,17,안정 QA 월드,MakeCode 블록,아이템 수량과 속성 확인,통과,qa4p 37 / @s에게 minecraft:apple / 수량 5,ACK_DONE 뒤 clear의 최대 수량 0 조회로 사과 5개를 확인했다.,group3/case-37.jpg
+QA-04-038,4,give,데이터·구성요소,17,안정 QA 월드,MakeCode 블록,아이템 수량과 속성 확인,통과,"qa4p 38 / 모험 모드, 돌 (8,220,49), 흙 (10,220,49) / 참나무 판자 2개, 데이터 0, can_place_on=stone","브릿지 완료 응답 후 판자 2개를 확인했다. 모험 모드에서 돌 앞 (8,220,50)에만 설치되었고, 흙 앞 (10,220,50)은 공기였으며 판자 1개가 남았다.","group3/aim.jpg, group3/case38.jpg"
+QA-04-039,4,clear,대상 전체,8,안정 QA 월드,MakeCode 블록,보관한 시험 인벤토리의 수량 변화 비교,통과,qa4p 39 / @s의 시험 인벤토리 / 사과 5개·돌 3개 / 아이템 옵션 생략,ACK_DONE 뒤 기본 수량 조회에서 두 아이템 모두 없었다.,group3/case-39.jpg
+QA-04-040,4,clear,아이템 필터,8,안정 QA 월드,MakeCode 블록,보관한 시험 인벤토리의 수량 변화 비교,통과,qa4p 40 / @s / minecraft:apple 지정,ACK_DONE 뒤 사과는 없고 돌은 3개였다.,group3/case-40.jpg
+QA-04-041,4,clear,수량 제한,8,안정 QA 월드,MakeCode 블록,보관한 시험 인벤토리의 수량 변화 비교,통과,"qa4p 41 / 사과 5개, 돌 3개 / CLEAR 사과, 데이터 -1, 최대 2","브릿지에서 실행 완료를 확인했다. 기본 CLEAR로 읽은 남은 수량은 사과 3개, 돌 3개였다.",group3/case41.jpg
+QA-04-042,4,clear,수량 0,8,안정 QA 월드,MakeCode 블록,보관한 시험 인벤토리의 수량 변화 비교,통과,"qa4p 42 / 사과 5개, 돌 3개 / CLEAR 사과, 데이터 -1, 최대 0","MakeCode에 브릿지 완료 응답이 표시되었다. 기본 CLEAR 최대 0으로 별도 조회한 결과는 사과 5개, 돌 3개로 시작 수량이 유지됐다. MakeCode 완료 응답에는 일치 개수가 표시되지 않았다.",group3/case42.jpg
+QA-04-043,4,replaceitem,상자 기본,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 43 / 상자 (12,220,51) 슬롯 0 비움, 슬롯 1 에메랄드 1개 / 사과, 기존 처리 생략",브릿지 완료 후 상자를 다시 열었다. 슬롯 0에 사과 1개가 들어갔고 슬롯 1의 에메랄드는 유지됐다.,"group3/log43.jpg, group3/case43.jpg"
+QA-04-044,4,replaceitem,상자 keep,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 44 / 상자 (12,220,51) 슬롯 0에 돌을 넣은 경우와 비운 경우 / 사과, keep",슬롯 0이 차 있으면 돌이 유지됐고 브릿지는 ZERO_RESULT를 표시했다. 슬롯 0을 비우고 다시 실행하면 사과가 들어갔다. 슬롯 1의 에메랄드는 두 경우 모두 유지됐다.,"group3/log44full.jpg, group3/case44full.jpg, group3/log44empty.jpg, group3/case44empty.jpg"
+QA-04-045,4,replaceitem,상자 destroy,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 45 / 상자 (12,220,51) 슬롯 0에 돌 1개 / 사과, destroy",브릿지 완료 뒤 슬롯 0의 돌이 사과로 바뀌었고 슬롯 1의 에메랄드는 유지됐다. 상자 주변 반경 2에서 떨어진 아이템이 검출되지 않았다.,"group3/log45.jpg, group3/case45.jpg"
+QA-04-046,4,replaceitem,엔티티 기본,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 46 / 갑옷 거치대 (16.5,220,51.5)의 빈 머리 슬롯 0 / 철 투구, 기존 처리 생략",브릿지 완료 응답과 시험 거치대에 장착된 철 투구를 게임 화면에서 확인했다.,group3/case46.jpg
+QA-04-047,4,replaceitem,엔티티 keep,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 47 / 같은 거치대에 가죽 모자를 먼저 장착한 경우와 머리를 비운 경우 / 철 투구, keep",가죽 모자가 장착된 경우 모자가 유지됐고 브릿지는 ZERO_RESULT를 표시했다. 슬롯을 비워 다시 실행하니 철 투구가 장착됐다.,"group3/case47full.jpg, group3/case47empty.jpg"
+QA-04-048,4,replaceitem,엔티티 destroy,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 48 / 거치대 머리에 가죽 모자 / 철 투구, destroy",완료 후 가죽 모자가 철 투구로 바뀌었다. 거치대 주변 반경 2에서 떨어진 아이템은 검출되지 않았다.,group3/case48.jpg
+QA-04-049,4,replaceitem,아이템 구성요소,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 49 / 상자 (12,220,51) 슬롯 0 비움 / 판자 2개, 데이터 0, destroy, can_place_on=stone","상자 슬롯 0에서 판자 2개를 꺼냈다. 모험 모드에서 돌 앞 (8,220,50)에만 설치됐고, 흙 앞 (10,220,50)은 공기였으며 판자 1개가 남았다.","group3/case49chest.jpg, group3/case49.jpg"
+QA-04-050,4,loot,give · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-051,4,loot,give · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-052,4,loot,give · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-053,4,loot,insert · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-054,4,loot,insert · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-055,4,loot,insert · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-056,4,loot,replace block 수량 생략 · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-057,4,loot,replace block 수량 생략 · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-058,4,loot,replace block 수량 생략 · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-059,4,loot,replace block 수량 명시 · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-060,4,loot,replace block 수량 명시 · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-061,4,loot,replace block 수량 명시 · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-062,4,loot,replace entity 수량 생략 · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-063,4,loot,replace entity 수량 생략 · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-064,4,loot,replace entity 수량 생략 · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-065,4,loot,replace entity 수량 명시 · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-066,4,loot,replace entity 수량 명시 · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-067,4,loot,replace entity 수량 명시 · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-068,4,loot,spawn · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-069,4,loot,spawn · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-070,4,loot,spawn · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-071,4,loot,도구 생략,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-072,4,loot,도구 ID 명시,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-073,4,loot,도구 mainhand,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-074,4,loot,도구 offhand,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-075,4,enchant,마법 부여,11,안정 QA 월드,MakeCode 블록,장비 속성과 실패 확인,미검증,,,
+QA-04-076,4,enchant,명시 레벨,11,안정 QA 월드,MakeCode 블록,장비 속성과 실패 확인,미검증,,,
+QA-04-077,4,enchant,맞지 않는 장비,11,안정 QA 월드,MakeCode 블록,장비 속성과 실패 확인,미검증,,,
+QA-04-078,4,xp,양수 포인트,41,안정 QA 월드,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,미검증,,,
+QA-04-079,4,xp,음수 포인트 검증,41,안정 QA 월드,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,미검증,,,
+QA-04-080,4,xp,양수 레벨,41,안정 QA 월드,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,미검증,,,
+QA-04-081,4,xp,음수 레벨,41,안정 QA 월드,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,미검증,,,
+QA-04-082,4,xp,대상 생략·명시,41,안정 QA 월드,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,미검증,,,
+QA-04-083,4,recipe,give 지정,24,안정 QA 월드,MakeCode 블록,레시피 책 표시와 회수 확인,미검증,,,
+QA-04-084,4,recipe,take 지정,24,안정 QA 월드,MakeCode 블록,레시피 책 표시와 회수 확인,미검증,,,
+QA-04-085,4,recipe,give 전체,24,안정 QA 월드,MakeCode 블록,레시피 책 표시와 회수 확인,미검증,,,
+QA-04-086,4,recipe,take 전체,24,안정 QA 월드,MakeCode 블록,레시피 책 표시와 회수 확인,미검증,,,
+QA-04-087,4,gamemode,자기 변경,15,안정 QA 월드,MakeCode 블록,대상 게임 모드 확인 후 복원,미검증,,,
+QA-04-088,4,gamemode,대상 변경,15,안정 QA 월드,MakeCode 블록,대상 게임 모드 확인 후 복원,미검증,,,
+QA-04-089,4,spawnpoint,대상 생략,31,안정 QA 월드,MakeCode 블록,시험 플레이어의 실제 재생성 위치 확인,미검증,,,
+QA-04-090,4,spawnpoint,선택자,31,안정 QA 월드,MakeCode 블록,시험 플레이어의 실제 재생성 위치 확인,미검증,,,
+QA-04-091,4,spawnpoint,플레이어 이름,31,안정 QA 월드,MakeCode 블록,시험 플레이어의 실제 재생성 위치 확인,미검증,,,
+QA-04-092,4,spawnpoint,절대 좌표,31,안정 QA 월드,MakeCode 블록,시험 플레이어의 실제 재생성 위치 확인,미검증,,,
+QA-04-093,4,spawnpoint,상대 좌표,31,안정 QA 월드,MakeCode 블록,시험 플레이어의 실제 재생성 위치 확인,미검증,,,
+QA-04-094,4,clearspawnpoint,대상 생략,8,안정 QA 월드,MakeCode 블록,개인 스폰에서 월드 스폰으로 복귀 확인,미검증,,,
+QA-04-095,4,clearspawnpoint,대상 지정,8,안정 QA 월드,MakeCode 블록,개인 스폰에서 월드 스폰으로 복귀 확인,미검증,,,
+QA-04-096,4,setworldspawn,좌표 생략,31,안정 QA 월드,MakeCode 블록,새 월드 스폰과 재생성 위치 확인,미검증,,,
+QA-04-097,4,setworldspawn,좌표 지정,31,안정 QA 월드,MakeCode 블록,새 월드 스폰과 재생성 위치 확인,미검증,,,
+QA-05-001,5,testfor,엔티티 있음·없음,36,안정 QA 월드,MakeCode 블록,조건별 실행 결과가 구별됨,미검증,,,
+QA-05-002,5,testforblock,블록 일치·불일치,36,안정 QA 월드,MakeCode 블록,조건별 실행 결과가 구별됨,미검증,,,
+QA-05-003,5,testforblock,블록 상태 일치·불일치,36,안정 QA 월드,MakeCode 블록,조건별 실행 결과가 구별됨,미검증,,,
+QA-05-004,5,testforblocks,all 일치·불일치,36,안정 QA 월드,MakeCode 블록,공기 비교 여부를 포함해 결과 확인,미검증,,,
+QA-05-005,5,testforblocks,masked 일치·불일치,36,안정 QA 월드,MakeCode 블록,공기 비교 여부를 포함해 결과 확인,미검증,,,
+QA-05-006,5,execute,as,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-007,5,execute,at,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-008,5,execute,align,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-009,5,execute,anchored,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-010,5,execute,facing 좌표,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-011,5,execute,facing entity,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-012,5,execute,in,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-013,5,execute,positioned,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-014,5,execute,positioned as,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-015,5,execute,rotated,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-016,5,execute,rotated as,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-017,5,execute,if/unless entity,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-018,5,execute,if/unless block 기본,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-019,5,execute,if/unless block 상태,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-020,5,execute,if/unless blocks all,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-021,5,execute,if/unless blocks masked,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-022,5,execute,if/unless score 비교,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-023,5,execute,if/unless score matches,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-024,5,execute,run 단독,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-025,5,execute,중첩 run,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-026,5,execute,다중 대상 실행,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-027,5,execute,C자형과 원블록 비교,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-028,5,scoreboard,objectives add,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-029,5,scoreboard,objectives remove,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-030,5,scoreboard,setdisplay sidebar,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-031,5,scoreboard,setdisplay list,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-032,5,scoreboard,setdisplay belowname,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-033,5,scoreboard,setdisplay 해제,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-034,5,scoreboard,players set,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-035,5,scoreboard,players add,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-036,5,scoreboard,players remove,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-037,5,scoreboard,players operation,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-038,5,scoreboard,players random,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-039,5,scoreboard,players reset,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-040,5,scoreboard,players test,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
+QA-05-041,5,tag,add,33,안정 QA 월드,MakeCode 블록,선택자 조건에 태그 추가·제거가 반영됨,미검증,,,
+QA-05-042,5,tag,remove,33,안정 QA 월드,MakeCode 블록,선택자 조건에 태그 추가·제거가 반영됨,미검증,,,
+QA-06-001,6,time,daytime,37,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,조회값과 게임의 대응 값 비교,미검증,,,
+QA-06-002,6,time,gametime,37,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,조회값과 게임의 대응 값 비교,미검증,,,
+QA-06-003,6,time,day,37,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,조회값과 게임의 대응 값 비교,미검증,,,
+QA-06-004,6,list,채팅 출력,18,다인·안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,현 접속자 이름·인원 일치 확인,미검증,,,
+QA-06-005,6,list,MakeCode 목록 표시,18,다인·안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,현 접속자 이름·인원 일치 확인,미검증,,,
+QA-06-006,6,packstack,server 기본,23,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,범위가 같은 기본 목록과 블록 표시·개수를 대조,미검증,,,
+QA-06-007,6,packstack,server verbose,23,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,범위가 같은 기본 목록과 블록 표시·개수를 대조,미검증,,,
+QA-06-008,6,packstack,server verbose exclude-vanilla,23,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,범위가 같은 기본 목록과 블록 표시·개수를 대조,미검증,,,
+QA-06-009,6,packstack,client 기본,23,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,범위가 같은 기본 목록과 블록 표시·개수를 대조,미검증,,,
+QA-06-010,6,packstack,client verbose,23,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,범위가 같은 기본 목록과 블록 표시·개수를 대조,미검증,,,
+QA-06-011,6,packstack,client verbose exclude-vanilla,23,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,범위가 같은 기본 목록과 블록 표시·개수를 대조,미검증,,,
+QA-06-012,6,scoreboard,objectives list,28–29,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,"동일 대상의 항목·점수 비교, 0과 없는 점수를 구분",미검증,,,
+QA-06-013,6,scoreboard,players list 전체,28–29,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,"동일 대상의 항목·점수 비교, 0과 없는 점수를 구분",미검증,,,
+QA-06-014,6,scoreboard,players list 대상,28–29,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,"동일 대상의 항목·점수 비교, 0과 없는 점수를 구분",미검증,,,
+QA-06-015,6,scoreboard,점수 결과 읽기,28–29,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,"동일 대상의 항목·점수 비교, 0과 없는 점수를 구분",미검증,,,
+QA-06-016,6,gamerule,전체 목록,15,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,게임 규칙 원본 값과 조회 결과 비교,미검증,,,
+QA-06-017,6,gamerule,Boolean 조회,15,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,게임 규칙 원본 값과 조회 결과 비교,미검증,,,
+QA-06-018,6,gamerule,정수 조회,15,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,게임 규칙 원본 값과 조회 결과 비교,미검증,,,
+QA-06-019,6,gamerule,열거형 조회,15,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,게임 규칙 원본 값과 조회 결과 비교,미검증,,,
+QA-06-020,6,gamerule,MakeCode 결과 읽기,15,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,게임 규칙 원본 값과 조회 결과 비교,미검증,,,
+QA-06-021,6,tag,list,33,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,태그 유무와 원본 목록 일치 확인,미검증,,,
+QA-06-022,6,tag,자기 태그 여부 읽기,33,안정 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,태그 유무와 원본 목록 일치 확인,미검증,,,
+QA-06-023,6,weather,안정판 UNAVAILABLE,41,안정·베타 브릿지 별도,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,현재값과 저장값의 구분과 날씨 확인,미검증,,,
+QA-06-024,6,weather,안정판 OBSERVED,41,안정·베타 브릿지 별도,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,현재값과 저장값의 구분과 날씨 확인,미검증,,,
+QA-06-025,6,weather,재접속 후 SAVED,41,안정·베타 브릿지 별도,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,현재값과 저장값의 구분과 날씨 확인,미검증,,,
+QA-06-026,6,weather,베타판 CURRENT,41,안정·베타 브릿지 별도,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,현재값과 저장값의 구분과 날씨 확인,미검증,,,
+QA-06-027,6,locate,biome,18,일반 지형·안정/베타 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,대상 위치나 없음 상태를 확인. 좌표를 출력하지 않는 경로는 결과 반환 동작을 별도 기록,미검증,,,
+QA-06-028,6,locate,structure 기본,18,일반 지형·안정/베타 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,대상 위치나 없음 상태를 확인. 좌표를 출력하지 않는 경로는 결과 반환 동작을 별도 기록,미검증,,,
+QA-06-029,6,locate,structure 새 청크 옵션 true·false,18,일반 지형·안정/베타 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,대상 위치나 없음 상태를 확인. 좌표를 출력하지 않는 경로는 결과 반환 동작을 별도 기록,미검증,,,
+QA-06-030,6,locate,베타 근접 바이옴 좌표,18,일반 지형·안정/베타 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,대상 위치나 없음 상태를 확인. 좌표를 출력하지 않는 경로는 결과 반환 동작을 별도 기록,미검증,,,
+QA-06-031,6,locate,검색 실패,18,일반 지형·안정/베타 브릿지,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,대상 위치나 없음 상태를 확인. 좌표를 출력하지 않는 경로는 결과 반환 동작을 별도 기록,미검증,,,
+QA-06-032,6,spreadplayers,절대·상대 중심,32,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,대상 간 간격과 범위·높이 확인,미검증,,,
+QA-06-033,6,spreadplayers,maxHeight 생략,32,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,대상 간 간격과 범위·높이 확인,미검증,,,
+QA-06-034,6,spreadplayers,maxHeight 명시,32,안정 QA 월드,MakeCode 블록 · 기본 명령 또는 실제 게임 상태 대조,대상 간 간격과 범위·높이 확인,미검증,,,
+QA-07-001,7,function,팩 내부 함수 실행,14,시험 함수 팩,MakeCode 블록,성공 시 함수 내부 시험 표식과 오류 케이스 확인,미검증,,,
+QA-07-002,7,function,존재하지 않는 함수,14,시험 함수 팩,MakeCode 블록,성공 시 함수 내부 시험 표식과 오류 케이스 확인,미검증,,,
+QA-07-003,7,tickingarea,직사각형 add,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-004,7,tickingarea,원 add,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-005,7,tickingarea,preload 생략·false·true,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-006,7,tickingarea,list,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-007,7,tickingarea,list all-dimensions,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-008,7,tickingarea,이름 preload 조회,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-009,7,tickingarea,좌표 preload 조회,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-010,7,tickingarea,이름 preload 설정,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-011,7,tickingarea,좌표 preload 설정,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-012,7,tickingarea,이름 remove,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-013,7,tickingarea,좌표 remove,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-014,7,tickingarea,remove_all,36–37,안정 QA 월드,MakeCode 블록,영역 목록과 로드 상태를 확인하고 시험 월드에서 복원,미검증,,,
+QA-07-015,7,schedule,delay 기본 단위,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-016,7,schedule,delay T,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-017,7,schedule,delay S,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-018,7,schedule,delay D,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-019,7,schedule,delay 기본 정책,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-020,7,schedule,delay replace,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-021,7,schedule,delay append,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-022,7,schedule,delay clear,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-023,7,schedule,clear,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-024,7,schedule,로드 예약 직사각형,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-025,7,schedule,로드 예약 원,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-026,7,schedule,로드 예약 이름,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-027,7,schedule,로드 취소 함수,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-028,7,schedule,로드 취소 이름,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-07-029,7,schedule,로드 취소 이름과 함수,27–28,시험 함수 팩,MakeCode 블록,"표식의 실행 시각·횟수, 그리고 취소 후 표식 없음 확인",미검증,,,
+QA-08-001,8,camera,set preset 기본,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-002,8,camera,set 사용자 지정 프리셋,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-003,8,camera,clear,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-004,8,camera,attach_to_entity,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-005,8,camera,detach_from_entity,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-006,8,camera,target_entity 기본,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-007,8,camera,target_entity 중심 오프셋,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-008,8,camera,remove_target,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-009,8,camera,play_spline,2–7,스플라인 분기용 카메라 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-010,8,camera,fade 기본,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-011,8,camera,fade 색상,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-012,8,camera,fade 시간,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-013,8,camera,fade 시간과 색상,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-014,8,camera,fov_set 기본,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-015,8,camera,fov_set easing,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-016,8,camera,fov_clear 기본,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-017,8,camera,fov_clear easing,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-018,8,camera,set default,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-019,8,camera,set pos,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-020,8,camera,set rot,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-021,8,camera,set facing entity,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-022,8,camera,set facing position,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-023,8,camera,set pos rot,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-024,8,camera,set pos facing entity,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-025,8,camera,set pos facing position,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-026,8,camera,set view_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-027,8,camera,set entity_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-028,8,camera,set view_offset entity_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-029,8,camera,set rot view_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-030,8,camera,set rot entity_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-031,8,camera,set rot view_offset entity_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-032,8,camera,set ease default,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-033,8,camera,set ease pos,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-034,8,camera,set ease rot,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-035,8,camera,set ease facing entity,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-036,8,camera,set ease facing position,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-037,8,camera,set ease pos rot,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-038,8,camera,set ease pos facing entity,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-039,8,camera,set ease pos facing position,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-040,8,camera,set ease view_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-041,8,camera,set ease entity_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-042,8,camera,set ease view_offset entity_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-043,8,camera,set ease rot view_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-044,8,camera,set ease rot entity_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-045,8,camera,set ease rot view_offset entity_offset,2–7,안정 QA 월드 · 필요 시 사용자 지정 카메라 프리셋 팩,MakeCode 블록,"대상 화면과 복원 상태, 원점·시점·시야·오프셋 비교",미검증,,,
+QA-08-046,8,camerashake,위치 흔들림,7–8,안정 QA 월드,MakeCode 블록,흔들림 유형과 정지 화면 확인,미검증,,,
+QA-08-047,8,camerashake,회전 흔들림,7–8,안정 QA 월드,MakeCode 블록,흔들림 유형과 정지 화면 확인,미검증,,,
+QA-08-048,8,camerashake,stop,7–8,안정 QA 월드,MakeCode 블록,흔들림 유형과 정지 화면 확인,미검증,,,
+QA-08-049,8,hud,일부 hide,17,안정 QA 월드,MakeCode 블록,지정 요소 숨김과 복원 확인,미검증,,,
+QA-08-050,8,hud,전체 hide,17,안정 QA 월드,MakeCode 블록,지정 요소 숨김과 복원 확인,미검증,,,
+QA-08-051,8,hud,reset,17,안정 QA 월드,MakeCode 블록,지정 요소 숨김과 복원 확인,미검증,,,
+QA-08-052,8,fog,push,14,안정 QA 월드,MakeCode 블록,안개 범위와 제거 동작 확인,미검증,,,
+QA-08-053,8,fog,pop,14,안정 QA 월드,MakeCode 블록,안개 범위와 제거 동작 확인,미검증,,,
+QA-08-054,8,fog,remove,14,안정 QA 월드,MakeCode 블록,안개 범위와 제거 동작 확인,미검증,,,
+QA-08-055,8,particle,현재 위치,23,안정 QA 월드,MakeCode 블록,지정된 파티클과 발생 위치 확인,미검증,,,
+QA-08-056,8,particle,지정 위치,23,안정 QA 월드,MakeCode 블록,지정된 파티클과 발생 위치 확인,미검증,,,
+QA-08-057,8,playanimation,기본,24,지원 엔티티·애니메이션,MakeCode 블록,시험 엔티티 동작과 종료 확인,미검증,,,
+QA-08-058,8,playanimation,상태·블렌드·종료·컨트롤러 옵션,24,지원 엔티티·애니메이션,MakeCode 블록,시험 엔티티 동작과 종료 확인,미검증,,,
+QA-08-059,8,playsound,기본,24,안정 QA 월드,MakeCode 블록,대상 소리와 설정 차이 확인,미검증,,,
+QA-08-060,8,playsound,좌표·볼륨·피치·최소 볼륨,24,안정 QA 월드,MakeCode 블록,대상 소리와 설정 차이 확인,미검증,,,
+QA-08-061,8,stopsound,지정한 소리,32,안정 QA 월드,MakeCode 블록,다른 소리와 비교하여 중지 범위 확인,미검증,,,
+QA-08-062,8,stopsound,전체 소리,32,안정 QA 월드,MakeCode 블록,다른 소리와 비교하여 중지 범위 확인,미검증,,,
+QA-08-063,8,music,play,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,미검증,,,
+QA-08-064,8,music,queue,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,미검증,,,
+QA-08-065,8,music,stop,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,미검증,,,
+QA-08-066,8,music,volume,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,미검증,,,
+QA-08-067,8,inputpermission,set 제한,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
+QA-08-068,8,inputpermission,set 복원,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
+QA-08-069,8,inputpermission,query 상태 생략,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
+QA-08-070,8,inputpermission,query 상태 명시,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
+QA-08-071,8,controlscheme,set,9,안정 QA 월드,MakeCode 블록,조작 변화와 복원 확인,미검증,,,
+QA-08-072,8,controlscheme,clear,9,안정 QA 월드,MakeCode 블록,조작 변화와 복원 확인,미검증,,,
+QA-08-073,8,aimassist,set 기본,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,미검증,,,
+QA-08-074,8,aimassist,set 각도·범위·모드·프리셋,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,미검증,,,
+QA-08-075,8,aimassist,clear,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,미검증,,,
+QA-09-001,9,agent,create,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-002,9,agent,tp,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-003,9,agent,move,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-004,9,agent,turn,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-005,9,agent,interact,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,인접한 레버 전환을 관찰하고 방향 인수 및 실행 경로를 기록,미검증,,,
+QA-09-006,9,agent,attack,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-007,9,agent,destroy,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-008,9,agent,place,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-009,9,agent,till,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-010,9,agent,collect,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-011,9,agent,transfer,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-012,9,agent,setitem,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-013,9,agent,drop,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-014,9,agent,dropall,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-015,9,agent,getposition,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-016,9,agent,detect,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-017,9,agent,detectredstone,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-018,9,agent,inspect,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-019,9,agent,inspectdata,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-020,9,agent,getitemcount,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-021,9,agent,getitemspace,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-022,9,agent,getitemdetail,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-023,9,codebuilder,navigate,개별 도움말 미노출,Education·별도 시험 프로젝트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,"화면 상태, 대상, 옵션 적용과 초기화 확인",미검증,,,
+QA-09-024,9,codebuilder,autoOpen 분기,개별 도움말 미노출,Education·별도 시험 프로젝트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,"화면 상태, 대상, 옵션 적용과 초기화 확인",미검증,,,
+QA-09-025,9,codebuilder,URL 튜토리얼 잠금,개별 도움말 미노출,Education·별도 시험 프로젝트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,"화면 상태, 대상, 옵션 적용과 초기화 확인",미검증,,,
+QA-09-026,9,codebuilder,URL 시작 편집기 또는 언어,개별 도움말 미노출,Education·별도 시험 프로젝트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,"화면 상태, 대상, 옵션 적용과 초기화 확인",미검증,,,
+QA-09-027,9,codebuilder,reset,개별 도움말 미노출,Education·별도 시험 프로젝트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,"화면 상태, 대상, 옵션 적용과 초기화 확인",미검증,,,
+QA-09-028,9,takepicture,플레이어만,33–34,Education·카메라,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,대상 플레이어에게 사진 결과가 생기는지 확인,미검증,,,
+QA-09-029,9,takepicture,카메라 좌표,33–34,Education·카메라,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,대상 플레이어에게 사진 결과가 생기는지 확인,미검증,,,
+QA-09-030,9,takepicture,기존 카메라 대상,33–34,Education·카메라,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,대상 플레이어에게 사진 결과가 생기는지 확인,미검증,,,
+QA-09-031,9,ability,능력 지정 조회,1,안정 QA 월드,MakeCode 블록,대상 플레이어의 상태 또는 조작 차이와 원복 확인,미검증,,,
+QA-09-032,9,ability,전체 조회,1,안정 QA 월드,MakeCode 블록,대상 플레이어의 상태 또는 조작 차이와 원복 확인,미검증,,,
+QA-09-033,9,ability,능력 true 설정,1,안정 QA 월드,MakeCode 블록,대상 플레이어의 상태 또는 조작 차이와 원복 확인,미검증,,,
+QA-09-034,9,ability,능력 false 설정,1,안정 QA 월드,MakeCode 블록,대상 플레이어의 상태 또는 조작 차이와 원복 확인,미검증,,,
+QA-09-035,9,worldbuilder,전환 및 원복,41,Education·시험 권한,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,"권한 전환 확인, wb 별칭과 대조",미검증,,,
+QA-09-036,9,immutableworld,생략,17,Education·다인,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,일반 플레이어의 건축 제한과 복원 확인,미검증,,,
+QA-09-037,9,immutableworld,true,17,Education·다인,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,일반 플레이어의 건축 제한과 복원 확인,미검증,,,
+QA-09-038,9,immutableworld,false,17,Education·다인,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,일반 플레이어의 건축 제한과 복원 확인,미검증,,,
+QA-09-039,9,dialogue,open 기본,10,NPC·시험 대화 팩,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,NPC 대화 제목·본문·씬과 수신 대상 확인,미검증,,,
+QA-09-040,9,dialogue,open 씬 지정,10,NPC·시험 대화 팩,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,NPC 대화 제목·본문·씬과 수신 대상 확인,미검증,,,
+QA-09-041,9,dialogue,change 기본 대상,10,NPC·시험 대화 팩,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,NPC 대화 제목·본문·씬과 수신 대상 확인,미검증,,,
+QA-09-042,9,dialogue,change 선택 대상,10,NPC·시험 대화 팩,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,NPC 대화 제목·본문·씬과 수신 대상 확인,미검증,,,
+QA-09-043,9,dialogue preview,6개 버튼,확장 전용,대화 행동팩·UI 팩,MakeCode 블록,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,미검증,,,
+QA-09-044,9,dialogue preview,6번째로 씬 이동,확장 전용,대화 행동팩·UI 팩,MakeCode 블록,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,미검증,,,
+QA-09-045,9,dialogue preview,7개 차단,확장 전용,대화 행동팩·UI 팩,MakeCode 블록,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,미검증,,,
+QA-09-046,9,dialogue preview,같은 월드에서 수정 후 재실행,확장 전용,대화 행동팩·UI 팩,MakeCode 블록,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,미검증,,,
+QA-10-001,10,permission,set 등급 생략,23,다인·시험 권한,MakeCode 블록,시험 참여자의 권한과 원복 확인,미검증,,,
+QA-10-002,10,permission,set visitor,23,다인·시험 권한,MakeCode 블록,시험 참여자의 권한과 원복 확인,미검증,,,
+QA-10-003,10,permission,set member,23,다인·시험 권한,MakeCode 블록,시험 참여자의 권한과 원복 확인,미검증,,,
+QA-10-004,10,permission,set operator,23,다인·시험 권한,MakeCode 블록,시험 참여자의 권한과 원복 확인,미검증,,,
+QA-10-005,10,op,부여,23,다인·시험 권한,MakeCode 블록,시험 플레이어에 권한 적용 확인,미검증,,,
+QA-10-006,10,deop,회수,9,다인·시험 권한,MakeCode 블록,시험 플레이어의 운영 권한 회수 확인,미검증,,,
+QA-10-007,10,kick,지정 대상과 이유,18,다인,MakeCode 블록,대상만 퇴장하고 사유가 보이는지 확인,미검증,,,
+QA-10-008,10,setmaxplayers,슬롯 변경,31,시험 세션,MakeCode 블록,세션에 적용된 인원 제한 확인,미검증,,,
+QA-10-009,10,wsserver,블록의 연결,"9,41",시험 서버,MakeCode 블록,제어하는 시험 서버에서 연결 여부와 게임 응답 확인,미검증,,,
+QA-10-010,10,wsserver,기본 connect 별칭 비교,"9,41",시험 서버,MakeCode 블록,제어하는 시험 서버에서 연결 여부와 게임 응답 확인,미검증,,,
+QA-10-011,10,resourceuri,목록,25–26,시험 URI,MakeCode 블록,게임 메뉴의 URI 설정 및 복원 확인,미검증,,,
+QA-10-012,10,resourceuri,clear,25–26,시험 URI,MakeCode 블록,게임 메뉴의 URI 설정 및 복원 확인,미검증,,,
+QA-10-013,10,resourceuri,default 조회,25–26,시험 URI,MakeCode 블록,게임 메뉴의 URI 설정 및 복원 확인,미검증,,,
+QA-10-014,10,resourceuri,default 설정,25–26,시험 URI,MakeCode 블록,게임 메뉴의 URI 설정 및 복원 확인,미검증,,,
+QA-10-015,10,resourceuri,named 조회,25–26,시험 URI,MakeCode 블록,게임 메뉴의 URI 설정 및 복원 확인,미검증,,,
+QA-10-016,10,resourceuri,named 설정,25–26,시험 URI,MakeCode 블록,게임 메뉴의 URI 설정 및 복원 확인,미검증,,,
+QA-11-001,11,gametest,clearall,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-002,11,gametest,create 기본,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-003,11,gametest,create 크기 지정,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-004,11,gametest,pos,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-005,11,gametest,run,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-006,11,gametest,run 반복,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-007,11,gametest,run 실패 시 중단,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-008,11,gametest,runset,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-009,11,gametest,runsetuntilfail,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-010,11,gametest,runthese,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-011,11,gametest,runthis,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-012,11,gametest,stopall,15–17,등록된 GameTest 팩,MakeCode 블록,등록 시험과 구조물에서 결과·횟수·중지 확인,미검증,,,
+QA-11-013,11,script,debugger connect 기본·직접 지정,30–31,시험 스크립트·로컬 디버거,MakeCode 블록,연결·해제 또는 진단 산출물 확인,미검증,,,
+QA-11-014,11,script,debugger listen,30–31,시험 스크립트·로컬 디버거,MakeCode 블록,연결·해제 또는 진단 산출물 확인,미검증,,,
+QA-11-015,11,script,debugger close,30–31,시험 스크립트·로컬 디버거,MakeCode 블록,연결·해제 또는 진단 산출물 확인,미검증,,,
+QA-11-016,11,script,diagnostics startcapture,30–31,시험 스크립트·로컬 디버거,MakeCode 블록,연결·해제 또는 진단 산출물 확인,미검증,,,
+QA-11-017,11,script,diagnostics stopcapture,30–31,시험 스크립트·로컬 디버거,MakeCode 블록,연결·해제 또는 진단 산출물 확인,미검증,,,
+QA-11-018,11,script,profiler start,30–31,시험 스크립트·로컬 디버거,MakeCode 블록,연결·해제 또는 진단 산출물 확인,미검증,,,
+QA-11-019,11,script,profiler stop,30–31,시험 스크립트·로컬 디버거,MakeCode 블록,연결·해제 또는 진단 산출물 확인,미검증,,,
+QA-11-020,11,scriptevent,수신기 있는 ID,31,이벤트 수신 팩,MakeCode 블록,수신 로그의 ID와 메시지 대조,미검증,,,
+QA-11-021,11,scriptevent,메시지 전달,31,이벤트 수신 팩,MakeCode 블록,수신 로그의 ID와 메시지 대조,미검증,,,
+QA-11-022,11,scriptevent,수신기 없는 ID,31,이벤트 수신 팩,MakeCode 블록,수신 로그의 ID와 메시지 대조,미검증,,,
+QA-11-023,11,reload,기본 차단,24,안정 QA 월드,MakeCode 블록,블록이 실제 실행 경로에 재로드 명령을 보내지 않음,미검증,,,
+QA-11-024,11,reload,all 차단,24,안정 QA 월드,MakeCode 블록,블록이 실제 실행 경로에 재로드 명령을 보내지 않음,미검증,,,
+QA-11-025,11,raw command,허용된 간단 명령,확장 전용,안정 QA 월드,MakeCode 블록,의도한 명령과 표식만 실행됨,미검증,,,
+QA-11-026,11,raw command,구문 오류,확장 전용,안정 QA 월드,MakeCode 블록,의도한 명령과 표식만 실행됨,미검증,,,
+QA-11-027,11,raw command,주석 제외,확장 전용,안정 QA 월드,MakeCode 블록,의도한 명령과 표식만 실행됨,미검증,,,
+QA-01-001,1,?,도움말 /?·/help,"1,17",게임 도움말,게임 도움말,"목록 수집에 사용, 전용 실행 블록 범위에서 제외",범위 제외,,,
+QA-01-002,1,classroommode,교실 모드 실행,8,게임 도움말,게임 도움말,"게임 도움말 확인, v0.0.30 전용 블록 범위에서 제외",범위 제외,,,
+QA-01-003,1,code,Code Builder 열기,8,게임 도움말,게임 도움말,"게임 도움말 확인, v0.0.30 codebuilder 이동·초기화 블록과 별개",범위 제외,,,

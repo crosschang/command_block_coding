@@ -1,0 +1,412 @@
+# 6~12단계 실게임 검증 계획
+
+시험 대상은 Minecraft Education **macOS 1.26.32**, 확장 **v0.0.30**(기준 SHA `57a70b8ce2b6daf3254713eadf2d17f9cd567b1b`), 브릿지 행동팩 **v0.0.11**이다. 여기 적힌 결과는 검증할 기대값이다. 실제 입력, 결과, 판정은 실행한 뒤 [전수 체크리스트](EDUCATION_COMMAND_RUNTIME_QA_CHECKLIST_KO.csv)에 기록한다.
+
+## 공통 준비와 판정
+
+- MakeCode는 저장소 연결과 확장 버전이 확인된 `UsedThis Integration QA 030` 복제본을 쓴다. 케이스별 예제를 JavaScript → 블록 → JavaScript 순서로 확인한다. 블록 선택값과 실행 시 생성 명령, 게임 기본 명령의 비교 결과를 남긴다. 같은 시작 상태가 필요한 비교는 각각 상태를 복원한 뒤 실행한다.
+- `CBX Integration Stable QA 030`에는 안정 브릿지만 활성화하고 Beta APIs를 끈다. `CBX Integration Beta QA 030`에는 베타 브릿지만 활성화하고 Beta APIs를 켠다. 월드·행동팩·리소스팩 목록과 버전을 남긴다. NPC 미리보기에는 대화 행동팩 v1.3.1과 리소스팩 v1.0.1도 확인한다.
+- `P`는 QA 실행자, `Q`는 부계정 또는 별도 QA 참여자, `M`은 시험 개체, `N`은 시험 NPC다. 대상 선택자를 한 개체로 고정한다. `A`, `B`, `A1`, `A2` 등은 각 단계의 시험 위치다. 실행 직전 차원·실제 좌표·P의 방향·대상 이름을 해당 케이스에 기록한다. 두 번째 계정이 필요한 결과는 P 혼자 확인할 수 있는 부분까지만 판정한다.
+- 상태 변경 전 권한·규칙·소유·점수·위치를 기록한다. 팩에서 제공할 시험용 명령 함수, 카메라·소리·안개, 대화 씬, 게임테스트 스크립트는 아래 예시 이름으로 준비하거나 실제 등록 ID를 기록한다. 해당 월드에서 기본 실행이 되는지 먼저 확인한다. 시험용 원본과 백업은 그대로 둔다.
+- **블록 표시 → 생성 입력 → 실행 수신 → 실제 상태**를 차례로 대조한다. 응답 성공과 게임 효과는 각각 기록한다. 기본 명령이 권한·버전·실험 기능 때문에 실행되지 않으면 해당 조건과 메시지를 남긴다. 동일 조건의 기본 명령은 성공하고 확장 사용 시에만 다르면 재현 대상으로 보낸다. 판정 표기는 전수 체크리스트와 통합 계획을 따른다.
+- 위험도가 높은 전체 정리 명령과 디버거·권한 시험은 전용 복제본과 테스트 참여자에 한정한다. 준비된 QA 팩의 함수를 직접 호출하는 시험은 범위에 포함한다. MakeCode의 `.mcfunction` 변환은 기존 계획대로 추후 검증한다.
+
+## 6단계. 조회·탐색과 분산 배치 · 34개
+
+P와 Q의 접속 로그, 팩 목록과 버전, 실제 월드 시간, 대상 차원·좌표를 적는다. 점수·태그 조회에 지정한 QA 목표와 태그만 쓴다. 반환값과 화면 출력이 각각 제공되는지 확인한다. 이전 68개 기록의 범위는 12단계에서 비교한다. 안정 WEATHER는 UNAVAILABLE→OBSERVED→SAVED 순서가 필요하고 베타 CURRENT는 별도 복제본에서 시험한다. 분산 배치는 두 참여자가 뛰어내릴 위험이 없는 시험 바닥을 사용한다.
+
+### 시간·접속·팩
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-06-001` | `time` daytime | P가 서 있는 월드의 낮밤 진행을 멈추고 시간을 6000으로 설정 | TIME 조회 daytime | 기본 /time query daytime과 6000으로 일치 | 시간·낮밤 규칙 복원 |
+| `QA-06-002` | `time` gametime | 월드가 계속 틱을 진행함 | TIME 조회 gametime을 두 번 실행하고 각각 기본 조회로 전후를 감쌈 | 뒤 값이 증가하고 각 값은 기본 조회의 전후 범위 안에 있음 | 없음 |
+| `QA-06-003` | `time` day | 일차가 바뀌지 않는 구간 | TIME 조회 day | 기본 /time query day와 일치 | 없음 |
+| `QA-06-004` | `list` 채팅 출력 | P만 접속한 상태와 Q가 참가한 상태 | LIST 채팅 출력 | 명단과 인원수가 현재 접속자 및 기본 /list와 일치 | Q 접속 상태 복원 |
+| `QA-06-005` | `list` MakeCode 목록 표시 | P와 Q 접속, 화면 출력 초기화 | LIST 결과를 MakeCode 텍스트에 표시 | MakeCode 명단의 이름·개수가 동일. Q 퇴장 후 재조회하면 Q가 빠짐 | Q 접속 상태 복원 |
+| `QA-06-006` | `packstack` server 기본 | 서버 동작 팩 이름과 버전 기록 | PACKSTACK server, 옵션 기본 | 미리보기 개수를 기본 /packstack server 목록의 실제 항목 수와 대조 | 없음 |
+| `QA-06-007` | `packstack` server verbose | 같은 서버 팩 구성 | PACKSTACK server verbose | 미리보기 개수를 기본 server verbose 목록의 항목 수와 대조. 이름·UUID·버전은 기본 채팅에서 보관 | 없음 |
+| `QA-06-008` | `packstack` server verbose exclude-vanilla | 서버 기본 팩과 QA 팩의 이름 기록 | PACKSTACK server verbose exclude-vanilla | 기본 상세 목록에서 기본 제공 팩이 빠지고 QA 팩이 남는지 확인. 미리보기 개수를 이 목록의 항목 수와 대조 | 없음 |
+| `QA-06-009` | `packstack` client 기본 | 클라이언트 팩과 QA 리소스 팩 기록 | PACKSTACK client, 옵션 기본 | 같은 클라이언트의 기본 packstack client 실제 항목 수와 미리보기 개수를 대조 | 없음 |
+| `QA-06-010` | `packstack` client verbose | 같은 클라이언트 팩 구성 | PACKSTACK client verbose | 미리보기 개수를 기본 client verbose 목록의 항목 수와 대조. 이름·UUID·버전은 기본 채팅에서 보관 | 없음 |
+| `QA-06-011` | `packstack` client verbose exclude-vanilla | 클라이언트 기본 팩과 QA 리소스 팩 기록 | PACKSTACK client verbose exclude-vanilla | 기본 상세 목록에서 기본 제공 팩이 빠지고 QA 리소스 팩이 남는지 확인. 미리보기 개수를 이 목록의 항목 수와 대조 | 없음 |
+
+### 점수판·게임 규칙·태그
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-06-012` | `scoreboard` objectives list | qa6_a와 qa6_b 목표 생성 | SCOREBOARD 목표 목록 | 목표 ID와 표시 이름을 기본 출력과 대조 | 두 목표 삭제 |
+| `QA-06-013` | `scoreboard` players list 전체 | qa6_a에 P=7, Q=3만 기록 | SCOREBOARD 플레이어 목록, 대상 생략 | 양쪽 이름 또는 점수 참가자가 기본 출력과 일치 | 시험 점수 제거 |
+| `QA-06-014` | `scoreboard` players list 대상 | P=7, Q=3 | SCOREBOARD 플레이어 목록, 대상 P | P의 목표별 점수가 확인되고 Q의 독립 결과는 섞이지 않음 | 시험 점수 제거 |
+| `QA-06-015` | `scoreboard` 점수 결과 읽기 | P의 qa6_a=7, Q=3 | SCOREBOARD 점수 읽기 P/qa6_a 후 P를 0으로 바꿔 반복 | MakeCode 값 7과 0이 구분되고 기본과 일치 | 시험 점수 제거 |
+| `QA-06-016` | `gamerule` 전체 목록 | 초기 규칙 값 기록 | GAMERULE 전체 목록 | 기본의 규칙 이름과 지원 항목 대조. 누락은 별도 기록 | 없음 |
+| `QA-06-017` | `gamerule` Boolean 조회 | doDaylightCycle을 true와 false로 준비 | GAMERULE 이름 doDaylightCycle, 값 생략 | 양쪽 Boolean 값이 기본 조회와 일치 | 원래 규칙 복원 |
+| `QA-06-018` | `gamerule` 정수 조회 | randomTickSpeed를 각각 1과 3으로 준비 | GAMERULE 이름 randomTickSpeed, 값 생략 | 숫자 1과 3이 반환되고 기본과 일치 | 원래 규칙 복원 |
+| `QA-06-019` | `gamerule` 열거형 조회 | playerwaypoints 조회 가능 여부를 기본 명령으로 확인 | GAMERULE 이름 playerwaypoints, 값 생략. off와 everyone 비교 | 기본 결과와 일치 여부를 안정·베타 각각 기록 | 원래 규칙 복원 |
+| `QA-06-020` | `gamerule` MakeCode 결과 읽기 | doDaylightCycle 토글 및 randomTickSpeed=0 준비 | GAMERULE 결과를 MakeCode에 이름·값과 함께 표시 | false 및 숫자 0을 빈 결과와 구분 | 원래 규칙 복원 |
+| `QA-06-021` | `tag` list | P에 qa6_mark, Q에는 해당 태그 없음 | TAG 목록, 대상 P와 Q를 각각 선택 | P 목록에만 qa6_mark 표시 | 시험 태그 제거 |
+| `QA-06-022` | `tag` 자기 태그 여부 읽기 | P의 qa6_mark를 제거한 상태와 붙인 상태 | TAG 자기 태그 여부 qa6_mark를 MakeCode에 표시 | false와 true 전환 | 시험 태그 제거 |
+
+### 날씨 조회
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-06-023` | `weather` 안정판 UNAVAILABLE | 관측·저장 이력이 없는 새 안정 복제본 | WEATHER 현재 상태 조회 | UNAVAILABLE 표시. 읽을 수 없는 값을 맑음으로 해석하지 않음 | 이 시험의 새 복제본 보존 |
+| `QA-06-024` | `weather` 안정판 OBSERVED | 이력 없는 안정 QA 복제본의 비가 보이는 지점 | WEATHER 비를 충분한 기간 설정하고 같은 세션에서 조회 | OBSERVED와 비가 표시. 화면 날씨를 함께 기록 | 025로 이어갈 경우 저장, 종료 시 날씨 복원 |
+| `QA-06-025` | `weather` 재접속 후 SAVED | 024의 관측값을 저장한 복제본 | 월드를 저장·닫고 다시 열어 WEATHER를 첫 호출로 조회 | SAVED와 이전 관측값 표시. 접속 직후 화면 날씨는 별도 기록 | 원래 날씨 설정으로 복원 |
+| `QA-06-026` | `weather` 베타판 CURRENT | 베타팩 및 Beta APIs 활성, 평원에서 맑음·비를 각각 관측 | WEATHER 현재 상태 조회 | CURRENT가 각 실제 날씨를 따르는지 확인 | 원래 날씨 설정으로 복원 |
+
+### 탐색·분산 배치
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-06-027` | `locate` biome | P의 차원과 시작 좌표 고정 | LOCATE biome plains | 같은 위치의 기본 조회와 결과 좌표·성공 여부 비교 | 시작 위치 복원 |
+| `QA-06-028` | `locate` structure 기본 | 같은 시드·차원에서 마을이 검색되는 시작점 확보 | LOCATE structure village, 새 청크 옵션 생략 | 같은 위치의 기본 결과와 비교 | 없음 |
+| `QA-06-029` | `locate` structure 새 청크 옵션 true·false | 탐색 지점의 생성된 청크 상태를 동일 복제본으로 맞춤 | LOCATE structure village, 새 청크 true와 false | 옵션별 기본 명령과 결과 일치. 두 값의 결과가 달라질지는 지형에 따라 관찰 | 청크 상태가 바뀌면 복제본 교체 |
+| `QA-06-030` | `locate` 베타 근접 바이옴 좌표 | 평원과 인접한 베타 QA 시험점 기록 | LOCATE biome plains를 베타 좌표 읽기로 실행 | 반환 좌표의 바이옴이 평원이며 검색 시작 위치·반경과 결과 값이 기록됨 | 이동해 확인했으면 시작점 복원 |
+| `QA-06-031` | `locate` 검색 실패 | 기본 명령에서 해당 차원에 대상이 없다고 확인 | LOCATE를 같은 차원의 불가능한 대상으로 실행 | 실패 또는 값 없음이 구분되고 유효 좌표가 만들어지지 않음 | 없음 |
+| `QA-06-032` | `spreadplayers` 절대·상대 중심 | P·Q 초기 좌표 저장, 넓은 시험 바닥과 두 중심 준비 | SPREADPLAYERS 절대 중심과 P 기준 상대 중심을 각각 실행, 간격 4·범위 12 | 각 결과가 지정 중심 범위에 들어오고 대상 간격 충족. 임의 좌표 자체는 비교하지 않음 | 두 사람을 초기 위치로 복귀 |
+| `QA-06-033` | `spreadplayers` maxHeight 생략 | 낮은 바닥과 높은 시험 발판이 있는 복제 구역 | SPREADPLAYERS maxHeight 생략, 간격 4·범위 12 | 생성 명령에서 높이가 생략되며 기본 명령과 같은 제약으로 배치 | 두 사람 위치 복원 |
+| `QA-06-034` | `spreadplayers` maxHeight 명시 | 낮은 안전 바닥 위에 높이 제한보다 높은 발판 준비 | SPREADPLAYERS maxHeight를 높은 발판보다 낮고 바닥보다 높은 Y로 지정 | 높은 발판에 대상이 놓이지 않으며 실패 여부도 같은 기본 명령과 비교 | 두 사람 위치 복원 |
+
+## 7단계. 함수·틱 영역·예약 · 29개
+
+QA 팩에 `qa7/mark_a`와 `qa7/mark_b`를 준비해 **서로 다른 SAY 표식과 카운터**를 남긴다. 지연 예약의 기준 시각은 등록 시점의 `/time query gametime`이며, 실제 함수 실행 틱을 따로 적는다. 로드 예약은 P·Q, 다른 틱 영역과 중복되지 않는 먼 청크를 쓰고 대기 중 미실행을 먼저 확인한다. A1·A2의 차원, 청크 경계, 구역 이름과 반경을 기록한다. 원복은 남은 시험 예약 제거 → 영역 제거 → 카운터 초기화 순서로 한다. 영역의 로드 대기 상태를 재현할 수 없었으면 해당 분기를 조건부 또는 미검증으로 기록한다.
+
+### 함수와 틱 영역
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-07-001` | `function` 팩 내부 함수 실행 | QA 팩에 qa7/mark_a와 전용 카운터 준비 | FUNCTION qa7/mark_a | 표식 A와 카운터 1회 증가 | 카운터 초기화 |
+| `QA-07-002` | `function` 존재하지 않는 함수 | 팩에 qa7/missing이 없음을 확인 | FUNCTION qa7/missing | 함수 없음 오류 또는 실패 응답. A·B 카운터 변화 없음 | 없음 |
+| `QA-07-003` | `tickingarea` 직사각형 add | 서로 다른 청크의 A1과 A2 기록 | TICKINGAREA 직사각형 add A1 A2 qa7_box | 이름·범위가 기본 목록에 표시 | qa7_box 제거 |
+| `QA-07-004` | `tickingarea` 원 add | A1 인근 원형 영역 이름이 비어 있음 | TICKINGAREA 원 add A1 반경 2 qa7_circle | 원형 영역과 이름이 기본 목록에 표시 | qa7_circle 제거 |
+| `QA-07-005` | `tickingarea` preload 생략·false·true | 같은 크기의 세 독립 영역 준비 | TICKINGAREA add에서 preload 생략, false, true | 생성 인수와 각 기본 preload 조회를 비교. 생략의 실제 기본값도 기록 | 세 영역 제거 |
+| `QA-07-006` | `tickingarea` list | 오버월드와 네더 각각에 시험 영역이 있음 | 오버월드에서 TICKINGAREA list | 현재 차원 범위를 기본 /tickingarea list와 대조 | 시험 영역 유지 후 007에서 제거 |
+| `QA-07-007` | `tickingarea` list all-dimensions | 006과 같은 상태 | TICKINGAREA list all-dimensions | 두 차원의 시험 영역이 기본 전체 조회에 같이 나타남 | 두 시험 영역 제거 |
+| `QA-07-008` | `tickingarea` 이름 preload 조회 | qa7_box 이름과 초기 preload 값 확보 | TICKINGAREA preload 조회, 이름 qa7_box | 이름으로 찾은 영역의 값이 기본 조회와 일치 | 영역 제거 |
+| `QA-07-009` | `tickingarea` 좌표 preload 조회 | 겹치지 않는 qa7_box 안의 좌표 A1 확보 | TICKINGAREA preload 조회, 좌표 A1 | 좌표가 가리키는 qa7_box의 값이 이름 조회와 같음 | 영역 제거 |
+| `QA-07-010` | `tickingarea` 이름 preload 설정 | qa7_box preload false | TICKINGAREA preload 이름 qa7_box true | 같은 이름을 조회하면 true로 전환 | 이전 값 복원 후 영역 제거 |
+| `QA-07-011` | `tickingarea` 좌표 preload 설정 | qa7_box preload true, 내부 좌표 A1 확보 | TICKINGAREA preload 좌표 A1 false | 해당 영역의 조회값이 false로 전환 | 이전 값 복원 후 영역 제거 |
+| `QA-07-012` | `tickingarea` 이름 remove | qa7_box와 다른 대조 영역 준비 | TICKINGAREA remove 이름 qa7_box | qa7_box만 사라짐 | 대조 영역 제거 |
+| `QA-07-013` | `tickingarea` 좌표 remove | qa7_box 안의 A1과 바깥 대조 영역 준비 | TICKINGAREA remove 좌표 A1 | 좌표를 포함하는 시험 영역만 사라짐 | 대조 영역 제거 |
+| `QA-07-014` | `tickingarea` remove_all | 시험 영역만 있는 별도 복제본, 차원별 시작 목록 저장 | TICKINGAREA remove_all | 같은 차원의 기본 명령과 제거 범위 일치. 다른 차원 목록도 비교 | 복제본을 작업 전 상태로 복구 |
+
+### 지연과 로드 예약
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-07-015` | `schedule` delay 기본 단위 | A 카운터 0, 예약 없는 상태 | SCHEDULE delay qa7/mark_a 40, 단위 생략 | 예약 등록 전후와 함수 실행 tick을 기록. 기본의 40과 대조 | 대기 완료 후 카운터 초기화 |
+| `QA-07-016` | `schedule` delay T | A 카운터 0 | SCHEDULE delay qa7/mark_a 40T | 등록 시점 기준 약 40게임 틱 후 1회, 입력 접미사 확인 | 카운터 초기화 |
+| `QA-07-017` | `schedule` delay S | A 카운터 0 | SCHEDULE delay qa7/mark_a 2S | 약 40게임 틱 후 1회. 벽시계 실측도 기록 | 카운터 초기화 |
+| `QA-07-018` | `schedule` delay D | 전용 장시간 시험 복제본, A 카운터 0 | SCHEDULE delay qa7/mark_a 1D | 기본 1D와 같이 24000게임 틱 지연 후 1회. 완료를 못 봤으면 대기 또는 미검증으로 기록 | 실행 확인 후 초기화, 중단 시 예약 취소 확인 |
+| `QA-07-019` | `schedule` delay 기본 정책 | 같은 함수 예약 두 건을 두 번째 전 첫 실행이 일어나지 않도록 준비 | SCHEDULE delay qa7/mark_a 8S와 12S, 정책 생략 | 어느 마감에 몇 번 실행됐는지 기본 생략 입력과 비교 | 예약 비우고 카운터 초기화 |
+| `QA-07-020` | `schedule` delay replace | 같은 함수의 8S 예약 존재 | SCHEDULE delay qa7/mark_a 12S replace | 기존 8S 시점에는 실행 안 되고 새 마감에 한 번 | 예약 비우고 카운터 초기화 |
+| `QA-07-021` | `schedule` delay append | 같은 함수의 8S 예약 존재 | SCHEDULE delay qa7/mark_a 12S append | 두 마감에 각각 실행되어 합계 2회 | 예약 비우고 카운터 초기화 |
+| `QA-07-022` | `schedule` delay clear | A와 B의 지연 예약 준비 | SCHEDULE delay clear qa7/mark_a | A는 실행되지 않고 B는 예정대로 실행 | 남은 예약과 카운터 정리 |
+| `QA-07-023` | `schedule` clear | A·B의 로드 예약을 아직 로드되지 않은 영역에 준비 | SCHEDULE clear qa7/mark_a | 동일 기본 명령과 대상 범위를 비교. 영역 로드 뒤 A·B 카운터로 확인 | 영역과 예약 정리 |
+| `QA-07-024` | `schedule` 로드 예약 직사각형 | A1~A2 구역 언로드 확인 | SCHEDULE 직사각형 로드 시 qa7/mark_a | 대기 중 0회, 필요한 영역 로드 뒤 정확히 1회 | 영역과 예약 정리 |
+| `QA-07-025` | `schedule` 로드 예약 원 | A1 중심 반경 2 구역 언로드 확인 | SCHEDULE 원형 로드 시 qa7/mark_a | 필요한 원형 범위 로드 뒤 정확히 1회 | 영역과 예약 정리 |
+| `QA-07-026` | `schedule` 로드 예약 이름 | qa7_box를 등록했으나 로드 준비가 끝나지 않은 시작 상태 확보 | SCHEDULE 이름 qa7_box 로드 시 qa7/mark_a | 등록된 이름 범위가 로드될 때 한 번 실행. 대기 상태를 만들 수 없는 환경은 따로 기록 | 영역과 예약 정리 |
+| `QA-07-027` | `schedule` 로드 취소 함수 | 서로 다른 영역에 A·B 로드 예약 준비 | SCHEDULE 로드 취소, 함수 qa7/mark_a | 두 영역을 로드해 A 취소 및 B 실행 확인 | 영역과 예약 정리 |
+| `QA-07-028` | `schedule` 로드 취소 이름 | qa7_box와 qa7_circle에 로드 예약 | SCHEDULE 로드 취소, 이름 qa7_box | qa7_box의 예약은 취소되고 qa7_circle 예약은 실행 | 영역과 예약 정리 |
+| `QA-07-029` | `schedule` 로드 취소 이름과 함수 | qa7_box에 A·B, qa7_circle에 A 예약 | SCHEDULE 로드 취소, 이름 qa7_box 및 함수 qa7/mark_a | qa7_box의 A만 취소되고 나머지 두 건은 실행 | 영역과 예약 정리 |
+
+## 8단계. 카메라·화면·소리·입력 · 75개
+
+P의 초기 1인칭 화면·시야각·HUD·소리 음량과 입력 장치를 기록한다. A에는 카메라 위치를 확인할 표식, B에는 바라볼 표식, M에는 식별 가능한 움직이는 개체를 둔다. P의 시작 화면과 프리셋 기본 화면은 서로 달라야 한다. 카메라 오프셋 등 기능에 필요한 프리셋·대상과 조준 지원 장치를 게임 기본 명령으로 먼저 확인한다. Q는 P에게만 적용되는 효과의 대조군이다. 시간·회전·오디오 변화는 같은 장면에서 영상 또는 소리로 남긴다. 예시 리소스 ID는 QA에서 등록을 확인한 ID로 바꿔 적는다.
+
+### 프리셋·대상·페이드·시야각
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-08-001` | `camera` set preset 기본 | P 기본 시점, Q 관찰 | CAMERA set 내장 프리셋 minecraft:free | P 시점이 기본 명령과 동일하게 변하고 Q는 유지 | CAMERA clear |
+| `QA-08-002` | `camera` set 사용자 지정 프리셋 | QA 팩의 qa8:fixed 프리셋 등록 확인 | CAMERA set qa8:fixed | 프리셋에 저장된 위치·각도가 표식과 일치 | CAMERA clear |
+| `QA-08-003` | `camera` clear | P에 자유 시점 적용 | CAMERA clear | P의 일반 플레이 시점·조작 복귀 | 일반 시점 확인 |
+| `QA-08-004` | `camera` attach_to_entity | 초기 위치에서 움직일 수 있는 M 준비 | CAMERA attach_to_entity P M, M을 4칸 이동 | 시점이 대상을 따라감. Q 시점으로도 대상 이동 확인 | detach 후 clear |
+| `QA-08-005` | `camera` detach_from_entity | P의 시점을 M에 붙인 상태 | CAMERA detach_from_entity 후 M을 4칸 이동 | 추가 이동이 P 시점에 반영되지 않음 | CAMERA clear |
+| `QA-08-006` | `camera` target_entity 기본 | P 자유 시점, M 중심 표식 준비 | CAMERA target_entity P M, 중심 오프셋 생략 | 카메라가 M을 향하고 위치가 바뀐 M을 추적 | remove_target 후 clear |
+| `QA-08-007` | `camera` target_entity 중심 오프셋 | 006 구성에서 M의 중심과 위쪽에 표식 | CAMERA target_entity P M, 오프셋 0 1 0 | 중심보다 위의 지점을 따라가며 기본 명령과 일치 | remove_target 후 clear |
+| `QA-08-008` | `camera` remove_target | P 시점이 M을 추적 중 | CAMERA remove_target 후 M 이동 | 시선 고정이 해제되고 더는 추적하지 않음 | CAMERA clear |
+| `QA-08-009` | `camera` play_spline | QA 팩에 시작·중간·끝이 표시된 spline 등록 | CAMERA play_spline P qa8:path | 기록된 경로 순서대로 화면 이동, 완료 후 종료 동작 기록 | CAMERA clear |
+| `QA-08-010` | `camera` fade 기본 | 밝은 바닥을 보는 P, 영상 녹화 | CAMERA fade 기본 | 화면이 기본 페이드 구간을 거쳐 정상 복귀 | 페이드 종료 대기 |
+| `QA-08-011` | `camera` fade 색상 | 같은 밝은 장면 | CAMERA fade color 255 0 0 | 붉은 페이드로 바뀌고 이후 장면 복귀 | 페이드 종료 대기 |
+| `QA-08-012` | `camera` fade 시간 | 같은 장면, 영상 녹화 | CAMERA fade time 1 2 1 | 나타남·유지·사라짐의 순서와 약 1·2·1초 구간 관측 | 페이드 종료 대기 |
+| `QA-08-013` | `camera` fade 시간과 색상 | 같은 장면, 영상 녹화 | CAMERA fade time 1 2 1 color 0 0 255 | 파란 페이드와 세 시간 구간 모두 확인 | 페이드 종료 대기 |
+| `QA-08-014` | `camera` fov_set 기본 | 서 있는 P의 초기 시야각과 표식 화면 저장 | CAMERA fov_set 50 | 화면의 가로 표식 간격이 기본 명령과 같은 방향으로 변함 | fov_clear |
+| `QA-08-015` | `camera` fov_set easing | 같은 초기 화면 저장 | CAMERA fov_set 50 및 보간 2초 linear | 시야각이 약 2초 동안 점진적으로 전환됨 | fov_clear |
+| `QA-08-016` | `camera` fov_clear 기본 | fov_set 50 적용 상태 | CAMERA fov_clear 기본 | 원래 설정의 시야각 복귀 | 시작 시야각 확인 |
+| `QA-08-017` | `camera` fov_clear easing | fov_set 50 적용 상태, 영상 녹화 | CAMERA fov_clear 및 보간 2초 linear | 기본 시야각으로 점진 복귀 | 시작 시야각 확인 |
+
+### 카메라 위치와 방향
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-08-018` | `camera` set default | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `default` | 사용자 지정 시작 설정과 프리셋 기본 화면을 비교해 기본 위치·회전을 확인 | CAMERA clear |
+| `QA-08-019` | `camera` set pos | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `pos A` | A의 위치 표식과 일치 | CAMERA clear |
+| `QA-08-020` | `camera` set rot | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `rot 0 90` | 90도 방향 표식으로 회전 | CAMERA clear |
+| `QA-08-021` | `camera` set facing entity | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `facing entity M` | M의 위치를 향하고 명령 시점의 목표 방향과 일치 | CAMERA clear |
+| `QA-08-022` | `camera` set facing position | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `facing position B` | 좌표 B 표식을 향함 | CAMERA clear |
+| `QA-08-023` | `camera` set pos rot | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `pos A rot 0 90` | A로 이동하고 90도 방향을 향함 | CAMERA clear |
+| `QA-08-024` | `camera` set pos facing entity | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `pos A facing entity M` | A에서 M을 향함 | CAMERA clear |
+| `QA-08-025` | `camera` set pos facing position | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `pos A facing position B` | A에서 B를 향함 | CAMERA clear |
+| `QA-08-026` | `camera` set view_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `view_offset 1 0` | 기본 화면에 비해 시점 기준 오프셋이 적용됨 | CAMERA clear |
+| `QA-08-027` | `camera` set entity_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `entity_offset 0 1 0` | QA 대상 기준으로 위쪽 오프셋이 적용됨 | CAMERA clear |
+| `QA-08-028` | `camera` set view_offset entity_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `view_offset 1 0 entity_offset 0 1 0` | 두 단독 시험과 비교해 두 오프셋이 함께 적용됨 | CAMERA clear |
+| `QA-08-029` | `camera` set rot view_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `rot 0 90 view_offset 1 0` | 방향 표식과 시점 오프셋을 함께 확인 | CAMERA clear |
+| `QA-08-030` | `camera` set rot entity_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `rot 0 90 entity_offset 0 1 0` | 방향 표식과 대상 오프셋을 함께 확인 | CAMERA clear |
+| `QA-08-031` | `camera` set rot view_offset entity_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `rot 0 90 view_offset 1 0 entity_offset 0 1 0` | 방향 표식과 두 오프셋을 모두 확인 | CAMERA clear |
+
+### 보간을 포함한 카메라 위치와 방향
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-08-032` | `camera` set ease default | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear default` | 사용자 지정 시작 설정과 프리셋 기본 화면을 비교해 기본 위치·회전을 확인. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-033` | `camera` set ease pos | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear pos A` | A의 위치 표식과 일치. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-034` | `camera` set ease rot | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear rot 0 90` | 90도 방향 표식으로 회전. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-035` | `camera` set ease facing entity | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear facing entity M` | M의 위치를 향하고 명령 시점의 목표 방향과 일치. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-036` | `camera` set ease facing position | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear facing position B` | 좌표 B 표식을 향함. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-037` | `camera` set ease pos rot | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear pos A rot 0 90` | A로 이동하고 90도 방향을 향함. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-038` | `camera` set ease pos facing entity | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear pos A facing entity M` | A에서 M을 향함. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-039` | `camera` set ease pos facing position | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear pos A facing position B` | A에서 B를 향함. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-040` | `camera` set ease view_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear view_offset 1 0` | 기본 화면에 비해 시점 기준 오프셋이 적용됨. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-041` | `camera` set ease entity_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear entity_offset 0 1 0` | QA 대상 기준으로 위쪽 오프셋이 적용됨. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-042` | `camera` set ease view_offset entity_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear view_offset 1 0 entity_offset 0 1 0` | 두 단독 시험과 비교해 두 오프셋이 함께 적용됨. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-043` | `camera` set ease rot view_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear rot 0 90 view_offset 1 0` | 방향 표식과 시점 오프셋을 함께 확인. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-044` | `camera` set ease rot entity_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear rot 0 90 entity_offset 0 1 0` | 방향 표식과 대상 오프셋을 함께 확인. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+| `QA-08-045` | `camera` set ease rot view_offset entity_offset | P를 시험 프리셋 시작 상태에 두고 A·B·M 표식 확인 | CAMERA set P, 같은 시험 프리셋, `ease 2 linear rot 0 90 view_offset 1 0 entity_offset 0 1 0` | 방향 표식과 두 오프셋을 모두 확인. 시작부터 도착까지 점진적으로 전환되는지도 확인 | CAMERA clear |
+
+### 흔들림·HUD·안개·입자·애니메이션
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-08-046` | `camerashake` 위치 흔들림 | P 고정 표식 관찰, Q 대조 | CAMERASHAKE P 0.5 3 positional | P 화면의 위치 흔들림. Q에는 변화 없음 | stop |
+| `QA-08-047` | `camerashake` 회전 흔들림 | 같은 장면 | CAMERASHAKE P 0.5 3 rotational | P 화면에서 회전 흔들림이 관찰됨 | stop |
+| `QA-08-048` | `camerashake` stop | P 흔들림을 10초로 시작 | CAMERASHAKE stop P | 남은 지속시간 전에 P 흔들림 종료 | 종료 확인 |
+| `QA-08-049` | `hud` 일부 hide | P의 핫바·나머지 HUD 표시 확인 | HUD P hide hotbar | P의 핫바만 숨겨지고 다른 HUD는 유지 | HUD P reset hotbar |
+| `QA-08-050` | `hud` 전체 hide | P와 Q의 기본 HUD 캡처 | HUD P hide all | P에서 제어 가능한 HUD 요소가 숨겨지고 Q는 유지 | HUD P reset all |
+| `QA-08-051` | `hud` reset | P의 제어 가능한 HUD를 숨긴 상태 | HUD P reset all | 시작 HUD 구성에 맞춰 해당 요소 복원 | 복구 화면 확인 |
+| `QA-08-052` | `fog` push | P의 기본 안개와 먼 거리 표식 기록 | FOG P push qa8:red qa8_a | QA 안개가 P에게 보이고 Q는 그대로 | remove qa8_a |
+| `QA-08-053` | `fog` pop | qa8_a 빨강, qa8_a 파랑, qa8_b 녹색 순으로 push | FOG P pop qa8_a 후 remove qa8_b | 같은 ID의 최상단 파랑만 빠져 빨강이 다시 보임 | qa8_a와 qa8_b 모두 제거 |
+| `QA-08-054` | `fog` remove | 054용으로 동일 ID 두 층과 다른 ID 녹색을 쌓음 | FOG P remove qa8_a 후 녹색 관찰, 이어 qa8_b 제거 | qa8_b가 먼저 유지되다가 제거 후 기본 안개로 돌아감 | 시험 안개 전체 제거 |
+| `QA-08-055` | `particle` 현재 위치 | P가 A 표식 위, B는 멀리 둠 | PARTICLE minecraft:basic_flame_particle, 좌표 생략 | P의 실행 위치에 입자, B에는 없음 | 입자 소멸 대기 |
+| `QA-08-056` | `particle` 지정 위치 | P는 A에 그대로 | PARTICLE minecraft:basic_flame_particle B | 입자는 B에 보이고 A에는 없음 | 입자 소멸 대기 |
+| `QA-08-057` | `playanimation` 기본 | QA 애니메이션을 지원하는 M 하나와 대조 개체 준비 | PLAYANIMATION M, 등록된 qa8 동작, 선택 입력 생략 | M에서만 등록된 동작이 재생됨 | 동작 만료 또는 M 재생성 |
+| `QA-08-058` | `playanimation` 상태·블렌드·종료·컨트롤러 옵션 | QA 팩에서 상태·컨트롤러 및 종료 조건을 확인 | PLAYANIMATION M, qa8 동작, next 상태, blend 0.5, 시험 종료 조건, QA 컨트롤러 | 상태 전환·블렌드·종료를 영상으로 기본 명령과 대조 | 컨트롤러 초기화 또는 M 재생성 |
+
+### 소리와 음악
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-08-059` | `playsound` 기본 | P와 Q가 함께 시험 위치에 있고 음량 활성 | PLAYSOUND note.pling 대상 P | P의 클라이언트에서 재생되고 Q에서는 들리지 않음 | 해당 소리 정지 |
+| `QA-08-060` | `playsound` 좌표·볼륨·피치·최소 볼륨 | P를 소리 원점 A 근처와 멀리 배치 | PLAYSOUND note.pling P A, 볼륨 0.8, 피치 1.5, 최소 볼륨 0.2 | 위치와 피치 차이 및 거리별 청취 여부를 기본과 비교 | 소리 정지, P 위치 복원 |
+| `QA-08-061` | `stopsound` 지정한 소리 | P에게 길고 구분되는 QA 소리 두 개 재생 | STOPSOUND P 첫 번째 소리 ID | 첫 소리만 즉시 멈추고 둘째는 계속 들림 | 남은 QA 소리 정지 |
+| `QA-08-062` | `stopsound` 전체 소리 | 같은 두 QA 소리 재생 | STOPSOUND P, 소리 생략 | 두 소리 모두 멈춤 | 재생 종료 확인 |
+| `QA-08-063` | `music` play | 음악과 일반 소리 음량 켬, P 화면·음성 녹음 | MUSIC play QA 음악 A, 볼륨 1, 페이드 0 | A가 재생됨 | MUSIC stop |
+| `QA-08-064` | `music` queue | A를 반복 없이 재생 중 | MUSIC queue 길이가 짧고 다른 QA 음악 B | A 종료 뒤 B가 시작됨 | MUSIC stop |
+| `QA-08-065` | `music` stop | A가 들리는 상태, 별도 PLAYSOUND도 재생 | MUSIC stop, 페이드 0 | 음악이 멈추고 별도 효과음의 동작은 기본과 같음 | 효과음 정지 |
+| `QA-08-066` | `music` volume | 같은 음악 재생 중 | MUSIC volume 0.2 후 1 | P의 녹음에서 볼륨 감소 후 복구 | 음악 정지, 볼륨 복원 |
+
+### 입력 권한·조작 방식·조준 보조
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-08-067` | `inputpermission` set 제한 | P가 이동 가능하고 Q는 관찰 | INPUTPERMISSION set P movement disabled | P의 이동 키가 막히고 Q는 계속 이동 가능 | movement enabled |
+| `QA-08-068` | `inputpermission` set 복원 | P 이동 제한 적용 상태 | INPUTPERMISSION set P movement enabled | 같은 조작으로 P가 다시 이동 | 시작 권한 복원 |
+| `QA-08-069` | `inputpermission` query 상태 생략 | 이동을 막은 P와 허용된 Q | INPUTPERMISSION query 대상 P·Q, 상태 생략 | 두 대상의 이동 권한이 다르게 표시되며 기본 조회와 일치 | P·Q 권한 복원 |
+| `QA-08-070` | `inputpermission` query 상태 명시 | 동일한 두 상태 준비 | INPUTPERMISSION query movement, enabled와 disabled를 각각 지정 | 기본의 조건별 결과·대상과 일치 | P·Q 권한 복원 |
+| `QA-08-071` | `controlscheme` set | 지원 입력 장치로 P 기본 조작 기록 | CONTROLSCHEME set P, 게임에서 지원하는 QA 스킴 | 같은 입력의 행동 변화가 기본 명령과 일치 | CONTROLSCHEME clear |
+| `QA-08-072` | `controlscheme` clear | QA 스킴 적용 상태 | CONTROLSCHEME clear P | 기본 조작으로 돌아감 | 시작 설정 확인 |
+| `QA-08-073` | `aimassist` set 기본 | 지원 입력 장치·대상 M·기본 상태 준비 | AIMASSIST P set, 추가 옵션 생략 | 지원되는 조작에서 기본 명령과 같은 조준 반응 | AIMASSIST clear |
+| `QA-08-074` | `aimassist` set 각도·범위·모드·프리셋 | 각도·거리 기준 안과 밖에 시험 대상 고정, QA 프리셋 등록 | AIMASSIST P set, 각도 30 20·거리 10·모드와 프리셋은 월드에서 지원하는 값 | 각도·거리 경계의 반응과 지정 값이 기본 명령과 일치 | AIMASSIST clear, 시험 대상 제거 |
+| `QA-08-075` | `aimassist` clear | 조준 보조 적용 상태, 초기 화면 기록 | AIMASSIST P clear | 동일 입력에서 적용 효과가 사라져 기본 상태로 복귀 | 초기 조작 확인 |
+
+## 9단계. Education 명령·Agent·NPC 대화 · 46개
+
+Agent 시험은 A에서 일정한 방향으로 시작하고 블록·레버·아이템은 지정한 정면 칸과 슬롯 1·2만 사용한다. NPC 버튼과 MakeCode의 직접 `agent` 실행을 비교한다. 가능한 경로에서 `@v`·`@c`가 각각 가리킨 개체도 기록한다. 표의 Agent 명령은 기존 블록과 같이 선택자를 직접 붙이지 않는다. 커맨드 블록과 사전 작성한 QA 함수는 지원 범위 확인용으로 따로 시도하고, 권한 오류는 실제 동작 실패와 구분한다. Code Builder는 알려진 QA 튜토리얼 링크 하나를 사용하고 자동 열기·잠금·시작 편집기·언어는 하나씩 바꾼다. 원래 UsedThis는 유지한다. NPC 시험은 기본 다이얼로그 경로와 런타임 미리보기의 결과를 따로 기록한다.
+
+### Agent 이동·행동
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-09-001` | `agent` create | P의 에이전트가 없는 QA 복제본, Q의 소유 상태 기록 | AGENT create | P 소유 에이전트가 한 개 생성. 대조 Q에 변화 없음 | 에이전트 없는 복제 상태로 복구 |
+| `QA-09-002` | `agent` tp | P의 에이전트 초기 위치 기록, A 비워 둠 | AGENT tp A | 에이전트가 A에 도착하며 P는 이동하지 않음 | 에이전트 시작 위치 복원 |
+| `QA-09-003` | `agent` move | A에서 정면과 오른쪽에 거리 표식 배치 | AGENT move forward | 빈 앞칸으로 한 칸 이동 | A로 복귀 |
+| `QA-09-004` | `agent` turn | A에 같은 방향으로 세움 | AGENT turn left 후 별도 시작 상태에서 right | 제자리에서 각각 좌·우로 회전 | 시작 방향 복원 |
+| `QA-09-005` | `agent` interact | 앞칸 레버 끔, 램프로 연결 | AGENT interact forward, NPC 버튼과 MakeCode 각각 | 레버·램프가 바뀜. 경로별 실제 상태 비교 | 레버 다시 끔 |
+| `QA-09-006` | `agent` attack | 앞칸에 시험 개체 한 마리와 빈 대조칸 | AGENT attack forward | 시험 개체에 피격 반응. 대조칸 변화 없음 | 시험 개체 제거 또는 초기 상태 복구 |
+| `QA-09-007` | `agent` destroy | 앞칸에 시험용 돌 배치 | AGENT destroy forward | 지정 칸이 비고 주변 표식은 유지 | 돌 복원, 드롭 정리 |
+| `QA-09-008` | `agent` place | 슬롯 1에 돌 5개, 앞칸 공기 | AGENT place 슬롯 1 forward | 앞칸에 돌 생기고 슬롯 1이 4개 | 블록 제거, 슬롯 복구 |
+| `QA-09-009` | `agent` till | 앞칸 아래에 흙 배치, 아래 공간 고정 | AGENT till forward 또는 먼저 기본 입력으로 확인한 흙 방향 | 해당 흙이 경작지로 바뀜 | 흙 복원 |
+
+### Agent 인벤토리·감지·조회
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-09-010` | `agent` collect | 근처에 돌 1개와 다른 아이템 1개 드롭, 슬롯 공간 확보 | AGENT collect minecraft:stone | 돌만 수집되고 대조 아이템은 남음 | 드롭 제거, 슬롯 복원 |
+| `QA-09-011` | `agent` transfer | 슬롯 1 돌 5개, 슬롯 2 비어 있음 | AGENT transfer 1 2 2 | 슬롯 1이 3개, 슬롯 2가 2개 | 두 슬롯 복원 |
+| `QA-09-012` | `agent` setitem | 슬롯 1이 비어 있음 | AGENT setitem 슬롯 1 minecraft:stone 수량 5 데이터 0 | 슬롯 1에 돌 5개 | 슬롯 1 비움 |
+| `QA-09-013` | `agent` drop | 슬롯 1에 돌 5개, 앞칸 비움 | AGENT drop 슬롯 1 수량 2 forward | 앞쪽에 돌 2개가 드롭되고 슬롯에 3개가 남음 | 드롭 제거, 슬롯 복원 |
+| `QA-09-014` | `agent` dropall | 슬롯 1·2에 서로 다른 아이템이 있음 | AGENT dropall forward | 두 종류 모두 드롭되고 시험 슬롯이 비어 있음 | 드롭 제거, 슬롯 복원 |
+| `QA-09-015` | `agent` getposition | 에이전트를 좌표 A에 둠 | AGENT getposition | 노출된 좌표를 월드의 A와 대조하고 경로별 결과 전달 여부 기록 | 없음 |
+| `QA-09-016` | `agent` detect | 앞칸 돌과 공기를 번갈아 준비 | AGENT detect forward | 두 상태의 결과가 구분됨 | 공기로 복원 |
+| `QA-09-017` | `agent` detectredstone | 앞칸 시험 회로를 켬·끔으로 번갈아 준비 | AGENT detectredstone forward | 레드스톤 상태에 따라 결과가 구분됨 | 회로 끔 |
+| `QA-09-018` | `agent` inspect | 앞칸 돌과 흙을 번갈아 배치 | AGENT inspect forward | 두 블록 종류가 구분되거나 기본과 같은 식별 값이 나옴 | 시험 블록 제거 |
+| `QA-09-019` | `agent` inspectdata | 앞칸에 같은 블록의 데이터가 다른 두 대조 상태 준비 | AGENT inspectdata forward | 수신 값 또는 출력 제한을 기본 경로와 대조 | 시험 블록 제거 |
+| `QA-09-020` | `agent` getitemcount | 슬롯 1에 돌 5개, 슬롯 2 비움 | AGENT getitemcount 1과 2 | 5와 0이 구분됨 | 슬롯 복원 |
+| `QA-09-021` | `agent` getitemspace | 같은 돌을 5개 넣기 전후 | AGENT getitemspace 1 | 빈 슬롯 대비 남은 공간이 5만큼 감소하는지 기본과 대조 | 슬롯 복원 |
+| `QA-09-022` | `agent` getitemdetail | 슬롯 1 돌 5개, 슬롯 2 비움 | AGENT getitemdetail 1과 2 | 있는 슬롯의 아이템 식별 및 제공 정보, 빈 슬롯 처리 기록 | 슬롯 복원 |
+
+### Code Builder
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-09-023` | `codebuilder` navigate | QA 교육용 MakeCode 주소와 단일 대상 P 준비 | CODEBUILDER navigate P, QA 주소 | 허용 경로에서 지정 페이지로 이동하고 Q는 그대로 | QA용 시작 주소로 복귀 |
+| `QA-09-024` | `codebuilder` autoOpen 분기 | 각 시도 전 QA 세션 reset, 편집기 닫음 | 같은 주소로 CODEBUILDER navigate autoOpen true와 false | true의 자동 열기와 false의 열기 전 상태를 구분해 기록 | QA 세션 초기화 |
+| `QA-09-025` | `codebuilder` URL 튜토리얼 잠금 | 검증한 QA 튜토리얼 주소와 시작 화면 기록 | CODEBUILDER navigate에서 편집기 잠금 켬·끔 | lockedEditor 옵션과 실제 편집기 메뉴의 전환 가능 여부 대조 | QA 세션 초기화 |
+| `QA-09-026` | `codebuilder` URL 시작 편집기 또는 언어 | 설정 없는 QA 세션, 같은 튜토리얼 분기 | CODEBUILDER navigate에서 시작 Blocks/JavaScript와 언어 한국어/영어를 한 항목씩 변경 | 시작 편집기와 실제 UI 언어를 각각 확인. URL 표시값도 보관 | QA 세션 초기화, 원래 언어 복원 |
+| `QA-09-027` | `codebuilder` reset | QA 세션을 비기본 화면과 설정으로 진입 | CODEBUILDER reset P, 동일 주소에 옵션 없이 재진입 | QA 세션의 초기 화면과 설정으로 돌아가는지 비교 | 백업에서 QA 세션 복원 |
+
+### 사진과 Education 설정
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-09-028` | `takepicture` 플레이어만 | P 사진 목록 수 기록, 고유한 표지판 앞에 배치 | TAKEPICTURE 대상 P, 카메라 관련 입력 생략 | P에 새 사진이 있고 표지판 구도로 확인 가능 | 시험 사진 정리 또는 복제본 복원 |
+| `QA-09-029` | `takepicture` 카메라 좌표 | P 위치 A, 고유 표식이 보이는 카메라 좌표 B | TAKEPICTURE P, 카메라 위치 B | 새 사진의 구도가 P 위치와 구분되는 B의 구도 | 시험 사진 정리 또는 복제본 복원 |
+| `QA-09-030` | `takepicture` 기존 카메라 대상 | 기존 시험 카메라 한 개, 별도 구도 표시 | TAKEPICTURE P, 기존 카메라 선택 | 캡처가 지정 카메라 구도와 일치 | 시험 사진·카메라 정리 |
+| `QA-09-031` | `ability` 능력 지정 조회 | P의 mayfly 초기값을 기본 명령으로 기록 | ABILITY P mayfly, 값 생략 | 해당 능력 값만 기본과 일치 | 없음 |
+| `QA-09-032` | `ability` 전체 조회 | P의 능력 목록 기준 캡처 | ABILITY P, 능력 생략 | 기본 조회에서 제공하는 능력 목록·값과 일치 | 없음 |
+| `QA-09-033` | `ability` 능력 true 설정 | P 생존 모드, mayfly false, 바닥 가까이 | ABILITY P mayfly true | 조회값이 true로 바뀌고 시험 조작으로 비행 진입 | 안전하게 착지 후 원래 능력 복원 |
+| `QA-09-034` | `ability` 능력 false 설정 | P 안전한 바닥에서 mayfly true | ABILITY P mayfly false | 조회값 false와 비행 진입 제한 확인 | 원래 능력 복원 |
+| `QA-09-035` | `worldbuilder` 전환 및 원복 | 시작 World Builder 상태 기록, 제한 구역 준비 | WORLDBUILDER 한 번씩 두 번 | 토글 후 제한 구역 편집 가능 여부가 달라지고 두 번째에 원상태 | 시험 블록 제거 |
+| `QA-09-036` | `immutableworld` 생략 | immutableworld 현재값과 Q의 일반 상태 기록 | IMMUTABLEWORLD 값 생략 | 생략 입력의 실제 상태 변화 또는 오류가 기본 명령과 같음 | 시작 플래그 복원 |
+| `QA-09-037` | `immutableworld` true | Q는 World Builder 꺼짐, 제한 없는 QA 칸 준비 | IMMUTABLEWORLD true 후 Q가 배치와 파괴 시도 | Q가 시험 칸을 편집할 수 없음 | 시작 플래그와 시험 칸 복원 |
+| `QA-09-038` | `immutableworld` false | immutableworld true, 같은 Q·시험 칸 | IMMUTABLEWORLD false 후 같은 조작 | Q가 시험 칸을 편집할 수 있음 | 시작 플래그와 시험 칸 복원 |
+
+### NPC 대화와 미리보기
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-09-039` | `dialogue` open 기본 | NPC N의 기본 씬 제목 QA-A, P·Q 접속 | DIALOGUE open N P, 씬 생략 | P만 기본 QA-A 대화가 열림 | 대화 닫기 |
+| `QA-09-040` | `dialogue` open 씬 지정 | QA-A와 QA-B 등록 | DIALOGUE open N P qa9_b | P에 QA-B 제목·대사 표시, Q 변화 없음 | 대화 닫기 |
+| `QA-09-041` | `dialogue` change 기본 대상 | N 기본 QA-A, 별도 플레이어별 설정 없음 | DIALOGUE change N qa9_b, 대상 생략 후 N과 상호작용 | 기본 동작의 적용 대상과 표시 씬이 같은 기본 명령과 일치 | N 시작 씬으로 복원 |
+| `QA-09-042` | `dialogue` change 선택 대상 | P·Q가 QA-A를 보는 시작 상태 | DIALOGUE change N qa9_b 대상 P 후 둘 다 N과 상호작용 | P에게 QA-B, Q에게 기존 QA-A | 기본·플레이어별 시작 씬 복원 |
+| `QA-09-043` | `dialogue preview` 6개 버튼 | QA 다이얼로그 팩 로드, 버튼 1~6에 각기 다른 라벨 | PREVIEW OPEN qa9_a, 버튼 6개 선언 | 6개 모두 순서대로 보이고 6번도 선택 가능 | 폼 닫기, QA 씬 해제 |
+| `QA-09-044` | `dialogue preview` 6번째로 씬 이동 | QA-A의 6번 버튼 목적지를 QA-B로 지정 | PREVIEW OPEN qa9_a 후 6번 선택 | QA-B 제목·본문 확인. 버튼에 연결한 표식은 한 번만 실행 | 폼 닫기, QA 씬 해제 |
+| `QA-09-045` | `dialogue preview` 7개 차단 | 6개 정상 씬의 복사본에 7번 선언 | PREVIEW OPEN, 버튼 총 7개 | 입력 오류 또는 차단 확인. 7번 버튼이나 명령이 실행되지 않음 | 7번 선언 제거 |
+| `QA-09-046` | `dialogue preview` 같은 월드에서 수정 후 재실행 | QA-A 미리보기 종료, 이미 사용 중인 월드는 계속 열어 둠 | MakeCode에서 본문과 6번 목적지 수정 후 PREVIEW OPEN 재실행 | 새 본문 및 새 목적지가 같은 월드에서 반영 | 복제 프로젝트와 QA 씬 복원 |
+
+## 10단계. 세션·권한·연결·리소스 URI · 16개
+
+P는 QA 호스트, Q는 권한을 바꿀 수 있는 시험 계정으로 둔다. 변경 전 각 등급·최대 인원·URI 목록을 적고 P는 모든 원복을 할 수 있는지 먼저 확인한다. WebSocket 연결은 QA용 로컬 서비스만 쓴다. 연결 변경으로 기존 MakeCode 세션이 끊길 수 있으므로 나머지 시험이 끝난 복제 세션에서 수행한다. URI A·B는 자신이 관리하는 QA 주소로 준비한다. 실행 로그에는 접속 주소에 포함되는 인증 정보나 세션 값이 들어가지 않도록 한다.
+
+### 권한과 세션
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-10-001` | `permission` set 등급 생략 | Q 초기 등급 기록, P는 관리자 유지 | PERMISSION set Q, 등급 생략 | 기본 /permission set과 조회 또는 상태 변화가 동일 | Q 등급 복원 |
+| `QA-10-002` | `permission` set visitor | Q를 member로 준비하고 시험 블록 확보 | PERMISSION set Q visitor | 역할 표시와 Q의 시험 블록 상호작용 제한 확인 | Q 등급 복원 |
+| `QA-10-003` | `permission` set member | Q를 visitor로 준비, 같은 시험 칸 | PERMISSION set Q member | 역할 표시가 member, 일반 상호작용 복귀 | Q 등급과 시험 블록 복원 |
+| `QA-10-004` | `permission` set operator | Q를 member로 준비, P가 직접 원복 가능 | PERMISSION set Q operator | Q 등급 및 운영자만 가능한 읽기 명령 사용 여부 확인 | P가 즉시 Q 등급 복원 |
+| `QA-10-005` | `op` 부여 | Q가 일반 사용자, P 권한 유지 | OP Q | Q에 운영자 권한 부여, Q의 운영자 읽기 명령으로 대조 | DEOP Q |
+| `QA-10-006` | `deop` 회수 | Q를 시험용 운영자로 설정 | DEOP Q | Q가 기존 운영자 전용 읽기 동작을 수행할 수 없게 됨 | Q 초기 등급 복원 |
+| `QA-10-007` | `kick` 지정 대상과 이유 | QA 호스트 P와 시험 계정 Q만 접속 | KICK Q, 이유 QA10-007 확인용 | Q만 이탈하고 수신 화면의 이유가 일치, 재접속 가능 | Q 재접속 및 위치 복원 |
+| `QA-10-008` | `setmaxplayers` 슬롯 변경 | QA 월드의 현재 최대 인원 기록 | SETMAXPLAYERS를 현재 접속 수보다 큰 시험값으로 지정 | UI 또는 기본 /list의 최대 인원 값이 갱신 | 기존 최대 인원 복원 |
+
+### WebSocket과 리소스 URI
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-10-009` | `wsserver` 블록의 연결 | 전용 QA 세션에서 로컬 WebSocket 대기, 기존 연결 기록 | WSSERVER 블록에 검증된 로컬 QA 서버 URI 입력 | 서버 로그에 해당 클라이언트의 연결 기록, 게임 표시도 보관 | QA 서버 연결 종료 후 이전 연결 복원 |
+| `QA-10-010` | `wsserver` 기본 connect 별칭 비교 | 009와 동일한 초기 세션을 다시 준비 | 같은 URI에서 게임 기본 /connect 및 /wsserver를 각각 실행해 009와 비교 | 연결 성공·실패와 세션 응답이 각 경로에서 기록됨 | 시도마다 QA 연결 종료 후 이전 연결 복원 |
+| `QA-10-011` | `resourceuri` 목록 | QA 기본 URI와 qa10_one 항목 준비 | RESOURCEURI 목록, 인수 생략 | 기본 명령과 등록된 이름·URI 대응 확인 | 시작 구성 복원 |
+| `QA-10-012` | `resourceuri` clear | 격리 QA 복제본의 모든 URI를 복구 가능하게 저장 | RESOURCEURI clear 후 목록과 메뉴 확인 | 기본 명령과 같은 범위가 비워짐 | 저장한 기본·이름별 URI 모두 복원 |
+| `QA-10-013` | `resourceuri` default 조회 | 기본 QA URI를 미리 등록 | RESOURCEURI default, URI 생략 | 기존 값 출력 및 설정 상태 유지 | 없음 |
+| `QA-10-014` | `resourceuri` default 설정 | 기본 QA URI A와 B를 확보 | RESOURCEURI default URI B 후 default 조회 | B로 바뀌고 기본 조회 및 메뉴에서도 일치 | A 복원 |
+| `QA-10-015` | `resourceuri` named 조회 | qa10_one에 URI A, qa10_other에 URI B 등록 | RESOURCEURI named qa10_one, URI 생략 | qa10_one의 A가 조회되고 다른 항목 유지 | 없음 |
+| `QA-10-016` | `resourceuri` named 설정 | 이름 qa10_one에 A, 대조 이름 qa10_other에 B | RESOURCEURI named qa10_one URI B 후 재조회 | qa10_one만 바뀌고 대조 이름의 설정 유지 | qa10_one을 A로 복원 |
+
+## 11단계. GameTest·스크립트·실행 차단 · 27개
+
+전용 QA 팩에 통과·실패·장시간 실행 테스트 `qa11:pass`, `qa11:fail`, `qa11:long`과 태그 `qa11_batch`, 이벤트 수신기 `qa11:known`을 준비한다. 반복 실행 횟수와 이벤트 원문은 시험 스크립트의 카운터·로그로 기록한다. 디버거는 같은 장치의 루프백 주소로만 연결하고 실제 지원되는 기본값·포트를 사용한다. RELOAD 차단 검증은 블록의 생성 목록·미리보기·팩 상태를 관찰한다. RAW의 정상·오류·주석은 결과 확인용 입력만 사용한다.
+
+### GameTest
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-11-001` | `gametest` clearall | 격리 GameTest 복제본에 시험 구조와 시작 캡처 준비 | GAMETEST clearall | 지워지는 시험 구조의 범위가 같은 기본 명령과 일치 | 복제본을 시험 전 상태로 복구 |
+| `QA-11-002` | `gametest` create 기본 | 전용 빈 시험 구역, 이름 qa11:created 미사용 | GAMETEST create qa11:created, 크기 생략 | 생성 구조의 크기와 이름을 같은 기본 명령과 대조 | 시험 구조 제거 |
+| `QA-11-003` | `gametest` create 크기 지정 | 다른 빈 구역과 미사용 이름 준비 | GAMETEST create qa11:sized 너비 5·높이 3·깊이 7 | 구조 범위가 5×3×7이며 대조 구조 그대로 | 시험 구조 제거 |
+| `QA-11-004` | `gametest` pos | 배치된 시험 구조의 원점 기록, P가 표시 블록을 바라봄 | GAMETEST pos | 보고한 상대 좌표를 실제 원점과 기본 결과에 대조 | 위치 복원 |
+| `QA-11-005` | `gametest` run | qa11:pass가 등록됨 | GAMETEST run qa11:pass, 회전 생략 | 완주 표식 1회와 성공 출력 | 구조·카운터 초기화 |
+| `QA-11-006` | `gametest` run 반복 | 비대칭 표식 구조를 사용하는 qa11:pass 준비 | GAMETEST run 반복 qa11:pass, 실패 중단 false, 3회, 회전 1 | 실행 기록 3회, 회전 방향이 기본과 일치 | 구조·카운터 초기화 |
+| `QA-11-007` | `gametest` run 실패 시 중단 | 처음부터 실패하는 qa11:fail, 카운터 0 | 같은 테스트를 실패 중단 true와 false로 각 3회 요청 | true는 첫 실패 후 멈추고 false는 요청 반복을 진행하는지 기본과 대조 | 구조·카운터 초기화 |
+| `QA-11-008` | `gametest` runset | qa11_batch 태그에 테스트 2개, 대조 태그에 1개 | GAMETEST runset qa11_batch, 회전 0 | 지정 묶음만 실행 | 구조·카운터 초기화 |
+| `QA-11-009` | `gametest` runsetuntilfail | 실패 케이스가 포함된 qa11_batch 준비 | GAMETEST runsetuntilfail qa11_batch, 회전 0 | 시험 세트의 실패 검출 후 종료, 실제 횟수와 기본 출력 기록 | 진행 중이면 stopall 후 구조·카운터 초기화 |
+| `QA-11-010` | `gametest` runthese | P 주변에 배치된 시험 구조 2개, 먼 곳에 대조 구조 1개 | GAMETEST runthese | 가까운 실행 대상과 횟수가 기본 결과와 같음 | 구조·카운터 초기화 |
+| `QA-11-011` | `gametest` runthis | P가 특정 배치 시험 구조 안 또는 바로 옆에 있고 대조 구조도 주변에 있음 | GAMETEST runthis | 기본이 선택하는 단일 대상과 일치 | 구조·카운터 초기화 |
+| `QA-11-012` | `gametest` stopall | qa11:long이 완료 전인 것을 표식으로 확인 | GAMETEST stopall | 진행 중인 테스트가 중단되고 이후 완료 표식 없음 | 구조·카운터 초기화 |
+
+### 스크립트 디버거·진단·이벤트
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-11-013` | `script` debugger connect 기본·직접 지정 | QA 전용 디버거와 설정의 기본 로컬 주소·포트 기록 | SCRIPT debugger connect 기본 후 종료, 이어 loopback 호스트·포트 지정 | 디버거 로그에서 각 회차 연결 상태 확인. 기본 설정 미지원 시 환경 조건 기록 | 회차마다 연결 종료 |
+| `QA-11-014` | `script` debugger listen | 로컬에서 비어 있는 QA 포트 확보 | SCRIPT debugger listen 해당 포트 후 같은 장치의 QA 디버거 연결 | 포트 대기 상태와 실제 디버거 연결을 확인 | debugger close |
+| `QA-11-015` | `script` debugger close | 로컬 디버거가 연결된 상태 | SCRIPT debugger close | 활성 연결이나 대기가 종료되고 로그에 남음 | 종료 확인 |
+| `QA-11-016` | `script` diagnostics startcapture | 진단이 꺼진 QA 스크립트 환경 | SCRIPT diagnostics startcapture 후 고정 부하 실행 | 진단 시작 응답과 시험 부하 시작 시각 기록 | 016만 시험하면 stopcapture |
+| `QA-11-017` | `script` diagnostics stopcapture | 016과 같은 캡처 실행 중 | SCRIPT diagnostics stopcapture | 종료 응답 및 제공되는 캡처 위치·파일명 기록 | QA 캡처 보관 또는 정리 |
+| `QA-11-018` | `script` profiler start | 프로파일러 꺼짐, 일정한 시험 부하 준비 | SCRIPT profiler start 후 같은 부하 실행 | 시작 응답 또는 상태 변화 확인 | 018만 시험하면 profiler stop |
+| `QA-11-019` | `script` profiler stop | 018과 같은 프로파일러 동작 상태 | SCRIPT profiler stop | 세션 종료와 제공되는 보고서·파일명 기록 | QA 프로파일 보관 또는 정리 |
+| `QA-11-020` | `scriptevent` 수신기 있는 ID | qa11:known만 처리하는 수신 스크립트와 카운터 0 | SCRIPTEVENT qa11:known QA11-020 | 수신기에서 ID·내용을 1회 기록 | 수신 카운터 초기화 |
+| `QA-11-021` | `scriptevent` 메시지 전달 | 같은 수신기 준비 | SCRIPTEVENT qa11:known `시험 메시지 한글  2칸` | 알려진 입력의 공백·한글을 수신 로그와 비교하고 기본 입력과 대조 | 수신 로그 위치 표시 후 카운터 초기화 |
+| `QA-11-022` | `scriptevent` 수신기 없는 ID | qa11:unknown 처리 분기가 없고 known은 정상 | SCRIPTEVENT qa11:unknown QA11-022 후 별도 known 양성 대조 | unknown으로 애플리케이션 동작 없음. known은 한 번 반응 | 수신 카운터 초기화 |
+
+### 실행 차단과 RAW
+
+| 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
+| --- | --- | --- | --- | --- | --- |
+| `QA-11-023` | `reload` 기본 차단 | 앞뒤 SAY 표식을 둔 QA Preview 묶음 | RELOAD 기본 블록을 사이에 연결 | 블록에 실행 비활성 표시가 보임. 앞뒤 표식은 순서대로 두 번 출력되고 실행 목록에 reload가 없으며 팩 재로딩 없음 | 없음 |
+| `QA-11-024` | `reload` all 차단 | 같은 표식 묶음 | RELOAD all 블록을 연결 | all 선택이 왕복 후 유지되고 앞뒤 표식이 순서대로 표시됨. reload all 실행 줄과 팩 재로딩 없음 | 없음 |
+| `QA-11-025` | `raw command` 허용된 간단 명령 | P가 결과 채팅을 볼 수 있는 상태 | RAW say QA11-025 | 고유 표식 한 줄 표시 | 없음 |
+| `QA-11-026` | `raw command` 구문 오류 | 변경 대상이 없는 시험 구역, 앞뒤 SAY 표식 준비 | RAW setblock invalid | 구문 오류 또는 진단을 기록하고 월드 변화 없음. 뒤 표식은 별도 기록 | 없음 |
+| `QA-11-027` | `raw command` 주석 제외 | QA Preview 묶음의 다음 줄에 SAY 표식 준비 | RAW # QA11-027 주석, 이어 SAY QA11-027-after | 주석이 실행 요청에서 빠지고 다음 SAY가 한 번 표시 | 없음 |
+
+## 12단계. 실패 재현과 최종 판정
+
+### 실패를 같은 시작 상태에서 재현
+
+1. 체크리스트의 실패·조건부 통과·미검증 행을 모은다. 화면에 영향이 남는 실패, 데이터나 권한 변경 실패, 뒤 명령을 막는 실패를 먼저 확인한다. 당시 확장 SHA와 팩·실험 설정을 맞추고 케이스의 원복 절차를 적용해 시작 상태로 복원한다.
+2. 블록 하나와 최소 입력으로 첫 재현을 한다. 게임 기본 명령을 같은 대상·위치·권한에서 실행해 대조한다. 두 번째 케이스에서는 실패 입력 앞뒤에 `say QA12-before`, `say QA12-after` 또는 독립 카운터를 붙여 앞 단계와 후속 명령이 어디까지 실행되는지 본다.
+3. 처음 차이가 생긴 지점을 블록 왕복, 생성 명령의 인수·순서, 브릿지 준비, 전송·응답, 실제 상태·출력 중 하나로 기록한다. 실패나 무응답은 같은 조건에서 세 번 시도하고 매번 시간과 게임 상태를 남긴다. 월드나 연결을 새로 열었으면 첫 실행과 반복 실행을 따로 남긴다. 문제가 여러 개면 입력을 하나씩 고정해 서로 다른 재현으로 남긴다.
+4. 베타 기능, 다인, 전용 실행 경로가 의심되면 환경 하나만 바꾼다. 안정판↔베타판, P 혼자↔P·Q, MakeCode↔허용된 기본 경로를 짝지어 비교한다. 환경을 맞출 수 없는 경우 필요한 준비나 권한, 현재 확보한 관찰과 남은 작업을 기록한다.
+5. 수정본은 SHA·팩 버전을 새로 적는다. 재현 입력을 다시 실행하고 같은 블록의 인수 생략·명시, 정상·오류 또는 전후 명령 실행 중 인접한 분기를 함께 확인한다.
+
+| 재현 항목 | 다시 넣을 입력과 확인할 증거 |
+| --- | --- |
+| 2단계 WEATHER 지속시간 | 지속시간 입력 `600`이 들어간 생성 명령과 `/time query gametime` 기준 시작·종료 틱 기록. 블록 라벨 단위, 실제 지속 시간, 6단계 조회 출처를 각각 기록한다. |
+| 2단계 MOBEVENT 조회 출력 | 앞서 성공한 이벤트 ID 하나에 설정과 값 생략 조회를 같은 상태에서 실행한다. 채팅 출력·확장 응답·이벤트 상태를 비교한다. |
+| 2·6단계 PLAYERWAYPOINTS | 게임 기본 명령으로 `off`와 `everyone`을 대조한 뒤 안정판과 베타판에서 설정·조회 결과를 각각 기록한다. 시험 뒤 원래 규칙으로 복원한다. |
+| 3단계 STRUCTURE LOAD 옵션 검증 | `QA-03-022`·`023`·`025`에서 검증 반환과 브릿지 요청 여부를 기록한다. 회전·반전을 고정하고 뒤쪽 옵션을 하나씩 생략해 재현 조건을 좁힌다. 수정 후에는 명시한 `false`·`0` 유지, 브릿지 완료와 실제 배치를 확인하고 `QA-03-021`·`024`도 다시 시험한다. [3단계 실게임 기록](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#structure-실게임-결과--2026-12-10) |
+| 3단계 PLACE 배치 실패 | `QA-03-027`의 `place feature minecraft:undecorated_jungle_tree_feature -1006 92 -965`부터 재현한다. 각 시도 전에 잔디 거치대와 빈 상부 공간을 복원하고 같은 플레이어와 차원에서 채팅(`/` 포함), 행동팩의 직접 `player.runCommand()`(`/` 생략), MakeCode 블록을 차례로 비교한다. 생성·수신된 명령 문자열, 실행 주체의 권한, 예외 또는 `successCount`, 실제 줄기 배치를 기록한다. 직접 호출에서도 재현되면 스크립트 실행 경로를 확인하고, 직접 호출이 성공하면 MakeCode가 생성해 전달한 문자열과 실행 조건을 대조한다. 이후 `QA-03-028`~`030`을 재시험하고 배치에 성공하면 지그소 보존·엔티티 포함·물 채움을 비교한다. [3단계 실게임 기록](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#place-실게임-결과--2026-12-10) |
+| 4단계 TP 자기→엔티티 | `QA-04-010`의 `tp @e[tag=qa04m] false`를 재현한다. 이동 대상 생략 상태에서 엔티티 목적지와 충돌 검사 값이 함께 지정되면 실행자 `@s`를 포함하는 형태를 검증한다. `false`·`true`의 실제 이동 결과를 비교하고 좌표 목적지, 명시한 타인 대상, 충돌 검사 생략형도 재시험한다. `EXECUTE RUN`도 같은 TP 생성 로직을 사용하므로 `execute as <시험 대상> at @s run tp @s @e[tag=qa04m] false`에서 EXECUTE가 선택한 대상만 이동하는지 확인한다. 과거 브릿지 검증의 명시형 좌표 이동은 `execute rotated 90 0 run tp @s ^ ^ ^1`이었다. [4단계 실게임 기록](EDUCATION_COMMAND_RUNTIME_QA_STAGE_04_PLAN_KO.md#소환과-이동-실게임-결과--2026-12-11) · [과거 브릿지 시험](VERIFICATION_NATIVE_API_2026-11-11_KO.md#판정-범위) |
+| 4단계 EVENT 개체 유형 생략 | `QA-04-029`·`030`에서 태그된 새끼 소와 `minecraft:ageable_grow_up`·`qa4:missing`을 사용한다. 개체 유형 입력을 접은 경우와 `minecraft:cow`를 명시한 경우를 각각 독립 실행해 검증 반환, 브릿지 요청·응답, 외형과 다음 채팅 이벤트 실행 여부를 비교한다. [4단계 실게임 기록](EDUCATION_COMMAND_RUNTIME_QA_STAGE_04_PLAN_KO.md#제거탑승피해이벤트-실게임-결과--2026-12-11) |
+| 5단계 중첩 EXECUTE와 공통 전송 지연 | 참·거짓 중첩 조건 각각에 실행 횟수와 앞뒤 표식을 남긴다. 같은 세션에서 별도 묶음으로 SAY 1줄과 26줄을 전송해 시간과 누락 여부를 비교한다. 조건 평가, 응답 코드, 명령 실행, 지연은 각각 기록한다. |
+| 6단계 PACKSTACK 재검증 | 이전 양쪽 브릿지에서 68개가 반환된 기록은 실행 경로의 증거로 연결한다. 동일 옵션의 기본 명령과 목록·개수 대조는 6단계 006~011로 판정한다. |
+| 9단계 다이얼로그 미리보기 | 이전 6번 버튼 전환·7개 차단 기록의 버전, 경로, 팩이 일치하는지 확인한다. 같은 월드에서 수정 후 재실행은 046 결과를 따로 남긴다. |
+
+### 대표 통합 흐름
+
+| 흐름 | 시험 입력과 확인할 결과 | 원복 |
+| --- | --- | --- |
+| 조회값으로 후속 실행 | P에 시험 태그와 점수 7 기록 → 목록·값 조회 → 모던 EXECUTE 조건으로 표식 1회 및 순서 확인 | 태그·점수·표식 제거 |
+| 무응답과 실행 결과 대조 | 브릿지 준비 → 단일 SAY → SAY 26개에서 처음과 마지막 표식 확인 → 거짓 조건 뒤 표식만 이어서 대조 | 시험 카운터 초기화 |
+| 함수 예약과 화면 효과 | 2초 예약의 시험 함수에서 표식과 효과 실행 → 예약 한 건을 취소하고 표식이 없음을 확인 | 남은 예약과 효과 정리 |
+| NPC 전환과 실행 경로 | 같은 QA 월드에서 폼의 6번 버튼으로 씬 이동 → 본문 변경 후 재실행 → 별도 NPC 버튼의 Agent 레버 동작을 MakeCode와 대조 | 레버·씬·프로젝트 복원 |
+| 이벤트와 차단 | RAW SAY → 등록된 SCRIPTEVENT → 차단된 RELOAD 블록 → 마지막 SAY. 수신 횟수, 팩의 유지, 마지막 표식의 결과 확인 | 수신 카운터 초기화 |
+
+### 시간 기록과 종료 조건
+
+- 브릿지는 클라이언트 실행 시작, 준비 완료 표시, 명령 전송, 응답 수신, 실제 상태 확인 시각을 기록한다. 준비 지연과 전송·응답 지연을 구분한다. 조회 요청·결과 읽기 사이 대기 시간도 기록한다. 시각을 직접 확인할 수 없는 구간은 관찰 범위를 함께 적는다. 실게임 전수 검증을 마칠 때 기준값을 확정하고, 이후 같은 조건의 최적화 결과와 비교한다.
+- 결과 한 건에 **케이스 ID, 날짜/시각, 확장 SHA·PXT 버전, Education 버전·OS, 월드·차원·좌표, 활성 팩 및 Beta APIs, 실행자·대상·실행 경로, 시작 상태, 실제 블록 입력과 생성 명령, 기본 명령 대조 결과, 응답·게임 결과, 증거 경로, 원복 결과**를 기록한다.
+- 최종 보고에는 2~11단계의 통과·조건부 통과·실패·미검증 집계, 안정판과 베타판의 지원 범위, 수정할 항목, 재현 입력, 재시험과 남은 환경 조건을 넣는다. 기존 증거는 확장·게임·팩·실험 기능·실행 경로가 같은 항목에만 연결한다. 6~11단계의 227개 케이스가 체크리스트에서 빠짐없이 집계되면 해당 범위의 판정을 마감한다.
