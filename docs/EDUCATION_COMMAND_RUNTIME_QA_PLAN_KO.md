@@ -7,9 +7,9 @@
 
 ## QA 인수인계 · 2026-12-13
 
-- [체크리스트](EDUCATION_COMMAND_RUNTIME_QA_CHECKLIST_KO.csv) 기준으로 실행 대상 433건 중 118건을 실행했다. 통과 104건, 조건부 통과 1건, 실패 13건이며, 315건이 미검증이다. 범위 제외 3건은 별도로 기록했다.
+- [체크리스트](EDUCATION_COMMAND_RUNTIME_QA_CHECKLIST_KO.csv) 기준으로 실행 대상 433건 중 122건을 실행했다. 통과 108건, 조건부 통과 1건, 실패 13건이며, 311건이 미검증이다. 범위 제외 3건은 별도로 기록했다.
 - 2·3단계와 4단계의 `QA-04-001`~`049`를 판정했다. 마지막 묶음인 효과·지급·인벤토리 삭제·슬롯 교체 19건은 모두 통과했다. 2단계 3건, 3단계 7건, 4단계 3건의 실패는 체크리스트에서 재현 입력과 결과를 확인할 수 있다.
-- [첫 LOOT 묶음](EDUCATION_COMMAND_RUNTIME_QA_STAGE_04_PLAN_KO.md#첫-loot-묶음)에서 `QA-04-052`와 `055`가 통과했다. 다음 재개 지점은 고정 전리품 출처가 필요한 `QA-04-050`이다. 전리품은 `074`까지이며, 이후 마법·경험치·레시피·게임 모드 14건, 개인·월드 스폰 9건을 검증한다. [5단계](EDUCATION_COMMAND_RUNTIME_QA_STAGE_05_PLAN_KO.md)와 [6~12단계](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md)의 계획도 작성했다.
+- [첫 LOOT 묶음](EDUCATION_COMMAND_RUNTIME_QA_STAGE_04_PLAN_KO.md#첫-loot-묶음) `QA-04-050`~`055` 6건을 통과했다. 다음은 상자 슬롯 교체 `QA-04-056`이며, 고정 전리품 팩을 재사용한다. 전리품은 `074`까지이며, 이후 마법·경험치·레시피·게임 모드 14건, 개인·월드 스폰 9건을 검증한다. [5단계](EDUCATION_COMMAND_RUNTIME_QA_STAGE_05_PLAN_KO.md)와 [6~12단계](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md)의 계획도 작성했다.
 - 앞으로는 [로컬 규칙](../AGENTS.md)에 따라 기존 `CBX QA` 월드와 저장소에 연결된 `UsedThis` 프로젝트를 재사용한다. 새 월드와 복제본을 만들지 않는다. 시험용 JavaScript는 `UsedThis`에만 넣고 다음 시험에 재사용할 코드는 남겨도 된다. 기존 결과의 월드·프로젝트 이름은 당시 환경을 기록한 것이다.
 - 4단계 실게임 기록의 환경은 macOS Minecraft Education 1.26.32, 확장 v0.0.30, 안정 브릿지 v0.0.11, Beta APIs 끔이다. 전리품 시험을 시작하기 전에 `CBX QA`의 활성 팩과 설정, `UsedThis`의 확장 버전을 확인한다.
 
