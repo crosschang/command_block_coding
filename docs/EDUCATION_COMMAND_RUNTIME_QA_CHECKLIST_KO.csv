@@ -115,12 +115,12 @@ QA-04-046,4,replaceitem,엔티티 기본,25,안정 QA 월드,MakeCode 블록,비
 QA-04-047,4,replaceitem,엔티티 keep,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 47 / 같은 거치대에 가죽 모자를 먼저 장착한 경우와 머리를 비운 경우 / 철 투구, keep",가죽 모자가 장착된 경우 모자가 유지됐고 브릿지는 ZERO_RESULT를 표시했다. 슬롯을 비워 다시 실행하니 철 투구가 장착됐다.,"group3/case47full.jpg, group3/case47empty.jpg"
 QA-04-048,4,replaceitem,엔티티 destroy,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 48 / 거치대 머리에 가죽 모자 / 철 투구, destroy",완료 후 가죽 모자가 철 투구로 바뀌었다. 거치대 주변 반경 2에서 떨어진 아이템은 검출되지 않았다.,group3/case48.jpg
 QA-04-049,4,replaceitem,아이템 구성요소,25,안정 QA 월드,MakeCode 블록,비어 있거나 채워진 슬롯에서 교체와 유지 확인,통과,"qa4p 49 / 상자 (12,220,51) 슬롯 0 비움 / 판자 2개, 데이터 0, destroy, can_place_on=stone","상자 슬롯 0에서 판자 2개를 꺼냈다. 모험 모드에서 돌 앞 (8,220,50)에만 설치됐고, 흙 앞 (10,220,50)은 공기였으며 판자 1개가 남았다.","group3/case49chest.jpg, group3/case49.jpg"
-QA-04-050,4,loot,give · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
-QA-04-051,4,loot,give · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
-QA-04-052,4,loot,give · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
-QA-04-053,4,loot,insert · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
-QA-04-054,4,loot,insert · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
-QA-04-055,4,loot,insert · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
+QA-04-050,4,loot,give · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,고정 전리품을 주는 시험 엔티티와 태그가 확인되면 기본 /loot와 비교한다.,
+QA-04-051,4,loot,give · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,"기본 명령이 blocks/dirt, entities/wither 테이블을 찾지 못했다. 유효한 고정 테이블 경로 필요.","/private/tmp/cbx-loot-qa/ · nativeTable.jpg, nativeTable2.jpg"
+QA-04-052,4,loot,give · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,통과,"qalo 52 / 빈 P1 인벤토리, 흙 (18,220,51) / give @s + mine, 도구 생략",직접 실행 증거 없음. 브릿지 q318021_1 ACCEPT·DONE 확인. 기본 명령과 블록 모두 흙 1개를 지급했고 원본 흙이 유지됐다. 지급분과 시험 블록을 정리했다.,"/private/tmp/cbx-loot-qa/ · blocks.jpg, roundtrip.jpg, nativeMine.jpg, case52.jpg, restored.jpg"
+QA-04-053,4,loot,insert · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,고정 전리품을 주는 시험 엔티티와 태그가 확인되면 기본 /loot와 비교한다.,
+QA-04-054,4,loot,insert · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,"기본 명령이 blocks/dirt, entities/wither 테이블을 찾지 못했다. 유효한 고정 테이블 경로 필요.","/private/tmp/cbx-loot-qa/ · nativeTable.jpg, nativeTable2.jpg"
+QA-04-055,4,loot,insert · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,통과,"qalo 55 / 빈 상자 (12,220,51), 흙 (18,220,51) / insert + mine, 도구 생략",직접 실행 증거 없음. 브릿지 q318021_2 ACCEPT·DONE 확인. 기본 명령과 블록 모두 첫 슬롯에 흙 1개를 넣었고 원본 흙이 유지됐다. 상자와 시험 블록을 정리했다.,"/private/tmp/cbx-loot-qa/ · blocks.jpg, roundtrip.jpg, nativeChest.jpg, log55.jpg, case55.jpg, restored.jpg"
 QA-04-056,4,loot,replace block 수량 생략 · kill,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
 QA-04-057,4,loot,replace block 수량 생략 · loot table,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
 QA-04-058,4,loot,replace block 수량 생략 · mine,19–21,시험 전리품 팩,MakeCode 블록,슬롯·인벤토리·바닥 아이템으로 목적지별 결과 확인,미검증,,,
