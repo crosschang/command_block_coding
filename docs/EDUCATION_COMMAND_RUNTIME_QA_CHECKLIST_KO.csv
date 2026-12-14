@@ -147,13 +147,13 @@ QA-04-078,4,xp,양수 포인트,41,CBX QA · 생존 모드 · Education macOS 1.
 QA-04-079,4,xp,음수 포인트 검증,41,CBX QA · 생존 모드 · Education macOS 1.26.32,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,통과,"qaxpmore 79 / 생존, 레벨 0·3포인트 / XP -1 포인트, @s","기본 명령은 음수 포인트를 거절했고 확장은 XP_NEGATIVE_POINTS_UNSUPPORTED로 사전 거절했다. 추가 3포인트에서 레벨 0, 추가 1포인트에서 레벨 1이었다.","/private/tmp/cbx-loot-qa/ · xpNative79.jpg, xpBlock79Reject.jpg, xpBlock79.jpg, xpMoreBlocks.jpg, xpMoreRoundtrip.js, xpMoreRestored.jpg"
 QA-04-080,4,xp,양수 레벨,41,CBX QA · 생존 모드 · Education macOS 1.26.32,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,통과,"qaxpmore 80 / 생존, 레벨 0 / XP +2 레벨, @s",직접 실행 증거 없음. 브릿지 q300997_1 ACCEPT·DONE. 기본 명령과 블록 모두 정확히 레벨 2였다.,"/private/tmp/cbx-loot-qa/ · xpNative8081.jpg, xpBlock80.jpg, xpMoreBlocks.jpg, xpMoreRoundtrip.js, xpMoreRestored.jpg"
 QA-04-081,4,xp,음수 레벨,41,CBX QA · 생존 모드 · Education macOS 1.26.32,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,통과,"qaxpmore 81 / 생존, 레벨 3 / XP -1 레벨, @s",직접 실행 증거 없음. 브릿지 q300997_2 ACCEPT·DONE. 기본 명령과 블록 모두 정확히 레벨 2였다.,"/private/tmp/cbx-loot-qa/ · xpNative8081.jpg, xpBlock81.jpg, xpMoreBlocks.jpg, xpMoreRoundtrip.js, xpMoreRestored.jpg"
-QA-04-082,4,xp,대상 생략·명시,41,안정 QA 월드,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,미검증,,/list에서 플레이어 1명만 확인했다. 두 번째 시험 플레이어가 참가하면 대상 생략과 P2 명시를 대조한다.,/private/tmp/cbx-loot-qa/ · xpMorePlayers.jpg
-QA-04-083,4,recipe,give 지정,24,안정 QA 월드,MakeCode 블록,레시피 책 표시와 회수 확인,미검증,,,
-QA-04-084,4,recipe,take 지정,24,안정 QA 월드,MakeCode 블록,레시피 책 표시와 회수 확인,미검증,,,
+QA-04-082,4,xp,대상 생략·명시,41,CBX QA · UsedThis · Education macOS 1.26.32,MakeCode 블록,경험치 바·레벨 또는 의도한 검증 오류 확인,통과,"qa4xp 1·2 / P1·P2 레벨 0과 크리에이티브 / XP +1L, 대상 생략과 P2 지정","브릿지 q743531_1·2 ACCEPT·DONE. 직접 실행 증거 없음. 게임 선택자로 첫 실행은 P1만, 두 번째 실행은 P2만 레벨 1 확인. 기본 명령과 일치했고 두 플레이어 모두 레벨 0으로 복원. P2 클라이언트 화면은 수집하지 않았다.","/private/tmp/cbx-final-stage04/ · block082Self.jpg, block082P2.jpg"
+QA-04-083,4,recipe,give 지정,24,CBX QA · UsedThis · Education macOS 1.26.32,MakeCode 블록,레시피 책 표시와 회수 확인,통과,qa4state 83 / 나무 곡괭이 미해금·막대기 해금 / recipe give @s minecraft:wooden_pickaxe,브릿지 q743531_5 ACCEPT·DONE. 직접 실행 증거 없음. 기본 명령의 반복 결과로 나무 곡괭이와 막대기의 해금 상태를 확인했다. 나무 곡괭이는 084의 시작 상태로 사용한 뒤 회수했다.,"/private/tmp/cbx-final-stage04/ · recipeControl.jpg, block083.jpg"
+QA-04-084,4,recipe,take 지정,24,CBX QA · UsedThis · Education macOS 1.26.32,MakeCode 블록,레시피 책 표시와 회수 확인,통과,qa4state 84 / 두 레시피 해금 / recipe take @s minecraft:wooden_pickaxe,브릿지 q743531_6 ACCEPT·DONE. 직접 실행 증거 없음. 기본 명령의 반복 결과로 나무 곡괭이는 미해금이고 막대기는 해금을 유지함을 확인했다. 두 항목 모두 묶음 시작 상태로 돌아왔다.,/private/tmp/cbx-final-stage04/ · block084.jpg
 QA-04-085,4,recipe,give 전체,24,안정 QA 월드,MakeCode 블록,레시피 책 표시와 회수 확인,미검증,,,
 QA-04-086,4,recipe,take 전체,24,안정 QA 월드,MakeCode 블록,레시피 책 표시와 회수 확인,미검증,,,
-QA-04-087,4,gamemode,자기 변경,15,안정 QA 월드,MakeCode 블록,대상 게임 모드 확인 후 복원,미검증,,,
-QA-04-088,4,gamemode,대상 변경,15,안정 QA 월드,MakeCode 블록,대상 게임 모드 확인 후 복원,미검증,,,
+QA-04-087,4,gamemode,자기 변경,15,CBX QA · UsedThis · Education macOS 1.26.32,MakeCode 블록,대상 게임 모드 확인 후 복원,통과,"qa4state 87 / P1·P2 크리에이티브 / gamemode survival, 대상 생략",브릿지 q743531_3 ACCEPT·DONE. 직접 실행 증거 없음. 기본 명령과 같이 P1만 생존으로 바뀌었고 게임 선택자로 두 모드 확인. P1 크리에이티브 복원.,/private/tmp/cbx-final-stage04/ · block087.jpg
+QA-04-088,4,gamemode,대상 변경,15,CBX QA · UsedThis · Education macOS 1.26.32,MakeCode 블록,대상 게임 모드 확인 후 복원,통과,"qa4state 88 / P1·P2 크리에이티브 / gamemode survival, P2만 지정",브릿지 q743531_4 ACCEPT·DONE. 직접 실행 증거 없음. 기본 명령과 같이 P2만 생존으로 바뀌었고 P1은 크리에이티브 유지. 게임 선택자에서 확인 후 P2 크리에이티브 복원. P2 클라이언트 화면은 수집하지 않았다.,/private/tmp/cbx-final-stage04/ · block088.jpg
 QA-04-089,4,spawnpoint,대상 생략,31,안정 QA 월드,MakeCode 블록,시험 플레이어의 실제 재생성 위치 확인,미검증,,,
 QA-04-090,4,spawnpoint,선택자,31,안정 QA 월드,MakeCode 블록,시험 플레이어의 실제 재생성 위치 확인,미검증,,,
 QA-04-091,4,spawnpoint,플레이어 이름,31,안정 QA 월드,MakeCode 블록,시험 플레이어의 실제 재생성 위치 확인,미검증,,,
