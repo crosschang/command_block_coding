@@ -260,6 +260,7 @@ player.onChat("qa5context", function (test, variant) {
         player.say("QA-05-013 V0 RETURN")
     } else if (test == 14) {
         if (variant == 1) {
+            player.say("QA-05-014 V1 BEGIN")
             ExecuteOne.execute(
                 Command.executeEntityContext(
                     Command.ExecuteEntityContextMode.PositionedAs,
@@ -284,7 +285,9 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-014 V1 RETURN")
         } else if (variant == 2) {
+            player.say("QA-05-014 V2 BEGIN")
             ExecuteOne.execute(
                 Command.executeEntityContext(
                     Command.ExecuteEntityContextMode.PositionedAs,
@@ -312,6 +315,7 @@ player.onChat("qa5context", function (test, variant) {
                     )
                 )
             )
+            player.say("QA-05-014 V2 RETURN")
         }
     } else if (test == 15) {
         if (variant == 1) {
