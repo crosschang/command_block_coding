@@ -189,7 +189,7 @@ QA-05-023,5,execute,if/unless score matches,11–13,안정 브릿지,MakeCode �
 QA-05-024,5,execute,run 단독,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
 QA-05-025,5,execute,중첩 run,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
 QA-05-026,5,execute,다중 대상 실행,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
-QA-05-027,5,execute,C자형과 원블록 비교,11–13,안정 브릿지,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,미검증,,,
+QA-05-027,5,execute,C자형과 원블록 비교,11–13,CBX QA · UsedThis · Education macOS 1.26.32,MakeCode 블록,실행 대상과 좌표를 표식으로 비교. 조건은 참·거짓 양쪽과 뒤 명령의 실행 순서를 확인,조건부 통과,기본 qa5run 27 및 qa5shape_c·qa5shape_one / 추가 qa5chain·qa5order·qa5turn의 C자형·원블록 / 조건 점수 이름 qa5a,추가 조합 33회에서 기본 명령과 두 블록 형태의 점수·좌표가 일치했다. 정상적인 거짓 조건에서는 Preview의 AFTER까지 실행됐다. 따옴표 없는 if score #a는 기본 명령과 두 블록의 파싱 오류를 재현했다. 기본 조합에서 참·거짓 위치와 점수를 확인했다. 원블록 단일 위치 명령의 거짓 응답 q418322_2는 늦게 도착했으며 거치대를 제거하기 전에 ZERO_RESULT를 확인했다. 점수 이름 인용 오류를 조건부 통과 사유로 기록했다.,"/private/tmp/cbx-final-stage04/ · qa5027ScoreSyntax.jpg, qa5027CHAIN_T_C.jpg, qa5027CHAIN_T_O.jpg, qa5027ORDER_A_AT_O.jpg, qa5027ORDER_B_POS_O.jpg, qa5027TURN_Z_O.jpg, qa5027TURN_X_O.jpg, qa5027TURN_OFF_O.jpg, qa5027SAFE_T_O.jpg, qa5027SAFE_S_O.jpg, qa5027SerialLate.jpg, qa5027IsolatedPlaceOne.jpg, qa5027OneFinalScore.jpg, qa5027OneFinalSerial.jpg, qa5027OneFinalRestore.jpg"
 QA-05-028,5,scoreboard,objectives add,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
 QA-05-029,5,scoreboard,objectives remove,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
 QA-05-030,5,scoreboard,setdisplay sidebar,28–30,안정 QA 월드,MakeCode 블록,"가짜 플레이어 점수와 표시판, 조건 범위와 비교 결과 확인",미검증,,,
