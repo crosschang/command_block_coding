@@ -1,0 +1,931 @@
+// Reset #run before every invocation. Trace functions use Preview ordering.
+
+player.onChat("qa5if", function (test, variant) {
+    if (test == 17) {
+        ExecuteOne.execute(
+            Command.executeIfEntity(
+                Command.ExecutePolarity.If,
+                MCFunctionFields.targetSelector(
+                    MCFunctionFields.allEntities(
+                        MCFunctionFields.addTagFilter(
+                            "qa5_e1",
+                            false,
+                            MCFunctionFields.addNumberCondition(
+                                MCFunctionFields.SelectorNumberConditionType.Count,
+                                1,
+                                MCFunctionFields.noSelectorCondition()
+                            )
+                        )
+                    )
+                ),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 18) {
+        ExecuteOne.execute(
+            Command.executeIfBlockStates(
+                Command.ExecutePolarity.If,
+                MCFunctionPositionFields.absolute(14, 220, 61),
+                MCFunctionBlockLibrary.custom("minecraft:stone"),
+                MCFunctionBlockStateFields.none(),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 19) {
+        ExecuteOne.execute(
+            Command.executeIfBlockStates(
+                Command.ExecutePolarity.If,
+                MCFunctionPositionFields.absolute(14, 220, 61),
+                MCFunctionBlockLibrary.custom("minecraft:oak_log"),
+                MCFunctionBlockStateFields.text("pillar_axis", "x", MCFunctionBlockStateFields.none()),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 20) {
+        ExecuteOne.execute(
+            Command.executeIfBlocks(
+                Command.ExecutePolarity.If,
+                MCFunctionPositionFields.absolute(14, 220, 65),
+                MCFunctionPositionFields.absolute(16, 220, 65),
+                MCFunctionPositionFields.absolute(20, 220, 65),
+                Command.ExecuteScanChoice.All,
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 21) {
+        ExecuteOne.execute(
+            Command.executeIfBlocks(
+                Command.ExecutePolarity.If,
+                MCFunctionPositionFields.absolute(14, 220, 65),
+                MCFunctionPositionFields.absolute(16, 220, 65),
+                MCFunctionPositionFields.absolute(20, 220, 65),
+                Command.ExecuteScanChoice.Masked,
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 22) {
+        if (variant == 1) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.If,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.Greater,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        } else if (variant == 2) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.If,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.Equal,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        } else if (variant == 3) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.If,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.Less,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        } else if (variant == 4) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.If,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.LessOrEqual,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        } else if (variant == 5) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.If,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.GreaterOrEqual,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        }
+    } else if (test == 23) {
+        ExecuteOne.execute(
+            Command.executeIfScore(
+                Command.ExecutePolarity.If,
+                Command.scoreboardFakePlayer("#a"),
+                "qa5_cond",
+                MCFunctionFields.rangeMinMax(5, 10),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    }
+})
+
+player.onChat("qa5unless", function (test, variant) {
+    if (test == 17) {
+        ExecuteOne.execute(
+            Command.executeIfEntity(
+                Command.ExecutePolarity.Unless,
+                MCFunctionFields.targetSelector(
+                    MCFunctionFields.allEntities(
+                        MCFunctionFields.addTagFilter(
+                            "qa5_e1",
+                            false,
+                            MCFunctionFields.addNumberCondition(
+                                MCFunctionFields.SelectorNumberConditionType.Count,
+                                1,
+                                MCFunctionFields.noSelectorCondition()
+                            )
+                        )
+                    )
+                ),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 18) {
+        ExecuteOne.execute(
+            Command.executeIfBlockStates(
+                Command.ExecutePolarity.Unless,
+                MCFunctionPositionFields.absolute(14, 220, 61),
+                MCFunctionBlockLibrary.custom("minecraft:stone"),
+                MCFunctionBlockStateFields.none(),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 19) {
+        ExecuteOne.execute(
+            Command.executeIfBlockStates(
+                Command.ExecutePolarity.Unless,
+                MCFunctionPositionFields.absolute(14, 220, 61),
+                MCFunctionBlockLibrary.custom("minecraft:oak_log"),
+                MCFunctionBlockStateFields.text("pillar_axis", "x", MCFunctionBlockStateFields.none()),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 20) {
+        ExecuteOne.execute(
+            Command.executeIfBlocks(
+                Command.ExecutePolarity.Unless,
+                MCFunctionPositionFields.absolute(14, 220, 65),
+                MCFunctionPositionFields.absolute(16, 220, 65),
+                MCFunctionPositionFields.absolute(20, 220, 65),
+                Command.ExecuteScanChoice.All,
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 21) {
+        ExecuteOne.execute(
+            Command.executeIfBlocks(
+                Command.ExecutePolarity.Unless,
+                MCFunctionPositionFields.absolute(14, 220, 65),
+                MCFunctionPositionFields.absolute(16, 220, 65),
+                MCFunctionPositionFields.absolute(20, 220, 65),
+                Command.ExecuteScanChoice.Masked,
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 22) {
+        if (variant == 1) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.Unless,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.Greater,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        } else if (variant == 2) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.Unless,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.Equal,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        } else if (variant == 3) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.Unless,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.Less,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        } else if (variant == 4) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.Unless,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.LessOrEqual,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        } else if (variant == 5) {
+            ExecuteOne.execute(
+                Command.executeIfScoreCompare(
+                    Command.ExecutePolarity.Unless,
+                    Command.scoreboardFakePlayer("#a"),
+                    "qa5_cond",
+                    Command.ExecuteCompareChoice.GreaterOrEqual,
+                    Command.scoreboardFakePlayer("#b"),
+                    "qa5_cond",
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        }
+    } else if (test == 23) {
+        ExecuteOne.execute(
+            Command.executeIfScore(
+                Command.ExecutePolarity.Unless,
+                Command.scoreboardFakePlayer("#a"),
+                "qa5_cond",
+                MCFunctionFields.rangeMinMax(5, 10),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    }
+})
+
+player.onChat("qa5run", function (test, variant) {
+    if (test == 24) {
+        ExecuteOne.execute(
+            Command.executeEnd(),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    } else if (test == 25) {
+        ExecuteOne.execute(
+            Command.executeAs(
+                MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())),
+                Command.executeEnd()
+            ),
+            ExecuteOne.command(
+                Command.executeIfEntity(
+                    Command.ExecutePolarity.If,
+                    MCFunctionFields.targetSelector(
+                        MCFunctionFields.allEntities(
+                            MCFunctionFields.addTagFilter(
+                                "qa5_e1",
+                                false,
+                                MCFunctionFields.addNumberCondition(
+                                    MCFunctionFields.SelectorNumberConditionType.Count,
+                                    1,
+                                    MCFunctionFields.noSelectorCondition()
+                                )
+                            )
+                        )
+                    ),
+                    Command.executeEnd()
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        )
+    } else if (test == 26) {
+        if (variant == 1) {
+            ExecuteOne.execute(
+                Command.executeAs(
+                    MCFunctionFields.targetSelector(
+                        MCFunctionFields.allEntities(
+                            MCFunctionFields.addTagFilter("qa5_many", false, MCFunctionFields.noSelectorCondition())
+                        )
+                    ),
+                    Command.executeAt(
+                        MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())),
+                        Command.executeEnd()
+                    )
+                ),
+                MCFunctionExecuteRun.setblock(
+                    MCFunctionPositionFields.relative(0, 1, 0),
+                    MCFunctionBlockLibrary.custom("minecraft:gold_block"),
+                    MCFunctionBlockStateFields.none()
+                )
+            )
+        } else if (variant == 2) {
+            ExecuteOne.execute(
+                Command.executeAs(
+                    MCFunctionFields.targetSelector(
+                        MCFunctionFields.allEntities(
+                            MCFunctionFields.addTagFilter("qa5_many", false, MCFunctionFields.noSelectorCondition())
+                        )
+                    ),
+                    Command.executeAt(
+                        MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())),
+                        Command.executeEnd()
+                    )
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        }
+    } else if (test == 27) {
+        if (variant == 1) {
+            ExecuteC.execute(function () {
+                ExecuteC.asEntity(
+                    MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()))
+                )
+                ExecuteC.atEntity(
+                    MCFunctionFields.targetSelector(
+                        MCFunctionFields.allEntities(
+                            MCFunctionFields.addTagFilter(
+                                "qa5_e1",
+                                false,
+                                MCFunctionFields.addNumberCondition(
+                                    MCFunctionFields.SelectorNumberConditionType.Count,
+                                    1,
+                                    MCFunctionFields.noSelectorCondition()
+                                )
+                            )
+                        )
+                    )
+                )
+                ExecuteC.ifEntity(
+                    Command.ExecutePolarity.If,
+                    MCFunctionFields.targetSelector(
+                        MCFunctionFields.allEntities(
+                            MCFunctionFields.addTagFilter(
+                                "qa5_e2",
+                                false,
+                                MCFunctionFields.addNumberCondition(
+                                    MCFunctionFields.SelectorNumberConditionType.Count,
+                                    1,
+                                    MCFunctionFields.noSelectorCondition()
+                                )
+                            )
+                        )
+                    )
+                )
+                ExecuteC.run(
+                    MCFunctionExecuteRun.setblock(
+                        MCFunctionPositionFields.relative(0, 1, 0),
+                        MCFunctionBlockLibrary.custom("minecraft:gold_block"),
+                        MCFunctionBlockStateFields.none()
+                    )
+                )
+            })
+        } else if (variant == 2) {
+            ExecuteOne.execute(
+                Command.executeAs(
+                    MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())),
+                    Command.executeAt(
+                        MCFunctionFields.targetSelector(
+                            MCFunctionFields.allEntities(
+                                MCFunctionFields.addTagFilter(
+                                    "qa5_e1",
+                                    false,
+                                    MCFunctionFields.addNumberCondition(
+                                        MCFunctionFields.SelectorNumberConditionType.Count,
+                                        1,
+                                        MCFunctionFields.noSelectorCondition()
+                                    )
+                                )
+                            )
+                        ),
+                        Command.executeIfEntity(
+                            Command.ExecutePolarity.If,
+                            MCFunctionFields.targetSelector(
+                                MCFunctionFields.allEntities(
+                                    MCFunctionFields.addTagFilter(
+                                        "qa5_e2",
+                                        false,
+                                        MCFunctionFields.addNumberCondition(
+                                            MCFunctionFields.SelectorNumberConditionType.Count,
+                                            1,
+                                            MCFunctionFields.noSelectorCondition()
+                                        )
+                                    )
+                                )
+                            ),
+                            Command.executeEnd()
+                        )
+                    )
+                ),
+                MCFunctionExecuteRun.setblock(
+                    MCFunctionPositionFields.relative(0, 1, 0),
+                    MCFunctionBlockLibrary.custom("minecraft:gold_block"),
+                    MCFunctionBlockStateFields.none()
+                )
+            )
+        } else if (variant == 3) {
+            ExecuteC.execute(function () {
+                ExecuteC.asEntity(
+                    MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()))
+                )
+                ExecuteC.atEntity(
+                    MCFunctionFields.targetSelector(
+                        MCFunctionFields.allEntities(
+                            MCFunctionFields.addTagFilter(
+                                "qa5_e1",
+                                false,
+                                MCFunctionFields.addNumberCondition(
+                                    MCFunctionFields.SelectorNumberConditionType.Count,
+                                    1,
+                                    MCFunctionFields.noSelectorCondition()
+                                )
+                            )
+                        )
+                    )
+                )
+                ExecuteC.ifEntity(
+                    Command.ExecutePolarity.If,
+                    MCFunctionFields.targetSelector(
+                        MCFunctionFields.allEntities(
+                            MCFunctionFields.addTagFilter(
+                                "qa5_e2",
+                                false,
+                                MCFunctionFields.addNumberCondition(
+                                    MCFunctionFields.SelectorNumberConditionType.Count,
+                                    1,
+                                    MCFunctionFields.noSelectorCondition()
+                                )
+                            )
+                        )
+                    )
+                )
+                ExecuteC.run(
+                    MCFunctionExecuteRun.scoreboard(
+                        Command.scoreboardPlayersScore(
+                            Command.ScoreboardNumberMode.Add,
+                            Command.scoreboardFakePlayer("#run"),
+                            "qa5_runs",
+                            1
+                        )
+                    )
+                )
+            })
+        } else if (variant == 4) {
+            ExecuteOne.execute(
+                Command.executeAs(
+                    MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())),
+                    Command.executeAt(
+                        MCFunctionFields.targetSelector(
+                            MCFunctionFields.allEntities(
+                                MCFunctionFields.addTagFilter(
+                                    "qa5_e1",
+                                    false,
+                                    MCFunctionFields.addNumberCondition(
+                                        MCFunctionFields.SelectorNumberConditionType.Count,
+                                        1,
+                                        MCFunctionFields.noSelectorCondition()
+                                    )
+                                )
+                            )
+                        ),
+                        Command.executeIfEntity(
+                            Command.ExecutePolarity.If,
+                            MCFunctionFields.targetSelector(
+                                MCFunctionFields.allEntities(
+                                    MCFunctionFields.addTagFilter(
+                                        "qa5_e2",
+                                        false,
+                                        MCFunctionFields.addNumberCondition(
+                                            MCFunctionFields.SelectorNumberConditionType.Count,
+                                            1,
+                                            MCFunctionFields.noSelectorCondition()
+                                        )
+                                    )
+                                )
+                            ),
+                            Command.executeEnd()
+                        )
+                    )
+                ),
+                MCFunctionExecuteRun.scoreboard(
+                    Command.scoreboardPlayersScore(
+                        Command.ScoreboardNumberMode.Add,
+                        Command.scoreboardFakePlayer("#run"),
+                        "qa5_runs",
+                        1
+                    )
+                )
+            )
+        }
+    }
+})
+
+FunctionFile.define("qa5if17", function () {
+    Command.say("qa5if17 BEFORE")
+    ExecuteOne.execute(
+        Command.executeIfEntity(
+            Command.ExecutePolarity.If,
+            MCFunctionFields.targetSelector(
+                MCFunctionFields.allEntities(
+                    MCFunctionFields.addTagFilter(
+                        "qa5_e1",
+                        false,
+                        MCFunctionFields.addNumberCondition(
+                            MCFunctionFields.SelectorNumberConditionType.Count,
+                            1,
+                            MCFunctionFields.noSelectorCondition()
+                        )
+                    )
+                )
+            ),
+            Command.executeEnd()
+        ),
+        MCFunctionExecuteRun.scoreboard(
+            Command.scoreboardPlayersScore(
+                Command.ScoreboardNumberMode.Add,
+                Command.scoreboardFakePlayer("#run"),
+                "qa5_runs",
+                1
+            )
+        )
+    )
+    Command.say("qa5if17 AFTER")
+})
+
+FunctionFile.define("qa5unless17", function () {
+    Command.say("qa5unless17 BEFORE")
+    ExecuteOne.execute(
+        Command.executeIfEntity(
+            Command.ExecutePolarity.Unless,
+            MCFunctionFields.targetSelector(
+                MCFunctionFields.allEntities(
+                    MCFunctionFields.addTagFilter(
+                        "qa5_e1",
+                        false,
+                        MCFunctionFields.addNumberCondition(
+                            MCFunctionFields.SelectorNumberConditionType.Count,
+                            1,
+                            MCFunctionFields.noSelectorCondition()
+                        )
+                    )
+                )
+            ),
+            Command.executeEnd()
+        ),
+        MCFunctionExecuteRun.scoreboard(
+            Command.scoreboardPlayersScore(
+                Command.ScoreboardNumberMode.Add,
+                Command.scoreboardFakePlayer("#run"),
+                "qa5_runs",
+                1
+            )
+        )
+    )
+    Command.say("qa5unless17 AFTER")
+})
+
+FunctionFile.define("qa5nested", function () {
+    Command.say("qa5nested BEFORE")
+    ExecuteOne.execute(
+        Command.executeAs(
+            MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())),
+            Command.executeEnd()
+        ),
+        ExecuteOne.command(
+            Command.executeIfEntity(
+                Command.ExecutePolarity.If,
+                MCFunctionFields.targetSelector(
+                    MCFunctionFields.allEntities(
+                        MCFunctionFields.addTagFilter(
+                            "qa5_e1",
+                            false,
+                            MCFunctionFields.addNumberCondition(
+                                MCFunctionFields.SelectorNumberConditionType.Count,
+                                1,
+                                MCFunctionFields.noSelectorCondition()
+                            )
+                        )
+                    )
+                ),
+                Command.executeEnd()
+            ),
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    )
+    Command.say("qa5nested AFTER")
+})
+
+FunctionFile.define("qa5shape_c", function () {
+    Command.say("qa5shape_c BEFORE")
+    ExecuteC.execute(function () {
+        ExecuteC.asEntity(
+            MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()))
+        )
+        ExecuteC.atEntity(
+            MCFunctionFields.targetSelector(
+                MCFunctionFields.allEntities(
+                    MCFunctionFields.addTagFilter(
+                        "qa5_e1",
+                        false,
+                        MCFunctionFields.addNumberCondition(
+                            MCFunctionFields.SelectorNumberConditionType.Count,
+                            1,
+                            MCFunctionFields.noSelectorCondition()
+                        )
+                    )
+                )
+            )
+        )
+        ExecuteC.ifEntity(
+            Command.ExecutePolarity.If,
+            MCFunctionFields.targetSelector(
+                MCFunctionFields.allEntities(
+                    MCFunctionFields.addTagFilter(
+                        "qa5_e2",
+                        false,
+                        MCFunctionFields.addNumberCondition(
+                            MCFunctionFields.SelectorNumberConditionType.Count,
+                            1,
+                            MCFunctionFields.noSelectorCondition()
+                        )
+                    )
+                )
+            )
+        )
+        ExecuteC.run(
+            MCFunctionExecuteRun.scoreboard(
+                Command.scoreboardPlayersScore(
+                    Command.ScoreboardNumberMode.Add,
+                    Command.scoreboardFakePlayer("#run"),
+                    "qa5_runs",
+                    1
+                )
+            )
+        )
+    })
+    Command.say("qa5shape_c AFTER")
+})
+
+FunctionFile.define("qa5shape_one", function () {
+    Command.say("qa5shape_one BEFORE")
+    ExecuteOne.execute(
+        Command.executeAs(
+            MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())),
+            Command.executeAt(
+                MCFunctionFields.targetSelector(
+                    MCFunctionFields.allEntities(
+                        MCFunctionFields.addTagFilter(
+                            "qa5_e1",
+                            false,
+                            MCFunctionFields.addNumberCondition(
+                                MCFunctionFields.SelectorNumberConditionType.Count,
+                                1,
+                                MCFunctionFields.noSelectorCondition()
+                            )
+                        )
+                    )
+                ),
+                Command.executeIfEntity(
+                    Command.ExecutePolarity.If,
+                    MCFunctionFields.targetSelector(
+                        MCFunctionFields.allEntities(
+                            MCFunctionFields.addTagFilter(
+                                "qa5_e2",
+                                false,
+                                MCFunctionFields.addNumberCondition(
+                                    MCFunctionFields.SelectorNumberConditionType.Count,
+                                    1,
+                                    MCFunctionFields.noSelectorCondition()
+                                )
+                            )
+                        )
+                    ),
+                    Command.executeEnd()
+                )
+            )
+        ),
+        MCFunctionExecuteRun.scoreboard(
+            Command.scoreboardPlayersScore(
+                Command.ScoreboardNumberMode.Add,
+                Command.scoreboardFakePlayer("#run"),
+                "qa5_runs",
+                1
+            )
+        )
+    )
+    Command.say("qa5shape_one AFTER")
+})
