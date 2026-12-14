@@ -248,6 +248,7 @@ player.onChat("qa5context", function (test, variant) {
             player.say("QA-05-012 V2 RETURN")
         }
     } else if (test == 13) {
+        player.say("QA-05-013 V0 BEGIN")
         ExecuteOne.execute(
             Command.executePositioned(MCFunctionPositionFields.absolute(22, 220, 51), Command.executeEnd()),
             MCFunctionExecuteRun.setblock(
@@ -256,6 +257,7 @@ player.onChat("qa5context", function (test, variant) {
                 MCFunctionBlockStateFields.none()
             )
         )
+        player.say("QA-05-013 V0 RETURN")
     } else if (test == 14) {
         if (variant == 1) {
             ExecuteOne.execute(
