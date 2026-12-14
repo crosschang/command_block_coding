@@ -32,6 +32,7 @@ player.onChat("qa5context", function (test, variant) {
         player.say("QA-05-006 RETURN")
     } else if (test == 7) {
         if (variant == 1) {
+            player.say("QA-05-007 V1 BEGIN")
             ExecuteOne.execute(
                 Command.executeAt(
                     MCFunctionFields.targetSelector(
@@ -55,7 +56,9 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-007 V1 RETURN")
         } else if (variant == 2) {
+            player.say("QA-05-007 V2 BEGIN")
             ExecuteOne.execute(
                 Command.executeAt(
                     MCFunctionFields.targetSelector(
@@ -82,9 +85,11 @@ player.onChat("qa5context", function (test, variant) {
                     )
                 )
             )
+            player.say("QA-05-007 V2 RETURN")
         }
     } else if (test == 8) {
         if (variant == 1) {
+            player.say("QA-05-008 V1 BEGIN")
             ExecuteOne.execute(
                 Command.executePositioned(
                     MCFunctionPositionFields.absolute(14.75, 222, 51),
@@ -96,7 +101,9 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-008 V1 RETURN")
         } else if (variant == 2) {
+            player.say("QA-05-008 V2 BEGIN")
             ExecuteOne.execute(
                 Command.executePositioned(MCFunctionPositionFields.absolute(14.75, 222, 51), Command.executeEnd()),
                 MCFunctionExecuteRun.setblock(
@@ -105,9 +112,11 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-008 V2 RETURN")
         }
     } else if (test == 9) {
         if (variant == 1) {
+            player.say("QA-05-009 V1 BEGIN")
             ExecuteOne.execute(
                 Command.executeAnchored(Command.ExecuteAnchorChoice.Feet, Command.executeEnd()),
                 MCFunctionExecuteRun.setblock(
@@ -116,7 +125,9 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-009 V1 RETURN")
         } else if (variant == 2) {
+            player.say("QA-05-009 V2 BEGIN")
             ExecuteOne.execute(
                 Command.executeAnchored(Command.ExecuteAnchorChoice.Eyes, Command.executeEnd()),
                 MCFunctionExecuteRun.setblock(
@@ -125,8 +136,10 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-009 V2 RETURN")
         }
     } else if (test == 10) {
+        player.say("QA-05-010 V0 BEGIN")
         ExecuteOne.execute(
             Command.executePositioned(
                 MCFunctionPositionFields.absolute(14, 220, 51),
@@ -141,8 +154,10 @@ player.onChat("qa5context", function (test, variant) {
                 MCFunctionBlockStateFields.none()
             )
         )
+        player.say("QA-05-010 V0 RETURN")
     } else if (test == 11) {
         if (variant == 1) {
+            player.say("QA-05-011 V1 BEGIN")
             ExecuteOne.execute(
                 Command.executePositioned(
                     MCFunctionPositionFields.absolute(14, 220, 51),
@@ -170,7 +185,9 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-011 V1 RETURN")
         } else if (variant == 2) {
+            player.say("QA-05-011 V2 BEGIN")
             ExecuteOne.execute(
                 Command.executePositioned(
                     MCFunctionPositionFields.absolute(14, 220, 51),
@@ -198,6 +215,7 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-011 V2 RETURN")
         }
     } else if (test == 12) {
         if (variant == 1) {
