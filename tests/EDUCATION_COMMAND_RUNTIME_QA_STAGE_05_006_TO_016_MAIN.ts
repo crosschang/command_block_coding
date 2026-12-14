@@ -2,6 +2,7 @@
 
 player.onChat("qa5context", function (test, variant) {
     if (test == 6) {
+        player.say("QA-05-006 BEGIN")
         ExecuteOne.execute(
             Command.executeAs(
                 MCFunctionFields.targetSelector(
@@ -28,6 +29,7 @@ player.onChat("qa5context", function (test, variant) {
                 )
             )
         )
+        player.say("QA-05-006 RETURN")
     } else if (test == 7) {
         if (variant == 1) {
             ExecuteOne.execute(
