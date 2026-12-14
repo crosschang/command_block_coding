@@ -219,10 +219,11 @@ player.onChat("qa5context", function (test, variant) {
         }
     } else if (test == 12) {
         if (variant == 1) {
+            player.say("QA-05-012 V1 BEGIN")
             ExecuteOne.execute(
                 Command.executeIn(
                     Command.ExecuteDimensionChoice.Nether,
-                    Command.executePositioned(MCFunctionPositionFields.absolute(14, 70, 51), Command.executeEnd())
+                    Command.executePositioned(MCFunctionPositionFields.absolute(14, 102, 51), Command.executeEnd())
                 ),
                 MCFunctionExecuteRun.setblock(
                     MCFunctionPositionFields.relative(0, 0, 0),
@@ -230,11 +231,13 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-012 V1 RETURN")
         } else if (variant == 2) {
+            player.say("QA-05-012 V2 BEGIN")
             ExecuteOne.execute(
                 Command.executeIn(
                     Command.ExecuteDimensionChoice.Overworld,
-                    Command.executePositioned(MCFunctionPositionFields.absolute(14, 70, 51), Command.executeEnd())
+                    Command.executePositioned(MCFunctionPositionFields.absolute(14, 102, 51), Command.executeEnd())
                 ),
                 MCFunctionExecuteRun.setblock(
                     MCFunctionPositionFields.relative(0, 0, 0),
@@ -242,6 +245,7 @@ player.onChat("qa5context", function (test, variant) {
                     MCFunctionBlockStateFields.none()
                 )
             )
+            player.say("QA-05-012 V2 RETURN")
         }
     } else if (test == 13) {
         ExecuteOne.execute(
