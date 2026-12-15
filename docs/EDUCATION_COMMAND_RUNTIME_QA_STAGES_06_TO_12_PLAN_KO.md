@@ -112,7 +112,14 @@ P와 Q의 접속 로그, 팩 목록과 버전, 실제 월드 시간, 대상 차�
 기존 `UsedThis`의 `qa6state 19 0`과 `CBX QA`의 기본 `/gamerule` 전체 목록을 대조했다. 기본 개별 조회에 값을 생략하면 구문 오류가 나서 전체 목록을 대조 기준으로 썼다.
 
 - 안정판 실패. 기본 명령으로 설정한 `everyone`과 `off`가 각각 전체 목록에 표시됐다. 블록은 두 상태에서 모두 `GAMERULE_QUERY_API_UNAVAILABLE playerwaypoints`와 `ACK_ERROR`를 반환했다.
-- 활성 서버 팩 목록에서 안정 브릿지를 확인했다. 베타 브릿지 비교는 미검증이다. 원래 값 `everyone`을 복원하고 기본 목록으로 확인했다.
+- 활성 서버 팩 목록에서 안정 브릿지를 확인했다. 베타 브릿지 비교는 추후 별도 검증으로 남겼다. 원래 값 `everyone`을 복원하고 기본 목록으로 확인했다.
+
+#### QA-06-020 MakeCode 게임 규칙 값 읽기 결과 · 2026-12-15
+
+기존 `UsedThis`의 `qa6state 20 1`과 `qa6state 20 2`를 기존 `CBX QA`에서 실행했다. 조회 브릿지 응답을 MakeCode의 `QueryReadback`으로 읽고 기본 게임 명령과 대조했다.
+
+- 통과. MakeCode에서 `doDaylightCycle=true`, `false`와 `randomTickSpeed=0`을 각각 실제 값으로 읽었다. 세 값이 게임 기본 조회와 일치했다. 게임 규칙 조회 회귀 시험 25개도 통과했다.
+- `doDaylightCycle=true`, `randomTickSpeed=1`로 원복하고 기본 명령으로 재확인했다.
 
 ### 날씨 조회
 
