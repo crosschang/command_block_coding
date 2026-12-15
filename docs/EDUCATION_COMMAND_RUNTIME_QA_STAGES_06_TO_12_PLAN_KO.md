@@ -99,6 +99,14 @@ P와 Q의 접속 로그, 팩 목록과 버전, 실제 월드 시간, 대상 차�
 - 블록 출력에는 `playerWaypoints`, `locatorbar`, `codeBuilder`, `cloudSave`가 없었다. 기본 목록에서 `playerWaypoints=everyone`이고 나머지 세 항목은 `true`였다. 개별 조회 동작은 해당 후속 케이스에서 확인한다.
 - 조회 전후 기본 규칙 목록과 값은 같았다. 편집기 전환 중 클릭이 게임으로 들어가 시험장 바닥이 손상됐고, 사용자가 복구한 뒤 조회를 재개했다.
 
+#### QA-06-017~018 게임 규칙 값 조회 결과 · 2026-12-15
+
+기존 `CBX QA`와 `UsedThis`에 [시험 코드](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_06_017_TO_026_MAIN.ts)를 적용하고 블록에서 JavaScript로 돌아왔을 때 조회 호출이 유지됐음을 확인했다.
+
+- `017` 통과. `doDaylightCycle`의 `true`·`false`가 기본 명령과 블록에서 일치했다.
+- `018` 통과. `randomTickSpeed`의 `1`·`3`이 기본 명령과 블록에서 일치했다.
+- 네 요청의 브릿지 `DONE`을 확인했다. `doDaylightCycle=true`, `randomTickSpeed=1`로 복원한 뒤 기본 명령으로 대조했다.
+
 ### 날씨 조회
 
 | 케이스 | 명령과 분기 | 시작 상태 | 블록 입력 | 예상 결과 | 원복 |
