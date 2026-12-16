@@ -623,6 +623,19 @@ Minecraft Education macOS 1.26.32의 기존 `CBX QA`와 `UsedThis`, 확장 v0.0.
 
 영상·비교 프레임·로그는 `ProjectSrc/QA_Evidence/2026-12-16-stage08-particle-056/`에 보관했다.
 
+### 8단계 8번 묶음 · QA-08-057·058 실게임 결과 · 2026-12-16
+
+기존 `CBX QA`, `UsedThis`, Minecraft Education macOS 1.26.32, 확장 v0.0.30과 안정 브릿지 v0.0.11에서 검증했다. 내장 알레이 춤 리소스를 사용했다. 발판 위 공기 45칸을 확인한 뒤 임시 유리 칸막이 안에 대상 알레이 `QA8_ANIM_M`과 대조 알레이 `QA8_ANIM_Q`를 같은 화면에 뒀다. 대상만 `cbx_qa8_anim_m` 태그로 지정하고 각 회차마다 새 대상으로 교체했다.
+
+| 케이스 | 입력 | 관찰 | 판정 |
+| --- | --- | --- | --- |
+| `QA-08-057` | `qa8visual 57` · `animation.allay.dance` | 기본 명령과 MakeCode에서 대상 알레이의 기울고 도는 춤 자세를 확인했다. 대조 알레이는 평소 날갯짓을 유지했다. | 통과 |
+| `QA-08-058` | `qa8visual 58` · 상태 `default`, 전환 `0.5`초, 종료 조건 `query.anim_time > 3.0`, 컨트롤러 `controller.animation.allay.dancing` | 같은 옵션을 넣은 기본 명령과 MakeCode에서 대상의 동작을 확인했다. 종료 조건을 `0.0`으로 바꾼 추가 기본 명령 대조까지 녹화했다. 녹화에서 상태 전환과 0.5초 블렌드, 3초 조건에 따른 정확한 종료 시점을 각각 판정하기 어려웠다. | 조건부 통과 |
+
+기본 명령은 클라이언트에 애니메이션 요청을 전송했다고 표시했다. MakeCode 두 입력 모두 브릿지 `P402H DONE`과 `native_command` 완료를 받았다. 두 알레이와 유리 43개를 제거했다. 처음과 같은 공기 45칸을 대조하고 대상과 대조 알레이가 검색되지 않는 것을 확인한 뒤 일반 시점으로 돌아왔다.
+
+녹화 3개와 비교 프레임·로그는 `ProjectSrc/QA_Evidence/2026-12-16-stage08-allay-animation/`에 보관했다.
+
 ### 8단계 9번 묶음 실게임 결과 · 2026-12-16
 
 기존 `CBX QA`와 `UsedThis`, Minecraft Education macOS 1.26.32, 확장 v0.0.30과 안정 브릿지 v0.0.11에서 실행했다. 음량 설정은 시험 중 그대로 뒀고 `nl1`의 게임 오디오를 녹음했다. `nl15`는 대상 지정 대조에 접속했다. [QA JavaScript](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_08_BATCH_09_MAIN.ts)의 채팅 이벤트는 두 숫자 인수를 받는다. 한 인수로 입력한 초기 실행은 MakeCode가 인수 개수 경고를 표시했고 브릿지 요청은 완료했다. 다음 시험에서는 변형 번호가 없는 경우에도 `0`을 붙인다.
