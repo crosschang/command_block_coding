@@ -615,6 +615,14 @@ Minecraft Education macOS 1.26.32의 기존 `CBX QA`와 `UsedThis`, 확장 v0.0.
 
 영상과 확대 프레임, 로그는 `ProjectSrc/QA_Evidence/2026-12-16-stage08-particle-055/`에 보관했다.
 
+### 8단계 8번 묶음 · QA-08-056 실게임 결과 · 2026-12-16
+
+기존 `CBX QA`와 `UsedThis`에서 `qa8visual 56`을 실행했다. 호스트 위치 A는 `(16.5, 220, 53.5)`, 입자 위치 B는 `(21.5, 221, 52.5)`였다. 두 지점이 보이도록 자유 시점을 고정하고 같은 장면에서 기본 `/particle minecraft:basic_flame_particle 21.5 221 52.5`와 MakeCode를 녹화했다.
+
+두 방식 모두 B에서만 불꽃이 나타났다가 사라졌고 A에는 불꽃이 보이지 않았다. 영상에서 기본 명령 약 3.3초, MakeCode 약 14초 프레임에 불꽃이 보인다. MakeCode의 `P402H DONE`과 `native_command` 완료를 확인해 **통과**로 판정했다. 호스트 위치를 유지했고 `/camera @s clear`로 일반 시점에 복귀했다. `057~058`은 실행하지 않았다.
+
+영상·비교 프레임·로그는 `ProjectSrc/QA_Evidence/2026-12-16-stage08-particle-056/`에 보관했다.
+
 ### 8단계 9번 묶음 실게임 결과 · 2026-12-16
 
 기존 `CBX QA`와 `UsedThis`, Minecraft Education macOS 1.26.32, 확장 v0.0.30과 안정 브릿지 v0.0.11에서 실행했다. 음량 설정은 시험 중 그대로 뒀고 `nl1`의 게임 오디오를 녹음했다. `nl15`는 대상 지정 대조에 접속했다. [QA JavaScript](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_08_BATCH_09_MAIN.ts)의 채팅 이벤트는 두 숫자 인수를 받는다. 한 인수로 입력한 초기 실행은 MakeCode가 인수 개수 경고를 표시했고 브릿지 요청은 완료했다. 다음 시험에서는 변형 번호가 없는 경우에도 `0`을 붙인다.
