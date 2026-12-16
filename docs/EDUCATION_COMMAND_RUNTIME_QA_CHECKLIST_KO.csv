@@ -334,15 +334,15 @@ QA-08-063,8,music,play,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨
 QA-08-064,8,music,queue,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,통과,qa8audio 63 0 재생 중 qa8audio 64 0 · music queue record.cat 1 0 play_once,브릿지 완료. Record 11이 끝난 뒤 Cat이 시작됐다. 후기 녹음의 13.1초 지점에서 별도로 녹음한 Cat 첫 구간과 파형이 일치했으며 파형 상관계수는 0.88이었다. 마지막에 음악을 정지했다.,batch9-064-retry.wav · batch9-064-retry-log.jpg
 QA-08-065,8,music,stop,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,통과,qa8audio 63 0·90 2 뒤 qa8audio 65 0 · music stop 0,"브릿지 완료. 기본 명령과 MakeCode 모두 음악 정지 뒤 Blocks 효과음이 계속 들렸고, 같은 소리 ID를 지정해 정지하자 배경 수준으로 돌아왔다.",batch9-065-retry.wav · batch9-065-retry-log.jpg
 QA-08-066,8,music,volume,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,통과,qa8audio 63 0 뒤 qa8audio 66 0·66 1 · music volume 0.2·1,브릿지 완료. 같은 음악을 재생 중 볼륨을 낮추자 녹음의 RMS가 약 325에서 77로 감소했고 1에서 약 326으로 회복했다. 음악을 정지했다.,batch9-066-retry.wav · batch9-066-retry-log.jpg
-QA-08-067,8,inputpermission,set 제한,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
-QA-08-068,8,inputpermission,set 복원,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
-QA-08-069,8,inputpermission,query 상태 생략,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
-QA-08-070,8,inputpermission,query 상태 명시,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
-QA-08-071,8,controlscheme,set,9,안정 QA 월드,MakeCode 블록,조작 변화와 복원 확인,미검증,,,
-QA-08-072,8,controlscheme,clear,9,안정 QA 월드,MakeCode 블록,조작 변화와 복원 확인,미검증,,,
-QA-08-073,8,aimassist,set 기본,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,미검증,,,
-QA-08-074,8,aimassist,set 각도·범위·모드·프리셋,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,미검증,,,
-QA-08-075,8,aimassist,clear,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,미검증,,,
+QA-08-067,8,inputpermission,set 제한,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,통과,qa8input 67 0 · movement disabled,"브릿지 완료. 같은 W 입력에 nl1은 기준 좌표를 벗어나지 않았다. 기본 조회에서 nl15는 이동 허용 상태였고, 사용자가 nl15에서 계속 걸을 수 있었다고 확인했다.",batch10-067-log.jpg
+QA-08-068,8,inputpermission,set 복원,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,통과,qa8input 68 0 · movement enabled,브릿지 완료. 같은 W 입력으로 nl1이 기준 좌표를 벗어났고 기본 조회에서도 이동 허용을 확인했다.,batch10-068-log.jpg
+QA-08-069,8,inputpermission,query 상태 생략,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,통과,qa8input 69 0 · 두 대상 · 상태 인수 생략,"브릿지 조회에서 nl1 disabled, nl15 enabled를 반환했다. 기본 조회의 허용 1명·차단 1명과 일치했다.",batch10-069-log.jpg
+QA-08-070,8,inputpermission,query 상태 명시,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,통과,qa8input 70 0 · 70 1 · enabled 및 disabled,"브릿지 조회에서 enabled는 nl15만, disabled는 nl1만 일치했다. 기본 명령에서도 각 필터의 일치가 1명이었다.",batch10-070-enabled.jpg · batch10-070-disabled.jpg · batch10-restored.jpg
+QA-08-071,8,controlscheme,set,9,안정 QA 월드,MakeCode 블록,조작 변화와 복원 확인,통과,qa8controls 71 · camera_relative,"브릿지 완료. follow_orbit에서 같은 A 입력에 기본 상태에서는 서쪽으로 돌지 않았고, 기본 명령과 MakeCode 적용 뒤 모두 서쪽 방향 범위에 들어갔다.",batch11-071-log.jpg
+QA-08-072,8,controlscheme,clear,9,안정 QA 월드,MakeCode 블록,조작 변화와 복원 확인,통과,qa8controls 72 · controlscheme clear,브릿지 완료. 해제 후 같은 A 입력에서 캐릭터가 서쪽으로 돌지 않는 기본 동작으로 돌아왔다.,batch11-072-log.jpg
+QA-08-073,8,aimassist,set 기본,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,통과,qa8controls 73 · aimassist set · 옵션 생략,브릿지 완료. 근접 자유 시점에서 기본 명령과 MakeCode 모두 같은 참나무 원목에 조준 표시를 띄웠다.,batch11-aim-close-base.jpg · batch11-aim-close-native-default.jpg · batch11-aim-close-073.jpg
+QA-08-074,8,aimassist,set 각도·범위·모드·프리셋,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,통과,qa8controls 74 · 30 20 10 angle minecraft:aim_assist_default,브릿지 완료. 기본 명령과 MakeCode 모두 가까운 거치대를 표시했다. 11칸 및 조준 방향 밖의 거치대에는 표시가 없었다. 먼 거치대를 8칸으로 옮기거나 옆 거치대 방향으로 돌면 표시가 나타났다.,batch11-aim-close-native.jpg · batch11-aim-close-074.jpg · batch11-074-out.jpg · batch11-074-distance-in.jpg · batch11-074-angle-in.jpg
+QA-08-075,8,aimassist,clear,1,안정 QA 월드,MakeCode 블록,지원 입력 방식에서 보정과 해제 확인,통과,qa8controls 75 · aimassist clear,브릿지 완료. 같은 위치와 방향에서 거치대의 조준 표시가 사라졌다.,batch11-074-angle-in.jpg · batch11-075-final.jpg · batch11-restored.jpg
 QA-09-001,9,agent,create,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
 QA-09-002,9,agent,tp,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
 QA-09-003,9,agent,move,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,

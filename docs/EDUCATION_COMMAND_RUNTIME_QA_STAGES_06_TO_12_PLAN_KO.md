@@ -451,6 +451,21 @@ P의 초기 1인칭 화면·시야각·HUD·소리 음량과 입력 장치를 �
 | `QA-08-074` | `aimassist` set 각도·범위·모드·프리셋 | 각도·거리 기준 안과 밖에 시험 대상 고정, QA 프리셋 등록 | AIMASSIST P set, 각도 30 20·거리 10·모드와 프리셋은 월드에서 지원하는 값 | 각도·거리 경계의 반응과 지정 값이 기본 명령과 일치 | AIMASSIST clear, 시험 대상 제거 |
 | `QA-08-075` | `aimassist` clear | 조준 보조 적용 상태, 초기 화면 기록 | AIMASSIST P clear | 동일 입력에서 적용 효과가 사라져 기본 상태로 복귀 | 초기 조작 확인 |
 
+#### 10·11번 묶음 시험 준비
+
+| 케이스 | UsedThis 채팅 입력 | 준비와 비교 |
+| --- | --- | --- |
+| 067·068 | `qa8input 67 0`, `qa8input 68 0` | 같은 이동 키로 호스트의 이동 차단과 복원을 확인한다. 두 번째 플레이어에게 같은 조작을 요청해 영향 범위를 관찰한다. |
+| 069 | `qa8input 69 0` | 호스트는 이동 제한, 두 번째 플레이어는 이동 허용 상태에서 상태 인수를 생략한다. |
+| 070 | `qa8input 70 0`, `qa8input 70 1` | 같은 두 플레이어를 대상으로 `enabled`와 `disabled`를 따로 조회한다. |
+| 071·072 | `qa8controls 71`, `qa8controls 72` | `minecraft:follow_orbit`에서 같은 방향 입력을 반복한다. `camera_relative` 적용과 기본 조작 복귀를 비교한다. |
+| 073 | `qa8controls 73` | 같은 카메라와 입력 장치에서 조준 표시의 기본 반응을 확인한다. |
+| 074 | `qa8controls 74` | 각도 30°·20°, 거리 10칸, `angle`, `minecraft:aim_assist_default`를 사용한다. 범위 안과 밖의 대상을 비교한다. |
+| 075 | `qa8controls 75` | 조준 보조 적용 화면과 해제 화면에서 같은 대상에 같은 방향 입력을 준다. |
+
+- [입력 권한 코드](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_08_BATCH_10_MAIN.ts)는 두 숫자를 받는다. 069·070 전 호스트와 두 번째 플레이어에게만 임시 태그 `cbx_qa8_input_pair`를 붙여 대상 수를 확인한다. 게임 기본 `/inputpermission query @a[tag=cbx_qa8_input_pair] movement`를 기준으로 상태 생략·명시 결과를 대조한다. 채팅 조회 결과와 브릿지 완료는 각각 기록한다. 시험 뒤 두 플레이어의 시작 권한을 복원하고 태그를 제거한다. 호스트 이동을 즉시 복원할 때에는 `/inputpermission set @s movement enabled`를 사용할 수 있다. [Microsoft Learn 입력 권한 명령](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/inputpermission?view=minecraft-bedrock-stable)
+- [조작 방식·조준 보조 코드](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_08_BATCH_11_MAIN.ts)는 한 숫자를 받는다. 시험 전에 `/camera @s set minecraft:follow_orbit`를 적용한다. 조작 방식 전후에는 캐릭터 방향과 카메라 방향의 차이를 유지하고 같은 방향 키를 쓴다. 조준 보조 시험은 게임 기본 `/aimassist`로 먼저 조준 표시가 보이는 환경인지 확인한다. 074는 설치된 게임 데이터의 기본 프리셋을 명시하며, 기본 명령에서 해당 ID가 등록된 것을 확인한 뒤 진행한다. 각 시험 뒤 조작 방식·조준 보조를 해제하고 일반 카메라로 복귀한다. [Microsoft Learn 조작 방식](https://learn.microsoft.com/en-us/minecraft/creator/documents/controlschemes?view=minecraft-bedrock-stable) · [Microsoft Learn 조준 보조](https://learn.microsoft.com/en-us/minecraft/creator/documents/camerasystem/introtoaimassist?view=minecraft-bedrock-stable) · [기본 프리셋 ID](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/aimassistregistry?view=minecraft-bedrock-stable)
+
 ### 8단계 1번 묶음 실게임 결과 · 2026-12-15
 
 `CBX QA`, 기존 `UsedThis`, Minecraft Education macOS 1.26.32와 안정 브릿지 v0.0.11에서 검증했다. 5건 모두 `P402H DONE`을 받았다. 카메라 시점은 게임 기본 명령과 같은 장소에서 대조했고 페이드는 녹화로 확인했다. 두 번째 관찰자는 접속하지 않았다.
@@ -654,6 +669,28 @@ Minecraft Education macOS 1.26.32의 기존 `CBX QA`와 `UsedThis`, 확장 v0.0.
 - 게임 기본 명령은 059의 두 번째 플레이어 직접 재생, 060의 같은 옵션과 원거리 최소 볼륨 0, 065의 음악·효과음 분리 대조에 사용했다. 블록 결과에는 브릿지의 `P402H DONE`과 실제 녹음을 대조했다.
 - 060의 복귀 표식은 선택자에 잡히지 않았다. 호스트를 시작 블록 중앙 (16.5, 220, 53.5)으로 직접 되돌렸고 해당 이름의 거치대가 검색되지 않는 것을 확인했다. 음악 볼륨은 1로 복원했고 음악과 시험 효과음은 정지했다.
 - 증거는 `ProjectSrc/QA_Evidence/2026-12-16-stage08-audio/`에 있다. 녹음에서 오디오만 WAV로 추출해 보관했다. 최초 시험은 17:57에 시작했고 창 전환으로 녹화가 누락된 음악 구간은 따로 재시험했다. 사용량 수치와 전체 화면 조작 횟수는 확인 불가다.
+
+### 8단계 10·11번 묶음 실게임 결과 · 2026-12-16
+
+기존 `CBX QA`와 `UsedThis`, Minecraft Education macOS 1.26.32, 확장 v0.0.30, 안정 브릿지 v0.0.11에서 시험했다. `nl1`이 실행하고 `nl15`가 이동 권한 대조에 참여했다. `(19.5, 220, 44.5)`를 이동 시험의 시작 좌표로 사용했다. 두 플레이어만 임시 태그로 지정해 조회했고 시작 시 두 사람 모두 이동이 허용된 것을 확인했다.
+
+| 케이스 | 시험 입력 | 확인 결과 |
+| --- | --- | --- |
+| `QA-08-067` | `qa8input 67 0 · movement disabled` | 브릿지 완료. 같은 W 입력에 nl1은 기준 좌표를 벗어나지 않았다. 기본 조회에서 nl15는 이동 허용 상태였고, 사용자가 nl15에서 계속 걸을 수 있었다고 확인했다. |
+| `QA-08-068` | `qa8input 68 0 · movement enabled` | 브릿지 완료. 같은 W 입력으로 nl1이 기준 좌표를 벗어났고 기본 조회에서도 이동 허용을 확인했다. |
+| `QA-08-069` | `qa8input 69 0 · 두 대상 · 상태 인수 생략` | 브릿지 조회에서 nl1 disabled, nl15 enabled를 반환했다. 기본 조회의 허용 1명·차단 1명과 일치했다. |
+| `QA-08-070` | `qa8input 70 0 · 70 1 · enabled 및 disabled` | 브릿지 조회에서 enabled는 nl15만, disabled는 nl1만 일치했다. 기본 명령에서도 각 필터의 일치가 1명이었다. |
+| `QA-08-071` | `qa8controls 71 · camera_relative` | 브릿지 완료. follow_orbit에서 같은 A 입력에 기본 상태에서는 서쪽으로 돌지 않았고, 기본 명령과 MakeCode 적용 뒤 모두 서쪽 방향 범위에 들어갔다. |
+| `QA-08-072` | `qa8controls 72 · controlscheme clear` | 브릿지 완료. 해제 후 같은 A 입력에서 캐릭터가 서쪽으로 돌지 않는 기본 동작으로 돌아왔다. |
+| `QA-08-073` | `qa8controls 73 · aimassist set · 옵션 생략` | 브릿지 완료. 근접 자유 시점에서 기본 명령과 MakeCode 모두 같은 참나무 원목에 조준 표시를 띄웠다. |
+| `QA-08-074` | `qa8controls 74 · 30 20 10 angle minecraft:aim_assist_default` | 브릿지 완료. 기본 명령과 MakeCode 모두 가까운 거치대를 표시했다. 11칸 및 조준 방향 밖의 거치대에는 표시가 없었다. 먼 거치대를 8칸으로 옮기거나 옆 거치대 방향으로 돌면 표시가 나타났다. |
+| `QA-08-075` | `qa8controls 75 · aimassist clear` | 브릿지 완료. 같은 위치와 방향에서 거치대의 조준 표시가 사라졌다. |
+
+- 071·072는 `minecraft:follow_orbit`에서 같은 0.48초 A 입력을 사용했다. 서쪽 회전 여부는 기본 명령의 회전 범위 선택자로 확인했다.
+- 조준 보조는 첫 시도에서 플레이어와 대상이 화면에서 겹쳤다. 가까운 자유 시점으로 바꾼 뒤 같은 키보드·마우스 환경에서 원목의 조준 표시와 거치대의 대상 표시를 확인했다. 074에서 거리와 수평 각도에 따른 대상 전환을 대조했다.
+- 9건 모두 `P402H DONE`을 받았다. 069·070은 `query` 응답으로 이름과 상태를 확인했고 그 외는 `native_command` 응답과 실제 움직임 또는 화면 표시를 대조했다.
+- 두 플레이어의 이동 허용을 다시 확인하고 임시 태그 2개, 거치대 3개, 원목 1개를 제거했다. 조작 방식·조준 보조·카메라를 해제하고 호스트를 시작 지점 `(16.5, 220, 53.5)`으로 되돌렸다.
+- 준비 화면과 게임 실행을 포함해 약 21:27~21:34에 진행했다. 조준 보조는 같은 카메라에서 대상이 가려져 자유 시점에서 073~075를 다시 실행했고, 074·075의 경계 확인을 추가했다. 화면 조작·사용량의 전체 수치는 확인 불가다. 선택한 화면 증거 20장은 `ProjectSrc/QA_Evidence/2026-12-16-stage08-input-controls/`에 보관했다.
 
 ## 9단계. Education 명령·Agent·NPC 대화 · 46개
 
