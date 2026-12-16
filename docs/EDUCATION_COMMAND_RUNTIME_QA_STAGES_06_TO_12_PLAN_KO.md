@@ -607,6 +607,14 @@ Minecraft Education macOS 1.26.32의 기존 `CBX QA`와 `UsedThis`, 확장 v0.0.
 
 - 1번 묶음은 5건, 7번 묶음은 9건 모두 통과했다. `nl1`의 안개·HUD·카메라를 복원했다. 화면과 응답은 작업공간의 `ProjectSrc/QA_Evidence/2026-12-16-stage08-two-players/`에 보관했다.
 
+### 8단계 8번 묶음 · QA-08-055 실게임 결과 · 2026-12-16
+
+기존 `CBX QA`와 `UsedThis`에서 [시험 코드](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_08_BATCH_08_MAIN.ts)의 `qa8visual 55`만 실행했다. 첫 영상에서는 아바타가 발밑을 가렸다. 재시험에서 `nl1`의 발밑 `(16.5, 220, 53.5)`을 가까이 보고 잠시 투명 효과를 적용했다.
+
+기본 명령 `/particle minecraft:basic_flame_particle`과 MakeCode의 좌표 생략 입력 모두 실행자 발밑에서 불꽃이 나타나 사라졌다. 재시험 영상의 기본 명령 약 2.6초, MakeCode 약 8.1초 프레임에서 확인했다. MakeCode는 `P402H DONE`과 `native_command` 완료를 반환했다. **통과**로 판정하고 일반 시점 복귀와 투명 효과 제거를 확인했다. `056~058`은 이후에 검증한다.
+
+영상과 확대 프레임, 로그는 `ProjectSrc/QA_Evidence/2026-12-16-stage08-particle-055/`에 보관했다.
+
 ### 8단계 9번 묶음 실게임 결과 · 2026-12-16
 
 기존 `CBX QA`와 `UsedThis`, Minecraft Education macOS 1.26.32, 확장 v0.0.30과 안정 브릿지 v0.0.11에서 실행했다. 음량 설정은 시험 중 그대로 뒀고 `nl1`의 게임 오디오를 녹음했다. `nl15`는 대상 지정 대조에 접속했다. [QA JavaScript](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_08_BATCH_09_MAIN.ts)의 채팅 이벤트는 두 숫자 인수를 받는다. 한 인수로 입력한 초기 실행은 MakeCode가 인수 개수 경고를 표시했고 브릿지 요청은 완료했다. 다음 시험에서는 변형 번호가 없는 경우에도 `0`을 붙인다.
