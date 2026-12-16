@@ -326,14 +326,14 @@ QA-08-055,8,particle,현재 위치,23,안정 QA 월드,MakeCode 블록,지정된
 QA-08-056,8,particle,지정 위치,23,안정 QA 월드,MakeCode 블록,지정된 파티클과 발생 위치 확인,미검증,,,
 QA-08-057,8,playanimation,기본,24,지원 엔티티·애니메이션,MakeCode 블록,시험 엔티티 동작과 종료 확인,미검증,,,
 QA-08-058,8,playanimation,상태·블렌드·종료·컨트롤러 옵션,24,지원 엔티티·애니메이션,MakeCode 블록,시험 엔티티 동작과 종료 확인,미검증,,,
-QA-08-059,8,playsound,기본,24,안정 QA 월드,MakeCode 블록,대상 소리와 설정 차이 확인,미검증,,,
-QA-08-060,8,playsound,좌표·볼륨·피치·최소 볼륨,24,안정 QA 월드,MakeCode 블록,대상 소리와 설정 차이 확인,미검증,,,
-QA-08-061,8,stopsound,지정한 소리,32,안정 QA 월드,MakeCode 블록,다른 소리와 비교하여 중지 범위 확인,미검증,,,
-QA-08-062,8,stopsound,전체 소리,32,안정 QA 월드,MakeCode 블록,다른 소리와 비교하여 중지 범위 확인,미검증,,,
-QA-08-063,8,music,play,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,미검증,,,
-QA-08-064,8,music,queue,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,미검증,,,
-QA-08-065,8,music,stop,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,미검증,,,
-QA-08-066,8,music,volume,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,미검증,,,
+QA-08-059,8,playsound,기본,24,안정 QA 월드,MakeCode 블록,대상 소리와 설정 차이 확인,조건부 통과,qa8audio 59 · playsound note.pling @s,브릿지 완료. 호스트 녹음에서 본시험의 음을 확인했고 nl15만 대상으로 보낸 대조음은 호스트 녹음에 없었다. 사용자가 059 소리를 들었다고 보고했다. 청취 화면과 대조음 시점은 구분해서 확인하지 못했다.,batch9-059-pair.wav · batch9-059-pair-log.jpg
+QA-08-060,8,playsound,좌표·볼륨·피치·최소 볼륨,24,안정 QA 월드,MakeCode 블록,대상 소리와 설정 차이 확인,통과,qa8audio 60 0 · 17.5 220 52.5 · 볼륨 0.8 · 피치 1.5 · 최소 볼륨 0.2,"브릿지 완료. 기본 피치 약 370Hz, 옵션 입력 약 555Hz로 기본 명령과 일치했다. 1칸과 21칸에서 모두 들렸고 원거리 음이 더 작았다. 원거리 기본 명령에서 최소 볼륨 0은 전달 실패, 0.2는 재생됐다. 호스트를 시작 블록 중앙으로 되돌렸고 시험용 거치대가 남지 않은 것을 확인했다.",batch9-060.wav · batch9-060-far-log.jpg · batch9-060-restored.jpg
+QA-08-061,8,stopsound,지정한 소리,32,안정 QA 월드,MakeCode 블록,다른 소리와 비교하여 중지 범위 확인,통과,qa8audio 90 1·90 2 뒤 qa8audio 61 · stopsound @s record.cat,브릿지 완료. 두 효과음을 먼저 재생하고 Cat을 정지했다. 남아 있던 Blocks 효과음은 91로 정지한 뒤 배경 수준으로 돌아왔다.,batch9-061-062.wav · batch9-061-062-log.jpg
+QA-08-062,8,stopsound,전체 소리,32,안정 QA 월드,MakeCode 블록,다른 소리와 비교하여 중지 범위 확인,통과,qa8audio 90 1·90 2 뒤 qa8audio 62 · stopsound @s,브릿지 완료. 다시 겹쳐 재생한 두 효과음이 동시에 멈췄다. 전후 녹음의 16비트 진폭 평균 제곱근(RMS)은 약 806에서 0으로 내려갔다.,batch9-061-062.wav · batch9-061-062-log.jpg
+QA-08-063,8,music,play,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,통과,qa8audio 63 0 · music play record.11 1 0 play_once,브릿지 완료. 기본 명령 대조와 같은 Record 11의 시작음을 호스트 녹음에서 확인했다.,batch9-065-retry.wav · batch9-065-retry-log.jpg
+QA-08-064,8,music,queue,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,통과,qa8audio 63 0 재생 중 qa8audio 64 0 · music queue record.cat 1 0 play_once,브릿지 완료. Record 11이 끝난 뒤 Cat이 시작됐다. 후기 녹음의 13.1초 지점에서 별도로 녹음한 Cat 첫 구간과 파형이 일치했으며 파형 상관계수는 0.88이었다. 마지막에 음악을 정지했다.,batch9-064-retry.wav · batch9-064-retry-log.jpg
+QA-08-065,8,music,stop,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,통과,qa8audio 63 0·90 2 뒤 qa8audio 65 0 · music stop 0,"브릿지 완료. 기본 명령과 MakeCode 모두 음악 정지 뒤 Blocks 효과음이 계속 들렸고, 같은 소리 ID를 지정해 정지하자 배경 수준으로 돌아왔다.",batch9-065-retry.wav · batch9-065-retry-log.jpg
+QA-08-066,8,music,volume,22,안정 QA 월드,MakeCode 블록,재생 순서·볼륨·중지 확인,통과,qa8audio 63 0 뒤 qa8audio 66 0·66 1 · music volume 0.2·1,브릿지 완료. 같은 음악을 재생 중 볼륨을 낮추자 녹음의 RMS가 약 325에서 77로 감소했고 1에서 약 326으로 회복했다. 음악을 정지했다.,batch9-066-retry.wav · batch9-066-retry-log.jpg
 QA-08-067,8,inputpermission,set 제한,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
 QA-08-068,8,inputpermission,set 복원,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
 QA-08-069,8,inputpermission,query 상태 생략,18,안정 QA 월드,MakeCode 블록,해당 입력 동작과 조회 결과 확인,미검증,,,
