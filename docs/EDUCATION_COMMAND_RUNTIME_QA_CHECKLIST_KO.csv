@@ -348,10 +348,10 @@ QA-09-002,9,agent,tp,개별 도움말 미노출,CBX QA · UsedThis · Education 
 QA-09-003,9,agent,move,개별 도움말 미노출,CBX QA · UsedThis · Education macOS 1.26.32 · 안정 브릿지 v0.0.11,MakeCode 직접,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,통과,qa9agent 3 0 · A에서 북쪽을 향한 상태,"정면 한 칸 (19,220,43)에 Agent가 도착했다.",ProjectSrc/QA_Evidence/2026-12-16-stage09-agent-motion · 003 · moves-log
 QA-09-004,9,agent,turn,개별 도움말 미노출,CBX QA · UsedThis · Education macOS 1.26.32 · 안정 브릿지 v0.0.11,MakeCode 직접,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,통과,"qa9agent 4 0, 4 1 · 두 변형 모두 A에서 북쪽으로 시작","A에서 제자리 좌회전은 서쪽, 우회전은 동쪽이었다.",ProjectSrc/QA_Evidence/2026-12-16-stage09-agent-motion · 004-left · moves-log
 QA-09-005,9,agent,interact,개별 도움말 미노출,CBX QA · UsedThis · Education macOS 1.26.32 · 안정 브릿지 v0.0.11,MakeCode 직접 · NPC 버튼,인접한 레버 전환을 관찰하고 방향 인수 및 실행 경로를 기록,통과,qa9agent 5 0 · NPC 버튼의 기본 명령과 @initiator 실행자 지정 비교,MakeCode와 @initiator를 실행자로 지정한 NPC 버튼에서 레버 켜짐과 램프 점등을 기본 조회로 확인했다. 기본 NPC 명령에서는 두 상태 모두 꺼진 채였다.,ProjectSrc/QA_Evidence/2026-12-16-stage09-agent-motion · 005-makecode-confirm · 005-npc-plain-log · npc-execute-config · 005-npc-execute-log
-QA-09-006,9,agent,attack,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
-QA-09-007,9,agent,destroy,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
-QA-09-008,9,agent,place,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
-QA-09-009,9,agent,till,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
+QA-09-006,9,agent,attack,개별 도움말 미노출,CBX QA · UsedThis · Education macOS 1.26.32 · 안정 브릿지 v0.0.11,MakeCode 직접 · 게임 기본 조회,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,통과,"qa9action 6 · 앞칸 시험 돼지에 사전 피해 9, 인접 대조칸 공기",시험 돼지는 실행 직전 조회됐고 실행 후 사라졌다. 돼지고기 드롭과 대조칸의 공기를 확인했고 드롭을 제거했다.,ProjectSrc/QA_Evidence/2026-12-16-stage09-agent-actions · 007
+QA-09-007,9,agent,destroy,개별 도움말 미노출,CBX QA · UsedThis · Education macOS 1.26.32 · 안정 브릿지 v0.0.11,MakeCode 직접 · 게임 기본 조회,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,통과,"qa9action 7 · 앞칸 (19,220,43) 돌, 옆칸 공기",앞칸이 공기로 바뀌었고 옆칸은 그대로였다. 조약돌 드롭을 제거했다.,ProjectSrc/QA_Evidence/2026-12-16-stage09-agent-actions · 007
+QA-09-008,9,agent,place,개별 도움말 미노출,CBX QA · UsedThis · Education macOS 1.26.32 · 안정 브릿지 v0.0.11,MakeCode 직접 · 게임 기본 조회,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,통과,qa9action 80으로 슬롯 1에 돌 5개 · qa9action 8 · 크리에이티브와 서바이벌 각각 시도,두 모드 모두 앞칸에 돌이 생겼다. 슬롯 1은 크리에이티브에서 5개를 유지했고 서바이벌에서 4개가 됐다. 시험 돌을 정리하고 크리에이티브로 복원했다.,ProjectSrc/QA_Evidence/2026-12-16-stage09-agent-actions · stocked · place-proof · place-survival · place-survival-slot · slot-transferred
+QA-09-009,9,agent,till,개별 도움말 미노출,CBX QA · UsedThis · Education macOS 1.26.32 · 안정 브릿지 v0.0.11,MakeCode 직접 · 게임 기본 조회,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,통과,qa9action 9 · 북쪽을 향한 Agent의 앞칸이 비고 한 칸 아래에 흙이 있게 준비,"같은 높이에서는 흙이 유지됐다. Agent를 y=221로 올린 뒤 앞쪽 아래 (19,220,43)가 경작지가 됐다. 시험 흙과 받침을 제거했다.",ProjectSrc/QA_Evidence/2026-12-16-stage09-agent-actions · till-raised · world-restored
 QA-09-010,9,agent,collect,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
 QA-09-011,9,agent,transfer,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
 QA-09-012,9,agent,setitem,개별 도움말 미노출,Education·NPC·에이전트,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,레버·블록·슬롯·관찰값을 비교하고 경로별 권한 및 @v·@c를 대조,미검증,,,
@@ -387,7 +387,7 @@ QA-09-041,9,dialogue,change 기본 대상,10,NPC·시험 대화 팩,MakeCode 블
 QA-09-042,9,dialogue,change 선택 대상,10,NPC·시험 대화 팩,MakeCode 블록 · 지원하는 NPC/커맨드 블록 경로 대조,NPC 대화 제목·본문·씬과 수신 대상 확인,미검증,,,
 QA-09-043,9,dialogue preview,6개 버튼,확장 전용,대화 행동팩·UI 팩,MakeCode 블록,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,미검증,,,
 QA-09-044,9,dialogue preview,6번째로 씬 이동,확장 전용,대화 행동팩·UI 팩,MakeCode 블록,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,미검증,,,
-QA-09-045,9,dialogue preview,7개 차단,확장 전용,대화 행동팩·UI 팩,MakeCode 블록,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,미검증,,,
+QA-09-045,9,dialogue preview,7개 차단,확장 전용,대화 미리보기 행동팩 v1.3.1 소스 · 로컬 모의 환경,자동 회귀,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,자동 검증,버튼 7개 선언. 확장 검사를 우회한 수신 코드 대조도 실행.,확장은 오류를 알리고 전송과 출력 파일 생성을 차단했다. 검사 우회 시 수신 코드도 BUTTON_LIMIT로 거절했고 폼을 열지 않았다.,tests/dev/live_dialogue_scenes_mock.cjs · 2026-12-16 재실행 통과
 QA-09-046,9,dialogue preview,같은 월드에서 수정 후 재실행,확장 전용,대화 행동팩·UI 팩,MakeCode 블록,버튼과 PREVIEW 화면·씬 변경 및 차단 메시지 확인,미검증,,,
 QA-10-001,10,permission,set 등급 생략,23,다인·시험 권한,MakeCode 블록,시험 참여자의 권한과 원복 확인,미검증,,,
 QA-10-002,10,permission,set visitor,23,다인·시험 권한,MakeCode 블록,시험 참여자의 권한과 원복 확인,미검증,,,
@@ -427,11 +427,11 @@ QA-11-019,11,script,profiler stop,30–31,시험 스크립트·로컬 디버거,
 QA-11-020,11,scriptevent,수신기 있는 ID,31,이벤트 수신 팩,MakeCode 블록,수신 로그의 ID와 메시지 대조,미검증,,,
 QA-11-021,11,scriptevent,메시지 전달,31,이벤트 수신 팩,MakeCode 블록,수신 로그의 ID와 메시지 대조,미검증,,,
 QA-11-022,11,scriptevent,수신기 없는 ID,31,이벤트 수신 팩,MakeCode 블록,수신 로그의 ID와 메시지 대조,미검증,,,
-QA-11-023,11,reload,기본 차단,24,안정 QA 월드,MakeCode 블록,블록이 실제 실행 경로에 재로드 명령을 보내지 않음,미검증,,,
-QA-11-024,11,reload,all 차단,24,안정 QA 월드,MakeCode 블록,블록이 실제 실행 경로에 재로드 명령을 보내지 않음,미검증,,,
+QA-11-023,11,reload,기본 차단,24,확장 v0.0.30 · 로컬 모의 환경,자동 회귀,블록이 실제 실행 경로에 재로드 명령을 보내지 않음,자동 검증,Command.reload(Command.ReloadChoice.Default),실행·명령 목록에 전달하지 않았다. 실게임 재로드 시험을 생략한다.,tests/SESSION_COMMANDS_REGRESSION.cjs · 2026-12-16 재실행 통과
+QA-11-024,11,reload,all 차단,24,확장 v0.0.30 · 로컬 모의 환경,자동 회귀,블록이 실제 실행 경로에 재로드 명령을 보내지 않음,자동 검증,Command.reload(Command.ReloadChoice.All),all 선택에서도 실행·명령 목록에 전달하지 않았다. 편집기의 블록 왕복 표시는 확인하지 않았다.,tests/SESSION_COMMANDS_REGRESSION.cjs · 2026-12-16 재실행 통과
 QA-11-025,11,raw command,허용된 간단 명령,확장 전용,안정 QA 월드,MakeCode 블록,의도한 명령과 표식만 실행됨,미검증,,,
 QA-11-026,11,raw command,구문 오류,확장 전용,안정 QA 월드,MakeCode 블록,의도한 명령과 표식만 실행됨,미검증,,,
-QA-11-027,11,raw command,주석 제외,확장 전용,안정 QA 월드,MakeCode 블록,의도한 명령과 표식만 실행됨,미검증,,,
+QA-11-027,11,raw command,주석 제외,확장 전용,확장 v0.0.30 · 로컬 브릿지 수신 코드 · 모의 Minecraft,자동 회귀,의도한 명령과 표식만 실행됨,자동 검증,RAW 전체 줄 주석 뒤에 #이 들어간 SAY를 배치,브릿지 완료 후 실제 호출 목록에는 SAY 한 줄만 있었다. SAY 본문의 #은 그대로였다.,tests/dev/chunk_functionfile_runtime_mock.cjs · 2026-12-16 재실행 통과
 QA-01-001,1,?,도움말 /?·/help,"1,17",게임 도움말,게임 도움말,"목록 수집에 사용, 전용 실행 블록 범위에서 제외",범위 제외,,,
 QA-01-002,1,classroommode,교실 모드 실행,8,게임 도움말,게임 도움말,"게임 도움말 확인, v0.0.30 전용 블록 범위에서 제외",범위 제외,,,
 QA-01-003,1,code,Code Builder 열기,8,게임 도움말,게임 도움말,"게임 도움말 확인, v0.0.30 codebuilder 이동·초기화 블록과 별개",범위 제외,,,
