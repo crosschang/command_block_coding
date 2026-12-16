@@ -24,6 +24,7 @@
 - [8단계 QA-08-056 실게임 결과](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#8단계-8번-묶음--qa-08-056-실게임-결과--2026-12-16)는 통과했다. 8단계 누적은 통과 64건, 미검증 11건이다.
 - [8단계 QA-08-057·058 실게임 결과](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#8단계-8번-묶음--qa-08-057058-실게임-결과--2026-12-16)는 통과 1건, 조건부 통과 1건이다. 8단계 누적은 통과 65건, 조건부 통과 1건, 미검증 9건이다.
 - [8단계 10·11번 묶음 실게임 결과](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#8단계-1011번-묶음-실게임-결과--2026-12-16)는 9건 모두 통과했다. 8단계 75건의 판정은 통과 74건, 조건부 통과 1건이다.
+- 8단계는 75건 판정 완료다. 조건부 항목은 [알레이 애니메이션 옵션 QA-08-058](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#8단계-종료와-후속-재검증) 한 건이며 12단계 재검증에 포함했다. [9단계 실행 묶음](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#9단계-실행-묶음)과 첫 Agent 시험 코드를 준비했다.
 - 앞으로는 [로컬 규칙](../AGENTS.md)에 따라 기존 `CBX QA` 월드와 저장소에 연결된 `UsedThis` 프로젝트를 재사용한다. 새 월드와 복제본을 만들지 않는다. 시험용 JavaScript는 `UsedThis`에만 넣고 다음 시험에 재사용할 코드는 남겨도 된다. 기존 결과의 월드·프로젝트 이름은 당시 환경을 기록한 것이다.
 - 4단계 실게임 기록의 환경은 macOS Minecraft Education 1.26.32, 확장 v0.0.30, 안정 브릿지 v0.0.11, Beta APIs 끔이다. 전리품 시험을 시작하기 전에 `CBX QA`의 활성 팩과 설정, `UsedThis`의 확장 버전을 확인한다.
 
