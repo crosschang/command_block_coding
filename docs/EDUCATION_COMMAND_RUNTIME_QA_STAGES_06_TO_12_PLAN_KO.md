@@ -1080,6 +1080,56 @@ GameTest는 `qa11` 등록과 시험 구조를 확보하고 Education에서 모�
 
 카운터는 수신기 실행 중 메모리에만 유지된다. 원복할 월드의 점수나 블록은 없었고 시험용 수신기 행동팩은 활성 상태로 남겼다. 캡처는 로컬 `ProjectSrc/QA_Evidence/2026-12-17-stage11`에 보관했다. 11단계 미판정 15건은 GameTest 12건과 스크립트 디버거 3건이다.
 
+### 11단계 GameTest 중간 결과
+
+기존 `CBX QA`에서 기본 `/gametest`를 실행했고, GameTest 구조가 없는 상태의 POS와 미등록 `qa11:pass`는 각각 구조·시험을 찾을 수 없다고 응답했다. 게임 채팅에서 직접 실행한 CREATE는 시험 구조를 만들었다.
+
+| 케이스 | 관찰 결과 | 판정 |
+| --- | --- | --- |
+| `QA-11-002` | 안정 브릿지 q679105_1 ZERO_RESULT 뒤 실제 qa11:created를 기본 pos로 확인했다. 같은 방향·높이의 기본 명령에서도 대조 구조가 생성됐으나 지정한 비교 구간의 블록 배열은 일치하지 않았다. | 조건부 통과 |
+| `QA-11-003` | 안정 브릿지 q584068_5 ZERO_RESULT 뒤 실제 qa11:sized를 확인했다. 5×3×7을 준 기본 명령의 대조 구조와 비교 구간의 블록 배열이 일치했다. 구조 블록 내부 크기 속성을 직접 읽지는 않았다. | 조건부 통과 |
+| `QA-11-004` | 기본 gametest pos가 상대 좌표 0, 1, 0을 표시했다. 안정 브릿지 q584068_2 DONE 뒤 블록은 좌표 값을 표시하지 않았다. | 실패 |
+
+시험 전에 공기였던 두 구역만 각각 되돌렸다. 블록 비교 표식 `QA11GT_BLOCK_AREA_RESTORED`와 `QA11GT_NATIVE_AREA_RESTORED`를 확인했고 호스트를 (16.5, 220, 53.5)로 돌려보냈다. 시험 구조 외 기존 구조까지 삭제할 수 있는 CLEARALL은 실행하지 않았다. 캡처는 로컬 `ProjectSrc/QA_Evidence/2026-12-17-stage11`에 보관했다.
+
+[GameTest 시험 행동팩 소스](../tests/fixtures/stage11/gametest/manifest.json)는 `qa11:pass`, `qa11:fail`, `qa11:long` 및 비대칭 구조를 포함한다. `ProjectSrc/CBXStage11GameTestQA_v1.0.0.mcpack`으로 묶었으며 Education에서의 설치·모듈 로딩은 미검증이다. 남은 GameTest는 `001·005~012`다.
+
+### QA-11-005 단일 실행 시도
+
+사용자 요청으로 기존 UsedThis에서 `qa11gt 5 0`을 한 번 실행했다. 안정 브릿지 `q402043_1`은 ZERO_RESULT를 반환했고 START·SUCCESS 표식은 나타나지 않았다. 이전 기본 명령은 `qa11:pass` 미등록을 보고했다. 현재 시험 등록과 팩 활성화를 확인하지 못했으므로 미검증을 유지한다. 캡처는 로컬 `ProjectSrc/QA_Evidence/2026-12-17-stage11/qa11gt005-result.jpg`에 보관했다.
+
+### 베타 GameTest 보류와 디버거 실행 준비
+
+사용자 요청으로 베타 모듈이 필요한 GameTest 등록·실행 시험은 현재 QA에서 보류한다. 기존 생성·좌표 판정은 유지한다. 10단계 002~007도 학생 시험 계정 부재로 보류한다.
+
+디버거 013의 기본·명시 연결을 시도했으나 채팅 입력만 남고 브릿지 응답은 없었다. UsedThis의 오류 패널에서 `TypeError: Expected type string but received type number`와 inline 173·37을 확인했다. 이 시도는 실행 성공·실패 판정의 근거로 사용하지 않는다. 기존 시험 코드는 로컬 `/private/tmp/cbx-codebuilder-qa/debug-current-source.ts`로 보관했다. 디버거 시험을 계속하려면 MakeCode 실행 오류를 해결하고 실제 Minecraft 디버거 수신 환경을 준비해야 한다.
+
+사용자가 지정한 베타 월드 `CBX Integration Beta QA 030`에 진단판 v1.0.1을 활성화했다. 활성 팩 목록에는 같은 팩의 v1.0.0 항목도 남았다. 접속 직후 REGISTERED를 확인했다. 005 입력에서 베타 브릿지 `q809408_1` DONE 및 `pass START` 1회가 나왔다. GameTest는 기대한 금 블록을 찾지 못해 실패했다. 구조와 기대 좌표를 확인한 뒤 성공 사례를 재시험한다. 임시 시험 구역 정리는 남았다. 캡처는 로컬 `ProjectSrc/QA_Evidence/2026-12-17-stage11/gt101-005-beta.jpg`에 보관했다.
+
+### GameTest 베타 시험 환경
+
+사용자가 지정한 `CBX Integration Beta QA 030`에서 Beta APIs, 베타 브릿지와 `CBX Stage 11 GameTest QA` v1.0.2를 사용한다. 패키지는 `ProjectSrc/CBXStage11GameTestQA_v1.0.2.mcpack`이며, 월드를 열고 `/scriptevent qa11gt:status check`에서 `REGISTERED v1.0.2`를 확인하면 시험을 시작할 수 있다.
+
+v1.0.1에서 005는 시작했으나 구조 파일의 금 블록 확인에서 실패했다. v1.0.2의 성공 시험은 실행 중 비대칭 위치에 다이아몬드 블록을 설치하고 그 블록을 확인한다. 006은 두 상대 좌표를 월드 좌표로 변환한 차이(`ROTATION dx=… dz=…`)로 회전 방향을 기본 명령과 비교한다. 이 구성으로 실행 결과와 정적 구조 파일의 금 블록 배치 상태를 분리할 수 있다.
+
+- 기존 구조와 떨어진 빈 시험 구역을 사용한다. 베타 월드의 이전 005 시험 구역에는 구조와 발판이 남아 있다.
+- 먼저 게임 기본 `/gametest run qa11:pass`를 격리된 구역에서 실행해 시험 팩 자체가 `START`, `ROTATION`, `SUCCESS`를 각각 한 번 표시하는지 확인한다. 블록 005는 별도로 실행한다.
+- 006~009는 START 횟수, 회전 벡터와 실패 이후 실행 여부를 기록한다. 010·011은 가까운 두 구조와 먼 대조 구조를 먼저 배치한다. 012는 `long START` 직후 중단을 실행하고 400틱 동안 SUCCESS가 없음을 확인한다.
+- 001 전체 정리는 삭제 대상이 시험 구조뿐임을 확인한 뒤 진행한다. 격리 구역을 정리할 때는 실제 생성 범위를 먼저 확인한다.
+
+### QA-11-005 v1.0.2 재시험 통과
+
+`CBX Integration Beta QA 030`의 v1.0.2가 최초 접속 및 상태 조회에서 등록을 보고했다. 빈 구역 두 곳을 확인하고 기본 명령은 (14.5, 240, 26.5), MakeCode `qa11gt 5 0`은 (44.5, 240, 26.5)에서 실행했다. 각 실행에서 START·SUCCESS가 한 번씩 나왔으며 게임도 통과를 보고했다. 회전 벡터는 두 결과 모두 `dx=1 dz=2`였다. 베타 브릿지는 `q558475_1` DONE을 반환했다. 시험 구조는 해당 구역에 남겨 두었다. 캡처는 로컬 `ProjectSrc/QA_Evidence/2026-12-17-stage11`에 보관했다.
+
+### GameTest 006~012 검증과 재개 지점
+
+`CBX Integration Beta QA 030`의 GameTest QA v1.0.2에서 기본 명령과 UsedThis의 MakeCode 블록 실행을 비교했다. 브릿지 완료 응답과 게임의 실행 횟수·결과를 각각 확인했다.
+
+- 006~009 통과. 반복 3회와 회전, 실패 시 중단 켬·끔, 태그 묶음과 실패 시 묶음 중단의 결과가 기본 명령과 일치했다.
+- 012 통과. 중단하지 않은 대조는 `long SUCCESS`를 보고했다. 두 번째 실행은 `long START` 뒤 블록의 베타 브릿지 `q558475_8 DONE`이 나왔고, 이후 게임 시간 200157~200672의 515틱 동안 SUCCESS가 없었다.
+- 010·011 통과. x≈314 구역에서 기본 명령과 블록의 runthese는 가까운 pass·fail 두 건만 실행했고, runthis는 배치된 pass 한 건만 선택했다. 멀리 떨어진 long은 재실행되지 않았다. 호스트는 (10.74, 202, 27.50)으로 복귀했다. 시험 구조는 남아 있다. 다음 GameTest는 001이다. 기존 구조가 전체 삭제 범위에 포함될 수 있어 보류했다.
+- 캡처는 로컬 `ProjectSrc/QA_Evidence/2026-12-17-stage11`에 보관했다. 실행 입력과 요청 ID는 체크리스트에 기록했다.
+
 ## 12단계. 실패 재현과 최종 판정
 
 ### 실패를 같은 시작 상태에서 재현
