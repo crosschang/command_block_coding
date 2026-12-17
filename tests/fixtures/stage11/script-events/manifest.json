@@ -1,0 +1,25 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "CBX Stage 11 ScriptEvent QA",
+    "description": "Reports messages sent to qa11:known",
+    "uuid": "5ecd64f5-e26d-443f-bdd1-23675c742508",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "a2500edd-8efa-491d-8102-9bf82fea93ae",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.8.0"
+    }
+  ]
+}
