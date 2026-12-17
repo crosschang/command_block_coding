@@ -758,7 +758,7 @@ Agent 시험은 A에서 일정한 방향으로 시작하고 블록·레버·아�
 | --- | --- | --- | --- | --- | --- |
 | `QA-09-023` | `codebuilder` navigate | QA 교육용 MakeCode 주소와 단일 대상 P 준비 | CODEBUILDER navigate P, QA 주소 | 허용 경로에서 지정 페이지로 이동하고 Q는 그대로 | QA용 시작 주소로 복귀 |
 | `QA-09-024` | `codebuilder` autoOpen 분기 | 각 시도 전 QA 세션 reset, 편집기 닫음 | 같은 주소로 CODEBUILDER navigate autoOpen true와 false | true의 자동 열기와 false의 열기 전 상태를 구분해 기록 | QA 세션 초기화 |
-| `QA-09-025` | `codebuilder` URL 튜토리얼 잠금 | 검증한 QA 튜토리얼 주소와 시작 화면 기록 | CODEBUILDER navigate에서 편집기 잠금 켬·끔 | lockedEditor 옵션과 실제 편집기 메뉴의 전환 가능 여부 대조 | QA 세션 초기화 |
+| `QA-09-025` | `codebuilder` URL 튜토리얼 잠금 | 검증한 QA 튜토리얼 주소와 시작 화면 기록 | CODEBUILDER navigate에서 편집기 잠금 켬·끔 | lockedEditor 옵션별 MakeCode 홈 이동 가능 여부 대조 | QA 세션 초기화 |
 | `QA-09-026` | `codebuilder` URL 시작 편집기 또는 언어 | 설정 없는 QA 세션, 같은 튜토리얼 분기 | CODEBUILDER navigate에서 시작 Blocks/JavaScript와 언어 한국어/영어를 한 항목씩 변경 | 시작 편집기와 실제 UI 언어를 각각 확인. URL 표시값도 보관 | QA 세션 초기화, 원래 언어 복원 |
 | `QA-09-027` | `codebuilder` reset | QA 세션을 비기본 화면과 설정으로 진입 | CODEBUILDER reset P, 동일 주소에 옵션 없이 재진입 | QA 세션의 초기 화면과 설정으로 돌아가는지 비교 | 백업에서 QA 세션 복원 |
 
@@ -855,6 +855,20 @@ Agent 시험은 A에서 일정한 방향으로 시작하고 블록·레버·아�
 [Code Builder 시험 코드](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_09_BATCH_05_MAIN.ts)를 기존 `UsedThis`에서 실행했다. 호스트 브릿지 응답과 `nl15` 화면의 사용자 관찰을 각각 기록했다. `023`은 `qa9cbnav 23 0` 뒤 브릿지 DONE(`q753452_1`)과 개인정보 단서 목록 만들기 튜토리얼 자동 열기를 확인했다. `024`는 `nl15`가 편집기를 닫은 뒤 `qa9cbnav 24 0`을 실행했다. 브릿지 DONE(`q753452_2`) 뒤 사용자가 C 키로 같은 튜토리얼을 열었다. 자동 열기 true는 `023`과 같은 명령 문자열이 생성됨을 비교해 결과를 재사용했다. 두 건 모두 통과다.
 
 `025~027`은 실행하지 않았다. 다음 시작점은 `025` 잠금 끔·켬 비교다. 사용자는 마지막 확인 뒤 `nl15`의 시험 튜토리얼을 닫았다. `027` 초기화는 대상 세션의 복원 수단을 확인한 뒤 별도로 진행한다. 증거는 로컬 `ProjectSrc/QA_Evidence/2026-12-16-stage09-codebuilder`에 보관했다. 9단계 실게임 미검증은 21건이다.
+
+### QA-09-025 튜토리얼 잠금 재시험 · 2026-12-17
+
+`nl15`가 시험 세션을 각각 초기화한 뒤 같은 개인정보 단서 목록 만들기 튜토리얼로 진입했다. `qa9cbnav 25 0`의 브릿지 DONE은 `q290777_3`, `25 1`은 `q290777_4`였다. 대상 화면에서 잠금 끔은 MakeCode 홈으로 돌아갈 수 있었고, 잠금 켬은 돌아갈 수 없었다. **통과**다. 이전 초기화 없이 시도한 비교에서는 편집기 전환과 홈 이동을 혼용했다. 홈 및 튜토리얼 나가기 제한을 문서화한 [Microsoft MakeCode 잠금 옵션](https://github.com/Microsoft/pxt/blob/master/docs/writing-docs/tutorials/control-options.md#locked-editor)에 맞춰 홈 이동으로 재확인했다. Blocks·JavaScript의 시작 화면은 `026`에서 확인한다.
+
+### QA-09-026 시작 편집기·표시 언어 실게임 결과 · 2026-12-17
+
+`nl15` 시험 세션을 각 변형 전에 초기화하고 같은 튜토리얼로 열었다. `qa9cbnav 26 0·1`에서 지정한 Blocks·JavaScript가 시작 작업 공간으로 열렸다. `26 2·3`에서 지정한 한국어·영어가 편집기 메뉴에 표시됐다. 생성 URL에 편집기 접두사 `blocks`·`js`와 `lang=ko`·`lang=en`이 각 변형에 들어가는 것을 로컬에서 비교했다. 브릿지 DONE은 입력 순서대로 `q290777_5~8`이며 대상 화면 확인을 포함해 **통과**다.
+
+### QA-09-027 Code Builder 초기화 실게임 결과 · 2026-12-17
+
+영어 메뉴가 적용된 `nl15` 시험 세션에서 사용자가 초기화를 허용한 뒤 호스트가 `qa9cbreset`을 실행했다. 브릿지 DONE(`q290777_9`) 뒤 대상 메뉴가 다시 한국어였다. `qa9cbnav 23 0`으로 언어 옵션 없이 같은 튜토리얼에 진입했다. 브릿지 DONE(`q290777_10`) 뒤 대상에서 같은 튜토리얼과 한국어 편집기 메뉴를 확인했다. **통과**다.
+
+Code Builder 5건이 모두 통과했다. `025~027`의 호스트 캡처는 로컬 `ProjectSrc/QA_Evidence/2026-12-17-stage09-codebuilder`에 보관했다. 9단계 실게임 미검증은 18건이며 다음은 사진 촬영 `QA-09-028~030`이다.
 
 ### 9단계 기존 검증 반영
 
