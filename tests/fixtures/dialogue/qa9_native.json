@@ -1,0 +1,17 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:npc_dialogue": {
+    "scenes": [
+      {
+        "scene_tag": "qa9_a",
+        "npc_name": "QA-A",
+        "text": "기본 NPC 대화"
+      },
+      {
+        "scene_tag": "qa9_b",
+        "npc_name": "QA-B",
+        "text": "지정한 NPC 대화"
+      }
+    ]
+  }
+}
