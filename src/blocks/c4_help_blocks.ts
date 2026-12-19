@@ -264,7 +264,7 @@ namespace Command {
     //% blockId=mcfunction_ability_query
     //% block="query abilities || name $ability"
     //% expandableArgumentMode="enabled"
-    //% ability.shadow="text" ability.defl="mayfly"
+    //% ability.shadow="text" ability.defl=""
     export function abilityQuery(ability?: string): AbilityActionValue {
         return new AbilityActionValue(MCFunctionAST.AbilityAction.Query, ability);
     }

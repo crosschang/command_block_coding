@@ -79,8 +79,24 @@ for (const [scope, previous] of [['All', 'scheduleClear'], ['Delay', 'scheduleDe
     matches(() => command.scheduleCancel(command.ScheduleCancelScope[scope], functionId),
         () => command[previous](functionId));
 }
-matches(() => command.scheduleAreaClearNamed('qa_box', ''),
-    () => command.scheduleAreaClearNamed('qa_box'));
+// PXT parses nonempty .defl values as numbers when a caller omits the argument.
+assert.ok(/functionId\.defl=""\s+export function scheduleAreaClearNamed\(/.test(sources),
+    'The optional SCHEDULE function must use an empty PXT default');
+assert.ok(/ability\.defl=""\s+export function abilityQuery\(/.test(sources),
+    'The optional ABILITY name must use an empty PXT default');
+for (const [invoke, expected] of [
+    [() => command.scheduleAreaClearNamed('qa_box'), 'schedule on_area_loaded clear tickingarea qa_box'],
+    [() => command.scheduleAreaClearNamed('qa_box', ''), 'schedule on_area_loaded clear tickingarea qa_box'],
+    [() => command.scheduleAreaClearNamed('qa_box', functionId), 'schedule on_area_loaded clear tickingarea qa_box lesson/init'],
+    [() => command.ability(self, command.abilityQuery()), 'ability @s'],
+    [() => command.ability(self, command.abilityQuery('')), 'ability @s'],
+    [() => command.ability(self, command.abilityQuery('mayfly')), 'ability @s mayfly']
+]) {
+    const { node, issues } = capture(invoke);
+    assert.equal(validator.hasError(issues), false, JSON.stringify(issues));
+    assert.equal(compiler.compileCommand(node), expected);
+    checked++;
+}
 for (const action of [ast.ScriptCaptureAction.Start, ast.ScriptCaptureAction.Stop]) {
     matches(() => command.scriptCapture(command.ScriptCaptureKind.Diagnostics, action),
         () => command.scriptDiagnostics(action));
@@ -175,6 +191,8 @@ const invalid = [
     ['LOCATE_NEW_CHUNKS', () => command.locate(command.LocateChoice.Biome, 'minecraft:plains', command.locateNewChunks(no))],
     ['SCHEDULE_ACTION_INVALID', () => command.scheduleCancel(ast.ScheduleAction.DelayAdd, functionId)],
     ['SCHEDULE_FUNCTION_INVALID', () => command.scheduleClear('')],
+    ['SCHEDULE_FUNCTION_INVALID', () => command.scheduleAreaClearNamed('qa_box', 'bad path')],
+    ['ABILITY_QUERY_INVALID', () => command.ability(self, command.abilityQuery('bad name'))],
     ['SCRIPT_CAPTURE_ACTION', () => command.scriptCapture(99, ast.ScriptCaptureAction.Start)],
     ['PLAYER_TARGET_MISSING', () => command.playerSpawnPoint(command.spawnPointActionSet(absolute))],
     ['AGENT_ACTION', () => command.agentMoveOrAct(99, direction)],

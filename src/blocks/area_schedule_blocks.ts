@@ -209,7 +209,7 @@ namespace Command {
     //% blockId=command_schedule_area_clear_named group="SCHEDULE"
     //% block="SCHEDULE ON AREA LOADED CLEAR TICKING AREA $name || function $functionId"
     //% expandableArgumentMode="enabled" inlineInputMode=external
-    //% name.shadow="text" name.defl="lesson" functionId.shadow="text" functionId.defl="lesson/init"
+    //% name.shadow="text" name.defl="lesson" functionId.shadow="text" functionId.defl=""
     export function scheduleAreaClearNamed(name: string, functionId?: string): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaClearNamed, functionId,
             undefined, undefined, undefined, undefined, name));
