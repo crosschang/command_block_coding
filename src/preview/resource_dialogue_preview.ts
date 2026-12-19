@@ -46,6 +46,7 @@ namespace MCFunctionResourceDialoguePreview {
                 if (button.commands.length > 0) {
                     const commands: string[] = [];
                     for (let k = 0; k < button.commands.length; k++) {
+                        if (MCFunctionRuntime.rejectExportOnlyPreview(button.commands[k])) return undefined;
                         commands.push(quote(MCFunctionCompiler.compileCommand(button.commands[k])));
                     }
                     data += ",\"commands\":[" + commands.join(",") + "]";
@@ -88,6 +89,7 @@ namespace MCFunctionResourceDialoguePreview {
             return;
         }
         const data = snapshot(start, locale);
+        if (data === undefined) return;
         if (!data) {
             MCFunctionPreview.previewSay("시작 장면을 찾을 수 없습니다. " + start);
             return;

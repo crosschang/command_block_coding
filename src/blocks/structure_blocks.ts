@@ -67,24 +67,33 @@ namespace Command {
         return new MCFunctionAST.StructureSaveOptions(mode, entities, blocks);
     }
 
+    /**
+     * @param integrity percentage of blocks to place, eg: 100
+     * @param seed seed for randomized block placement, eg: my_seed
+     */
     //% group="STRUCTURE" weight=92
     //% blockId=mcfunction_structure_load_options
     //% block="load rotation $rotation || mirror $mirror | include entities $entities | include blocks $blocks | waterlogged $waterlogged | integrity $integrity | seed $seed"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
-    //% integrity.defl=100 seed.shadow="text" seed.defl="my_seed"
+    //% seed.shadow="text"
     export function structureLoadOptions(rotation: MCFunctionAST.StructureRotation, mirror?: MCFunctionAST.StructureMirror,
         entities?: boolean, blocks?: boolean, waterlogged?: boolean, integrity?: number,
         seed?: string): MCFunctionAST.StructureLoadOptions {
         return new MCFunctionAST.StructureLoadOptions(rotation, mirror, entities, blocks, waterlogged, integrity, seed);
     }
 
+    /**
+     * @param seconds animation duration, eg: 1
+     * @param integrity percentage of blocks to place, eg: 100
+     * @param seed seed for randomized block placement, eg: my_seed
+     */
     //% group="STRUCTURE" weight=91
     //% blockId=mcfunction_structure_load_animated_options
     //% block="animated load rotation $rotation | mirror $mirror | animation $animation || seconds $seconds | include entities $entities | include blocks $blocks | waterlogged $waterlogged | integrity $integrity | seed $seed"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
-    //% seconds.defl=1 integrity.defl=100 seed.shadow="text" seed.defl="my_seed"
+    //% seed.shadow="text"
     export function structureLoadAnimatedOptions(rotation: MCFunctionAST.StructureRotation, mirror: MCFunctionAST.StructureMirror,
         animation: MCFunctionAST.StructureAnimationMode, seconds?: number, entities?: boolean, blocks?: boolean,
         waterlogged?: boolean, integrity?: number, seed?: string): MCFunctionAST.StructureLoadOptions {

@@ -176,6 +176,14 @@ async function verify() {
         'DialogueC.nextScene("square");', 'DialogueC.nextScene("square"); DialogueC.nextScene("harbor");'));
     assert.equal(duplicate.sent.length, 0);
     assert(duplicate.messages.some(line => line.includes('DIALOGUE_NEXT_SCENE_DUPLICATE')));
+    const administration = makeCode(author('운영', 'square').replace(
+        'DialogueC.nextScene("square");', 'DialogueOne.command("kick @initiator Session ended");'));
+    assert.equal(administration.sent.length, 0);
+    assert(administration.messages.some(line => line.includes('PREVIEW_EXPORT_ONLY')));
+    const administrationExport = JSON.parse(administration.context.ResourceFiles.text('dialogue/village.json'));
+    assert.deepEqual(administrationExport['minecraft:npc_dialogue'].scenes[0].buttons[0].commands,
+        ['/kick @initiator Session ended']);
+
     const interrupted = makeCode(author('이동', 'square'), line => !line.includes(':part '));
     assert(interrupted.sent.at(-1).includes(':cancel '));
     assert(!interrupted.sent.some(line => line.includes(':commit ')));

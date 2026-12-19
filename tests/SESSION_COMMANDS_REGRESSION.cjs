@@ -358,6 +358,71 @@ Command.listPlayers();
 assert.match(notices.at(-1), /QUERY_BRIDGE_UNAVAILABLE/);
 console.log('PASS: standalone and ordered query blocks select the correct bridge protocol.');
 
+const exportOnlyBlocks = ['permissionSet', 'setOperator', 'op', 'deop', 'kick'];
+const exportOnlyCases = cases.filter(([, block]) => exportOnlyBlocks.includes(block));
+const exportOnlyNodes = [];
+FunctionFile.capturePreviewAction = (issues, _replay, node) => {
+    assert.equal(validator.hasError(issues), false);
+    exportOnlyNodes.push(node);
+    return true;
+};
+for (const [expected, block, args] of exportOnlyCases) {
+    Command[block](...args);
+    assert.equal(compiler.compileCommand(exportOnlyNodes.at(-1)), expected);
+}
+
+FunctionFile.capturePreviewAction = () => false;
+context.player.execute = line => assert.fail('Export-only command executed: ' + line);
+context.MCFunctionCBX12Bridge.execute = () => assert.fail('Export-only command sent to the bridge');
+for (const [, block, args] of exportOnlyCases) {
+    Command[block](...args);
+    assert.match(notices.pop(), /PREVIEW_EXPORT_ONLY/);
+}
+const restricted = exportOnlyNodes[0];
+Command.execute(Command.executeEnd(), new Command.ExecuteRunValue(restricted));
+assert.match(notices.pop(), /PREVIEW_EXPORT_ONLY/);
+const restrictedExecute = ast.createExecuteCommand([], restricted);
+assert.equal(ordered.prepareFunctionChunk([ast.createSayCommand('first'), restrictedExecute]), undefined);
+ordered.submit('export_only', [ast.createSayCommand('first'), restricted]);
+assert.match(notices.pop(), /PREVIEW_EXPORT_ONLY/);
+console.log('PASS: administration blocks remain exportable and never send Preview commands.');
+
+for (const raw of [
+    'reload', '/RELOAD all', 'say before\rreload', 'execute positioned ~ ~ ~ run reload',
+    'execute as @e[name="run test"] run execute if score run test matches 1 run minecraft:reload',
+    'execute if block ~ ~ ~ stone ["some_key" = "run"] run reload',
+    'execute @s ~ ~ ~ detect ~ ~-1 ~ stone 0 reload',
+]) {
+    const node = ast.createRawCommand(raw);
+    assert.ok(validator.validateCommand(node).some(issue => issue.code === 'RAW_RELOAD_DISABLED'), raw);
+    assert.equal(compiler.compileCommand(node), '', raw);
+    Command.raw(raw);
+    assert.match(notices.pop(), /RAW_RELOAD_DISABLED/);
+}
+const nestedReload = ast.createExecuteCommand([], ast.createRawCommand('reload'));
+assert.equal(compiler.compileCommand(nestedReload), '');
+for (const raw of [
+    'permission set @s member', 'OP @s', 'say before\nexecute at @s run deop @s',
+    'execute rotated as @s run kick @p Session ended',
+]) {
+    const node = ast.createRawCommand(raw);
+    check(node, raw);
+    assert.equal(runtime.isExportOnly(node), true, raw);
+    assert.equal(ordered.prepareFunctionChunk([node]), undefined, raw);
+    Command.raw(raw);
+    assert.match(notices.pop(), /PREVIEW_EXPORT_ONLY/);
+}
+for (const raw of [
+    'say reload', '# reload\nsay kick', 'execute positioned ~ ~ ~ run say run reload',
+    'execute if score op test matches 1 run say kick', 'function lesson/reload',
+    'tellraw @s {"rawtext":[{"text":"reload now"}]}',
+]) {
+    const node = ast.createRawCommand(raw);
+    check(node, raw);
+    assert.equal(runtime.isExportOnly(node), false, raw);
+}
+console.log('PASS: RAW rejects reload for Preview and export and restricts administration commands only in Preview.');
+
 const reloadCases = [Command.ReloadChoice.Default, Command.ReloadChoice.All, 99];
 FunctionFile.capturePreviewAction = () => assert.fail('Disabled reload generated a command');
 const notificationsBeforeReload = notices.length;

@@ -21,3 +21,15 @@ interface Position { getValue(axis: Axis): number; toWorld(): Position; }
 declare function world(x: number, y: number, z: number): Position;
 declare function posLocal(x: number, y: number, z: number): Position;
 declare const blocks: {blockByName(id: string): string; testForBlock(id: string, p: Position): boolean; testForBlocks(a: Position, b: Position, c: Position, mask: TestForBlocksMask): boolean};
+
+declare const FORWARD: number, BACK: number, LEFT: number, RIGHT: number, UP: number, DOWN: number;
+declare enum AgentDetection { Block, Redstone }
+declare enum AgentInspection { Block }
+declare const agent: {
+    getPosition(): Position;
+    detect(kind: AgentDetection, direction: number): boolean;
+    inspect(kind: AgentInspection, direction: number): number;
+    getItemCount(slot: number): number;
+    getItemSpace(slot: number): number;
+    getItemDetail(slot: number): number;
+};

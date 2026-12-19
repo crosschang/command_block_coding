@@ -243,6 +243,64 @@ namespace MCFunctionPreview {
         }
     }
 
+    /** Commands whose native text output is unavailable to the Preview receiver. */
+    export function noticeUnavailableQueryOutput(command: MCFunctionAST.CommandNode): void {
+        let query = false;
+        switch (command.kind) {
+            case MCFunctionAST.CommandKind.Ability:
+                query = (<MCFunctionAST.AbilityCommand>command).action == MCFunctionAST.AbilityAction.Query;
+                break;
+            case MCFunctionAST.CommandKind.MobEvent:
+                let flag = (<MCFunctionAST.MobEventCommand>command).value;
+                query = flag == undefined || flag == MCFunctionAST.OptionalCommandFlag.Omitted;
+                break;
+            case MCFunctionAST.CommandKind.GameTest:
+                query = (<MCFunctionAST.GameTestCommand>command).action == MCFunctionAST.GameTestAction.Position;
+                break;
+        }
+        if (query) {
+            previewSay("조회값은 게임 채팅에서 /" + MCFunctionCompiler.compileCommand(command) + " 명령으로 확인하세요.");
+        }
+    }
+
+    /** Standalone Agent queries use the current player's MakeCode Agent. */
+    export function tryDisplayAgentQuery(command: MCFunctionAST.CommandNode): boolean {
+        if (command.kind != MCFunctionAST.CommandKind.Agent) return false;
+        let query = <MCFunctionAST.AgentCommand>command;
+        let directions = [FORWARD, BACK, LEFT, RIGHT, UP, DOWN];
+        let direction = directions[query.args.direction];
+        let slot = query.args.slot;
+        let value: string;
+        switch (query.action) {
+            case MCFunctionAST.AgentAction.GetPosition:
+                let position = agent.getPosition();
+                value = position.getValue(Axis.X) + " " + position.getValue(Axis.Y) + " " + position.getValue(Axis.Z);
+                break;
+            case MCFunctionAST.AgentAction.Detect:
+                value = "" + agent.detect(AgentDetection.Block, direction);
+                break;
+            case MCFunctionAST.AgentAction.DetectRedstone:
+                value = "" + agent.detect(AgentDetection.Redstone, direction);
+                break;
+            case MCFunctionAST.AgentAction.Inspect:
+                value = "" + agent.inspect(AgentInspection.Block, direction);
+                break;
+            case MCFunctionAST.AgentAction.GetItemCount:
+                value = "" + agent.getItemCount(slot);
+                break;
+            case MCFunctionAST.AgentAction.GetItemSpace:
+                value = "" + agent.getItemSpace(slot);
+                break;
+            case MCFunctionAST.AgentAction.GetItemDetail:
+                value = "" + agent.getItemDetail(slot);
+                break;
+            default:
+                return false;
+        }
+        previewSay("AGENT " + MCFunctionAST.agentActionTokens[query.action] + " · " + value);
+        return true;
+    }
+
     /** Try to handle an OUTPUT_HIDDEN query before normal player.execute(). */
     export function tryHandleQuery(
         command: MCFunctionAST.CommandNode

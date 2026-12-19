@@ -3523,6 +3523,9 @@ namespace MCFunctionValidator {
             let raw = <MCFunctionAST.RawCommand>command;
             if (!raw.raw || raw.raw.length == 0) {
                 addIssue(issues, ValidationLevel.Error, "RAW_EMPTY_COMMAND", "RAW COMMAND cannot be empty.");
+            } else if (MCFunctionAST.rawCommandRestriction(raw.raw) == MCFunctionAST.RawCommandRestriction.Disabled) {
+                addIssue(issues, ValidationLevel.Error, "RAW_RELOAD_DISABLED",
+                    "RELOAD는 실행하거나 내보낼 수 없습니다.");
             }
         }
 

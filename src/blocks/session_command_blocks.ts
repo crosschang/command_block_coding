@@ -154,7 +154,7 @@ namespace Command {
     }
 
     //% blockId=command_kick group="KICK" weight=110
-    //% block="KICK player $target reason $reason"
+    //% block="KICK player $target reason $reason (내보내기 전용)"
     //% target.shadow="mcfunction_target_named_player"
     //% reason.shadow="text" reason.defl="Session ended"
     //% inlineInputMode=external
@@ -171,7 +171,7 @@ namespace Command {
 
     /** 지정한 플레이어에게 운영자 권한을 부여하거나 해제합니다. */
     //% blockId=command_operator_unified group="OP / DEOP" weight=111
-    //% block="OP / DEOP 플레이어 $target 운영자 권한 $action"
+    //% block="OP / DEOP 플레이어 $target 운영자 권한 $action (내보내기 전용)"
     //% target.shadow="mcfunction_target_named_player" action.defl=Command.OperatorAction.Grant
     export function setOperator(target: MCFunctionFields.TargetValue, action: OperatorAction): void {
         let grant: boolean = undefined;
@@ -184,14 +184,14 @@ namespace Command {
     }
 
     //% blockId=command_op group="OP / DEOP" weight=110 blockHidden=true
-    //% block="OP player $target"
+    //% block="OP player $target (내보내기 전용)"
     //% target.shadow="mcfunction_target_named_player"
     export function op(target: MCFunctionFields.TargetValue): void {
         Command.executeAudioCommand(MCFunctionBlocks.createOperatorCommand(target, true));
     }
 
     //% blockId=command_deop group="OP / DEOP" weight=109 blockHidden=true
-    //% block="DEOP player $target"
+    //% block="DEOP player $target (내보내기 전용)"
     //% target.shadow="mcfunction_target_named_player"
     export function deop(target: MCFunctionFields.TargetValue): void {
         Command.executeAudioCommand(MCFunctionBlocks.createOperatorCommand(target, false));
@@ -199,7 +199,7 @@ namespace Command {
 
     /** 플레이어의 권한을 설정합니다. 권한 값은 Education의 명령 문법을 따릅니다. */
     //% blockId=command_permission_set group="PERMISSION" weight=110
-    //% block="PERMISSION SET 플레이어 $target || 권한 $permission"
+    //% block="PERMISSION SET 플레이어 $target (내보내기 전용) || 권한 $permission"
     //% target.shadow="mcfunction_target_named_player"
     //% expandableArgumentMode="enabled"
     export function permissionSet(target: MCFunctionFields.TargetValue, permission?: MCFunctionAST.PermissionLevel): void {

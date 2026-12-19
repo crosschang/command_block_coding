@@ -115,4 +115,52 @@ dimension.calculateClosestBiomeFromSeed = () => ({ x: 10, y: 64, z: 0 });
 const seed = read(Preview.requestClosestBiome("plains"));
 assert.equal(Preview.queryStatus(seed), "SEED");
 assert.equal(context.MCFunctionCompiler.compilePosition(Preview.biomePosition(seed).position), "10 64 0");
-console.log("PASS pack counts, weather sources, closest biome coordinates and missing capability.");
+const messages = [];
+const agentCalls = [];
+Object.assign(context, {
+    FORWARD: 10, BACK: 11, LEFT: 12, RIGHT: 13, UP: 14, DOWN: 15,
+    Axis: { X: 0, Y: 1, Z: 2 },
+    AgentDetection: { Block: 0, Redstone: 1 },
+    AgentInspection: { Block: 0 },
+    agent: {
+        getPosition: () => ({ getValue: axis => [14, 220, 30][axis] }),
+        detect(kind, direction) { agentCalls.push([kind, direction]); return kind === 1; },
+        inspect(kind, direction) { agentCalls.push([kind, direction]); return 42; },
+        getItemCount: slot => slot === 1 ? 5 : 0,
+        getItemSpace: slot => slot === 1 ? 59 : 64,
+        getItemDetail: slot => slot === 1 ? 1 : 0,
+    },
+});
+context.MCFunctionPreview.previewSay = message => messages.push(message);
+context.RuntimeBridge.initializePreview = () => {};
+context.player.execute = () => assert.fail("Standalone Agent queries should read the native Agent values");
+const C = context.Command;
+const directions = MCFunctionAST.AgentDirection;
+C.agentGetPosition();
+C.agentDetect(directions.Back);
+C.agentDetectRedstone(directions.Down);
+C.agentInspect(directions.Left);
+C.agentGetItemCount(1);
+C.agentGetItemCount(2);
+C.agentGetItemSpace(1);
+C.agentGetItemDetail(2);
+assert.deepEqual(messages, [
+    "AGENT getposition · 14 220 30", "AGENT detect · false", "AGENT detectredstone · true",
+    "AGENT inspect · 42", "AGENT getitemcount · 5", "AGENT getitemcount · 0",
+    "AGENT getitemspace · 59", "AGENT getitemdetail · 0",
+]);
+assert.deepEqual(agentCalls, [[0, 11], [1, 15], [0, 12]]);
+messages.length = 0;
+const self = context.MCFunctionFields.targetSelector(
+    context.MCFunctionFields.self(context.MCFunctionFields.noSelectorCondition()));
+const dispatched = [];
+context.MCFunctionRuntime.resolve = () => context.MCFunctionRuntime.Route.Bridge;
+context.MCFunctionCBX12Bridge.execute = command => dispatched.push(context.MCFunctionCompiler.compileCommand(command));
+C.ability(self, C.abilityQuery());
+C.mobEvent(MCFunctionAST.MobEvent.PillagerPatrols);
+C.gameTestPosition();
+C.ability(self, C.abilitySet("mayfly", context.MCFunctionFields.BooleanLiteral.True));
+assert.deepEqual(dispatched, ["ability @s", "mobevent minecraft:pillager_patrols_event", "gametest pos", "ability @s mayfly true"]);
+assert.deepEqual(messages, dispatched.slice(0, 3).map(line => "조회값은 게임 채팅에서 /" + line + " 명령으로 확인하세요."));
+
+console.log("PASS pack counts, weather sources, closest biome coordinates, missing capability, and native Agent queries.");

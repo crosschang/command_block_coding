@@ -15,10 +15,12 @@
 namespace Command {
     function executeValidatedCommandNow(command: MCFunctionAST.CommandNode): void {
         if (command.kind == MCFunctionAST.CommandKind.Comment) return;
+        if (MCFunctionRuntime.rejectExportOnlyPreview(command)) return;
         RuntimeBridge.initializePreview();
         if (MCFunctionPreview.tryDisplayPlayerList(command) || MCFunctionPreview.tryDisplayLiveQuery(command)) return;
         // P2c-3: AUTO typed TAG LIST direct display.
         if (MCFunctionTagListDirect.tryDisplay(command)) return;
+        MCFunctionPreview.noticeUnavailableQueryOutput(command);
         // P1a shared route; no worker, queue, or extra delay is introduced.
         if (MCFunctionRuntime.resolve(command) == MCFunctionRuntime.Route.Bridge) {
             MCFunctionCBX12Bridge.execute(command);
@@ -28,6 +30,7 @@ namespace Command {
             MCFunctionExecutePreview.execute(<MCFunctionAST.ExecuteCommand>command);
             return;
         }
+        if (MCFunctionPreview.tryDisplayAgentQuery(command)) return;
         let queryResult = MCFunctionPreview.tryHandleQuery(command);
         if (queryResult.handled) {
             return;

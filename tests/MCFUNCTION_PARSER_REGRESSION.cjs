@@ -10,21 +10,24 @@ const { test } = require('node:test');
 test('mcfunction parser preserves raw, trivia, EOL and AST edits', () => {
     const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'mcfunction-parser-'));
     const parser = path.resolve(__dirname, '../src/parser/mcfunction_parser.ts');
+    const commandComment = path.resolve(__dirname, '../src/ast/command_comment.ts');
+    const rawCommand = path.resolve(__dirname, '../src/ast/raw_command.ts');
     try {
         const stubs = [
             'namespace MCFunctionAST {',
-            ' export enum CommandKind { Raw=0, Say=1, McFunction=2 }',
+            ' export enum CommandKind { Raw=0, Say=1, McFunction=2, Comment=3 }',
             ' export interface CommandNode { kind:CommandKind }',
-            ' export interface RawCommand extends CommandNode { raw:string }',
             ' export interface SayCommand extends CommandNode { message:string }',
             ' export interface McFunctionCommand extends CommandNode { functionId:string }',
-            ' export function createRawCommand(raw:string):RawCommand { return {kind:CommandKind.Raw,raw:raw}; }',
             ' export function createSayCommand(message:string):SayCommand { return {kind:CommandKind.Say,message:message}; }',
             ' export function createMcFunctionCommand(functionId:string):McFunctionCommand { return {kind:CommandKind.McFunction,functionId:functionId}; }',
             '}',
             'namespace MCFunctionCompiler {',
             ' export function compileCommand(c:MCFunctionAST.CommandNode):string {',
-            '  if(c.kind==MCFunctionAST.CommandKind.Raw)return (<MCFunctionAST.RawCommand>c).raw;',
+            '  if(c.kind==MCFunctionAST.CommandKind.Raw){',
+            '   let raw = (<MCFunctionAST.RawCommand>c).raw;',
+            '   return MCFunctionAST.rawCommandRestriction(raw) == MCFunctionAST.RawCommandRestriction.Disabled ? "" : raw;',
+            '  }',
             '  if(c.kind==MCFunctionAST.CommandKind.Say)return "say "+(<MCFunctionAST.SayCommand>c).message;',
             '  if(c.kind==MCFunctionAST.CommandKind.McFunction)return "function "+(<MCFunctionAST.McFunctionCommand>c).functionId;',
             '  return "";',
@@ -41,14 +44,17 @@ test('mcfunction parser preserves raw, trivia, EOL and AST edits', () => {
             'check(file.lines[2].command.kind==MCFunctionAST.CommandKind.Raw,"raw");',
             '(<MCFunctionAST.SayCommand>file.lines[0].command).message="edited";',
             'check(MCFunctionParser.serializeFile(file)=="say edited\\n# keep\\nunknown @s\\n","AST edit");',
-            'file.lines[0].command=({kind:999} as MCFunctionAST.CommandNode);',
+            'file.lines[0].command=({kind:999} as unknown as MCFunctionAST.CommandNode);',
             'let rejected=false;try{MCFunctionParser.serializeFile(file);}catch(e){rejected=true;}check(rejected,"compiler refused");',
+            'let blockedRaw = MCFunctionParser.parseFile("execute as @s run reload");',
+            'let rawRejected = false; try { MCFunctionParser.serializeFile(blockedRaw); } catch (e) { rawRejected = true; }',
+            'check(rawRejected, "restricted raw export must be rejected");',
             'file.lines[0].command=undefined;',
             'let refused=false;try{MCFunctionParser.serializeFile(file);}catch(e){refused=true;}check(refused,"fail closed");'
         ].join('\n');
         fs.writeFileSync(path.join(temp, 'stubs.ts'), stubs, 'utf8');
         fs.writeFileSync(path.join(temp, 'cases.ts'), cases, 'utf8');
-        cp.execFileSync('tsc', ['--target', 'es5', '--module', 'none', '--outFile', path.join(temp,'compiled.js'), path.join(temp,'stubs.ts'), parser, path.join(temp,'cases.ts')], {stdio:'pipe'});
+        cp.execFileSync('tsc', ['--target', 'es5', '--module', 'none', '--outFile', path.join(temp,'compiled.js'), path.join(temp,'stubs.ts'), commandComment, rawCommand, parser, path.join(temp,'cases.ts')], {stdio:'pipe'});
         cp.execFileSync(process.execPath, [path.join(temp,'compiled.js')], {stdio:'pipe'});
         assert.ok(true);
     } finally {

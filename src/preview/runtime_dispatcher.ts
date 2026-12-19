@@ -80,15 +80,38 @@ namespace MCFunctionRuntime {
         return false;
     }
 
-    /** Determine the typed query leaf without reparsing command strings. */
-    export function displayQueryLeaf(command: MCFunctionAST.CommandNode): MCFunctionAST.CommandNode {
+    function commandLeaf(command: MCFunctionAST.CommandNode): MCFunctionAST.CommandNode {
         let seen: MCFunctionAST.CommandNode[] = [];
         while (command && command.kind === MCFunctionAST.CommandKind.Execute) {
             if (seen.indexOf(command) >= 0) return undefined;
             seen.push(command);
             command = (<MCFunctionAST.ExecuteCommand>command).run;
         }
-        return command && isBridgeDisplayQuery(command) ? command : undefined;
+        return command;
+    }
+
+    /** Determine the typed query leaf without reparsing command strings. */
+    export function displayQueryLeaf(command: MCFunctionAST.CommandNode): MCFunctionAST.CommandNode {
+        let leaf = commandLeaf(command);
+        return leaf && isBridgeDisplayQuery(leaf) ? leaf : undefined;
+    }
+
+    /** Lesson administration blocks may be exported but do not run in Preview. */
+    export function isExportOnly(command: MCFunctionAST.CommandNode): boolean {
+        let leaf = commandLeaf(command);
+        if (!leaf) return false;
+        if (leaf.kind == MCFunctionAST.CommandKind.Raw)
+            return MCFunctionAST.rawCommandRestriction((<MCFunctionAST.RawCommand>leaf).raw) ==
+                MCFunctionAST.RawCommandRestriction.ExportOnly;
+        return leaf.kind == MCFunctionAST.CommandKind.PermissionSet ||
+            leaf.kind == MCFunctionAST.CommandKind.Operator || leaf.kind == MCFunctionAST.CommandKind.Kick;
+    }
+
+    export function rejectExportOnlyPreview(command: MCFunctionAST.CommandNode): boolean {
+        if (!isExportOnly(command)) return false;
+        MCFunctionPreview.previewSay(
+            "INFO [PREVIEW_EXPORT_ONLY] 권한 변경과 강제 퇴장 블록은 mcfunction 내보내기에서 사용할 수 있습니다.");
+        return true;
     }
 
     /**

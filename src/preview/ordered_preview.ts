@@ -441,6 +441,10 @@ namespace MCFunctionOrderedPreview {
         let previousLine = "";
         let previousWasExecute = false;
         for (let i = 0; i < nodes.length; i++) {
+            if (MCFunctionRuntime.isExportOnly(nodes[i])) {
+                payload.error = "PREVIEW_EXPORT_ONLY";
+                return payload;
+            }
             let issues = MCFunctionValidator.validateCommand(nodes[i]);
             if (MCFunctionValidator.hasError(issues)) {
                 payload.error = "VALIDATION";
@@ -557,6 +561,10 @@ namespace MCFunctionOrderedPreview {
         functionPreview = false): void {
         const chunked = usesChunkTransport();
         for (let i = 0; nodes && i < nodes.length; i++) {
+            if (MCFunctionRuntime.rejectExportOnlyPreview(nodes[i])) {
+                markRejected();
+                return;
+            }
             if (!chunked && MCFunctionRuntime.displayQueryLeaf(nodes[i])) {
                 MCFunctionPreview.previewSay("INFO [QUERY_BRIDGE_UNAVAILABLE] 통합 브릿지 행동 팩이 필요합니다.");
                 markRejected();

@@ -97,6 +97,41 @@ for (const [invoke, expected] of [
     assert.equal(compiler.compileCommand(node), expected);
     checked++;
 }
+const gameTestSource = fs.readFileSync('src/blocks/gametest_blocks.ts', 'utf8');
+assert.doesNotMatch(gameTestSource, /(?:width|height|depth|tag|rotationSteps|host)\.defl=/);
+assert.doesNotMatch(gameTestSource, /port\.defl=[^\n]+\n\s*export function scriptDebuggerConnect/);
+for (const [invoke, expected] of [
+    [() => command.gameTestCreate(testName), 'gametest create lesson:example'],
+    [() => command.gameTestCreate(testName, 5), 'gametest create lesson:example 5'],
+    [() => command.gameTestCreate(testName, 5, 3, 7), 'gametest create lesson:example 5 3 7'],
+    [() => command.runGameTest(testName, command.gameTestRunOnceMode()), 'gametest run lesson:example'],
+    [() => command.gameTestRunSet(command.GameTestSetMode.Once), 'gametest runset'],
+    [() => command.gameTestRunSet(command.GameTestSetMode.Once, 'suite:default', 0), 'gametest runset suite:default 0'],
+    [() => command.scriptDebuggerConnect(), 'script debugger connect'],
+    [() => command.scriptDebuggerConnect('127.0.0.1', 19144), 'script debugger connect 127.0.0.1 19144']
+]) {
+    const { node, issues } = capture(invoke);
+    assert.equal(validator.hasError(issues), false, JSON.stringify(issues));
+    assert.equal(compiler.compileCommand(node), expected);
+    checked++;
+}
+const structureSource = fs.readFileSync('src/blocks/structure_blocks.ts', 'utf8');
+assert.doesNotMatch(structureSource, /(?:integrity|seed|seconds)\.defl=/);
+const rotation = ast.StructureRotation.Deg90;
+const mirror = ast.StructureMirror.X;
+for (const [options, suffix] of [
+    [command.structureLoadOptions(rotation, mirror), '90_degrees x'],
+    [command.structureLoadOptions(rotation, mirror, false, true), '90_degrees x false true'],
+    [command.structureLoadAnimatedOptions(rotation, mirror, ast.StructureAnimationMode.BlockByBlock, 3),
+        '90_degrees x block_by_block 3'],
+    [command.structureLoadOptions(rotation, mirror, true, true, false, 50, 'qa_seed'),
+        '90_degrees x true true false 50 qa_seed']
+]) {
+    const { node, issues } = capture(() => command.structureLoad('qa_load', absolute, options));
+    assert.equal(validator.hasError(issues), false, JSON.stringify(issues));
+    assert.equal(compiler.compileCommand(node), 'structure load qa_load 10 64 -8 ' + suffix);
+    checked++;
+}
 for (const action of [ast.ScriptCaptureAction.Start, ast.ScriptCaptureAction.Stop]) {
     matches(() => command.scriptCapture(command.ScriptCaptureKind.Diagnostics, action),
         () => command.scriptDiagnostics(action));

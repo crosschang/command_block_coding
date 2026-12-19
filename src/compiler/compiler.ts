@@ -269,7 +269,8 @@ namespace MCFunctionCompiler {
                     compileExecuteScoreHolder(c.sourceTarget) + " " + c.sourceObjective;
             }
         }
-        return result + " run " + compileCommand(command.run);
+        let run = compileCommand(command.run);
+        return run ? result + " run " + run : "";
     }
     function compileExecuteScoreHolder(target: MCFunctionAST.PlayerTarget): string {
         if (target.kind == MCFunctionAST.PlayerTargetKind.Name && target.name && target.name.charAt(0) == "#") {
@@ -1032,7 +1033,8 @@ namespace MCFunctionCompiler {
     }
 
     function compileRaw(command: MCFunctionAST.RawCommand): string {
-        return command.raw;
+        return MCFunctionAST.rawCommandRestriction(command.raw) == MCFunctionAST.RawCommandRestriction.Disabled
+            ? "" : command.raw;
     }
 
     /** Bedrock command: particle <effect> [x y z]. No leading slash in .mcfunction. */
