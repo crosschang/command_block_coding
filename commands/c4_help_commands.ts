@@ -35,6 +35,7 @@ namespace MCFunctionAST {
     }
     export function createAbilityCommand(target: PlayerTarget, action: AbilityAction,
         ability?: string, value?: boolean): AbilityCommand {
+        if (action === AbilityAction.Query && ability === "") ability = undefined;
         return {kind: CommandKind.Ability, target: target, action: action,
             ability: ability, value: value};
     }

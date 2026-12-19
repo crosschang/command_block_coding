@@ -2137,7 +2137,7 @@ namespace MCFunctionValidator {
             addIssue(issues, ValidationLevel.Error, "EVENT_ID_INVALID",
                 "EVENT needs a nonempty ID without spaces or command control characters.");
         }
-        if (command.ownerEntityId != undefined && command.ownerEntityId.length > 0) {
+        if (command.ownerEntityId) {
             if (!isSafeCommandId(command.ownerEntityId)) {
                 addIssue(issues, ValidationLevel.Error, "EVENT_OWNER_HINT_INVALID",
                     "Owner hint must be a valid entity identifier.");

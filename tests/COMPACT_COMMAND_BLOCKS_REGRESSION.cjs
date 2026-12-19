@@ -79,6 +79,8 @@ for (const [scope, previous] of [['All', 'scheduleClear'], ['Delay', 'scheduleDe
     matches(() => command.scheduleCancel(command.ScheduleCancelScope[scope], functionId),
         () => command[previous](functionId));
 }
+matches(() => command.scheduleAreaClearNamed('qa_box', ''),
+    () => command.scheduleAreaClearNamed('qa_box'));
 for (const action of [ast.ScriptCaptureAction.Start, ast.ScriptCaptureAction.Stop]) {
     matches(() => command.scriptCapture(command.ScriptCaptureKind.Diagnostics, action),
         () => command.scriptDiagnostics(action));
@@ -172,6 +174,7 @@ const invalid = [
     ['PLACE_KIND', () => command.placeFeatureByKind(ast.PlaceKind.Jigsaw, 'example:tree')],
     ['LOCATE_NEW_CHUNKS', () => command.locate(command.LocateChoice.Biome, 'minecraft:plains', command.locateNewChunks(no))],
     ['SCHEDULE_ACTION_INVALID', () => command.scheduleCancel(ast.ScheduleAction.DelayAdd, functionId)],
+    ['SCHEDULE_FUNCTION_INVALID', () => command.scheduleClear('')],
     ['SCRIPT_CAPTURE_ACTION', () => command.scriptCapture(99, ast.ScriptCaptureAction.Start)],
     ['PLAYER_TARGET_MISSING', () => command.playerSpawnPoint(command.spawnPointActionSet(absolute))],
     ['AGENT_ACTION', () => command.agentMoveOrAct(99, direction)],

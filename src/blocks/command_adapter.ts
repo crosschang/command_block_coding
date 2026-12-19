@@ -118,6 +118,7 @@ namespace MCFunctionBlocks {
     export function createScheduleCommand(action: MCFunctionAST.ScheduleAction, functionId?: string,
         time?: number, unit?: MCFunctionAST.ScheduleTimeUnit, mode?: MCFunctionAST.ScheduleDelayMode,
         area?: MCFunctionAST.AreaSpec, name?: string): MCFunctionAST.ScheduleCommand {
+        if (action === MCFunctionAST.ScheduleAction.AreaClearNamed && functionId === "") functionId = undefined;
         return {kind: MCFunctionAST.CommandKind.Schedule, action: action, functionId: functionId,
             time: time, unit: unit, mode: mode, area: area, name: name};
     }

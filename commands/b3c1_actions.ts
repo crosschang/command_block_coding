@@ -25,7 +25,7 @@ namespace MCFunctionAST {
     export function createEventCommand(target: PlayerTarget, eventId: string,
         ownerEntityId?: string): EventCommand {
         return { kind: CommandKind.Event, target: target, eventId: eventId,
-            ownerEntityId: ownerEntityId };
+            ownerEntityId: ownerEntityId === "" ? undefined : ownerEntityId };
     }
 
     export enum ControlSchemeAction { Set = 0, Clear = 1 }

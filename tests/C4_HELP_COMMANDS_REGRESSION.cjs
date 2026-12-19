@@ -46,6 +46,7 @@ const cases=[
   [A.createAbilityCommand(target,A.AbilityAction.Set,'mayfly',true),'ability Alex mayfly true'],
   [A.createAbilityCommand(target,A.AbilityAction.Set,'worldbuilder',false),'ability Alex worldbuilder false'],
   [A.createAbilityCommand(target,A.AbilityAction.Query),'ability Alex'],
+  [A.createAbilityCommand(target,A.AbilityAction.Query,''),'ability Alex'],
   [A.createAbilityCommand(target,A.AbilityAction.Query,'mute'),'ability Alex mute'],
   [A.createWorldBuilderCommand(),'worldbuilder'],
   [A.createImmutableWorldCommand(),'immutableworld'],
@@ -64,6 +65,7 @@ const negatives=[
   [A.createReplaceItemEntityCommand(target,25,0,item),'REPLACEITEM_EQUIPMENT_SLOT'],
   [A.createReplaceItemBlockCommand(pos,-1,item),'REPLACEITEM_SLOT_ID'],
   [A.createAbilityCommand(target,A.AbilityAction.Set,'mayfly'),'ABILITY_SET_INVALID'],
+  [A.createAbilityCommand(target,A.AbilityAction.Set,'',true),'ABILITY_SET_INVALID'],
   [A.createImmutableWorldCommand('invalid'),'IMMUTABLEWORLD_BOOL']
 ];
 for(const [node,code] of negatives){

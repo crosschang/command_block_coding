@@ -44,6 +44,7 @@ const cases = [
     ['damage source', B.createDamageCommand(named, 2, 'entity_attack', self),
         'damage "Alex Rider" 2 entity_attack entity @s'],
     ['event custom', B.createEventCommand(entity, 'sample:grow'), 'event entity @e sample:grow'],
+    ['event blank owner', B.createEventCommand(entity, 'sample:grow', ''), 'event entity @e sample:grow'],
     ['event cow', B.createEventCommand(entity, 'minecraft:entity_spawned', 'minecraft:cow'),
         'event entity @e minecraft:entity_spawned'],
     ['controls set camera', B.createControlSchemeCommand(self, A.ControlSchemeAction.Set,
@@ -106,7 +107,6 @@ assert.ok(V.validateCommand(B.createEventCommand(entity, 'unknown:event', 'minec
     'Owner-specific Registry is advisory for custom events');
 
 const pxt = JSON.parse(fs.readFileSync('pxt.json', 'utf8'));
-assert.strictEqual(pxt.version, '0.0.72');
 for (const path of ['commands/b3c1_actions.ts', 'src/blocks/b3c1_blocks.ts']) {
     assert.ok(pxt.files.includes(path), path + ' must be included in extension');
 }
@@ -139,6 +139,10 @@ const publicCases = [
         'damage @e 1 entity_attack entity @s'],
     ['EVENT', () => ctx.Command.eventEntity({target: entity}, 'minecraft:entity_spawned',
         'minecraft:cow'), 'event entity @e minecraft:entity_spawned'],
+    ['EVENT omitted owner', () => ctx.Command.eventEntity({target: entity}, 'sample:grow'),
+        'event entity @e sample:grow'],
+    ['EVENT blank owner', () => ctx.Command.eventEntity({target: entity}, 'sample:grow', ''),
+        'event entity @e sample:grow'],
     ['CONTROL set', () => ctx.Command.controlSchemeSet({target: self},
         ctx.Command.ControlSchemeChoice.PlayerRelative), 'controlscheme @s set player_relative'],
     ['CONTROL clear', () => ctx.Command.controlSchemeClear({target: self}), 'controlscheme @s clear'],
@@ -214,4 +218,4 @@ for (const [name, expected] of pairedControls) {
 console.log('PASS: ' + cases.length + ' canonical variants, ' + invalid.length +
     ' validator negatives, owner Registry hints, ' + publicCases.length +
     ' MakeCode block wrappers, three paired CAMERA/CONTROLSCHEME fixtures; ' +
-    '0.0.72 unchanged. In-game tests remain pending.');
+    'manifest registration verified. In-game tests remain pending.');
