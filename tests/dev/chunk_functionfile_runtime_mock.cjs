@@ -13,7 +13,7 @@ const errors=ts.getPreEmitDiagnostics(program).filter(d=>d.category===ts.Diagnos
 assert.equal(errors.length,0,ts.formatDiagnosticsWithColorAndContext(errors,{getCanonicalFileName:f=>f,getCurrentDirectory:()=>root,getNewLine:()=> '\n'}));
 program.emit(undefined,(file,data)=>{if(file.endsWith('.js'))compiled=data});assert(compiled);
 const receiverPath=process.argv[2];assert(receiverPath,'Pass local BP execution.js path (not included in git)');
-const receiver=fs.readFileSync(receiverPath,'utf8').replace(/^import .*?;\s*$/gm,'');
+const receiver=fs.readFileSync(receiverPath,'utf8').replace(/^import .*?;\s*$/gm,'').replace(/^export function /gm,'function ');
 const queryPath=path.join(path.dirname(receiverPath),'preview_queries.js');
 const queries=fs.existsSync(queryPath) ? fs.readFileSync(queryPath,'utf8')
  .replace(/^import .*?;\s*$/gm,'').replace(/^export function /gm,'function ') : '';
@@ -68,7 +68,7 @@ function fixture(options={}){
   if(line.startsWith('execute ')){
    let t=line.split(' '),pass=true;
    while(t[0]==='execute'){
-    t.shift();while(t[0]==='if'||t[0]==='unless'){const mode=t.shift();assert.equal(t.shift(),'score');const who=t.shift(),obj=t.shift();assert.equal(t.shift(),'matches');const value=t.shift();const equal=score(obj,who)===Number(value);pass=pass&&(mode==='if'?equal:!equal)}assert.equal(t.shift(),'run');
+    t.shift();while(t[0]==='if'||t[0]==='unless'){const mode=t.shift();assert.equal(t.shift(),'score');const who=t.shift().replace(/^"(.*)"$/,'$1'),obj=t.shift();assert.equal(t.shift(),'matches');const value=t.shift();const equal=score(obj,who)===Number(value);pass=pass&&(mode==='if'?equal:!equal)}assert.equal(t.shift(),'run');
    }
    return pass&&command(t.join(' '),true);
   }
@@ -226,6 +226,37 @@ if (queries) {
  assert(scoped.out.some(s=>s.includes('팩 2개')));
  assert(scoped.out.some(s=>s.includes('say AFTER_PACKSTACK')));
  assert(scoped.out.some(s=>s.includes('ACK_READBACK_UNAVAILABLE')));
+
+ const areas=fixture();
+ vm.runInContext(`
+    FunctionFile.define("area_queries", function () {
+        Command.tickingAreaList(true);
+        Command.locateStructure("village", Command.locateNewChunks(MCFunctionFields.BooleanLiteral.True));
+        Command.say("AFTER_AREA_QUERIES");
+    });
+ `,areas.ctx);
+ assert.equal(areas.run('area_queries'),10,areas.out.join('\n'));
+ assert(areas.out.some(s=>s.includes('/tickingarea list all-dimensions')));
+ assert(areas.out.some(s=>s.includes('/locate structure village true')));
+ assert.deepEqual(areas.executed,['say AFTER_AREA_QUERIES']);
+ assert.equal(areas.ctx.parsePreviewQuery('tickingarea preload qa true'),undefined);
+ assert(areas.ctx.parsePreviewQuery('tickingarea preload ~ ~ ~'));
+
+ const biome=fixture();
+ biome.p.location={x:10,y:64,z:20};
+ biome.p.dimension.findClosestBiome=(origin,id)=>{
+    assert.equal(origin,biome.p.location);
+    assert.equal(id,'minecraft:plains');
+    return {x:-1.2,y:64,z:42};
+ };
+ biome.ctx.Command.locateBiome('plains');
+ assert(biome.out.some(s=>s.includes('LOCATE BIOME · -2 64 42')));
+ const beforeFalseScope=biome.out.length;
+ const query=biome.ctx.parsePreviewQuery('locate biome plains');
+ biome.ctx.displayPreviewQuery(biome.p,query,'execute if entity @e[tag=missing] run ');
+ assert.equal(biome.out.length,beforeFalseScope);
+ biome.ctx.displayPreviewQuery(biome.p,query,'execute as @s positioned 8 80 8 run ');
+ assert(biome.out.at(-1).includes('조회 불가'));
 }
 
 const prepared=fixture();

@@ -11,6 +11,8 @@ vm.runInContext(compiled.outputText,ctx);
 const A=ctx.MCFunctionAST,V=ctx.MCFunctionValidator,C=ctx.MCFunctionCompiler;
 const K=A.ExecuteClauseKind,self=A.createSelectorPlayerTarget(A.createSelector(A.SelectorBase.Self));
 const fake=A.createNamedPlayerTarget('C3Left'),other=A.createNamedPlayerTarget('C3Right');
+const hashLeft = A.createNamedPlayerTarget('#a');
+const hashRight = A.createNamedPlayerTarget('#b');
 const pos=A.createRelativePosition(0,1,0),end=A.createRelativePosition(1,1,1);
 const command=c=>A.createExecuteCommand([c],A.createSayCommand('ok'));
 let passed=0;
@@ -32,7 +34,11 @@ const cases=[
  [K.UnlessScoreMatches,{target:fake,objective:'custom_score',scoreRange:A.createMinRange(-2)},'unless score C3Left custom_score matches -2..'],
  [K.PositionedAs,{target:self},'positioned as @s'],[K.RotatedAs,{target:self},'rotated as @s'],
  [K.IfScoreCompare,{target:fake,objective:'a',sourceTarget:other,sourceObjective:'b',scoreComparison:A.ExecuteScoreComparison.LessOrEqual},'if score C3Left a <= C3Right b'],
- [K.UnlessScoreCompare,{target:fake,objective:'a',sourceTarget:other,sourceObjective:'b',scoreComparison:A.ExecuteScoreComparison.Greater},'unless score C3Left a > C3Right b']
+ [K.UnlessScoreCompare,{target:fake,objective:'a',sourceTarget:other,sourceObjective:'b',scoreComparison:A.ExecuteScoreComparison.Greater},'unless score C3Left a > C3Right b'],
+ [K.IfScoreCompare,{target:hashLeft,objective:'a',sourceTarget:hashRight,sourceObjective:'b',scoreComparison:A.ExecuteScoreComparison.Greater},'if score "#a" a > "#b" b'],
+ [K.UnlessScoreCompare,{target:self,objective:'a',sourceTarget:hashRight,sourceObjective:'b',scoreComparison:A.ExecuteScoreComparison.Greater},'unless score @s a > "#b" b'],
+ [K.IfScoreMatches,{target:hashLeft,objective:'a',scoreRange:A.createMinMaxRange(5,10)},'if score "#a" a matches 5..10'],
+ [K.UnlessScoreMatches,{target:hashLeft,objective:'a',scoreRange:A.createMinMaxRange(5,10)},'unless score "#a" a matches 5..10']
 ];
 for(const [kind,data,line] of cases)test(A.ExecuteClauseKind[kind],()=>{
  const node=command({kind,...data}),before=JSON.stringify(node);

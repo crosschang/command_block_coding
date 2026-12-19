@@ -122,7 +122,7 @@ namespace Command {
     }
     //% blockId=mcfunction_weather_duration_seconds
     //% group="WEATHER" weight=90
-    //% block="duration seconds $duration" duration.defl=300
+    //% block="duration ticks $duration" duration.defl=300
     export function weatherDuration(duration: number): WeatherDurationValue {
         return new WeatherDurationValue(duration);
     }

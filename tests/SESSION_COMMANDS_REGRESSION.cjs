@@ -45,6 +45,8 @@ const cases = [
     ['remove @v', 'removeEntity', [fields.allAgents(noCondition)]],
     ['remove @e[type=minecraft:agent]', 'removeEntity', [fields.allEntities(agentCondition)]],
     ['weather rain 42', 'weatherSet', [Command.WeatherChoice.Rain, Command.weatherDuration(42)]],
+    ['weather rain 600', 'weatherSet', [Command.WeatherChoice.Rain, Command.weatherDuration(600)]],
+    ['weather rain', 'weatherSet', [Command.WeatherChoice.Rain]],
     ['inputpermission set @s camera enabled', 'inputPermissionSet',
         [selfSelector, Command.InputPermissionChoice.Camera, Command.InputStateChoice.Enabled]],
     ['takepicture @s', 'takePicture', [self]],
@@ -86,14 +88,11 @@ const cases = [
     ['wsserver wss://example.invalid:443/session?lesson=one', 'wsServer',
         ['wss://example.invalid:443/session?lesson=one']],
     ['wsserver 127.0.0.1:19131', 'wsServer', ['127.0.0.1:19131']],
-    ['resourceuri', 'resourceUri', []],
     ['resourceuri clear', 'resourceUriClear', []],
-    ['resourceuri default', 'resourceUriDefault', []],
-    ['resourceuri default', 'resourceUriDefault', ['']],
+    ['resourceuri default', 'resourceUriClearTarget', [Command.resourceUriTargetDefault()]],
     ['resourceuri default https://example.invalid/lesson', 'resourceUriDefault',
         ['https://example.invalid/lesson']],
-    ['resourceuri named "Lesson One"', 'resourceUriNamed', ['Lesson One']],
-    ['resourceuri named "Lesson One"', 'resourceUriNamed', ['Lesson One', '']],
+    ['resourceuri named "Lesson One"', 'resourceUriClearTarget', [Command.resourceUriTargetNamed('Lesson One')]],
     ['resourceuri named "Lesson One" https://example.invalid/lesson', 'resourceUriNamed',
         ['Lesson One', 'https://example.invalid/lesson']],
     ['toggledownfall', 'toggleDownfall', []],
@@ -167,7 +166,15 @@ const invalid = [
     ['WSSERVER_URI', 'wsServer', ['']],
     ['WSSERVER_URI', 'wsServer', ['wss://example.invalid\nlist']],
     ['WSSERVER_URI', 'wsServer', ['wss://example.invalid path']],
-    ['RESOURCEURI_NAME', 'resourceUriNamed', ['']],
+    ['RESOURCEURI_QUERY_UNSUPPORTED', 'resourceUri', []],
+    ['RESOURCEURI_QUERY_UNSUPPORTED', 'resourceUriManage', [Command.ResourceUriManageAction.Show]],
+    ['RESOURCEURI_URI', 'resourceUriDefault', []],
+    ['RESOURCEURI_URI', 'resourceUriDefault', ['']],
+    ['RESOURCEURI_URI', 'resourceUriNamed', ['Lesson One']],
+    ['RESOURCEURI_URI', 'resourceUriNamed', ['Lesson One', '']],
+    ['RESOURCEURI_URI', 'resourceUriConfigure', [Command.resourceUriTargetDefault()]],
+    ['RESOURCEURI_URI', 'resourceUriConfigure', [Command.resourceUriTargetNamed('Lesson One'), '']],
+    ['RESOURCEURI_NAME', 'resourceUriClearTarget', [Command.resourceUriTargetNamed('')]],
     ['RESOURCEURI_URI', 'resourceUriDefault', ['   ']],
     ['RESOURCEURI_URI', 'resourceUriNamed', ['Lesson', 'https://example.invalid\nlist']],
     ['MOBEVENT_EVENT', 'mobEvent', [99]],
@@ -190,6 +197,7 @@ for (const [code, block, args] of invalid) {
     Command[block](...args);
     const issues = validator.validateCommand(captured);
     assert.ok(validator.hasError(issues) && issues.some(issue => issue.code === code), code);
+    if (code.startsWith('RESOURCEURI_')) assert.equal(compiler.compileCommand(captured), '', block);
 }
 
 console.log('PASS: ' + cases.length + ' command cases and ' + invalid.length + ' invalid inputs.');
@@ -272,12 +280,28 @@ preview.previewSay = message => notices.push(message);
 FunctionFile.allowCommandExecution = () => true;
 context.player = { execute(line) { assert.fail('Deferred query submitted to Minecraft: ' + line); } };
 
+FunctionFile.capturePreviewAction = () => false;
+for (const [code, block, args] of invalid.filter(([code]) => code.startsWith('RESOURCEURI_'))) {
+    Command[block](...args);
+    assert.ok(notices.pop().includes(code), block);
+}
+
 let activeNode;
 FunctionFile.capturePreviewAction = (issues, replay, node) => {
     assert.equal(validator.hasError(issues), false, JSON.stringify(issues));
     activeNode = node;
     return true;
 };
+const entityDestination = Command.teleportDestinationTarget(fields.targetSelector(fields.nearestEntity(agentCondition)));
+Command.teleportUnified(entityDestination, fields.BooleanLiteral.False);
+check(activeNode, 'tp @s @n[type=minecraft:agent] false');
+Command.teleportUnified(entityDestination, fields.BooleanLiteral.True);
+check(activeNode, 'tp @s @n[type=minecraft:agent] true');
+Command.teleportUnified(Command.teleportDestinationPosition(positions.absolute(10, 64, -20)),
+    fields.BooleanLiteral.False);
+check(activeNode, 'tp 10 64 -20 false');
+check(ast.createTeleportSelfCommand(entityDestination.destination), 'tp @n[type=minecraft:agent]');
+
 for (const [expected, block, args] of deferred) {
     activeNode = undefined;
     Command[block](...args);

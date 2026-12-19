@@ -33,9 +33,9 @@ namespace Command {
     }
 
     export enum ResourceUriManageAction {
-        //% block="조회"
+        //% block="조회 (미지원)"
         Show = MCFunctionAST.ResourceUriAction.Show,
-        //% block="초기화"
+        //% block="모든 링크 초기화"
         Clear = MCFunctionAST.ResourceUriAction.Clear
     }
 
@@ -56,14 +56,23 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(manage));
     }
 
-    /** URI 입력을 생략한 형태도 생성할 수 있습니다. */
+    /** 기본 또는 이름별 리소스 링크를 지정한 URI로 설정합니다. */
     //% blockId=command_resourceuri_configure blockNamespace=Education group="RESOURCEURI" weight=111
-    //% block="RESOURCEURI 설정 대상 $target || URI $uri"
-    //% expandableArgumentMode="enabled" target.shadow="mcfunction_resourceuri_target_default"
+    //% block="RESOURCEURI 설정 대상 $target URI $uri"
+    //% target.shadow="mcfunction_resourceuri_target_default"
     //% uri.shadow="text" uri.defl=""
     export function resourceUriConfigure(target: ResourceUriTargetValue, uri?: string): void {
         executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(
             target ? target.action : <MCFunctionAST.ResourceUriAction>-1, target ? target.name : undefined, uri));
+    }
+
+    //% blockId=command_resourceuri_clear_target blockNamespace=Education group="RESOURCEURI" weight=108
+    //% block="RESOURCEURI 링크 비우기 $target"
+    //% target.shadow="mcfunction_resourceuri_target_default"
+    export function resourceUriClearTarget(target: ResourceUriTargetValue): void {
+        executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(
+            target ? target.action : <MCFunctionAST.ResourceUriAction>-1, target ? target.name : undefined,
+            undefined, true));
     }
 
     //% blockId=mcfunction_resourceuri_target_default blockNamespace=Education group="RESOURCEURI" weight=106
@@ -80,7 +89,7 @@ namespace Command {
     }
 
     //% blockId=command_resourceuri blockNamespace=Education group="RESOURCEURI" weight=110 blockHidden=true
-    //% block="RESOURCEURI"
+    //% block="RESOURCEURI 조회 (미지원)"
     export function resourceUri(): void {
         Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Show));
     }

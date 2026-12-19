@@ -43,6 +43,13 @@ namespace MCFunctionResourceDialoguePreview {
                 const button = scene.buttons[j];
                 if (j > 0) data += ",";
                 data += "{\"label\":" + previewText(button.name);
+                if (button.commands.length > 0) {
+                    const commands: string[] = [];
+                    for (let k = 0; k < button.commands.length; k++) {
+                        commands.push(quote(MCFunctionCompiler.compileCommand(button.commands[k])));
+                    }
+                    data += ",\"commands\":[" + commands.join(",") + "]";
+                }
                 if (button.nextScene !== undefined) {
                     if (reachable.indexOf(button.nextScene) < 0) reachable.push(button.nextScene);
                     data += ",\"next\":" + quote(button.nextScene);

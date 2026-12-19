@@ -259,18 +259,25 @@ namespace MCFunctionCompiler {
             } else if (k == MCFunctionAST.ExecuteClauseKind.IfScoreMatches ||
                 k == MCFunctionAST.ExecuteClauseKind.UnlessScoreMatches) {
                 result += (k == MCFunctionAST.ExecuteClauseKind.IfScoreMatches ? " if score " : " unless score ") +
-                    compilePlayerTarget(c.target) + " " + c.objective + " matches " +
+                    compileExecuteScoreHolder(c.target) + " " + c.objective + " matches " +
                     compileExecuteRange(c.scoreRange);
             } else if (k == MCFunctionAST.ExecuteClauseKind.IfScoreCompare ||
                 k == MCFunctionAST.ExecuteClauseKind.UnlessScoreCompare) {
                 result += (k == MCFunctionAST.ExecuteClauseKind.IfScoreCompare ? " if score " : " unless score ") +
-                    compilePlayerTarget(c.target) + " " + c.objective + " " +
+                    compileExecuteScoreHolder(c.target) + " " + c.objective + " " +
                     MCFunctionAST.executeScoreOperatorToken(c.scoreComparison) + " " +
-                    compilePlayerTarget(c.sourceTarget) + " " + c.sourceObjective;
+                    compileExecuteScoreHolder(c.sourceTarget) + " " + c.sourceObjective;
             }
         }
         return result + " run " + compileCommand(command.run);
     }
+    function compileExecuteScoreHolder(target: MCFunctionAST.PlayerTarget): string {
+        if (target.kind == MCFunctionAST.PlayerTargetKind.Name && target.name && target.name.charAt(0) == "#") {
+            return quoteCommandString(target.name);
+        }
+        return compilePlayerTarget(target);
+    }
+
     function compileExecuteRange(r: MCFunctionAST.NumberRange): string {
         if (r.hasMin && r.hasMax && r.min == r.max) return "" + r.min;
         return (r.hasMin ? "" + r.min : "") + ".." + (r.hasMax ? "" + r.max : "");
@@ -618,9 +625,9 @@ namespace MCFunctionCompiler {
     }
 
     function compileResourceUri(command: MCFunctionAST.ResourceUriCommand): string {
+        if (MCFunctionValidator.hasError(MCFunctionValidator.validateResourceUriCommand(command))) return "";
         let uri = command.uri == undefined ? "" : " " + command.uri;
         switch (command.action) {
-            case MCFunctionAST.ResourceUriAction.Show: return "resourceuri";
             case MCFunctionAST.ResourceUriAction.Clear: return "resourceuri clear";
             case MCFunctionAST.ResourceUriAction.Default: return "resourceuri default" + uri;
             case MCFunctionAST.ResourceUriAction.Named:
@@ -1487,15 +1494,15 @@ namespace MCFunctionCompiler {
     function compileTeleport(command: MCFunctionAST.TeleportCommand): string {
         let result = "tp ";
 
-        // Bedrock exposes two canonical TP families:
-        //   tp <destination>
-        //   tp <victim> <destination>
-        // Keep that distinction in the compiled command instead of forcing @s.
+        let entityDestination = command.destination.kind == MCFunctionAST.TeleportDestinationKind.Entity;
         if (command.target) {
             result = result + compilePlayerTarget(command.target) + " ";
+        } else if (entityDestination && command.checkForBlocks != undefined) {
+            // An entity destination with collision checking uses the explicit victim form.
+            result += "@s ";
         }
 
-        if (command.destination.kind == MCFunctionAST.TeleportDestinationKind.Entity) {
+        if (entityDestination) {
             result = result + compilePlayerTarget(command.destination.entity);
         } else {
             result = result + compilePosition(command.destination.position);

@@ -56,11 +56,24 @@ function makeCode(code, deliver = () => true) {
 }
 
 async function verify() {
-    const messages = [], forms = [], timers = [], replies = [];
-    let receive, leave;
+    const messages = [], forms = [], timers = [], replies = [], commands = [];
+    let receive, leave, score = 0;
     const player = { id: 'student', typeId: 'minecraft:player', isValid: true,
+        runCommand(line) {
+            commands.push(line);
+            if (line === 'scoreboard players add qa9test qa9_btn044 1') score++;
+            return { successCount: line === 'say zero' ? 0 : 1 };
+        },
         sendMessage: text => messages.push(text) };
-    const receiver = fs.readFileSync(process.argv[2], 'utf8').replace(/^import .*;\r?\n/gm, '');
+    const script = file => fs.readFileSync(file, 'utf8')
+        .replace(/^import .*;\r?\n/gm, '').replace(/^export function /gm, 'function ');
+    const receiver = script(process.argv[2]);
+    const executor = vm.createContext({
+        system: { run() {}, afterEvents: { scriptEventReceive: { subscribe() {} } } },
+        previewWeatherRevision: () => 0, recordPreviewWeather() {},
+    });
+    vm.runInContext(script(process.argv[3] ||
+        path.join(root, '../ProjectSrc/CBXExecuteBridge/execution.js')), executor);
     class Form {
         title(value) {
             assert(value.startsWith("§r§r§r"));
@@ -76,12 +89,14 @@ async function verify() {
             return replies.shift();
         }
     }
-    vm.runInContext(receiver, vm.createContext({
+    const dialogue = vm.createContext({
         console, ActionFormData: Form, FormCancelationReason: { UserBusy: 'busy' },
         system: { runTimeout(handler, ticks) { if (ticks !== 2400) timers.push(handler); },
             afterEvents: { scriptEventReceive: { subscribe(handler) { receive = handler; } } } },
         world: { afterEvents: { playerLeave: { subscribe(handler) { leave = handler; } } } },
-    }));
+    });
+    vm.runInContext(receiver, dialogue);
+    dialogue.registerDialoguePreview('qa', executor.runDialogueButtonCommands);
     const deliver = line => {
         const [, id, data] = /^scriptevent (\S+) (.+)$/.exec(line);
         receive({ id, message: data, sourceEntity: player });
@@ -108,6 +123,23 @@ async function verify() {
     assert.deepEqual(forms.at(-2), ['마을', ['항구로 변경', '끝내기']]);
     assert.deepEqual(forms.at(-1), ['항구', ['닫기']]);
     assert(messages.some(line => line.includes('SELECTED') && line.includes('항구로 변경')));
+    const withCommands = lines => author('명령', 'harbor').replace('DialogueC.nextScene("harbor");',
+        lines.map(line => 'DialogueOne.command(' + JSON.stringify(line) + ');').join('\n') +
+        'DialogueC.nextScene("harbor");');
+    replies.push({ selection: 0 }, { selection: 0 });
+    makeCode(withCommands(['scoreboard players add qa9test qa9_btn044 1', 'say done']), deliver);
+    await flush();
+    assert.deepEqual(commands.splice(0), ['scoreboard players add qa9test qa9_btn044 1', 'say done']);
+    assert.equal(score, 1);
+    assert.equal(forms.at(-1)[0], '항구');
+    replies.push({ selection: 0 });
+    makeCode(withCommands(['say before', 'say zero', 'say after']), deliver);
+    await flush();
+    assert.deepEqual(commands.splice(0), ['say before', 'say zero']);
+    assert.equal(forms.at(-1)[0], '마을');
+    assert(messages.some(line => line.includes('BUTTON_COMMAND_FAILED') && line.includes('step=2 ZERO_RESULT')));
+    assert.equal(executor.runDialogueButtonCommands(player, ['say before', 'execute as @s run reload']).step, 2);
+    assert.equal(commands.length, 0);
     const choices = count => `DialogueC.file("choices", "1.20.80", function () {
         DialogueC.scene("choices", ResourceText.plain("선택지"), ResourceText.plain("고르세요"), function () {
             ${Array.from({ length: count }, (_, index) =>

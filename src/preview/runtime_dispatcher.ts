@@ -56,7 +56,12 @@ namespace MCFunctionRuntime {
             case MCFunctionAST.CommandKind.ListPlayers:
             case MCFunctionAST.CommandKind.TestFor:
             case MCFunctionAST.CommandKind.PackStack:
+            case MCFunctionAST.CommandKind.Locate:
                 return true;
+            case MCFunctionAST.CommandKind.TickingArea:
+                let area = <MCFunctionAST.TickingAreaCommand>command;
+                return area.action === MCFunctionAST.TickingAreaAction.List ||
+                    (area.action === MCFunctionAST.TickingAreaAction.Preload && area.preload === undefined);
             case MCFunctionAST.CommandKind.InputPermission:
                 return (<MCFunctionAST.InputPermissionCommand>command).query === true;
             case MCFunctionAST.CommandKind.Time:

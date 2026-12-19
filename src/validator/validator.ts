@@ -1880,7 +1880,7 @@ namespace MCFunctionValidator {
         if (command.weather < 0 || command.weather > 2 || command.weather != Math.floor(command.weather))
             addIssue(issues, ValidationLevel.Error, "WEATHER_TYPE_INVALID", "Invalid weather type.");
         if (command.duration != undefined && (!simpleFiniteInteger(command.duration) || command.duration < 0))
-            addIssue(issues, ValidationLevel.Error, "WEATHER_DURATION_INVALID", "Weather duration must be a nonnegative integer in seconds.");
+            addIssue(issues, ValidationLevel.Error, "WEATHER_DURATION_INVALID", "Weather duration must be a nonnegative integer in ticks.");
         return issues;
     }
     export function validateDifficultyCommand(command: MCFunctionAST.DifficultyCommand): ValidationIssue[] {
@@ -2730,9 +2730,10 @@ namespace MCFunctionValidator {
         return issues;
     }
 
-    function validateResourceUriCommand(command: MCFunctionAST.ResourceUriCommand): ValidationIssue[] {
+    export function validateResourceUriCommand(command: MCFunctionAST.ResourceUriCommand): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
         let action = command.action;
+        let linkTarget = action == MCFunctionAST.ResourceUriAction.Default || action == MCFunctionAST.ResourceUriAction.Named;
         if (action != MCFunctionAST.ResourceUriAction.Show && action != MCFunctionAST.ResourceUriAction.Clear &&
             action != MCFunctionAST.ResourceUriAction.Default && action != MCFunctionAST.ResourceUriAction.Named) {
             addIssue(issues, ValidationLevel.Error, "RESOURCEURI_ACTION", "Choose a RESOURCEURI action.");
@@ -2741,9 +2742,15 @@ namespace MCFunctionValidator {
             !validSingleLineArgument(command.name) : command.name != undefined) {
             addIssue(issues, ValidationLevel.Error, "RESOURCEURI_NAME", "Only RESOURCEURI NAMED takes a name, and it is required.");
         }
-        if (command.uri != undefined && ((action != MCFunctionAST.ResourceUriAction.Default &&
-            action != MCFunctionAST.ResourceUriAction.Named) || !validSingleLineArgument(command.uri))) {
-            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_URI", "Only DEFAULT and NAMED take an optional single-line URI.");
+        if (action == MCFunctionAST.ResourceUriAction.Show) {
+            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_QUERY_UNSUPPORTED", "RESOURCEURI 조회는 지원되지 않습니다.");
+        }
+        if (command.clearTargetUri === true) {
+            if (!linkTarget || command.uri != undefined) {
+                addIssue(issues, ValidationLevel.Error, "RESOURCEURI_CLEAR_TARGET", "링크 비우기에는 기본 또는 이름별 대상을 지정하세요.");
+            }
+        } else if (linkTarget ? !validSingleLineArgument(command.uri) : command.uri != undefined) {
+            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_URI", "링크를 설정하려면 URI를 입력하세요. 비우려면 링크 비우기 블록을 사용하세요.");
         }
         return issues;
     }

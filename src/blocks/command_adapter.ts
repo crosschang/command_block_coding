@@ -24,9 +24,9 @@ namespace MCFunctionBlocks {
     }
 
     export function createResourceUriCommand(action: MCFunctionAST.ResourceUriAction,
-        name?: string, uri?: string): MCFunctionAST.ResourceUriCommand {
+        name?: string, uri?: string, clearTargetUri?: boolean): MCFunctionAST.ResourceUriCommand {
         return { kind: MCFunctionAST.CommandKind.ResourceUri, action: action,
-            name: name, uri: uri === "" ? undefined : uri };
+            name: name, uri: uri === "" ? undefined : uri, clearTargetUri: clearTargetUri };
     }
 
     export function createToggleDownfallCommand(): MCFunctionAST.CommandNode {

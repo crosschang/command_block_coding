@@ -161,14 +161,11 @@ matches(() => command.timeSet(command.timeValuePreset(command.TimePresetChoice.N
     () => command.timeSetPreset(command.TimePresetChoice.Noon));
 matches(() => command.timeSet(command.timeValueTicks(0)), () => command.timeSetTicks(0));
 
-matches(() => command.resourceUriManage(command.ResourceUriManageAction.Show), () => command.resourceUri());
 matches(() => command.resourceUriManage(command.ResourceUriManageAction.Clear), () => command.resourceUriClear());
-for (const value of [undefined, '', uri]) {
-    matches(() => command.resourceUriConfigure(command.resourceUriTargetDefault(), value),
-        () => command.resourceUriDefault(value));
-    matches(() => command.resourceUriConfigure(command.resourceUriTargetNamed('Class Room'), value),
-        () => command.resourceUriNamed('Class Room', value));
-}
+matches(() => command.resourceUriConfigure(command.resourceUriTargetDefault(), uri),
+    () => command.resourceUriDefault(uri));
+matches(() => command.resourceUriConfigure(command.resourceUriTargetNamed('Class Room'), uri),
+    () => command.resourceUriNamed('Class Room', uri));
 
 const invalid = [
     ['DAMAGE_SOURCE_CAUSE_REQUIRED', () => command.damage(self, 1, undefined, player)],

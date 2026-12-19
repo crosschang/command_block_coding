@@ -56,6 +56,7 @@ namespace MCFunctionAST {
         action: ResourceUriAction;
         name?: string;
         uri?: string;
+        clearTargetUri?: boolean;
     }
 
     export enum MobEvent {
