@@ -9,8 +9,9 @@ const source = require('../pxt.json').files
     .map(file => fs.readFileSync(file, 'utf8')).join('\n');
 const nativeCommands = [];
 const context = vm.createContext({
+    FORWARD: 10, BACK: 11, LEFT: 12, RIGHT: 13, UP: 14, DOWN: 15,
     player: { onChat() {}, say() {}, execute(line) { nativeCommands.push(line); return true; } },
-    loops: { pause() {} }
+    loops: { pause() {}, runInBackground() {} }
 });
 vm.runInContext(ts.transpileModule(source, {
     compilerOptions: { target: ts.ScriptTarget.ES5 }

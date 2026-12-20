@@ -400,3 +400,54 @@ GameTest POS 등록·조회 코드를 안정·베타 행동팩의 공통 빌드�
 ##### 안정 팩 실게임 로드와 UsedThis 준비
 
 기존 `CBX QA`에서 `PONG v0.0.15`, `P4O2H PING_OK`, `CBXQ4 SCALAR PING_OK`를 확인했다. 게임 기본 명령 기준 `mayfly=false`, 떠돌이 상인 이벤트는 값 인수를 생략했을 때 `true`로 표시됐다. 기존 `UsedThis`의 `qa2mob`과 `qaoptability`를 유지하고, 빠진 `qa9perm 31~34`, `qa2mobon`, `qa2moboff`를 추가했다. JavaScript → 블록 → JavaScript 왕복 뒤 시험 코드가 남아 있는 것을 확인했다. 새 `SESSION_KNOWN` 구현은 저장소의 로컬 변경사항에 있어 이번에는 MakeCode 시험 프로그램을 실행하지 않았다.
+
+##### 안정 팩 실게임 판정 · 2026-12-20
+
+기존 `CBX QA`와 `UsedThis`에서 Education 1.26.32, 안정 행동팩 v0.0.15, `SESSION_KNOWN`이 반영된 확장 커밋 `8bd353b`의 변경으로 시험했다. 새 MakeCode 실행에서 `P4O2H_READY`를 확인했다. 브릿지 요청은 `q630761_1`~`q630761_11`이며 설정·조회 성공 응답과 게임 기본 조회를 각각 확인했다.
+
+| 시험 | MakeCode 세션 표시 | 게임 기본 조회 및 원복 |
+| --- | --- | --- |
+| `ABILITY` 자기 자신의 `mayfly` | `qa9perm 31` 초기 `알 수 없음`. `33`으로 허용한 뒤 `31`은 `true`, `34`로 해제한 뒤 `31`은 `false`. `32`는 `mayfly=false`, `mute`와 `worldbuilder`는 각각 `알 수 없음`. | `/ability @s mayfly`에서 `false → true → false`가 일치했다. |
+| `MOBEVENT` 떠돌이 상인 이벤트 | `qa2mob` 초기 `알 수 없음`. `qa2moboff → qa2mob`은 `false`, `qa2mobon → qa2mob`은 `true`. 시작값이 켜짐이어서 끄기부터 실행했다. | 값 인수 없이 `/mobevent minecraft:wandering_trader_event`를 실행해 `true → false → true`를 확인했다. 전체 `events_enabled`는 별도 기본 조회에서 켜짐으로 확인했다. |
+
+두 항목 통과. `SESSION_KNOWN`은 이번 MakeCode 실행에서 브릿지가 성공을 응답한 마지막 블록 설정을 보여 준다. 실제 월드 값은 게임 기본 명령으로 대조했다. 비행 권한 `false`와 떠돌이 상인 이벤트 `true`로 원복을 확인했다.
+
+##### STRUCTURE LOAD 옵션 실게임 재시험 · 2026-12-20
+
+Education 1.26.32, 기존 `CBX QA`와 `UsedThis`, 안정 행동팩 v0.0.15, 확장 커밋 `8bd353b` 기준. 시험 원본은 `(12,238,49)`~`(14,239,51)`의 3×2×3 구역이며 금·돌·유리·붉은 양털로 방향과 층을 구분했다. 메모리 구조 `qa3loadfix1220`은 블록만, `qa3loadentity1220`은 이름이 `QA3Load1220`인 갑옷 거치대까지 저장했다. MakeCode 목적지는 `(17,238,49)` 또는 `(22,238,49)`이며 각 실행 후 게임 기본 `execute if blocks … all`과 엔티티 선택자로 실제 상태를 대조했다.
+
+| 케이스 | UsedThis 입력과 브릿지 응답 | 실제 월드 결과 |
+| --- | --- | --- |
+| `QA-03-021` 기본 | `qa3loadmore 0` · `q506438_3` · `DONE` 및 `ACK_DONE` | 18칸이 원본과 일치했고 거치대가 복제됐다. |
+| `QA-03-022` 90도·X 반전 | `qa3loadfix` · `q538425_1` · `DONE` 및 `ACK_DONE` | 기본 명령으로 회전·반전한 결과와 18칸 모두 일치했고 원본 방향과 달랐다. 블록 왕복 후 두 옵션만 남은 것을 확인했다. |
+| `QA-03-023` 블록만 | `qa3loadmore 1` · `q701869_1` · `DONE` 및 `ACK_DONE` | 원본과 18칸이 일치했고 목적지에 거치대는 없었다. |
+| `QA-03-023` 엔티티만 | `qa3loadmore 2` · `q506438_2` · `DONE` 및 `ACK_DONE` | 에메랄드 표식이 유지됐고 다른 표식 위치는 공기였다. 지정한 이름의 거치대가 생성됐다. |
+| `QA-03-025` 블록별 3초 | `qa3loadmore 3` · `q506438_4` · `DONE` 및 `ACK_DONE` | 최종 18칸이 원본과 일치했다. |
+| `QA-03-025` 층별 3초 | `qa3loadmore 4` · `q506438_5` · `DONE` 및 `ACK_DONE` | 브릿지 수신 전의 이른 대조에서는 불일치했고, 완료 뒤 최종 18칸이 일치했다. |
+
+모든 성공 요청은 `poll=1`과 각 채팅 핸들러의 반환을 확인했다. Code Builder 재실행 직후 엔티티만 불러오기 첫 요청 `q506438_1`은 `ZERO_RESULT`였다. 게임 기본 LOAD도 구조 이름을 찾지 못했고, 원본 거치대를 확인해 메모리 구조를 다시 저장한 뒤 같은 MakeCode 입력으로 통과했다. 애니메이션은 두 모드의 실행과 최종 배치를 확인했다. 정확한 재생 시간과 중간 배치 순서는 관찰하지 않았고, `QA-03-024` 무결성·시드·물 채움은 앞선 통과 기록을 유지한다.
+
+시험 거치대와 메모리 구조 두 개를 제거했다. `(12,238,49)`~`(24,239,51)`의 78칸이 시작 상태와 일치하고 시험 이름의 거치대가 없음을 확인했다. `UsedThis`의 시험 코드는 유지했다.
+
+##### AGENT 단독 조회 실게임 재시험 · 2026-12-20
+
+Education 1.26.32, 기존 `CBX QA`와 `UsedThis`, 확장 커밋 `8bd353b` 기준. 기존 조회 케이스와 같은 블록 호출을 `qa9agentqa`로 묶고 JavaScript → 블록 → JavaScript 왕복 후 실행했다. Agent를 옮기지 않고 기존 위치 `(10,202,27)` 위 한 칸 `(10,203,27)`에서 방향 `Up`으로 대조했다. 이 묶음은 단독 실행의 채팅 출력 검증이며 모던 EXECUTE·순서형 함수 안의 값 전달은 별도 검증 대상이다.
+
+| 케이스 | 입력 | 실제 결과와 판정 |
+| --- | --- | --- |
+| `QA-09-015` `getposition` | `qa9agentqa 1` | `10 202 27`로 화면의 Agent 좌표와 일치. 통과. |
+| `QA-09-016` `detect` | `1`, `2` | 공기 `false`, 돌 `true`. 통과. |
+| `QA-09-017` `detectredstone` | `1`, `2` | 공기 `false`, 레드스톤 블록 `true`. 통과. |
+| `QA-09-018` `inspect` | `2` | 돌 `1`, 흙 `3`. 설치 상태를 각각 조회해 대조했다. 통과. |
+| `QA-09-019` `inspectdata` | `3`을 참나무 통나무 `pillar_axis=x`, `z`에서 각각 실행 | 게임 기본 블록 조건은 두 축을 각각 확인했다. MakeCode 호출은 두 번 모두 후속 반환 표식까지 진행했으나 데이터 표시가 없었다. 값 표시 미충족. |
+| `QA-09-020` `getitemcount` | `4` 기준값, `5` 설정, `6` 조회 | 빈 슬롯 두 개에서 `0`, `0`, 돌 5개를 넣은 뒤 슬롯 1·2에서 `5`, `0`. 통과. |
+| `QA-09-021` `getitemspace` | `4`, `6` | 슬롯 1의 남은 공간이 `64`에서 `59`로 감소. 통과. |
+| `QA-09-022` `getitemdetail` | `4`, `6` | 채운 슬롯의 돌 ID `1`, 빈 슬롯 `0`. 통과. |
+
+시험 슬롯 1을 비워 `0`으로 돌아온 것을 확인했고, 슬롯 2는 빈 상태였다. 시험 블록을 제거하고 `(10,203,27)`이 공기임을 게임 기본 명령으로 확인했다. `UsedThis`에 시험 코드를 남겼다. 로컬 `AGENT_COMMANDS_REGRESSION.cjs`는 시험 환경에 MakeCode 상수 `FORWARD`가 정의되지 않아 기존 회전 검사에서 중단됐다. 실게임 판정에는 게임 화면과 채팅 증거를 사용했다.
+
+##### AGENT inspectdata 값 표시 보완 · 2026-12-20
+
+같은 `CBX QA`에서 `UsedThis`의 `qa9inspectapi`로 기본 `agent.inspect(AgentInspection.Data, UP)`를 직접 대조했다. Agent 위 `(10,203,27)`의 참나무 통나무는 `pillar_axis=x`에서 `1`, `pillar_axis=z`에서 `2`가 출력됐다. 실제 방향은 게임의 블록 조건으로 대조했고, 시험 구역을 공기로 원복했다. [MakeCode Agent inspect](https://minecraft.makecode.com/reference/agent/inspect)
+
+확장에서는 단독 `inspectdata`를 같은 API에 연결해 `AGENT inspectdata · <값>`으로 표시한다. 기존 선택 방향을 전달하며 `0`도 출력한다. 기존 `qa9agentqa 3`으로 수정 확장 반영 후 두 축을 다시 확인할 수 있다. 이 시점의 실게임 검증은 기본 API 대조이며, 확장의 채팅 출력은 로컬 회귀에서 검증했다.

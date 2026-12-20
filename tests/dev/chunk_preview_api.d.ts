@@ -24,7 +24,7 @@ declare const blocks: {blockByName(id: string): string; testForBlock(id: string,
 
 declare const FORWARD: number, BACK: number, LEFT: number, RIGHT: number, UP: number, DOWN: number;
 declare enum AgentDetection { Block, Redstone }
-declare enum AgentInspection { Block }
+declare enum AgentInspection { Block, Data }
 declare const agent: {
     getPosition(): Position;
     detect(kind: AgentDetection, direction: number): boolean;

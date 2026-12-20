@@ -121,11 +121,14 @@ Object.assign(context, {
     FORWARD: 10, BACK: 11, LEFT: 12, RIGHT: 13, UP: 14, DOWN: 15,
     Axis: { X: 0, Y: 1, Z: 2 },
     AgentDetection: { Block: 0, Redstone: 1 },
-    AgentInspection: { Block: 0 },
+    AgentInspection: { Block: 0, Data: 1 },
     agent: {
         getPosition: () => ({ getValue: axis => [14, 220, 30][axis] }),
         detect(kind, direction) { agentCalls.push([kind, direction]); return kind === 1; },
-        inspect(kind, direction) { agentCalls.push([kind, direction]); return 42; },
+        inspect(kind, direction) {
+            agentCalls.push([kind, direction]);
+            return kind === 0 ? 42 : direction === 14 ? 2 : 0;
+        },
         getItemCount: slot => slot === 1 ? 5 : 0,
         getItemSpace: slot => slot === 1 ? 59 : 64,
         getItemDetail: slot => slot === 1 ? 1 : 0,
@@ -140,16 +143,19 @@ C.agentGetPosition();
 C.agentDetect(directions.Back);
 C.agentDetectRedstone(directions.Down);
 C.agentInspect(directions.Left);
+C.agentSense(C.AgentSenseAction.InspectData, directions.Up);
+C.agentInspectData(directions.Forward);
 C.agentGetItemCount(1);
 C.agentGetItemCount(2);
 C.agentGetItemSpace(1);
 C.agentGetItemDetail(2);
 assert.deepEqual(messages, [
     "AGENT getposition · 14 220 30", "AGENT detect · false", "AGENT detectredstone · true",
-    "AGENT inspect · 42", "AGENT getitemcount · 5", "AGENT getitemcount · 0",
+    "AGENT inspect · 42", "AGENT inspectdata · 2", "AGENT inspectdata · 0",
+    "AGENT getitemcount · 5", "AGENT getitemcount · 0",
     "AGENT getitemspace · 59", "AGENT getitemdetail · 0",
 ]);
-assert.deepEqual(agentCalls, [[0, 11], [1, 15], [0, 12]]);
+assert.deepEqual(agentCalls, [[0, 11], [1, 15], [0, 12], [1, 14], [1, 10]]);
 messages.length = 0;
 const self = context.MCFunctionFields.targetSelector(
     context.MCFunctionFields.self(context.MCFunctionFields.noSelectorCondition()));
@@ -161,6 +167,13 @@ C.mobEvent(MCFunctionAST.MobEvent.PillagerPatrols);
 C.gameTestPosition();
 C.ability(self, C.abilitySet("mayfly", context.MCFunctionFields.BooleanLiteral.True));
 assert.deepEqual(dispatched, ["ability @s", "mobevent minecraft:pillager_patrols_event", "gametest pos", "ability @s mayfly true"]);
-assert.deepEqual(messages, dispatched.slice(0, 3).map(line => "조회값은 게임 채팅에서 /" + line + " 명령으로 확인하세요."));
+const unknownSetting = "알 수 없음 · 이번 실행에서 성공 응답을 받은 마지막 블록 설정";
+assert.deepEqual(messages, [
+    ...["mayfly", "mute", "worldbuilder"].map(name => "INFO [SESSION_KNOWN] " + name + " = " + unknownSetting),
+    "조회값은 게임 채팅에서 /ability @s 명령으로 확인하세요.",
+    "INFO [SESSION_KNOWN] minecraft:pillager_patrols_event = " + unknownSetting,
+    "조회값은 게임 채팅에서 /mobevent minecraft:pillager_patrols_event 명령으로 확인하세요.",
+    "GameTest 좌표가 표시되지 않으면 시험 구조의 블록을 조준하고 게임 채팅에서 /gametest pos를 실행하세요.",
+]);
 
 console.log("PASS pack counts, weather sources, closest biome coordinates, missing capability, and native Agent queries.");

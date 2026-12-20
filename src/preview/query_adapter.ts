@@ -327,6 +327,9 @@ namespace MCFunctionPreview {
             case MCFunctionAST.AgentAction.Inspect:
                 value = "" + agent.inspect(AgentInspection.Block, direction);
                 break;
+            case MCFunctionAST.AgentAction.InspectData:
+                value = "" + agent.inspect(AgentInspection.Data, direction);
+                break;
             case MCFunctionAST.AgentAction.GetItemCount:
                 value = "" + agent.getItemCount(slot);
                 break;
