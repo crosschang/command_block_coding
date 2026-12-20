@@ -308,3 +308,95 @@ macOS Education 1.26.32, 확장 v0.0.30, 안정 브릿지 v0.0.11, Beta APIs 끔
 2. 수정한 항목은 해당 입력과 인접한 명령 분기를 다시 시험한다. 별도로 여러 명령을 이어 실행하는 대표 시나리오에서 순서와 상태 전달을 확인한다.
 3. 이전 통합 QA는 같은 확장·게임 버전과 같은 실행 경로 및 팩 조건이 확인되는 항목에 한해 증거를 연결한다. 예를 들어 이전 `packstack`의 68개 반환은 조회 동작의 증거이며, 기본 명령과 전체 개수 대조는 6단계에 남긴다.
 4. 최종 결과에 명령별 판정표, 수정이 필요한 항목과 재현 입력, 환경 조건 때문에 남은 항목을 포함한다. 기준 SHA, Minecraft Education 버전, 활성 팩과 Beta APIs 조건을 결과와 함께 남긴다.
+
+#### 베타 조회 실게임 결과 · 2026-12-20
+
+기존 베타 월드에서 `P4O2H_READY`, 대화 수신기 `PONG v0.0.13`, GameTest `REGISTERED v1.0.2`를 확인했다. 현재 열린 MakeCode 프로젝트에서 `qaoptability`, `qa11gt`를 재사용하고 빠진 `qa2mob` 조회 핸들러만 추가했다. JS → 블록 → JS 왕복 뒤 입력 보존을 확인했다. 이 세션에서 확장 커밋 SHA는 직접 확인하지 않았다.
+
+| 조회 | 브릿지 응답 | 게임 기본 명령 대조 | 판정 |
+| --- | --- | --- | --- |
+| ABILITY 전체 | `q595244_1` · `DONE` · `ACK_DONE`, `poll=1` · `QAOPT_ABILITY_1_RETURN`. 능력 목록 미표시. | `/ability @s`는 `mayfly, mute, worldbuilder`를 출력했다. | 실행 통과, 값 출력 미충족 |
+| MOBEVENT 떠돌이 상인 | `q595244_2` · `DONE` · `ACK_DONE`, `poll=1`. 상태값 미표시. | 값 인수 없이 `/mobevent minecraft:wandering_trader_event`를 실행하니 `true`가 표시됐다. | 실행 통과, 값 출력 미충족 |
+| GAMETEST POS | 최초 `q595244_3`은 조준 대상 없이 `ACK_ZERO_RESULT`. 구조 배치 후 `qa11gt 4 0` 요청 `q595244_4`는 `DONE` · `ACK_DONE`, `poll=1`이며 좌표는 미표시. | 같은 블록을 조준한 기본 `/gametest pos`는 `qa11:beta_pos_probe`의 상대 좌표 `0, 1, 0`을 출력했다. | 실행 통과, 값 출력 미충족 |
+
+세 조회 모두 안정판에 반영할 실제 조회값 출력을 확보하지 못했다. GameTest 재시험 뒤 시작 위치 `313.85, 68, 26.50`로 돌아갔고 공중 임시 유리를 제거한 다음 기준 영역과 15,912블록 일치를 확인했다. 원래 시선의 각도는 복구하지 못했다. 게임이 지상에 배치한 `qa11:beta_pos_probe`와 주변 지형은 배치 전 상태를 비교할 기록이 없어 남겨 두었다.
+
+ABILITY와 MOBEVENT의 Preview 안내는 성공 응답을 받은 이번 실행의 마지막 단독 설정을 표시한다. ABILITY는 필터 없는 `@s`의 `mayfly`, `mute`, `worldbuilder`에 한정한다. MOBEVENT는 선택한 이벤트별 설정을 각각 표시한다. 기록이 없으면 `알 수 없음`을 표시하고, 현재 월드 상태는 게임의 기본 조회 명령으로 확인한다. 내보내는 명령과 행동팩은 그대로다.
+
+#### GameTest POS 베타 브릿지 재시험
+
+통합 베타 행동팩 v0.0.14에서 크기 세 값이 각각 2~16인 단독 GameTest CREATE를 실행하면, 성공 전후 주변 구조 블록을 비교한다. 새 기준 블록 하나와 바닥 범위·방향을 식별할 때만 브릿지가 현재 월드 세션에 저장한다. 월드 재시작 후에는 재등록이 필요하다. POS는 같은 차원에서 등록 영역 내부를 조준하고 게임 기본 POS도 성공한 경우에만 계산한 상대 좌표를 채팅에 표시한다. 등록되지 않았거나 지형이 달라 확인할 수 없으면 기본 명령을 안내한다. 안정판 팩과 명령 내보내기 형식은 그대로다.
+
+| 확인 | 절차 | 기대 결과 |
+| --- | --- | --- |
+| 새 구조 등록 | 기존 베타 QA 월드의 원복 가능한 구역을 준비하고, 기존 `UsedThis`의 `qa11gt 3 0`을 한 번 실행한다. | `qa11:sized`의 실제 배치와 POS 등록 안내를 각각 확인한다. |
+| 기준점과 반대편 | 기준 블록 바로 위의 바닥과 서로 다른 두 축 끝의 바닥을 각각 조준해 `/gametest pos`와 `qa11gt 4 0`을 대조한다. | 기준점은 두 경로 모두 `0, 1, 0`이며 나머지도 좌표와 축 방향이 모두 일치한다. |
+| 미등록·범위 밖 | 기존 수동 구조물과 새 시험 영역 밖의 블록을 각각 조준해 `qa11gt 4 0`을 실행한다. | 좌표 대신 기본 `/gametest pos` 안내가 나온다. |
+| 원복 | 이번 시험 구조만 치우고 기본 상태와 대조한다. 같은 위치에서 다시 POS를 실행한다. | 다른 시험 구조는 유지되고 삭제된 구조의 좌표는 표시되지 않는다. |
+
+로컬 모의 테스트는 실제 기준 좌표 대신 플레이어 좌표를 쓰는 오류, 회전 변환, 다른 차원, 구조 삭제, 기본 명령의 성공 결과 0, 크기 생략 시 안내를 검사한다. 실제 Education의 CREATE 배치, 좌표 일치, 실행 시간은 베타 재시험으로 기록한다.
+
+##### 베타 v0.0.14 실게임 대조
+
+기존 `CBX Integration Beta QA 030`에서 `PONG v0.0.14`, GameTest `REGISTERED v1.0.2`와 `P4O2H_READY`를 확인했다. 기존 `UsedThis`의 핸들러를 그대로 사용했다.
+
+| 입력 | 결과 |
+| --- | --- |
+| 기존 수동 구조에서 `qa11gt 4 0` | `q322958_1` · `ACK_READBACK_UNAVAILABLE`, `poll=1`. 기본 명령 안내를 표시했다. |
+| 백업한 시험 구역에서 `qa11gt 3 0` | `qa11:sized`가 실제 배치됐지만 `q322958_2`는 `successCount=0` · `ACK_ZERO_RESULT`, `poll=1`. v0.0.14는 이때 배치 검사를 건너뛰어 등록하지 않았다. |
+| 새 구조의 같은 블록에서 기본 `/gametest pos`와 `qa11gt 4 0` | 기본 명령은 `qa11:sized`의 `0, 1, 0`을 출력했다. `q322958_3`은 `ACK_READBACK_UNAVAILABLE`, `poll=1`과 기본 명령 안내를 출력했다. 추가 좌표 대조는 보류했다. |
+
+메모리에 임시 저장한 시험 구역 `(323,46,12)~(355,112,48)`을 다시 불러와 새 구조가 사라진 것을 화면과 기본 POS로 확인했다. 메모리 백업을 삭제하고 플레이어를 `(313.66,68,27.14)`로 돌려놓았다. 원래 시선은 정확히 복원하지 못했다. 기존 수동 구조물은 남겨 두었다.
+
+v0.0.15는 CREATE의 성공 건수가 0이어도 전후 비교에서 새 기준 블록과 바닥이 확인되면 등록하고 `stateChecks=1`로 보고한다. 새 구조가 없으면 기존 `ZERO_RESULT` 판정을 유지한다. 모의 회귀 테스트에서 두 경우를 검증했다. 실게임에서 배치 직후 검사가 새 구조를 볼 수 있는지와 좌표 일치는 v0.0.15 재시험에서 확인한다.
+
+##### 베타 v0.0.15 실게임 재시험
+
+기존 `CBX Integration Beta QA 030`과 `UsedThis`에서 `PONG v0.0.15`, GameTest `REGISTERED v1.0.2`, `P4O2H_READY`를 확인했다. 사용자가 미리 `clearall`로 정리한 상태에서 시작했다. 이번 시험에서는 이전과 같은 별도 구역을 메모리에 저장한 뒤 기존 핸들러만 사용했다.
+
+| 검증 | 요청 | 기본 명령과 브릿지 결과 |
+| --- | --- | --- |
+| `qa11gt 3 0`으로 `qa11:sized` 생성 | `q633922_1` | 5×3×7 구조가 실제 배치됐고 POS 등록 안내와 `DONE`, `stateChecks=1`, `ACK_DONE poll=1`을 확인했다. |
+| 기준 블록 바로 위에서 POS | `q633922_2` | 기본과 브릿지 모두 `0, 1, 0`을 출력했다. |
+| X축 끝에서 POS | `q633922_3` | 기본과 브릿지 모두 `4, 1, 0`을 출력했다. |
+| 등록된 범위 바깥에서 POS | `q633922_4` | 브릿지는 좌표 없이 기본 명령 안내와 `ACK_READBACK_UNAVAILABLE`을 출력했다. |
+| Z축 끝에서 POS | `q633922_5` | 기본과 브릿지 모두 `0, 1, 6`을 출력했다. |
+| 시험 구조를 원복한 뒤 POS | `q633922_6` | 브릿지는 이전 구조의 좌표를 표시하지 않았고 기본 명령 안내와 `ACK_READBACK_UNAVAILABLE`을 출력했다. |
+
+세 좌표 조회는 모두 `stateChecks=1`, `ACK_DONE poll=1`이다. 원래 지형을 메모리 백업에서 불러와 시험 구조가 사라진 것을 확인하고 임시 백업을 삭제했다. 플레이어는 시작 위치 `(313.86,68,27.36)`로 복귀했고, 시선은 시작 화면과 유사한 남쪽으로 돌려놓았다. 회전된 구조는 기존 로컬 모의 증거만 있으며 이번 실게임 범위는 회전 없이 배치한 구조 한 개다.
+
+##### 구조 내부 빈 공간 대조
+
+같은 베타 v0.0.15 세션에서 `qa11gt 3 0`으로 구조를 다시 한 번 생성·등록했다(`q633922_7`). 플레이어 `(335.50,70,33.50)`에서 yaw `-90°`, pitch `-18°`로 구조 바닥 위의 빈 공간을 조준했다. 위치와 시선을 유지하면서 앞에 블록이 없는 경우와 빈 공간 끝에 금 블록을 둔 경우를 대조했다.
+
+| 상태 | 기본 `/gametest pos` | MakeCode `qa11gt 4 0` |
+| --- | --- | --- |
+| 시선에 닿는 블록 없음 | 보고 있는 블록을 찾을 수 없다고 표시 | `q633922_8` · 좌표 없이 기본 명령 안내, `ACK_READBACK_UNAVAILABLE poll=1` |
+| 빈칸 너머 구조 안 `(341,73,33)`에 금 블록 배치 | `qa11:sized` 상대 좌표 `4, 3, 4` | `q633922_9` · 같은 상대 좌표 `4, 3, 4`, `stateChecks=1`, `ACK_DONE poll=1` |
+
+임시 백업을 불러와 시험 구조와 금 블록을 제거했고, 메모리 백업을 삭제했다. 플레이어를 시작 좌표 `(313.86,68,27.36)`에 돌려놓고 시선을 시작 화면과 비슷하게 맞췄다.
+
+#### 통합 안정 행동팩 v0.0.15와 다음 조회 재시험
+
+GameTest POS 등록·조회 코드를 안정·베타 행동팩의 공통 빌드에 넣었다. 안정 팩의 기존 UUID와 `@minecraft/server 2.8.0`, `@minecraft/server-ui 2.0.0`을 유지한다. 안정 API에 영역 단위 블록 검색이 없으면 수평 8블록, 플레이어 높이 위아래 4블록 안에서 개별 블록을 읽는다. 이 범위에서 새 구조를 식별하지 못하면 기본 명령을 안내한다. 실제 GameTest 명령의 실행 조건은 게임의 Beta APIs 설정을 따른다. [GameTest 명령](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/gametest?view=minecraft-bedrock-stable) · [Script API 변경 기록](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/changelog?view=minecraft-bedrock-stable)
+
+통합 확인은 GameTest에 한정하지 않았다. 같은 소스에서 안정판과 베타판을 생성해 비교했을 때 실행기, 게임 상태 조회, MakeCode 값 반환, 다이얼로그, GameTest 및 보조 함수까지 매니페스트를 제외한 16개 파일이 바이트 단위로 일치했다. 매니페스트 차이는 팩 이름, UUID, Script API 모듈 버전이다. 기존 실게임에서 사용한 베타 v0.0.15 파일은 증거와 대조할 수 있도록 보존했다.
+
+| 베타에서 확인한 기능 | 현재 통합 안정 팩에서의 동작 |
+| --- | --- |
+| GameTest POS 자동 좌표 | 같은 등록·조회 코드를 사용한다. 게임이 GameTest 명령을 허용하고 실제 구조를 식별한 경우에 좌표를 표시한다. 현재 공식 문서에서 기본 GameTest 실행에는 Beta APIs가 필요하다. |
+| LOCATE BIOME 좌표 표시와 MakeCode 좌표 반환 | 런타임에 바이옴 검색 메서드가 있으면 같은 코드가 좌표를 반환한다. 없으면 기본 `/locate biome` 안내를 표시하고 값 반환은 조회 불가 상태를 사용한다. 공식 변경 기록에서 `calculateClosestBiomeFromSeed`는 안정 API 2.9.0에 추가됐다. |
+| `playerWaypoints` 조회·설정 | 게임룰 속성이 제공되면 같은 조회·설정 코드를 사용한다. 속성이 없으면 게임룰 값을 추정하거나 설정 성공을 보고하지 않는다. 설정 요청에는 기본 게임 채팅 명령을 안내한다. |
+| 현재 날씨 조회 | `getWeather`가 제공되면 현재 값을 표시한다. 그 외에는 날씨 변경 이벤트로 관측한 값 또는 저장된 관측 기록을 구분해 표시하고, 확인할 기록이 없으면 기본 채팅 안내를 표시한다. |
+
+[Script API 변경 기록](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/changelog?view=minecraft-bedrock-stable) · [GameRules API](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/gamerules?view=minecraft-bedrock-stable)
+
+1. 기존 안정 `CBX QA` 월드에서 통합 안정 행동팩 v0.0.15를 적용한다. Beta APIs는 기존 상태를 유지한다. 게임 채팅에서 `/scriptevent cbxlivedialogue:ping qa_session_bool`로 `PONG v0.0.15`를 확인하고, 기존 `UsedThis`에서 브릿지의 대표 실행 또는 조회 한 건을 확인한다.
+2. `SESSION_KNOWN` 코드가 반영된 확장을 기존 `UsedThis`에 적용하고 실행한다. [9단계 권한 코드](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_09_BATCH_07_MAIN.ts)와 [2단계 MOBEVENT 코드](../tests/EDUCATION_COMMAND_RUNTIME_QA_STAGE_02_MAIN.ts)의 기존 핸들러를 재사용한다. 빠진 핸들러만 추가하고 JS → 블록 → JS에서 호출 보존을 확인한다.
+3. ABILITY는 `/ability @s mayfly`로 시작값을 기록한 후 `qa9perm 31`에서 `알 수 없음`을 확인한다. `qa9perm 33 → 31 → 34 → 31`을 각 요청 완료 뒤 순서대로 실행해 `true`, `false`와 기본 명령 값을 비교한다. `qa9perm 32`에서는 기록이 있는 능력 값과 기록 없는 항목이 함께 표시되는지 확인한다. 시작값과 같은 설정 블록으로 복구하고 기본 명령으로 확인한다.
+4. MOBEVENT는 기본 `/mobevent minecraft:wandering_trader_event`로 시작값을 확인한 뒤 `qa2mob`에서 `알 수 없음`을 확인한다. `qa2mobon → qa2mob → qa2moboff → qa2mob`을 각 요청 완료 뒤 순서대로 실행해 `true`, `false`를 기본 명령과 비교하고 시작값으로 복구한다. 전체 이벤트 설정값은 개별 이벤트와 별개로 기록한다.
+5. 최종 판정에는 `SESSION_KNOWN`이 이번 MakeCode 실행의 마지막 성공 설정이라는 점과 실제 기본 명령 조회값을 각각 적는다. 안정 팩 무결성, 기존 브릿지 모의 회귀와 ABILITY·MOBEVENT의 로컬 표시 회귀는 통과했다. 안정 팩 로드와 두 표시 기능의 실게임 검증은 남았다.
+
+##### 안정 팩 실게임 로드와 UsedThis 준비
+
+기존 `CBX QA`에서 `PONG v0.0.15`, `P4O2H PING_OK`, `CBXQ4 SCALAR PING_OK`를 확인했다. 게임 기본 명령 기준 `mayfly=false`, 떠돌이 상인 이벤트는 값 인수를 생략했을 때 `true`로 표시됐다. 기존 `UsedThis`의 `qa2mob`과 `qaoptability`를 유지하고, 빠진 `qa9perm 31~34`, `qa2mobon`, `qa2moboff`를 추가했다. JavaScript → 블록 → JavaScript 왕복 뒤 시험 코드가 남아 있는 것을 확인했다. 새 `SESSION_KNOWN` 구현은 저장소의 로컬 변경사항에 있어 이번에는 MakeCode 시험 프로그램을 실행하지 않았다.

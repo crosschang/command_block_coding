@@ -550,6 +550,8 @@ namespace MCFunctionOrderedPreview {
         clockMark("VERIFY_ENTER");
         recordExecutionStage("ACK_WAIT");
         lastReceipt = waitReceipt(name, id);
+        if (lastReceipt == AckStatus.Done && name == "native_command" && nodes && nodes.length == 1)
+            MCFunctionPreview.observeSessionBooleanSetting(nodes[0]);
         recordExecutionStage("ACK_RETURN status=" + lastReceipt);
         clockMark("VERIFY_EXIT");
         inFlight = false;

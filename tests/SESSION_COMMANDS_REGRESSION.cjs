@@ -429,3 +429,33 @@ const notificationsBeforeReload = notices.length;
 for (const scope of reloadCases) Command.reload(scope);
 assert.equal(notices.length, notificationsBeforeReload);
 console.log('PASS: disabled RELOAD never generates or executes a command.');
+
+const queryAbility = ast.createAbilityCommand(self.target, ast.AbilityAction.Query, 'mute');
+const setAbility = (target, value) =>
+    ast.createAbilityCommand(target.target, ast.AbilityAction.Set, 'mute', value);
+const traderQuery = context.MCFunctionBlocks.createMobEventCommand(event.WanderingTrader);
+const traderSet = value => context.MCFunctionBlocks.createMobEventCommand(event.WanderingTrader, value);
+const hint = command => {
+    const start = notices.length;
+    preview.noticeUnavailableQueryOutput(command);
+    return notices.slice(start);
+};
+assert.match(hint(queryAbility)[0], /mute = 알 수 없음/);
+assert.match(hint(traderQuery)[0], /wandering_trader_event = 알 수 없음/);
+preview.observeCommand(setAbility(self, true), false);
+preview.observeCommand(setAbility(nearestPlayer, true), true);
+assert.match(hint(queryAbility)[0], /mute = 알 수 없음/);
+preview.observeCommand(setAbility(self, false), true);
+assert.match(hint(queryAbility)[0], /mute = false/);
+preview.observeSessionBooleanSetting(setAbility(self, true));
+assert.match(hint(queryAbility)[0], /mute = true/);
+assert.ok(hint(ast.createAbilityCommand(nearestPlayer.target, ast.AbilityAction.Query, 'mute'))
+    .every(notice => !notice.includes('SESSION_KNOWN')));
+preview.observeSessionBooleanSetting(traderSet(flag.False));
+preview.observeCommand(traderSet(flag.True), false);
+preview.observeSessionBooleanSetting(traderQuery);
+assert.match(hint(traderQuery)[0], /wandering_trader_event = false/);
+assert.match(hint(context.MCFunctionBlocks.createMobEventCommand(event.All))[0], /events_enabled = 알 수 없음/);
+preview.observeCommand(traderSet(flag.True), true);
+assert.match(hint(traderQuery)[0], /wandering_trader_event = true/);
+console.log('PASS: ABILITY and MOBEVENT show independent session hints for successful explicit settings.');

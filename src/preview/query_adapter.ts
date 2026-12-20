@@ -20,6 +20,9 @@
 namespace MCFunctionPreview {
     let previewQueryBusy = false;
     let spawnPointPreviewNoticeShown = false;
+    const sessionAbilityNames = ["mayfly", "mute", "worldbuilder"];
+    const sessionAbilityValues: string[] = ["", "", ""];
+    const sessionMobEventValues: string[] = ["", "", "", ""];
 
     /** Standalone LIST is displayed by the receiver from one world snapshot. */
     export function tryDisplayPlayerList(command: MCFunctionAST.CommandNode): boolean {
@@ -199,6 +202,29 @@ namespace MCFunctionPreview {
         previewSay(output);
     }
 
+    /** Keep only explicit standalone settings whose execution reported success. */
+    export function observeSessionBooleanSetting(command: MCFunctionAST.CommandNode): void {
+        if (command.kind == MCFunctionAST.CommandKind.Ability) {
+            const ability = <MCFunctionAST.AbilityCommand>command;
+            if (ability.action != MCFunctionAST.AbilityAction.Set ||
+                MCFunctionCompiler.compilePlayerTarget(ability.target) != "@s") return;
+            const index = sessionAbilityNames.indexOf(ability.ability);
+            if (index >= 0 && typeof ability.value == "boolean")
+                sessionAbilityValues[index] = ability.value ? "true" : "false";
+        } else if (command.kind == MCFunctionAST.CommandKind.MobEvent) {
+            const event = <MCFunctionAST.MobEventCommand>command;
+            if (event.value == MCFunctionAST.OptionalCommandFlag.True)
+                sessionMobEventValues[event.event] = "true";
+            else if (event.value == MCFunctionAST.OptionalCommandFlag.False)
+                sessionMobEventValues[event.event] = "false";
+        }
+    }
+
+    function showSessionBooleanSetting(label: string, value: string): void {
+        previewSay("INFO [SESSION_KNOWN] " + label + " = " + (value || "알 수 없음") +
+            " · 이번 실행에서 성공 응답을 받은 마지막 블록 설정");
+    }
+
     /**
      * Observe structured commands for Preview session hints only.
      * player.execute() returning true is an API report, not proof of persisted
@@ -210,6 +236,7 @@ namespace MCFunctionPreview {
     ): void {
         // Only API-reported successes are remembered, never false results.
         // Neither a true result nor the stored value proves current world state.
+        if (success) observeSessionBooleanSetting(command);
         if (command.kind == MCFunctionAST.CommandKind.Gamerule) {
             if (!success) return;
             let rule = <MCFunctionAST.GameRuleCommand>command;
@@ -247,16 +274,31 @@ namespace MCFunctionPreview {
     export function noticeUnavailableQueryOutput(command: MCFunctionAST.CommandNode): void {
         let query = false;
         switch (command.kind) {
-            case MCFunctionAST.CommandKind.Ability:
-                query = (<MCFunctionAST.AbilityCommand>command).action == MCFunctionAST.AbilityAction.Query;
+            case MCFunctionAST.CommandKind.Ability: {
+                const ability = <MCFunctionAST.AbilityCommand>command;
+                query = ability.action == MCFunctionAST.AbilityAction.Query;
+                if (query && MCFunctionCompiler.compilePlayerTarget(ability.target) == "@s") {
+                    if (ability.ability) {
+                        const index = sessionAbilityNames.indexOf(ability.ability);
+                        if (index >= 0) showSessionBooleanSetting(ability.ability, sessionAbilityValues[index]);
+                    } else {
+                        for (let i = 0; i < sessionAbilityNames.length; i++)
+                            showSessionBooleanSetting(sessionAbilityNames[i], sessionAbilityValues[i]);
+                    }
+                }
                 break;
-            case MCFunctionAST.CommandKind.MobEvent:
-                let flag = (<MCFunctionAST.MobEventCommand>command).value;
-                query = flag == undefined || flag == MCFunctionAST.OptionalCommandFlag.Omitted;
+            }
+            case MCFunctionAST.CommandKind.MobEvent: {
+                const event = <MCFunctionAST.MobEventCommand>command;
+                query = event.value == undefined || event.value == MCFunctionAST.OptionalCommandFlag.Omitted;
+                if (query) showSessionBooleanSetting(
+                    MCFunctionAST.mobEventTokens[event.event], sessionMobEventValues[event.event]);
                 break;
+            }
             case MCFunctionAST.CommandKind.GameTest:
-                query = (<MCFunctionAST.GameTestCommand>command).action == MCFunctionAST.GameTestAction.Position;
-                break;
+                if ((<MCFunctionAST.GameTestCommand>command).action == MCFunctionAST.GameTestAction.Position)
+                    previewSay("GameTest 좌표가 표시되지 않으면 시험 구조의 블록을 조준하고 게임 채팅에서 /gametest pos를 실행하세요.");
+                return;
         }
         if (query) {
             previewSay("조회값은 게임 채팅에서 /" + MCFunctionCompiler.compileCommand(command) + " 명령으로 확인하세요.");
