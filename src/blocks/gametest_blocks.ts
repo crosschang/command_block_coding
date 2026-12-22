@@ -179,7 +179,7 @@ namespace Command {
         }
     }
 
-    /** 스크립트 진단 기록을 시작하거나 종료합니다. 관리자 권한이 필요합니다. */
+    /** 스크립트 진단 기록을 시작하거나 종료합니다. 관리자 권한으로 게임 채팅에서 실행합니다. */
     //% blockId=command_script_diagnostics group="SCRIPT" weight=110 blockHidden=true
     //% block="SCRIPT 진단 기록 $action"
     export function scriptDiagnostics(action: MCFunctionAST.ScriptCaptureAction): void {
@@ -190,7 +190,7 @@ namespace Command {
     }
 
     /**
-     * 디버거에 연결합니다. 포트를 지정하려면 호스트를 먼저 입력합니다. 관리자 권한이 필요합니다.
+     * 디버거에 연결합니다. 포트를 지정하려면 호스트를 먼저 입력합니다. 관리자 권한으로 게임 채팅에서 실행합니다.
      * @param host 디버거 주소, eg: 127.0.0.1
      * @param port 포트, eg: 19144
      */
@@ -206,7 +206,7 @@ namespace Command {
         executeAudioCommand(command);
     }
 
-    /** 지정한 포트에서 디버거 연결을 기다립니다. 대기 중에는 게임이 후속 명령을 받지 않을 수 있습니다. 관리자 권한이 필요합니다. */
+    /** 지정한 포트에서 디버거 연결을 기다립니다. 대기 중에는 게임이 후속 명령을 받지 않을 수 있습니다. 관리자 권한으로 게임 채팅에서 실행합니다. */
     //% blockId=command_script_debugger_listen group="SCRIPT" weight=108
     //% block="SCRIPT 디버거 연결 대기 포트 $port"
     //% port.defl=19144 port.min=1 port.max=65535
@@ -218,7 +218,7 @@ namespace Command {
         executeAudioCommand(command);
     }
 
-    /** 디버거를 닫습니다. 관리자 권한이 필요합니다. */
+    /** 디버거를 닫습니다. 관리자 권한으로 게임 채팅에서 실행합니다. */
     //% blockId=command_script_debugger_close group="SCRIPT" weight=107
     //% block="SCRIPT 디버거 닫기"
     export function scriptDebuggerClose(): void {
@@ -228,7 +228,7 @@ namespace Command {
         executeAudioCommand(command);
     }
 
-    /** 스크립트 성능 측정을 시작하거나 종료합니다. 관리자 권한이 필요합니다. */
+    /** 스크립트 성능 측정을 시작하거나 종료합니다. 관리자 권한으로 게임 채팅에서 실행합니다. */
     //% blockId=command_script_profiler group="SCRIPT" weight=106 blockHidden=true
     //% block="SCRIPT 성능 측정 $action"
     export function scriptProfiler(action: MCFunctionAST.ScriptCaptureAction): void {

@@ -9,7 +9,7 @@ const source = require('../pxt.json').files
 const nativeCommands = [];
 const context = vm.createContext({
     player: { onChat() {}, say() {}, execute(line) { nativeCommands.push(line); return true; } },
-    loops: { pause() {} }
+    loops: { pause() {}, runInBackground() {} }
 });
 vm.runInContext(ts.transpileModule(source, {
     compilerOptions: { target: ts.ScriptTarget.ES5 }
@@ -82,6 +82,7 @@ Command.executeAudioCommand = execute;
 RuntimeBridge.select(RuntimeBridge.Transport.Original);
 Command.gameTestRun(name);
 assert.ok(nativeCommands.includes('gametest run ' + name));
+const submit = ordered.submit;
 let compiled = [];
 ordered.isEnabled = () => true;
 ordered.submit = (id, plan) => {
@@ -105,5 +106,13 @@ assert.deepEqual(compiled, [
     'script profiler start',
     'script profiler stop'
 ]);
+
+ordered.submit = submit;
+const messages = [];
+context.MCFunctionPreview.previewSay = message => messages.push(message);
+const countBeforeReject = nativeCommands.length;
+assert.equal(FunctionFile.runPreview('gametest_probe'), true);
+assert.match(messages.at(-1), /PREVIEW_GAME_CHAT_REQUIRED/);
+assert.equal(nativeCommands.length, countBeforeReject);
 
 console.log('PASS GameTest and Script serialization, argument validation and function capture.');

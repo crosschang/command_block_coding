@@ -451,3 +451,15 @@ Education 1.26.32, 기존 `CBX QA`와 `UsedThis`, 확장 커밋 `8bd353b` 기준
 같은 `CBX QA`에서 `UsedThis`의 `qa9inspectapi`로 기본 `agent.inspect(AgentInspection.Data, UP)`를 직접 대조했다. Agent 위 `(10,203,27)`의 참나무 통나무는 `pillar_axis=x`에서 `1`, `pillar_axis=z`에서 `2`가 출력됐다. 실제 방향은 게임의 블록 조건으로 대조했고, 시험 구역을 공기로 원복했다. [MakeCode Agent inspect](https://minecraft.makecode.com/reference/agent/inspect)
 
 확장에서는 단독 `inspectdata`를 같은 API에 연결해 `AGENT inspectdata · <값>`으로 표시한다. 기존 선택 방향을 전달하며 `0`도 출력한다. 기존 `qa9agentqa 3`으로 수정 확장 반영 후 두 축을 다시 확인할 수 있다. 이 시점의 실게임 검증은 기본 API 대조이며, 확장의 채팅 출력은 로컬 회귀에서 검증했다.
+
+### 교사·개발자 명령의 실행 경로
+
+| 명령 | 기존 실게임 증거 | 수업·개발에서 사용할 경로 |
+| --- | --- | --- |
+| SETMAXPLAYERS | 게임 채팅에서 최대 인원을 40에서 8로 바꾸고 40으로 복원했다. 브릿지 요청은 `ZERO_RESULT`를 반환했고 인원 설정이 유지됐다. | 월드 호스트가 게임 채팅에 명령을 입력하고 `/list`로 상한을 확인한다. |
+| CONNECT / WSSERVER | 기본 채팅 호출은 시험 수신기에 도달했다. 수신기와 Minecraft 간 세션 수립은 미확인이다. | 관리자가 게임 채팅에서 실행한다. 수신기 도달 여부와 Minecraft 세션 수립을 각각 검증한다. |
+| SCRIPT | 기본 채팅의 진단 기록·성능 측정으로 파일을 생성했다. 브릿지 경로에서는 동일한 효과를 확인하지 못했다. | 관리자가 게임 채팅에서 실행한다. 디버거 연결·대기는 전용 개발 환경에서 별도로 검증한다. |
+
+MakeCode에서 세 명령군을 실행하면 `PREVIEW_GAME_CHAT_REQUIRED` 안내를 표시한다. 전용 블록, RAW COMMAND, 중첩 EXECUTE, 순서형 함수 및 대화 미리보기에 같은 기준을 적용한다. 확장의 내보내기용 명령 텍스트는 유지하며 게임이 각 명령의 권한을 판단한다.
+
+[Microsoft SETMAXPLAYERS](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/setmaxplayers) · [Microsoft WSSERVER](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/wsserver?view=minecraft-bedrock-stable) · [Microsoft SCRIPT](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/script?view=minecraft-bedrock-stable) · [Microsoft 명령 권한 수준](https://learn.microsoft.com/en-us/minecraft/creator/documents/scripting/custom-commands?view=minecraft-bedrock-stable#permission-levels)

@@ -46,7 +46,7 @@ namespace MCFunctionResourceDialoguePreview {
                 if (button.commands.length > 0) {
                     const commands: string[] = [];
                     for (let k = 0; k < button.commands.length; k++) {
-                        if (MCFunctionRuntime.rejectExportOnlyPreview(button.commands[k])) return undefined;
+                        if (MCFunctionRuntime.rejectRestrictedPreview(button.commands[k])) return undefined;
                         commands.push(quote(MCFunctionCompiler.compileCommand(button.commands[k])));
                     }
                     data += ",\"commands\":[" + commands.join(",") + "]";

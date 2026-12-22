@@ -13,6 +13,7 @@ namespace Command {
     //% block="all recipes"
     export function recipeAll(): string { return "*"; }
 
+    /** 플레이 인원 상한은 월드 호스트가 게임 채팅에서 변경합니다. */
     //% blockId=command_setmaxplayers group="SETMAXPLAYERS" weight=110
     //% block="SETMAXPLAYERS maximum players $maxPlayers"
     //% maxPlayers.defl=8

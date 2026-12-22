@@ -96,22 +96,37 @@ namespace MCFunctionRuntime {
         return leaf && isBridgeDisplayQuery(leaf) ? leaf : undefined;
     }
 
-    /** Lesson administration blocks may be exported but do not run in Preview. */
-    export function isExportOnly(command: MCFunctionAST.CommandNode): boolean {
+    /** Use the same Preview restrictions for typed blocks and RAW command text. */
+    export function previewRestriction(command: MCFunctionAST.CommandNode): MCFunctionAST.RawCommandRestriction {
         let leaf = commandLeaf(command);
-        if (!leaf) return false;
-        if (leaf.kind == MCFunctionAST.CommandKind.Raw)
-            return MCFunctionAST.rawCommandRestriction((<MCFunctionAST.RawCommand>leaf).raw) ==
-                MCFunctionAST.RawCommandRestriction.ExportOnly;
-        return leaf.kind == MCFunctionAST.CommandKind.PermissionSet ||
-            leaf.kind == MCFunctionAST.CommandKind.Operator || leaf.kind == MCFunctionAST.CommandKind.Kick;
+        if (!leaf) return MCFunctionAST.RawCommandRestriction.None;
+        switch (leaf.kind) {
+            case MCFunctionAST.CommandKind.Raw:
+                return MCFunctionAST.rawCommandRestriction((<MCFunctionAST.RawCommand>leaf).raw);
+            case MCFunctionAST.CommandKind.PermissionSet:
+            case MCFunctionAST.CommandKind.Operator:
+            case MCFunctionAST.CommandKind.Kick:
+                return MCFunctionAST.RawCommandRestriction.ExportOnly;
+            case MCFunctionAST.CommandKind.SetMaxPlayers:
+            case MCFunctionAST.CommandKind.WsServer:
+            case MCFunctionAST.CommandKind.ScriptDiagnostics:
+            case MCFunctionAST.CommandKind.ScriptDebugger:
+            case MCFunctionAST.CommandKind.ScriptProfiler:
+                return MCFunctionAST.RawCommandRestriction.GameChatOnly;
+        }
+        return MCFunctionAST.RawCommandRestriction.None;
     }
 
-    export function rejectExportOnlyPreview(command: MCFunctionAST.CommandNode): boolean {
-        if (!isExportOnly(command)) return false;
-        MCFunctionPreview.previewSay(
-            "INFO [PREVIEW_EXPORT_ONLY] 권한 변경과 강제 퇴장 블록은 mcfunction 내보내기에서 사용할 수 있습니다.");
-        return true;
+    export function rejectRestrictedPreview(command: MCFunctionAST.CommandNode): boolean {
+        switch (previewRestriction(command)) {
+            case MCFunctionAST.RawCommandRestriction.GameChatOnly:
+                MCFunctionPreview.previewSay("INFO [PREVIEW_GAME_CHAT_REQUIRED] 게임 채팅에서 월드 호스트(SETMAXPLAYERS) 또는 관리자(CONNECT·WSSERVER·SCRIPT) 권한으로 직접 실행하세요.");
+                return true;
+            case MCFunctionAST.RawCommandRestriction.ExportOnly:
+                MCFunctionPreview.previewSay("INFO [PREVIEW_EXPORT_ONLY] 권한 변경과 강제 퇴장 블록은 mcfunction 내보내기에서 사용할 수 있습니다.");
+                return true;
+        }
+        return false;
     }
 
     /**

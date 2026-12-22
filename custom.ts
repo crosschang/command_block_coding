@@ -15,7 +15,7 @@
 namespace Command {
     function executeValidatedCommandNow(command: MCFunctionAST.CommandNode): void {
         if (command.kind == MCFunctionAST.CommandKind.Comment) return;
-        if (MCFunctionRuntime.rejectExportOnlyPreview(command)) return;
+        if (MCFunctionRuntime.rejectRestrictedPreview(command)) return;
         RuntimeBridge.initializePreview();
         if (MCFunctionPreview.tryDisplayPlayerList(command) || MCFunctionPreview.tryDisplayLiveQuery(command)) return;
         // P2c-3: AUTO typed TAG LIST direct display.

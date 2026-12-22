@@ -441,8 +441,11 @@ namespace MCFunctionOrderedPreview {
         let previousLine = "";
         let previousWasExecute = false;
         for (let i = 0; i < nodes.length; i++) {
-            if (MCFunctionRuntime.isExportOnly(nodes[i])) {
-                payload.error = "PREVIEW_EXPORT_ONLY";
+            const restriction = MCFunctionRuntime.previewRestriction(nodes[i]);
+            if (restriction === MCFunctionAST.RawCommandRestriction.GameChatOnly ||
+                restriction === MCFunctionAST.RawCommandRestriction.ExportOnly) {
+                payload.error = restriction === MCFunctionAST.RawCommandRestriction.GameChatOnly
+                    ? "PREVIEW_GAME_CHAT_REQUIRED" : "PREVIEW_EXPORT_ONLY";
                 return payload;
             }
             let issues = MCFunctionValidator.validateCommand(nodes[i]);
@@ -563,7 +566,7 @@ namespace MCFunctionOrderedPreview {
         functionPreview = false): void {
         const chunked = usesChunkTransport();
         for (let i = 0; nodes && i < nodes.length; i++) {
-            if (MCFunctionRuntime.rejectExportOnlyPreview(nodes[i])) {
+            if (MCFunctionRuntime.rejectRestrictedPreview(nodes[i])) {
                 markRejected();
                 return;
             }

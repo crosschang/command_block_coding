@@ -25,6 +25,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createCodeBuilderResetCommand(target));
     }
 
+    /** 서버에 연결하는 명령입니다. 관리자 권한으로 게임 채팅에서 실행합니다. */
     //% blockId=command_wsserver group="WSSERVER" weight=110
     //% block="CONNECT / WSSERVER server $serverUri"
     //% serverUri.shadow="text" serverUri.defl=""

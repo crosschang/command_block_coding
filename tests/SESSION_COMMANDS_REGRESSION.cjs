@@ -407,7 +407,7 @@ for (const raw of [
 ]) {
     const node = ast.createRawCommand(raw);
     check(node, raw);
-    assert.equal(runtime.isExportOnly(node), true, raw);
+    assert.equal(runtime.previewRestriction(node), ast.RawCommandRestriction.ExportOnly, raw);
     assert.equal(ordered.prepareFunctionChunk([node]), undefined, raw);
     Command.raw(raw);
     assert.match(notices.pop(), /PREVIEW_EXPORT_ONLY/);
@@ -419,9 +419,65 @@ for (const raw of [
 ]) {
     const node = ast.createRawCommand(raw);
     check(node, raw);
-    assert.equal(runtime.isExportOnly(node), false, raw);
+    assert.equal(runtime.previewRestriction(node), ast.RawCommandRestriction.None, raw);
 }
 console.log('PASS: RAW rejects reload for Preview and export and restricts administration commands only in Preview.');
+
+const chatOnly = ast.RawCommandRestriction.GameChatOnly;
+for (const [name, args] of [
+    ['setMaxPlayers', [8]],
+    ['wsServer', ['wss://example.invalid']],
+    ['scriptDiagnostics', [ast.ScriptCaptureAction.Stop]],
+    ['scriptDebuggerConnect', []],
+    ['scriptDebuggerListen', [19144]],
+    ['scriptDebuggerClose', []],
+    ['scriptProfiler', [ast.ScriptCaptureAction.Stop]],
+]) {
+    Command[name](...args);
+    assert.match(notices.pop(), /PREVIEW_GAME_CHAT_REQUIRED/);
+}
+for (const raw of [
+    'setmaxplayers 8', '/CONNECT wss://example.invalid', 'minecraft:wsserver wss://example.invalid',
+    'script debugger close',
+    'execute as @s run execute at @s run script profiler stop',
+    'execute @s ~ ~ ~ script diagnostics stopcapture',
+    'op @p\nsay before\nexecute as @s run connect wss://example.invalid',
+]) {
+    const node = ast.createRawCommand(raw);
+    check(node, raw);
+    assert.equal(runtime.previewRestriction(node), chatOnly, raw);
+    assert.equal(ordered.prepareFunctionChunk([node]), undefined, raw);
+    Command.raw(raw);
+    assert.match(notices.pop(), /PREVIEW_GAME_CHAT_REQUIRED/);
+}
+const chatOnlyExecute = ast.createExecuteCommand([], ast.createRawCommand('setmaxplayers 8'));
+Command.execute(Command.executeEnd(), new Command.ExecuteRunValue(chatOnlyExecute));
+assert.match(notices.pop(), /PREVIEW_GAME_CHAT_REQUIRED/);
+ordered.submit('chat_only', [ast.createSayCommand('first'), chatOnlyExecute]);
+assert.match(notices.pop(), /PREVIEW_GAME_CHAT_REQUIRED/);
+assert.equal(ordered.prepareFunctionChunk([ast.createSayCommand('first'), chatOnlyExecute]), undefined);
+assert.equal(compiler.compileCommand(ast.createRawCommand('script debugger close\nreload')), '');
+for (const raw of ['say script', 'scriptevent example:connect test', '# wsserver\nsay connect',
+    'execute if score script test matches 1 run say setmaxplayers']) {
+    assert.equal(runtime.previewRestriction(ast.createRawCommand(raw)), ast.RawCommandRestriction.None, raw);
+}
+const resourceProject = context.MCFunctionResourceProject;
+const dialogueDocuments = resourceProject.dialogueDocuments;
+resourceProject.dialogueDocuments = () => [{
+    scenes: [{
+        sceneTag: 'teacher',
+        npcName: context.ResourceText.plain('Teacher'),
+        text: context.ResourceText.plain('Developer tools'),
+        buttons: [{
+            name: context.ResourceText.plain('Run'),
+            commands: [ast.createRawCommand('script profiler stop')]
+        }]
+    }]
+}];
+context.MCFunctionResourceDialoguePreview.show('teacher', 'en_US');
+assert.match(notices.pop(), /PREVIEW_GAME_CHAT_REQUIRED/);
+resourceProject.dialogueDocuments = dialogueDocuments;
+console.log('PASS: teacher/developer commands require game chat while command output is preserved.');
 
 const reloadCases = [Command.ReloadChoice.Default, Command.ReloadChoice.All, 99];
 FunctionFile.capturePreviewAction = () => assert.fail('Disabled reload generated a command');

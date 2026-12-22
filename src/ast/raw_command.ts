@@ -17,7 +17,7 @@ namespace MCFunctionAST {
         };
     }
 
-    export enum RawCommandRestriction { None, ExportOnly, Disabled }
+    export enum RawCommandRestriction { None, ExportOnly, GameChatOnly, Disabled }
 
     function rawLineTokens(line: string): string[] {
         let tokens: string[] = [];
@@ -99,7 +99,9 @@ namespace MCFunctionAST {
         if (line.charAt(commandLineStart(line)) == "#") return RawCommandRestriction.None;
         let lower = line.toLowerCase();
         if (lower.indexOf("reload") < 0 && lower.indexOf("permission") < 0 &&
-            lower.indexOf("op") < 0 && lower.indexOf("kick") < 0) return RawCommandRestriction.None;
+            lower.indexOf("op") < 0 && lower.indexOf("kick") < 0 &&
+            lower.indexOf("setmaxplayers") < 0 && lower.indexOf("wsserver") < 0 &&
+            lower.indexOf("connect") < 0 && lower.indexOf("script") < 0) return RawCommandRestriction.None;
         let tokens = rawLineTokens(line);
         for (let i = 0; i >= 0 && i < tokens.length;) {
             switch (rawCommandName(tokens[i])) {
@@ -107,6 +109,8 @@ namespace MCFunctionAST {
                 case "reload": return RawCommandRestriction.Disabled;
                 case "permission": case "op": case "deop": case "kick":
                     return RawCommandRestriction.ExportOnly;
+                case "setmaxplayers": case "wsserver": case "connect": case "script":
+                    return RawCommandRestriction.GameChatOnly;
                 default: return RawCommandRestriction.None;
             }
         }
@@ -123,7 +127,7 @@ namespace MCFunctionAST {
             if (i < raw.length && ch != "\r" && ch != "\n") continue;
             let restriction = rawLineRestriction(raw.substr(start, i - start));
             if (restriction == RawCommandRestriction.Disabled) return restriction;
-            if (restriction == RawCommandRestriction.ExportOnly) result = restriction;
+            if (restriction > result) result = restriction;
             start = i + 1;
         }
         return result;
