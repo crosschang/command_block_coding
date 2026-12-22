@@ -19,6 +19,11 @@ const queries=fs.existsSync(queryPath) ? fs.readFileSync(queryPath,'utf8')
  .replace(/^import .*?;\s*$/gm,'').replace(/^export function /gm,'function ') : '';
 const resourcePath=process.argv[3];
 const resourceReceiver=resourcePath ? fs.readFileSync(resourcePath,'utf8').replace(/^import .*?;\s*$/gm,'') : '';
+const localizerPath=[path.join(path.dirname(receiverPath),'localization.js'),
+ resourcePath && path.join(path.dirname(resourcePath),'localization.js'),
+ path.join(root,'../ProjectSrc/CBXLiveDialogue/localization.js')]
+ .find(file=>file&&fs.existsSync(file));
+const localizer=localizerPath ? fs.readFileSync(localizerPath,'utf8').replace(/^export function /gm,'function ') : '';
 function fixture(options={}){
  const chats={},out=[],native=[],executed=[],jobs=[],background=[],events=[],objectives=new Map(),clockStages=[];
  let weatherChanged;
@@ -76,7 +81,8 @@ function fixture(options={}){
  }
  function flush(){while(jobs.length){system.currentTick++;jobs.shift()()}}
  function flushBackground(){while(background.length)background.shift()()}
- const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,InputPermissionCategory:{Camera:1},TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native,flushBackground);return system.currentTick}},loops:{pause:duration=>{flush();if(options.onPause)options.onPause(duration,flushBackground)},runInBackground:f=>background.push(f),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
+ const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,CommandPermissionLevel:{GameDirectors:1,Owner:4},InputPermissionCategory:{Camera:1},TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native,flushBackground);return system.currentTick}},loops:{pause:duration=>{flush();if(options.onPause)options.onPause(duration,flushBackground)},runInBackground:f=>background.push(f),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
+ vm.runInContext(localizer,ctx);
  vm.runInContext(queries,ctx);
  if(resourceReceiver) vm.runInContext("(function () {\n" + resourceReceiver + "\n})();", ctx);
  vm.runInContext(receiver,ctx);flush();world.scoreboard.addObjective('cbx_ff1');
@@ -151,6 +157,48 @@ assert.equal(execute.run('ordinary_zero'), 9);
 assert(!execute.executed.includes('say NEVER_AFTER_ORDINARY_ZERO'));
 
 if (queries) {
+ const waypoints=fixture();
+ vm.runInContext(`
+    FunctionFile.define("waypoints_enable", function () {
+        Command.gamerule(Command.gameruleEnumAction(MCFunctionGameruleLibrary.playerwaypoints(), "everyone"));
+    });
+    FunctionFile.define("waypoints_disable", function () {
+        Command.gamerule(Command.gameruleEnumAction(MCFunctionGameruleLibrary.playerwaypoints(), "off"));
+    });
+    FunctionFile.define("waypoints_scoped", function () {
+        Command.raw("execute as @s run gamerule playerwaypoints off");
+    });
+ `,waypoints.ctx);
+ const rules=waypoints.ctx.world.gameRules;
+ waypoints.p.commandPermissionLevel=1;
+ assert.equal(waypoints.run('waypoints_enable'),3,'stable API is unavailable');
+ assert(waypoints.out.some(s=>s.includes('게임 채팅에서 /gamerule playerwaypoints everyone')));
+ assert(!waypoints.out.some(s=>s.includes('PLAYERWAYPOINTS_API_UNAVAILABLE')));
+ assert(!Object.hasOwn(rules,'playerWaypoints'),'unsupported API must not create a shadow property');
+ waypoints.ctx.Preview.diagnostics(true);
+ rules.playerWaypoints='Off';
+ waypoints.p.commandPermissionLevel=0;
+ assert.equal(waypoints.run('waypoints_enable'),3,'a player without command permission cannot set the gamerule');
+ assert(waypoints.out.some(s=>s.includes('PLAYERWAYPOINTS_PERMISSION_REQUIRED')));
+ assert.equal(rules.playerWaypoints,'Off');
+ waypoints.p.commandPermissionLevel=1;
+ assert.equal(waypoints.run('waypoints_enable'),2);
+ assert.equal(rules.playerWaypoints,'Everyone');
+ assert(waypoints.out.some(s=>s.includes('stateChecks=1')));
+ assert.equal(waypoints.run('waypoints_disable'),2);
+ assert.equal(rules.playerWaypoints,'Off');
+ assert.deepEqual(waypoints.executed,[],'the standalone change never retries the rejected native command');
+ assert.equal(waypoints.run('waypoints_enable'),2);
+ waypoints.p.runCommand=line=>{
+    assert.equal(line,'execute as @s run gamerule playerwaypoints off');
+    return {successCount:0};
+ };
+ assert.equal(waypoints.run('waypoints_scoped'),9);
+ assert.equal(rules.playerWaypoints,'Everyone','a scoped command retains the native execution path');
+ Object.defineProperty(rules,'playerWaypoints',{get:()=> 'Everyone',set(){}});
+ assert.equal(waypoints.run('waypoints_disable'),3);
+ assert(waypoints.out.some(s=>s.includes('PLAYERWAYPOINTS_STATE_MISMATCH')));
+
  const readback=fixture();
  vm.runInContext(`
     FunctionFile.define("live_readback", function () {

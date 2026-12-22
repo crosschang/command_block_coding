@@ -388,46 +388,6 @@ namespace MCFunctionSoundLibrary {
 
     //% group="Registry"
     //% weight=83
-    //% blockId=mcfunction_sound_registry_block_bamboo_break
-    //% block="sound block.bamboo.break"
-    export function blockBambooBreak(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.bamboo.break");
-    }
-
-    //% group="Registry"
-    //% weight=82
-    //% blockId=mcfunction_sound_registry_block_bamboo_fall
-    //% block="sound block.bamboo.fall"
-    export function blockBambooFall(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.bamboo.fall");
-    }
-
-    //% group="Registry"
-    //% weight=81
-    //% blockId=mcfunction_sound_registry_block_bamboo_hit
-    //% block="sound block.bamboo.hit"
-    export function blockBambooHit(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.bamboo.hit");
-    }
-
-    //% group="Registry"
-    //% weight=80
-    //% blockId=mcfunction_sound_registry_block_bamboo_place
-    //% block="sound block.bamboo.place"
-    export function blockBambooPlace(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.bamboo.place");
-    }
-
-    //% group="Registry"
-    //% weight=79
-    //% blockId=mcfunction_sound_registry_block_bamboo_step
-    //% block="sound block.bamboo.step"
-    export function blockBambooStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.bamboo.step");
-    }
-
-    //% group="Registry"
-    //% weight=78
     //% blockId=mcfunction_sound_registry_block_bamboo_sapling_break
     //% block="sound block.bamboo_sapling.break"
     export function blockBambooSaplingBreak(): MCFunctionFields.SoundValue {
@@ -435,7 +395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=82
     //% blockId=mcfunction_sound_registry_block_bamboo_sapling_place
     //% block="sound block.bamboo_sapling.place"
     export function blockBambooSaplingPlace(): MCFunctionFields.SoundValue {
@@ -443,7 +403,63 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=81
+    //% blockId=mcfunction_sound_registry_block_bamboo_wood_hanging_sign_hit
+    //% block="sound block.bamboo_wood_hanging_sign.hit"
+    export function blockBambooWoodHangingSignHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.bamboo_wood_hanging_sign.hit");
+    }
+
+    //% group="Registry"
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_block_bamboo_break
+    //% block="sound block.bamboo.break"
+    export function blockBambooBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.bamboo.break");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_block_bamboo_fall
+    //% block="sound block.bamboo.fall"
+    export function blockBambooFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.bamboo.fall");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_block_bamboo_hit
+    //% block="sound block.bamboo.hit"
+    export function blockBambooHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.bamboo.hit");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_block_bamboo_land
+    //% block="sound block.bamboo.land"
+    export function blockBambooLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.bamboo.land");
+    }
+
+    //% group="Registry"
     //% weight=76
+    //% blockId=mcfunction_sound_registry_block_bamboo_place
+    //% block="sound block.bamboo.place"
+    export function blockBambooPlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.bamboo.place");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_block_bamboo_step
+    //% block="sound block.bamboo.step"
+    export function blockBambooStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.bamboo.step");
+    }
+
+    //% group="Registry"
+    //% weight=74
     //% blockId=mcfunction_sound_registry_block_barrel_close
     //% block="sound block.barrel.close"
     export function blockBarrelClose(): MCFunctionFields.SoundValue {
@@ -451,7 +467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_sound_registry_block_barrel_open
     //% block="sound block.barrel.open"
     export function blockBarrelOpen(): MCFunctionFields.SoundValue {
@@ -459,7 +475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_sound_registry_block_beehive_drip
     //% block="sound block.beehive.drip"
     export function blockBeehiveDrip(): MCFunctionFields.SoundValue {
@@ -467,7 +483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_sound_registry_block_beehive_enter
     //% block="sound block.beehive.enter"
     export function blockBeehiveEnter(): MCFunctionFields.SoundValue {
@@ -475,7 +491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_sound_registry_block_beehive_exit
     //% block="sound block.beehive.exit"
     export function blockBeehiveExit(): MCFunctionFields.SoundValue {
@@ -483,7 +499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_sound_registry_block_beehive_shear
     //% block="sound block.beehive.shear"
     export function blockBeehiveShear(): MCFunctionFields.SoundValue {
@@ -491,7 +507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=68
     //% blockId=mcfunction_sound_registry_block_beehive_work
     //% block="sound block.beehive.work"
     export function blockBeehiveWork(): MCFunctionFields.SoundValue {
@@ -499,7 +515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=67
     //% blockId=mcfunction_sound_registry_block_bell_hit
     //% block="sound block.bell.hit"
     export function blockBellHit(): MCFunctionFields.SoundValue {
@@ -507,7 +523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=66
     //% blockId=mcfunction_sound_registry_block_blastfurnace_fire_crackle
     //% block="sound block.blastfurnace.fire_crackle"
     export function blockBlastfurnaceFireCrackle(): MCFunctionFields.SoundValue {
@@ -515,7 +531,63 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=65
+    //% blockId=mcfunction_sound_registry_block_blue_ice_break
+    //% block="sound block.blue_ice.break"
+    export function blockBlueIceBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.blue_ice.break");
+    }
+
+    //% group="Registry"
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_block_blue_ice_fall
+    //% block="sound block.blue_ice.fall"
+    export function blockBlueIceFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.blue_ice.fall");
+    }
+
+    //% group="Registry"
+    //% weight=63
+    //% blockId=mcfunction_sound_registry_block_blue_ice_hit
+    //% block="sound block.blue_ice.hit"
+    export function blockBlueIceHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.blue_ice.hit");
+    }
+
+    //% group="Registry"
+    //% weight=62
+    //% blockId=mcfunction_sound_registry_block_blue_ice_jump
+    //% block="sound block.blue_ice.jump"
+    export function blockBlueIceJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.blue_ice.jump");
+    }
+
+    //% group="Registry"
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_block_blue_ice_land
+    //% block="sound block.blue_ice.land"
+    export function blockBlueIceLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.blue_ice.land");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_block_blue_ice_place
+    //% block="sound block.blue_ice.place"
+    export function blockBlueIcePlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.blue_ice.place");
+    }
+
+    //% group="Registry"
+    //% weight=59
+    //% blockId=mcfunction_sound_registry_block_blue_ice_step
+    //% block="sound block.blue_ice.step"
+    export function blockBlueIceStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.blue_ice.step");
+    }
+
+    //% group="Registry"
+    //% weight=58
     //% blockId=mcfunction_sound_registry_block_bowhit
     //% block="sound block.bowhit"
     export function blockBowhit(): MCFunctionFields.SoundValue {
@@ -523,7 +595,71 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_block_brittle_ice_break
+    //% block="sound block.brittle_ice.break"
+    export function blockBrittleIceBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.brittle_ice.break");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_block_brittle_ice_crack
+    //% block="sound block.brittle_ice.crack"
+    export function blockBrittleIceCrack(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.brittle_ice.crack");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_block_brittle_ice_fall
+    //% block="sound block.brittle_ice.fall"
+    export function blockBrittleIceFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.brittle_ice.fall");
+    }
+
+    //% group="Registry"
+    //% weight=54
+    //% blockId=mcfunction_sound_registry_block_brittle_ice_hit
+    //% block="sound block.brittle_ice.hit"
+    export function blockBrittleIceHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.brittle_ice.hit");
+    }
+
+    //% group="Registry"
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_block_brittle_ice_jump
+    //% block="sound block.brittle_ice.jump"
+    export function blockBrittleIceJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.brittle_ice.jump");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_block_brittle_ice_land
+    //% block="sound block.brittle_ice.land"
+    export function blockBrittleIceLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.brittle_ice.land");
+    }
+
+    //% group="Registry"
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_block_brittle_ice_place
+    //% block="sound block.brittle_ice.place"
+    export function blockBrittleIcePlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.brittle_ice.place");
+    }
+
+    //% group="Registry"
+    //% weight=90
+    //% blockId=mcfunction_sound_registry_block_brittle_ice_step
+    //% block="sound block.brittle_ice.step"
+    export function blockBrittleIceStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.brittle_ice.step");
+    }
+
+    //% group="Registry"
+    //% weight=89
     //% blockId=mcfunction_sound_registry_block_cactus_flower_break
     //% block="sound block.cactus_flower.break"
     export function blockCactusFlowerBreak(): MCFunctionFields.SoundValue {
@@ -531,7 +667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=88
     //% blockId=mcfunction_sound_registry_block_cactus_flower_place
     //% block="sound block.cactus_flower.place"
     export function blockCactusFlowerPlace(): MCFunctionFields.SoundValue {
@@ -539,7 +675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=87
     //% blockId=mcfunction_sound_registry_block_campfire_crackle
     //% block="sound block.campfire.crackle"
     export function blockCampfireCrackle(): MCFunctionFields.SoundValue {
@@ -547,7 +683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=86
     //% blockId=mcfunction_sound_registry_block_cartography_table_use
     //% block="sound block.cartography_table.use"
     export function blockCartographyTableUse(): MCFunctionFields.SoundValue {
@@ -555,7 +691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=85
     //% blockId=mcfunction_sound_registry_block_cave_vines_place
     //% block="sound block.cave_vines.place"
     export function blockCaveVinesPlace(): MCFunctionFields.SoundValue {
@@ -563,7 +699,71 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_block_cherry_wood_hanging_sign_hit
+    //% block="sound block.cherry_wood_hanging_sign.hit"
+    export function blockCherryWoodHangingSignHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.cherry_wood_hanging_sign.hit");
+    }
+
+    //% group="Registry"
+    //% weight=83
+    //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_break
+    //% block="sound block.chiseled_soulshale.break"
+    export function blockChiseledSoulshaleBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.chiseled_soulshale.break");
+    }
+
+    //% group="Registry"
+    //% weight=82
+    //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_fall
+    //% block="sound block.chiseled_soulshale.fall"
+    export function blockChiseledSoulshaleFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.chiseled_soulshale.fall");
+    }
+
+    //% group="Registry"
+    //% weight=81
+    //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_hit
+    //% block="sound block.chiseled_soulshale.hit"
+    export function blockChiseledSoulshaleHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.chiseled_soulshale.hit");
+    }
+
+    //% group="Registry"
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_jump
+    //% block="sound block.chiseled_soulshale.jump"
+    export function blockChiseledSoulshaleJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.chiseled_soulshale.jump");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_land
+    //% block="sound block.chiseled_soulshale.land"
+    export function blockChiseledSoulshaleLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.chiseled_soulshale.land");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_place
+    //% block="sound block.chiseled_soulshale.place"
+    export function blockChiseledSoulshalePlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.chiseled_soulshale.place");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_step
+    //% block="sound block.chiseled_soulshale.step"
+    export function blockChiseledSoulshaleStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.chiseled_soulshale.step");
+    }
+
+    //% group="Registry"
+    //% weight=76
     //% blockId=mcfunction_sound_registry_block_chorusflower_death
     //% block="sound block.chorusflower.death"
     export function blockChorusflowerDeath(): MCFunctionFields.SoundValue {
@@ -571,7 +771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=75
     //% blockId=mcfunction_sound_registry_block_chorusflower_grow
     //% block="sound block.chorusflower.grow"
     export function blockChorusflowerGrow(): MCFunctionFields.SoundValue {
@@ -579,7 +779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=74
     //% blockId=mcfunction_sound_registry_block_cinnabar_break
     //% block="sound block.cinnabar.break"
     export function blockCinnabarBreak(): MCFunctionFields.SoundValue {
@@ -587,7 +787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=73
     //% blockId=mcfunction_sound_registry_block_cinnabar_fall
     //% block="sound block.cinnabar.fall"
     export function blockCinnabarFall(): MCFunctionFields.SoundValue {
@@ -595,7 +795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=72
     //% blockId=mcfunction_sound_registry_block_cinnabar_hit
     //% block="sound block.cinnabar.hit"
     export function blockCinnabarHit(): MCFunctionFields.SoundValue {
@@ -603,7 +803,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_block_cinnabar_jump
+    //% block="sound block.cinnabar.jump"
+    export function blockCinnabarJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.cinnabar.jump");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_block_cinnabar_land
+    //% block="sound block.cinnabar.land"
+    export function blockCinnabarLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.cinnabar.land");
+    }
+
+    //% group="Registry"
+    //% weight=69
     //% blockId=mcfunction_sound_registry_block_cinnabar_place
     //% block="sound block.cinnabar.place"
     export function blockCinnabarPlace(): MCFunctionFields.SoundValue {
@@ -611,7 +827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=68
     //% blockId=mcfunction_sound_registry_block_cinnabar_step
     //% block="sound block.cinnabar.step"
     export function blockCinnabarStep(): MCFunctionFields.SoundValue {
@@ -619,7 +835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=67
     //% blockId=mcfunction_sound_registry_block_click
     //% block="sound block.click"
     export function blockClick(): MCFunctionFields.SoundValue {
@@ -627,7 +843,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=66
+    //% blockId=mcfunction_sound_registry_block_comparator_click
+    //% block="sound block.comparator.click"
+    export function blockComparatorClick(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.comparator.click");
+    }
+
+    //% group="Registry"
+    //% weight=65
     //% blockId=mcfunction_sound_registry_block_composter_empty
     //% block="sound block.composter.empty"
     export function blockComposterEmpty(): MCFunctionFields.SoundValue {
@@ -635,7 +859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=64
     //% blockId=mcfunction_sound_registry_block_composter_fill
     //% block="sound block.composter.fill"
     export function blockComposterFill(): MCFunctionFields.SoundValue {
@@ -643,7 +867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=63
     //% blockId=mcfunction_sound_registry_block_composter_fill_success
     //% block="sound block.composter.fill_success"
     export function blockComposterFillSuccess(): MCFunctionFields.SoundValue {
@@ -651,7 +875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=62
     //% blockId=mcfunction_sound_registry_block_composter_ready
     //% block="sound block.composter.ready"
     export function blockComposterReady(): MCFunctionFields.SoundValue {
@@ -659,7 +883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=61
     //% blockId=mcfunction_sound_registry_block_copper_bulb_turn_off
     //% block="sound block.copper_bulb.turn_off"
     export function blockCopperBulbTurnOff(): MCFunctionFields.SoundValue {
@@ -667,7 +891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=60
     //% blockId=mcfunction_sound_registry_block_copper_bulb_turn_on
     //% block="sound block.copper_bulb.turn_on"
     export function blockCopperBulbTurnOn(): MCFunctionFields.SoundValue {
@@ -675,7 +899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=59
     //% blockId=mcfunction_sound_registry_block_copper_chest_closed
     //% block="sound block.copper_chest.closed"
     export function blockCopperChestClosed(): MCFunctionFields.SoundValue {
@@ -683,7 +907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=58
     //% blockId=mcfunction_sound_registry_block_copper_chest_open
     //% block="sound block.copper_chest.open"
     export function blockCopperChestOpen(): MCFunctionFields.SoundValue {
@@ -691,7 +915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=57
     //% blockId=mcfunction_sound_registry_block_copper_chest_oxidized_closed
     //% block="sound block.copper_chest.oxidized.closed"
     export function blockCopperChestOxidizedClosed(): MCFunctionFields.SoundValue {
@@ -699,7 +923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=56
     //% blockId=mcfunction_sound_registry_block_copper_chest_oxidized_open
     //% block="sound block.copper_chest.oxidized.open"
     export function blockCopperChestOxidizedOpen(): MCFunctionFields.SoundValue {
@@ -707,7 +931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=55
     //% blockId=mcfunction_sound_registry_block_copper_chest_weathered_closed
     //% block="sound block.copper_chest.weathered.closed"
     export function blockCopperChestWeatheredClosed(): MCFunctionFields.SoundValue {
@@ -715,7 +939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=54
     //% blockId=mcfunction_sound_registry_block_copper_chest_weathered_open
     //% block="sound block.copper_chest.weathered.open"
     export function blockCopperChestWeatheredOpen(): MCFunctionFields.SoundValue {
@@ -723,7 +947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=53
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_break
     //% block="sound block.copper_golem_statue.break"
     export function blockCopperGolemStatueBreak(): MCFunctionFields.SoundValue {
@@ -731,7 +955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=52
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_fall
     //% block="sound block.copper_golem_statue.fall"
     export function blockCopperGolemStatueFall(): MCFunctionFields.SoundValue {
@@ -739,7 +963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=51
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_hit
     //% block="sound block.copper_golem_statue.hit"
     export function blockCopperGolemStatueHit(): MCFunctionFields.SoundValue {
@@ -747,7 +971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=90
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_place
     //% block="sound block.copper_golem_statue.place"
     export function blockCopperGolemStatuePlace(): MCFunctionFields.SoundValue {
@@ -755,7 +979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=89
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_step
     //% block="sound block.copper_golem_statue.step"
     export function blockCopperGolemStatueStep(): MCFunctionFields.SoundValue {
@@ -763,7 +987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=88
     //% blockId=mcfunction_sound_registry_block_creaking_heart_ambient
     //% block="sound block.creaking_heart.ambient"
     export function blockCreakingHeartAmbient(): MCFunctionFields.SoundValue {
@@ -771,7 +995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=87
     //% blockId=mcfunction_sound_registry_block_creaking_heart_break
     //% block="sound block.creaking_heart.break"
     export function blockCreakingHeartBreak(): MCFunctionFields.SoundValue {
@@ -779,7 +1003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=86
     //% blockId=mcfunction_sound_registry_block_creaking_heart_fall
     //% block="sound block.creaking_heart.fall"
     export function blockCreakingHeartFall(): MCFunctionFields.SoundValue {
@@ -787,7 +1011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=85
     //% blockId=mcfunction_sound_registry_block_creaking_heart_hit
     //% block="sound block.creaking_heart.hit"
     export function blockCreakingHeartHit(): MCFunctionFields.SoundValue {
@@ -795,7 +1019,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_block_creaking_heart_jump
+    //% block="sound block.creaking_heart.jump"
+    export function blockCreakingHeartJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.creaking_heart.jump");
+    }
+
+    //% group="Registry"
+    //% weight=83
+    //% blockId=mcfunction_sound_registry_block_creaking_heart_land
+    //% block="sound block.creaking_heart.land"
+    export function blockCreakingHeartLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.creaking_heart.land");
+    }
+
+    //% group="Registry"
+    //% weight=82
     //% blockId=mcfunction_sound_registry_block_creaking_heart_place
     //% block="sound block.creaking_heart.place"
     export function blockCreakingHeartPlace(): MCFunctionFields.SoundValue {
@@ -803,7 +1043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=81
     //% blockId=mcfunction_sound_registry_block_creaking_heart_spawn_mob
     //% block="sound block.creaking_heart.spawn_mob"
     export function blockCreakingHeartSpawnMob(): MCFunctionFields.SoundValue {
@@ -811,7 +1051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=80
     //% blockId=mcfunction_sound_registry_block_creaking_heart_step
     //% block="sound block.creaking_heart.step"
     export function blockCreakingHeartStep(): MCFunctionFields.SoundValue {
@@ -819,7 +1059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=79
     //% blockId=mcfunction_sound_registry_block_creaking_heart_trail
     //% block="sound block.creaking_heart.trail"
     export function blockCreakingHeartTrail(): MCFunctionFields.SoundValue {
@@ -827,7 +1067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=78
     //% blockId=mcfunction_sound_registry_block_deadbush_ambient
     //% block="sound block.deadbush.ambient"
     export function blockDeadbushAmbient(): MCFunctionFields.SoundValue {
@@ -835,7 +1075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=77
     //% blockId=mcfunction_sound_registry_block_decorated_pot_insert
     //% block="sound block.decorated_pot.insert"
     export function blockDecoratedPotInsert(): MCFunctionFields.SoundValue {
@@ -843,7 +1083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=76
     //% blockId=mcfunction_sound_registry_block_decorated_pot_insert_fail
     //% block="sound block.decorated_pot.insert_fail"
     export function blockDecoratedPotInsertFail(): MCFunctionFields.SoundValue {
@@ -851,7 +1091,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_block_dispenser_click
+    //% block="sound block.dispenser.click"
+    export function blockDispenserClick(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.dispenser.click");
+    }
+
+    //% group="Registry"
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_block_dispenser_fail
+    //% block="sound block.dispenser.fail"
+    export function blockDispenserFail(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.dispenser.fail");
+    }
+
+    //% group="Registry"
+    //% weight=73
     //% blockId=mcfunction_sound_registry_block_dried_ghast_ambient
     //% block="sound block.dried_ghast.ambient"
     export function blockDriedGhastAmbient(): MCFunctionFields.SoundValue {
@@ -859,7 +1115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=72
     //% blockId=mcfunction_sound_registry_block_dried_ghast_ambient_water
     //% block="sound block.dried_ghast.ambient_water"
     export function blockDriedGhastAmbientWater(): MCFunctionFields.SoundValue {
@@ -867,7 +1123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=71
     //% blockId=mcfunction_sound_registry_block_dried_ghast_break
     //% block="sound block.dried_ghast.break"
     export function blockDriedGhastBreak(): MCFunctionFields.SoundValue {
@@ -875,7 +1131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=70
     //% blockId=mcfunction_sound_registry_block_dried_ghast_fall
     //% block="sound block.dried_ghast.fall"
     export function blockDriedGhastFall(): MCFunctionFields.SoundValue {
@@ -883,7 +1139,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_block_dried_ghast_jump
+    //% block="sound block.dried_ghast.jump"
+    export function blockDriedGhastJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.dried_ghast.jump");
+    }
+
+    //% group="Registry"
+    //% weight=68
+    //% blockId=mcfunction_sound_registry_block_dried_ghast_land
+    //% block="sound block.dried_ghast.land"
+    export function blockDriedGhastLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.dried_ghast.land");
+    }
+
+    //% group="Registry"
+    //% weight=67
     //% blockId=mcfunction_sound_registry_block_dried_ghast_place
     //% block="sound block.dried_ghast.place"
     export function blockDriedGhastPlace(): MCFunctionFields.SoundValue {
@@ -891,7 +1163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=66
     //% blockId=mcfunction_sound_registry_block_dried_ghast_place_in_water
     //% block="sound block.dried_ghast.place_in_water"
     export function blockDriedGhastPlaceInWater(): MCFunctionFields.SoundValue {
@@ -899,7 +1171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=65
     //% blockId=mcfunction_sound_registry_block_dried_ghast_state_change
     //% block="sound block.dried_ghast.state_change"
     export function blockDriedGhastStateChange(): MCFunctionFields.SoundValue {
@@ -907,7 +1179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=64
     //% blockId=mcfunction_sound_registry_block_dried_ghast_step
     //% block="sound block.dried_ghast.step"
     export function blockDriedGhastStep(): MCFunctionFields.SoundValue {
@@ -915,7 +1187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=63
     //% blockId=mcfunction_sound_registry_block_dry_grass_ambient_attached
     //% block="sound block.dry_grass.ambient.attached"
     export function blockDryGrassAmbientAttached(): MCFunctionFields.SoundValue {
@@ -923,7 +1195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=62
     //% blockId=mcfunction_sound_registry_block_enchanting_table_use
     //% block="sound block.enchanting_table.use"
     export function blockEnchantingTableUse(): MCFunctionFields.SoundValue {
@@ -931,15 +1203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
-    //% blockId=mcfunction_sound_registry_block_end_portal_spawn
-    //% block="sound block.end_portal.spawn"
-    export function blockEndPortalSpawn(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.end_portal.spawn");
-    }
-
-    //% group="Registry"
-    //% weight=54
+    //% weight=61
     //% blockId=mcfunction_sound_registry_block_end_portal_frame_fill
     //% block="sound block.end_portal_frame.fill"
     export function blockEndPortalFrameFill(): MCFunctionFields.SoundValue {
@@ -947,7 +1211,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_block_end_portal_spawn
+    //% block="sound block.end_portal.spawn"
+    export function blockEndPortalSpawn(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.end_portal.spawn");
+    }
+
+    //% group="Registry"
+    //% weight=59
     //% blockId=mcfunction_sound_registry_block_eyeblossom_ambient
     //% block="sound block.eyeblossom.ambient"
     export function blockEyeblossomAmbient(): MCFunctionFields.SoundValue {
@@ -955,7 +1227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=58
     //% blockId=mcfunction_sound_registry_block_eyeblossom_close
     //% block="sound block.eyeblossom.close"
     export function blockEyeblossomClose(): MCFunctionFields.SoundValue {
@@ -963,7 +1235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=57
     //% blockId=mcfunction_sound_registry_block_eyeblossom_close_long
     //% block="sound block.eyeblossom.close_long"
     export function blockEyeblossomCloseLong(): MCFunctionFields.SoundValue {
@@ -971,7 +1243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=56
     //% blockId=mcfunction_sound_registry_block_eyeblossom_open
     //% block="sound block.eyeblossom.open"
     export function blockEyeblossomOpen(): MCFunctionFields.SoundValue {
@@ -979,7 +1251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=55
     //% blockId=mcfunction_sound_registry_block_eyeblossom_open_long
     //% block="sound block.eyeblossom.open_long"
     export function blockEyeblossomOpenLong(): MCFunctionFields.SoundValue {
@@ -987,7 +1259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=54
     //% blockId=mcfunction_sound_registry_block_false_permissions
     //% block="sound block.false_permissions"
     export function blockFalsePermissions(): MCFunctionFields.SoundValue {
@@ -995,7 +1267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=53
     //% blockId=mcfunction_sound_registry_block_firefly_bush_ambient
     //% block="sound block.firefly_bush.ambient"
     export function blockFireflyBushAmbient(): MCFunctionFields.SoundValue {
@@ -1003,7 +1275,63 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_block_frosted_ice_break
+    //% block="sound block.frosted_ice.break"
+    export function blockFrostedIceBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.frosted_ice.break");
+    }
+
+    //% group="Registry"
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_block_frosted_ice_fall
+    //% block="sound block.frosted_ice.fall"
+    export function blockFrostedIceFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.frosted_ice.fall");
+    }
+
+    //% group="Registry"
+    //% weight=90
+    //% blockId=mcfunction_sound_registry_block_frosted_ice_hit
+    //% block="sound block.frosted_ice.hit"
+    export function blockFrostedIceHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.frosted_ice.hit");
+    }
+
+    //% group="Registry"
+    //% weight=89
+    //% blockId=mcfunction_sound_registry_block_frosted_ice_jump
+    //% block="sound block.frosted_ice.jump"
+    export function blockFrostedIceJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.frosted_ice.jump");
+    }
+
+    //% group="Registry"
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_block_frosted_ice_land
+    //% block="sound block.frosted_ice.land"
+    export function blockFrostedIceLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.frosted_ice.land");
+    }
+
+    //% group="Registry"
+    //% weight=87
+    //% blockId=mcfunction_sound_registry_block_frosted_ice_place
+    //% block="sound block.frosted_ice.place"
+    export function blockFrostedIcePlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.frosted_ice.place");
+    }
+
+    //% group="Registry"
     //% weight=86
+    //% blockId=mcfunction_sound_registry_block_frosted_ice_step
+    //% block="sound block.frosted_ice.step"
+    export function blockFrostedIceStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.frosted_ice.step");
+    }
+
+    //% group="Registry"
+    //% weight=85
     //% blockId=mcfunction_sound_registry_block_furnace_lit
     //% block="sound block.furnace.lit"
     export function blockFurnaceLit(): MCFunctionFields.SoundValue {
@@ -1011,7 +1339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=84
     //% blockId=mcfunction_sound_registry_block_grindstone_use
     //% block="sound block.grindstone.use"
     export function blockGrindstoneUse(): MCFunctionFields.SoundValue {
@@ -1019,7 +1347,199 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=83
+    //% blockId=mcfunction_sound_registry_block_hanging_sign_hit
+    //% block="sound block.hanging_sign.hit"
+    export function blockHangingSignHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.hanging_sign.hit");
+    }
+
+    //% group="Registry"
+    //% weight=82
+    //% blockId=mcfunction_sound_registry_block_ice_crystal_ambient
+    //% block="sound block.ice_crystal.ambient"
+    export function blockIceCrystalAmbient(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice_crystal.ambient");
+    }
+
+    //% group="Registry"
+    //% weight=81
+    //% blockId=mcfunction_sound_registry_block_ice_crystal_break
+    //% block="sound block.ice_crystal.break"
+    export function blockIceCrystalBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice_crystal.break");
+    }
+
+    //% group="Registry"
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_block_ice_crystal_fall
+    //% block="sound block.ice_crystal.fall"
+    export function blockIceCrystalFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice_crystal.fall");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_block_ice_crystal_hit
+    //% block="sound block.ice_crystal.hit"
+    export function blockIceCrystalHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice_crystal.hit");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_block_ice_crystal_jump
+    //% block="sound block.ice_crystal.jump"
+    export function blockIceCrystalJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice_crystal.jump");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_block_ice_crystal_land
+    //% block="sound block.ice_crystal.land"
+    export function blockIceCrystalLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice_crystal.land");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_block_ice_crystal_place
+    //% block="sound block.ice_crystal.place"
+    export function blockIceCrystalPlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice_crystal.place");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_block_ice_crystal_step
+    //% block="sound block.ice_crystal.step"
+    export function blockIceCrystalStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice_crystal.step");
+    }
+
+    //% group="Registry"
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_block_ice_ambient
+    //% block="sound block.ice.ambient"
+    export function blockIceAmbient(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice.ambient");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_block_ice_break
+    //% block="sound block.ice.break"
+    export function blockIceBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice.break");
+    }
+
+    //% group="Registry"
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_block_ice_fall
+    //% block="sound block.ice.fall"
+    export function blockIceFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice.fall");
+    }
+
+    //% group="Registry"
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_block_ice_hit
+    //% block="sound block.ice.hit"
+    export function blockIceHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice.hit");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_block_ice_jump
+    //% block="sound block.ice.jump"
+    export function blockIceJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice.jump");
+    }
+
+    //% group="Registry"
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_block_ice_land
+    //% block="sound block.ice.land"
+    export function blockIceLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice.land");
+    }
+
+    //% group="Registry"
+    //% weight=68
+    //% blockId=mcfunction_sound_registry_block_ice_place
+    //% block="sound block.ice.place"
+    export function blockIcePlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice.place");
+    }
+
+    //% group="Registry"
+    //% weight=67
+    //% blockId=mcfunction_sound_registry_block_ice_step
+    //% block="sound block.ice.step"
+    export function blockIceStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.ice.step");
+    }
+
+    //% group="Registry"
+    //% weight=66
+    //% blockId=mcfunction_sound_registry_block_icicle_break
+    //% block="sound block.icicle.break"
+    export function blockIcicleBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.icicle.break");
+    }
+
+    //% group="Registry"
+    //% weight=65
+    //% blockId=mcfunction_sound_registry_block_icicle_fall
+    //% block="sound block.icicle.fall"
+    export function blockIcicleFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.icicle.fall");
+    }
+
+    //% group="Registry"
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_block_icicle_hit
+    //% block="sound block.icicle.hit"
+    export function blockIcicleHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.icicle.hit");
+    }
+
+    //% group="Registry"
+    //% weight=63
+    //% blockId=mcfunction_sound_registry_block_icicle_jump
+    //% block="sound block.icicle.jump"
+    export function blockIcicleJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.icicle.jump");
+    }
+
+    //% group="Registry"
+    //% weight=62
+    //% blockId=mcfunction_sound_registry_block_icicle_land
+    //% block="sound block.icicle.land"
+    export function blockIcicleLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.icicle.land");
+    }
+
+    //% group="Registry"
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_block_icicle_place
+    //% block="sound block.icicle.place"
+    export function blockIciclePlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.icicle.place");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_block_icicle_step
+    //% block="sound block.icicle.step"
+    export function blockIcicleStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.icicle.step");
+    }
+
+    //% group="Registry"
+    //% weight=59
     //% blockId=mcfunction_sound_registry_block_itemframe_add_item
     //% block="sound block.itemframe.add_item"
     export function blockItemframeAddItem(): MCFunctionFields.SoundValue {
@@ -1027,7 +1547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=58
     //% blockId=mcfunction_sound_registry_block_itemframe_break
     //% block="sound block.itemframe.break"
     export function blockItemframeBreak(): MCFunctionFields.SoundValue {
@@ -1035,7 +1555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=57
     //% blockId=mcfunction_sound_registry_block_itemframe_place
     //% block="sound block.itemframe.place"
     export function blockItemframePlace(): MCFunctionFields.SoundValue {
@@ -1043,7 +1563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=56
     //% blockId=mcfunction_sound_registry_block_itemframe_remove_item
     //% block="sound block.itemframe.remove_item"
     export function blockItemframeRemoveItem(): MCFunctionFields.SoundValue {
@@ -1051,7 +1571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=55
     //% blockId=mcfunction_sound_registry_block_itemframe_rotate_item
     //% block="sound block.itemframe.rotate_item"
     export function blockItemframeRotateItem(): MCFunctionFields.SoundValue {
@@ -1059,7 +1579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=54
     //% blockId=mcfunction_sound_registry_block_lantern_break
     //% block="sound block.lantern.break"
     export function blockLanternBreak(): MCFunctionFields.SoundValue {
@@ -1067,7 +1587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=53
     //% blockId=mcfunction_sound_registry_block_lantern_fall
     //% block="sound block.lantern.fall"
     export function blockLanternFall(): MCFunctionFields.SoundValue {
@@ -1075,7 +1595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=52
     //% blockId=mcfunction_sound_registry_block_lantern_hit
     //% block="sound block.lantern.hit"
     export function blockLanternHit(): MCFunctionFields.SoundValue {
@@ -1083,7 +1603,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_block_lantern_land
+    //% block="sound block.lantern.land"
+    export function blockLanternLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.lantern.land");
+    }
+
+    //% group="Registry"
+    //% weight=90
     //% blockId=mcfunction_sound_registry_block_lantern_place
     //% block="sound block.lantern.place"
     export function blockLanternPlace(): MCFunctionFields.SoundValue {
@@ -1091,7 +1619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=89
     //% blockId=mcfunction_sound_registry_block_lantern_step
     //% block="sound block.lantern.step"
     export function blockLanternStep(): MCFunctionFields.SoundValue {
@@ -1099,7 +1627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=88
     //% blockId=mcfunction_sound_registry_block_leaf_litter_break
     //% block="sound block.leaf_litter.break"
     export function blockLeafLitterBreak(): MCFunctionFields.SoundValue {
@@ -1107,7 +1635,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=87
+    //% blockId=mcfunction_sound_registry_block_leaf_litter_jump
+    //% block="sound block.leaf_litter.jump"
+    export function blockLeafLitterJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.leaf_litter.jump");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_block_leaf_litter_land
+    //% block="sound block.leaf_litter.land"
+    export function blockLeafLitterLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.leaf_litter.land");
+    }
+
+    //% group="Registry"
+    //% weight=85
     //% blockId=mcfunction_sound_registry_block_leaf_litter_place
     //% block="sound block.leaf_litter.place"
     export function blockLeafLitterPlace(): MCFunctionFields.SoundValue {
@@ -1115,7 +1659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=84
     //% blockId=mcfunction_sound_registry_block_leaf_litter_step
     //% block="sound block.leaf_litter.step"
     export function blockLeafLitterStep(): MCFunctionFields.SoundValue {
@@ -1123,7 +1667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=83
     //% blockId=mcfunction_sound_registry_block_loom_use
     //% block="sound block.loom.use"
     export function blockLoomUse(): MCFunctionFields.SoundValue {
@@ -1131,7 +1675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=82
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_break
     //% block="sound block.mangrove_roots.break"
     export function blockMangroveRootsBreak(): MCFunctionFields.SoundValue {
@@ -1139,7 +1683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=81
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_fall
     //% block="sound block.mangrove_roots.fall"
     export function blockMangroveRootsFall(): MCFunctionFields.SoundValue {
@@ -1147,7 +1691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=80
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_hit
     //% block="sound block.mangrove_roots.hit"
     export function blockMangroveRootsHit(): MCFunctionFields.SoundValue {
@@ -1155,7 +1699,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_block_mangrove_roots_jump
+    //% block="sound block.mangrove_roots.jump"
+    export function blockMangroveRootsJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mangrove_roots.jump");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_block_mangrove_roots_land
+    //% block="sound block.mangrove_roots.land"
+    export function blockMangroveRootsLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mangrove_roots.land");
+    }
+
+    //% group="Registry"
+    //% weight=77
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_place
     //% block="sound block.mangrove_roots.place"
     export function blockMangroveRootsPlace(): MCFunctionFields.SoundValue {
@@ -1163,7 +1723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=76
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_step
     //% block="sound block.mangrove_roots.step"
     export function blockMangroveRootsStep(): MCFunctionFields.SoundValue {
@@ -1171,7 +1731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=75
     //% blockId=mcfunction_sound_registry_block_mob_spawner_break
     //% block="sound block.mob_spawner.break"
     export function blockMobSpawnerBreak(): MCFunctionFields.SoundValue {
@@ -1179,7 +1739,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_block_mob_spawner_jump
+    //% block="sound block.mob_spawner.jump"
+    export function blockMobSpawnerJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mob_spawner.jump");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_block_mob_spawner_land
+    //% block="sound block.mob_spawner.land"
+    export function blockMobSpawnerLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mob_spawner.land");
+    }
+
+    //% group="Registry"
+    //% weight=72
     //% blockId=mcfunction_sound_registry_block_mob_spawner_place
     //% block="sound block.mob_spawner.place"
     export function blockMobSpawnerPlace(): MCFunctionFields.SoundValue {
@@ -1187,7 +1763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=71
     //% blockId=mcfunction_sound_registry_block_mob_spawner_step
     //% block="sound block.mob_spawner.step"
     export function blockMobSpawnerStep(): MCFunctionFields.SoundValue {
@@ -1195,47 +1771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
-    //% blockId=mcfunction_sound_registry_block_mud_break
-    //% block="sound block.mud.break"
-    export function blockMudBreak(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.mud.break");
-    }
-
-    //% group="Registry"
-    //% weight=61
-    //% blockId=mcfunction_sound_registry_block_mud_fall
-    //% block="sound block.mud.fall"
-    export function blockMudFall(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.mud.fall");
-    }
-
-    //% group="Registry"
-    //% weight=60
-    //% blockId=mcfunction_sound_registry_block_mud_hit
-    //% block="sound block.mud.hit"
-    export function blockMudHit(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.mud.hit");
-    }
-
-    //% group="Registry"
-    //% weight=59
-    //% blockId=mcfunction_sound_registry_block_mud_place
-    //% block="sound block.mud.place"
-    export function blockMudPlace(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.mud.place");
-    }
-
-    //% group="Registry"
-    //% weight=58
-    //% blockId=mcfunction_sound_registry_block_mud_step
-    //% block="sound block.mud.step"
-    export function blockMudStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.mud.step");
-    }
-
-    //% group="Registry"
-    //% weight=57
+    //% weight=70
     //% blockId=mcfunction_sound_registry_block_mud_bricks_break
     //% block="sound block.mud_bricks.break"
     export function blockMudBricksBreak(): MCFunctionFields.SoundValue {
@@ -1243,7 +1779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=69
     //% blockId=mcfunction_sound_registry_block_mud_bricks_fall
     //% block="sound block.mud_bricks.fall"
     export function blockMudBricksFall(): MCFunctionFields.SoundValue {
@@ -1251,7 +1787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=68
     //% blockId=mcfunction_sound_registry_block_mud_bricks_hit
     //% block="sound block.mud_bricks.hit"
     export function blockMudBricksHit(): MCFunctionFields.SoundValue {
@@ -1259,7 +1795,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=67
+    //% blockId=mcfunction_sound_registry_block_mud_bricks_jump
+    //% block="sound block.mud_bricks.jump"
+    export function blockMudBricksJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud_bricks.jump");
+    }
+
+    //% group="Registry"
+    //% weight=66
+    //% blockId=mcfunction_sound_registry_block_mud_bricks_land
+    //% block="sound block.mud_bricks.land"
+    export function blockMudBricksLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud_bricks.land");
+    }
+
+    //% group="Registry"
+    //% weight=65
     //% blockId=mcfunction_sound_registry_block_mud_bricks_place
     //% block="sound block.mud_bricks.place"
     export function blockMudBricksPlace(): MCFunctionFields.SoundValue {
@@ -1267,7 +1819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=64
     //% blockId=mcfunction_sound_registry_block_mud_bricks_step
     //% block="sound block.mud_bricks.step"
     export function blockMudBricksStep(): MCFunctionFields.SoundValue {
@@ -1275,7 +1827,63 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=63
+    //% blockId=mcfunction_sound_registry_block_mud_break
+    //% block="sound block.mud.break"
+    export function blockMudBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud.break");
+    }
+
+    //% group="Registry"
+    //% weight=62
+    //% blockId=mcfunction_sound_registry_block_mud_fall
+    //% block="sound block.mud.fall"
+    export function blockMudFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud.fall");
+    }
+
+    //% group="Registry"
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_block_mud_hit
+    //% block="sound block.mud.hit"
+    export function blockMudHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud.hit");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_block_mud_jump
+    //% block="sound block.mud.jump"
+    export function blockMudJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud.jump");
+    }
+
+    //% group="Registry"
+    //% weight=59
+    //% blockId=mcfunction_sound_registry_block_mud_land
+    //% block="sound block.mud.land"
+    export function blockMudLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud.land");
+    }
+
+    //% group="Registry"
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_block_mud_place
+    //% block="sound block.mud.place"
+    export function blockMudPlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud.place");
+    }
+
+    //% group="Registry"
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_block_mud_step
+    //% block="sound block.mud.step"
+    export function blockMudStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.mud.step");
+    }
+
+    //% group="Registry"
+    //% weight=56
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_break
     //% block="sound block.muddy_mangrove_roots.break"
     export function blockMuddyMangroveRootsBreak(): MCFunctionFields.SoundValue {
@@ -1283,7 +1891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=55
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_fall
     //% block="sound block.muddy_mangrove_roots.fall"
     export function blockMuddyMangroveRootsFall(): MCFunctionFields.SoundValue {
@@ -1291,7 +1899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=54
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_hit
     //% block="sound block.muddy_mangrove_roots.hit"
     export function blockMuddyMangroveRootsHit(): MCFunctionFields.SoundValue {
@@ -1299,7 +1907,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_jump
+    //% block="sound block.muddy_mangrove_roots.jump"
+    export function blockMuddyMangroveRootsJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.muddy_mangrove_roots.jump");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_land
+    //% block="sound block.muddy_mangrove_roots.land"
+    export function blockMuddyMangroveRootsLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.muddy_mangrove_roots.land");
+    }
+
+    //% group="Registry"
+    //% weight=51
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_place
     //% block="sound block.muddy_mangrove_roots.place"
     export function blockMuddyMangroveRootsPlace(): MCFunctionFields.SoundValue {
@@ -1307,7 +1931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=90
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_step
     //% block="sound block.muddy_mangrove_roots.step"
     export function blockMuddyMangroveRootsStep(): MCFunctionFields.SoundValue {
@@ -1315,7 +1939,71 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=89
+    //% blockId=mcfunction_sound_registry_block_nether_wood_hanging_sign_hit
+    //% block="sound block.nether_wood_hanging_sign.hit"
+    export function blockNetherWoodHangingSignHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.nether_wood_hanging_sign.hit");
+    }
+
+    //% group="Registry"
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_block_packed_ice_break
+    //% block="sound block.packed_ice.break"
+    export function blockPackedIceBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_ice.break");
+    }
+
+    //% group="Registry"
     //% weight=87
+    //% blockId=mcfunction_sound_registry_block_packed_ice_fall
+    //% block="sound block.packed_ice.fall"
+    export function blockPackedIceFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_ice.fall");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_block_packed_ice_hit
+    //% block="sound block.packed_ice.hit"
+    export function blockPackedIceHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_ice.hit");
+    }
+
+    //% group="Registry"
+    //% weight=85
+    //% blockId=mcfunction_sound_registry_block_packed_ice_jump
+    //% block="sound block.packed_ice.jump"
+    export function blockPackedIceJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_ice.jump");
+    }
+
+    //% group="Registry"
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_block_packed_ice_land
+    //% block="sound block.packed_ice.land"
+    export function blockPackedIceLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_ice.land");
+    }
+
+    //% group="Registry"
+    //% weight=83
+    //% blockId=mcfunction_sound_registry_block_packed_ice_place
+    //% block="sound block.packed_ice.place"
+    export function blockPackedIcePlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_ice.place");
+    }
+
+    //% group="Registry"
+    //% weight=82
+    //% blockId=mcfunction_sound_registry_block_packed_ice_step
+    //% block="sound block.packed_ice.step"
+    export function blockPackedIceStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_ice.step");
+    }
+
+    //% group="Registry"
+    //% weight=81
     //% blockId=mcfunction_sound_registry_block_packed_mud_break
     //% block="sound block.packed_mud.break"
     export function blockPackedMudBreak(): MCFunctionFields.SoundValue {
@@ -1323,7 +2011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_block_packed_mud_fall
     //% block="sound block.packed_mud.fall"
     export function blockPackedMudFall(): MCFunctionFields.SoundValue {
@@ -1331,7 +2019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_block_packed_mud_hit
     //% block="sound block.packed_mud.hit"
     export function blockPackedMudHit(): MCFunctionFields.SoundValue {
@@ -1339,7 +2027,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_block_packed_mud_jump
+    //% block="sound block.packed_mud.jump"
+    export function blockPackedMudJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_mud.jump");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_block_packed_mud_land
+    //% block="sound block.packed_mud.land"
+    export function blockPackedMudLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.packed_mud.land");
+    }
+
+    //% group="Registry"
+    //% weight=76
     //% blockId=mcfunction_sound_registry_block_packed_mud_place
     //% block="sound block.packed_mud.place"
     export function blockPackedMudPlace(): MCFunctionFields.SoundValue {
@@ -1347,7 +2051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=75
     //% blockId=mcfunction_sound_registry_block_packed_mud_step
     //% block="sound block.packed_mud.step"
     export function blockPackedMudStep(): MCFunctionFields.SoundValue {
@@ -1355,7 +2059,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_block_painting_break
+    //% block="sound block.painting.break"
+    export function blockPaintingBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.painting.break");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_block_painting_place
+    //% block="sound block.painting.place"
+    export function blockPaintingPlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.painting.place");
+    }
+
+    //% group="Registry"
+    //% weight=72
     //% blockId=mcfunction_sound_registry_block_pale_hanging_moss_ambient
     //% block="sound block.pale_hanging_moss.ambient"
     export function blockPaleHangingMossAmbient(): MCFunctionFields.SoundValue {
@@ -1363,7 +2083,39 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_block_polished_tuff_break
+    //% block="sound block.polished_tuff.break"
+    export function blockPolishedTuffBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.polished_tuff.break");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_block_polished_tuff_hit
+    //% block="sound block.polished_tuff.hit"
+    export function blockPolishedTuffHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.polished_tuff.hit");
+    }
+
+    //% group="Registry"
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_block_polished_tuff_jump
+    //% block="sound block.polished_tuff.jump"
+    export function blockPolishedTuffJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.polished_tuff.jump");
+    }
+
+    //% group="Registry"
+    //% weight=68
+    //% blockId=mcfunction_sound_registry_block_polished_tuff_land
+    //% block="sound block.polished_tuff.land"
+    export function blockPolishedTuffLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.polished_tuff.land");
+    }
+
+    //% group="Registry"
+    //% weight=67
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_ambient
     //% block="sound block.poplar_leaves.ambient"
     export function blockPoplarLeavesAmbient(): MCFunctionFields.SoundValue {
@@ -1371,7 +2123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=66
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_break
     //% block="sound block.poplar_leaves.break"
     export function blockPoplarLeavesBreak(): MCFunctionFields.SoundValue {
@@ -1379,7 +2131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=65
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_fall
     //% block="sound block.poplar_leaves.fall"
     export function blockPoplarLeavesFall(): MCFunctionFields.SoundValue {
@@ -1387,7 +2139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=64
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_hit
     //% block="sound block.poplar_leaves.hit"
     export function blockPoplarLeavesHit(): MCFunctionFields.SoundValue {
@@ -1395,7 +2147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=63
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_jump
     //% block="sound block.poplar_leaves.jump"
     export function blockPoplarLeavesJump(): MCFunctionFields.SoundValue {
@@ -1403,7 +2155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=62
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_land
     //% block="sound block.poplar_leaves.land"
     export function blockPoplarLeavesLand(): MCFunctionFields.SoundValue {
@@ -1411,7 +2163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=61
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_place
     //% block="sound block.poplar_leaves.place"
     export function blockPoplarLeavesPlace(): MCFunctionFields.SoundValue {
@@ -1419,7 +2171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=60
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_step
     //% block="sound block.poplar_leaves.step"
     export function blockPoplarLeavesStep(): MCFunctionFields.SoundValue {
@@ -1427,7 +2179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=59
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_ambient
     //% block="sound block.potent_sulfur.ambient"
     export function blockPotentSulfurAmbient(): MCFunctionFields.SoundValue {
@@ -1435,7 +2187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=58
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_break
     //% block="sound block.potent_sulfur.break"
     export function blockPotentSulfurBreak(): MCFunctionFields.SoundValue {
@@ -1443,7 +2195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=57
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_fall
     //% block="sound block.potent_sulfur.fall"
     export function blockPotentSulfurFall(): MCFunctionFields.SoundValue {
@@ -1451,7 +2203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=56
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_geyser_continuous_eruption_active
     //% block="sound block.potent_sulfur.geyser_continuous_eruption_active"
     export function blockPotentSulfurGeyserContinuousEruptionActive(): MCFunctionFields.SoundValue {
@@ -1459,7 +2211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=55
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_geyser_continuous_eruption_start
     //% block="sound block.potent_sulfur.geyser_continuous_eruption_start"
     export function blockPotentSulfurGeyserContinuousEruptionStart(): MCFunctionFields.SoundValue {
@@ -1467,7 +2219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=54
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_geyser_eruption_active
     //% block="sound block.potent_sulfur.geyser_eruption_active"
     export function blockPotentSulfurGeyserEruptionActive(): MCFunctionFields.SoundValue {
@@ -1475,7 +2227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=53
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_geyser_eruption_start
     //% block="sound block.potent_sulfur.geyser_eruption_start"
     export function blockPotentSulfurGeyserEruptionStart(): MCFunctionFields.SoundValue {
@@ -1483,7 +2235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=52
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_hit
     //% block="sound block.potent_sulfur.hit"
     export function blockPotentSulfurHit(): MCFunctionFields.SoundValue {
@@ -1491,7 +2243,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_block_potent_sulfur_jump
+    //% block="sound block.potent_sulfur.jump"
+    export function blockPotentSulfurJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.potent_sulfur.jump");
+    }
+
+    //% group="Registry"
+    //% weight=90
+    //% blockId=mcfunction_sound_registry_block_potent_sulfur_land
+    //% block="sound block.potent_sulfur.land"
+    export function blockPotentSulfurLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.potent_sulfur.land");
+    }
+
+    //% group="Registry"
+    //% weight=89
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_place
     //% block="sound block.potent_sulfur.place"
     export function blockPotentSulfurPlace(): MCFunctionFields.SoundValue {
@@ -1499,7 +2267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=88
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_step
     //% block="sound block.potent_sulfur.step"
     export function blockPotentSulfurStep(): MCFunctionFields.SoundValue {
@@ -1507,7 +2275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=87
     //% blockId=mcfunction_sound_registry_block_red_shrub_break
     //% block="sound block.red_shrub.break"
     export function blockRedShrubBreak(): MCFunctionFields.SoundValue {
@@ -1515,7 +2283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=86
     //% blockId=mcfunction_sound_registry_block_red_shrub_place
     //% block="sound block.red_shrub.place"
     export function blockRedShrubPlace(): MCFunctionFields.SoundValue {
@@ -1523,47 +2291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
-    //% blockId=mcfunction_sound_registry_block_resin_break
-    //% block="sound block.resin.break"
-    export function blockResinBreak(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.resin.break");
-    }
-
-    //% group="Registry"
-    //% weight=60
-    //% blockId=mcfunction_sound_registry_block_resin_fall
-    //% block="sound block.resin.fall"
-    export function blockResinFall(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.resin.fall");
-    }
-
-    //% group="Registry"
-    //% weight=59
-    //% blockId=mcfunction_sound_registry_block_resin_hit
-    //% block="sound block.resin.hit"
-    export function blockResinHit(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.resin.hit");
-    }
-
-    //% group="Registry"
-    //% weight=58
-    //% blockId=mcfunction_sound_registry_block_resin_place
-    //% block="sound block.resin.place"
-    export function blockResinPlace(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.resin.place");
-    }
-
-    //% group="Registry"
-    //% weight=57
-    //% blockId=mcfunction_sound_registry_block_resin_step
-    //% block="sound block.resin.step"
-    export function blockResinStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.resin.step");
-    }
-
-    //% group="Registry"
-    //% weight=56
+    //% weight=85
     //% blockId=mcfunction_sound_registry_block_resin_brick_break
     //% block="sound block.resin_brick.break"
     export function blockResinBrickBreak(): MCFunctionFields.SoundValue {
@@ -1571,7 +2299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=84
     //% blockId=mcfunction_sound_registry_block_resin_brick_fall
     //% block="sound block.resin_brick.fall"
     export function blockResinBrickFall(): MCFunctionFields.SoundValue {
@@ -1579,7 +2307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=83
     //% blockId=mcfunction_sound_registry_block_resin_brick_hit
     //% block="sound block.resin_brick.hit"
     export function blockResinBrickHit(): MCFunctionFields.SoundValue {
@@ -1587,7 +2315,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=82
+    //% blockId=mcfunction_sound_registry_block_resin_brick_jump
+    //% block="sound block.resin_brick.jump"
+    export function blockResinBrickJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin_brick.jump");
+    }
+
+    //% group="Registry"
+    //% weight=81
+    //% blockId=mcfunction_sound_registry_block_resin_brick_land
+    //% block="sound block.resin_brick.land"
+    export function blockResinBrickLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin_brick.land");
+    }
+
+    //% group="Registry"
+    //% weight=80
     //% blockId=mcfunction_sound_registry_block_resin_brick_place
     //% block="sound block.resin_brick.place"
     export function blockResinBrickPlace(): MCFunctionFields.SoundValue {
@@ -1595,7 +2339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=79
     //% blockId=mcfunction_sound_registry_block_resin_brick_step
     //% block="sound block.resin_brick.step"
     export function blockResinBrickStep(): MCFunctionFields.SoundValue {
@@ -1603,7 +2347,63 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_block_resin_break
+    //% block="sound block.resin.break"
+    export function blockResinBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin.break");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_block_resin_fall
+    //% block="sound block.resin.fall"
+    export function blockResinFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin.fall");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_block_resin_hit
+    //% block="sound block.resin.hit"
+    export function blockResinHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin.hit");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_block_resin_jump
+    //% block="sound block.resin.jump"
+    export function blockResinJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin.jump");
+    }
+
+    //% group="Registry"
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_block_resin_land
+    //% block="sound block.resin.land"
+    export function blockResinLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin.land");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_block_resin_place
+    //% block="sound block.resin.place"
+    export function blockResinPlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin.place");
+    }
+
+    //% group="Registry"
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_block_resin_step
+    //% block="sound block.resin.step"
+    export function blockResinStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.resin.step");
+    }
+
+    //% group="Registry"
+    //% weight=71
     //% blockId=mcfunction_sound_registry_block_sand_ambient
     //% block="sound block.sand.ambient"
     export function blockSandAmbient(): MCFunctionFields.SoundValue {
@@ -1611,7 +2411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=70
     //% blockId=mcfunction_sound_registry_block_scaffolding_break
     //% block="sound block.scaffolding.break"
     export function blockScaffoldingBreak(): MCFunctionFields.SoundValue {
@@ -1619,7 +2419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=69
     //% blockId=mcfunction_sound_registry_block_scaffolding_climb
     //% block="sound block.scaffolding.climb"
     export function blockScaffoldingClimb(): MCFunctionFields.SoundValue {
@@ -1627,7 +2427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=68
     //% blockId=mcfunction_sound_registry_block_scaffolding_fall
     //% block="sound block.scaffolding.fall"
     export function blockScaffoldingFall(): MCFunctionFields.SoundValue {
@@ -1635,7 +2435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=67
     //% blockId=mcfunction_sound_registry_block_scaffolding_hit
     //% block="sound block.scaffolding.hit"
     export function blockScaffoldingHit(): MCFunctionFields.SoundValue {
@@ -1643,7 +2443,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=66
+    //% blockId=mcfunction_sound_registry_block_scaffolding_land
+    //% block="sound block.scaffolding.land"
+    export function blockScaffoldingLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.scaffolding.land");
+    }
+
+    //% group="Registry"
+    //% weight=65
     //% blockId=mcfunction_sound_registry_block_scaffolding_place
     //% block="sound block.scaffolding.place"
     export function blockScaffoldingPlace(): MCFunctionFields.SoundValue {
@@ -1651,7 +2459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=64
     //% blockId=mcfunction_sound_registry_block_scaffolding_step
     //% block="sound block.scaffolding.step"
     export function blockScaffoldingStep(): MCFunctionFields.SoundValue {
@@ -1659,63 +2467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
-    //% blockId=mcfunction_sound_registry_block_shelf_activate
-    //% block="sound block.shelf.activate"
-    export function blockShelfActivate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.shelf.activate");
-    }
-
-    //% group="Registry"
-    //% weight=83
-    //% blockId=mcfunction_sound_registry_block_shelf_break
-    //% block="sound block.shelf.break"
-    export function blockShelfBreak(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.shelf.break");
-    }
-
-    //% group="Registry"
-    //% weight=82
-    //% blockId=mcfunction_sound_registry_block_shelf_deactivate
-    //% block="sound block.shelf.deactivate"
-    export function blockShelfDeactivate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.shelf.deactivate");
-    }
-
-    //% group="Registry"
-    //% weight=81
-    //% blockId=mcfunction_sound_registry_block_shelf_multi_swap
-    //% block="sound block.shelf.multi_swap"
-    export function blockShelfMultiSwap(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.shelf.multi_swap");
-    }
-
-    //% group="Registry"
-    //% weight=80
-    //% blockId=mcfunction_sound_registry_block_shelf_open
-    //% block="sound block.shelf.open"
-    export function blockShelfOpen(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.shelf.open");
-    }
-
-    //% group="Registry"
-    //% weight=79
-    //% blockId=mcfunction_sound_registry_block_shelf_place_item
-    //% block="sound block.shelf.place_item"
-    export function blockShelfPlaceItem(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.shelf.place_item");
-    }
-
-    //% group="Registry"
-    //% weight=78
-    //% blockId=mcfunction_sound_registry_block_shelf_single_swap
-    //% block="sound block.shelf.single_swap"
-    export function blockShelfSingleSwap(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.shelf.single_swap");
-    }
-
-    //% group="Registry"
-    //% weight=77
+    //% weight=63
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_break
     //% block="sound block.shelf_mushroom.break"
     export function blockShelfMushroomBreak(): MCFunctionFields.SoundValue {
@@ -1723,7 +2475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=62
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_fall
     //% block="sound block.shelf_mushroom.fall"
     export function blockShelfMushroomFall(): MCFunctionFields.SoundValue {
@@ -1731,7 +2483,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_block_shelf_mushroom_jump
+    //% block="sound block.shelf_mushroom.jump"
+    export function blockShelfMushroomJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.shelf_mushroom.jump");
+    }
+
+    //% group="Registry"
+    //% weight=60
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_land
     //% block="sound block.shelf_mushroom.land"
     export function blockShelfMushroomLand(): MCFunctionFields.SoundValue {
@@ -1739,7 +2499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=59
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_place
     //% block="sound block.shelf_mushroom.place"
     export function blockShelfMushroomPlace(): MCFunctionFields.SoundValue {
@@ -1747,7 +2507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=58
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_step
     //% block="sound block.shelf_mushroom.step"
     export function blockShelfMushroomStep(): MCFunctionFields.SoundValue {
@@ -1755,7 +2515,63 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_block_shelf_activate
+    //% block="sound block.shelf.activate"
+    export function blockShelfActivate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.shelf.activate");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_block_shelf_break
+    //% block="sound block.shelf.break"
+    export function blockShelfBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.shelf.break");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_block_shelf_deactivate
+    //% block="sound block.shelf.deactivate"
+    export function blockShelfDeactivate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.shelf.deactivate");
+    }
+
+    //% group="Registry"
+    //% weight=54
+    //% blockId=mcfunction_sound_registry_block_shelf_multi_swap
+    //% block="sound block.shelf.multi_swap"
+    export function blockShelfMultiSwap(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.shelf.multi_swap");
+    }
+
+    //% group="Registry"
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_block_shelf_open
+    //% block="sound block.shelf.open"
+    export function blockShelfOpen(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.shelf.open");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_block_shelf_place_item
+    //% block="sound block.shelf.place_item"
+    export function blockShelfPlaceItem(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.shelf.place_item");
+    }
+
+    //% group="Registry"
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_block_shelf_single_swap
+    //% block="sound block.shelf.single_swap"
+    export function blockShelfSingleSwap(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.shelf.single_swap");
+    }
+
+    //% group="Registry"
+    //% weight=90
     //% blockId=mcfunction_sound_registry_block_sign_waxed_interact_fail
     //% block="sound block.sign.waxed_interact_fail"
     export function blockSignWaxedInteractFail(): MCFunctionFields.SoundValue {
@@ -1763,7 +2579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=89
     //% blockId=mcfunction_sound_registry_block_smoker_smoke
     //% block="sound block.smoker.smoke"
     export function blockSmokerSmoke(): MCFunctionFields.SoundValue {
@@ -1771,7 +2587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=88
     //% blockId=mcfunction_sound_registry_block_sniffer_egg_crack
     //% block="sound block.sniffer_egg.crack"
     export function blockSnifferEggCrack(): MCFunctionFields.SoundValue {
@@ -1779,7 +2595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=87
     //% blockId=mcfunction_sound_registry_block_sniffer_egg_hatch
     //% block="sound block.sniffer_egg.hatch"
     export function blockSnifferEggHatch(): MCFunctionFields.SoundValue {
@@ -1787,7 +2603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=86
     //% blockId=mcfunction_sound_registry_block_stonecutter_use
     //% block="sound block.stonecutter.use"
     export function blockStonecutterUse(): MCFunctionFields.SoundValue {
@@ -1795,7 +2611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=85
     //% blockId=mcfunction_sound_registry_block_straw_bed_break
     //% block="sound block.straw_bed.break"
     export function blockStrawBedBreak(): MCFunctionFields.SoundValue {
@@ -1803,7 +2619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=84
     //% blockId=mcfunction_sound_registry_block_straw_bed_break_leave
     //% block="sound block.straw_bed.break_leave"
     export function blockStrawBedBreakLeave(): MCFunctionFields.SoundValue {
@@ -1811,7 +2627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=83
     //% blockId=mcfunction_sound_registry_block_straw_bed_fall
     //% block="sound block.straw_bed.fall"
     export function blockStrawBedFall(): MCFunctionFields.SoundValue {
@@ -1819,7 +2635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=82
     //% blockId=mcfunction_sound_registry_block_straw_bed_hit
     //% block="sound block.straw_bed.hit"
     export function blockStrawBedHit(): MCFunctionFields.SoundValue {
@@ -1827,7 +2643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=81
     //% blockId=mcfunction_sound_registry_block_straw_bed_jump
     //% block="sound block.straw_bed.jump"
     export function blockStrawBedJump(): MCFunctionFields.SoundValue {
@@ -1835,7 +2651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=80
     //% blockId=mcfunction_sound_registry_block_straw_bed_land
     //% block="sound block.straw_bed.land"
     export function blockStrawBedLand(): MCFunctionFields.SoundValue {
@@ -1843,7 +2659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=79
     //% blockId=mcfunction_sound_registry_block_straw_bed_place
     //% block="sound block.straw_bed.place"
     export function blockStrawBedPlace(): MCFunctionFields.SoundValue {
@@ -1851,7 +2667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=78
     //% blockId=mcfunction_sound_registry_block_straw_bed_step
     //% block="sound block.straw_bed.step"
     export function blockStrawBedStep(): MCFunctionFields.SoundValue {
@@ -1859,47 +2675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
-    //% blockId=mcfunction_sound_registry_block_sulfur_break
-    //% block="sound block.sulfur.break"
-    export function blockSulfurBreak(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.sulfur.break");
-    }
-
-    //% group="Registry"
-    //% weight=58
-    //% blockId=mcfunction_sound_registry_block_sulfur_fall
-    //% block="sound block.sulfur.fall"
-    export function blockSulfurFall(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.sulfur.fall");
-    }
-
-    //% group="Registry"
-    //% weight=57
-    //% blockId=mcfunction_sound_registry_block_sulfur_hit
-    //% block="sound block.sulfur.hit"
-    export function blockSulfurHit(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.sulfur.hit");
-    }
-
-    //% group="Registry"
-    //% weight=56
-    //% blockId=mcfunction_sound_registry_block_sulfur_place
-    //% block="sound block.sulfur.place"
-    export function blockSulfurPlace(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.sulfur.place");
-    }
-
-    //% group="Registry"
-    //% weight=55
-    //% blockId=mcfunction_sound_registry_block_sulfur_step
-    //% block="sound block.sulfur.step"
-    export function blockSulfurStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("block.sulfur.step");
-    }
-
-    //% group="Registry"
-    //% weight=54
+    //% weight=77
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_break
     //% block="sound block.sulfur_spike.break"
     export function blockSulfurSpikeBreak(): MCFunctionFields.SoundValue {
@@ -1907,7 +2683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=76
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_fall
     //% block="sound block.sulfur_spike.fall"
     export function blockSulfurSpikeFall(): MCFunctionFields.SoundValue {
@@ -1915,7 +2691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=75
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_hit
     //% block="sound block.sulfur_spike.hit"
     export function blockSulfurSpikeHit(): MCFunctionFields.SoundValue {
@@ -1923,7 +2699,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_block_sulfur_spike_jump
+    //% block="sound block.sulfur_spike.jump"
+    export function blockSulfurSpikeJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.sulfur_spike.jump");
+    }
+
+    //% group="Registry"
+    //% weight=73
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_land
     //% block="sound block.sulfur_spike.land"
     export function blockSulfurSpikeLand(): MCFunctionFields.SoundValue {
@@ -1931,7 +2715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=72
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_place
     //% block="sound block.sulfur_spike.place"
     export function blockSulfurSpikePlace(): MCFunctionFields.SoundValue {
@@ -1939,7 +2723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=71
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_step
     //% block="sound block.sulfur_spike.step"
     export function blockSulfurSpikeStep(): MCFunctionFields.SoundValue {
@@ -1947,7 +2731,63 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_block_sulfur_break
+    //% block="sound block.sulfur.break"
+    export function blockSulfurBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.sulfur.break");
+    }
+
+    //% group="Registry"
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_block_sulfur_fall
+    //% block="sound block.sulfur.fall"
+    export function blockSulfurFall(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.sulfur.fall");
+    }
+
+    //% group="Registry"
+    //% weight=68
+    //% blockId=mcfunction_sound_registry_block_sulfur_hit
+    //% block="sound block.sulfur.hit"
+    export function blockSulfurHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.sulfur.hit");
+    }
+
+    //% group="Registry"
+    //% weight=67
+    //% blockId=mcfunction_sound_registry_block_sulfur_jump
+    //% block="sound block.sulfur.jump"
+    export function blockSulfurJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.sulfur.jump");
+    }
+
+    //% group="Registry"
+    //% weight=66
+    //% blockId=mcfunction_sound_registry_block_sulfur_land
+    //% block="sound block.sulfur.land"
+    export function blockSulfurLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.sulfur.land");
+    }
+
+    //% group="Registry"
+    //% weight=65
+    //% blockId=mcfunction_sound_registry_block_sulfur_place
+    //% block="sound block.sulfur.place"
+    export function blockSulfurPlace(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.sulfur.place");
+    }
+
+    //% group="Registry"
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_block_sulfur_step
+    //% block="sound block.sulfur.step"
+    export function blockSulfurStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.sulfur.step");
+    }
+
+    //% group="Registry"
+    //% weight=63
     //% blockId=mcfunction_sound_registry_block_sweet_berry_bush_break
     //% block="sound block.sweet_berry_bush.break"
     export function blockSweetBerryBushBreak(): MCFunctionFields.SoundValue {
@@ -1955,7 +2795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=62
     //% blockId=mcfunction_sound_registry_block_sweet_berry_bush_hurt
     //% block="sound block.sweet_berry_bush.hurt"
     export function blockSweetBerryBushHurt(): MCFunctionFields.SoundValue {
@@ -1963,7 +2803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=61
     //% blockId=mcfunction_sound_registry_block_sweet_berry_bush_pick
     //% block="sound block.sweet_berry_bush.pick"
     export function blockSweetBerryBushPick(): MCFunctionFields.SoundValue {
@@ -1971,7 +2811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=60
     //% blockId=mcfunction_sound_registry_block_sweet_berry_bush_place
     //% block="sound block.sweet_berry_bush.place"
     export function blockSweetBerryBushPlace(): MCFunctionFields.SoundValue {
@@ -1979,7 +2819,47 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=59
+    //% blockId=mcfunction_sound_registry_block_tripwire_click
+    //% block="sound block.tripwire.click"
+    export function blockTripwireClick(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.tripwire.click");
+    }
+
+    //% group="Registry"
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_block_tuff_bricks_break
+    //% block="sound block.tuff_bricks.break"
+    export function blockTuffBricksBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.tuff_bricks.break");
+    }
+
+    //% group="Registry"
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_block_tuff_bricks_hit
+    //% block="sound block.tuff_bricks.hit"
+    export function blockTuffBricksHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.tuff_bricks.hit");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_block_tuff_break
+    //% block="sound block.tuff.break"
+    export function blockTuffBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.tuff.break");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_block_tuff_hit
+    //% block="sound block.tuff.hit"
+    export function blockTuffHit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("block.tuff.hit");
+    }
+
+    //% group="Registry"
+    //% weight=54
     //% blockId=mcfunction_sound_registry_block_turtle_egg_break
     //% block="sound block.turtle_egg.break"
     export function blockTurtleEggBreak(): MCFunctionFields.SoundValue {
@@ -1987,7 +2867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=53
     //% blockId=mcfunction_sound_registry_block_turtle_egg_crack
     //% block="sound block.turtle_egg.crack"
     export function blockTurtleEggCrack(): MCFunctionFields.SoundValue {
@@ -1995,7 +2875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=52
     //% blockId=mcfunction_sound_registry_block_turtle_egg_drop
     //% block="sound block.turtle_egg.drop"
     export function blockTurtleEggDrop(): MCFunctionFields.SoundValue {
@@ -2003,7 +2883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=51
     //% blockId=mcfunction_sound_registry_block_weeping_vines_break
     //% block="sound block.weeping_vines.break"
     export function blockWeepingVinesBreak(): MCFunctionFields.SoundValue {
@@ -2011,7 +2891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=90
     //% blockId=mcfunction_sound_registry_block_weeping_vines_fall
     //% block="sound block.weeping_vines.fall"
     export function blockWeepingVinesFall(): MCFunctionFields.SoundValue {
@@ -2019,7 +2899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=89
     //% blockId=mcfunction_sound_registry_block_weeping_vines_hit
     //% block="sound block.weeping_vines.hit"
     export function blockWeepingVinesHit(): MCFunctionFields.SoundValue {
@@ -2027,7 +2907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=88
     //% blockId=mcfunction_sound_registry_block_weeping_vines_jump
     //% block="sound block.weeping_vines.jump"
     export function blockWeepingVinesJump(): MCFunctionFields.SoundValue {
@@ -2035,7 +2915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=87
     //% blockId=mcfunction_sound_registry_block_weeping_vines_land
     //% block="sound block.weeping_vines.land"
     export function blockWeepingVinesLand(): MCFunctionFields.SoundValue {
@@ -2043,7 +2923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=86
     //% blockId=mcfunction_sound_registry_block_weeping_vines_place
     //% block="sound block.weeping_vines.place"
     export function blockWeepingVinesPlace(): MCFunctionFields.SoundValue {
@@ -2051,7 +2931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=85
     //% blockId=mcfunction_sound_registry_block_weeping_vines_step
     //% block="sound block.weeping_vines.step"
     export function blockWeepingVinesStep(): MCFunctionFields.SoundValue {
@@ -2059,7 +2939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=84
     //% blockId=mcfunction_sound_registry_block_weeping_vines_use
     //% block="sound block.weeping_vines.use"
     export function blockWeepingVinesUse(): MCFunctionFields.SoundValue {
@@ -2067,7 +2947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=83
     //% blockId=mcfunction_sound_registry_bloom_sculk_catalyst
     //% block="sound bloom.sculk_catalyst"
     export function bloomSculkCatalyst(): MCFunctionFields.SoundValue {
@@ -2075,7 +2955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=82
     //% blockId=mcfunction_sound_registry_bottle_dragonbreath
     //% block="sound bottle.dragonbreath"
     export function bottleDragonbreath(): MCFunctionFields.SoundValue {
@@ -2083,7 +2963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=81
     //% blockId=mcfunction_sound_registry_bottle_empty
     //% block="sound bottle.empty"
     export function bottleEmpty(): MCFunctionFields.SoundValue {
@@ -2091,7 +2971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=80
     //% blockId=mcfunction_sound_registry_bottle_fill
     //% block="sound bottle.fill"
     export function bottleFill(): MCFunctionFields.SoundValue {
@@ -2099,7 +2979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=79
     //% blockId=mcfunction_sound_registry_break_amethyst_block
     //% block="sound break.amethyst_block"
     export function breakAmethystBlock(): MCFunctionFields.SoundValue {
@@ -2107,7 +2987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=78
     //% blockId=mcfunction_sound_registry_break_amethyst_cluster
     //% block="sound break.amethyst_cluster"
     export function breakAmethystCluster(): MCFunctionFields.SoundValue {
@@ -2115,7 +2995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=77
     //% blockId=mcfunction_sound_registry_break_azalea
     //% block="sound break.azalea"
     export function breakAzalea(): MCFunctionFields.SoundValue {
@@ -2123,7 +3003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=76
     //% blockId=mcfunction_sound_registry_break_bamboo_wood
     //% block="sound break.bamboo_wood"
     export function breakBambooWood(): MCFunctionFields.SoundValue {
@@ -2131,7 +3011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=75
     //% blockId=mcfunction_sound_registry_break_bamboo_wood_hanging_sign
     //% block="sound break.bamboo_wood_hanging_sign"
     export function breakBambooWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -2139,7 +3019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=74
     //% blockId=mcfunction_sound_registry_break_big_dripleaf
     //% block="sound break.big_dripleaf"
     export function breakBigDripleaf(): MCFunctionFields.SoundValue {
@@ -2147,7 +3027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=73
     //% blockId=mcfunction_sound_registry_break_calcite
     //% block="sound break.calcite"
     export function breakCalcite(): MCFunctionFields.SoundValue {
@@ -2155,7 +3035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=72
     //% blockId=mcfunction_sound_registry_break_cherry_leaves
     //% block="sound break.cherry_leaves"
     export function breakCherryLeaves(): MCFunctionFields.SoundValue {
@@ -2163,7 +3043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=71
     //% blockId=mcfunction_sound_registry_break_cherry_wood
     //% block="sound break.cherry_wood"
     export function breakCherryWood(): MCFunctionFields.SoundValue {
@@ -2171,7 +3051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=70
     //% blockId=mcfunction_sound_registry_break_cherry_wood_hanging_sign
     //% block="sound break.cherry_wood_hanging_sign"
     export function breakCherryWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -2179,7 +3059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=69
     //% blockId=mcfunction_sound_registry_break_chiseled_bookshelf
     //% block="sound break.chiseled_bookshelf"
     export function breakChiseledBookshelf(): MCFunctionFields.SoundValue {
@@ -2187,7 +3067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=68
     //% blockId=mcfunction_sound_registry_break_copper_bulb
     //% block="sound break.copper_bulb"
     export function breakCopperBulb(): MCFunctionFields.SoundValue {
@@ -2195,7 +3075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=67
     //% blockId=mcfunction_sound_registry_break_copper_grate
     //% block="sound break.copper_grate"
     export function breakCopperGrate(): MCFunctionFields.SoundValue {
@@ -2203,7 +3083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=66
     //% blockId=mcfunction_sound_registry_break_decorated_pot
     //% block="sound break.decorated_pot"
     export function breakDecoratedPot(): MCFunctionFields.SoundValue {
@@ -2211,7 +3091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=65
     //% blockId=mcfunction_sound_registry_break_dirt_with_roots
     //% block="sound break.dirt_with_roots"
     export function breakDirtWithRoots(): MCFunctionFields.SoundValue {
@@ -2219,7 +3099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=64
     //% blockId=mcfunction_sound_registry_break_dripstone_block
     //% block="sound break.dripstone_block"
     export function breakDripstoneBlock(): MCFunctionFields.SoundValue {
@@ -2227,7 +3107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=63
     //% blockId=mcfunction_sound_registry_break_frog_spawn
     //% block="sound break.frog_spawn"
     export function breakFrogSpawn(): MCFunctionFields.SoundValue {
@@ -2235,7 +3115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=62
     //% blockId=mcfunction_sound_registry_break_froglight
     //% block="sound break.froglight"
     export function breakFroglight(): MCFunctionFields.SoundValue {
@@ -2243,7 +3123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=61
     //% blockId=mcfunction_sound_registry_break_hanging_roots
     //% block="sound break.hanging_roots"
     export function breakHangingRoots(): MCFunctionFields.SoundValue {
@@ -2251,7 +3131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=60
     //% blockId=mcfunction_sound_registry_break_hanging_sign
     //% block="sound break.hanging_sign"
     export function breakHangingSign(): MCFunctionFields.SoundValue {
@@ -2259,7 +3139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=59
     //% blockId=mcfunction_sound_registry_break_heavy_core
     //% block="sound break.heavy_core"
     export function breakHeavyCore(): MCFunctionFields.SoundValue {
@@ -2267,7 +3147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=58
     //% blockId=mcfunction_sound_registry_break_iron
     //% block="sound break.iron"
     export function breakIron(): MCFunctionFields.SoundValue {
@@ -2275,7 +3155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=57
     //% blockId=mcfunction_sound_registry_break_large_amethyst_bud
     //% block="sound break.large_amethyst_bud"
     export function breakLargeAmethystBud(): MCFunctionFields.SoundValue {
@@ -2283,7 +3163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=56
     //% blockId=mcfunction_sound_registry_break_medium_amethyst_bud
     //% block="sound break.medium_amethyst_bud"
     export function breakMediumAmethystBud(): MCFunctionFields.SoundValue {
@@ -2291,7 +3171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=55
     //% blockId=mcfunction_sound_registry_break_nether_wood
     //% block="sound break.nether_wood"
     export function breakNetherWood(): MCFunctionFields.SoundValue {
@@ -2299,7 +3179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=54
     //% blockId=mcfunction_sound_registry_break_nether_wood_hanging_sign
     //% block="sound break.nether_wood_hanging_sign"
     export function breakNetherWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -2307,7 +3187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=53
     //% blockId=mcfunction_sound_registry_break_pink_petals
     //% block="sound break.pink_petals"
     export function breakPinkPetals(): MCFunctionFields.SoundValue {
@@ -2315,7 +3195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=52
     //% blockId=mcfunction_sound_registry_break_pointed_dripstone
     //% block="sound break.pointed_dripstone"
     export function breakPointedDripstone(): MCFunctionFields.SoundValue {
@@ -2323,7 +3203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=51
     //% blockId=mcfunction_sound_registry_break_sculk
     //% block="sound break.sculk"
     export function breakSculk(): MCFunctionFields.SoundValue {
@@ -2331,7 +3211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=90
     //% blockId=mcfunction_sound_registry_break_sculk_catalyst
     //% block="sound break.sculk_catalyst"
     export function breakSculkCatalyst(): MCFunctionFields.SoundValue {
@@ -2339,7 +3219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=89
     //% blockId=mcfunction_sound_registry_break_sculk_sensor
     //% block="sound break.sculk_sensor"
     export function breakSculkSensor(): MCFunctionFields.SoundValue {
@@ -2347,7 +3227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=88
     //% blockId=mcfunction_sound_registry_break_sculk_shrieker
     //% block="sound break.sculk_shrieker"
     export function breakSculkShrieker(): MCFunctionFields.SoundValue {
@@ -2355,7 +3235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=87
     //% blockId=mcfunction_sound_registry_break_sculk_vein
     //% block="sound break.sculk_vein"
     export function breakSculkVein(): MCFunctionFields.SoundValue {
@@ -2363,7 +3243,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_break_slime
+    //% block="sound break.slime"
+    export function breakSlime(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("break.slime");
+    }
+
+    //% group="Registry"
+    //% weight=85
     //% blockId=mcfunction_sound_registry_break_small_amethyst_bud
     //% block="sound break.small_amethyst_bud"
     export function breakSmallAmethystBud(): MCFunctionFields.SoundValue {
@@ -2371,7 +3259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=84
     //% blockId=mcfunction_sound_registry_break_sponge
     //% block="sound break.sponge"
     export function breakSponge(): MCFunctionFields.SoundValue {
@@ -2379,7 +3267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=83
     //% blockId=mcfunction_sound_registry_break_spore_blossom
     //% block="sound break.spore_blossom"
     export function breakSporeBlossom(): MCFunctionFields.SoundValue {
@@ -2387,7 +3275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=82
     //% blockId=mcfunction_sound_registry_break_suspicious_gravel
     //% block="sound break.suspicious_gravel"
     export function breakSuspiciousGravel(): MCFunctionFields.SoundValue {
@@ -2395,7 +3283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=81
     //% blockId=mcfunction_sound_registry_break_suspicious_sand
     //% block="sound break.suspicious_sand"
     export function breakSuspiciousSand(): MCFunctionFields.SoundValue {
@@ -2403,7 +3291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=80
     //% blockId=mcfunction_sound_registry_break_tuff
     //% block="sound break.tuff"
     export function breakTuff(): MCFunctionFields.SoundValue {
@@ -2411,7 +3299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=79
     //% blockId=mcfunction_sound_registry_break_web
     //% block="sound break.web"
     export function breakWeb(): MCFunctionFields.SoundValue {
@@ -2419,7 +3307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=78
     //% blockId=mcfunction_sound_registry_break_wet_sponge
     //% block="sound break.wet_sponge"
     export function breakWetSponge(): MCFunctionFields.SoundValue {
@@ -2427,7 +3315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=77
     //% blockId=mcfunction_sound_registry_breeze_wind_charge_burst
     //% block="sound breeze_wind_charge.burst"
     export function breezeWindChargeBurst(): MCFunctionFields.SoundValue {
@@ -2435,31 +3323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
-    //% blockId=mcfunction_sound_registry_brush_generic
-    //% block="sound brush.generic"
-    export function brushGeneric(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("brush.generic");
-    }
-
-    //% group="Registry"
-    //% weight=66
-    //% blockId=mcfunction_sound_registry_brush_suspicious_gravel
-    //% block="sound brush.suspicious_gravel"
-    export function brushSuspiciousGravel(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("brush.suspicious_gravel");
-    }
-
-    //% group="Registry"
-    //% weight=65
-    //% blockId=mcfunction_sound_registry_brush_suspicious_sand
-    //% block="sound brush.suspicious_sand"
-    export function brushSuspiciousSand(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("brush.suspicious_sand");
-    }
-
-    //% group="Registry"
-    //% weight=64
+    //% weight=76
     //% blockId=mcfunction_sound_registry_brush_completed_suspicious_gravel
     //% block="sound brush_completed.suspicious_gravel"
     export function brushCompletedSuspiciousGravel(): MCFunctionFields.SoundValue {
@@ -2467,7 +3331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=75
     //% blockId=mcfunction_sound_registry_brush_completed_suspicious_sand
     //% block="sound brush_completed.suspicious_sand"
     export function brushCompletedSuspiciousSand(): MCFunctionFields.SoundValue {
@@ -2475,7 +3339,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_brush_generic
+    //% block="sound brush.generic"
+    export function brushGeneric(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("brush.generic");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_brush_suspicious_gravel
+    //% block="sound brush.suspicious_gravel"
+    export function brushSuspiciousGravel(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("brush.suspicious_gravel");
+    }
+
+    //% group="Registry"
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_brush_suspicious_sand
+    //% block="sound brush.suspicious_sand"
+    export function brushSuspiciousSand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("brush.suspicious_sand");
+    }
+
+    //% group="Registry"
+    //% weight=71
     //% blockId=mcfunction_sound_registry_bubble_down
     //% block="sound bubble.down"
     export function bubbleDown(): MCFunctionFields.SoundValue {
@@ -2483,7 +3371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=70
     //% blockId=mcfunction_sound_registry_bubble_downinside
     //% block="sound bubble.downinside"
     export function bubbleDowninside(): MCFunctionFields.SoundValue {
@@ -2491,7 +3379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=69
     //% blockId=mcfunction_sound_registry_bubble_pop
     //% block="sound bubble.pop"
     export function bubblePop(): MCFunctionFields.SoundValue {
@@ -2499,7 +3387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=68
     //% blockId=mcfunction_sound_registry_bubble_up
     //% block="sound bubble.up"
     export function bubbleUp(): MCFunctionFields.SoundValue {
@@ -2507,7 +3395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=67
     //% blockId=mcfunction_sound_registry_bubble_upinside
     //% block="sound bubble.upinside"
     export function bubbleUpinside(): MCFunctionFields.SoundValue {
@@ -2515,7 +3403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=66
     //% blockId=mcfunction_sound_registry_bucket_empty_fish
     //% block="sound bucket.empty_fish"
     export function bucketEmptyFish(): MCFunctionFields.SoundValue {
@@ -2523,7 +3411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=65
     //% blockId=mcfunction_sound_registry_bucket_empty_lava
     //% block="sound bucket.empty_lava"
     export function bucketEmptyLava(): MCFunctionFields.SoundValue {
@@ -2531,7 +3419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=64
     //% blockId=mcfunction_sound_registry_bucket_empty_powder_snow
     //% block="sound bucket.empty_powder_snow"
     export function bucketEmptyPowderSnow(): MCFunctionFields.SoundValue {
@@ -2539,7 +3427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=63
     //% blockId=mcfunction_sound_registry_bucket_empty_water
     //% block="sound bucket.empty_water"
     export function bucketEmptyWater(): MCFunctionFields.SoundValue {
@@ -2547,7 +3435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=62
     //% blockId=mcfunction_sound_registry_bucket_fill_fish
     //% block="sound bucket.fill_fish"
     export function bucketFillFish(): MCFunctionFields.SoundValue {
@@ -2555,7 +3443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=61
     //% blockId=mcfunction_sound_registry_bucket_fill_lava
     //% block="sound bucket.fill_lava"
     export function bucketFillLava(): MCFunctionFields.SoundValue {
@@ -2563,7 +3451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=60
     //% blockId=mcfunction_sound_registry_bucket_fill_powder_snow
     //% block="sound bucket.fill_powder_snow"
     export function bucketFillPowderSnow(): MCFunctionFields.SoundValue {
@@ -2571,7 +3459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=59
     //% blockId=mcfunction_sound_registry_bucket_fill_water
     //% block="sound bucket.fill_water"
     export function bucketFillWater(): MCFunctionFields.SoundValue {
@@ -2579,7 +3467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=58
     //% blockId=mcfunction_sound_registry_bundle_drop_contents
     //% block="sound bundle.drop_contents"
     export function bundleDropContents(): MCFunctionFields.SoundValue {
@@ -2587,7 +3475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=57
     //% blockId=mcfunction_sound_registry_bundle_insert
     //% block="sound bundle.insert"
     export function bundleInsert(): MCFunctionFields.SoundValue {
@@ -2595,7 +3483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=56
     //% blockId=mcfunction_sound_registry_bundle_insert_fail
     //% block="sound bundle.insert_fail"
     export function bundleInsertFail(): MCFunctionFields.SoundValue {
@@ -2603,7 +3491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=55
     //% blockId=mcfunction_sound_registry_bundle_remove_one
     //% block="sound bundle.remove_one"
     export function bundleRemoveOne(): MCFunctionFields.SoundValue {
@@ -2611,7 +3499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=54
     //% blockId=mcfunction_sound_registry_cake_add_candle
     //% block="sound cake.add_candle"
     export function cakeAddCandle(): MCFunctionFields.SoundValue {
@@ -2619,7 +3507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=53
     //% blockId=mcfunction_sound_registry_camera_take_picture
     //% block="sound camera.take_picture"
     export function cameraTakePicture(): MCFunctionFields.SoundValue {
@@ -2627,79 +3515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
-    //% blockId=mcfunction_sound_registry_cauldron_adddye
-    //% block="sound cauldron.adddye"
-    export function cauldronAdddye(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.adddye");
-    }
-
-    //% group="Registry"
-    //% weight=82
-    //% blockId=mcfunction_sound_registry_cauldron_cleanarmor
-    //% block="sound cauldron.cleanarmor"
-    export function cauldronCleanarmor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.cleanarmor");
-    }
-
-    //% group="Registry"
-    //% weight=81
-    //% blockId=mcfunction_sound_registry_cauldron_cleanbanner
-    //% block="sound cauldron.cleanbanner"
-    export function cauldronCleanbanner(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.cleanbanner");
-    }
-
-    //% group="Registry"
-    //% weight=80
-    //% blockId=mcfunction_sound_registry_cauldron_dyearmor
-    //% block="sound cauldron.dyearmor"
-    export function cauldronDyearmor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.dyearmor");
-    }
-
-    //% group="Registry"
-    //% weight=79
-    //% blockId=mcfunction_sound_registry_cauldron_explode
-    //% block="sound cauldron.explode"
-    export function cauldronExplode(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.explode");
-    }
-
-    //% group="Registry"
-    //% weight=78
-    //% blockId=mcfunction_sound_registry_cauldron_fillpotion
-    //% block="sound cauldron.fillpotion"
-    export function cauldronFillpotion(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.fillpotion");
-    }
-
-    //% group="Registry"
-    //% weight=77
-    //% blockId=mcfunction_sound_registry_cauldron_fillwater
-    //% block="sound cauldron.fillwater"
-    export function cauldronFillwater(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.fillwater");
-    }
-
-    //% group="Registry"
-    //% weight=76
-    //% blockId=mcfunction_sound_registry_cauldron_takepotion
-    //% block="sound cauldron.takepotion"
-    export function cauldronTakepotion(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.takepotion");
-    }
-
-    //% group="Registry"
-    //% weight=75
-    //% blockId=mcfunction_sound_registry_cauldron_takewater
-    //% block="sound cauldron.takewater"
-    export function cauldronTakewater(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("cauldron.takewater");
-    }
-
-    //% group="Registry"
-    //% weight=74
+    //% weight=52
     //% blockId=mcfunction_sound_registry_cauldron_drip_lava_pointed_dripstone
     //% block="sound cauldron_drip.lava.pointed_dripstone"
     export function cauldronDripLavaPointedDripstone(): MCFunctionFields.SoundValue {
@@ -2707,7 +3523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=51
     //% blockId=mcfunction_sound_registry_cauldron_drip_water_pointed_dripstone
     //% block="sound cauldron_drip.water.pointed_dripstone"
     export function cauldronDripWaterPointedDripstone(): MCFunctionFields.SoundValue {
@@ -2715,7 +3531,95 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=90
+    //% blockId=mcfunction_sound_registry_cauldron_adddye
+    //% block="sound cauldron.adddye"
+    export function cauldronAdddye(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.adddye");
+    }
+
+    //% group="Registry"
+    //% weight=89
+    //% blockId=mcfunction_sound_registry_cauldron_cleanarmor
+    //% block="sound cauldron.cleanarmor"
+    export function cauldronCleanarmor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.cleanarmor");
+    }
+
+    //% group="Registry"
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_cauldron_cleanbanner
+    //% block="sound cauldron.cleanbanner"
+    export function cauldronCleanbanner(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.cleanbanner");
+    }
+
+    //% group="Registry"
+    //% weight=87
+    //% blockId=mcfunction_sound_registry_cauldron_cleanshulkerbox
+    //% block="sound cauldron.cleanshulkerbox"
+    export function cauldronCleanshulkerbox(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.cleanshulkerbox");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_cauldron_dyearmor
+    //% block="sound cauldron.dyearmor"
+    export function cauldronDyearmor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.dyearmor");
+    }
+
+    //% group="Registry"
+    //% weight=85
+    //% blockId=mcfunction_sound_registry_cauldron_dyeshulkerbox
+    //% block="sound cauldron.dyeshulkerbox"
+    export function cauldronDyeshulkerbox(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.dyeshulkerbox");
+    }
+
+    //% group="Registry"
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_cauldron_explode
+    //% block="sound cauldron.explode"
+    export function cauldronExplode(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.explode");
+    }
+
+    //% group="Registry"
+    //% weight=83
+    //% blockId=mcfunction_sound_registry_cauldron_fillpotion
+    //% block="sound cauldron.fillpotion"
+    export function cauldronFillpotion(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.fillpotion");
+    }
+
+    //% group="Registry"
+    //% weight=82
+    //% blockId=mcfunction_sound_registry_cauldron_fillwater
+    //% block="sound cauldron.fillwater"
+    export function cauldronFillwater(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.fillwater");
+    }
+
+    //% group="Registry"
+    //% weight=81
+    //% blockId=mcfunction_sound_registry_cauldron_takepotion
+    //% block="sound cauldron.takepotion"
+    export function cauldronTakepotion(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.takepotion");
+    }
+
+    //% group="Registry"
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_cauldron_takewater
+    //% block="sound cauldron.takewater"
+    export function cauldronTakewater(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("cauldron.takewater");
+    }
+
+    //% group="Registry"
+    //% weight=79
     //% blockId=mcfunction_sound_registry_charge_sculk
     //% block="sound charge.sculk"
     export function chargeSculk(): MCFunctionFields.SoundValue {
@@ -2723,7 +3627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=78
     //% blockId=mcfunction_sound_registry_chime_amethyst_block
     //% block="sound chime.amethyst_block"
     export function chimeAmethystBlock(): MCFunctionFields.SoundValue {
@@ -2731,7 +3635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=77
     //% blockId=mcfunction_sound_registry_click_off_bamboo_wood_button
     //% block="sound click_off.bamboo_wood_button"
     export function clickOffBambooWoodButton(): MCFunctionFields.SoundValue {
@@ -2739,7 +3643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=76
     //% blockId=mcfunction_sound_registry_click_off_bamboo_wood_pressure_plate
     //% block="sound click_off.bamboo_wood_pressure_plate"
     export function clickOffBambooWoodPressurePlate(): MCFunctionFields.SoundValue {
@@ -2747,7 +3651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=75
     //% blockId=mcfunction_sound_registry_click_off_cherry_wood_button
     //% block="sound click_off.cherry_wood_button"
     export function clickOffCherryWoodButton(): MCFunctionFields.SoundValue {
@@ -2755,7 +3659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=74
     //% blockId=mcfunction_sound_registry_click_off_cherry_wood_pressure_plate
     //% block="sound click_off.cherry_wood_pressure_plate"
     export function clickOffCherryWoodPressurePlate(): MCFunctionFields.SoundValue {
@@ -2763,7 +3667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=73
     //% blockId=mcfunction_sound_registry_click_off_metal_pressure_plate
     //% block="sound click_off.metal_pressure_plate"
     export function clickOffMetalPressurePlate(): MCFunctionFields.SoundValue {
@@ -2771,7 +3675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=72
     //% blockId=mcfunction_sound_registry_click_off_nether_wood_button
     //% block="sound click_off.nether_wood_button"
     export function clickOffNetherWoodButton(): MCFunctionFields.SoundValue {
@@ -2779,7 +3683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=71
     //% blockId=mcfunction_sound_registry_click_off_nether_wood_pressure_plate
     //% block="sound click_off.nether_wood_pressure_plate"
     export function clickOffNetherWoodPressurePlate(): MCFunctionFields.SoundValue {
@@ -2787,7 +3691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=70
     //% blockId=mcfunction_sound_registry_click_off_stone_pressure_plate
     //% block="sound click_off.stone_pressure_plate"
     export function clickOffStonePressurePlate(): MCFunctionFields.SoundValue {
@@ -2795,7 +3699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=69
     //% blockId=mcfunction_sound_registry_click_off_wooden_pressure_plate
     //% block="sound click_off.wooden_pressure_plate"
     export function clickOffWoodenPressurePlate(): MCFunctionFields.SoundValue {
@@ -2803,7 +3707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=68
     //% blockId=mcfunction_sound_registry_click_on_bamboo_wood_button
     //% block="sound click_on.bamboo_wood_button"
     export function clickOnBambooWoodButton(): MCFunctionFields.SoundValue {
@@ -2811,7 +3715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=67
     //% blockId=mcfunction_sound_registry_click_on_bamboo_wood_pressure_plate
     //% block="sound click_on.bamboo_wood_pressure_plate"
     export function clickOnBambooWoodPressurePlate(): MCFunctionFields.SoundValue {
@@ -2819,7 +3723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=66
     //% blockId=mcfunction_sound_registry_click_on_cherry_wood_button
     //% block="sound click_on.cherry_wood_button"
     export function clickOnCherryWoodButton(): MCFunctionFields.SoundValue {
@@ -2827,7 +3731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=65
     //% blockId=mcfunction_sound_registry_click_on_cherry_wood_pressure_plate
     //% block="sound click_on.cherry_wood_pressure_plate"
     export function clickOnCherryWoodPressurePlate(): MCFunctionFields.SoundValue {
@@ -2835,7 +3739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=64
     //% blockId=mcfunction_sound_registry_click_on_metal_pressure_plate
     //% block="sound click_on.metal_pressure_plate"
     export function clickOnMetalPressurePlate(): MCFunctionFields.SoundValue {
@@ -2843,7 +3747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=63
     //% blockId=mcfunction_sound_registry_click_on_nether_wood_button
     //% block="sound click_on.nether_wood_button"
     export function clickOnNetherWoodButton(): MCFunctionFields.SoundValue {
@@ -2851,7 +3755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=62
     //% blockId=mcfunction_sound_registry_click_on_nether_wood_pressure_plate
     //% block="sound click_on.nether_wood_pressure_plate"
     export function clickOnNetherWoodPressurePlate(): MCFunctionFields.SoundValue {
@@ -2859,7 +3763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=61
     //% blockId=mcfunction_sound_registry_click_on_stone_pressure_plate
     //% block="sound click_on.stone_pressure_plate"
     export function clickOnStonePressurePlate(): MCFunctionFields.SoundValue {
@@ -2867,7 +3771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=60
     //% blockId=mcfunction_sound_registry_click_on_wooden_pressure_plate
     //% block="sound click_on.wooden_pressure_plate"
     export function clickOnWoodenPressurePlate(): MCFunctionFields.SoundValue {
@@ -2875,119 +3779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
-    //% blockId=mcfunction_sound_registry_close_bamboo_wood_door
-    //% block="sound close.bamboo_wood_door"
-    export function closeBambooWoodDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.bamboo_wood_door");
-    }
-
-    //% group="Registry"
-    //% weight=51
-    //% blockId=mcfunction_sound_registry_close_bamboo_wood_fence_gate
-    //% block="sound close.bamboo_wood_fence_gate"
-    export function closeBambooWoodFenceGate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.bamboo_wood_fence_gate");
-    }
-
-    //% group="Registry"
-    //% weight=90
-    //% blockId=mcfunction_sound_registry_close_bamboo_wood_trapdoor
-    //% block="sound close.bamboo_wood_trapdoor"
-    export function closeBambooWoodTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.bamboo_wood_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=89
-    //% blockId=mcfunction_sound_registry_close_cherry_wood_door
-    //% block="sound close.cherry_wood_door"
-    export function closeCherryWoodDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.cherry_wood_door");
-    }
-
-    //% group="Registry"
-    //% weight=88
-    //% blockId=mcfunction_sound_registry_close_cherry_wood_fence_gate
-    //% block="sound close.cherry_wood_fence_gate"
-    export function closeCherryWoodFenceGate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.cherry_wood_fence_gate");
-    }
-
-    //% group="Registry"
-    //% weight=87
-    //% blockId=mcfunction_sound_registry_close_cherry_wood_trapdoor
-    //% block="sound close.cherry_wood_trapdoor"
-    export function closeCherryWoodTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.cherry_wood_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=86
-    //% blockId=mcfunction_sound_registry_close_fence_gate
-    //% block="sound close.fence_gate"
-    export function closeFenceGate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.fence_gate");
-    }
-
-    //% group="Registry"
-    //% weight=85
-    //% blockId=mcfunction_sound_registry_close_iron_door
-    //% block="sound close.iron_door"
-    export function closeIronDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.iron_door");
-    }
-
-    //% group="Registry"
-    //% weight=84
-    //% blockId=mcfunction_sound_registry_close_iron_trapdoor
-    //% block="sound close.iron_trapdoor"
-    export function closeIronTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.iron_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=83
-    //% blockId=mcfunction_sound_registry_close_nether_wood_door
-    //% block="sound close.nether_wood_door"
-    export function closeNetherWoodDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.nether_wood_door");
-    }
-
-    //% group="Registry"
-    //% weight=82
-    //% blockId=mcfunction_sound_registry_close_nether_wood_fence_gate
-    //% block="sound close.nether_wood_fence_gate"
-    export function closeNetherWoodFenceGate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.nether_wood_fence_gate");
-    }
-
-    //% group="Registry"
-    //% weight=81
-    //% blockId=mcfunction_sound_registry_close_nether_wood_trapdoor
-    //% block="sound close.nether_wood_trapdoor"
-    export function closeNetherWoodTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.nether_wood_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=80
-    //% blockId=mcfunction_sound_registry_close_wooden_door
-    //% block="sound close.wooden_door"
-    export function closeWoodenDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.wooden_door");
-    }
-
-    //% group="Registry"
-    //% weight=79
-    //% blockId=mcfunction_sound_registry_close_wooden_trapdoor
-    //% block="sound close.wooden_trapdoor"
-    export function closeWoodenTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("close.wooden_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=78
+    //% weight=59
     //% blockId=mcfunction_sound_registry_close_door_copper
     //% block="sound close_door.copper"
     export function closeDoorCopper(): MCFunctionFields.SoundValue {
@@ -2995,7 +3787,119 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_close_bamboo_wood_door
+    //% block="sound close.bamboo_wood_door"
+    export function closeBambooWoodDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.bamboo_wood_door");
+    }
+
+    //% group="Registry"
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_close_bamboo_wood_fence_gate
+    //% block="sound close.bamboo_wood_fence_gate"
+    export function closeBambooWoodFenceGate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.bamboo_wood_fence_gate");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_close_bamboo_wood_trapdoor
+    //% block="sound close.bamboo_wood_trapdoor"
+    export function closeBambooWoodTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.bamboo_wood_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_close_cherry_wood_door
+    //% block="sound close.cherry_wood_door"
+    export function closeCherryWoodDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.cherry_wood_door");
+    }
+
+    //% group="Registry"
+    //% weight=54
+    //% blockId=mcfunction_sound_registry_close_cherry_wood_fence_gate
+    //% block="sound close.cherry_wood_fence_gate"
+    export function closeCherryWoodFenceGate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.cherry_wood_fence_gate");
+    }
+
+    //% group="Registry"
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_close_cherry_wood_trapdoor
+    //% block="sound close.cherry_wood_trapdoor"
+    export function closeCherryWoodTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.cherry_wood_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_close_fence_gate
+    //% block="sound close.fence_gate"
+    export function closeFenceGate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.fence_gate");
+    }
+
+    //% group="Registry"
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_close_iron_door
+    //% block="sound close.iron_door"
+    export function closeIronDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.iron_door");
+    }
+
+    //% group="Registry"
+    //% weight=90
+    //% blockId=mcfunction_sound_registry_close_iron_trapdoor
+    //% block="sound close.iron_trapdoor"
+    export function closeIronTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.iron_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=89
+    //% blockId=mcfunction_sound_registry_close_nether_wood_door
+    //% block="sound close.nether_wood_door"
+    export function closeNetherWoodDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.nether_wood_door");
+    }
+
+    //% group="Registry"
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_close_nether_wood_fence_gate
+    //% block="sound close.nether_wood_fence_gate"
+    export function closeNetherWoodFenceGate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.nether_wood_fence_gate");
+    }
+
+    //% group="Registry"
+    //% weight=87
+    //% blockId=mcfunction_sound_registry_close_nether_wood_trapdoor
+    //% block="sound close.nether_wood_trapdoor"
+    export function closeNetherWoodTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.nether_wood_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_close_wooden_door
+    //% block="sound close.wooden_door"
+    export function closeWoodenDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.wooden_door");
+    }
+
+    //% group="Registry"
+    //% weight=85
+    //% blockId=mcfunction_sound_registry_close_wooden_trapdoor
+    //% block="sound close.wooden_trapdoor"
+    export function closeWoodenTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("close.wooden_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=84
     //% blockId=mcfunction_sound_registry_component_jump_to_block
     //% block="sound component.jump_to_block"
     export function componentJumpToBlock(): MCFunctionFields.SoundValue {
@@ -3003,7 +3907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=83
     //% blockId=mcfunction_sound_registry_conduit_activate
     //% block="sound conduit.activate"
     export function conduitActivate(): MCFunctionFields.SoundValue {
@@ -3011,7 +3915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=82
     //% blockId=mcfunction_sound_registry_conduit_ambient
     //% block="sound conduit.ambient"
     export function conduitAmbient(): MCFunctionFields.SoundValue {
@@ -3019,7 +3923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=81
     //% blockId=mcfunction_sound_registry_conduit_attack
     //% block="sound conduit.attack"
     export function conduitAttack(): MCFunctionFields.SoundValue {
@@ -3027,7 +3931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=80
     //% blockId=mcfunction_sound_registry_conduit_deactivate
     //% block="sound conduit.deactivate"
     export function conduitDeactivate(): MCFunctionFields.SoundValue {
@@ -3035,7 +3939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=79
     //% blockId=mcfunction_sound_registry_conduit_short
     //% block="sound conduit.short"
     export function conduitShort(): MCFunctionFields.SoundValue {
@@ -3043,7 +3947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=78
     //% blockId=mcfunction_sound_registry_copper_wax_off
     //% block="sound copper.wax.off"
     export function copperWaxOff(): MCFunctionFields.SoundValue {
@@ -3051,7 +3955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=77
     //% blockId=mcfunction_sound_registry_copper_wax_on
     //% block="sound copper.wax.on"
     export function copperWaxOn(): MCFunctionFields.SoundValue {
@@ -3059,7 +3963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=76
     //% blockId=mcfunction_sound_registry_crafter_craft
     //% block="sound crafter.craft"
     export function crafterCraft(): MCFunctionFields.SoundValue {
@@ -3067,7 +3971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=75
     //% blockId=mcfunction_sound_registry_crafter_disable_slot
     //% block="sound crafter.disable_slot"
     export function crafterDisableSlot(): MCFunctionFields.SoundValue {
@@ -3075,7 +3979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=74
     //% blockId=mcfunction_sound_registry_crafter_fail
     //% block="sound crafter.fail"
     export function crafterFail(): MCFunctionFields.SoundValue {
@@ -3083,7 +3987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=73
     //% blockId=mcfunction_sound_registry_crossbow_loading_end
     //% block="sound crossbow.loading.end"
     export function crossbowLoadingEnd(): MCFunctionFields.SoundValue {
@@ -3091,7 +3995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=72
     //% blockId=mcfunction_sound_registry_crossbow_loading_middle
     //% block="sound crossbow.loading.middle"
     export function crossbowLoadingMiddle(): MCFunctionFields.SoundValue {
@@ -3099,7 +4003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=71
     //% blockId=mcfunction_sound_registry_crossbow_loading_start
     //% block="sound crossbow.loading.start"
     export function crossbowLoadingStart(): MCFunctionFields.SoundValue {
@@ -3107,7 +4011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=70
     //% blockId=mcfunction_sound_registry_crossbow_quick_charge_end
     //% block="sound crossbow.quick_charge.end"
     export function crossbowQuickChargeEnd(): MCFunctionFields.SoundValue {
@@ -3115,7 +4019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=69
     //% blockId=mcfunction_sound_registry_crossbow_quick_charge_middle
     //% block="sound crossbow.quick_charge.middle"
     export function crossbowQuickChargeMiddle(): MCFunctionFields.SoundValue {
@@ -3123,7 +4027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=68
     //% blockId=mcfunction_sound_registry_crossbow_quick_charge_start
     //% block="sound crossbow.quick_charge.start"
     export function crossbowQuickChargeStart(): MCFunctionFields.SoundValue {
@@ -3131,7 +4035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=67
     //% blockId=mcfunction_sound_registry_crossbow_shoot
     //% block="sound crossbow.shoot"
     export function crossbowShoot(): MCFunctionFields.SoundValue {
@@ -3139,7 +4043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=66
     //% blockId=mcfunction_sound_registry_damage_fallbig
     //% block="sound damage.fallbig"
     export function damageFallbig(): MCFunctionFields.SoundValue {
@@ -3147,7 +4051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=65
     //% blockId=mcfunction_sound_registry_damage_fallsmall
     //% block="sound damage.fallsmall"
     export function damageFallsmall(): MCFunctionFields.SoundValue {
@@ -3155,7 +4059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=64
     //% blockId=mcfunction_sound_registry_damage_thorns
     //% block="sound damage.thorns"
     export function damageThorns(): MCFunctionFields.SoundValue {
@@ -3163,7 +4067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=63
     //% blockId=mcfunction_sound_registry_dig_ancient_debris
     //% block="sound dig.ancient_debris"
     export function digAncientDebris(): MCFunctionFields.SoundValue {
@@ -3171,7 +4075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=62
     //% blockId=mcfunction_sound_registry_dig_azalea_leaves
     //% block="sound dig.azalea_leaves"
     export function digAzaleaLeaves(): MCFunctionFields.SoundValue {
@@ -3179,7 +4083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=61
     //% blockId=mcfunction_sound_registry_dig_basalt
     //% block="sound dig.basalt"
     export function digBasalt(): MCFunctionFields.SoundValue {
@@ -3187,7 +4091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=60
     //% blockId=mcfunction_sound_registry_dig_bone_block
     //% block="sound dig.bone_block"
     export function digBoneBlock(): MCFunctionFields.SoundValue {
@@ -3195,7 +4099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=59
     //% blockId=mcfunction_sound_registry_dig_candle
     //% block="sound dig.candle"
     export function digCandle(): MCFunctionFields.SoundValue {
@@ -3203,7 +4107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=58
     //% blockId=mcfunction_sound_registry_dig_cave_vines
     //% block="sound dig.cave_vines"
     export function digCaveVines(): MCFunctionFields.SoundValue {
@@ -3211,7 +4115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=57
     //% blockId=mcfunction_sound_registry_dig_chain
     //% block="sound dig.chain"
     export function digChain(): MCFunctionFields.SoundValue {
@@ -3219,7 +4123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=56
     //% blockId=mcfunction_sound_registry_dig_cloth
     //% block="sound dig.cloth"
     export function digCloth(): MCFunctionFields.SoundValue {
@@ -3227,7 +4131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=55
     //% blockId=mcfunction_sound_registry_dig_copper
     //% block="sound dig.copper"
     export function digCopper(): MCFunctionFields.SoundValue {
@@ -3235,7 +4139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=54
     //% blockId=mcfunction_sound_registry_dig_coral
     //% block="sound dig.coral"
     export function digCoral(): MCFunctionFields.SoundValue {
@@ -3243,7 +4147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=53
     //% blockId=mcfunction_sound_registry_dig_deepslate
     //% block="sound dig.deepslate"
     export function digDeepslate(): MCFunctionFields.SoundValue {
@@ -3251,7 +4155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=52
     //% blockId=mcfunction_sound_registry_dig_deepslate_bricks
     //% block="sound dig.deepslate_bricks"
     export function digDeepslateBricks(): MCFunctionFields.SoundValue {
@@ -3259,7 +4163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=51
     //% blockId=mcfunction_sound_registry_dig_fungus
     //% block="sound dig.fungus"
     export function digFungus(): MCFunctionFields.SoundValue {
@@ -3267,7 +4171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=90
     //% blockId=mcfunction_sound_registry_dig_grass
     //% block="sound dig.grass"
     export function digGrass(): MCFunctionFields.SoundValue {
@@ -3275,7 +4179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=89
     //% blockId=mcfunction_sound_registry_dig_gravel
     //% block="sound dig.gravel"
     export function digGravel(): MCFunctionFields.SoundValue {
@@ -3283,7 +4187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=88
     //% blockId=mcfunction_sound_registry_dig_honey_block
     //% block="sound dig.honey_block"
     export function digHoneyBlock(): MCFunctionFields.SoundValue {
@@ -3291,7 +4195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=87
     //% blockId=mcfunction_sound_registry_dig_lodestone
     //% block="sound dig.lodestone"
     export function digLodestone(): MCFunctionFields.SoundValue {
@@ -3299,7 +4203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=86
     //% blockId=mcfunction_sound_registry_dig_moss
     //% block="sound dig.moss"
     export function digMoss(): MCFunctionFields.SoundValue {
@@ -3307,7 +4211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=85
     //% blockId=mcfunction_sound_registry_dig_nether_brick
     //% block="sound dig.nether_brick"
     export function digNetherBrick(): MCFunctionFields.SoundValue {
@@ -3315,7 +4219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=84
     //% blockId=mcfunction_sound_registry_dig_nether_gold_ore
     //% block="sound dig.nether_gold_ore"
     export function digNetherGoldOre(): MCFunctionFields.SoundValue {
@@ -3323,7 +4227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=83
     //% blockId=mcfunction_sound_registry_dig_nether_sprouts
     //% block="sound dig.nether_sprouts"
     export function digNetherSprouts(): MCFunctionFields.SoundValue {
@@ -3331,7 +4235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=82
     //% blockId=mcfunction_sound_registry_dig_nether_wart
     //% block="sound dig.nether_wart"
     export function digNetherWart(): MCFunctionFields.SoundValue {
@@ -3339,7 +4243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=81
     //% blockId=mcfunction_sound_registry_dig_netherite
     //% block="sound dig.netherite"
     export function digNetherite(): MCFunctionFields.SoundValue {
@@ -3347,7 +4251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=80
     //% blockId=mcfunction_sound_registry_dig_netherrack
     //% block="sound dig.netherrack"
     export function digNetherrack(): MCFunctionFields.SoundValue {
@@ -3355,7 +4259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=79
     //% blockId=mcfunction_sound_registry_dig_nylium
     //% block="sound dig.nylium"
     export function digNylium(): MCFunctionFields.SoundValue {
@@ -3363,7 +4267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=78
     //% blockId=mcfunction_sound_registry_dig_powder_snow
     //% block="sound dig.powder_snow"
     export function digPowderSnow(): MCFunctionFields.SoundValue {
@@ -3371,7 +4275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=77
     //% blockId=mcfunction_sound_registry_dig_roots
     //% block="sound dig.roots"
     export function digRoots(): MCFunctionFields.SoundValue {
@@ -3379,7 +4283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=76
     //% blockId=mcfunction_sound_registry_dig_sand
     //% block="sound dig.sand"
     export function digSand(): MCFunctionFields.SoundValue {
@@ -3387,7 +4291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=75
     //% blockId=mcfunction_sound_registry_dig_shroomlight
     //% block="sound dig.shroomlight"
     export function digShroomlight(): MCFunctionFields.SoundValue {
@@ -3395,7 +4299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=74
     //% blockId=mcfunction_sound_registry_dig_snow
     //% block="sound dig.snow"
     export function digSnow(): MCFunctionFields.SoundValue {
@@ -3403,7 +4307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=73
     //% blockId=mcfunction_sound_registry_dig_soul_sand
     //% block="sound dig.soul_sand"
     export function digSoulSand(): MCFunctionFields.SoundValue {
@@ -3411,7 +4315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=72
     //% blockId=mcfunction_sound_registry_dig_soul_soil
     //% block="sound dig.soul_soil"
     export function digSoulSoil(): MCFunctionFields.SoundValue {
@@ -3419,7 +4323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=71
     //% blockId=mcfunction_sound_registry_dig_stem
     //% block="sound dig.stem"
     export function digStem(): MCFunctionFields.SoundValue {
@@ -3427,7 +4331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=70
     //% blockId=mcfunction_sound_registry_dig_stone
     //% block="sound dig.stone"
     export function digStone(): MCFunctionFields.SoundValue {
@@ -3435,7 +4339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=69
     //% blockId=mcfunction_sound_registry_dig_vines
     //% block="sound dig.vines"
     export function digVines(): MCFunctionFields.SoundValue {
@@ -3443,7 +4347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=68
     //% blockId=mcfunction_sound_registry_dig_wood
     //% block="sound dig.wood"
     export function digWood(): MCFunctionFields.SoundValue {
@@ -3451,7 +4355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=67
     //% blockId=mcfunction_sound_registry_drip_lava_pointed_dripstone
     //% block="sound drip.lava.pointed_dripstone"
     export function dripLavaPointedDripstone(): MCFunctionFields.SoundValue {
@@ -3459,7 +4363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=66
     //% blockId=mcfunction_sound_registry_drip_water_pointed_dripstone
     //% block="sound drip.water.pointed_dripstone"
     export function dripWaterPointedDripstone(): MCFunctionFields.SoundValue {
@@ -3467,7 +4371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=65
     //% blockId=mcfunction_sound_registry_elytra_loop
     //% block="sound elytra.loop"
     export function elytraLoop(): MCFunctionFields.SoundValue {
@@ -3475,7 +4379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=64
     //% blockId=mcfunction_sound_registry_entity_cushion_break
     //% block="sound entity.cushion.break"
     export function entityCushionBreak(): MCFunctionFields.SoundValue {
@@ -3483,7 +4387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=63
     //% blockId=mcfunction_sound_registry_entity_cushion_get_up
     //% block="sound entity.cushion.get_up"
     export function entityCushionGetUp(): MCFunctionFields.SoundValue {
@@ -3491,7 +4395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=62
     //% blockId=mcfunction_sound_registry_entity_cushion_place
     //% block="sound entity.cushion.place"
     export function entityCushionPlace(): MCFunctionFields.SoundValue {
@@ -3499,7 +4403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=61
     //% blockId=mcfunction_sound_registry_entity_cushion_sit
     //% block="sound entity.cushion.sit"
     export function entityCushionSit(): MCFunctionFields.SoundValue {
@@ -3507,7 +4411,47 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_entity_egg_throw
+    //% block="sound entity.egg.throw"
+    export function entityEggThrow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.egg.throw");
+    }
+
+    //% group="Registry"
+    //% weight=59
+    //% blockId=mcfunction_sound_registry_entity_ender_eye_death
+    //% block="sound entity.ender_eye.death"
+    export function entityEnderEyeDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.ender_eye.death");
+    }
+
+    //% group="Registry"
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_entity_ender_eye_launch
+    //% block="sound entity.ender_eye.launch"
+    export function entityEnderEyeLaunch(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.ender_eye.launch");
+    }
+
+    //% group="Registry"
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_entity_ender_pearl_throw
+    //% block="sound entity.ender_pearl.throw"
+    export function entityEnderPearlThrow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.ender_pearl.throw");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_entity_fishing_bobber_throw
+    //% block="sound entity.fishing_bobber.throw"
+    export function entityFishingBobberThrow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.fishing_bobber.throw");
+    }
+
+    //% group="Registry"
+    //% weight=55
     //% blockId=mcfunction_sound_registry_entity_fox_teleport
     //% block="sound entity.fox.teleport"
     export function entityFoxTeleport(): MCFunctionFields.SoundValue {
@@ -3515,7 +4459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=54
     //% blockId=mcfunction_sound_registry_entity_generic_splash
     //% block="sound entity.generic.splash"
     export function entityGenericSplash(): MCFunctionFields.SoundValue {
@@ -3523,7 +4467,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_entity_generic_teleport
+    //% block="sound entity.generic.teleport"
+    export function entityGenericTeleport(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.generic.teleport");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_entity_ice_ball_break
+    //% block="sound entity.ice_ball.break"
+    export function entityIceBallBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.ice_ball.break");
+    }
+
+    //% group="Registry"
     //% weight=51
+    //% blockId=mcfunction_sound_registry_entity_ice_ball_throw
+    //% block="sound entity.ice_ball.throw"
+    export function entityIceBallThrow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.ice_ball.throw");
+    }
+
+    //% group="Registry"
+    //% weight=90
     //% blockId=mcfunction_sound_registry_entity_player_teleport
     //% block="sound entity.player.teleport"
     export function entityPlayerTeleport(): MCFunctionFields.SoundValue {
@@ -3531,7 +4499,47 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=89
+    //% blockId=mcfunction_sound_registry_entity_potion_throw
+    //% block="sound entity.potion.throw"
+    export function entityPotionThrow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.potion.throw");
+    }
+
+    //% group="Registry"
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_entity_snowball_throw
+    //% block="sound entity.snowball.throw"
+    export function entitySnowballThrow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.snowball.throw");
+    }
+
+    //% group="Registry"
+    //% weight=87
+    //% blockId=mcfunction_sound_registry_entity_splash_potion_break
+    //% block="sound entity.splash_potion.break"
+    export function entitySplashPotionBreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.splash_potion.break");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_entity_splash_potion_throw
+    //% block="sound entity.splash_potion.throw"
+    export function entitySplashPotionThrow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.splash_potion.throw");
+    }
+
+    //% group="Registry"
+    //% weight=85
+    //% blockId=mcfunction_sound_registry_entity_wind_charge_throw
+    //% block="sound entity.wind_charge.throw"
+    export function entityWindChargeThrow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("entity.wind_charge.throw");
+    }
+
+    //% group="Registry"
+    //% weight=84
     //% blockId=mcfunction_sound_registry_entity_wither_skeleton_ambient
     //% block="sound entity.wither_skeleton.ambient"
     export function entityWitherSkeletonAmbient(): MCFunctionFields.SoundValue {
@@ -3539,7 +4547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=83
     //% blockId=mcfunction_sound_registry_entity_wither_skeleton_death
     //% block="sound entity.wither_skeleton.death"
     export function entityWitherSkeletonDeath(): MCFunctionFields.SoundValue {
@@ -3547,7 +4555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=82
     //% blockId=mcfunction_sound_registry_entity_wither_skeleton_hurt
     //% block="sound entity.wither_skeleton.hurt"
     export function entityWitherSkeletonHurt(): MCFunctionFields.SoundValue {
@@ -3555,7 +4563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=81
     //% blockId=mcfunction_sound_registry_entity_wither_skeleton_step
     //% block="sound entity.wither_skeleton.step"
     export function entityWitherSkeletonStep(): MCFunctionFields.SoundValue {
@@ -3563,7 +4571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_entity_zombie_converted_to_drowned
     //% block="sound entity.zombie.converted_to_drowned"
     export function entityZombieConvertedToDrowned(): MCFunctionFields.SoundValue {
@@ -3571,7 +4579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_extinguish_candle
     //% block="sound extinguish.candle"
     export function extinguishCandle(): MCFunctionFields.SoundValue {
@@ -3579,7 +4587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
     //% blockId=mcfunction_sound_registry_fall_amethyst_block
     //% block="sound fall.amethyst_block"
     export function fallAmethystBlock(): MCFunctionFields.SoundValue {
@@ -3587,7 +4595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=77
     //% blockId=mcfunction_sound_registry_fall_amethyst_cluster
     //% block="sound fall.amethyst_cluster"
     export function fallAmethystCluster(): MCFunctionFields.SoundValue {
@@ -3595,7 +4603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=76
     //% blockId=mcfunction_sound_registry_fall_ancient_debris
     //% block="sound fall.ancient_debris"
     export function fallAncientDebris(): MCFunctionFields.SoundValue {
@@ -3603,7 +4611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=75
     //% blockId=mcfunction_sound_registry_fall_azalea
     //% block="sound fall.azalea"
     export function fallAzalea(): MCFunctionFields.SoundValue {
@@ -3611,7 +4619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=74
     //% blockId=mcfunction_sound_registry_fall_azalea_leaves
     //% block="sound fall.azalea_leaves"
     export function fallAzaleaLeaves(): MCFunctionFields.SoundValue {
@@ -3619,7 +4627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=73
     //% blockId=mcfunction_sound_registry_fall_bamboo_wood
     //% block="sound fall.bamboo_wood"
     export function fallBambooWood(): MCFunctionFields.SoundValue {
@@ -3627,7 +4635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=72
     //% blockId=mcfunction_sound_registry_fall_basalt
     //% block="sound fall.basalt"
     export function fallBasalt(): MCFunctionFields.SoundValue {
@@ -3635,7 +4643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=71
     //% blockId=mcfunction_sound_registry_fall_big_dripleaf
     //% block="sound fall.big_dripleaf"
     export function fallBigDripleaf(): MCFunctionFields.SoundValue {
@@ -3643,7 +4651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=70
     //% blockId=mcfunction_sound_registry_fall_bone_block
     //% block="sound fall.bone_block"
     export function fallBoneBlock(): MCFunctionFields.SoundValue {
@@ -3651,7 +4659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=69
     //% blockId=mcfunction_sound_registry_fall_calcite
     //% block="sound fall.calcite"
     export function fallCalcite(): MCFunctionFields.SoundValue {
@@ -3659,7 +4667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=68
     //% blockId=mcfunction_sound_registry_fall_cave_vines
     //% block="sound fall.cave_vines"
     export function fallCaveVines(): MCFunctionFields.SoundValue {
@@ -3667,7 +4675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=67
     //% blockId=mcfunction_sound_registry_fall_chain
     //% block="sound fall.chain"
     export function fallChain(): MCFunctionFields.SoundValue {
@@ -3675,7 +4683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=66
     //% blockId=mcfunction_sound_registry_fall_cherry_leaves
     //% block="sound fall.cherry_leaves"
     export function fallCherryLeaves(): MCFunctionFields.SoundValue {
@@ -3683,7 +4691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=65
     //% blockId=mcfunction_sound_registry_fall_cherry_wood
     //% block="sound fall.cherry_wood"
     export function fallCherryWood(): MCFunctionFields.SoundValue {
@@ -3691,7 +4699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=64
     //% blockId=mcfunction_sound_registry_fall_cloth
     //% block="sound fall.cloth"
     export function fallCloth(): MCFunctionFields.SoundValue {
@@ -3699,7 +4707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=63
     //% blockId=mcfunction_sound_registry_fall_copper
     //% block="sound fall.copper"
     export function fallCopper(): MCFunctionFields.SoundValue {
@@ -3707,7 +4715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=62
     //% blockId=mcfunction_sound_registry_fall_copper_bulb
     //% block="sound fall.copper_bulb"
     export function fallCopperBulb(): MCFunctionFields.SoundValue {
@@ -3715,7 +4723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=61
     //% blockId=mcfunction_sound_registry_fall_coral
     //% block="sound fall.coral"
     export function fallCoral(): MCFunctionFields.SoundValue {
@@ -3723,7 +4731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=60
     //% blockId=mcfunction_sound_registry_fall_deepslate
     //% block="sound fall.deepslate"
     export function fallDeepslate(): MCFunctionFields.SoundValue {
@@ -3731,7 +4739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=59
     //% blockId=mcfunction_sound_registry_fall_deepslate_bricks
     //% block="sound fall.deepslate_bricks"
     export function fallDeepslateBricks(): MCFunctionFields.SoundValue {
@@ -3739,7 +4747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=58
     //% blockId=mcfunction_sound_registry_fall_dirt_with_roots
     //% block="sound fall.dirt_with_roots"
     export function fallDirtWithRoots(): MCFunctionFields.SoundValue {
@@ -3747,7 +4755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=57
     //% blockId=mcfunction_sound_registry_fall_dripstone_block
     //% block="sound fall.dripstone_block"
     export function fallDripstoneBlock(): MCFunctionFields.SoundValue {
@@ -3755,7 +4763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=56
     //% blockId=mcfunction_sound_registry_fall_egg
     //% block="sound fall.egg"
     export function fallEgg(): MCFunctionFields.SoundValue {
@@ -3763,7 +4771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=55
     //% blockId=mcfunction_sound_registry_fall_grass
     //% block="sound fall.grass"
     export function fallGrass(): MCFunctionFields.SoundValue {
@@ -3771,7 +4779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=54
     //% blockId=mcfunction_sound_registry_fall_gravel
     //% block="sound fall.gravel"
     export function fallGravel(): MCFunctionFields.SoundValue {
@@ -3779,7 +4787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=53
     //% blockId=mcfunction_sound_registry_fall_hanging_roots
     //% block="sound fall.hanging_roots"
     export function fallHangingRoots(): MCFunctionFields.SoundValue {
@@ -3787,7 +4795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=52
     //% blockId=mcfunction_sound_registry_fall_honey_block
     //% block="sound fall.honey_block"
     export function fallHoneyBlock(): MCFunctionFields.SoundValue {
@@ -3795,7 +4803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=51
     //% blockId=mcfunction_sound_registry_fall_ladder
     //% block="sound fall.ladder"
     export function fallLadder(): MCFunctionFields.SoundValue {
@@ -3803,7 +4811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=90
     //% blockId=mcfunction_sound_registry_fall_moss
     //% block="sound fall.moss"
     export function fallMoss(): MCFunctionFields.SoundValue {
@@ -3811,7 +4819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=89
     //% blockId=mcfunction_sound_registry_fall_nether_brick
     //% block="sound fall.nether_brick"
     export function fallNetherBrick(): MCFunctionFields.SoundValue {
@@ -3819,7 +4827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=88
     //% blockId=mcfunction_sound_registry_fall_nether_gold_ore
     //% block="sound fall.nether_gold_ore"
     export function fallNetherGoldOre(): MCFunctionFields.SoundValue {
@@ -3827,7 +4835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=87
     //% blockId=mcfunction_sound_registry_fall_nether_sprouts
     //% block="sound fall.nether_sprouts"
     export function fallNetherSprouts(): MCFunctionFields.SoundValue {
@@ -3835,7 +4843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=86
     //% blockId=mcfunction_sound_registry_fall_nether_wart
     //% block="sound fall.nether_wart"
     export function fallNetherWart(): MCFunctionFields.SoundValue {
@@ -3843,7 +4851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=85
     //% blockId=mcfunction_sound_registry_fall_nether_wood
     //% block="sound fall.nether_wood"
     export function fallNetherWood(): MCFunctionFields.SoundValue {
@@ -3851,7 +4859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=84
     //% blockId=mcfunction_sound_registry_fall_netherite
     //% block="sound fall.netherite"
     export function fallNetherite(): MCFunctionFields.SoundValue {
@@ -3859,7 +4867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=83
     //% blockId=mcfunction_sound_registry_fall_netherrack
     //% block="sound fall.netherrack"
     export function fallNetherrack(): MCFunctionFields.SoundValue {
@@ -3867,7 +4875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=82
     //% blockId=mcfunction_sound_registry_fall_nylium
     //% block="sound fall.nylium"
     export function fallNylium(): MCFunctionFields.SoundValue {
@@ -3875,7 +4883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=81
     //% blockId=mcfunction_sound_registry_fall_pink_petals
     //% block="sound fall.pink_petals"
     export function fallPinkPetals(): MCFunctionFields.SoundValue {
@@ -3883,7 +4891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_fall_pointed_dripstone
     //% block="sound fall.pointed_dripstone"
     export function fallPointedDripstone(): MCFunctionFields.SoundValue {
@@ -3891,7 +4899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_fall_powder_snow
     //% block="sound fall.powder_snow"
     export function fallPowderSnow(): MCFunctionFields.SoundValue {
@@ -3899,7 +4907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
     //% blockId=mcfunction_sound_registry_fall_roots
     //% block="sound fall.roots"
     export function fallRoots(): MCFunctionFields.SoundValue {
@@ -3907,7 +4915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=77
     //% blockId=mcfunction_sound_registry_fall_sand
     //% block="sound fall.sand"
     export function fallSand(): MCFunctionFields.SoundValue {
@@ -3915,7 +4923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=76
     //% blockId=mcfunction_sound_registry_fall_sculk_sensor
     //% block="sound fall.sculk_sensor"
     export function fallSculkSensor(): MCFunctionFields.SoundValue {
@@ -3923,7 +4931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=75
     //% blockId=mcfunction_sound_registry_fall_sculk_shrieker
     //% block="sound fall.sculk_shrieker"
     export function fallSculkShrieker(): MCFunctionFields.SoundValue {
@@ -3931,7 +4939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=74
     //% blockId=mcfunction_sound_registry_fall_shroomlight
     //% block="sound fall.shroomlight"
     export function fallShroomlight(): MCFunctionFields.SoundValue {
@@ -3939,7 +4947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=73
     //% blockId=mcfunction_sound_registry_fall_slime
     //% block="sound fall.slime"
     export function fallSlime(): MCFunctionFields.SoundValue {
@@ -3947,7 +4955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=72
     //% blockId=mcfunction_sound_registry_fall_snow
     //% block="sound fall.snow"
     export function fallSnow(): MCFunctionFields.SoundValue {
@@ -3955,7 +4963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=71
     //% blockId=mcfunction_sound_registry_fall_soul_sand
     //% block="sound fall.soul_sand"
     export function fallSoulSand(): MCFunctionFields.SoundValue {
@@ -3963,7 +4971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=70
     //% blockId=mcfunction_sound_registry_fall_soul_soil
     //% block="sound fall.soul_soil"
     export function fallSoulSoil(): MCFunctionFields.SoundValue {
@@ -3971,7 +4979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=69
     //% blockId=mcfunction_sound_registry_fall_spore_blossom
     //% block="sound fall.spore_blossom"
     export function fallSporeBlossom(): MCFunctionFields.SoundValue {
@@ -3979,7 +4987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=68
     //% blockId=mcfunction_sound_registry_fall_stem
     //% block="sound fall.stem"
     export function fallStem(): MCFunctionFields.SoundValue {
@@ -3987,7 +4995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=67
     //% blockId=mcfunction_sound_registry_fall_stone
     //% block="sound fall.stone"
     export function fallStone(): MCFunctionFields.SoundValue {
@@ -3995,7 +5003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=66
     //% blockId=mcfunction_sound_registry_fall_tuff
     //% block="sound fall.tuff"
     export function fallTuff(): MCFunctionFields.SoundValue {
@@ -4003,7 +5011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=65
     //% blockId=mcfunction_sound_registry_fall_vines
     //% block="sound fall.vines"
     export function fallVines(): MCFunctionFields.SoundValue {
@@ -4011,7 +5019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=64
     //% blockId=mcfunction_sound_registry_fall_wood
     //% block="sound fall.wood"
     export function fallWood(): MCFunctionFields.SoundValue {
@@ -4019,7 +5027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=63
     //% blockId=mcfunction_sound_registry_fire_fire
     //% block="sound fire.fire"
     export function fireFire(): MCFunctionFields.SoundValue {
@@ -4027,7 +5035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=62
     //% blockId=mcfunction_sound_registry_fire_ignite
     //% block="sound fire.ignite"
     export function fireIgnite(): MCFunctionFields.SoundValue {
@@ -4035,7 +5043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=61
     //% blockId=mcfunction_sound_registry_firework_blast
     //% block="sound firework.blast"
     export function fireworkBlast(): MCFunctionFields.SoundValue {
@@ -4043,7 +5051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=60
     //% blockId=mcfunction_sound_registry_firework_large_blast
     //% block="sound firework.large_blast"
     export function fireworkLargeBlast(): MCFunctionFields.SoundValue {
@@ -4051,7 +5059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=59
     //% blockId=mcfunction_sound_registry_firework_launch
     //% block="sound firework.launch"
     export function fireworkLaunch(): MCFunctionFields.SoundValue {
@@ -4059,7 +5067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=58
     //% blockId=mcfunction_sound_registry_firework_shoot
     //% block="sound firework.shoot"
     export function fireworkShoot(): MCFunctionFields.SoundValue {
@@ -4067,7 +5075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=57
     //% blockId=mcfunction_sound_registry_firework_twinkle
     //% block="sound firework.twinkle"
     export function fireworkTwinkle(): MCFunctionFields.SoundValue {
@@ -4075,7 +5083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=56
     //% blockId=mcfunction_sound_registry_game_player_attack_critical
     //% block="sound game.player.attack.critical"
     export function gamePlayerAttackCritical(): MCFunctionFields.SoundValue {
@@ -4083,7 +5091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=55
     //% blockId=mcfunction_sound_registry_game_player_attack_nodamage
     //% block="sound game.player.attack.nodamage"
     export function gamePlayerAttackNodamage(): MCFunctionFields.SoundValue {
@@ -4091,7 +5099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=54
     //% blockId=mcfunction_sound_registry_game_player_attack_strong
     //% block="sound game.player.attack.strong"
     export function gamePlayerAttackStrong(): MCFunctionFields.SoundValue {
@@ -4099,7 +5107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=53
     //% blockId=mcfunction_sound_registry_game_player_die
     //% block="sound game.player.die"
     export function gamePlayerDie(): MCFunctionFields.SoundValue {
@@ -4107,7 +5115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=52
     //% blockId=mcfunction_sound_registry_game_player_hurt
     //% block="sound game.player.hurt"
     export function gamePlayerHurt(): MCFunctionFields.SoundValue {
@@ -4115,7 +5123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=51
     //% blockId=mcfunction_sound_registry_hatch_frog_spawn
     //% block="sound hatch.frog_spawn"
     export function hatchFrogSpawn(): MCFunctionFields.SoundValue {
@@ -4123,7 +5131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=90
     //% blockId=mcfunction_sound_registry_hit_amethyst_block
     //% block="sound hit.amethyst_block"
     export function hitAmethystBlock(): MCFunctionFields.SoundValue {
@@ -4131,7 +5139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=89
     //% blockId=mcfunction_sound_registry_hit_amethyst_cluster
     //% block="sound hit.amethyst_cluster"
     export function hitAmethystCluster(): MCFunctionFields.SoundValue {
@@ -4139,7 +5147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=88
     //% blockId=mcfunction_sound_registry_hit_ancient_debris
     //% block="sound hit.ancient_debris"
     export function hitAncientDebris(): MCFunctionFields.SoundValue {
@@ -4147,7 +5155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=87
     //% blockId=mcfunction_sound_registry_hit_anvil
     //% block="sound hit.anvil"
     export function hitAnvil(): MCFunctionFields.SoundValue {
@@ -4155,7 +5163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=86
     //% blockId=mcfunction_sound_registry_hit_azalea
     //% block="sound hit.azalea"
     export function hitAzalea(): MCFunctionFields.SoundValue {
@@ -4163,7 +5171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=85
     //% blockId=mcfunction_sound_registry_hit_azalea_leaves
     //% block="sound hit.azalea_leaves"
     export function hitAzaleaLeaves(): MCFunctionFields.SoundValue {
@@ -4171,7 +5179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=84
     //% blockId=mcfunction_sound_registry_hit_bamboo_wood
     //% block="sound hit.bamboo_wood"
     export function hitBambooWood(): MCFunctionFields.SoundValue {
@@ -4179,7 +5187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=83
     //% blockId=mcfunction_sound_registry_hit_basalt
     //% block="sound hit.basalt"
     export function hitBasalt(): MCFunctionFields.SoundValue {
@@ -4187,7 +5195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=82
     //% blockId=mcfunction_sound_registry_hit_big_dripleaf
     //% block="sound hit.big_dripleaf"
     export function hitBigDripleaf(): MCFunctionFields.SoundValue {
@@ -4195,7 +5203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=81
     //% blockId=mcfunction_sound_registry_hit_bone_block
     //% block="sound hit.bone_block"
     export function hitBoneBlock(): MCFunctionFields.SoundValue {
@@ -4203,7 +5211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_hit_calcite
     //% block="sound hit.calcite"
     export function hitCalcite(): MCFunctionFields.SoundValue {
@@ -4211,7 +5219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_hit_candle
     //% block="sound hit.candle"
     export function hitCandle(): MCFunctionFields.SoundValue {
@@ -4219,7 +5227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
     //% blockId=mcfunction_sound_registry_hit_cave_vines
     //% block="sound hit.cave_vines"
     export function hitCaveVines(): MCFunctionFields.SoundValue {
@@ -4227,7 +5235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=77
     //% blockId=mcfunction_sound_registry_hit_chain
     //% block="sound hit.chain"
     export function hitChain(): MCFunctionFields.SoundValue {
@@ -4235,7 +5243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=76
     //% blockId=mcfunction_sound_registry_hit_cherry_leaves
     //% block="sound hit.cherry_leaves"
     export function hitCherryLeaves(): MCFunctionFields.SoundValue {
@@ -4243,7 +5251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=75
     //% blockId=mcfunction_sound_registry_hit_cherry_wood
     //% block="sound hit.cherry_wood"
     export function hitCherryWood(): MCFunctionFields.SoundValue {
@@ -4251,7 +5259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=74
     //% blockId=mcfunction_sound_registry_hit_chiseled_bookshelf
     //% block="sound hit.chiseled_bookshelf"
     export function hitChiseledBookshelf(): MCFunctionFields.SoundValue {
@@ -4259,7 +5267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=73
     //% blockId=mcfunction_sound_registry_hit_cloth
     //% block="sound hit.cloth"
     export function hitCloth(): MCFunctionFields.SoundValue {
@@ -4267,7 +5275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=72
     //% blockId=mcfunction_sound_registry_hit_copper
     //% block="sound hit.copper"
     export function hitCopper(): MCFunctionFields.SoundValue {
@@ -4275,7 +5283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=71
     //% blockId=mcfunction_sound_registry_hit_copper_bulb
     //% block="sound hit.copper_bulb"
     export function hitCopperBulb(): MCFunctionFields.SoundValue {
@@ -4283,7 +5291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=70
     //% blockId=mcfunction_sound_registry_hit_coral
     //% block="sound hit.coral"
     export function hitCoral(): MCFunctionFields.SoundValue {
@@ -4291,7 +5299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=69
     //% blockId=mcfunction_sound_registry_hit_deepslate
     //% block="sound hit.deepslate"
     export function hitDeepslate(): MCFunctionFields.SoundValue {
@@ -4299,7 +5307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=68
     //% blockId=mcfunction_sound_registry_hit_deepslate_bricks
     //% block="sound hit.deepslate_bricks"
     export function hitDeepslateBricks(): MCFunctionFields.SoundValue {
@@ -4307,7 +5315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=67
     //% blockId=mcfunction_sound_registry_hit_dirt_with_roots
     //% block="sound hit.dirt_with_roots"
     export function hitDirtWithRoots(): MCFunctionFields.SoundValue {
@@ -4315,7 +5323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=66
     //% blockId=mcfunction_sound_registry_hit_dripstone_block
     //% block="sound hit.dripstone_block"
     export function hitDripstoneBlock(): MCFunctionFields.SoundValue {
@@ -4323,7 +5331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=65
     //% blockId=mcfunction_sound_registry_hit_grass
     //% block="sound hit.grass"
     export function hitGrass(): MCFunctionFields.SoundValue {
@@ -4331,7 +5339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=64
     //% blockId=mcfunction_sound_registry_hit_gravel
     //% block="sound hit.gravel"
     export function hitGravel(): MCFunctionFields.SoundValue {
@@ -4339,7 +5347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=63
     //% blockId=mcfunction_sound_registry_hit_hanging_roots
     //% block="sound hit.hanging_roots"
     export function hitHangingRoots(): MCFunctionFields.SoundValue {
@@ -4347,7 +5355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=62
     //% blockId=mcfunction_sound_registry_hit_honey_block
     //% block="sound hit.honey_block"
     export function hitHoneyBlock(): MCFunctionFields.SoundValue {
@@ -4355,7 +5363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=61
     //% blockId=mcfunction_sound_registry_hit_iron
     //% block="sound hit.iron"
     export function hitIron(): MCFunctionFields.SoundValue {
@@ -4363,7 +5371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=60
     //% blockId=mcfunction_sound_registry_hit_ladder
     //% block="sound hit.ladder"
     export function hitLadder(): MCFunctionFields.SoundValue {
@@ -4371,7 +5379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=59
     //% blockId=mcfunction_sound_registry_hit_moss
     //% block="sound hit.moss"
     export function hitMoss(): MCFunctionFields.SoundValue {
@@ -4379,7 +5387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=58
     //% blockId=mcfunction_sound_registry_hit_nether_brick
     //% block="sound hit.nether_brick"
     export function hitNetherBrick(): MCFunctionFields.SoundValue {
@@ -4387,7 +5395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=57
     //% blockId=mcfunction_sound_registry_hit_nether_gold_ore
     //% block="sound hit.nether_gold_ore"
     export function hitNetherGoldOre(): MCFunctionFields.SoundValue {
@@ -4395,7 +5403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=56
     //% blockId=mcfunction_sound_registry_hit_nether_sprouts
     //% block="sound hit.nether_sprouts"
     export function hitNetherSprouts(): MCFunctionFields.SoundValue {
@@ -4403,7 +5411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=55
     //% blockId=mcfunction_sound_registry_hit_nether_wart
     //% block="sound hit.nether_wart"
     export function hitNetherWart(): MCFunctionFields.SoundValue {
@@ -4411,7 +5419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=54
     //% blockId=mcfunction_sound_registry_hit_nether_wood
     //% block="sound hit.nether_wood"
     export function hitNetherWood(): MCFunctionFields.SoundValue {
@@ -4419,7 +5427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=53
     //% blockId=mcfunction_sound_registry_hit_netherite
     //% block="sound hit.netherite"
     export function hitNetherite(): MCFunctionFields.SoundValue {
@@ -4427,7 +5435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=52
     //% blockId=mcfunction_sound_registry_hit_netherrack
     //% block="sound hit.netherrack"
     export function hitNetherrack(): MCFunctionFields.SoundValue {
@@ -4435,7 +5443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=51
     //% blockId=mcfunction_sound_registry_hit_nylium
     //% block="sound hit.nylium"
     export function hitNylium(): MCFunctionFields.SoundValue {
@@ -4443,7 +5451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=90
     //% blockId=mcfunction_sound_registry_hit_pink_petals
     //% block="sound hit.pink_petals"
     export function hitPinkPetals(): MCFunctionFields.SoundValue {
@@ -4451,7 +5459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=89
     //% blockId=mcfunction_sound_registry_hit_pointed_dripstone
     //% block="sound hit.pointed_dripstone"
     export function hitPointedDripstone(): MCFunctionFields.SoundValue {
@@ -4459,7 +5467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=88
     //% blockId=mcfunction_sound_registry_hit_powder_snow
     //% block="sound hit.powder_snow"
     export function hitPowderSnow(): MCFunctionFields.SoundValue {
@@ -4467,7 +5475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=87
     //% blockId=mcfunction_sound_registry_hit_roots
     //% block="sound hit.roots"
     export function hitRoots(): MCFunctionFields.SoundValue {
@@ -4475,7 +5483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=86
     //% blockId=mcfunction_sound_registry_hit_sand
     //% block="sound hit.sand"
     export function hitSand(): MCFunctionFields.SoundValue {
@@ -4483,7 +5491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=85
     //% blockId=mcfunction_sound_registry_hit_sculk
     //% block="sound hit.sculk"
     export function hitSculk(): MCFunctionFields.SoundValue {
@@ -4491,7 +5499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=84
     //% blockId=mcfunction_sound_registry_hit_sculk_catalyst
     //% block="sound hit.sculk_catalyst"
     export function hitSculkCatalyst(): MCFunctionFields.SoundValue {
@@ -4499,7 +5507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=83
     //% blockId=mcfunction_sound_registry_hit_sculk_sensor
     //% block="sound hit.sculk_sensor"
     export function hitSculkSensor(): MCFunctionFields.SoundValue {
@@ -4507,7 +5515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=82
     //% blockId=mcfunction_sound_registry_hit_sculk_shrieker
     //% block="sound hit.sculk_shrieker"
     export function hitSculkShrieker(): MCFunctionFields.SoundValue {
@@ -4515,7 +5523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=81
     //% blockId=mcfunction_sound_registry_hit_shroomlight
     //% block="sound hit.shroomlight"
     export function hitShroomlight(): MCFunctionFields.SoundValue {
@@ -4523,7 +5531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_hit_slime
     //% block="sound hit.slime"
     export function hitSlime(): MCFunctionFields.SoundValue {
@@ -4531,7 +5539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_hit_snow
     //% block="sound hit.snow"
     export function hitSnow(): MCFunctionFields.SoundValue {
@@ -4539,7 +5547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
     //% blockId=mcfunction_sound_registry_hit_soul_sand
     //% block="sound hit.soul_sand"
     export function hitSoulSand(): MCFunctionFields.SoundValue {
@@ -4547,7 +5555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=77
     //% blockId=mcfunction_sound_registry_hit_soul_soil
     //% block="sound hit.soul_soil"
     export function hitSoulSoil(): MCFunctionFields.SoundValue {
@@ -4555,7 +5563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=76
     //% blockId=mcfunction_sound_registry_hit_sponge
     //% block="sound hit.sponge"
     export function hitSponge(): MCFunctionFields.SoundValue {
@@ -4563,7 +5571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=75
     //% blockId=mcfunction_sound_registry_hit_spore_blossom
     //% block="sound hit.spore_blossom"
     export function hitSporeBlossom(): MCFunctionFields.SoundValue {
@@ -4571,7 +5579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=74
     //% blockId=mcfunction_sound_registry_hit_stem
     //% block="sound hit.stem"
     export function hitStem(): MCFunctionFields.SoundValue {
@@ -4579,7 +5587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=73
     //% blockId=mcfunction_sound_registry_hit_stone
     //% block="sound hit.stone"
     export function hitStone(): MCFunctionFields.SoundValue {
@@ -4587,7 +5595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=72
     //% blockId=mcfunction_sound_registry_hit_suspicious_gravel
     //% block="sound hit.suspicious_gravel"
     export function hitSuspiciousGravel(): MCFunctionFields.SoundValue {
@@ -4595,7 +5603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=71
     //% blockId=mcfunction_sound_registry_hit_suspicious_sand
     //% block="sound hit.suspicious_sand"
     export function hitSuspiciousSand(): MCFunctionFields.SoundValue {
@@ -4603,7 +5611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=70
     //% blockId=mcfunction_sound_registry_hit_tuff
     //% block="sound hit.tuff"
     export function hitTuff(): MCFunctionFields.SoundValue {
@@ -4611,7 +5619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=69
     //% blockId=mcfunction_sound_registry_hit_vines
     //% block="sound hit.vines"
     export function hitVines(): MCFunctionFields.SoundValue {
@@ -4619,7 +5627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=68
     //% blockId=mcfunction_sound_registry_hit_wet_sponge
     //% block="sound hit.wet_sponge"
     export function hitWetSponge(): MCFunctionFields.SoundValue {
@@ -4627,7 +5635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=67
     //% blockId=mcfunction_sound_registry_hit_wood
     //% block="sound hit.wood"
     export function hitWood(): MCFunctionFields.SoundValue {
@@ -4635,7 +5643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=66
     //% blockId=mcfunction_sound_registry_horn_call_0
     //% block="sound horn.call.0"
     export function hornCall0(): MCFunctionFields.SoundValue {
@@ -4643,7 +5651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=65
     //% blockId=mcfunction_sound_registry_horn_call_1
     //% block="sound horn.call.1"
     export function hornCall1(): MCFunctionFields.SoundValue {
@@ -4651,7 +5659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=64
     //% blockId=mcfunction_sound_registry_horn_call_2
     //% block="sound horn.call.2"
     export function hornCall2(): MCFunctionFields.SoundValue {
@@ -4659,7 +5667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=63
     //% blockId=mcfunction_sound_registry_horn_call_3
     //% block="sound horn.call.3"
     export function hornCall3(): MCFunctionFields.SoundValue {
@@ -4667,7 +5675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=62
     //% blockId=mcfunction_sound_registry_horn_call_4
     //% block="sound horn.call.4"
     export function hornCall4(): MCFunctionFields.SoundValue {
@@ -4675,7 +5683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=61
     //% blockId=mcfunction_sound_registry_horn_call_5
     //% block="sound horn.call.5"
     export function hornCall5(): MCFunctionFields.SoundValue {
@@ -4683,7 +5691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=60
     //% blockId=mcfunction_sound_registry_horn_call_6
     //% block="sound horn.call.6"
     export function hornCall6(): MCFunctionFields.SoundValue {
@@ -4691,7 +5699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=59
     //% blockId=mcfunction_sound_registry_horn_call_7
     //% block="sound horn.call.7"
     export function hornCall7(): MCFunctionFields.SoundValue {
@@ -4699,7 +5707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=58
     //% blockId=mcfunction_sound_registry_hud_bubble_pop
     //% block="sound hud.bubble.pop"
     export function hudBubblePop(): MCFunctionFields.SoundValue {
@@ -4707,7 +5715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=57
     //% blockId=mcfunction_sound_registry_imitate_fuse
     //% block="sound imitate.fuse"
     export function imitateFuse(): MCFunctionFields.SoundValue {
@@ -4715,15 +5723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
-    //% blockId=mcfunction_sound_registry_insert_chiseled_bookshelf
-    //% block="sound insert.chiseled_bookshelf"
-    export function insertChiseledBookshelf(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("insert.chiseled_bookshelf");
-    }
-
-    //% group="Registry"
-    //% weight=61
+    //% weight=56
     //% blockId=mcfunction_sound_registry_insert_enchanted_chiseled_bookshelf
     //% block="sound insert_enchanted.chiseled_bookshelf"
     export function insertEnchantedChiseledBookshelf(): MCFunctionFields.SoundValue {
@@ -4731,7 +5731,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_insert_chiseled_bookshelf
+    //% block="sound insert.chiseled_bookshelf"
+    export function insertChiseledBookshelf(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("insert.chiseled_bookshelf");
+    }
+
+    //% group="Registry"
+    //% weight=54
     //% blockId=mcfunction_sound_registry_item_bone_meal_use
     //% block="sound item.bone_meal.use"
     export function itemBoneMealUse(): MCFunctionFields.SoundValue {
@@ -4739,7 +5747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=53
     //% blockId=mcfunction_sound_registry_item_book_page_turn
     //% block="sound item.book.page_turn"
     export function itemBookPageTurn(): MCFunctionFields.SoundValue {
@@ -4747,7 +5755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=52
     //% blockId=mcfunction_sound_registry_item_book_put
     //% block="sound item.book.put"
     export function itemBookPut(): MCFunctionFields.SoundValue {
@@ -4755,7 +5763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=51
     //% blockId=mcfunction_sound_registry_item_enchant_lunge1
     //% block="sound item.enchant.lunge1"
     export function itemEnchantLunge1(): MCFunctionFields.SoundValue {
@@ -4763,7 +5771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=90
     //% blockId=mcfunction_sound_registry_item_enchant_lunge2
     //% block="sound item.enchant.lunge2"
     export function itemEnchantLunge2(): MCFunctionFields.SoundValue {
@@ -4771,7 +5779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=89
     //% blockId=mcfunction_sound_registry_item_enchant_lunge3
     //% block="sound item.enchant.lunge3"
     export function itemEnchantLunge3(): MCFunctionFields.SoundValue {
@@ -4779,7 +5787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=88
     //% blockId=mcfunction_sound_registry_item_firecharge_use
     //% block="sound item.firecharge.use"
     export function itemFirechargeUse(): MCFunctionFields.SoundValue {
@@ -4787,7 +5795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=87
     //% blockId=mcfunction_sound_registry_item_shield_block
     //% block="sound item.shield.block"
     export function itemShieldBlock(): MCFunctionFields.SoundValue {
@@ -4795,7 +5803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=86
     //% blockId=mcfunction_sound_registry_item_spear_attack_hit
     //% block="sound item.spear.attack_hit"
     export function itemSpearAttackHit(): MCFunctionFields.SoundValue {
@@ -4803,7 +5811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=85
     //% blockId=mcfunction_sound_registry_item_spear_attack_miss
     //% block="sound item.spear.attack_miss"
     export function itemSpearAttackMiss(): MCFunctionFields.SoundValue {
@@ -4811,7 +5819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=84
     //% blockId=mcfunction_sound_registry_item_spear_hit
     //% block="sound item.spear.hit"
     export function itemSpearHit(): MCFunctionFields.SoundValue {
@@ -4819,7 +5827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=83
     //% blockId=mcfunction_sound_registry_item_spear_use
     //% block="sound item.spear.use"
     export function itemSpearUse(): MCFunctionFields.SoundValue {
@@ -4827,7 +5835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=82
     //% blockId=mcfunction_sound_registry_item_spyglass_stop_using
     //% block="sound item.spyglass.stop_using"
     export function itemSpyglassStopUsing(): MCFunctionFields.SoundValue {
@@ -4835,7 +5843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=81
     //% blockId=mcfunction_sound_registry_item_spyglass_use
     //% block="sound item.spyglass.use"
     export function itemSpyglassUse(): MCFunctionFields.SoundValue {
@@ -4843,7 +5851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_item_sulfur_cube_empty
     //% block="sound item.sulfur_cube.empty"
     export function itemSulfurCubeEmpty(): MCFunctionFields.SoundValue {
@@ -4851,7 +5859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_item_sulfur_cube_fill
     //% block="sound item.sulfur_cube.fill"
     export function itemSulfurCubeFill(): MCFunctionFields.SoundValue {
@@ -4859,7 +5867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
     //% blockId=mcfunction_sound_registry_item_trident_hit
     //% block="sound item.trident.hit"
     export function itemTridentHit(): MCFunctionFields.SoundValue {
@@ -4867,7 +5875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=77
     //% blockId=mcfunction_sound_registry_item_trident_hit_ground
     //% block="sound item.trident.hit_ground"
     export function itemTridentHitGround(): MCFunctionFields.SoundValue {
@@ -4875,7 +5883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=76
     //% blockId=mcfunction_sound_registry_item_trident_return
     //% block="sound item.trident.return"
     export function itemTridentReturn(): MCFunctionFields.SoundValue {
@@ -4883,7 +5891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=75
     //% blockId=mcfunction_sound_registry_item_trident_riptide_1
     //% block="sound item.trident.riptide_1"
     export function itemTridentRiptide1(): MCFunctionFields.SoundValue {
@@ -4891,7 +5899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=74
     //% blockId=mcfunction_sound_registry_item_trident_riptide_2
     //% block="sound item.trident.riptide_2"
     export function itemTridentRiptide2(): MCFunctionFields.SoundValue {
@@ -4899,7 +5907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=73
     //% blockId=mcfunction_sound_registry_item_trident_riptide_3
     //% block="sound item.trident.riptide_3"
     export function itemTridentRiptide3(): MCFunctionFields.SoundValue {
@@ -4907,7 +5915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=72
     //% blockId=mcfunction_sound_registry_item_trident_throw
     //% block="sound item.trident.throw"
     export function itemTridentThrow(): MCFunctionFields.SoundValue {
@@ -4915,7 +5923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=71
     //% blockId=mcfunction_sound_registry_item_trident_thunder
     //% block="sound item.trident.thunder"
     export function itemTridentThunder(): MCFunctionFields.SoundValue {
@@ -4923,7 +5931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=70
     //% blockId=mcfunction_sound_registry_item_wooden_spear_attack_hit
     //% block="sound item.wooden_spear.attack_hit"
     export function itemWoodenSpearAttackHit(): MCFunctionFields.SoundValue {
@@ -4931,7 +5939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=69
     //% blockId=mcfunction_sound_registry_item_wooden_spear_attack_miss
     //% block="sound item.wooden_spear.attack_miss"
     export function itemWoodenSpearAttackMiss(): MCFunctionFields.SoundValue {
@@ -4939,7 +5947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=68
     //% blockId=mcfunction_sound_registry_item_wooden_spear_hit
     //% block="sound item.wooden_spear.hit"
     export function itemWoodenSpearHit(): MCFunctionFields.SoundValue {
@@ -4947,7 +5955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=67
     //% blockId=mcfunction_sound_registry_item_wooden_spear_use
     //% block="sound item.wooden_spear.use"
     export function itemWoodenSpearUse(): MCFunctionFields.SoundValue {
@@ -4955,7 +5963,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=66
+    //% blockId=mcfunction_sound_registry_jump_amethyst_block
+    //% block="sound jump.amethyst_block"
+    export function jumpAmethystBlock(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.amethyst_block");
+    }
+
+    //% group="Registry"
+    //% weight=65
+    //% blockId=mcfunction_sound_registry_jump_amethyst_cluster
+    //% block="sound jump.amethyst_cluster"
+    export function jumpAmethystCluster(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.amethyst_cluster");
+    }
+
+    //% group="Registry"
+    //% weight=64
     //% blockId=mcfunction_sound_registry_jump_ancient_debris
     //% block="sound jump.ancient_debris"
     export function jumpAncientDebris(): MCFunctionFields.SoundValue {
@@ -4963,7 +5987,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=63
+    //% blockId=mcfunction_sound_registry_jump_anvil
+    //% block="sound jump.anvil"
+    export function jumpAnvil(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.anvil");
+    }
+
+    //% group="Registry"
+    //% weight=62
     //% blockId=mcfunction_sound_registry_jump_azalea
     //% block="sound jump.azalea"
     export function jumpAzalea(): MCFunctionFields.SoundValue {
@@ -4971,7 +6003,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_jump_azalea_leaves
+    //% block="sound jump.azalea_leaves"
+    export function jumpAzaleaLeaves(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.azalea_leaves");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_jump_bamboo_wood
+    //% block="sound jump.bamboo_wood"
+    export function jumpBambooWood(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.bamboo_wood");
+    }
+
+    //% group="Registry"
+    //% weight=59
     //% blockId=mcfunction_sound_registry_jump_basalt
     //% block="sound jump.basalt"
     export function jumpBasalt(): MCFunctionFields.SoundValue {
@@ -4979,7 +6027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=58
     //% blockId=mcfunction_sound_registry_jump_big_dripleaf
     //% block="sound jump.big_dripleaf"
     export function jumpBigDripleaf(): MCFunctionFields.SoundValue {
@@ -4987,7 +6035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=57
     //% blockId=mcfunction_sound_registry_jump_bone_block
     //% block="sound jump.bone_block"
     export function jumpBoneBlock(): MCFunctionFields.SoundValue {
@@ -4995,7 +6043,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_jump_calcite
+    //% block="sound jump.calcite"
+    export function jumpCalcite(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.calcite");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_jump_candle
+    //% block="sound jump.candle"
+    export function jumpCandle(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.candle");
+    }
+
+    //% group="Registry"
+    //% weight=54
     //% blockId=mcfunction_sound_registry_jump_cave_vines
     //% block="sound jump.cave_vines"
     export function jumpCaveVines(): MCFunctionFields.SoundValue {
@@ -5003,7 +6067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=53
     //% blockId=mcfunction_sound_registry_jump_chain
     //% block="sound jump.chain"
     export function jumpChain(): MCFunctionFields.SoundValue {
@@ -5011,7 +6075,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_jump_cherry_leaves
+    //% block="sound jump.cherry_leaves"
+    export function jumpCherryLeaves(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.cherry_leaves");
+    }
+
+    //% group="Registry"
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_jump_cherry_wood
+    //% block="sound jump.cherry_wood"
+    export function jumpCherryWood(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.cherry_wood");
+    }
+
+    //% group="Registry"
+    //% weight=90
+    //% blockId=mcfunction_sound_registry_jump_chiseled_bookshelf
+    //% block="sound jump.chiseled_bookshelf"
+    export function jumpChiseledBookshelf(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.chiseled_bookshelf");
+    }
+
+    //% group="Registry"
+    //% weight=89
     //% blockId=mcfunction_sound_registry_jump_cloth
     //% block="sound jump.cloth"
     export function jumpCloth(): MCFunctionFields.SoundValue {
@@ -5019,7 +6107,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_jump_copper
+    //% block="sound jump.copper"
+    export function jumpCopper(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.copper");
+    }
+
+    //% group="Registry"
+    //% weight=87
+    //% blockId=mcfunction_sound_registry_jump_copper_bulb
+    //% block="sound jump.copper_bulb"
+    export function jumpCopperBulb(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.copper_bulb");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_jump_copper_grate
+    //% block="sound jump.copper_grate"
+    export function jumpCopperGrate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.copper_grate");
+    }
+
+    //% group="Registry"
+    //% weight=85
     //% blockId=mcfunction_sound_registry_jump_coral
     //% block="sound jump.coral"
     export function jumpCoral(): MCFunctionFields.SoundValue {
@@ -5027,7 +6139,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_jump_decorated_pot
+    //% block="sound jump.decorated_pot"
+    export function jumpDecoratedPot(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.decorated_pot");
+    }
+
+    //% group="Registry"
+    //% weight=83
     //% blockId=mcfunction_sound_registry_jump_deepslate
     //% block="sound jump.deepslate"
     export function jumpDeepslate(): MCFunctionFields.SoundValue {
@@ -5035,7 +6155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=82
     //% blockId=mcfunction_sound_registry_jump_deepslate_bricks
     //% block="sound jump.deepslate_bricks"
     export function jumpDeepslateBricks(): MCFunctionFields.SoundValue {
@@ -5043,7 +6163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=81
     //% blockId=mcfunction_sound_registry_jump_dirt_with_roots
     //% block="sound jump.dirt_with_roots"
     export function jumpDirtWithRoots(): MCFunctionFields.SoundValue {
@@ -5051,7 +6171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=80
     //% blockId=mcfunction_sound_registry_jump_dripstone_block
     //% block="sound jump.dripstone_block"
     export function jumpDripstoneBlock(): MCFunctionFields.SoundValue {
@@ -5059,7 +6179,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_jump_frog_spawn
+    //% block="sound jump.frog_spawn"
+    export function jumpFrogSpawn(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.frog_spawn");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_jump_froglight
+    //% block="sound jump.froglight"
+    export function jumpFroglight(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.froglight");
+    }
+
+    //% group="Registry"
+    //% weight=77
     //% blockId=mcfunction_sound_registry_jump_grass
     //% block="sound jump.grass"
     export function jumpGrass(): MCFunctionFields.SoundValue {
@@ -5067,7 +6203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=76
     //% blockId=mcfunction_sound_registry_jump_gravel
     //% block="sound jump.gravel"
     export function jumpGravel(): MCFunctionFields.SoundValue {
@@ -5075,7 +6211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=75
     //% blockId=mcfunction_sound_registry_jump_hanging_roots
     //% block="sound jump.hanging_roots"
     export function jumpHangingRoots(): MCFunctionFields.SoundValue {
@@ -5083,7 +6219,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_jump_heavy_core
+    //% block="sound jump.heavy_core"
+    export function jumpHeavyCore(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.heavy_core");
+    }
+
+    //% group="Registry"
+    //% weight=73
     //% blockId=mcfunction_sound_registry_jump_honey_block
     //% block="sound jump.honey_block"
     export function jumpHoneyBlock(): MCFunctionFields.SoundValue {
@@ -5091,7 +6235,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_jump_iron
+    //% block="sound jump.iron"
+    export function jumpIron(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.iron");
+    }
+
+    //% group="Registry"
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_jump_large_amethyst_bud
+    //% block="sound jump.large_amethyst_bud"
+    export function jumpLargeAmethystBud(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.large_amethyst_bud");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_jump_medium_amethyst_bud
+    //% block="sound jump.medium_amethyst_bud"
+    export function jumpMediumAmethystBud(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.medium_amethyst_bud");
+    }
+
+    //% group="Registry"
+    //% weight=69
     //% blockId=mcfunction_sound_registry_jump_moss
     //% block="sound jump.moss"
     export function jumpMoss(): MCFunctionFields.SoundValue {
@@ -5099,7 +6267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=68
     //% blockId=mcfunction_sound_registry_jump_nether_brick
     //% block="sound jump.nether_brick"
     export function jumpNetherBrick(): MCFunctionFields.SoundValue {
@@ -5107,7 +6275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=67
     //% blockId=mcfunction_sound_registry_jump_nether_gold_ore
     //% block="sound jump.nether_gold_ore"
     export function jumpNetherGoldOre(): MCFunctionFields.SoundValue {
@@ -5115,7 +6283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=66
     //% blockId=mcfunction_sound_registry_jump_nether_sprouts
     //% block="sound jump.nether_sprouts"
     export function jumpNetherSprouts(): MCFunctionFields.SoundValue {
@@ -5123,7 +6291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=65
     //% blockId=mcfunction_sound_registry_jump_nether_wart
     //% block="sound jump.nether_wart"
     export function jumpNetherWart(): MCFunctionFields.SoundValue {
@@ -5131,7 +6299,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_jump_nether_wood
+    //% block="sound jump.nether_wood"
+    export function jumpNetherWood(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.nether_wood");
+    }
+
+    //% group="Registry"
+    //% weight=63
     //% blockId=mcfunction_sound_registry_jump_netherite
     //% block="sound jump.netherite"
     export function jumpNetherite(): MCFunctionFields.SoundValue {
@@ -5139,7 +6315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=62
     //% blockId=mcfunction_sound_registry_jump_netherrack
     //% block="sound jump.netherrack"
     export function jumpNetherrack(): MCFunctionFields.SoundValue {
@@ -5147,7 +6323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=61
     //% blockId=mcfunction_sound_registry_jump_nylium
     //% block="sound jump.nylium"
     export function jumpNylium(): MCFunctionFields.SoundValue {
@@ -5155,7 +6331,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_jump_pink_petals
+    //% block="sound jump.pink_petals"
+    export function jumpPinkPetals(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.pink_petals");
+    }
+
+    //% group="Registry"
+    //% weight=59
     //% blockId=mcfunction_sound_registry_jump_pointed_dripstone
     //% block="sound jump.pointed_dripstone"
     export function jumpPointedDripstone(): MCFunctionFields.SoundValue {
@@ -5163,7 +6347,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_jump_powder_snow
+    //% block="sound jump.powder_snow"
+    export function jumpPowderSnow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.powder_snow");
+    }
+
+    //% group="Registry"
+    //% weight=57
     //% blockId=mcfunction_sound_registry_jump_roots
     //% block="sound jump.roots"
     export function jumpRoots(): MCFunctionFields.SoundValue {
@@ -5171,7 +6363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=56
     //% blockId=mcfunction_sound_registry_jump_sand
     //% block="sound jump.sand"
     export function jumpSand(): MCFunctionFields.SoundValue {
@@ -5179,7 +6371,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_jump_sculk
+    //% block="sound jump.sculk"
+    export function jumpSculk(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.sculk");
+    }
+
+    //% group="Registry"
+    //% weight=54
+    //% blockId=mcfunction_sound_registry_jump_sculk_catalyst
+    //% block="sound jump.sculk_catalyst"
+    export function jumpSculkCatalyst(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.sculk_catalyst");
+    }
+
+    //% group="Registry"
+    //% weight=53
     //% blockId=mcfunction_sound_registry_jump_sculk_sensor
     //% block="sound jump.sculk_sensor"
     export function jumpSculkSensor(): MCFunctionFields.SoundValue {
@@ -5187,7 +6395,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_jump_sculk_shrieker
+    //% block="sound jump.sculk_shrieker"
+    export function jumpSculkShrieker(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.sculk_shrieker");
+    }
+
+    //% group="Registry"
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_jump_sculk_vein
+    //% block="sound jump.sculk_vein"
+    export function jumpSculkVein(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.sculk_vein");
+    }
+
+    //% group="Registry"
+    //% weight=90
     //% blockId=mcfunction_sound_registry_jump_shroomlight
     //% block="sound jump.shroomlight"
     export function jumpShroomlight(): MCFunctionFields.SoundValue {
@@ -5195,7 +6419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=89
     //% blockId=mcfunction_sound_registry_jump_slime
     //% block="sound jump.slime"
     export function jumpSlime(): MCFunctionFields.SoundValue {
@@ -5203,7 +6427,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_jump_small_amethyst_bud
+    //% block="sound jump.small_amethyst_bud"
+    export function jumpSmallAmethystBud(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.small_amethyst_bud");
+    }
+
+    //% group="Registry"
+    //% weight=87
     //% blockId=mcfunction_sound_registry_jump_snow
     //% block="sound jump.snow"
     export function jumpSnow(): MCFunctionFields.SoundValue {
@@ -5211,7 +6443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=86
     //% blockId=mcfunction_sound_registry_jump_soul_sand
     //% block="sound jump.soul_sand"
     export function jumpSoulSand(): MCFunctionFields.SoundValue {
@@ -5219,7 +6451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=85
     //% blockId=mcfunction_sound_registry_jump_soul_soil
     //% block="sound jump.soul_soil"
     export function jumpSoulSoil(): MCFunctionFields.SoundValue {
@@ -5227,7 +6459,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_jump_sponge
+    //% block="sound jump.sponge"
+    export function jumpSponge(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.sponge");
+    }
+
+    //% group="Registry"
+    //% weight=83
     //% blockId=mcfunction_sound_registry_jump_spore_blossom
     //% block="sound jump.spore_blossom"
     export function jumpSporeBlossom(): MCFunctionFields.SoundValue {
@@ -5235,7 +6475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=82
     //% blockId=mcfunction_sound_registry_jump_stem
     //% block="sound jump.stem"
     export function jumpStem(): MCFunctionFields.SoundValue {
@@ -5243,7 +6483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=81
     //% blockId=mcfunction_sound_registry_jump_stone
     //% block="sound jump.stone"
     export function jumpStone(): MCFunctionFields.SoundValue {
@@ -5251,7 +6491,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_jump_suspicious_gravel
+    //% block="sound jump.suspicious_gravel"
+    export function jumpSuspiciousGravel(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.suspicious_gravel");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_jump_suspicious_sand
+    //% block="sound jump.suspicious_sand"
+    export function jumpSuspiciousSand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.suspicious_sand");
+    }
+
+    //% group="Registry"
+    //% weight=78
     //% blockId=mcfunction_sound_registry_jump_vines
     //% block="sound jump.vines"
     export function jumpVines(): MCFunctionFields.SoundValue {
@@ -5259,7 +6515,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_jump_web
+    //% block="sound jump.web"
+    export function jumpWeb(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.web");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_jump_wet_sponge
+    //% block="sound jump.wet_sponge"
+    export function jumpWetSponge(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("jump.wet_sponge");
+    }
+
+    //% group="Registry"
+    //% weight=75
     //% blockId=mcfunction_sound_registry_jump_wood
     //% block="sound jump.wood"
     export function jumpWood(): MCFunctionFields.SoundValue {
@@ -5267,7 +6539,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_land_amethyst_block
+    //% block="sound land.amethyst_block"
+    export function landAmethystBlock(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.amethyst_block");
+    }
+
+    //% group="Registry"
     //% weight=73
+    //% blockId=mcfunction_sound_registry_land_amethyst_cluster
+    //% block="sound land.amethyst_cluster"
+    export function landAmethystCluster(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.amethyst_cluster");
+    }
+
+    //% group="Registry"
+    //% weight=72
     //% blockId=mcfunction_sound_registry_land_ancient_debris
     //% block="sound land.ancient_debris"
     export function landAncientDebris(): MCFunctionFields.SoundValue {
@@ -5275,7 +6563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=71
     //% blockId=mcfunction_sound_registry_land_azalea
     //% block="sound land.azalea"
     export function landAzalea(): MCFunctionFields.SoundValue {
@@ -5283,7 +6571,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_land_azalea_leaves
+    //% block="sound land.azalea_leaves"
+    export function landAzaleaLeaves(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.azalea_leaves");
+    }
+
+    //% group="Registry"
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_land_bamboo_wood
+    //% block="sound land.bamboo_wood"
+    export function landBambooWood(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.bamboo_wood");
+    }
+
+    //% group="Registry"
+    //% weight=68
     //% blockId=mcfunction_sound_registry_land_basalt
     //% block="sound land.basalt"
     export function landBasalt(): MCFunctionFields.SoundValue {
@@ -5291,7 +6595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=67
     //% blockId=mcfunction_sound_registry_land_big_dripleaf
     //% block="sound land.big_dripleaf"
     export function landBigDripleaf(): MCFunctionFields.SoundValue {
@@ -5299,7 +6603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=66
     //% blockId=mcfunction_sound_registry_land_bone_block
     //% block="sound land.bone_block"
     export function landBoneBlock(): MCFunctionFields.SoundValue {
@@ -5307,7 +6611,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=65
+    //% blockId=mcfunction_sound_registry_land_calcite
+    //% block="sound land.calcite"
+    export function landCalcite(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.calcite");
+    }
+
+    //% group="Registry"
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_land_candle
+    //% block="sound land.candle"
+    export function landCandle(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.candle");
+    }
+
+    //% group="Registry"
+    //% weight=63
     //% blockId=mcfunction_sound_registry_land_cave_vines
     //% block="sound land.cave_vines"
     export function landCaveVines(): MCFunctionFields.SoundValue {
@@ -5315,7 +6635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=62
     //% blockId=mcfunction_sound_registry_land_chain
     //% block="sound land.chain"
     export function landChain(): MCFunctionFields.SoundValue {
@@ -5323,7 +6643,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_land_cherry_leaves
+    //% block="sound land.cherry_leaves"
+    export function landCherryLeaves(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.cherry_leaves");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_land_cherry_wood
+    //% block="sound land.cherry_wood"
+    export function landCherryWood(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.cherry_wood");
+    }
+
+    //% group="Registry"
+    //% weight=59
+    //% blockId=mcfunction_sound_registry_land_chiseled_bookshelf
+    //% block="sound land.chiseled_bookshelf"
+    export function landChiseledBookshelf(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.chiseled_bookshelf");
+    }
+
+    //% group="Registry"
+    //% weight=58
     //% blockId=mcfunction_sound_registry_land_cloth
     //% block="sound land.cloth"
     export function landCloth(): MCFunctionFields.SoundValue {
@@ -5331,7 +6675,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_land_copper
+    //% block="sound land.copper"
+    export function landCopper(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.copper");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_land_copper_bulb
+    //% block="sound land.copper_bulb"
+    export function landCopperBulb(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.copper_bulb");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_land_copper_grate
+    //% block="sound land.copper_grate"
+    export function landCopperGrate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.copper_grate");
+    }
+
+    //% group="Registry"
+    //% weight=54
     //% blockId=mcfunction_sound_registry_land_coral
     //% block="sound land.coral"
     export function landCoral(): MCFunctionFields.SoundValue {
@@ -5339,7 +6707,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_land_decorated_pot
+    //% block="sound land.decorated_pot"
+    export function landDecoratedPot(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.decorated_pot");
+    }
+
+    //% group="Registry"
+    //% weight=52
     //% blockId=mcfunction_sound_registry_land_deepslate
     //% block="sound land.deepslate"
     export function landDeepslate(): MCFunctionFields.SoundValue {
@@ -5347,7 +6723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=51
     //% blockId=mcfunction_sound_registry_land_deepslate_bricks
     //% block="sound land.deepslate_bricks"
     export function landDeepslateBricks(): MCFunctionFields.SoundValue {
@@ -5355,7 +6731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=90
     //% blockId=mcfunction_sound_registry_land_dirt_with_roots
     //% block="sound land.dirt_with_roots"
     export function landDirtWithRoots(): MCFunctionFields.SoundValue {
@@ -5363,7 +6739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=89
     //% blockId=mcfunction_sound_registry_land_dripstone_block
     //% block="sound land.dripstone_block"
     export function landDripstoneBlock(): MCFunctionFields.SoundValue {
@@ -5371,7 +6747,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_land_frog_spawn
+    //% block="sound land.frog_spawn"
+    export function landFrogSpawn(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.frog_spawn");
+    }
+
+    //% group="Registry"
+    //% weight=87
+    //% blockId=mcfunction_sound_registry_land_froglight
+    //% block="sound land.froglight"
+    export function landFroglight(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.froglight");
+    }
+
+    //% group="Registry"
+    //% weight=86
     //% blockId=mcfunction_sound_registry_land_grass
     //% block="sound land.grass"
     export function landGrass(): MCFunctionFields.SoundValue {
@@ -5379,7 +6771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=85
     //% blockId=mcfunction_sound_registry_land_gravel
     //% block="sound land.gravel"
     export function landGravel(): MCFunctionFields.SoundValue {
@@ -5387,7 +6779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=84
     //% blockId=mcfunction_sound_registry_land_hanging_roots
     //% block="sound land.hanging_roots"
     export function landHangingRoots(): MCFunctionFields.SoundValue {
@@ -5395,7 +6787,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=83
+    //% blockId=mcfunction_sound_registry_land_heavy_core
+    //% block="sound land.heavy_core"
+    export function landHeavyCore(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.heavy_core");
+    }
+
+    //% group="Registry"
+    //% weight=82
     //% blockId=mcfunction_sound_registry_land_honey_block
     //% block="sound land.honey_block"
     export function landHoneyBlock(): MCFunctionFields.SoundValue {
@@ -5403,7 +6803,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=81
+    //% blockId=mcfunction_sound_registry_land_iron
+    //% block="sound land.iron"
+    export function landIron(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.iron");
+    }
+
+    //% group="Registry"
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_land_large_amethyst_bud
+    //% block="sound land.large_amethyst_bud"
+    export function landLargeAmethystBud(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.large_amethyst_bud");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_land_medium_amethyst_bud
+    //% block="sound land.medium_amethyst_bud"
+    export function landMediumAmethystBud(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.medium_amethyst_bud");
+    }
+
+    //% group="Registry"
+    //% weight=78
     //% blockId=mcfunction_sound_registry_land_moss
     //% block="sound land.moss"
     export function landMoss(): MCFunctionFields.SoundValue {
@@ -5411,7 +6835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=77
     //% blockId=mcfunction_sound_registry_land_nether_brick
     //% block="sound land.nether_brick"
     export function landNetherBrick(): MCFunctionFields.SoundValue {
@@ -5419,7 +6843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=76
     //% blockId=mcfunction_sound_registry_land_nether_gold_ore
     //% block="sound land.nether_gold_ore"
     export function landNetherGoldOre(): MCFunctionFields.SoundValue {
@@ -5427,7 +6851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=75
     //% blockId=mcfunction_sound_registry_land_nether_sprouts
     //% block="sound land.nether_sprouts"
     export function landNetherSprouts(): MCFunctionFields.SoundValue {
@@ -5435,7 +6859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=74
     //% blockId=mcfunction_sound_registry_land_nether_wart
     //% block="sound land.nether_wart"
     export function landNetherWart(): MCFunctionFields.SoundValue {
@@ -5443,7 +6867,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_land_nether_wood
+    //% block="sound land.nether_wood"
+    export function landNetherWood(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.nether_wood");
+    }
+
+    //% group="Registry"
+    //% weight=72
     //% blockId=mcfunction_sound_registry_land_netherite
     //% block="sound land.netherite"
     export function landNetherite(): MCFunctionFields.SoundValue {
@@ -5451,7 +6883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=71
     //% blockId=mcfunction_sound_registry_land_netherrack
     //% block="sound land.netherrack"
     export function landNetherrack(): MCFunctionFields.SoundValue {
@@ -5459,7 +6891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=70
     //% blockId=mcfunction_sound_registry_land_nylium
     //% block="sound land.nylium"
     export function landNylium(): MCFunctionFields.SoundValue {
@@ -5467,7 +6899,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_land_pink_petals
+    //% block="sound land.pink_petals"
+    export function landPinkPetals(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.pink_petals");
+    }
+
+    //% group="Registry"
+    //% weight=68
     //% blockId=mcfunction_sound_registry_land_pointed_dripstone
     //% block="sound land.pointed_dripstone"
     export function landPointedDripstone(): MCFunctionFields.SoundValue {
@@ -5475,7 +6915,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=67
+    //% blockId=mcfunction_sound_registry_land_powder_snow
+    //% block="sound land.powder_snow"
+    export function landPowderSnow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.powder_snow");
+    }
+
+    //% group="Registry"
+    //% weight=66
     //% blockId=mcfunction_sound_registry_land_roots
     //% block="sound land.roots"
     export function landRoots(): MCFunctionFields.SoundValue {
@@ -5483,7 +6931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=65
     //% blockId=mcfunction_sound_registry_land_sand
     //% block="sound land.sand"
     export function landSand(): MCFunctionFields.SoundValue {
@@ -5491,7 +6939,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_land_sculk
+    //% block="sound land.sculk"
+    export function landSculk(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.sculk");
+    }
+
+    //% group="Registry"
+    //% weight=63
+    //% blockId=mcfunction_sound_registry_land_sculk_catalyst
+    //% block="sound land.sculk_catalyst"
+    export function landSculkCatalyst(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.sculk_catalyst");
+    }
+
+    //% group="Registry"
+    //% weight=62
     //% blockId=mcfunction_sound_registry_land_sculk_sensor
     //% block="sound land.sculk_sensor"
     export function landSculkSensor(): MCFunctionFields.SoundValue {
@@ -5499,7 +6963,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_land_sculk_shrieker
+    //% block="sound land.sculk_shrieker"
+    export function landSculkShrieker(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.sculk_shrieker");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_land_sculk_vein
+    //% block="sound land.sculk_vein"
+    export function landSculkVein(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.sculk_vein");
+    }
+
+    //% group="Registry"
+    //% weight=59
     //% blockId=mcfunction_sound_registry_land_shroomlight
     //% block="sound land.shroomlight"
     export function landShroomlight(): MCFunctionFields.SoundValue {
@@ -5507,7 +6987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=58
     //% blockId=mcfunction_sound_registry_land_slime
     //% block="sound land.slime"
     export function landSlime(): MCFunctionFields.SoundValue {
@@ -5515,7 +6995,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_land_small_amethyst_bud
+    //% block="sound land.small_amethyst_bud"
+    export function landSmallAmethystBud(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.small_amethyst_bud");
+    }
+
+    //% group="Registry"
+    //% weight=56
     //% blockId=mcfunction_sound_registry_land_snow
     //% block="sound land.snow"
     export function landSnow(): MCFunctionFields.SoundValue {
@@ -5523,7 +7011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=55
     //% blockId=mcfunction_sound_registry_land_soul_sand
     //% block="sound land.soul_sand"
     export function landSoulSand(): MCFunctionFields.SoundValue {
@@ -5531,7 +7019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=54
     //% blockId=mcfunction_sound_registry_land_soul_soil
     //% block="sound land.soul_soil"
     export function landSoulSoil(): MCFunctionFields.SoundValue {
@@ -5539,7 +7027,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_land_sponge
+    //% block="sound land.sponge"
+    export function landSponge(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.sponge");
+    }
+
+    //% group="Registry"
+    //% weight=52
     //% blockId=mcfunction_sound_registry_land_spore_blossom
     //% block="sound land.spore_blossom"
     export function landSporeBlossom(): MCFunctionFields.SoundValue {
@@ -5547,7 +7043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=51
     //% blockId=mcfunction_sound_registry_land_stem
     //% block="sound land.stem"
     export function landStem(): MCFunctionFields.SoundValue {
@@ -5555,7 +7051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=90
     //% blockId=mcfunction_sound_registry_land_stone
     //% block="sound land.stone"
     export function landStone(): MCFunctionFields.SoundValue {
@@ -5563,7 +7059,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=89
+    //% blockId=mcfunction_sound_registry_land_suspicious_gravel
+    //% block="sound land.suspicious_gravel"
+    export function landSuspiciousGravel(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.suspicious_gravel");
+    }
+
+    //% group="Registry"
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_land_suspicious_sand
+    //% block="sound land.suspicious_sand"
+    export function landSuspiciousSand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.suspicious_sand");
+    }
+
+    //% group="Registry"
+    //% weight=87
     //% blockId=mcfunction_sound_registry_land_vines
     //% block="sound land.vines"
     export function landVines(): MCFunctionFields.SoundValue {
@@ -5571,7 +7083,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_land_web
+    //% block="sound land.web"
+    export function landWeb(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.web");
+    }
+
+    //% group="Registry"
+    //% weight=85
+    //% blockId=mcfunction_sound_registry_land_wet_sponge
+    //% block="sound land.wet_sponge"
+    export function landWetSponge(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("land.wet_sponge");
+    }
+
+    //% group="Registry"
+    //% weight=84
     //% blockId=mcfunction_sound_registry_land_wood
     //% block="sound land.wood"
     export function landWood(): MCFunctionFields.SoundValue {
@@ -5579,7 +7107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=83
     //% blockId=mcfunction_sound_registry_lead_break
     //% block="sound lead.break"
     export function leadBreak(): MCFunctionFields.SoundValue {
@@ -5587,7 +7115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=82
     //% blockId=mcfunction_sound_registry_leashknot_break
     //% block="sound leashknot.break"
     export function leashknotBreak(): MCFunctionFields.SoundValue {
@@ -5595,7 +7123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=81
     //% blockId=mcfunction_sound_registry_leashknot_place
     //% block="sound leashknot.place"
     export function leashknotPlace(): MCFunctionFields.SoundValue {
@@ -5603,7 +7131,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_leashknot_tied
+    //% block="sound leashknot.tied"
+    export function leashknotTied(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("leashknot.tied");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_leashknot_untied
+    //% block="sound leashknot.untied"
+    export function leashknotUntied(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("leashknot.untied");
+    }
+
+    //% group="Registry"
+    //% weight=78
     //% blockId=mcfunction_sound_registry_liquid_lava
     //% block="sound liquid.lava"
     export function liquidLava(): MCFunctionFields.SoundValue {
@@ -5611,7 +7155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=77
     //% blockId=mcfunction_sound_registry_liquid_lavapop
     //% block="sound liquid.lavapop"
     export function liquidLavapop(): MCFunctionFields.SoundValue {
@@ -5619,7 +7163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=76
     //% blockId=mcfunction_sound_registry_liquid_water
     //% block="sound liquid.water"
     export function liquidWater(): MCFunctionFields.SoundValue {
@@ -5627,7 +7171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=75
     //% blockId=mcfunction_sound_registry_lodestone_compass_link_compass_to_lodestone
     //% block="sound lodestone_compass.link_compass_to_lodestone"
     export function lodestoneCompassLinkCompassToLodestone(): MCFunctionFields.SoundValue {
@@ -5635,7 +7179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mace_heavy_smash_ground
     //% block="sound mace.heavy_smash_ground"
     export function maceHeavySmashGround(): MCFunctionFields.SoundValue {
@@ -5643,7 +7187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mace_smash_air
     //% block="sound mace.smash_air"
     export function maceSmashAir(): MCFunctionFields.SoundValue {
@@ -5651,7 +7195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mace_smash_ground
     //% block="sound mace.smash_ground"
     export function maceSmashGround(): MCFunctionFields.SoundValue {
@@ -5659,7 +7203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=71
     //% blockId=mcfunction_sound_registry_minecart_base
     //% block="sound minecart.base"
     export function minecartBase(): MCFunctionFields.SoundValue {
@@ -5667,7 +7211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=70
     //% blockId=mcfunction_sound_registry_minecart_inside
     //% block="sound minecart.inside"
     export function minecartInside(): MCFunctionFields.SoundValue {
@@ -5675,7 +7219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_agent_spawn
     //% block="sound mob.agent.spawn"
     export function mobAgentSpawn(): MCFunctionFields.SoundValue {
@@ -5683,7 +7227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_allay_death
     //% block="sound mob.allay.death"
     export function mobAllayDeath(): MCFunctionFields.SoundValue {
@@ -5691,7 +7235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_allay_hurt
     //% block="sound mob.allay.hurt"
     export function mobAllayHurt(): MCFunctionFields.SoundValue {
@@ -5699,7 +7243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_allay_idle
     //% block="sound mob.allay.idle"
     export function mobAllayIdle(): MCFunctionFields.SoundValue {
@@ -5707,7 +7251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_allay_idle_holding
     //% block="sound mob.allay.idle_holding"
     export function mobAllayIdleHolding(): MCFunctionFields.SoundValue {
@@ -5715,7 +7259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_allay_item_given
     //% block="sound mob.allay.item_given"
     export function mobAllayItemGiven(): MCFunctionFields.SoundValue {
@@ -5723,7 +7267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_allay_item_taken
     //% block="sound mob.allay.item_taken"
     export function mobAllayItemTaken(): MCFunctionFields.SoundValue {
@@ -5731,7 +7275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_allay_item_thrown
     //% block="sound mob.allay.item_thrown"
     export function mobAllayItemThrown(): MCFunctionFields.SoundValue {
@@ -5739,7 +7283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_armadillo_ambient
     //% block="sound mob.armadillo.ambient"
     export function mobArmadilloAmbient(): MCFunctionFields.SoundValue {
@@ -5747,7 +7291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_armadillo_brush
     //% block="sound mob.armadillo.brush"
     export function mobArmadilloBrush(): MCFunctionFields.SoundValue {
@@ -5755,7 +7299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_armadillo_death
     //% block="sound mob.armadillo.death"
     export function mobArmadilloDeath(): MCFunctionFields.SoundValue {
@@ -5763,7 +7307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_armadillo_eat
     //% block="sound mob.armadillo.eat"
     export function mobArmadilloEat(): MCFunctionFields.SoundValue {
@@ -5771,7 +7315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_armadillo_hurt
     //% block="sound mob.armadillo.hurt"
     export function mobArmadilloHurt(): MCFunctionFields.SoundValue {
@@ -5779,7 +7323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_armadillo_hurt_reduced
     //% block="sound mob.armadillo.hurt_reduced"
     export function mobArmadilloHurtReduced(): MCFunctionFields.SoundValue {
@@ -5787,7 +7331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_armadillo_land
     //% block="sound mob.armadillo.land"
     export function mobArmadilloLand(): MCFunctionFields.SoundValue {
@@ -5795,7 +7339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_armadillo_peek
     //% block="sound mob.armadillo.peek"
     export function mobArmadilloPeek(): MCFunctionFields.SoundValue {
@@ -5803,7 +7347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_armadillo_roll
     //% block="sound mob.armadillo.roll"
     export function mobArmadilloRoll(): MCFunctionFields.SoundValue {
@@ -5811,7 +7355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_armadillo_scute_drop
     //% block="sound mob.armadillo.scute_drop"
     export function mobArmadilloScuteDrop(): MCFunctionFields.SoundValue {
@@ -5819,7 +7363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_armadillo_step
     //% block="sound mob.armadillo.step"
     export function mobArmadilloStep(): MCFunctionFields.SoundValue {
@@ -5827,7 +7371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_armadillo_unroll_finish
     //% block="sound mob.armadillo.unroll_finish"
     export function mobArmadilloUnrollFinish(): MCFunctionFields.SoundValue {
@@ -5835,7 +7379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_armadillo_unroll_start
     //% block="sound mob.armadillo.unroll_start"
     export function mobArmadilloUnrollStart(): MCFunctionFields.SoundValue {
@@ -5843,7 +7387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_armor_stand_break
     //% block="sound mob.armor_stand.break"
     export function mobArmorStandBreak(): MCFunctionFields.SoundValue {
@@ -5851,7 +7395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_armor_stand_hit
     //% block="sound mob.armor_stand.hit"
     export function mobArmorStandHit(): MCFunctionFields.SoundValue {
@@ -5859,7 +7403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_armor_stand_land
     //% block="sound mob.armor_stand.land"
     export function mobArmorStandLand(): MCFunctionFields.SoundValue {
@@ -5867,7 +7411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_armor_stand_place
     //% block="sound mob.armor_stand.place"
     export function mobArmorStandPlace(): MCFunctionFields.SoundValue {
@@ -5875,7 +7419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_axolotl_attack
     //% block="sound mob.axolotl.attack"
     export function mobAxolotlAttack(): MCFunctionFields.SoundValue {
@@ -5883,7 +7427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_axolotl_death
     //% block="sound mob.axolotl.death"
     export function mobAxolotlDeath(): MCFunctionFields.SoundValue {
@@ -5891,7 +7435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_axolotl_hurt
     //% block="sound mob.axolotl.hurt"
     export function mobAxolotlHurt(): MCFunctionFields.SoundValue {
@@ -5899,7 +7443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_axolotl_idle
     //% block="sound mob.axolotl.idle"
     export function mobAxolotlIdle(): MCFunctionFields.SoundValue {
@@ -5907,7 +7451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_axolotl_idle_water
     //% block="sound mob.axolotl.idle_water"
     export function mobAxolotlIdleWater(): MCFunctionFields.SoundValue {
@@ -5915,7 +7459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_axolotl_splash
     //% block="sound mob.axolotl.splash"
     export function mobAxolotlSplash(): MCFunctionFields.SoundValue {
@@ -5923,7 +7467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_axolotl_swim
     //% block="sound mob.axolotl.swim"
     export function mobAxolotlSwim(): MCFunctionFields.SoundValue {
@@ -5931,7 +7475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_baby_cat_ambient
     //% block="sound mob.baby_cat.ambient"
     export function mobBabyCatAmbient(): MCFunctionFields.SoundValue {
@@ -5939,7 +7483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_baby_cat_death
     //% block="sound mob.baby_cat.death"
     export function mobBabyCatDeath(): MCFunctionFields.SoundValue {
@@ -5947,7 +7491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_baby_cat_eat
     //% block="sound mob.baby_cat.eat"
     export function mobBabyCatEat(): MCFunctionFields.SoundValue {
@@ -5955,7 +7499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_baby_cat_hurt
     //% block="sound mob.baby_cat.hurt"
     export function mobBabyCatHurt(): MCFunctionFields.SoundValue {
@@ -5963,7 +7507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_baby_chicken_ambient
     //% block="sound mob.baby_chicken.ambient"
     export function mobBabyChickenAmbient(): MCFunctionFields.SoundValue {
@@ -5971,7 +7515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_baby_chicken_death
     //% block="sound mob.baby_chicken.death"
     export function mobBabyChickenDeath(): MCFunctionFields.SoundValue {
@@ -5979,7 +7523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_baby_chicken_hurt
     //% block="sound mob.baby_chicken.hurt"
     export function mobBabyChickenHurt(): MCFunctionFields.SoundValue {
@@ -5987,7 +7531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_baby_chicken_step
     //% block="sound mob.baby_chicken.step"
     export function mobBabyChickenStep(): MCFunctionFields.SoundValue {
@@ -5995,7 +7539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_baby_horse_ambient
     //% block="sound mob.baby_horse.ambient"
     export function mobBabyHorseAmbient(): MCFunctionFields.SoundValue {
@@ -6003,7 +7547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_baby_horse_angry
     //% block="sound mob.baby_horse.angry"
     export function mobBabyHorseAngry(): MCFunctionFields.SoundValue {
@@ -6011,7 +7555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_baby_horse_breathe
     //% block="sound mob.baby_horse.breathe"
     export function mobBabyHorseBreathe(): MCFunctionFields.SoundValue {
@@ -6019,7 +7563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_baby_horse_death
     //% block="sound mob.baby_horse.death"
     export function mobBabyHorseDeath(): MCFunctionFields.SoundValue {
@@ -6027,7 +7571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_baby_horse_eat
     //% block="sound mob.baby_horse.eat"
     export function mobBabyHorseEat(): MCFunctionFields.SoundValue {
@@ -6035,7 +7579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_baby_horse_hurt
     //% block="sound mob.baby_horse.hurt"
     export function mobBabyHorseHurt(): MCFunctionFields.SoundValue {
@@ -6043,7 +7587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_baby_horse_land
     //% block="sound mob.baby_horse.land"
     export function mobBabyHorseLand(): MCFunctionFields.SoundValue {
@@ -6051,7 +7595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_ambient
     //% block="sound mob.baby_nautilus.ambient"
     export function mobBabyNautilusAmbient(): MCFunctionFields.SoundValue {
@@ -6059,7 +7603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_ambient_in_water
     //% block="sound mob.baby_nautilus.ambient.in.water"
     export function mobBabyNautilusAmbientInWater(): MCFunctionFields.SoundValue {
@@ -6067,7 +7611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_death
     //% block="sound mob.baby_nautilus.death"
     export function mobBabyNautilusDeath(): MCFunctionFields.SoundValue {
@@ -6075,7 +7619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_death_in_water
     //% block="sound mob.baby_nautilus.death.in.water"
     export function mobBabyNautilusDeathInWater(): MCFunctionFields.SoundValue {
@@ -6083,7 +7627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_eat
     //% block="sound mob.baby_nautilus.eat"
     export function mobBabyNautilusEat(): MCFunctionFields.SoundValue {
@@ -6091,7 +7635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_hurt
     //% block="sound mob.baby_nautilus.hurt"
     export function mobBabyNautilusHurt(): MCFunctionFields.SoundValue {
@@ -6099,7 +7643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_hurt_in_water
     //% block="sound mob.baby_nautilus.hurt.in.water"
     export function mobBabyNautilusHurtInWater(): MCFunctionFields.SoundValue {
@@ -6107,7 +7651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_swim
     //% block="sound mob.baby_nautilus.swim"
     export function mobBabyNautilusSwim(): MCFunctionFields.SoundValue {
@@ -6115,7 +7659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_baby_pig_ambient
     //% block="sound mob.baby_pig.ambient"
     export function mobBabyPigAmbient(): MCFunctionFields.SoundValue {
@@ -6123,7 +7667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_baby_pig_death
     //% block="sound mob.baby_pig.death"
     export function mobBabyPigDeath(): MCFunctionFields.SoundValue {
@@ -6131,7 +7675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_baby_pig_eat
     //% block="sound mob.baby_pig.eat"
     export function mobBabyPigEat(): MCFunctionFields.SoundValue {
@@ -6139,7 +7683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_baby_pig_hurt
     //% block="sound mob.baby_pig.hurt"
     export function mobBabyPigHurt(): MCFunctionFields.SoundValue {
@@ -6147,7 +7691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_baby_pig_step
     //% block="sound mob.baby_pig.step"
     export function mobBabyPigStep(): MCFunctionFields.SoundValue {
@@ -6155,7 +7699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_bark
     //% block="sound mob.baby_wolf.bark"
     export function mobBabyWolfBark(): MCFunctionFields.SoundValue {
@@ -6163,7 +7707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_death
     //% block="sound mob.baby_wolf.death"
     export function mobBabyWolfDeath(): MCFunctionFields.SoundValue {
@@ -6171,7 +7715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_growl
     //% block="sound mob.baby_wolf.growl"
     export function mobBabyWolfGrowl(): MCFunctionFields.SoundValue {
@@ -6179,7 +7723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_hurt
     //% block="sound mob.baby_wolf.hurt"
     export function mobBabyWolfHurt(): MCFunctionFields.SoundValue {
@@ -6187,7 +7731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_panting
     //% block="sound mob.baby_wolf.panting"
     export function mobBabyWolfPanting(): MCFunctionFields.SoundValue {
@@ -6195,7 +7739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_shake
     //% block="sound mob.baby_wolf.shake"
     export function mobBabyWolfShake(): MCFunctionFields.SoundValue {
@@ -6203,7 +7747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_step
     //% block="sound mob.baby_wolf.step"
     export function mobBabyWolfStep(): MCFunctionFields.SoundValue {
@@ -6211,7 +7755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_whine
     //% block="sound mob.baby_wolf.whine"
     export function mobBabyWolfWhine(): MCFunctionFields.SoundValue {
@@ -6219,7 +7763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_bat_death
     //% block="sound mob.bat.death"
     export function mobBatDeath(): MCFunctionFields.SoundValue {
@@ -6227,7 +7771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_bat_hurt
     //% block="sound mob.bat.hurt"
     export function mobBatHurt(): MCFunctionFields.SoundValue {
@@ -6235,7 +7779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_bat_idle
     //% block="sound mob.bat.idle"
     export function mobBatIdle(): MCFunctionFields.SoundValue {
@@ -6243,7 +7787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_bat_takeoff
     //% block="sound mob.bat.takeoff"
     export function mobBatTakeoff(): MCFunctionFields.SoundValue {
@@ -6251,7 +7795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_bee_aggressive
     //% block="sound mob.bee.aggressive"
     export function mobBeeAggressive(): MCFunctionFields.SoundValue {
@@ -6259,7 +7803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_bee_death
     //% block="sound mob.bee.death"
     export function mobBeeDeath(): MCFunctionFields.SoundValue {
@@ -6267,7 +7811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_bee_hurt
     //% block="sound mob.bee.hurt"
     export function mobBeeHurt(): MCFunctionFields.SoundValue {
@@ -6275,7 +7819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_bee_loop
     //% block="sound mob.bee.loop"
     export function mobBeeLoop(): MCFunctionFields.SoundValue {
@@ -6283,7 +7827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_bee_pollinate
     //% block="sound mob.bee.pollinate"
     export function mobBeePollinate(): MCFunctionFields.SoundValue {
@@ -6291,7 +7835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_bee_sting
     //% block="sound mob.bee.sting"
     export function mobBeeSting(): MCFunctionFields.SoundValue {
@@ -6299,7 +7843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_big_pig_death
     //% block="sound mob.big_pig.death"
     export function mobBigPigDeath(): MCFunctionFields.SoundValue {
@@ -6307,7 +7851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_big_pig_eat
     //% block="sound mob.big_pig.eat"
     export function mobBigPigEat(): MCFunctionFields.SoundValue {
@@ -6315,7 +7859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_big_pig_hurt
     //% block="sound mob.big_pig.hurt"
     export function mobBigPigHurt(): MCFunctionFields.SoundValue {
@@ -6323,7 +7867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_big_pig_say
     //% block="sound mob.big_pig.say"
     export function mobBigPigSay(): MCFunctionFields.SoundValue {
@@ -6331,7 +7875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_blaze_breathe
     //% block="sound mob.blaze.breathe"
     export function mobBlazeBreathe(): MCFunctionFields.SoundValue {
@@ -6339,7 +7883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_blaze_death
     //% block="sound mob.blaze.death"
     export function mobBlazeDeath(): MCFunctionFields.SoundValue {
@@ -6347,7 +7891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_blaze_hit
     //% block="sound mob.blaze.hit"
     export function mobBlazeHit(): MCFunctionFields.SoundValue {
@@ -6355,7 +7899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_blaze_shoot
     //% block="sound mob.blaze.shoot"
     export function mobBlazeShoot(): MCFunctionFields.SoundValue {
@@ -6363,7 +7907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_bogged_ambient
     //% block="sound mob.bogged.ambient"
     export function mobBoggedAmbient(): MCFunctionFields.SoundValue {
@@ -6371,7 +7915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_bogged_death
     //% block="sound mob.bogged.death"
     export function mobBoggedDeath(): MCFunctionFields.SoundValue {
@@ -6379,7 +7923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_bogged_hurt
     //% block="sound mob.bogged.hurt"
     export function mobBoggedHurt(): MCFunctionFields.SoundValue {
@@ -6387,7 +7931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_bogged_step
     //% block="sound mob.bogged.step"
     export function mobBoggedStep(): MCFunctionFields.SoundValue {
@@ -6395,7 +7939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_breeze_charge
     //% block="sound mob.breeze.charge"
     export function mobBreezeCharge(): MCFunctionFields.SoundValue {
@@ -6403,7 +7947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_breeze_death
     //% block="sound mob.breeze.death"
     export function mobBreezeDeath(): MCFunctionFields.SoundValue {
@@ -6411,7 +7955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_breeze_deflect
     //% block="sound mob.breeze.deflect"
     export function mobBreezeDeflect(): MCFunctionFields.SoundValue {
@@ -6419,7 +7963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_breeze_hurt
     //% block="sound mob.breeze.hurt"
     export function mobBreezeHurt(): MCFunctionFields.SoundValue {
@@ -6427,7 +7971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_breeze_idle_air
     //% block="sound mob.breeze.idle_air"
     export function mobBreezeIdleAir(): MCFunctionFields.SoundValue {
@@ -6435,7 +7979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_breeze_idle_ground
     //% block="sound mob.breeze.idle_ground"
     export function mobBreezeIdleGround(): MCFunctionFields.SoundValue {
@@ -6443,7 +7987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_breeze_inhale
     //% block="sound mob.breeze.inhale"
     export function mobBreezeInhale(): MCFunctionFields.SoundValue {
@@ -6451,7 +7995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_breeze_jump
     //% block="sound mob.breeze.jump"
     export function mobBreezeJump(): MCFunctionFields.SoundValue {
@@ -6459,7 +8003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_breeze_land
     //% block="sound mob.breeze.land"
     export function mobBreezeLand(): MCFunctionFields.SoundValue {
@@ -6467,7 +8011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_breeze_shoot
     //% block="sound mob.breeze.shoot"
     export function mobBreezeShoot(): MCFunctionFields.SoundValue {
@@ -6475,7 +8019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_breeze_slide
     //% block="sound mob.breeze.slide"
     export function mobBreezeSlide(): MCFunctionFields.SoundValue {
@@ -6483,7 +8027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_breeze_whirl
     //% block="sound mob.breeze.whirl"
     export function mobBreezeWhirl(): MCFunctionFields.SoundValue {
@@ -6491,87 +8035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
-    //% blockId=mcfunction_sound_registry_mob_camel_ambient
-    //% block="sound mob.camel.ambient"
-    export function mobCamelAmbient(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.ambient");
-    }
-
-    //% group="Registry"
-    //% weight=79
-    //% blockId=mcfunction_sound_registry_mob_camel_dash
-    //% block="sound mob.camel.dash"
-    export function mobCamelDash(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.dash");
-    }
-
-    //% group="Registry"
-    //% weight=78
-    //% blockId=mcfunction_sound_registry_mob_camel_dash_ready
-    //% block="sound mob.camel.dash_ready"
-    export function mobCamelDashReady(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.dash_ready");
-    }
-
-    //% group="Registry"
-    //% weight=77
-    //% blockId=mcfunction_sound_registry_mob_camel_death
-    //% block="sound mob.camel.death"
-    export function mobCamelDeath(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.death");
-    }
-
-    //% group="Registry"
-    //% weight=76
-    //% blockId=mcfunction_sound_registry_mob_camel_eat
-    //% block="sound mob.camel.eat"
-    export function mobCamelEat(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.eat");
-    }
-
-    //% group="Registry"
-    //% weight=75
-    //% blockId=mcfunction_sound_registry_mob_camel_hurt
-    //% block="sound mob.camel.hurt"
-    export function mobCamelHurt(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.hurt");
-    }
-
-    //% group="Registry"
-    //% weight=74
-    //% blockId=mcfunction_sound_registry_mob_camel_sit
-    //% block="sound mob.camel.sit"
-    export function mobCamelSit(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.sit");
-    }
-
-    //% group="Registry"
-    //% weight=73
-    //% blockId=mcfunction_sound_registry_mob_camel_stand
-    //% block="sound mob.camel.stand"
-    export function mobCamelStand(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.stand");
-    }
-
-    //% group="Registry"
-    //% weight=72
-    //% blockId=mcfunction_sound_registry_mob_camel_step
-    //% block="sound mob.camel.step"
-    export function mobCamelStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.step");
-    }
-
-    //% group="Registry"
-    //% weight=71
-    //% blockId=mcfunction_sound_registry_mob_camel_step_sand
-    //% block="sound mob.camel.step_sand"
-    export function mobCamelStepSand(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.camel.step_sand");
-    }
-
-    //% group="Registry"
-    //% weight=70
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_camel_husk_ambient
     //% block="sound mob.camel_husk.ambient"
     export function mobCamelHuskAmbient(): MCFunctionFields.SoundValue {
@@ -6579,7 +8043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_camel_husk_dash
     //% block="sound mob.camel_husk.dash"
     export function mobCamelHuskDash(): MCFunctionFields.SoundValue {
@@ -6587,7 +8051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_camel_husk_dash_ready
     //% block="sound mob.camel_husk.dash_ready"
     export function mobCamelHuskDashReady(): MCFunctionFields.SoundValue {
@@ -6595,7 +8059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_camel_husk_death
     //% block="sound mob.camel_husk.death"
     export function mobCamelHuskDeath(): MCFunctionFields.SoundValue {
@@ -6603,7 +8067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_camel_husk_eat
     //% block="sound mob.camel_husk.eat"
     export function mobCamelHuskEat(): MCFunctionFields.SoundValue {
@@ -6611,7 +8075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_camel_husk_hurt
     //% block="sound mob.camel_husk.hurt"
     export function mobCamelHuskHurt(): MCFunctionFields.SoundValue {
@@ -6619,7 +8083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_camel_husk_sit
     //% block="sound mob.camel_husk.sit"
     export function mobCamelHuskSit(): MCFunctionFields.SoundValue {
@@ -6627,7 +8091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_camel_husk_stand
     //% block="sound mob.camel_husk.stand"
     export function mobCamelHuskStand(): MCFunctionFields.SoundValue {
@@ -6635,7 +8099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_camel_husk_step
     //% block="sound mob.camel_husk.step"
     export function mobCamelHuskStep(): MCFunctionFields.SoundValue {
@@ -6643,7 +8107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_camel_husk_step_sand
     //% block="sound mob.camel_husk.step_sand"
     export function mobCamelHuskStepSand(): MCFunctionFields.SoundValue {
@@ -6651,7 +8115,87 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_mob_camel_ambient
+    //% block="sound mob.camel.ambient"
+    export function mobCamelAmbient(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.ambient");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_mob_camel_dash
+    //% block="sound mob.camel.dash"
+    export function mobCamelDash(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.dash");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_mob_camel_dash_ready
+    //% block="sound mob.camel.dash_ready"
+    export function mobCamelDashReady(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.dash_ready");
+    }
+
+    //% group="Registry"
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_mob_camel_death
+    //% block="sound mob.camel.death"
+    export function mobCamelDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.death");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_mob_camel_eat
+    //% block="sound mob.camel.eat"
+    export function mobCamelEat(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.eat");
+    }
+
+    //% group="Registry"
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_mob_camel_hurt
+    //% block="sound mob.camel.hurt"
+    export function mobCamelHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_mob_camel_sit
+    //% block="sound mob.camel.sit"
+    export function mobCamelSit(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.sit");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_mob_camel_stand
+    //% block="sound mob.camel.stand"
+    export function mobCamelStand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.stand");
+    }
+
+    //% group="Registry"
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_mob_camel_step
+    //% block="sound mob.camel.step"
+    export function mobCamelStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.step");
+    }
+
+    //% group="Registry"
+    //% weight=68
+    //% blockId=mcfunction_sound_registry_mob_camel_step_sand
+    //% block="sound mob.camel.step_sand"
+    export function mobCamelStepSand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.camel.step_sand");
+    }
+
+    //% group="Registry"
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_cat_beg
     //% block="sound mob.cat.beg"
     export function mobCatBeg(): MCFunctionFields.SoundValue {
@@ -6659,7 +8203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_cat_beg_for_food
     //% block="sound mob.cat.beg_for_food"
     export function mobCatBegForFood(): MCFunctionFields.SoundValue {
@@ -6667,7 +8211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_cat_eat
     //% block="sound mob.cat.eat"
     export function mobCatEat(): MCFunctionFields.SoundValue {
@@ -6675,7 +8219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_cat_hiss
     //% block="sound mob.cat.hiss"
     export function mobCatHiss(): MCFunctionFields.SoundValue {
@@ -6683,7 +8227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_cat_hit
     //% block="sound mob.cat.hit"
     export function mobCatHit(): MCFunctionFields.SoundValue {
@@ -6691,7 +8235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_cat_meow
     //% block="sound mob.cat.meow"
     export function mobCatMeow(): MCFunctionFields.SoundValue {
@@ -6699,7 +8243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_cat_purr
     //% block="sound mob.cat.purr"
     export function mobCatPurr(): MCFunctionFields.SoundValue {
@@ -6707,7 +8251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_cat_purreow
     //% block="sound mob.cat.purreow"
     export function mobCatPurreow(): MCFunctionFields.SoundValue {
@@ -6715,7 +8259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_cat_straymeow
     //% block="sound mob.cat.straymeow"
     export function mobCatStraymeow(): MCFunctionFields.SoundValue {
@@ -6723,7 +8267,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_mob_chicken_death
+    //% block="sound mob.chicken.death"
+    export function mobChickenDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.chicken.death");
+    }
+
+    //% group="Registry"
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_chicken_hurt
     //% block="sound mob.chicken.hurt"
     export function mobChickenHurt(): MCFunctionFields.SoundValue {
@@ -6731,7 +8283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_chicken_plop
     //% block="sound mob.chicken.plop"
     export function mobChickenPlop(): MCFunctionFields.SoundValue {
@@ -6739,7 +8291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_chicken_say
     //% block="sound mob.chicken.say"
     export function mobChickenSay(): MCFunctionFields.SoundValue {
@@ -6747,7 +8299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_chicken_step
     //% block="sound mob.chicken.step"
     export function mobChickenStep(): MCFunctionFields.SoundValue {
@@ -6755,7 +8307,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_mob_cod_death
+    //% block="sound mob.cod.death"
+    export function mobCodDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.cod.death");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_mob_cod_flop
+    //% block="sound mob.cod.flop"
+    export function mobCodFlop(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.cod.flop");
+    }
+
+    //% group="Registry"
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_mob_cod_hurt
+    //% block="sound mob.cod.hurt"
+    export function mobCodHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.cod.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_copper_golem_becoming_statue
     //% block="sound mob.copper_golem.becoming_statue"
     export function mobCopperGolemBecomingStatue(): MCFunctionFields.SoundValue {
@@ -6763,7 +8339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_copper_golem_chest_interaction_put_item
     //% block="sound mob.copper_golem.chest_interaction.put_item"
     export function mobCopperGolemChestInteractionPutItem(): MCFunctionFields.SoundValue {
@@ -6771,7 +8347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_copper_golem_chest_interaction_put_item_fail
     //% block="sound mob.copper_golem.chest_interaction.put_item_fail"
     export function mobCopperGolemChestInteractionPutItemFail(): MCFunctionFields.SoundValue {
@@ -6779,7 +8355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_copper_golem_chest_interaction_take_item
     //% block="sound mob.copper_golem.chest_interaction.take_item"
     export function mobCopperGolemChestInteractionTakeItem(): MCFunctionFields.SoundValue {
@@ -6787,7 +8363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_copper_golem_chest_interaction_take_item_fail
     //% block="sound mob.copper_golem.chest_interaction.take_item_fail"
     export function mobCopperGolemChestInteractionTakeItemFail(): MCFunctionFields.SoundValue {
@@ -6795,7 +8371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_copper_golem_death
     //% block="sound mob.copper_golem.death"
     export function mobCopperGolemDeath(): MCFunctionFields.SoundValue {
@@ -6803,7 +8379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_copper_golem_hurt
     //% block="sound mob.copper_golem.hurt"
     export function mobCopperGolemHurt(): MCFunctionFields.SoundValue {
@@ -6811,7 +8387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_copper_golem_oxidized_death
     //% block="sound mob.copper_golem.oxidized.death"
     export function mobCopperGolemOxidizedDeath(): MCFunctionFields.SoundValue {
@@ -6819,7 +8395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_copper_golem_oxidized_hurt
     //% block="sound mob.copper_golem.oxidized.hurt"
     export function mobCopperGolemOxidizedHurt(): MCFunctionFields.SoundValue {
@@ -6827,7 +8403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_copper_golem_oxidized_spin
     //% block="sound mob.copper_golem.oxidized.spin"
     export function mobCopperGolemOxidizedSpin(): MCFunctionFields.SoundValue {
@@ -6835,7 +8411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_copper_golem_oxidized_step
     //% block="sound mob.copper_golem.oxidized.step"
     export function mobCopperGolemOxidizedStep(): MCFunctionFields.SoundValue {
@@ -6843,7 +8419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_copper_golem_spawn
     //% block="sound mob.copper_golem.spawn"
     export function mobCopperGolemSpawn(): MCFunctionFields.SoundValue {
@@ -6851,7 +8427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_copper_golem_spin
     //% block="sound mob.copper_golem.spin"
     export function mobCopperGolemSpin(): MCFunctionFields.SoundValue {
@@ -6859,7 +8435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_copper_golem_step
     //% block="sound mob.copper_golem.step"
     export function mobCopperGolemStep(): MCFunctionFields.SoundValue {
@@ -6867,7 +8443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_copper_golem_weathered_death
     //% block="sound mob.copper_golem.weathered.death"
     export function mobCopperGolemWeatheredDeath(): MCFunctionFields.SoundValue {
@@ -6875,7 +8451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_copper_golem_weathered_hurt
     //% block="sound mob.copper_golem.weathered.hurt"
     export function mobCopperGolemWeatheredHurt(): MCFunctionFields.SoundValue {
@@ -6883,7 +8459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_copper_golem_weathered_spin
     //% block="sound mob.copper_golem.weathered.spin"
     export function mobCopperGolemWeatheredSpin(): MCFunctionFields.SoundValue {
@@ -6891,7 +8467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_copper_golem_weathered_step
     //% block="sound mob.copper_golem.weathered.step"
     export function mobCopperGolemWeatheredStep(): MCFunctionFields.SoundValue {
@@ -6899,7 +8475,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_mob_cow_death
+    //% block="sound mob.cow.death"
+    export function mobCowDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.cow.death");
+    }
+
+    //% group="Registry"
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_cow_hurt
     //% block="sound mob.cow.hurt"
     export function mobCowHurt(): MCFunctionFields.SoundValue {
@@ -6907,7 +8491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_cow_milk
     //% block="sound mob.cow.milk"
     export function mobCowMilk(): MCFunctionFields.SoundValue {
@@ -6915,7 +8499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_cow_say
     //% block="sound mob.cow.say"
     export function mobCowSay(): MCFunctionFields.SoundValue {
@@ -6923,7 +8507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_cow_step
     //% block="sound mob.cow.step"
     export function mobCowStep(): MCFunctionFields.SoundValue {
@@ -6931,7 +8515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_creaking_activate
     //% block="sound mob.creaking.activate"
     export function mobCreakingActivate(): MCFunctionFields.SoundValue {
@@ -6939,7 +8523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_creaking_ambient
     //% block="sound mob.creaking.ambient"
     export function mobCreakingAmbient(): MCFunctionFields.SoundValue {
@@ -6947,7 +8531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_creaking_attack
     //% block="sound mob.creaking.attack"
     export function mobCreakingAttack(): MCFunctionFields.SoundValue {
@@ -6955,7 +8539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_creaking_deactivate
     //% block="sound mob.creaking.deactivate"
     export function mobCreakingDeactivate(): MCFunctionFields.SoundValue {
@@ -6963,7 +8547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_creaking_death
     //% block="sound mob.creaking.death"
     export function mobCreakingDeath(): MCFunctionFields.SoundValue {
@@ -6971,7 +8555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_creaking_freeze
     //% block="sound mob.creaking.freeze"
     export function mobCreakingFreeze(): MCFunctionFields.SoundValue {
@@ -6979,7 +8563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_creaking_spawn
     //% block="sound mob.creaking.spawn"
     export function mobCreakingSpawn(): MCFunctionFields.SoundValue {
@@ -6987,7 +8571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_creaking_step
     //% block="sound mob.creaking.step"
     export function mobCreakingStep(): MCFunctionFields.SoundValue {
@@ -6995,7 +8579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_creaking_sway
     //% block="sound mob.creaking.sway"
     export function mobCreakingSway(): MCFunctionFields.SoundValue {
@@ -7003,7 +8587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_creaking_twitch
     //% block="sound mob.creaking.twitch"
     export function mobCreakingTwitch(): MCFunctionFields.SoundValue {
@@ -7011,7 +8595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_creaking_unfreeze
     //% block="sound mob.creaking.unfreeze"
     export function mobCreakingUnfreeze(): MCFunctionFields.SoundValue {
@@ -7019,7 +8603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_creeper_death
     //% block="sound mob.creeper.death"
     export function mobCreeperDeath(): MCFunctionFields.SoundValue {
@@ -7027,7 +8611,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_mob_creeper_fuse
+    //% block="sound mob.creeper.fuse"
+    export function mobCreeperFuse(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.creeper.fuse");
+    }
+
+    //% group="Registry"
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_creeper_say
     //% block="sound mob.creeper.say"
     export function mobCreeperSay(): MCFunctionFields.SoundValue {
@@ -7035,7 +8627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_dolphin_attack
     //% block="sound mob.dolphin.attack"
     export function mobDolphinAttack(): MCFunctionFields.SoundValue {
@@ -7043,7 +8635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_dolphin_blowhole
     //% block="sound mob.dolphin.blowhole"
     export function mobDolphinBlowhole(): MCFunctionFields.SoundValue {
@@ -7051,7 +8643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_dolphin_death
     //% block="sound mob.dolphin.death"
     export function mobDolphinDeath(): MCFunctionFields.SoundValue {
@@ -7059,7 +8651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_dolphin_eat
     //% block="sound mob.dolphin.eat"
     export function mobDolphinEat(): MCFunctionFields.SoundValue {
@@ -7067,7 +8659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_dolphin_hurt
     //% block="sound mob.dolphin.hurt"
     export function mobDolphinHurt(): MCFunctionFields.SoundValue {
@@ -7075,7 +8667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_dolphin_idle
     //% block="sound mob.dolphin.idle"
     export function mobDolphinIdle(): MCFunctionFields.SoundValue {
@@ -7083,7 +8675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_dolphin_idle_water
     //% block="sound mob.dolphin.idle_water"
     export function mobDolphinIdleWater(): MCFunctionFields.SoundValue {
@@ -7091,7 +8683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_dolphin_jump
     //% block="sound mob.dolphin.jump"
     export function mobDolphinJump(): MCFunctionFields.SoundValue {
@@ -7099,7 +8691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_dolphin_play
     //% block="sound mob.dolphin.play"
     export function mobDolphinPlay(): MCFunctionFields.SoundValue {
@@ -7107,7 +8699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_dolphin_splash
     //% block="sound mob.dolphin.splash"
     export function mobDolphinSplash(): MCFunctionFields.SoundValue {
@@ -7115,11 +8707,19 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_dolphin_swim
     //% block="sound mob.dolphin.swim"
     export function mobDolphinSwim(): MCFunctionFields.SoundValue {
         return MCFunctionFields.sound("mob.dolphin.swim");
+    }
+
+    //% group="Registry"
+    //% weight=82
+    //% blockId=mcfunction_sound_registry_mob_drowned_converted_to_zombie
+    //% block="sound mob.drowned.converted_to_zombie"
+    export function mobDrownedConvertedToZombie(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.drowned.converted_to_zombie");
     }
 
     //% group="Registry"
@@ -7212,6 +8812,14 @@ namespace MCFunctionSoundLibrary {
 
     //% group="Registry"
     //% weight=70
+    //% blockId=mcfunction_sound_registry_mob_elderguardian_flop
+    //% block="sound mob.elderguardian.flop"
+    export function mobElderguardianFlop(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.elderguardian.flop");
+    }
+
+    //% group="Registry"
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_elderguardian_hit
     //% block="sound mob.elderguardian.hit"
     export function mobElderguardianHit(): MCFunctionFields.SoundValue {
@@ -7219,7 +8827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_elderguardian_idle
     //% block="sound mob.elderguardian.idle"
     export function mobElderguardianIdle(): MCFunctionFields.SoundValue {
@@ -7227,7 +8835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_enderdragon_death
     //% block="sound mob.enderdragon.death"
     export function mobEnderdragonDeath(): MCFunctionFields.SoundValue {
@@ -7235,7 +8843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_enderdragon_flap
     //% block="sound mob.enderdragon.flap"
     export function mobEnderdragonFlap(): MCFunctionFields.SoundValue {
@@ -7243,7 +8851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_enderdragon_growl
     //% block="sound mob.enderdragon.growl"
     export function mobEnderdragonGrowl(): MCFunctionFields.SoundValue {
@@ -7251,7 +8859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_enderdragon_hit
     //% block="sound mob.enderdragon.hit"
     export function mobEnderdragonHit(): MCFunctionFields.SoundValue {
@@ -7259,7 +8867,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=63
+    //% blockId=mcfunction_sound_registry_mob_enderman_portal
+    //% block="sound mob.enderman.portal"
+    export function mobEndermanPortal(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.enderman.portal");
+    }
+
+    //% group="Registry"
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_endermen_death
     //% block="sound mob.endermen.death"
     export function mobEndermenDeath(): MCFunctionFields.SoundValue {
@@ -7267,7 +8883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_endermen_hit
     //% block="sound mob.endermen.hit"
     export function mobEndermenHit(): MCFunctionFields.SoundValue {
@@ -7275,7 +8891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_endermen_idle
     //% block="sound mob.endermen.idle"
     export function mobEndermenIdle(): MCFunctionFields.SoundValue {
@@ -7283,7 +8899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_endermen_portal
     //% block="sound mob.endermen.portal"
     export function mobEndermenPortal(): MCFunctionFields.SoundValue {
@@ -7291,7 +8907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_endermen_scream
     //% block="sound mob.endermen.scream"
     export function mobEndermenScream(): MCFunctionFields.SoundValue {
@@ -7299,7 +8915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_endermen_stare
     //% block="sound mob.endermen.stare"
     export function mobEndermenStare(): MCFunctionFields.SoundValue {
@@ -7307,7 +8923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_endermite_hit
     //% block="sound mob.endermite.hit"
     export function mobEndermiteHit(): MCFunctionFields.SoundValue {
@@ -7315,7 +8931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_endermite_kill
     //% block="sound mob.endermite.kill"
     export function mobEndermiteKill(): MCFunctionFields.SoundValue {
@@ -7323,7 +8939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_endermite_say
     //% block="sound mob.endermite.say"
     export function mobEndermiteSay(): MCFunctionFields.SoundValue {
@@ -7331,7 +8947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_endermite_step
     //% block="sound mob.endermite.step"
     export function mobEndermiteStep(): MCFunctionFields.SoundValue {
@@ -7339,7 +8955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_evocation_fangs_attack
     //% block="sound mob.evocation_fangs.attack"
     export function mobEvocationFangsAttack(): MCFunctionFields.SoundValue {
@@ -7347,7 +8963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_ambient
     //% block="sound mob.evocation_illager.ambient"
     export function mobEvocationIllagerAmbient(): MCFunctionFields.SoundValue {
@@ -7355,7 +8971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_cast_spell
     //% block="sound mob.evocation_illager.cast_spell"
     export function mobEvocationIllagerCastSpell(): MCFunctionFields.SoundValue {
@@ -7363,7 +8979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_celebrate
     //% block="sound mob.evocation_illager.celebrate"
     export function mobEvocationIllagerCelebrate(): MCFunctionFields.SoundValue {
@@ -7371,7 +8987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_death
     //% block="sound mob.evocation_illager.death"
     export function mobEvocationIllagerDeath(): MCFunctionFields.SoundValue {
@@ -7379,7 +8995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_hurt
     //% block="sound mob.evocation_illager.hurt"
     export function mobEvocationIllagerHurt(): MCFunctionFields.SoundValue {
@@ -7387,7 +9003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_prepare_attack
     //% block="sound mob.evocation_illager.prepare_attack"
     export function mobEvocationIllagerPrepareAttack(): MCFunctionFields.SoundValue {
@@ -7395,7 +9011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_prepare_summon
     //% block="sound mob.evocation_illager.prepare_summon"
     export function mobEvocationIllagerPrepareSummon(): MCFunctionFields.SoundValue {
@@ -7403,7 +9019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_prepare_wololo
     //% block="sound mob.evocation_illager.prepare_wololo"
     export function mobEvocationIllagerPrepareWololo(): MCFunctionFields.SoundValue {
@@ -7411,7 +9027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_fish_death
     //% block="sound mob.fish.death"
     export function mobFishDeath(): MCFunctionFields.SoundValue {
@@ -7419,7 +9035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_fish_flop
     //% block="sound mob.fish.flop"
     export function mobFishFlop(): MCFunctionFields.SoundValue {
@@ -7427,7 +9043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_fish_hurt
     //% block="sound mob.fish.hurt"
     export function mobFishHurt(): MCFunctionFields.SoundValue {
@@ -7435,7 +9051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_fish_step
     //% block="sound mob.fish.step"
     export function mobFishStep(): MCFunctionFields.SoundValue {
@@ -7443,7 +9059,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_mob_fishing_bobber_splash
+    //% block="sound mob.fishing_bobber.splash"
+    export function mobFishingBobberSplash(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.fishing_bobber.splash");
+    }
+
+    //% group="Registry"
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_fox_aggro
     //% block="sound mob.fox.aggro"
     export function mobFoxAggro(): MCFunctionFields.SoundValue {
@@ -7451,7 +9075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_fox_ambient
     //% block="sound mob.fox.ambient"
     export function mobFoxAmbient(): MCFunctionFields.SoundValue {
@@ -7459,7 +9083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_fox_bite
     //% block="sound mob.fox.bite"
     export function mobFoxBite(): MCFunctionFields.SoundValue {
@@ -7467,7 +9091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_fox_death
     //% block="sound mob.fox.death"
     export function mobFoxDeath(): MCFunctionFields.SoundValue {
@@ -7475,7 +9099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_fox_eat
     //% block="sound mob.fox.eat"
     export function mobFoxEat(): MCFunctionFields.SoundValue {
@@ -7483,7 +9107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_fox_hurt
     //% block="sound mob.fox.hurt"
     export function mobFoxHurt(): MCFunctionFields.SoundValue {
@@ -7491,7 +9115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_fox_screech
     //% block="sound mob.fox.screech"
     export function mobFoxScreech(): MCFunctionFields.SoundValue {
@@ -7499,7 +9123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_fox_sleep
     //% block="sound mob.fox.sleep"
     export function mobFoxSleep(): MCFunctionFields.SoundValue {
@@ -7507,7 +9131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_fox_sniff
     //% block="sound mob.fox.sniff"
     export function mobFoxSniff(): MCFunctionFields.SoundValue {
@@ -7515,7 +9139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_fox_spit
     //% block="sound mob.fox.spit"
     export function mobFoxSpit(): MCFunctionFields.SoundValue {
@@ -7523,7 +9147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_frog_ambient
     //% block="sound mob.frog.ambient"
     export function mobFrogAmbient(): MCFunctionFields.SoundValue {
@@ -7531,7 +9155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_frog_death
     //% block="sound mob.frog.death"
     export function mobFrogDeath(): MCFunctionFields.SoundValue {
@@ -7539,7 +9163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_frog_eat
     //% block="sound mob.frog.eat"
     export function mobFrogEat(): MCFunctionFields.SoundValue {
@@ -7547,7 +9171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_frog_hurt
     //% block="sound mob.frog.hurt"
     export function mobFrogHurt(): MCFunctionFields.SoundValue {
@@ -7555,7 +9179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_frog_jump_to_block
     //% block="sound mob.frog.jump_to_block"
     export function mobFrogJumpToBlock(): MCFunctionFields.SoundValue {
@@ -7563,7 +9187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_frog_lay_spawn
     //% block="sound mob.frog.lay_spawn"
     export function mobFrogLaySpawn(): MCFunctionFields.SoundValue {
@@ -7571,7 +9195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_frog_step
     //% block="sound mob.frog.step"
     export function mobFrogStep(): MCFunctionFields.SoundValue {
@@ -7579,7 +9203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_frog_tongue
     //% block="sound mob.frog.tongue"
     export function mobFrogTongue(): MCFunctionFields.SoundValue {
@@ -7587,7 +9211,55 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_mob_frostbite_ambient
+    //% block="sound mob.frostbite.ambient"
+    export function mobFrostbiteAmbient(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.frostbite.ambient");
+    }
+
+    //% group="Registry"
+    //% weight=59
+    //% blockId=mcfunction_sound_registry_mob_frostbite_converted_to_zombie
+    //% block="sound mob.frostbite.converted_to_zombie"
+    export function mobFrostbiteConvertedToZombie(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.frostbite.converted_to_zombie");
+    }
+
+    //% group="Registry"
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_mob_frostbite_death
+    //% block="sound mob.frostbite.death"
+    export function mobFrostbiteDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.frostbite.death");
+    }
+
+    //% group="Registry"
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_mob_frostbite_hurt
+    //% block="sound mob.frostbite.hurt"
+    export function mobFrostbiteHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.frostbite.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_mob_frostbite_shoot
+    //% block="sound mob.frostbite.shoot"
+    export function mobFrostbiteShoot(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.frostbite.shoot");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_mob_frostbite_step
+    //% block="sound mob.frostbite.step"
+    export function mobFrostbiteStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.frostbite.step");
+    }
+
+    //% group="Registry"
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_ghast_affectionate_scream
     //% block="sound mob.ghast.affectionate_scream"
     export function mobGhastAffectionateScream(): MCFunctionFields.SoundValue {
@@ -7595,7 +9267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_ghast_charge
     //% block="sound mob.ghast.charge"
     export function mobGhastCharge(): MCFunctionFields.SoundValue {
@@ -7603,7 +9275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_ghast_death
     //% block="sound mob.ghast.death"
     export function mobGhastDeath(): MCFunctionFields.SoundValue {
@@ -7611,7 +9283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_ghast_fireball
     //% block="sound mob.ghast.fireball"
     export function mobGhastFireball(): MCFunctionFields.SoundValue {
@@ -7619,7 +9291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_ghast_moan
     //% block="sound mob.ghast.moan"
     export function mobGhastMoan(): MCFunctionFields.SoundValue {
@@ -7627,7 +9299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_ghast_scream
     //% block="sound mob.ghast.scream"
     export function mobGhastScream(): MCFunctionFields.SoundValue {
@@ -7635,7 +9307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_ghastling_ambient
     //% block="sound mob.ghastling.ambient"
     export function mobGhastlingAmbient(): MCFunctionFields.SoundValue {
@@ -7643,7 +9315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_ghastling_death
     //% block="sound mob.ghastling.death"
     export function mobGhastlingDeath(): MCFunctionFields.SoundValue {
@@ -7651,7 +9323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_ghastling_hurt
     //% block="sound mob.ghastling.hurt"
     export function mobGhastlingHurt(): MCFunctionFields.SoundValue {
@@ -7659,7 +9331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_ghastling_spawn
     //% block="sound mob.ghastling.spawn"
     export function mobGhastlingSpawn(): MCFunctionFields.SoundValue {
@@ -7667,7 +9339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_glow_squid_ambient
     //% block="sound mob.glow_squid.ambient"
     export function mobGlowSquidAmbient(): MCFunctionFields.SoundValue {
@@ -7675,7 +9347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_glow_squid_death
     //% block="sound mob.glow_squid.death"
     export function mobGlowSquidDeath(): MCFunctionFields.SoundValue {
@@ -7683,7 +9355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_glow_squid_hurt
     //% block="sound mob.glow_squid.hurt"
     export function mobGlowSquidHurt(): MCFunctionFields.SoundValue {
@@ -7691,7 +9363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_glow_squid_ink_squirt
     //% block="sound mob.glow_squid.ink_squirt"
     export function mobGlowSquidInkSquirt(): MCFunctionFields.SoundValue {
@@ -7699,7 +9371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_goat_ambient
     //% block="sound mob.goat.ambient"
     export function mobGoatAmbient(): MCFunctionFields.SoundValue {
@@ -7707,7 +9379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_goat_ambient_screamer
     //% block="sound mob.goat.ambient.screamer"
     export function mobGoatAmbientScreamer(): MCFunctionFields.SoundValue {
@@ -7715,7 +9387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_goat_death
     //% block="sound mob.goat.death"
     export function mobGoatDeath(): MCFunctionFields.SoundValue {
@@ -7723,7 +9395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_goat_death_screamer
     //% block="sound mob.goat.death.screamer"
     export function mobGoatDeathScreamer(): MCFunctionFields.SoundValue {
@@ -7731,7 +9403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_goat_eat
     //% block="sound mob.goat.eat"
     export function mobGoatEat(): MCFunctionFields.SoundValue {
@@ -7739,7 +9411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_goat_horn_break
     //% block="sound mob.goat.horn_break"
     export function mobGoatHornBreak(): MCFunctionFields.SoundValue {
@@ -7747,7 +9419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_goat_hurt
     //% block="sound mob.goat.hurt"
     export function mobGoatHurt(): MCFunctionFields.SoundValue {
@@ -7755,7 +9427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_goat_hurt_screamer
     //% block="sound mob.goat.hurt.screamer"
     export function mobGoatHurtScreamer(): MCFunctionFields.SoundValue {
@@ -7763,7 +9435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_goat_milk_screamer
     //% block="sound mob.goat.milk.screamer"
     export function mobGoatMilkScreamer(): MCFunctionFields.SoundValue {
@@ -7771,7 +9443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_goat_prepare_ram
     //% block="sound mob.goat.prepare_ram"
     export function mobGoatPrepareRam(): MCFunctionFields.SoundValue {
@@ -7779,7 +9451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_goat_prepare_ram_screamer
     //% block="sound mob.goat.prepare_ram.screamer"
     export function mobGoatPrepareRamScreamer(): MCFunctionFields.SoundValue {
@@ -7787,7 +9459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_goat_ram_impact
     //% block="sound mob.goat.ram_impact"
     export function mobGoatRamImpact(): MCFunctionFields.SoundValue {
@@ -7795,7 +9467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_goat_ram_impact_screamer
     //% block="sound mob.goat.ram_impact.screamer"
     export function mobGoatRamImpactScreamer(): MCFunctionFields.SoundValue {
@@ -7803,7 +9475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_goat_step
     //% block="sound mob.goat.step"
     export function mobGoatStep(): MCFunctionFields.SoundValue {
@@ -7811,7 +9483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_guardian_ambient
     //% block="sound mob.guardian.ambient"
     export function mobGuardianAmbient(): MCFunctionFields.SoundValue {
@@ -7819,7 +9491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_guardian_attack_loop
     //% block="sound mob.guardian.attack_loop"
     export function mobGuardianAttackLoop(): MCFunctionFields.SoundValue {
@@ -7827,7 +9499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_guardian_death
     //% block="sound mob.guardian.death"
     export function mobGuardianDeath(): MCFunctionFields.SoundValue {
@@ -7835,7 +9507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_guardian_flop
     //% block="sound mob.guardian.flop"
     export function mobGuardianFlop(): MCFunctionFields.SoundValue {
@@ -7843,7 +9515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_guardian_hit
     //% block="sound mob.guardian.hit"
     export function mobGuardianHit(): MCFunctionFields.SoundValue {
@@ -7851,7 +9523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_guardian_land_death
     //% block="sound mob.guardian.land_death"
     export function mobGuardianLandDeath(): MCFunctionFields.SoundValue {
@@ -7859,7 +9531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_guardian_land_hit
     //% block="sound mob.guardian.land_hit"
     export function mobGuardianLandHit(): MCFunctionFields.SoundValue {
@@ -7867,7 +9539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_guardian_land_idle
     //% block="sound mob.guardian.land_idle"
     export function mobGuardianLandIdle(): MCFunctionFields.SoundValue {
@@ -7875,7 +9547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_ambient
     //% block="sound mob.happy_ghast.ambient"
     export function mobHappyGhastAmbient(): MCFunctionFields.SoundValue {
@@ -7883,7 +9555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_death
     //% block="sound mob.happy_ghast.death"
     export function mobHappyGhastDeath(): MCFunctionFields.SoundValue {
@@ -7891,7 +9563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_goggles_down
     //% block="sound mob.happy_ghast.goggles_down"
     export function mobHappyGhastGogglesDown(): MCFunctionFields.SoundValue {
@@ -7899,7 +9571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_goggles_up
     //% block="sound mob.happy_ghast.goggles_up"
     export function mobHappyGhastGogglesUp(): MCFunctionFields.SoundValue {
@@ -7907,7 +9579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_harness_equip
     //% block="sound mob.happy_ghast.harness_equip"
     export function mobHappyGhastHarnessEquip(): MCFunctionFields.SoundValue {
@@ -7915,7 +9587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_harness_unequip
     //% block="sound mob.happy_ghast.harness_unequip"
     export function mobHappyGhastHarnessUnequip(): MCFunctionFields.SoundValue {
@@ -7923,7 +9595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_hurt
     //% block="sound mob.happy_ghast.hurt"
     export function mobHappyGhastHurt(): MCFunctionFields.SoundValue {
@@ -7931,7 +9603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_ride
     //% block="sound mob.happy_ghast.ride"
     export function mobHappyGhastRide(): MCFunctionFields.SoundValue {
@@ -7939,7 +9611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_hoglin_ambient
     //% block="sound mob.hoglin.ambient"
     export function mobHoglinAmbient(): MCFunctionFields.SoundValue {
@@ -7947,7 +9619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_hoglin_angry
     //% block="sound mob.hoglin.angry"
     export function mobHoglinAngry(): MCFunctionFields.SoundValue {
@@ -7955,7 +9627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_hoglin_attack
     //% block="sound mob.hoglin.attack"
     export function mobHoglinAttack(): MCFunctionFields.SoundValue {
@@ -7963,7 +9635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_hoglin_converted_to_zombified
     //% block="sound mob.hoglin.converted_to_zombified"
     export function mobHoglinConvertedToZombified(): MCFunctionFields.SoundValue {
@@ -7971,7 +9643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_hoglin_death
     //% block="sound mob.hoglin.death"
     export function mobHoglinDeath(): MCFunctionFields.SoundValue {
@@ -7979,7 +9651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_hoglin_howl
     //% block="sound mob.hoglin.howl"
     export function mobHoglinHowl(): MCFunctionFields.SoundValue {
@@ -7987,7 +9659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_hoglin_hurt
     //% block="sound mob.hoglin.hurt"
     export function mobHoglinHurt(): MCFunctionFields.SoundValue {
@@ -7995,7 +9667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_hoglin_retreat
     //% block="sound mob.hoglin.retreat"
     export function mobHoglinRetreat(): MCFunctionFields.SoundValue {
@@ -8003,7 +9675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_hoglin_step
     //% block="sound mob.hoglin.step"
     export function mobHoglinStep(): MCFunctionFields.SoundValue {
@@ -8011,7 +9683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_horse_angry
     //% block="sound mob.horse.angry"
     export function mobHorseAngry(): MCFunctionFields.SoundValue {
@@ -8019,7 +9691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_horse_armor
     //% block="sound mob.horse.armor"
     export function mobHorseArmor(): MCFunctionFields.SoundValue {
@@ -8027,7 +9699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_horse_breathe
     //% block="sound mob.horse.breathe"
     export function mobHorseBreathe(): MCFunctionFields.SoundValue {
@@ -8035,7 +9707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_horse_death
     //% block="sound mob.horse.death"
     export function mobHorseDeath(): MCFunctionFields.SoundValue {
@@ -8043,7 +9715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_angry
     //% block="sound mob.horse.donkey.angry"
     export function mobHorseDonkeyAngry(): MCFunctionFields.SoundValue {
@@ -8051,7 +9723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_death
     //% block="sound mob.horse.donkey.death"
     export function mobHorseDonkeyDeath(): MCFunctionFields.SoundValue {
@@ -8059,7 +9731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_hit
     //% block="sound mob.horse.donkey.hit"
     export function mobHorseDonkeyHit(): MCFunctionFields.SoundValue {
@@ -8067,7 +9739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_idle
     //% block="sound mob.horse.donkey.idle"
     export function mobHorseDonkeyIdle(): MCFunctionFields.SoundValue {
@@ -8075,7 +9747,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_mob_horse_donkey_jump
+    //% block="sound mob.horse.donkey.jump"
+    export function mobHorseDonkeyJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.horse.donkey.jump");
+    }
+
+    //% group="Registry"
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_horse_eat
     //% block="sound mob.horse.eat"
     export function mobHorseEat(): MCFunctionFields.SoundValue {
@@ -8083,7 +9763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_horse_gallop
     //% block="sound mob.horse.gallop"
     export function mobHorseGallop(): MCFunctionFields.SoundValue {
@@ -8091,7 +9771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_horse_hit
     //% block="sound mob.horse.hit"
     export function mobHorseHit(): MCFunctionFields.SoundValue {
@@ -8099,7 +9779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_horse_horse_armor_unequip
     //% block="sound mob.horse.horse_armor_unequip"
     export function mobHorseHorseArmorUnequip(): MCFunctionFields.SoundValue {
@@ -8107,7 +9787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_horse_idle
     //% block="sound mob.horse.idle"
     export function mobHorseIdle(): MCFunctionFields.SoundValue {
@@ -8115,7 +9795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_horse_jump
     //% block="sound mob.horse.jump"
     export function mobHorseJump(): MCFunctionFields.SoundValue {
@@ -8123,7 +9803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_horse_land
     //% block="sound mob.horse.land"
     export function mobHorseLand(): MCFunctionFields.SoundValue {
@@ -8131,7 +9811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_horse_leather
     //% block="sound mob.horse.leather"
     export function mobHorseLeather(): MCFunctionFields.SoundValue {
@@ -8139,7 +9819,47 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_mob_horse_mule_angry
+    //% block="sound mob.horse.mule.angry"
+    export function mobHorseMuleAngry(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.horse.mule.angry");
+    }
+
+    //% group="Registry"
+    //% weight=63
+    //% blockId=mcfunction_sound_registry_mob_horse_mule_death
+    //% block="sound mob.horse.mule.death"
+    export function mobHorseMuleDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.horse.mule.death");
+    }
+
+    //% group="Registry"
+    //% weight=62
+    //% blockId=mcfunction_sound_registry_mob_horse_mule_hurt
+    //% block="sound mob.horse.mule.hurt"
+    export function mobHorseMuleHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.horse.mule.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_mob_horse_mule_idle
+    //% block="sound mob.horse.mule.idle"
+    export function mobHorseMuleIdle(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.horse.mule.idle");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_mob_horse_mule_jump
+    //% block="sound mob.horse.mule.jump"
+    export function mobHorseMuleJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.horse.mule.jump");
+    }
+
+    //% group="Registry"
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_horse_skeleton_death
     //% block="sound mob.horse.skeleton.death"
     export function mobHorseSkeletonDeath(): MCFunctionFields.SoundValue {
@@ -8147,7 +9867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_horse_skeleton_hit
     //% block="sound mob.horse.skeleton.hit"
     export function mobHorseSkeletonHit(): MCFunctionFields.SoundValue {
@@ -8155,7 +9875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_horse_skeleton_idle
     //% block="sound mob.horse.skeleton.idle"
     export function mobHorseSkeletonIdle(): MCFunctionFields.SoundValue {
@@ -8163,7 +9883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_horse_soft
     //% block="sound mob.horse.soft"
     export function mobHorseSoft(): MCFunctionFields.SoundValue {
@@ -8171,7 +9891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_horse_wood
     //% block="sound mob.horse.wood"
     export function mobHorseWood(): MCFunctionFields.SoundValue {
@@ -8179,7 +9899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_horse_zombie_angry
     //% block="sound mob.horse.zombie.angry"
     export function mobHorseZombieAngry(): MCFunctionFields.SoundValue {
@@ -8187,7 +9907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_horse_zombie_death
     //% block="sound mob.horse.zombie.death"
     export function mobHorseZombieDeath(): MCFunctionFields.SoundValue {
@@ -8195,7 +9915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_horse_zombie_hit
     //% block="sound mob.horse.zombie.hit"
     export function mobHorseZombieHit(): MCFunctionFields.SoundValue {
@@ -8203,7 +9923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_horse_zombie_idle
     //% block="sound mob.horse.zombie.idle"
     export function mobHorseZombieIdle(): MCFunctionFields.SoundValue {
@@ -8211,7 +9931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_husk_ambient
     //% block="sound mob.husk.ambient"
     export function mobHuskAmbient(): MCFunctionFields.SoundValue {
@@ -8219,7 +9939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_husk_convert_to_zombie
     //% block="sound mob.husk.convert_to_zombie"
     export function mobHuskConvertToZombie(): MCFunctionFields.SoundValue {
@@ -8227,7 +9947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_husk_death
     //% block="sound mob.husk.death"
     export function mobHuskDeath(): MCFunctionFields.SoundValue {
@@ -8235,7 +9955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_husk_hurt
     //% block="sound mob.husk.hurt"
     export function mobHuskHurt(): MCFunctionFields.SoundValue {
@@ -8243,7 +9963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_husk_step
     //% block="sound mob.husk.step"
     export function mobHuskStep(): MCFunctionFields.SoundValue {
@@ -8251,7 +9971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_imitate_blaze
     //% block="sound mob.imitate.blaze"
     export function mobImitateBlaze(): MCFunctionFields.SoundValue {
@@ -8259,7 +9979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_imitate_bogged
     //% block="sound mob.imitate.bogged"
     export function mobImitateBogged(): MCFunctionFields.SoundValue {
@@ -8267,7 +9987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_imitate_breeze
     //% block="sound mob.imitate.breeze"
     export function mobImitateBreeze(): MCFunctionFields.SoundValue {
@@ -8275,7 +9995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_imitate_camel_husk
     //% block="sound mob.imitate.camel_husk"
     export function mobImitateCamelHusk(): MCFunctionFields.SoundValue {
@@ -8283,7 +10003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_imitate_creaking
     //% block="sound mob.imitate.creaking"
     export function mobImitateCreaking(): MCFunctionFields.SoundValue {
@@ -8291,7 +10011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_imitate_drowned
     //% block="sound mob.imitate.drowned"
     export function mobImitateDrowned(): MCFunctionFields.SoundValue {
@@ -8299,7 +10019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_imitate_elder_guardian
     //% block="sound mob.imitate.elder_guardian"
     export function mobImitateElderGuardian(): MCFunctionFields.SoundValue {
@@ -8307,7 +10027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_imitate_enderdragon
     //% block="sound mob.imitate.enderdragon"
     export function mobImitateEnderdragon(): MCFunctionFields.SoundValue {
@@ -8315,7 +10035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_imitate_endermen
     //% block="sound mob.imitate.endermen"
     export function mobImitateEndermen(): MCFunctionFields.SoundValue {
@@ -8323,7 +10043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_imitate_endermite
     //% block="sound mob.imitate.endermite"
     export function mobImitateEndermite(): MCFunctionFields.SoundValue {
@@ -8331,7 +10051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_imitate_evocation_illager
     //% block="sound mob.imitate.evocation_illager"
     export function mobImitateEvocationIllager(): MCFunctionFields.SoundValue {
@@ -8339,7 +10059,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_mob_imitate_frostbite
+    //% block="sound mob.imitate.frostbite"
+    export function mobImitateFrostbite(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.imitate.frostbite");
+    }
+
+    //% group="Registry"
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_imitate_ghast
     //% block="sound mob.imitate.ghast"
     export function mobImitateGhast(): MCFunctionFields.SoundValue {
@@ -8347,7 +10075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_imitate_guardian
     //% block="sound mob.imitate.guardian"
     export function mobImitateGuardian(): MCFunctionFields.SoundValue {
@@ -8355,7 +10083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_imitate_happy_ghast
     //% block="sound mob.imitate.happy_ghast"
     export function mobImitateHappyGhast(): MCFunctionFields.SoundValue {
@@ -8363,7 +10091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_imitate_husk
     //% block="sound mob.imitate.husk"
     export function mobImitateHusk(): MCFunctionFields.SoundValue {
@@ -8371,7 +10099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_imitate_magmacube
     //% block="sound mob.imitate.magmacube"
     export function mobImitateMagmacube(): MCFunctionFields.SoundValue {
@@ -8379,7 +10107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_imitate_parched
     //% block="sound mob.imitate.parched"
     export function mobImitateParched(): MCFunctionFields.SoundValue {
@@ -8387,7 +10115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_imitate_phantom
     //% block="sound mob.imitate.phantom"
     export function mobImitatePhantom(): MCFunctionFields.SoundValue {
@@ -8395,7 +10123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_imitate_pillager
     //% block="sound mob.imitate.pillager"
     export function mobImitatePillager(): MCFunctionFields.SoundValue {
@@ -8403,7 +10131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_imitate_polarbear
     //% block="sound mob.imitate.polarbear"
     export function mobImitatePolarbear(): MCFunctionFields.SoundValue {
@@ -8411,7 +10139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_imitate_ravager
     //% block="sound mob.imitate.ravager"
     export function mobImitateRavager(): MCFunctionFields.SoundValue {
@@ -8419,7 +10147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_imitate_shulker
     //% block="sound mob.imitate.shulker"
     export function mobImitateShulker(): MCFunctionFields.SoundValue {
@@ -8427,7 +10155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_imitate_silverfish
     //% block="sound mob.imitate.silverfish"
     export function mobImitateSilverfish(): MCFunctionFields.SoundValue {
@@ -8435,7 +10163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_imitate_skeleton
     //% block="sound mob.imitate.skeleton"
     export function mobImitateSkeleton(): MCFunctionFields.SoundValue {
@@ -8443,7 +10171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_imitate_slime
     //% block="sound mob.imitate.slime"
     export function mobImitateSlime(): MCFunctionFields.SoundValue {
@@ -8451,7 +10179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_imitate_spider
     //% block="sound mob.imitate.spider"
     export function mobImitateSpider(): MCFunctionFields.SoundValue {
@@ -8459,7 +10187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_imitate_stray
     //% block="sound mob.imitate.stray"
     export function mobImitateStray(): MCFunctionFields.SoundValue {
@@ -8467,7 +10195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_imitate_vex
     //% block="sound mob.imitate.vex"
     export function mobImitateVex(): MCFunctionFields.SoundValue {
@@ -8475,7 +10203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_imitate_vindicator
     //% block="sound mob.imitate.vindicator"
     export function mobImitateVindicator(): MCFunctionFields.SoundValue {
@@ -8483,7 +10211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_imitate_warden
     //% block="sound mob.imitate.warden"
     export function mobImitateWarden(): MCFunctionFields.SoundValue {
@@ -8491,7 +10219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_imitate_witch
     //% block="sound mob.imitate.witch"
     export function mobImitateWitch(): MCFunctionFields.SoundValue {
@@ -8499,7 +10227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_imitate_wither
     //% block="sound mob.imitate.wither"
     export function mobImitateWither(): MCFunctionFields.SoundValue {
@@ -8507,7 +10235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_imitate_wither_skeleton
     //% block="sound mob.imitate.wither_skeleton"
     export function mobImitateWitherSkeleton(): MCFunctionFields.SoundValue {
@@ -8515,7 +10243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_imitate_wolf
     //% block="sound mob.imitate.wolf"
     export function mobImitateWolf(): MCFunctionFields.SoundValue {
@@ -8523,7 +10251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_imitate_zoglin
     //% block="sound mob.imitate.zoglin"
     export function mobImitateZoglin(): MCFunctionFields.SoundValue {
@@ -8531,7 +10259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_imitate_zombie
     //% block="sound mob.imitate.zombie"
     export function mobImitateZombie(): MCFunctionFields.SoundValue {
@@ -8539,7 +10267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_imitate_zombie_villager
     //% block="sound mob.imitate.zombie_villager"
     export function mobImitateZombieVillager(): MCFunctionFields.SoundValue {
@@ -8547,7 +10275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_imitate_zombiepig
     //% block="sound mob.imitate.zombiepig"
     export function mobImitateZombiepig(): MCFunctionFields.SoundValue {
@@ -8555,7 +10283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_irongolem_crack
     //% block="sound mob.irongolem.crack"
     export function mobIrongolemCrack(): MCFunctionFields.SoundValue {
@@ -8563,7 +10291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_irongolem_death
     //% block="sound mob.irongolem.death"
     export function mobIrongolemDeath(): MCFunctionFields.SoundValue {
@@ -8571,7 +10299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_irongolem_hit
     //% block="sound mob.irongolem.hit"
     export function mobIrongolemHit(): MCFunctionFields.SoundValue {
@@ -8579,7 +10307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_irongolem_repair
     //% block="sound mob.irongolem.repair"
     export function mobIrongolemRepair(): MCFunctionFields.SoundValue {
@@ -8587,7 +10315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_irongolem_throw
     //% block="sound mob.irongolem.throw"
     export function mobIrongolemThrow(): MCFunctionFields.SoundValue {
@@ -8595,7 +10323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_irongolem_walk
     //% block="sound mob.irongolem.walk"
     export function mobIrongolemWalk(): MCFunctionFields.SoundValue {
@@ -8603,7 +10331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_llama_angry
     //% block="sound mob.llama.angry"
     export function mobLlamaAngry(): MCFunctionFields.SoundValue {
@@ -8611,7 +10339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_llama_carpet_unequip
     //% block="sound mob.llama.carpet_unequip"
     export function mobLlamaCarpetUnequip(): MCFunctionFields.SoundValue {
@@ -8619,7 +10347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_llama_death
     //% block="sound mob.llama.death"
     export function mobLlamaDeath(): MCFunctionFields.SoundValue {
@@ -8627,7 +10355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_llama_eat
     //% block="sound mob.llama.eat"
     export function mobLlamaEat(): MCFunctionFields.SoundValue {
@@ -8635,7 +10363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_llama_hurt
     //% block="sound mob.llama.hurt"
     export function mobLlamaHurt(): MCFunctionFields.SoundValue {
@@ -8643,7 +10371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_llama_idle
     //% block="sound mob.llama.idle"
     export function mobLlamaIdle(): MCFunctionFields.SoundValue {
@@ -8651,7 +10379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_llama_spit
     //% block="sound mob.llama.spit"
     export function mobLlamaSpit(): MCFunctionFields.SoundValue {
@@ -8659,7 +10387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_llama_step
     //% block="sound mob.llama.step"
     export function mobLlamaStep(): MCFunctionFields.SoundValue {
@@ -8667,7 +10395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_llama_swag
     //% block="sound mob.llama.swag"
     export function mobLlamaSwag(): MCFunctionFields.SoundValue {
@@ -8675,7 +10403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_magmacube_big
     //% block="sound mob.magmacube.big"
     export function mobMagmacubeBig(): MCFunctionFields.SoundValue {
@@ -8683,7 +10411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_magmacube_jump
     //% block="sound mob.magmacube.jump"
     export function mobMagmacubeJump(): MCFunctionFields.SoundValue {
@@ -8691,7 +10419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_magmacube_small
     //% block="sound mob.magmacube.small"
     export function mobMagmacubeSmall(): MCFunctionFields.SoundValue {
@@ -8699,7 +10427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_mini_pig_death
     //% block="sound mob.mini_pig.death"
     export function mobMiniPigDeath(): MCFunctionFields.SoundValue {
@@ -8707,7 +10435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_mini_pig_eat
     //% block="sound mob.mini_pig.eat"
     export function mobMiniPigEat(): MCFunctionFields.SoundValue {
@@ -8715,7 +10443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_mini_pig_hurt
     //% block="sound mob.mini_pig.hurt"
     export function mobMiniPigHurt(): MCFunctionFields.SoundValue {
@@ -8723,7 +10451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_mini_pig_say
     //% block="sound mob.mini_pig.say"
     export function mobMiniPigSay(): MCFunctionFields.SoundValue {
@@ -8731,7 +10459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_moody_cow_death
     //% block="sound mob.moody_cow.death"
     export function mobMoodyCowDeath(): MCFunctionFields.SoundValue {
@@ -8739,7 +10467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_moody_cow_hurt
     //% block="sound mob.moody_cow.hurt"
     export function mobMoodyCowHurt(): MCFunctionFields.SoundValue {
@@ -8747,7 +10475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_moody_cow_say
     //% block="sound mob.moody_cow.say"
     export function mobMoodyCowSay(): MCFunctionFields.SoundValue {
@@ -8755,7 +10483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_mooshroom_convert
     //% block="sound mob.mooshroom.convert"
     export function mobMooshroomConvert(): MCFunctionFields.SoundValue {
@@ -8763,7 +10491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_mooshroom_eat
     //% block="sound mob.mooshroom.eat"
     export function mobMooshroomEat(): MCFunctionFields.SoundValue {
@@ -8771,7 +10499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_mooshroom_suspicious_milk
     //% block="sound mob.mooshroom.suspicious_milk"
     export function mobMooshroomSuspiciousMilk(): MCFunctionFields.SoundValue {
@@ -8779,7 +10507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_nautilus_ambient
     //% block="sound mob.nautilus.ambient"
     export function mobNautilusAmbient(): MCFunctionFields.SoundValue {
@@ -8787,7 +10515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_nautilus_ambient_in_water
     //% block="sound mob.nautilus.ambient.in.water"
     export function mobNautilusAmbientInWater(): MCFunctionFields.SoundValue {
@@ -8795,7 +10523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_nautilus_armor_unequip
     //% block="sound mob.nautilus.armor_unequip"
     export function mobNautilusArmorUnequip(): MCFunctionFields.SoundValue {
@@ -8803,7 +10531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_nautilus_dash
     //% block="sound mob.nautilus.dash"
     export function mobNautilusDash(): MCFunctionFields.SoundValue {
@@ -8811,7 +10539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_nautilus_dash_ready
     //% block="sound mob.nautilus.dash_ready"
     export function mobNautilusDashReady(): MCFunctionFields.SoundValue {
@@ -8819,7 +10547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_nautilus_death
     //% block="sound mob.nautilus.death"
     export function mobNautilusDeath(): MCFunctionFields.SoundValue {
@@ -8827,7 +10555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_nautilus_death_in_water
     //% block="sound mob.nautilus.death.in.water"
     export function mobNautilusDeathInWater(): MCFunctionFields.SoundValue {
@@ -8835,7 +10563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_nautilus_eat
     //% block="sound mob.nautilus.eat"
     export function mobNautilusEat(): MCFunctionFields.SoundValue {
@@ -8843,7 +10571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_nautilus_hurt
     //% block="sound mob.nautilus.hurt"
     export function mobNautilusHurt(): MCFunctionFields.SoundValue {
@@ -8851,7 +10579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_nautilus_hurt_in_water
     //% block="sound mob.nautilus.hurt.in.water"
     export function mobNautilusHurtInWater(): MCFunctionFields.SoundValue {
@@ -8859,7 +10587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_nautilus_nautilus_saddle
     //% block="sound mob.nautilus.nautilus_saddle"
     export function mobNautilusNautilusSaddle(): MCFunctionFields.SoundValue {
@@ -8867,7 +10595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_nautilus_ride
     //% block="sound mob.nautilus.ride"
     export function mobNautilusRide(): MCFunctionFields.SoundValue {
@@ -8875,7 +10603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_nautilus_saddle
     //% block="sound mob.nautilus.saddle"
     export function mobNautilusSaddle(): MCFunctionFields.SoundValue {
@@ -8883,7 +10611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_nautilus_saddle_underwater
     //% block="sound mob.nautilus.saddle_underwater"
     export function mobNautilusSaddleUnderwater(): MCFunctionFields.SoundValue {
@@ -8891,7 +10619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_nautilus_swim
     //% block="sound mob.nautilus.swim"
     export function mobNautilusSwim(): MCFunctionFields.SoundValue {
@@ -8899,7 +10627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_ocelot_death
     //% block="sound mob.ocelot.death"
     export function mobOcelotDeath(): MCFunctionFields.SoundValue {
@@ -8907,7 +10635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_ocelot_idle
     //% block="sound mob.ocelot.idle"
     export function mobOcelotIdle(): MCFunctionFields.SoundValue {
@@ -8915,95 +10643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
-    //% blockId=mcfunction_sound_registry_mob_panda_bite
-    //% block="sound mob.panda.bite"
-    export function mobPandaBite(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.bite");
-    }
-
-    //% group="Registry"
-    //% weight=56
-    //% blockId=mcfunction_sound_registry_mob_panda_cant_breed
-    //% block="sound mob.panda.cant_breed"
-    export function mobPandaCantBreed(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.cant_breed");
-    }
-
-    //% group="Registry"
-    //% weight=55
-    //% blockId=mcfunction_sound_registry_mob_panda_death
-    //% block="sound mob.panda.death"
-    export function mobPandaDeath(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.death");
-    }
-
-    //% group="Registry"
-    //% weight=54
-    //% blockId=mcfunction_sound_registry_mob_panda_eat
-    //% block="sound mob.panda.eat"
-    export function mobPandaEat(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.eat");
-    }
-
-    //% group="Registry"
-    //% weight=53
-    //% blockId=mcfunction_sound_registry_mob_panda_hurt
-    //% block="sound mob.panda.hurt"
-    export function mobPandaHurt(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.hurt");
-    }
-
-    //% group="Registry"
-    //% weight=52
-    //% blockId=mcfunction_sound_registry_mob_panda_idle
-    //% block="sound mob.panda.idle"
-    export function mobPandaIdle(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.idle");
-    }
-
-    //% group="Registry"
-    //% weight=51
-    //% blockId=mcfunction_sound_registry_mob_panda_idle_aggressive
-    //% block="sound mob.panda.idle.aggressive"
-    export function mobPandaIdleAggressive(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.idle.aggressive");
-    }
-
-    //% group="Registry"
-    //% weight=90
-    //% blockId=mcfunction_sound_registry_mob_panda_idle_worried
-    //% block="sound mob.panda.idle.worried"
-    export function mobPandaIdleWorried(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.idle.worried");
-    }
-
-    //% group="Registry"
-    //% weight=89
-    //% blockId=mcfunction_sound_registry_mob_panda_presneeze
-    //% block="sound mob.panda.presneeze"
-    export function mobPandaPresneeze(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.presneeze");
-    }
-
-    //% group="Registry"
-    //% weight=88
-    //% blockId=mcfunction_sound_registry_mob_panda_sneeze
-    //% block="sound mob.panda.sneeze"
-    export function mobPandaSneeze(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.sneeze");
-    }
-
-    //% group="Registry"
-    //% weight=87
-    //% blockId=mcfunction_sound_registry_mob_panda_step
-    //% block="sound mob.panda.step"
-    export function mobPandaStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.panda.step");
-    }
-
-    //% group="Registry"
-    //% weight=86
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_panda_baby_idle
     //% block="sound mob.panda_baby.idle"
     export function mobPandaBabyIdle(): MCFunctionFields.SoundValue {
@@ -9011,7 +10651,95 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_mob_panda_bite
+    //% block="sound mob.panda.bite"
+    export function mobPandaBite(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.bite");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_mob_panda_cant_breed
+    //% block="sound mob.panda.cant_breed"
+    export function mobPandaCantBreed(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.cant_breed");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_mob_panda_death
+    //% block="sound mob.panda.death"
+    export function mobPandaDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.death");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_mob_panda_eat
+    //% block="sound mob.panda.eat"
+    export function mobPandaEat(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.eat");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_mob_panda_hurt
+    //% block="sound mob.panda.hurt"
+    export function mobPandaHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_mob_panda_idle
+    //% block="sound mob.panda.idle"
+    export function mobPandaIdle(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.idle");
+    }
+
+    //% group="Registry"
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_mob_panda_idle_aggressive
+    //% block="sound mob.panda.idle.aggressive"
+    export function mobPandaIdleAggressive(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.idle.aggressive");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_mob_panda_idle_worried
+    //% block="sound mob.panda.idle.worried"
+    export function mobPandaIdleWorried(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.idle.worried");
+    }
+
+    //% group="Registry"
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_mob_panda_presneeze
+    //% block="sound mob.panda.presneeze"
+    export function mobPandaPresneeze(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.presneeze");
+    }
+
+    //% group="Registry"
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_mob_panda_sneeze
+    //% block="sound mob.panda.sneeze"
+    export function mobPandaSneeze(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.sneeze");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_mob_panda_step
+    //% block="sound mob.panda.step"
+    export function mobPandaStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.panda.step");
+    }
+
+    //% group="Registry"
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_parched_ambient
     //% block="sound mob.parched.ambient"
     export function mobParchedAmbient(): MCFunctionFields.SoundValue {
@@ -9019,7 +10747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_parched_death
     //% block="sound mob.parched.death"
     export function mobParchedDeath(): MCFunctionFields.SoundValue {
@@ -9027,7 +10755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_parched_hurt
     //% block="sound mob.parched.hurt"
     export function mobParchedHurt(): MCFunctionFields.SoundValue {
@@ -9035,7 +10763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_parched_step
     //% block="sound mob.parched.step"
     export function mobParchedStep(): MCFunctionFields.SoundValue {
@@ -9043,7 +10771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_parrot_death
     //% block="sound mob.parrot.death"
     export function mobParrotDeath(): MCFunctionFields.SoundValue {
@@ -9051,7 +10779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_parrot_eat
     //% block="sound mob.parrot.eat"
     export function mobParrotEat(): MCFunctionFields.SoundValue {
@@ -9059,7 +10787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_parrot_fly
     //% block="sound mob.parrot.fly"
     export function mobParrotFly(): MCFunctionFields.SoundValue {
@@ -9067,7 +10795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_parrot_hurt
     //% block="sound mob.parrot.hurt"
     export function mobParrotHurt(): MCFunctionFields.SoundValue {
@@ -9075,7 +10803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_parrot_idle
     //% block="sound mob.parrot.idle"
     export function mobParrotIdle(): MCFunctionFields.SoundValue {
@@ -9083,7 +10811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_parrot_imitate_creaking
     //% block="sound mob.parrot.imitate_creaking"
     export function mobParrotImitateCreaking(): MCFunctionFields.SoundValue {
@@ -9091,7 +10819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_parrot_step
     //% block="sound mob.parrot.step"
     export function mobParrotStep(): MCFunctionFields.SoundValue {
@@ -9099,7 +10827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_pause_growth
     //% block="sound mob.pause_growth"
     export function mobPauseGrowth(): MCFunctionFields.SoundValue {
@@ -9107,7 +10835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_phantom_bite
     //% block="sound mob.phantom.bite"
     export function mobPhantomBite(): MCFunctionFields.SoundValue {
@@ -9115,7 +10843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_phantom_death
     //% block="sound mob.phantom.death"
     export function mobPhantomDeath(): MCFunctionFields.SoundValue {
@@ -9123,7 +10851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_phantom_flap
     //% block="sound mob.phantom.flap"
     export function mobPhantomFlap(): MCFunctionFields.SoundValue {
@@ -9131,7 +10859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_phantom_hurt
     //% block="sound mob.phantom.hurt"
     export function mobPhantomHurt(): MCFunctionFields.SoundValue {
@@ -9139,7 +10867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_phantom_idle
     //% block="sound mob.phantom.idle"
     export function mobPhantomIdle(): MCFunctionFields.SoundValue {
@@ -9147,7 +10875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_phantom_swoop
     //% block="sound mob.phantom.swoop"
     export function mobPhantomSwoop(): MCFunctionFields.SoundValue {
@@ -9155,7 +10883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_picky_chicken_death
     //% block="sound mob.picky_chicken.death"
     export function mobPickyChickenDeath(): MCFunctionFields.SoundValue {
@@ -9163,7 +10891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_picky_chicken_hurt
     //% block="sound mob.picky_chicken.hurt"
     export function mobPickyChickenHurt(): MCFunctionFields.SoundValue {
@@ -9171,7 +10899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_picky_chicken_say
     //% block="sound mob.picky_chicken.say"
     export function mobPickyChickenSay(): MCFunctionFields.SoundValue {
@@ -9179,7 +10907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_pig_boost
     //% block="sound mob.pig.boost"
     export function mobPigBoost(): MCFunctionFields.SoundValue {
@@ -9187,7 +10915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_pig_death
     //% block="sound mob.pig.death"
     export function mobPigDeath(): MCFunctionFields.SoundValue {
@@ -9195,7 +10923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_pig_eat
     //% block="sound mob.pig.eat"
     export function mobPigEat(): MCFunctionFields.SoundValue {
@@ -9203,7 +10931,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=85
+    //% blockId=mcfunction_sound_registry_mob_pig_hurt
+    //% block="sound mob.pig.hurt"
+    export function mobPigHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.pig.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_pig_say
     //% block="sound mob.pig.say"
     export function mobPigSay(): MCFunctionFields.SoundValue {
@@ -9211,7 +10947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_pig_step
     //% block="sound mob.pig.step"
     export function mobPigStep(): MCFunctionFields.SoundValue {
@@ -9219,87 +10955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
-    //% blockId=mcfunction_sound_registry_mob_piglin_admiring_item
-    //% block="sound mob.piglin.admiring_item"
-    export function mobPiglinAdmiringItem(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.admiring_item");
-    }
-
-    //% group="Registry"
-    //% weight=58
-    //% blockId=mcfunction_sound_registry_mob_piglin_ambient
-    //% block="sound mob.piglin.ambient"
-    export function mobPiglinAmbient(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.ambient");
-    }
-
-    //% group="Registry"
-    //% weight=57
-    //% blockId=mcfunction_sound_registry_mob_piglin_angry
-    //% block="sound mob.piglin.angry"
-    export function mobPiglinAngry(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.angry");
-    }
-
-    //% group="Registry"
-    //% weight=56
-    //% blockId=mcfunction_sound_registry_mob_piglin_celebrate
-    //% block="sound mob.piglin.celebrate"
-    export function mobPiglinCelebrate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.celebrate");
-    }
-
-    //% group="Registry"
-    //% weight=55
-    //% blockId=mcfunction_sound_registry_mob_piglin_converted_to_zombified
-    //% block="sound mob.piglin.converted_to_zombified"
-    export function mobPiglinConvertedToZombified(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.converted_to_zombified");
-    }
-
-    //% group="Registry"
-    //% weight=54
-    //% blockId=mcfunction_sound_registry_mob_piglin_death
-    //% block="sound mob.piglin.death"
-    export function mobPiglinDeath(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.death");
-    }
-
-    //% group="Registry"
-    //% weight=53
-    //% blockId=mcfunction_sound_registry_mob_piglin_hurt
-    //% block="sound mob.piglin.hurt"
-    export function mobPiglinHurt(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.hurt");
-    }
-
-    //% group="Registry"
-    //% weight=52
-    //% blockId=mcfunction_sound_registry_mob_piglin_jealous
-    //% block="sound mob.piglin.jealous"
-    export function mobPiglinJealous(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.jealous");
-    }
-
-    //% group="Registry"
-    //% weight=51
-    //% blockId=mcfunction_sound_registry_mob_piglin_retreat
-    //% block="sound mob.piglin.retreat"
-    export function mobPiglinRetreat(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.retreat");
-    }
-
-    //% group="Registry"
-    //% weight=90
-    //% blockId=mcfunction_sound_registry_mob_piglin_step
-    //% block="sound mob.piglin.step"
-    export function mobPiglinStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.piglin.step");
-    }
-
-    //% group="Registry"
-    //% weight=89
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_ambient
     //% block="sound mob.piglin_brute.ambient"
     export function mobPiglinBruteAmbient(): MCFunctionFields.SoundValue {
@@ -9307,7 +10963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_angry
     //% block="sound mob.piglin_brute.angry"
     export function mobPiglinBruteAngry(): MCFunctionFields.SoundValue {
@@ -9315,7 +10971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_converted_to_zombified
     //% block="sound mob.piglin_brute.converted_to_zombified"
     export function mobPiglinBruteConvertedToZombified(): MCFunctionFields.SoundValue {
@@ -9323,7 +10979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_death
     //% block="sound mob.piglin_brute.death"
     export function mobPiglinBruteDeath(): MCFunctionFields.SoundValue {
@@ -9331,7 +10987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_hurt
     //% block="sound mob.piglin_brute.hurt"
     export function mobPiglinBruteHurt(): MCFunctionFields.SoundValue {
@@ -9339,7 +10995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_step
     //% block="sound mob.piglin_brute.step"
     export function mobPiglinBruteStep(): MCFunctionFields.SoundValue {
@@ -9347,7 +11003,87 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_mob_piglin_admiring_item
+    //% block="sound mob.piglin.admiring_item"
+    export function mobPiglinAdmiringItem(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.admiring_item");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_mob_piglin_ambient
+    //% block="sound mob.piglin.ambient"
+    export function mobPiglinAmbient(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.ambient");
+    }
+
+    //% group="Registry"
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_mob_piglin_angry
+    //% block="sound mob.piglin.angry"
+    export function mobPiglinAngry(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.angry");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_mob_piglin_celebrate
+    //% block="sound mob.piglin.celebrate"
+    export function mobPiglinCelebrate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.celebrate");
+    }
+
+    //% group="Registry"
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_mob_piglin_converted_to_zombified
+    //% block="sound mob.piglin.converted_to_zombified"
+    export function mobPiglinConvertedToZombified(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.converted_to_zombified");
+    }
+
+    //% group="Registry"
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_mob_piglin_death
+    //% block="sound mob.piglin.death"
+    export function mobPiglinDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.death");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_mob_piglin_hurt
+    //% block="sound mob.piglin.hurt"
+    export function mobPiglinHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_mob_piglin_jealous
+    //% block="sound mob.piglin.jealous"
+    export function mobPiglinJealous(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.jealous");
+    }
+
+    //% group="Registry"
+    //% weight=68
+    //% blockId=mcfunction_sound_registry_mob_piglin_retreat
+    //% block="sound mob.piglin.retreat"
+    export function mobPiglinRetreat(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.retreat");
+    }
+
+    //% group="Registry"
+    //% weight=67
+    //% blockId=mcfunction_sound_registry_mob_piglin_step
+    //% block="sound mob.piglin.step"
+    export function mobPiglinStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.piglin.step");
+    }
+
+    //% group="Registry"
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_pillager_celebrate
     //% block="sound mob.pillager.celebrate"
     export function mobPillagerCelebrate(): MCFunctionFields.SoundValue {
@@ -9355,7 +11091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_pillager_death
     //% block="sound mob.pillager.death"
     export function mobPillagerDeath(): MCFunctionFields.SoundValue {
@@ -9363,7 +11099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_pillager_hurt
     //% block="sound mob.pillager.hurt"
     export function mobPillagerHurt(): MCFunctionFields.SoundValue {
@@ -9371,7 +11107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_pillager_idle
     //% block="sound mob.pillager.idle"
     export function mobPillagerIdle(): MCFunctionFields.SoundValue {
@@ -9379,7 +11115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_player_hurt_drown
     //% block="sound mob.player.hurt_drown"
     export function mobPlayerHurtDrown(): MCFunctionFields.SoundValue {
@@ -9387,7 +11123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_player_hurt_freeze
     //% block="sound mob.player.hurt_freeze"
     export function mobPlayerHurtFreeze(): MCFunctionFields.SoundValue {
@@ -9395,7 +11131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_player_hurt_on_fire
     //% block="sound mob.player.hurt_on_fire"
     export function mobPlayerHurtOnFire(): MCFunctionFields.SoundValue {
@@ -9403,47 +11139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
-    //% blockId=mcfunction_sound_registry_mob_polarbear_death
-    //% block="sound mob.polarbear.death"
-    export function mobPolarbearDeath(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.polarbear.death");
-    }
-
-    //% group="Registry"
-    //% weight=75
-    //% blockId=mcfunction_sound_registry_mob_polarbear_hurt
-    //% block="sound mob.polarbear.hurt"
-    export function mobPolarbearHurt(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.polarbear.hurt");
-    }
-
-    //% group="Registry"
-    //% weight=74
-    //% blockId=mcfunction_sound_registry_mob_polarbear_idle
-    //% block="sound mob.polarbear.idle"
-    export function mobPolarbearIdle(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.polarbear.idle");
-    }
-
-    //% group="Registry"
-    //% weight=73
-    //% blockId=mcfunction_sound_registry_mob_polarbear_step
-    //% block="sound mob.polarbear.step"
-    export function mobPolarbearStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.polarbear.step");
-    }
-
-    //% group="Registry"
-    //% weight=72
-    //% blockId=mcfunction_sound_registry_mob_polarbear_warning
-    //% block="sound mob.polarbear.warning"
-    export function mobPolarbearWarning(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.polarbear.warning");
-    }
-
-    //% group="Registry"
-    //% weight=71
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_polarbear_baby_idle
     //% block="sound mob.polarbear_baby.idle"
     export function mobPolarbearBabyIdle(): MCFunctionFields.SoundValue {
@@ -9451,7 +11147,71 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_mob_polarbear_death
+    //% block="sound mob.polarbear.death"
+    export function mobPolarbearDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.polarbear.death");
+    }
+
+    //% group="Registry"
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_mob_polarbear_hurt
+    //% block="sound mob.polarbear.hurt"
+    export function mobPolarbearHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.polarbear.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_mob_polarbear_idle
+    //% block="sound mob.polarbear.idle"
+    export function mobPolarbearIdle(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.polarbear.idle");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_mob_polarbear_step
+    //% block="sound mob.polarbear.step"
+    export function mobPolarbearStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.polarbear.step");
+    }
+
+    //% group="Registry"
+    //% weight=54
+    //% blockId=mcfunction_sound_registry_mob_polarbear_warning
+    //% block="sound mob.polarbear.warning"
+    export function mobPolarbearWarning(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.polarbear.warning");
+    }
+
+    //% group="Registry"
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_mob_puffer_fish_death
+    //% block="sound mob.puffer_fish.death"
+    export function mobPufferFishDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.puffer_fish.death");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_mob_puffer_fish_flop
+    //% block="sound mob.puffer_fish.flop"
+    export function mobPufferFishFlop(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.puffer_fish.flop");
+    }
+
+    //% group="Registry"
+    //% weight=51
+    //% blockId=mcfunction_sound_registry_mob_puffer_fish_hurt
+    //% block="sound mob.puffer_fish.hurt"
+    export function mobPufferFishHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.puffer_fish.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_rabbit_death
     //% block="sound mob.rabbit.death"
     export function mobRabbitDeath(): MCFunctionFields.SoundValue {
@@ -9459,7 +11219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_rabbit_hop
     //% block="sound mob.rabbit.hop"
     export function mobRabbitHop(): MCFunctionFields.SoundValue {
@@ -9467,7 +11227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_rabbit_hurt
     //% block="sound mob.rabbit.hurt"
     export function mobRabbitHurt(): MCFunctionFields.SoundValue {
@@ -9475,7 +11235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_rabbit_idle
     //% block="sound mob.rabbit.idle"
     export function mobRabbitIdle(): MCFunctionFields.SoundValue {
@@ -9483,7 +11243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_ravager_ambient
     //% block="sound mob.ravager.ambient"
     export function mobRavagerAmbient(): MCFunctionFields.SoundValue {
@@ -9491,7 +11251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_ravager_bite
     //% block="sound mob.ravager.bite"
     export function mobRavagerBite(): MCFunctionFields.SoundValue {
@@ -9499,7 +11259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_ravager_celebrate
     //% block="sound mob.ravager.celebrate"
     export function mobRavagerCelebrate(): MCFunctionFields.SoundValue {
@@ -9507,7 +11267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_ravager_death
     //% block="sound mob.ravager.death"
     export function mobRavagerDeath(): MCFunctionFields.SoundValue {
@@ -9515,7 +11275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_ravager_hurt
     //% block="sound mob.ravager.hurt"
     export function mobRavagerHurt(): MCFunctionFields.SoundValue {
@@ -9523,7 +11283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_ravager_roar
     //% block="sound mob.ravager.roar"
     export function mobRavagerRoar(): MCFunctionFields.SoundValue {
@@ -9531,7 +11291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_ravager_step
     //% block="sound mob.ravager.step"
     export function mobRavagerStep(): MCFunctionFields.SoundValue {
@@ -9539,7 +11299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_ravager_stun
     //% block="sound mob.ravager.stun"
     export function mobRavagerStun(): MCFunctionFields.SoundValue {
@@ -9547,7 +11307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_reset_growth
     //% block="sound mob.reset_growth"
     export function mobResetGrowth(): MCFunctionFields.SoundValue {
@@ -9555,7 +11315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_royal_cat_ambient
     //% block="sound mob.royal_cat.ambient"
     export function mobRoyalCatAmbient(): MCFunctionFields.SoundValue {
@@ -9563,7 +11323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_royal_cat_death
     //% block="sound mob.royal_cat.death"
     export function mobRoyalCatDeath(): MCFunctionFields.SoundValue {
@@ -9571,7 +11331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_royal_cat_hurt
     //% block="sound mob.royal_cat.hurt"
     export function mobRoyalCatHurt(): MCFunctionFields.SoundValue {
@@ -9579,7 +11339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_royal_cat_purreow
     //% block="sound mob.royal_cat.purreow"
     export function mobRoyalCatPurreow(): MCFunctionFields.SoundValue {
@@ -9587,7 +11347,47 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_mob_salmon_death
+    //% block="sound mob.salmon.death"
+    export function mobSalmonDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.salmon.death");
+    }
+
+    //% group="Registry"
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_mob_salmon_flop
+    //% block="sound mob.salmon.flop"
+    export function mobSalmonFlop(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.salmon.flop");
+    }
+
+    //% group="Registry"
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_mob_salmon_hurt
+    //% block="sound mob.salmon.hurt"
+    export function mobSalmonHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.salmon.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_mob_sheep_death
+    //% block="sound mob.sheep.death"
+    export function mobSheepDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.sheep.death");
+    }
+
+    //% group="Registry"
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_mob_sheep_hurt
+    //% block="sound mob.sheep.hurt"
+    export function mobSheepHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.sheep.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_sheep_say
     //% block="sound mob.sheep.say"
     export function mobSheepSay(): MCFunctionFields.SoundValue {
@@ -9595,7 +11395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_sheep_shear
     //% block="sound mob.sheep.shear"
     export function mobSheepShear(): MCFunctionFields.SoundValue {
@@ -9603,7 +11403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_sheep_step
     //% block="sound mob.sheep.step"
     export function mobSheepStep(): MCFunctionFields.SoundValue {
@@ -9611,7 +11411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_shulker_ambient
     //% block="sound mob.shulker.ambient"
     export function mobShulkerAmbient(): MCFunctionFields.SoundValue {
@@ -9619,7 +11419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_shulker_bullet_hit
     //% block="sound mob.shulker.bullet.hit"
     export function mobShulkerBulletHit(): MCFunctionFields.SoundValue {
@@ -9627,7 +11427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_shulker_close
     //% block="sound mob.shulker.close"
     export function mobShulkerClose(): MCFunctionFields.SoundValue {
@@ -9635,7 +11435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_shulker_close_hurt
     //% block="sound mob.shulker.close.hurt"
     export function mobShulkerCloseHurt(): MCFunctionFields.SoundValue {
@@ -9643,7 +11443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_shulker_death
     //% block="sound mob.shulker.death"
     export function mobShulkerDeath(): MCFunctionFields.SoundValue {
@@ -9651,7 +11451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_shulker_hurt
     //% block="sound mob.shulker.hurt"
     export function mobShulkerHurt(): MCFunctionFields.SoundValue {
@@ -9659,7 +11459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_shulker_open
     //% block="sound mob.shulker.open"
     export function mobShulkerOpen(): MCFunctionFields.SoundValue {
@@ -9667,7 +11467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_shulker_shoot
     //% block="sound mob.shulker.shoot"
     export function mobShulkerShoot(): MCFunctionFields.SoundValue {
@@ -9675,7 +11475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_shulker_teleport
     //% block="sound mob.shulker.teleport"
     export function mobShulkerTeleport(): MCFunctionFields.SoundValue {
@@ -9683,7 +11483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_silverfish_hit
     //% block="sound mob.silverfish.hit"
     export function mobSilverfishHit(): MCFunctionFields.SoundValue {
@@ -9691,7 +11491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_silverfish_kill
     //% block="sound mob.silverfish.kill"
     export function mobSilverfishKill(): MCFunctionFields.SoundValue {
@@ -9699,7 +11499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_silverfish_say
     //% block="sound mob.silverfish.say"
     export function mobSilverfishSay(): MCFunctionFields.SoundValue {
@@ -9707,7 +11507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_silverfish_step
     //% block="sound mob.silverfish.step"
     export function mobSilverfishStep(): MCFunctionFields.SoundValue {
@@ -9715,7 +11515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_skeleton_convert_to_stray
     //% block="sound mob.skeleton.convert_to_stray"
     export function mobSkeletonConvertToStray(): MCFunctionFields.SoundValue {
@@ -9723,7 +11523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_skeleton_death
     //% block="sound mob.skeleton.death"
     export function mobSkeletonDeath(): MCFunctionFields.SoundValue {
@@ -9731,7 +11531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_skeleton_hurt
     //% block="sound mob.skeleton.hurt"
     export function mobSkeletonHurt(): MCFunctionFields.SoundValue {
@@ -9739,7 +11539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_skeleton_say
     //% block="sound mob.skeleton.say"
     export function mobSkeletonSay(): MCFunctionFields.SoundValue {
@@ -9747,7 +11547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_skeleton_step
     //% block="sound mob.skeleton.step"
     export function mobSkeletonStep(): MCFunctionFields.SoundValue {
@@ -9755,7 +11555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_slime_attack
     //% block="sound mob.slime.attack"
     export function mobSlimeAttack(): MCFunctionFields.SoundValue {
@@ -9763,7 +11563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_slime_big
     //% block="sound mob.slime.big"
     export function mobSlimeBig(): MCFunctionFields.SoundValue {
@@ -9771,7 +11571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_slime_death
     //% block="sound mob.slime.death"
     export function mobSlimeDeath(): MCFunctionFields.SoundValue {
@@ -9779,7 +11579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_slime_hurt
     //% block="sound mob.slime.hurt"
     export function mobSlimeHurt(): MCFunctionFields.SoundValue {
@@ -9787,7 +11587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_slime_jump
     //% block="sound mob.slime.jump"
     export function mobSlimeJump(): MCFunctionFields.SoundValue {
@@ -9795,7 +11595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_slime_small
     //% block="sound mob.slime.small"
     export function mobSlimeSmall(): MCFunctionFields.SoundValue {
@@ -9803,7 +11603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_slime_squish
     //% block="sound mob.slime.squish"
     export function mobSlimeSquish(): MCFunctionFields.SoundValue {
@@ -9811,7 +11611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_sniffer_death
     //% block="sound mob.sniffer.death"
     export function mobSnifferDeath(): MCFunctionFields.SoundValue {
@@ -9819,7 +11619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_sniffer_digging
     //% block="sound mob.sniffer.digging"
     export function mobSnifferDigging(): MCFunctionFields.SoundValue {
@@ -9827,7 +11627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_sniffer_drop_seed
     //% block="sound mob.sniffer.drop_seed"
     export function mobSnifferDropSeed(): MCFunctionFields.SoundValue {
@@ -9835,7 +11635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_sniffer_eat
     //% block="sound mob.sniffer.eat"
     export function mobSnifferEat(): MCFunctionFields.SoundValue {
@@ -9843,7 +11643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_sniffer_happy
     //% block="sound mob.sniffer.happy"
     export function mobSnifferHappy(): MCFunctionFields.SoundValue {
@@ -9851,7 +11651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_sniffer_hurt
     //% block="sound mob.sniffer.hurt"
     export function mobSnifferHurt(): MCFunctionFields.SoundValue {
@@ -9859,7 +11659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_sniffer_idle
     //% block="sound mob.sniffer.idle"
     export function mobSnifferIdle(): MCFunctionFields.SoundValue {
@@ -9867,7 +11667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_sniffer_long_sniff
     //% block="sound mob.sniffer.long_sniff"
     export function mobSnifferLongSniff(): MCFunctionFields.SoundValue {
@@ -9875,7 +11675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_sniffer_plop
     //% block="sound mob.sniffer.plop"
     export function mobSnifferPlop(): MCFunctionFields.SoundValue {
@@ -9883,7 +11683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_sniffer_searching
     //% block="sound mob.sniffer.searching"
     export function mobSnifferSearching(): MCFunctionFields.SoundValue {
@@ -9891,7 +11691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_sniffer_sniffsniff
     //% block="sound mob.sniffer.sniffsniff"
     export function mobSnifferSniffsniff(): MCFunctionFields.SoundValue {
@@ -9899,7 +11699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_sniffer_stand_up
     //% block="sound mob.sniffer.stand_up"
     export function mobSnifferStandUp(): MCFunctionFields.SoundValue {
@@ -9907,7 +11707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_sniffer_step
     //% block="sound mob.sniffer.step"
     export function mobSnifferStep(): MCFunctionFields.SoundValue {
@@ -9915,7 +11715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_snowgolem_death
     //% block="sound mob.snowgolem.death"
     export function mobSnowgolemDeath(): MCFunctionFields.SoundValue {
@@ -9923,7 +11723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_snowgolem_hurt
     //% block="sound mob.snowgolem.hurt"
     export function mobSnowgolemHurt(): MCFunctionFields.SoundValue {
@@ -9931,7 +11731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_snowgolem_shoot
     //% block="sound mob.snowgolem.shoot"
     export function mobSnowgolemShoot(): MCFunctionFields.SoundValue {
@@ -9939,7 +11739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_spider_death
     //% block="sound mob.spider.death"
     export function mobSpiderDeath(): MCFunctionFields.SoundValue {
@@ -9947,7 +11747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_spider_say
     //% block="sound mob.spider.say"
     export function mobSpiderSay(): MCFunctionFields.SoundValue {
@@ -9955,7 +11755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_spider_step
     //% block="sound mob.spider.step"
     export function mobSpiderStep(): MCFunctionFields.SoundValue {
@@ -9963,7 +11763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_squid_ambient
     //% block="sound mob.squid.ambient"
     export function mobSquidAmbient(): MCFunctionFields.SoundValue {
@@ -9971,7 +11771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_squid_death
     //% block="sound mob.squid.death"
     export function mobSquidDeath(): MCFunctionFields.SoundValue {
@@ -9979,7 +11779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_squid_hurt
     //% block="sound mob.squid.hurt"
     export function mobSquidHurt(): MCFunctionFields.SoundValue {
@@ -9987,7 +11787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_squid_ink_squirt
     //% block="sound mob.squid.ink_squirt"
     export function mobSquidInkSquirt(): MCFunctionFields.SoundValue {
@@ -9995,7 +11795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_stray_ambient
     //% block="sound mob.stray.ambient"
     export function mobStrayAmbient(): MCFunctionFields.SoundValue {
@@ -10003,7 +11803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_stray_death
     //% block="sound mob.stray.death"
     export function mobStrayDeath(): MCFunctionFields.SoundValue {
@@ -10011,7 +11811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_stray_hurt
     //% block="sound mob.stray.hurt"
     export function mobStrayHurt(): MCFunctionFields.SoundValue {
@@ -10019,7 +11819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_stray_step
     //% block="sound mob.stray.step"
     export function mobStrayStep(): MCFunctionFields.SoundValue {
@@ -10027,7 +11827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_strider_death
     //% block="sound mob.strider.death"
     export function mobStriderDeath(): MCFunctionFields.SoundValue {
@@ -10035,7 +11835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_strider_eat
     //% block="sound mob.strider.eat"
     export function mobStriderEat(): MCFunctionFields.SoundValue {
@@ -10043,7 +11843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_strider_hurt
     //% block="sound mob.strider.hurt"
     export function mobStriderHurt(): MCFunctionFields.SoundValue {
@@ -10051,7 +11851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_strider_idle
     //% block="sound mob.strider.idle"
     export function mobStriderIdle(): MCFunctionFields.SoundValue {
@@ -10059,7 +11859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_strider_panic
     //% block="sound mob.strider.panic"
     export function mobStriderPanic(): MCFunctionFields.SoundValue {
@@ -10067,7 +11867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_strider_step
     //% block="sound mob.strider.step"
     export function mobStriderStep(): MCFunctionFields.SoundValue {
@@ -10075,7 +11875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_strider_step_lava
     //% block="sound mob.strider.step_lava"
     export function mobStriderStepLava(): MCFunctionFields.SoundValue {
@@ -10083,7 +11883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_strider_tempt
     //% block="sound mob.strider.tempt"
     export function mobStriderTempt(): MCFunctionFields.SoundValue {
@@ -10091,7 +11891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_absorb
     //% block="sound mob.sulfur_cube.absorb"
     export function mobSulfurCubeAbsorb(): MCFunctionFields.SoundValue {
@@ -10099,7 +11899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_bounce
     //% block="sound mob.sulfur_cube.bounce"
     export function mobSulfurCubeBounce(): MCFunctionFields.SoundValue {
@@ -10107,7 +11907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_bouncy_hit
     //% block="sound mob.sulfur_cube.bouncy.hit"
     export function mobSulfurCubeBouncyHit(): MCFunctionFields.SoundValue {
@@ -10115,7 +11915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_bouncy_push
     //% block="sound mob.sulfur_cube.bouncy.push"
     export function mobSulfurCubeBouncyPush(): MCFunctionFields.SoundValue {
@@ -10123,7 +11923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_death
     //% block="sound mob.sulfur_cube.death"
     export function mobSulfurCubeDeath(): MCFunctionFields.SoundValue {
@@ -10131,7 +11931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_eject
     //% block="sound mob.sulfur_cube.eject"
     export function mobSulfurCubeEject(): MCFunctionFields.SoundValue {
@@ -10139,7 +11939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_explosive_hit
     //% block="sound mob.sulfur_cube.explosive.hit"
     export function mobSulfurCubeExplosiveHit(): MCFunctionFields.SoundValue {
@@ -10147,7 +11947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_explosive_push
     //% block="sound mob.sulfur_cube.explosive.push"
     export function mobSulfurCubeExplosivePush(): MCFunctionFields.SoundValue {
@@ -10155,7 +11955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_fast_flat_hit
     //% block="sound mob.sulfur_cube.fast_flat.hit"
     export function mobSulfurCubeFastFlatHit(): MCFunctionFields.SoundValue {
@@ -10163,7 +11963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_fast_flat_push
     //% block="sound mob.sulfur_cube.fast_flat.push"
     export function mobSulfurCubeFastFlatPush(): MCFunctionFields.SoundValue {
@@ -10171,7 +11971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_fast_sliding_hit
     //% block="sound mob.sulfur_cube.fast_sliding.hit"
     export function mobSulfurCubeFastSlidingHit(): MCFunctionFields.SoundValue {
@@ -10179,7 +11979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_fast_sliding_push
     //% block="sound mob.sulfur_cube.fast_sliding.push"
     export function mobSulfurCubeFastSlidingPush(): MCFunctionFields.SoundValue {
@@ -10187,7 +11987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_high_resistance_hit
     //% block="sound mob.sulfur_cube.high_resistance.hit"
     export function mobSulfurCubeHighResistanceHit(): MCFunctionFields.SoundValue {
@@ -10195,7 +11995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_high_resistance_push
     //% block="sound mob.sulfur_cube.high_resistance.push"
     export function mobSulfurCubeHighResistancePush(): MCFunctionFields.SoundValue {
@@ -10203,7 +12003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_hot_hit
     //% block="sound mob.sulfur_cube.hot.hit"
     export function mobSulfurCubeHotHit(): MCFunctionFields.SoundValue {
@@ -10211,7 +12011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_hot_push
     //% block="sound mob.sulfur_cube.hot.push"
     export function mobSulfurCubeHotPush(): MCFunctionFields.SoundValue {
@@ -10219,7 +12019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_hurt
     //% block="sound mob.sulfur_cube.hurt"
     export function mobSulfurCubeHurt(): MCFunctionFields.SoundValue {
@@ -10227,7 +12027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_jump
     //% block="sound mob.sulfur_cube.jump"
     export function mobSulfurCubeJump(): MCFunctionFields.SoundValue {
@@ -10235,7 +12035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_landing
     //% block="sound mob.sulfur_cube.landing"
     export function mobSulfurCubeLanding(): MCFunctionFields.SoundValue {
@@ -10243,7 +12043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_light_hit
     //% block="sound mob.sulfur_cube.light.hit"
     export function mobSulfurCubeLightHit(): MCFunctionFields.SoundValue {
@@ -10251,7 +12051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_light_push
     //% block="sound mob.sulfur_cube.light.push"
     export function mobSulfurCubeLightPush(): MCFunctionFields.SoundValue {
@@ -10259,7 +12059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_regular_hit
     //% block="sound mob.sulfur_cube.regular.hit"
     export function mobSulfurCubeRegularHit(): MCFunctionFields.SoundValue {
@@ -10267,7 +12067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_regular_push
     //% block="sound mob.sulfur_cube.regular.push"
     export function mobSulfurCubeRegularPush(): MCFunctionFields.SoundValue {
@@ -10275,7 +12075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_bouncy_hit
     //% block="sound mob.sulfur_cube.slow_bouncy.hit"
     export function mobSulfurCubeSlowBouncyHit(): MCFunctionFields.SoundValue {
@@ -10283,7 +12083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_bouncy_push
     //% block="sound mob.sulfur_cube.slow_bouncy.push"
     export function mobSulfurCubeSlowBouncyPush(): MCFunctionFields.SoundValue {
@@ -10291,7 +12091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_flat_hit
     //% block="sound mob.sulfur_cube.slow_flat.hit"
     export function mobSulfurCubeSlowFlatHit(): MCFunctionFields.SoundValue {
@@ -10299,7 +12099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_flat_push
     //% block="sound mob.sulfur_cube.slow_flat.push"
     export function mobSulfurCubeSlowFlatPush(): MCFunctionFields.SoundValue {
@@ -10307,7 +12107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_sliding_hit
     //% block="sound mob.sulfur_cube.slow_sliding.hit"
     export function mobSulfurCubeSlowSlidingHit(): MCFunctionFields.SoundValue {
@@ -10315,7 +12115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_sliding_push
     //% block="sound mob.sulfur_cube.slow_sliding.push"
     export function mobSulfurCubeSlowSlidingPush(): MCFunctionFields.SoundValue {
@@ -10323,7 +12123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_small_death
     //% block="sound mob.sulfur_cube.small.death"
     export function mobSulfurCubeSmallDeath(): MCFunctionFields.SoundValue {
@@ -10331,7 +12131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_small_hurt
     //% block="sound mob.sulfur_cube.small.hurt"
     export function mobSulfurCubeSmallHurt(): MCFunctionFields.SoundValue {
@@ -10339,7 +12139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_small_jump
     //% block="sound mob.sulfur_cube.small.jump"
     export function mobSulfurCubeSmallJump(): MCFunctionFields.SoundValue {
@@ -10347,7 +12147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_small_landing
     //% block="sound mob.sulfur_cube.small.landing"
     export function mobSulfurCubeSmallLanding(): MCFunctionFields.SoundValue {
@@ -10355,7 +12155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_sticky_hit
     //% block="sound mob.sulfur_cube.sticky.hit"
     export function mobSulfurCubeStickyHit(): MCFunctionFields.SoundValue {
@@ -10363,7 +12163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_sticky_push
     //% block="sound mob.sulfur_cube.sticky.push"
     export function mobSulfurCubeStickyPush(): MCFunctionFields.SoundValue {
@@ -10371,7 +12171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_tadpole_convert_to_frog
     //% block="sound mob.tadpole.convert_to_frog"
     export function mobTadpoleConvertToFrog(): MCFunctionFields.SoundValue {
@@ -10379,7 +12179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_tadpole_death
     //% block="sound mob.tadpole.death"
     export function mobTadpoleDeath(): MCFunctionFields.SoundValue {
@@ -10387,7 +12187,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_mob_tadpole_flop
+    //% block="sound mob.tadpole.flop"
+    export function mobTadpoleFlop(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.tadpole.flop");
+    }
+
+    //% group="Registry"
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_tadpole_hurt
     //% block="sound mob.tadpole.hurt"
     export function mobTadpoleHurt(): MCFunctionFields.SoundValue {
@@ -10395,47 +12203,31 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
-    //% blockId=mcfunction_sound_registry_mob_turtle_ambient
-    //% block="sound mob.turtle.ambient"
-    export function mobTurtleAmbient(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.turtle.ambient");
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_mob_tropical_fish_death
+    //% block="sound mob.tropical_fish.death"
+    export function mobTropicalFishDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.tropical_fish.death");
     }
 
     //% group="Registry"
-    //% weight=71
-    //% blockId=mcfunction_sound_registry_mob_turtle_death
-    //% block="sound mob.turtle.death"
-    export function mobTurtleDeath(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.turtle.death");
+    //% weight=85
+    //% blockId=mcfunction_sound_registry_mob_tropical_fish_flop
+    //% block="sound mob.tropical_fish.flop"
+    export function mobTropicalFishFlop(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.tropical_fish.flop");
     }
 
     //% group="Registry"
-    //% weight=70
-    //% blockId=mcfunction_sound_registry_mob_turtle_hurt
-    //% block="sound mob.turtle.hurt"
-    export function mobTurtleHurt(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.turtle.hurt");
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_mob_tropical_fish_hurt
+    //% block="sound mob.tropical_fish.hurt"
+    export function mobTropicalFishHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.tropical_fish.hurt");
     }
 
     //% group="Registry"
-    //% weight=69
-    //% blockId=mcfunction_sound_registry_mob_turtle_step
-    //% block="sound mob.turtle.step"
-    export function mobTurtleStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.turtle.step");
-    }
-
-    //% group="Registry"
-    //% weight=68
-    //% blockId=mcfunction_sound_registry_mob_turtle_swim
-    //% block="sound mob.turtle.swim"
-    export function mobTurtleSwim(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.turtle.swim");
-    }
-
-    //% group="Registry"
-    //% weight=67
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_turtle_baby_born
     //% block="sound mob.turtle_baby.born"
     export function mobTurtleBabyBorn(): MCFunctionFields.SoundValue {
@@ -10443,7 +12235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_turtle_baby_death
     //% block="sound mob.turtle_baby.death"
     export function mobTurtleBabyDeath(): MCFunctionFields.SoundValue {
@@ -10451,7 +12243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_turtle_baby_hurt
     //% block="sound mob.turtle_baby.hurt"
     export function mobTurtleBabyHurt(): MCFunctionFields.SoundValue {
@@ -10459,7 +12251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_turtle_baby_step
     //% block="sound mob.turtle_baby.step"
     export function mobTurtleBabyStep(): MCFunctionFields.SoundValue {
@@ -10467,7 +12259,47 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_mob_turtle_ambient
+    //% block="sound mob.turtle.ambient"
+    export function mobTurtleAmbient(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.turtle.ambient");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_mob_turtle_death
+    //% block="sound mob.turtle.death"
+    export function mobTurtleDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.turtle.death");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_mob_turtle_hurt
+    //% block="sound mob.turtle.hurt"
+    export function mobTurtleHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.turtle.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_mob_turtle_step
+    //% block="sound mob.turtle.step"
+    export function mobTurtleStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.turtle.step");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_mob_turtle_swim
+    //% block="sound mob.turtle.swim"
+    export function mobTurtleSwim(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.turtle.swim");
+    }
+
+    //% group="Registry"
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_unsaddle
     //% block="sound mob.unsaddle"
     export function mobUnsaddle(): MCFunctionFields.SoundValue {
@@ -10475,7 +12307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_vex_ambient
     //% block="sound mob.vex.ambient"
     export function mobVexAmbient(): MCFunctionFields.SoundValue {
@@ -10483,7 +12315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_vex_charge
     //% block="sound mob.vex.charge"
     export function mobVexCharge(): MCFunctionFields.SoundValue {
@@ -10491,7 +12323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_vex_death
     //% block="sound mob.vex.death"
     export function mobVexDeath(): MCFunctionFields.SoundValue {
@@ -10499,7 +12331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_vex_hurt
     //% block="sound mob.vex.hurt"
     export function mobVexHurt(): MCFunctionFields.SoundValue {
@@ -10507,7 +12339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_villager_death
     //% block="sound mob.villager.death"
     export function mobVillagerDeath(): MCFunctionFields.SoundValue {
@@ -10515,7 +12347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_villager_haggle
     //% block="sound mob.villager.haggle"
     export function mobVillagerHaggle(): MCFunctionFields.SoundValue {
@@ -10523,7 +12355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_villager_hit
     //% block="sound mob.villager.hit"
     export function mobVillagerHit(): MCFunctionFields.SoundValue {
@@ -10531,7 +12363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_villager_idle
     //% block="sound mob.villager.idle"
     export function mobVillagerIdle(): MCFunctionFields.SoundValue {
@@ -10539,7 +12371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_villager_no
     //% block="sound mob.villager.no"
     export function mobVillagerNo(): MCFunctionFields.SoundValue {
@@ -10547,7 +12379,111 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_mob_villager_work_armorer
+    //% block="sound mob.villager.work_armorer"
+    export function mobVillagerWorkArmorer(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_armorer");
+    }
+
+    //% group="Registry"
+    //% weight=63
+    //% blockId=mcfunction_sound_registry_mob_villager_work_butcher
+    //% block="sound mob.villager.work_butcher"
+    export function mobVillagerWorkButcher(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_butcher");
+    }
+
+    //% group="Registry"
+    //% weight=62
+    //% blockId=mcfunction_sound_registry_mob_villager_work_cartographer
+    //% block="sound mob.villager.work_cartographer"
+    export function mobVillagerWorkCartographer(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_cartographer");
+    }
+
+    //% group="Registry"
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_mob_villager_work_cleric
+    //% block="sound mob.villager.work_cleric"
+    export function mobVillagerWorkCleric(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_cleric");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_mob_villager_work_farmer
+    //% block="sound mob.villager.work_farmer"
+    export function mobVillagerWorkFarmer(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_farmer");
+    }
+
+    //% group="Registry"
+    //% weight=59
+    //% blockId=mcfunction_sound_registry_mob_villager_work_fisherman
+    //% block="sound mob.villager.work_fisherman"
+    export function mobVillagerWorkFisherman(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_fisherman");
+    }
+
+    //% group="Registry"
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_mob_villager_work_fletcher
+    //% block="sound mob.villager.work_fletcher"
+    export function mobVillagerWorkFletcher(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_fletcher");
+    }
+
+    //% group="Registry"
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_mob_villager_work_leatherworker
+    //% block="sound mob.villager.work_leatherworker"
+    export function mobVillagerWorkLeatherworker(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_leatherworker");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_mob_villager_work_librarian
+    //% block="sound mob.villager.work_librarian"
+    export function mobVillagerWorkLibrarian(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_librarian");
+    }
+
+    //% group="Registry"
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_mob_villager_work_mason
+    //% block="sound mob.villager.work_mason"
+    export function mobVillagerWorkMason(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_mason");
+    }
+
+    //% group="Registry"
+    //% weight=54
+    //% blockId=mcfunction_sound_registry_mob_villager_work_shepherd
+    //% block="sound mob.villager.work_shepherd"
+    export function mobVillagerWorkShepherd(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_shepherd");
+    }
+
+    //% group="Registry"
     //% weight=53
+    //% blockId=mcfunction_sound_registry_mob_villager_work_toolsmith
+    //% block="sound mob.villager.work_toolsmith"
+    export function mobVillagerWorkToolsmith(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_toolsmith");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_mob_villager_work_weaponsmith
+    //% block="sound mob.villager.work_weaponsmith"
+    export function mobVillagerWorkWeaponsmith(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.villager.work_weaponsmith");
+    }
+
+    //% group="Registry"
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_villager_yes
     //% block="sound mob.villager.yes"
     export function mobVillagerYes(): MCFunctionFields.SoundValue {
@@ -10555,7 +12491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_vindicator_celebrate
     //% block="sound mob.vindicator.celebrate"
     export function mobVindicatorCelebrate(): MCFunctionFields.SoundValue {
@@ -10563,7 +12499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_vindicator_death
     //% block="sound mob.vindicator.death"
     export function mobVindicatorDeath(): MCFunctionFields.SoundValue {
@@ -10571,7 +12507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_vindicator_hurt
     //% block="sound mob.vindicator.hurt"
     export function mobVindicatorHurt(): MCFunctionFields.SoundValue {
@@ -10579,7 +12515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_vindicator_idle
     //% block="sound mob.vindicator.idle"
     export function mobVindicatorIdle(): MCFunctionFields.SoundValue {
@@ -10587,7 +12523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_death
     //% block="sound mob.wanderingtrader.death"
     export function mobWanderingtraderDeath(): MCFunctionFields.SoundValue {
@@ -10595,7 +12531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_disappeared
     //% block="sound mob.wanderingtrader.disappeared"
     export function mobWanderingtraderDisappeared(): MCFunctionFields.SoundValue {
@@ -10603,7 +12539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_drink_milk
     //% block="sound mob.wanderingtrader.drink_milk"
     export function mobWanderingtraderDrinkMilk(): MCFunctionFields.SoundValue {
@@ -10611,7 +12547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_drink_potion
     //% block="sound mob.wanderingtrader.drink_potion"
     export function mobWanderingtraderDrinkPotion(): MCFunctionFields.SoundValue {
@@ -10619,7 +12555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_haggle
     //% block="sound mob.wanderingtrader.haggle"
     export function mobWanderingtraderHaggle(): MCFunctionFields.SoundValue {
@@ -10627,7 +12563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_hurt
     //% block="sound mob.wanderingtrader.hurt"
     export function mobWanderingtraderHurt(): MCFunctionFields.SoundValue {
@@ -10635,7 +12571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_idle
     //% block="sound mob.wanderingtrader.idle"
     export function mobWanderingtraderIdle(): MCFunctionFields.SoundValue {
@@ -10643,7 +12579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_no
     //% block="sound mob.wanderingtrader.no"
     export function mobWanderingtraderNo(): MCFunctionFields.SoundValue {
@@ -10651,7 +12587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_reappeared
     //% block="sound mob.wanderingtrader.reappeared"
     export function mobWanderingtraderReappeared(): MCFunctionFields.SoundValue {
@@ -10659,7 +12595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_yes
     //% block="sound mob.wanderingtrader.yes"
     export function mobWanderingtraderYes(): MCFunctionFields.SoundValue {
@@ -10667,7 +12603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_warden_agitated
     //% block="sound mob.warden.agitated"
     export function mobWardenAgitated(): MCFunctionFields.SoundValue {
@@ -10675,7 +12611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_warden_angry
     //% block="sound mob.warden.angry"
     export function mobWardenAngry(): MCFunctionFields.SoundValue {
@@ -10683,7 +12619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_warden_attack
     //% block="sound mob.warden.attack"
     export function mobWardenAttack(): MCFunctionFields.SoundValue {
@@ -10691,7 +12627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_warden_clicking
     //% block="sound mob.warden.clicking"
     export function mobWardenClicking(): MCFunctionFields.SoundValue {
@@ -10699,7 +12635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_warden_death
     //% block="sound mob.warden.death"
     export function mobWardenDeath(): MCFunctionFields.SoundValue {
@@ -10707,7 +12643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_warden_dig
     //% block="sound mob.warden.dig"
     export function mobWardenDig(): MCFunctionFields.SoundValue {
@@ -10715,7 +12651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_warden_emerge
     //% block="sound mob.warden.emerge"
     export function mobWardenEmerge(): MCFunctionFields.SoundValue {
@@ -10723,7 +12659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_warden_heartbeat
     //% block="sound mob.warden.heartbeat"
     export function mobWardenHeartbeat(): MCFunctionFields.SoundValue {
@@ -10731,7 +12667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_warden_hurt
     //% block="sound mob.warden.hurt"
     export function mobWardenHurt(): MCFunctionFields.SoundValue {
@@ -10739,7 +12675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_warden_idle
     //% block="sound mob.warden.idle"
     export function mobWardenIdle(): MCFunctionFields.SoundValue {
@@ -10747,7 +12683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_warden_listening
     //% block="sound mob.warden.listening"
     export function mobWardenListening(): MCFunctionFields.SoundValue {
@@ -10755,7 +12691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_warden_listening_angry
     //% block="sound mob.warden.listening_angry"
     export function mobWardenListeningAngry(): MCFunctionFields.SoundValue {
@@ -10763,7 +12699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_warden_nearby_close
     //% block="sound mob.warden.nearby_close"
     export function mobWardenNearbyClose(): MCFunctionFields.SoundValue {
@@ -10771,7 +12707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_warden_nearby_closer
     //% block="sound mob.warden.nearby_closer"
     export function mobWardenNearbyCloser(): MCFunctionFields.SoundValue {
@@ -10779,7 +12715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_warden_nearby_closest
     //% block="sound mob.warden.nearby_closest"
     export function mobWardenNearbyClosest(): MCFunctionFields.SoundValue {
@@ -10787,7 +12723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_warden_roar
     //% block="sound mob.warden.roar"
     export function mobWardenRoar(): MCFunctionFields.SoundValue {
@@ -10795,7 +12731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_warden_sniff
     //% block="sound mob.warden.sniff"
     export function mobWardenSniff(): MCFunctionFields.SoundValue {
@@ -10803,7 +12739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_warden_sonic_boom
     //% block="sound mob.warden.sonic_boom"
     export function mobWardenSonicBoom(): MCFunctionFields.SoundValue {
@@ -10811,7 +12747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_warden_sonic_charge
     //% block="sound mob.warden.sonic_charge"
     export function mobWardenSonicCharge(): MCFunctionFields.SoundValue {
@@ -10819,7 +12755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_warden_step
     //% block="sound mob.warden.step"
     export function mobWardenStep(): MCFunctionFields.SoundValue {
@@ -10827,7 +12763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_witch_ambient
     //% block="sound mob.witch.ambient"
     export function mobWitchAmbient(): MCFunctionFields.SoundValue {
@@ -10835,7 +12771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_witch_celebrate
     //% block="sound mob.witch.celebrate"
     export function mobWitchCelebrate(): MCFunctionFields.SoundValue {
@@ -10843,7 +12779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_witch_death
     //% block="sound mob.witch.death"
     export function mobWitchDeath(): MCFunctionFields.SoundValue {
@@ -10851,7 +12787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_witch_drink
     //% block="sound mob.witch.drink"
     export function mobWitchDrink(): MCFunctionFields.SoundValue {
@@ -10859,7 +12795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_witch_hurt
     //% block="sound mob.witch.hurt"
     export function mobWitchHurt(): MCFunctionFields.SoundValue {
@@ -10867,7 +12803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_witch_throw
     //% block="sound mob.witch.throw"
     export function mobWitchThrow(): MCFunctionFields.SoundValue {
@@ -10875,7 +12811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_wither_ambient
     //% block="sound mob.wither.ambient"
     export function mobWitherAmbient(): MCFunctionFields.SoundValue {
@@ -10883,7 +12819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_wither_break_block
     //% block="sound mob.wither.break_block"
     export function mobWitherBreakBlock(): MCFunctionFields.SoundValue {
@@ -10891,7 +12827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_wither_death
     //% block="sound mob.wither.death"
     export function mobWitherDeath(): MCFunctionFields.SoundValue {
@@ -10899,7 +12835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_wither_hurt
     //% block="sound mob.wither.hurt"
     export function mobWitherHurt(): MCFunctionFields.SoundValue {
@@ -10907,7 +12843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_wither_shoot
     //% block="sound mob.wither.shoot"
     export function mobWitherShoot(): MCFunctionFields.SoundValue {
@@ -10915,7 +12851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_wither_spawn
     //% block="sound mob.wither.spawn"
     export function mobWitherSpawn(): MCFunctionFields.SoundValue {
@@ -10923,7 +12859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_wolf_bark
     //% block="sound mob.wolf.bark"
     export function mobWolfBark(): MCFunctionFields.SoundValue {
@@ -10931,7 +12867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_wolf_big_bark
     //% block="sound mob.wolf.big.bark"
     export function mobWolfBigBark(): MCFunctionFields.SoundValue {
@@ -10939,7 +12875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_wolf_big_death
     //% block="sound mob.wolf.big.death"
     export function mobWolfBigDeath(): MCFunctionFields.SoundValue {
@@ -10947,7 +12883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_wolf_big_growl
     //% block="sound mob.wolf.big.growl"
     export function mobWolfBigGrowl(): MCFunctionFields.SoundValue {
@@ -10955,7 +12891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_wolf_big_hurt
     //% block="sound mob.wolf.big.hurt"
     export function mobWolfBigHurt(): MCFunctionFields.SoundValue {
@@ -10963,7 +12899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_wolf_big_panting
     //% block="sound mob.wolf.big.panting"
     export function mobWolfBigPanting(): MCFunctionFields.SoundValue {
@@ -10971,7 +12907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_wolf_big_whine
     //% block="sound mob.wolf.big.whine"
     export function mobWolfBigWhine(): MCFunctionFields.SoundValue {
@@ -10979,7 +12915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_bark
     //% block="sound mob.wolf.cute.bark"
     export function mobWolfCuteBark(): MCFunctionFields.SoundValue {
@@ -10987,7 +12923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_death
     //% block="sound mob.wolf.cute.death"
     export function mobWolfCuteDeath(): MCFunctionFields.SoundValue {
@@ -10995,7 +12931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_growl
     //% block="sound mob.wolf.cute.growl"
     export function mobWolfCuteGrowl(): MCFunctionFields.SoundValue {
@@ -11003,7 +12939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=74
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_hurt
     //% block="sound mob.wolf.cute.hurt"
     export function mobWolfCuteHurt(): MCFunctionFields.SoundValue {
@@ -11011,7 +12947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_panting
     //% block="sound mob.wolf.cute.panting"
     export function mobWolfCutePanting(): MCFunctionFields.SoundValue {
@@ -11019,7 +12955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_whine
     //% block="sound mob.wolf.cute.whine"
     export function mobWolfCuteWhine(): MCFunctionFields.SoundValue {
@@ -11027,7 +12963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_wolf_death
     //% block="sound mob.wolf.death"
     export function mobWolfDeath(): MCFunctionFields.SoundValue {
@@ -11035,7 +12971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_wolf_growl
     //% block="sound mob.wolf.growl"
     export function mobWolfGrowl(): MCFunctionFields.SoundValue {
@@ -11043,7 +12979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_bark
     //% block="sound mob.wolf.grumpy.bark"
     export function mobWolfGrumpyBark(): MCFunctionFields.SoundValue {
@@ -11051,7 +12987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_death
     //% block="sound mob.wolf.grumpy.death"
     export function mobWolfGrumpyDeath(): MCFunctionFields.SoundValue {
@@ -11059,7 +12995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_growl
     //% block="sound mob.wolf.grumpy.growl"
     export function mobWolfGrumpyGrowl(): MCFunctionFields.SoundValue {
@@ -11067,7 +13003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_hurt
     //% block="sound mob.wolf.grumpy.hurt"
     export function mobWolfGrumpyHurt(): MCFunctionFields.SoundValue {
@@ -11075,7 +13011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_panting
     //% block="sound mob.wolf.grumpy.panting"
     export function mobWolfGrumpyPanting(): MCFunctionFields.SoundValue {
@@ -11083,7 +13019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_whine
     //% block="sound mob.wolf.grumpy.whine"
     export function mobWolfGrumpyWhine(): MCFunctionFields.SoundValue {
@@ -11091,7 +13027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_wolf_hurt
     //% block="sound mob.wolf.hurt"
     export function mobWolfHurt(): MCFunctionFields.SoundValue {
@@ -11099,7 +13035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_bark
     //% block="sound mob.wolf.mad.bark"
     export function mobWolfMadBark(): MCFunctionFields.SoundValue {
@@ -11107,7 +13043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=61
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_death
     //% block="sound mob.wolf.mad.death"
     export function mobWolfMadDeath(): MCFunctionFields.SoundValue {
@@ -11115,7 +13051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=60
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_growl
     //% block="sound mob.wolf.mad.growl"
     export function mobWolfMadGrowl(): MCFunctionFields.SoundValue {
@@ -11123,7 +13059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=59
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_hurt
     //% block="sound mob.wolf.mad.hurt"
     export function mobWolfMadHurt(): MCFunctionFields.SoundValue {
@@ -11131,7 +13067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_panting
     //% block="sound mob.wolf.mad.panting"
     export function mobWolfMadPanting(): MCFunctionFields.SoundValue {
@@ -11139,7 +13075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_whine
     //% block="sound mob.wolf.mad.whine"
     export function mobWolfMadWhine(): MCFunctionFields.SoundValue {
@@ -11147,7 +13083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=56
     //% blockId=mcfunction_sound_registry_mob_wolf_panting
     //% block="sound mob.wolf.panting"
     export function mobWolfPanting(): MCFunctionFields.SoundValue {
@@ -11155,7 +13091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=55
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_bark
     //% block="sound mob.wolf.puglin.bark"
     export function mobWolfPuglinBark(): MCFunctionFields.SoundValue {
@@ -11163,7 +13099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=54
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_death
     //% block="sound mob.wolf.puglin.death"
     export function mobWolfPuglinDeath(): MCFunctionFields.SoundValue {
@@ -11171,7 +13107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=53
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_growl
     //% block="sound mob.wolf.puglin.growl"
     export function mobWolfPuglinGrowl(): MCFunctionFields.SoundValue {
@@ -11179,7 +13115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=52
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_hurt
     //% block="sound mob.wolf.puglin.hurt"
     export function mobWolfPuglinHurt(): MCFunctionFields.SoundValue {
@@ -11187,7 +13123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_panting
     //% block="sound mob.wolf.puglin.panting"
     export function mobWolfPuglinPanting(): MCFunctionFields.SoundValue {
@@ -11195,7 +13131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_whine
     //% block="sound mob.wolf.puglin.whine"
     export function mobWolfPuglinWhine(): MCFunctionFields.SoundValue {
@@ -11203,7 +13139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_bark
     //% block="sound mob.wolf.sad.bark"
     export function mobWolfSadBark(): MCFunctionFields.SoundValue {
@@ -11211,7 +13147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_death
     //% block="sound mob.wolf.sad.death"
     export function mobWolfSadDeath(): MCFunctionFields.SoundValue {
@@ -11219,7 +13155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_growl
     //% block="sound mob.wolf.sad.growl"
     export function mobWolfSadGrowl(): MCFunctionFields.SoundValue {
@@ -11227,7 +13163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_hurt
     //% block="sound mob.wolf.sad.hurt"
     export function mobWolfSadHurt(): MCFunctionFields.SoundValue {
@@ -11235,7 +13171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_panting
     //% block="sound mob.wolf.sad.panting"
     export function mobWolfSadPanting(): MCFunctionFields.SoundValue {
@@ -11243,7 +13179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_whine
     //% block="sound mob.wolf.sad.whine"
     export function mobWolfSadWhine(): MCFunctionFields.SoundValue {
@@ -11251,7 +13187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_sound_registry_mob_wolf_shake
     //% block="sound mob.wolf.shake"
     export function mobWolfShake(): MCFunctionFields.SoundValue {
@@ -11259,7 +13195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_sound_registry_mob_wolf_step
     //% block="sound mob.wolf.step"
     export function mobWolfStep(): MCFunctionFields.SoundValue {
@@ -11267,7 +13203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_sound_registry_mob_wolf_whine
     //% block="sound mob.wolf.whine"
     export function mobWolfWhine(): MCFunctionFields.SoundValue {
@@ -11275,7 +13211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_sound_registry_mob_zoglin_angry
     //% block="sound mob.zoglin.angry"
     export function mobZoglinAngry(): MCFunctionFields.SoundValue {
@@ -11283,7 +13219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_sound_registry_mob_zoglin_attack
     //% block="sound mob.zoglin.attack"
     export function mobZoglinAttack(): MCFunctionFields.SoundValue {
@@ -11291,7 +13227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_sound_registry_mob_zoglin_death
     //% block="sound mob.zoglin.death"
     export function mobZoglinDeath(): MCFunctionFields.SoundValue {
@@ -11299,7 +13235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_sound_registry_mob_zoglin_hurt
     //% block="sound mob.zoglin.hurt"
     export function mobZoglinHurt(): MCFunctionFields.SoundValue {
@@ -11307,7 +13243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_sound_registry_mob_zoglin_idle
     //% block="sound mob.zoglin.idle"
     export function mobZoglinIdle(): MCFunctionFields.SoundValue {
@@ -11315,7 +13251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_sound_registry_mob_zoglin_step
     //% block="sound mob.zoglin.step"
     export function mobZoglinStep(): MCFunctionFields.SoundValue {
@@ -11323,71 +13259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
-    //% blockId=mcfunction_sound_registry_mob_zombie_death
-    //% block="sound mob.zombie.death"
-    export function mobZombieDeath(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.zombie.death");
-    }
-
-    //% group="Registry"
-    //% weight=75
-    //% blockId=mcfunction_sound_registry_mob_zombie_hurt
-    //% block="sound mob.zombie.hurt"
-    export function mobZombieHurt(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.zombie.hurt");
-    }
-
-    //% group="Registry"
     //% weight=74
-    //% blockId=mcfunction_sound_registry_mob_zombie_remedy
-    //% block="sound mob.zombie.remedy"
-    export function mobZombieRemedy(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.zombie.remedy");
-    }
-
-    //% group="Registry"
-    //% weight=73
-    //% blockId=mcfunction_sound_registry_mob_zombie_say
-    //% block="sound mob.zombie.say"
-    export function mobZombieSay(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.zombie.say");
-    }
-
-    //% group="Registry"
-    //% weight=72
-    //% blockId=mcfunction_sound_registry_mob_zombie_step
-    //% block="sound mob.zombie.step"
-    export function mobZombieStep(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.zombie.step");
-    }
-
-    //% group="Registry"
-    //% weight=71
-    //% blockId=mcfunction_sound_registry_mob_zombie_unfect
-    //% block="sound mob.zombie.unfect"
-    export function mobZombieUnfect(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.zombie.unfect");
-    }
-
-    //% group="Registry"
-    //% weight=70
-    //% blockId=mcfunction_sound_registry_mob_zombie_wood
-    //% block="sound mob.zombie.wood"
-    export function mobZombieWood(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.zombie.wood");
-    }
-
-    //% group="Registry"
-    //% weight=69
-    //% blockId=mcfunction_sound_registry_mob_zombie_woodbreak
-    //% block="sound mob.zombie.woodbreak"
-    export function mobZombieWoodbreak(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("mob.zombie.woodbreak");
-    }
-
-    //% group="Registry"
-    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_ambient
     //% block="sound mob.zombie_nautilus.ambient"
     export function mobZombieNautilusAmbient(): MCFunctionFields.SoundValue {
@@ -11395,7 +13267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=73
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_ambient_in_water
     //% block="sound mob.zombie_nautilus.ambient.in.water"
     export function mobZombieNautilusAmbientInWater(): MCFunctionFields.SoundValue {
@@ -11403,7 +13275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=72
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_dash
     //% block="sound mob.zombie_nautilus.dash"
     export function mobZombieNautilusDash(): MCFunctionFields.SoundValue {
@@ -11411,7 +13283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=71
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_dash_ready
     //% block="sound mob.zombie_nautilus.dash_ready"
     export function mobZombieNautilusDashReady(): MCFunctionFields.SoundValue {
@@ -11419,7 +13291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=70
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_death
     //% block="sound mob.zombie_nautilus.death"
     export function mobZombieNautilusDeath(): MCFunctionFields.SoundValue {
@@ -11427,7 +13299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=69
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_death_in_water
     //% block="sound mob.zombie_nautilus.death.in.water"
     export function mobZombieNautilusDeathInWater(): MCFunctionFields.SoundValue {
@@ -11435,7 +13307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=68
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_eat
     //% block="sound mob.zombie_nautilus.eat"
     export function mobZombieNautilusEat(): MCFunctionFields.SoundValue {
@@ -11443,7 +13315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=67
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_hurt
     //% block="sound mob.zombie_nautilus.hurt"
     export function mobZombieNautilusHurt(): MCFunctionFields.SoundValue {
@@ -11451,7 +13323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=66
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_hurt_in_water
     //% block="sound mob.zombie_nautilus.hurt.in.water"
     export function mobZombieNautilusHurtInWater(): MCFunctionFields.SoundValue {
@@ -11459,7 +13331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=65
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_swim
     //% block="sound mob.zombie_nautilus.swim"
     export function mobZombieNautilusSwim(): MCFunctionFields.SoundValue {
@@ -11467,7 +13339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=64
     //% blockId=mcfunction_sound_registry_mob_zombie_villager_death
     //% block="sound mob.zombie_villager.death"
     export function mobZombieVillagerDeath(): MCFunctionFields.SoundValue {
@@ -11475,7 +13347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=63
     //% blockId=mcfunction_sound_registry_mob_zombie_villager_hurt
     //% block="sound mob.zombie_villager.hurt"
     export function mobZombieVillagerHurt(): MCFunctionFields.SoundValue {
@@ -11483,7 +13355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=62
     //% blockId=mcfunction_sound_registry_mob_zombie_villager_say
     //% block="sound mob.zombie_villager.say"
     export function mobZombieVillagerSay(): MCFunctionFields.SoundValue {
@@ -11491,7 +13363,87 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_mob_zombie_converted_to_frostbite
+    //% block="sound mob.zombie.converted_to_frostbite"
+    export function mobZombieConvertedToFrostbite(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.converted_to_frostbite");
+    }
+
+    //% group="Registry"
+    //% weight=60
+    //% blockId=mcfunction_sound_registry_mob_zombie_death
+    //% block="sound mob.zombie.death"
+    export function mobZombieDeath(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.death");
+    }
+
+    //% group="Registry"
+    //% weight=59
+    //% blockId=mcfunction_sound_registry_mob_zombie_destroy_egg
+    //% block="sound mob.zombie.destroy_egg"
+    export function mobZombieDestroyEgg(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.destroy_egg");
+    }
+
+    //% group="Registry"
+    //% weight=58
+    //% blockId=mcfunction_sound_registry_mob_zombie_hurt
+    //% block="sound mob.zombie.hurt"
+    export function mobZombieHurt(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.hurt");
+    }
+
+    //% group="Registry"
+    //% weight=57
+    //% blockId=mcfunction_sound_registry_mob_zombie_remedy
+    //% block="sound mob.zombie.remedy"
+    export function mobZombieRemedy(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.remedy");
+    }
+
+    //% group="Registry"
+    //% weight=56
+    //% blockId=mcfunction_sound_registry_mob_zombie_say
+    //% block="sound mob.zombie.say"
+    export function mobZombieSay(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.say");
+    }
+
+    //% group="Registry"
     //% weight=55
+    //% blockId=mcfunction_sound_registry_mob_zombie_step
+    //% block="sound mob.zombie.step"
+    export function mobZombieStep(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.step");
+    }
+
+    //% group="Registry"
+    //% weight=54
+    //% blockId=mcfunction_sound_registry_mob_zombie_unfect
+    //% block="sound mob.zombie.unfect"
+    export function mobZombieUnfect(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.unfect");
+    }
+
+    //% group="Registry"
+    //% weight=53
+    //% blockId=mcfunction_sound_registry_mob_zombie_wood
+    //% block="sound mob.zombie.wood"
+    export function mobZombieWood(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.wood");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_sound_registry_mob_zombie_woodbreak
+    //% block="sound mob.zombie.woodbreak"
+    export function mobZombieWoodbreak(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("mob.zombie.woodbreak");
+    }
+
+    //% group="Registry"
+    //% weight=51
     //% blockId=mcfunction_sound_registry_mob_zombiepig_zpig
     //% block="sound mob.zombiepig.zpig"
     export function mobZombiepigZpig(): MCFunctionFields.SoundValue {
@@ -11499,7 +13451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=90
     //% blockId=mcfunction_sound_registry_mob_zombiepig_zpigangry
     //% block="sound mob.zombiepig.zpigangry"
     export function mobZombiepigZpigangry(): MCFunctionFields.SoundValue {
@@ -11507,7 +13459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=89
     //% blockId=mcfunction_sound_registry_mob_zombiepig_zpigdeath
     //% block="sound mob.zombiepig.zpigdeath"
     export function mobZombiepigZpigdeath(): MCFunctionFields.SoundValue {
@@ -11515,7 +13467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=88
     //% blockId=mcfunction_sound_registry_mob_zombiepig_zpighurt
     //% block="sound mob.zombiepig.zpighurt"
     export function mobZombiepigZpighurt(): MCFunctionFields.SoundValue {
@@ -11523,7 +13475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=87
     //% blockId=mcfunction_sound_registry_music_game
     //% block="sound music.game"
     export function musicGame(): MCFunctionFields.SoundValue {
@@ -11531,175 +13483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
-    //% blockId=mcfunction_sound_registry_music_game_basalt_deltas
-    //% block="sound music.game.basalt_deltas"
-    export function musicGameBasaltDeltas(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.basalt_deltas");
-    }
-
-    //% group="Registry"
-    //% weight=89
-    //% blockId=mcfunction_sound_registry_music_game_creative
-    //% block="sound music.game.creative"
-    export function musicGameCreative(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.creative");
-    }
-
-    //% group="Registry"
-    //% weight=88
-    //% blockId=mcfunction_sound_registry_music_game_credits
-    //% block="sound music.game.credits"
-    export function musicGameCredits(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.credits");
-    }
-
-    //% group="Registry"
-    //% weight=87
-    //% blockId=mcfunction_sound_registry_music_game_crimson_forest
-    //% block="sound music.game.crimson_forest"
-    export function musicGameCrimsonForest(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.crimson_forest");
-    }
-
-    //% group="Registry"
     //% weight=86
-    //% blockId=mcfunction_sound_registry_music_game_deep_dark
-    //% block="sound music.game.deep_dark"
-    export function musicGameDeepDark(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.deep_dark");
-    }
-
-    //% group="Registry"
-    //% weight=85
-    //% blockId=mcfunction_sound_registry_music_game_dripstone_caves
-    //% block="sound music.game.dripstone_caves"
-    export function musicGameDripstoneCaves(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.dripstone_caves");
-    }
-
-    //% group="Registry"
-    //% weight=84
-    //% blockId=mcfunction_sound_registry_music_game_end
-    //% block="sound music.game.end"
-    export function musicGameEnd(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.end");
-    }
-
-    //% group="Registry"
-    //% weight=83
-    //% blockId=mcfunction_sound_registry_music_game_endboss
-    //% block="sound music.game.endboss"
-    export function musicGameEndboss(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.endboss");
-    }
-
-    //% group="Registry"
-    //% weight=82
-    //% blockId=mcfunction_sound_registry_music_game_frozen_peaks
-    //% block="sound music.game.frozen_peaks"
-    export function musicGameFrozenPeaks(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.frozen_peaks");
-    }
-
-    //% group="Registry"
-    //% weight=81
-    //% blockId=mcfunction_sound_registry_music_game_grove
-    //% block="sound music.game.grove"
-    export function musicGameGrove(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.grove");
-    }
-
-    //% group="Registry"
-    //% weight=80
-    //% blockId=mcfunction_sound_registry_music_game_jagged_peaks
-    //% block="sound music.game.jagged_peaks"
-    export function musicGameJaggedPeaks(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.jagged_peaks");
-    }
-
-    //% group="Registry"
-    //% weight=79
-    //% blockId=mcfunction_sound_registry_music_game_lush_caves
-    //% block="sound music.game.lush_caves"
-    export function musicGameLushCaves(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.lush_caves");
-    }
-
-    //% group="Registry"
-    //% weight=78
-    //% blockId=mcfunction_sound_registry_music_game_meadow
-    //% block="sound music.game.meadow"
-    export function musicGameMeadow(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.meadow");
-    }
-
-    //% group="Registry"
-    //% weight=77
-    //% blockId=mcfunction_sound_registry_music_game_nether
-    //% block="sound music.game.nether"
-    export function musicGameNether(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.nether");
-    }
-
-    //% group="Registry"
-    //% weight=76
-    //% blockId=mcfunction_sound_registry_music_game_nether_wastes
-    //% block="sound music.game.nether_wastes"
-    export function musicGameNetherWastes(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.nether_wastes");
-    }
-
-    //% group="Registry"
-    //% weight=75
-    //% blockId=mcfunction_sound_registry_music_game_snowy_slopes
-    //% block="sound music.game.snowy_slopes"
-    export function musicGameSnowySlopes(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.snowy_slopes");
-    }
-
-    //% group="Registry"
-    //% weight=74
-    //% blockId=mcfunction_sound_registry_music_game_soulsand_valley
-    //% block="sound music.game.soulsand_valley"
-    export function musicGameSoulsandValley(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.soulsand_valley");
-    }
-
-    //% group="Registry"
-    //% weight=73
-    //% blockId=mcfunction_sound_registry_music_game_stony_peaks
-    //% block="sound music.game.stony_peaks"
-    export function musicGameStonyPeaks(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.stony_peaks");
-    }
-
-    //% group="Registry"
-    //% weight=72
-    //% blockId=mcfunction_sound_registry_music_game_swamp_music
-    //% block="sound music.game.swamp_music"
-    export function musicGameSwampMusic(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.swamp_music");
-    }
-
-    //% group="Registry"
-    //% weight=71
-    //% blockId=mcfunction_sound_registry_music_game_warped_forest
-    //% block="sound music.game.warped_forest"
-    export function musicGameWarpedForest(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.warped_forest");
-    }
-
-    //% group="Registry"
-    //% weight=70
-    //% blockId=mcfunction_sound_registry_music_game_water
-    //% block="sound music.game.water"
-    export function musicGameWater(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("music.game.water");
-    }
-
-    //% group="Registry"
-    //% weight=69
     //% blockId=mcfunction_sound_registry_music_game_and_wild_equal_chance
     //% block="sound music.game_and_wild_equal_chance"
     export function musicGameAndWildEqualChance(): MCFunctionFields.SoundValue {
@@ -11707,7 +13491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=85
     //% blockId=mcfunction_sound_registry_music_game_and_wild_favor_game
     //% block="sound music.game_and_wild_favor_game"
     export function musicGameAndWildFavorGame(): MCFunctionFields.SoundValue {
@@ -11715,7 +13499,175 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_music_game_basalt_deltas
+    //% block="sound music.game.basalt_deltas"
+    export function musicGameBasaltDeltas(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.basalt_deltas");
+    }
+
+    //% group="Registry"
+    //% weight=83
+    //% blockId=mcfunction_sound_registry_music_game_creative
+    //% block="sound music.game.creative"
+    export function musicGameCreative(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.creative");
+    }
+
+    //% group="Registry"
+    //% weight=82
+    //% blockId=mcfunction_sound_registry_music_game_credits
+    //% block="sound music.game.credits"
+    export function musicGameCredits(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.credits");
+    }
+
+    //% group="Registry"
+    //% weight=81
+    //% blockId=mcfunction_sound_registry_music_game_crimson_forest
+    //% block="sound music.game.crimson_forest"
+    export function musicGameCrimsonForest(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.crimson_forest");
+    }
+
+    //% group="Registry"
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_music_game_deep_dark
+    //% block="sound music.game.deep_dark"
+    export function musicGameDeepDark(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.deep_dark");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_sound_registry_music_game_dripstone_caves
+    //% block="sound music.game.dripstone_caves"
+    export function musicGameDripstoneCaves(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.dripstone_caves");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_music_game_end
+    //% block="sound music.game.end"
+    export function musicGameEnd(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.end");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_music_game_endboss
+    //% block="sound music.game.endboss"
+    export function musicGameEndboss(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.endboss");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_music_game_frozen_peaks
+    //% block="sound music.game.frozen_peaks"
+    export function musicGameFrozenPeaks(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.frozen_peaks");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_sound_registry_music_game_grove
+    //% block="sound music.game.grove"
+    export function musicGameGrove(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.grove");
+    }
+
+    //% group="Registry"
+    //% weight=74
+    //% blockId=mcfunction_sound_registry_music_game_jagged_peaks
+    //% block="sound music.game.jagged_peaks"
+    export function musicGameJaggedPeaks(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.jagged_peaks");
+    }
+
+    //% group="Registry"
+    //% weight=73
+    //% blockId=mcfunction_sound_registry_music_game_lush_caves
+    //% block="sound music.game.lush_caves"
+    export function musicGameLushCaves(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.lush_caves");
+    }
+
+    //% group="Registry"
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_music_game_meadow
+    //% block="sound music.game.meadow"
+    export function musicGameMeadow(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.meadow");
+    }
+
+    //% group="Registry"
+    //% weight=71
+    //% blockId=mcfunction_sound_registry_music_game_nether
+    //% block="sound music.game.nether"
+    export function musicGameNether(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.nether");
+    }
+
+    //% group="Registry"
+    //% weight=70
+    //% blockId=mcfunction_sound_registry_music_game_nether_wastes
+    //% block="sound music.game.nether_wastes"
+    export function musicGameNetherWastes(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.nether_wastes");
+    }
+
+    //% group="Registry"
+    //% weight=69
+    //% blockId=mcfunction_sound_registry_music_game_snowy_slopes
+    //% block="sound music.game.snowy_slopes"
+    export function musicGameSnowySlopes(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.snowy_slopes");
+    }
+
+    //% group="Registry"
+    //% weight=68
+    //% blockId=mcfunction_sound_registry_music_game_soulsand_valley
+    //% block="sound music.game.soulsand_valley"
+    export function musicGameSoulsandValley(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.soulsand_valley");
+    }
+
+    //% group="Registry"
     //% weight=67
+    //% blockId=mcfunction_sound_registry_music_game_stony_peaks
+    //% block="sound music.game.stony_peaks"
+    export function musicGameStonyPeaks(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.stony_peaks");
+    }
+
+    //% group="Registry"
+    //% weight=66
+    //% blockId=mcfunction_sound_registry_music_game_swamp_music
+    //% block="sound music.game.swamp_music"
+    export function musicGameSwampMusic(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.swamp_music");
+    }
+
+    //% group="Registry"
+    //% weight=65
+    //% blockId=mcfunction_sound_registry_music_game_warped_forest
+    //% block="sound music.game.warped_forest"
+    export function musicGameWarpedForest(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.warped_forest");
+    }
+
+    //% group="Registry"
+    //% weight=64
+    //% blockId=mcfunction_sound_registry_music_game_water
+    //% block="sound music.game.water"
+    export function musicGameWater(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("music.game.water");
+    }
+
+    //% group="Registry"
+    //% weight=63
     //% blockId=mcfunction_sound_registry_music_menu
     //% block="sound music.menu"
     export function musicMenu(): MCFunctionFields.SoundValue {
@@ -11723,7 +13675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=62
     //% blockId=mcfunction_sound_registry_music_overworld_bamboo_jungle
     //% block="sound music.overworld.bamboo_jungle"
     export function musicOverworldBambooJungle(): MCFunctionFields.SoundValue {
@@ -11731,7 +13683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=61
     //% blockId=mcfunction_sound_registry_music_overworld_cherry_grove
     //% block="sound music.overworld.cherry_grove"
     export function musicOverworldCherryGrove(): MCFunctionFields.SoundValue {
@@ -11739,7 +13691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=60
     //% blockId=mcfunction_sound_registry_music_overworld_deep_dark
     //% block="sound music.overworld.deep_dark"
     export function musicOverworldDeepDark(): MCFunctionFields.SoundValue {
@@ -11747,7 +13699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=59
     //% blockId=mcfunction_sound_registry_music_overworld_desert
     //% block="sound music.overworld.desert"
     export function musicOverworldDesert(): MCFunctionFields.SoundValue {
@@ -11755,7 +13707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=58
     //% blockId=mcfunction_sound_registry_music_overworld_dripstone_caves
     //% block="sound music.overworld.dripstone_caves"
     export function musicOverworldDripstoneCaves(): MCFunctionFields.SoundValue {
@@ -11763,7 +13715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=57
     //% blockId=mcfunction_sound_registry_music_overworld_flower_forest
     //% block="sound music.overworld.flower_forest"
     export function musicOverworldFlowerForest(): MCFunctionFields.SoundValue {
@@ -11771,7 +13723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=56
     //% blockId=mcfunction_sound_registry_music_overworld_forest
     //% block="sound music.overworld.forest"
     export function musicOverworldForest(): MCFunctionFields.SoundValue {
@@ -11779,7 +13731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=55
     //% blockId=mcfunction_sound_registry_music_overworld_frozen_peaks
     //% block="sound music.overworld.frozen_peaks"
     export function musicOverworldFrozenPeaks(): MCFunctionFields.SoundValue {
@@ -11787,7 +13739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=54
     //% blockId=mcfunction_sound_registry_music_overworld_grove
     //% block="sound music.overworld.grove"
     export function musicOverworldGrove(): MCFunctionFields.SoundValue {
@@ -11795,7 +13747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=53
     //% blockId=mcfunction_sound_registry_music_overworld_jagged_peaks
     //% block="sound music.overworld.jagged_peaks"
     export function musicOverworldJaggedPeaks(): MCFunctionFields.SoundValue {
@@ -11803,7 +13755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=52
     //% blockId=mcfunction_sound_registry_music_overworld_jungle
     //% block="sound music.overworld.jungle"
     export function musicOverworldJungle(): MCFunctionFields.SoundValue {
@@ -11811,7 +13763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=51
     //% blockId=mcfunction_sound_registry_music_overworld_jungle_edge
     //% block="sound music.overworld.jungle_edge"
     export function musicOverworldJungleEdge(): MCFunctionFields.SoundValue {
@@ -11819,7 +13771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=90
     //% blockId=mcfunction_sound_registry_music_overworld_lush_caves
     //% block="sound music.overworld.lush_caves"
     export function musicOverworldLushCaves(): MCFunctionFields.SoundValue {
@@ -11827,7 +13779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=89
     //% blockId=mcfunction_sound_registry_music_overworld_meadow
     //% block="sound music.overworld.meadow"
     export function musicOverworldMeadow(): MCFunctionFields.SoundValue {
@@ -11835,7 +13787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=88
     //% blockId=mcfunction_sound_registry_music_overworld_mesa
     //% block="sound music.overworld.mesa"
     export function musicOverworldMesa(): MCFunctionFields.SoundValue {
@@ -11843,7 +13795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=87
     //% blockId=mcfunction_sound_registry_music_overworld_old_growth_taiga
     //% block="sound music.overworld.old_growth_taiga"
     export function musicOverworldOldGrowthTaiga(): MCFunctionFields.SoundValue {
@@ -11851,7 +13803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=86
     //% blockId=mcfunction_sound_registry_music_overworld_snowy_slopes
     //% block="sound music.overworld.snowy_slopes"
     export function musicOverworldSnowySlopes(): MCFunctionFields.SoundValue {
@@ -11859,7 +13811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=85
     //% blockId=mcfunction_sound_registry_music_overworld_stony_peaks
     //% block="sound music.overworld.stony_peaks"
     export function musicOverworldStonyPeaks(): MCFunctionFields.SoundValue {
@@ -11867,7 +13819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=84
     //% blockId=mcfunction_sound_registry_music_overworld_sulfur_caves
     //% block="sound music.overworld.sulfur_caves"
     export function musicOverworldSulfurCaves(): MCFunctionFields.SoundValue {
@@ -11875,7 +13827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=83
     //% blockId=mcfunction_sound_registry_music_overworld_swamp_music
     //% block="sound music.overworld.swamp_music"
     export function musicOverworldSwampMusic(): MCFunctionFields.SoundValue {
@@ -11883,7 +13835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=82
     //% blockId=mcfunction_sound_registry_note_banjo
     //% block="sound note.banjo"
     export function noteBanjo(): MCFunctionFields.SoundValue {
@@ -11891,7 +13843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=81
     //% blockId=mcfunction_sound_registry_note_bass
     //% block="sound note.bass"
     export function noteBass(): MCFunctionFields.SoundValue {
@@ -11899,7 +13851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=80
     //% blockId=mcfunction_sound_registry_note_bassattack
     //% block="sound note.bassattack"
     export function noteBassattack(): MCFunctionFields.SoundValue {
@@ -11907,7 +13859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=79
     //% blockId=mcfunction_sound_registry_note_bd
     //% block="sound note.bd"
     export function noteBd(): MCFunctionFields.SoundValue {
@@ -11915,7 +13867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=78
     //% blockId=mcfunction_sound_registry_note_bell
     //% block="sound note.bell"
     export function noteBell(): MCFunctionFields.SoundValue {
@@ -11923,7 +13875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=77
     //% blockId=mcfunction_sound_registry_note_bit
     //% block="sound note.bit"
     export function noteBit(): MCFunctionFields.SoundValue {
@@ -11931,7 +13883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=76
     //% blockId=mcfunction_sound_registry_note_chime
     //% block="sound note.chime"
     export function noteChime(): MCFunctionFields.SoundValue {
@@ -11939,7 +13891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=75
     //% blockId=mcfunction_sound_registry_note_cow_bell
     //% block="sound note.cow_bell"
     export function noteCowBell(): MCFunctionFields.SoundValue {
@@ -11947,7 +13899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=74
     //% blockId=mcfunction_sound_registry_note_creeper
     //% block="sound note.creeper"
     export function noteCreeper(): MCFunctionFields.SoundValue {
@@ -11955,7 +13907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=73
     //% blockId=mcfunction_sound_registry_note_didgeridoo
     //% block="sound note.didgeridoo"
     export function noteDidgeridoo(): MCFunctionFields.SoundValue {
@@ -11963,7 +13915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=72
     //% blockId=mcfunction_sound_registry_note_enderdragon
     //% block="sound note.enderdragon"
     export function noteEnderdragon(): MCFunctionFields.SoundValue {
@@ -11971,7 +13923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=71
     //% blockId=mcfunction_sound_registry_note_flute
     //% block="sound note.flute"
     export function noteFlute(): MCFunctionFields.SoundValue {
@@ -11979,7 +13931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=70
     //% blockId=mcfunction_sound_registry_note_guitar
     //% block="sound note.guitar"
     export function noteGuitar(): MCFunctionFields.SoundValue {
@@ -11987,7 +13939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=69
     //% blockId=mcfunction_sound_registry_note_harp
     //% block="sound note.harp"
     export function noteHarp(): MCFunctionFields.SoundValue {
@@ -11995,7 +13947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=68
     //% blockId=mcfunction_sound_registry_note_hat
     //% block="sound note.hat"
     export function noteHat(): MCFunctionFields.SoundValue {
@@ -12003,7 +13955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=67
     //% blockId=mcfunction_sound_registry_note_iron_xylophone
     //% block="sound note.iron_xylophone"
     export function noteIronXylophone(): MCFunctionFields.SoundValue {
@@ -12011,7 +13963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=66
     //% blockId=mcfunction_sound_registry_note_piglin
     //% block="sound note.piglin"
     export function notePiglin(): MCFunctionFields.SoundValue {
@@ -12019,7 +13971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=65
     //% blockId=mcfunction_sound_registry_note_pling
     //% block="sound note.pling"
     export function notePling(): MCFunctionFields.SoundValue {
@@ -12027,7 +13979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=64
     //% blockId=mcfunction_sound_registry_note_skeleton
     //% block="sound note.skeleton"
     export function noteSkeleton(): MCFunctionFields.SoundValue {
@@ -12035,7 +13987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=63
     //% blockId=mcfunction_sound_registry_note_snare
     //% block="sound note.snare"
     export function noteSnare(): MCFunctionFields.SoundValue {
@@ -12043,7 +13995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=62
     //% blockId=mcfunction_sound_registry_note_trumpet
     //% block="sound note.trumpet"
     export function noteTrumpet(): MCFunctionFields.SoundValue {
@@ -12051,7 +14003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=61
     //% blockId=mcfunction_sound_registry_note_trumpet_exposed
     //% block="sound note.trumpet_exposed"
     export function noteTrumpetExposed(): MCFunctionFields.SoundValue {
@@ -12059,7 +14011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=60
     //% blockId=mcfunction_sound_registry_note_trumpet_oxidized
     //% block="sound note.trumpet_oxidized"
     export function noteTrumpetOxidized(): MCFunctionFields.SoundValue {
@@ -12067,7 +14019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=59
     //% blockId=mcfunction_sound_registry_note_trumpet_weathered
     //% block="sound note.trumpet_weathered"
     export function noteTrumpetWeathered(): MCFunctionFields.SoundValue {
@@ -12075,7 +14027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=58
     //% blockId=mcfunction_sound_registry_note_witherskeleton
     //% block="sound note.witherskeleton"
     export function noteWitherskeleton(): MCFunctionFields.SoundValue {
@@ -12083,7 +14035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=57
     //% blockId=mcfunction_sound_registry_note_xylophone
     //% block="sound note.xylophone"
     export function noteXylophone(): MCFunctionFields.SoundValue {
@@ -12091,7 +14043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=56
     //% blockId=mcfunction_sound_registry_note_zombie
     //% block="sound note.zombie"
     export function noteZombie(): MCFunctionFields.SoundValue {
@@ -12099,7 +14051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=55
     //% blockId=mcfunction_sound_registry_ominous_bottle_end_use
     //% block="sound ominous_bottle.end_use"
     export function ominousBottleEndUse(): MCFunctionFields.SoundValue {
@@ -12107,7 +14059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=54
     //% blockId=mcfunction_sound_registry_ominous_item_spawner_about_to_spawn_item
     //% block="sound ominous_item_spawner.about_to_spawn_item"
     export function ominousItemSpawnerAboutToSpawnItem(): MCFunctionFields.SoundValue {
@@ -12115,7 +14067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=53
     //% blockId=mcfunction_sound_registry_ominous_item_spawner_spawn_item
     //% block="sound ominous_item_spawner.spawn_item"
     export function ominousItemSpawnerSpawnItem(): MCFunctionFields.SoundValue {
@@ -12123,7 +14075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=52
     //% blockId=mcfunction_sound_registry_ominous_item_spawner_spawn_item_begin
     //% block="sound ominous_item_spawner.spawn_item_begin"
     export function ominousItemSpawnerSpawnItemBegin(): MCFunctionFields.SoundValue {
@@ -12131,119 +14083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
-    //% blockId=mcfunction_sound_registry_open_bamboo_wood_door
-    //% block="sound open.bamboo_wood_door"
-    export function openBambooWoodDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.bamboo_wood_door");
-    }
-
-    //% group="Registry"
-    //% weight=54
-    //% blockId=mcfunction_sound_registry_open_bamboo_wood_fence_gate
-    //% block="sound open.bamboo_wood_fence_gate"
-    export function openBambooWoodFenceGate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.bamboo_wood_fence_gate");
-    }
-
-    //% group="Registry"
-    //% weight=53
-    //% blockId=mcfunction_sound_registry_open_bamboo_wood_trapdoor
-    //% block="sound open.bamboo_wood_trapdoor"
-    export function openBambooWoodTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.bamboo_wood_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=52
-    //% blockId=mcfunction_sound_registry_open_cherry_wood_door
-    //% block="sound open.cherry_wood_door"
-    export function openCherryWoodDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.cherry_wood_door");
-    }
-
-    //% group="Registry"
     //% weight=51
-    //% blockId=mcfunction_sound_registry_open_cherry_wood_fence_gate
-    //% block="sound open.cherry_wood_fence_gate"
-    export function openCherryWoodFenceGate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.cherry_wood_fence_gate");
-    }
-
-    //% group="Registry"
-    //% weight=90
-    //% blockId=mcfunction_sound_registry_open_cherry_wood_trapdoor
-    //% block="sound open.cherry_wood_trapdoor"
-    export function openCherryWoodTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.cherry_wood_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=89
-    //% blockId=mcfunction_sound_registry_open_fence_gate
-    //% block="sound open.fence_gate"
-    export function openFenceGate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.fence_gate");
-    }
-
-    //% group="Registry"
-    //% weight=88
-    //% blockId=mcfunction_sound_registry_open_iron_door
-    //% block="sound open.iron_door"
-    export function openIronDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.iron_door");
-    }
-
-    //% group="Registry"
-    //% weight=87
-    //% blockId=mcfunction_sound_registry_open_iron_trapdoor
-    //% block="sound open.iron_trapdoor"
-    export function openIronTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.iron_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=86
-    //% blockId=mcfunction_sound_registry_open_nether_wood_door
-    //% block="sound open.nether_wood_door"
-    export function openNetherWoodDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.nether_wood_door");
-    }
-
-    //% group="Registry"
-    //% weight=85
-    //% blockId=mcfunction_sound_registry_open_nether_wood_fence_gate
-    //% block="sound open.nether_wood_fence_gate"
-    export function openNetherWoodFenceGate(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.nether_wood_fence_gate");
-    }
-
-    //% group="Registry"
-    //% weight=84
-    //% blockId=mcfunction_sound_registry_open_nether_wood_trapdoor
-    //% block="sound open.nether_wood_trapdoor"
-    export function openNetherWoodTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.nether_wood_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=83
-    //% blockId=mcfunction_sound_registry_open_wooden_door
-    //% block="sound open.wooden_door"
-    export function openWoodenDoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.wooden_door");
-    }
-
-    //% group="Registry"
-    //% weight=82
-    //% blockId=mcfunction_sound_registry_open_wooden_trapdoor
-    //% block="sound open.wooden_trapdoor"
-    export function openWoodenTrapdoor(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("open.wooden_trapdoor");
-    }
-
-    //% group="Registry"
-    //% weight=81
     //% blockId=mcfunction_sound_registry_open_door_copper
     //% block="sound open_door.copper"
     export function openDoorCopper(): MCFunctionFields.SoundValue {
@@ -12251,7 +14091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=90
     //% blockId=mcfunction_sound_registry_open_trapdoor_copper
     //% block="sound open_trapdoor.copper"
     export function openTrapdoorCopper(): MCFunctionFields.SoundValue {
@@ -12259,7 +14099,119 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
+    //% weight=89
+    //% blockId=mcfunction_sound_registry_open_bamboo_wood_door
+    //% block="sound open.bamboo_wood_door"
+    export function openBambooWoodDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.bamboo_wood_door");
+    }
+
+    //% group="Registry"
+    //% weight=88
+    //% blockId=mcfunction_sound_registry_open_bamboo_wood_fence_gate
+    //% block="sound open.bamboo_wood_fence_gate"
+    export function openBambooWoodFenceGate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.bamboo_wood_fence_gate");
+    }
+
+    //% group="Registry"
+    //% weight=87
+    //% blockId=mcfunction_sound_registry_open_bamboo_wood_trapdoor
+    //% block="sound open.bamboo_wood_trapdoor"
+    export function openBambooWoodTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.bamboo_wood_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_sound_registry_open_cherry_wood_door
+    //% block="sound open.cherry_wood_door"
+    export function openCherryWoodDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.cherry_wood_door");
+    }
+
+    //% group="Registry"
+    //% weight=85
+    //% blockId=mcfunction_sound_registry_open_cherry_wood_fence_gate
+    //% block="sound open.cherry_wood_fence_gate"
+    export function openCherryWoodFenceGate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.cherry_wood_fence_gate");
+    }
+
+    //% group="Registry"
+    //% weight=84
+    //% blockId=mcfunction_sound_registry_open_cherry_wood_trapdoor
+    //% block="sound open.cherry_wood_trapdoor"
+    export function openCherryWoodTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.cherry_wood_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=83
+    //% blockId=mcfunction_sound_registry_open_fence_gate
+    //% block="sound open.fence_gate"
+    export function openFenceGate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.fence_gate");
+    }
+
+    //% group="Registry"
+    //% weight=82
+    //% blockId=mcfunction_sound_registry_open_iron_door
+    //% block="sound open.iron_door"
+    export function openIronDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.iron_door");
+    }
+
+    //% group="Registry"
+    //% weight=81
+    //% blockId=mcfunction_sound_registry_open_iron_trapdoor
+    //% block="sound open.iron_trapdoor"
+    export function openIronTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.iron_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=80
+    //% blockId=mcfunction_sound_registry_open_nether_wood_door
+    //% block="sound open.nether_wood_door"
+    export function openNetherWoodDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.nether_wood_door");
+    }
+
+    //% group="Registry"
     //% weight=79
+    //% blockId=mcfunction_sound_registry_open_nether_wood_fence_gate
+    //% block="sound open.nether_wood_fence_gate"
+    export function openNetherWoodFenceGate(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.nether_wood_fence_gate");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_sound_registry_open_nether_wood_trapdoor
+    //% block="sound open.nether_wood_trapdoor"
+    export function openNetherWoodTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.nether_wood_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_open_wooden_door
+    //% block="sound open.wooden_door"
+    export function openWoodenDoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.wooden_door");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_open_wooden_trapdoor
+    //% block="sound open.wooden_trapdoor"
+    export function openWoodenTrapdoor(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("open.wooden_trapdoor");
+    }
+
+    //% group="Registry"
+    //% weight=75
     //% blockId=mcfunction_sound_registry_particle_soul_escape
     //% block="sound particle.soul_escape"
     export function particleSoulEscape(): MCFunctionFields.SoundValue {
@@ -12267,7 +14219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=74
     //% blockId=mcfunction_sound_registry_pick_berries_cave_vines
     //% block="sound pick_berries.cave_vines"
     export function pickBerriesCaveVines(): MCFunctionFields.SoundValue {
@@ -12275,15 +14227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
-    //% blockId=mcfunction_sound_registry_pickup_chiseled_bookshelf
-    //% block="sound pickup.chiseled_bookshelf"
-    export function pickupChiseledBookshelf(): MCFunctionFields.SoundValue {
-        return MCFunctionFields.sound("pickup.chiseled_bookshelf");
-    }
-
-    //% group="Registry"
-    //% weight=76
+    //% weight=73
     //% blockId=mcfunction_sound_registry_pickup_enchanted_chiseled_bookshelf
     //% block="sound pickup_enchanted.chiseled_bookshelf"
     export function pickupEnchantedChiseledBookshelf(): MCFunctionFields.SoundValue {
@@ -12291,7 +14235,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=72
+    //% blockId=mcfunction_sound_registry_pickup_chiseled_bookshelf
+    //% block="sound pickup.chiseled_bookshelf"
+    export function pickupChiseledBookshelf(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("pickup.chiseled_bookshelf");
+    }
+
+    //% group="Registry"
+    //% weight=71
     //% blockId=mcfunction_sound_registry_place_amethyst_block
     //% block="sound place.amethyst_block"
     export function placeAmethystBlock(): MCFunctionFields.SoundValue {
@@ -12299,7 +14251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=70
     //% blockId=mcfunction_sound_registry_place_amethyst_cluster
     //% block="sound place.amethyst_cluster"
     export function placeAmethystCluster(): MCFunctionFields.SoundValue {
@@ -12307,7 +14259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=69
     //% blockId=mcfunction_sound_registry_place_ancient_debris
     //% block="sound place.ancient_debris"
     export function placeAncientDebris(): MCFunctionFields.SoundValue {
@@ -12315,7 +14267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=68
     //% blockId=mcfunction_sound_registry_place_azalea
     //% block="sound place.azalea"
     export function placeAzalea(): MCFunctionFields.SoundValue {
@@ -12323,7 +14275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=67
     //% blockId=mcfunction_sound_registry_place_azalea_leaves
     //% block="sound place.azalea_leaves"
     export function placeAzaleaLeaves(): MCFunctionFields.SoundValue {
@@ -12331,7 +14283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=66
     //% blockId=mcfunction_sound_registry_place_bamboo_wood
     //% block="sound place.bamboo_wood"
     export function placeBambooWood(): MCFunctionFields.SoundValue {
@@ -12339,7 +14291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=65
     //% blockId=mcfunction_sound_registry_place_bamboo_wood_hanging_sign
     //% block="sound place.bamboo_wood_hanging_sign"
     export function placeBambooWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -12347,7 +14299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=64
     //% blockId=mcfunction_sound_registry_place_basalt
     //% block="sound place.basalt"
     export function placeBasalt(): MCFunctionFields.SoundValue {
@@ -12355,7 +14307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=63
     //% blockId=mcfunction_sound_registry_place_big_dripleaf
     //% block="sound place.big_dripleaf"
     export function placeBigDripleaf(): MCFunctionFields.SoundValue {
@@ -12363,7 +14315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=62
     //% blockId=mcfunction_sound_registry_place_bone_block
     //% block="sound place.bone_block"
     export function placeBoneBlock(): MCFunctionFields.SoundValue {
@@ -12371,7 +14323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=61
     //% blockId=mcfunction_sound_registry_place_calcite
     //% block="sound place.calcite"
     export function placeCalcite(): MCFunctionFields.SoundValue {
@@ -12379,7 +14331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=60
     //% blockId=mcfunction_sound_registry_place_candle
     //% block="sound place.candle"
     export function placeCandle(): MCFunctionFields.SoundValue {
@@ -12387,7 +14339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=59
     //% blockId=mcfunction_sound_registry_place_cave_vines
     //% block="sound place.cave_vines"
     export function placeCaveVines(): MCFunctionFields.SoundValue {
@@ -12395,7 +14347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=58
     //% blockId=mcfunction_sound_registry_place_chain
     //% block="sound place.chain"
     export function placeChain(): MCFunctionFields.SoundValue {
@@ -12403,7 +14355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=57
     //% blockId=mcfunction_sound_registry_place_cherry_leaves
     //% block="sound place.cherry_leaves"
     export function placeCherryLeaves(): MCFunctionFields.SoundValue {
@@ -12411,7 +14363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=56
     //% blockId=mcfunction_sound_registry_place_cherry_wood
     //% block="sound place.cherry_wood"
     export function placeCherryWood(): MCFunctionFields.SoundValue {
@@ -12419,7 +14371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=55
     //% blockId=mcfunction_sound_registry_place_cherry_wood_hanging_sign
     //% block="sound place.cherry_wood_hanging_sign"
     export function placeCherryWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -12427,7 +14379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=54
     //% blockId=mcfunction_sound_registry_place_chiseled_bookshelf
     //% block="sound place.chiseled_bookshelf"
     export function placeChiseledBookshelf(): MCFunctionFields.SoundValue {
@@ -12435,7 +14387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=53
     //% blockId=mcfunction_sound_registry_place_cloth
     //% block="sound place.cloth"
     export function placeCloth(): MCFunctionFields.SoundValue {
@@ -12443,7 +14395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=52
     //% blockId=mcfunction_sound_registry_place_copper
     //% block="sound place.copper"
     export function placeCopper(): MCFunctionFields.SoundValue {
@@ -12451,7 +14403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=51
     //% blockId=mcfunction_sound_registry_place_copper_bulb
     //% block="sound place.copper_bulb"
     export function placeCopperBulb(): MCFunctionFields.SoundValue {
@@ -12459,7 +14411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=90
     //% blockId=mcfunction_sound_registry_place_copper_grate
     //% block="sound place.copper_grate"
     export function placeCopperGrate(): MCFunctionFields.SoundValue {
@@ -12467,7 +14419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=89
     //% blockId=mcfunction_sound_registry_place_coral
     //% block="sound place.coral"
     export function placeCoral(): MCFunctionFields.SoundValue {
@@ -12475,7 +14427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=88
     //% blockId=mcfunction_sound_registry_place_decorated_pot
     //% block="sound place.decorated_pot"
     export function placeDecoratedPot(): MCFunctionFields.SoundValue {
@@ -12483,7 +14435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=87
     //% blockId=mcfunction_sound_registry_place_deepslate
     //% block="sound place.deepslate"
     export function placeDeepslate(): MCFunctionFields.SoundValue {
@@ -12491,7 +14443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=86
     //% blockId=mcfunction_sound_registry_place_deepslate_bricks
     //% block="sound place.deepslate_bricks"
     export function placeDeepslateBricks(): MCFunctionFields.SoundValue {
@@ -12499,7 +14451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=85
     //% blockId=mcfunction_sound_registry_place_dirt_with_roots
     //% block="sound place.dirt_with_roots"
     export function placeDirtWithRoots(): MCFunctionFields.SoundValue {
@@ -12507,7 +14459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=84
     //% blockId=mcfunction_sound_registry_place_dripstone_block
     //% block="sound place.dripstone_block"
     export function placeDripstoneBlock(): MCFunctionFields.SoundValue {
@@ -12515,7 +14467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=83
     //% blockId=mcfunction_sound_registry_place_frog_spawn
     //% block="sound place.frog_spawn"
     export function placeFrogSpawn(): MCFunctionFields.SoundValue {
@@ -12523,7 +14475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=82
     //% blockId=mcfunction_sound_registry_place_froglight
     //% block="sound place.froglight"
     export function placeFroglight(): MCFunctionFields.SoundValue {
@@ -12531,7 +14483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=81
     //% blockId=mcfunction_sound_registry_place_fungus
     //% block="sound place.fungus"
     export function placeFungus(): MCFunctionFields.SoundValue {
@@ -12539,7 +14491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=80
     //% blockId=mcfunction_sound_registry_place_grass
     //% block="sound place.grass"
     export function placeGrass(): MCFunctionFields.SoundValue {
@@ -12547,7 +14499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=79
     //% blockId=mcfunction_sound_registry_place_gravel
     //% block="sound place.gravel"
     export function placeGravel(): MCFunctionFields.SoundValue {
@@ -12555,7 +14507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=78
     //% blockId=mcfunction_sound_registry_place_hanging_roots
     //% block="sound place.hanging_roots"
     export function placeHangingRoots(): MCFunctionFields.SoundValue {
@@ -12563,7 +14515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=77
     //% blockId=mcfunction_sound_registry_place_hanging_sign
     //% block="sound place.hanging_sign"
     export function placeHangingSign(): MCFunctionFields.SoundValue {
@@ -12571,7 +14523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=76
     //% blockId=mcfunction_sound_registry_place_heavy_core
     //% block="sound place.heavy_core"
     export function placeHeavyCore(): MCFunctionFields.SoundValue {
@@ -12579,7 +14531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=75
     //% blockId=mcfunction_sound_registry_place_honey_block
     //% block="sound place.honey_block"
     export function placeHoneyBlock(): MCFunctionFields.SoundValue {
@@ -12587,7 +14539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=74
     //% blockId=mcfunction_sound_registry_place_iron
     //% block="sound place.iron"
     export function placeIron(): MCFunctionFields.SoundValue {
@@ -12595,7 +14547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=73
     //% blockId=mcfunction_sound_registry_place_large_amethyst_bud
     //% block="sound place.large_amethyst_bud"
     export function placeLargeAmethystBud(): MCFunctionFields.SoundValue {
@@ -12603,7 +14555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=72
     //% blockId=mcfunction_sound_registry_place_lodestone
     //% block="sound place.lodestone"
     export function placeLodestone(): MCFunctionFields.SoundValue {
@@ -12611,7 +14563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=71
     //% blockId=mcfunction_sound_registry_place_medium_amethyst_bud
     //% block="sound place.medium_amethyst_bud"
     export function placeMediumAmethystBud(): MCFunctionFields.SoundValue {
@@ -12619,7 +14571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=70
     //% blockId=mcfunction_sound_registry_place_moss
     //% block="sound place.moss"
     export function placeMoss(): MCFunctionFields.SoundValue {
@@ -12627,7 +14579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=69
     //% blockId=mcfunction_sound_registry_place_nether_brick
     //% block="sound place.nether_brick"
     export function placeNetherBrick(): MCFunctionFields.SoundValue {
@@ -12635,7 +14587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=68
     //% blockId=mcfunction_sound_registry_place_nether_gold_ore
     //% block="sound place.nether_gold_ore"
     export function placeNetherGoldOre(): MCFunctionFields.SoundValue {
@@ -12643,7 +14595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=67
     //% blockId=mcfunction_sound_registry_place_nether_sprouts
     //% block="sound place.nether_sprouts"
     export function placeNetherSprouts(): MCFunctionFields.SoundValue {
@@ -12651,7 +14603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=66
     //% blockId=mcfunction_sound_registry_place_nether_wart
     //% block="sound place.nether_wart"
     export function placeNetherWart(): MCFunctionFields.SoundValue {
@@ -12659,7 +14611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=65
     //% blockId=mcfunction_sound_registry_place_nether_wood
     //% block="sound place.nether_wood"
     export function placeNetherWood(): MCFunctionFields.SoundValue {
@@ -12667,7 +14619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=64
     //% blockId=mcfunction_sound_registry_place_nether_wood_hanging_sign
     //% block="sound place.nether_wood_hanging_sign"
     export function placeNetherWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -12675,7 +14627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=63
     //% blockId=mcfunction_sound_registry_place_netherite
     //% block="sound place.netherite"
     export function placeNetherite(): MCFunctionFields.SoundValue {
@@ -12683,7 +14635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=62
     //% blockId=mcfunction_sound_registry_place_netherrack
     //% block="sound place.netherrack"
     export function placeNetherrack(): MCFunctionFields.SoundValue {
@@ -12691,7 +14643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=61
     //% blockId=mcfunction_sound_registry_place_nylium
     //% block="sound place.nylium"
     export function placeNylium(): MCFunctionFields.SoundValue {
@@ -12699,7 +14651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=60
     //% blockId=mcfunction_sound_registry_place_pink_petals
     //% block="sound place.pink_petals"
     export function placePinkPetals(): MCFunctionFields.SoundValue {
@@ -12707,7 +14659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=59
     //% blockId=mcfunction_sound_registry_place_pointed_dripstone
     //% block="sound place.pointed_dripstone"
     export function placePointedDripstone(): MCFunctionFields.SoundValue {
@@ -12715,7 +14667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=58
     //% blockId=mcfunction_sound_registry_place_powder_snow
     //% block="sound place.powder_snow"
     export function placePowderSnow(): MCFunctionFields.SoundValue {
@@ -12723,7 +14675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=57
     //% blockId=mcfunction_sound_registry_place_roots
     //% block="sound place.roots"
     export function placeRoots(): MCFunctionFields.SoundValue {
@@ -12731,7 +14683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=56
     //% blockId=mcfunction_sound_registry_place_sand
     //% block="sound place.sand"
     export function placeSand(): MCFunctionFields.SoundValue {
@@ -12739,7 +14691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=55
     //% blockId=mcfunction_sound_registry_place_sculk
     //% block="sound place.sculk"
     export function placeSculk(): MCFunctionFields.SoundValue {
@@ -12747,7 +14699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=54
     //% blockId=mcfunction_sound_registry_place_sculk_catalyst
     //% block="sound place.sculk_catalyst"
     export function placeSculkCatalyst(): MCFunctionFields.SoundValue {
@@ -12755,7 +14707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=53
     //% blockId=mcfunction_sound_registry_place_sculk_sensor
     //% block="sound place.sculk_sensor"
     export function placeSculkSensor(): MCFunctionFields.SoundValue {
@@ -12763,7 +14715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=52
     //% blockId=mcfunction_sound_registry_place_sculk_shrieker
     //% block="sound place.sculk_shrieker"
     export function placeSculkShrieker(): MCFunctionFields.SoundValue {
@@ -12771,7 +14723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=51
     //% blockId=mcfunction_sound_registry_place_sculk_vein
     //% block="sound place.sculk_vein"
     export function placeSculkVein(): MCFunctionFields.SoundValue {
@@ -12779,7 +14731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=90
     //% blockId=mcfunction_sound_registry_place_shroomlight
     //% block="sound place.shroomlight"
     export function placeShroomlight(): MCFunctionFields.SoundValue {
@@ -12787,7 +14739,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=89
+    //% blockId=mcfunction_sound_registry_place_slime
+    //% block="sound place.slime"
+    export function placeSlime(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("place.slime");
+    }
+
+    //% group="Registry"
+    //% weight=88
     //% blockId=mcfunction_sound_registry_place_slime_big
     //% block="sound place.slime.big"
     export function placeSlimeBig(): MCFunctionFields.SoundValue {
@@ -12795,7 +14755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=87
     //% blockId=mcfunction_sound_registry_place_small_amethyst_bud
     //% block="sound place.small_amethyst_bud"
     export function placeSmallAmethystBud(): MCFunctionFields.SoundValue {
@@ -12803,7 +14763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=86
     //% blockId=mcfunction_sound_registry_place_snow
     //% block="sound place.snow"
     export function placeSnow(): MCFunctionFields.SoundValue {
@@ -12811,7 +14771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=85
     //% blockId=mcfunction_sound_registry_place_soul_sand
     //% block="sound place.soul_sand"
     export function placeSoulSand(): MCFunctionFields.SoundValue {
@@ -12819,7 +14779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=84
     //% blockId=mcfunction_sound_registry_place_soul_soil
     //% block="sound place.soul_soil"
     export function placeSoulSoil(): MCFunctionFields.SoundValue {
@@ -12827,7 +14787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=83
     //% blockId=mcfunction_sound_registry_place_sponge
     //% block="sound place.sponge"
     export function placeSponge(): MCFunctionFields.SoundValue {
@@ -12835,7 +14795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=82
     //% blockId=mcfunction_sound_registry_place_spore_blossom
     //% block="sound place.spore_blossom"
     export function placeSporeBlossom(): MCFunctionFields.SoundValue {
@@ -12843,7 +14803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=81
     //% blockId=mcfunction_sound_registry_place_stem
     //% block="sound place.stem"
     export function placeStem(): MCFunctionFields.SoundValue {
@@ -12851,7 +14811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=80
     //% blockId=mcfunction_sound_registry_place_stone
     //% block="sound place.stone"
     export function placeStone(): MCFunctionFields.SoundValue {
@@ -12859,7 +14819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=79
     //% blockId=mcfunction_sound_registry_place_suspicious_gravel
     //% block="sound place.suspicious_gravel"
     export function placeSuspiciousGravel(): MCFunctionFields.SoundValue {
@@ -12867,7 +14827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=78
     //% blockId=mcfunction_sound_registry_place_suspicious_sand
     //% block="sound place.suspicious_sand"
     export function placeSuspiciousSand(): MCFunctionFields.SoundValue {
@@ -12875,7 +14835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=77
     //% blockId=mcfunction_sound_registry_place_tuff
     //% block="sound place.tuff"
     export function placeTuff(): MCFunctionFields.SoundValue {
@@ -12883,7 +14843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=76
     //% blockId=mcfunction_sound_registry_place_tuff_bricks
     //% block="sound place.tuff_bricks"
     export function placeTuffBricks(): MCFunctionFields.SoundValue {
@@ -12891,7 +14851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=75
     //% blockId=mcfunction_sound_registry_place_vines
     //% block="sound place.vines"
     export function placeVines(): MCFunctionFields.SoundValue {
@@ -12899,7 +14859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=74
     //% blockId=mcfunction_sound_registry_place_web
     //% block="sound place.web"
     export function placeWeb(): MCFunctionFields.SoundValue {
@@ -12907,7 +14867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=73
     //% blockId=mcfunction_sound_registry_place_wet_sponge
     //% block="sound place.wet_sponge"
     export function placeWetSponge(): MCFunctionFields.SoundValue {
@@ -12915,7 +14875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=72
     //% blockId=mcfunction_sound_registry_place_wood
     //% block="sound place.wood"
     export function placeWood(): MCFunctionFields.SoundValue {
@@ -12923,7 +14883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=71
     //% blockId=mcfunction_sound_registry_portal_portal
     //% block="sound portal.portal"
     export function portalPortal(): MCFunctionFields.SoundValue {
@@ -12931,7 +14891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=70
     //% blockId=mcfunction_sound_registry_portal_travel
     //% block="sound portal.travel"
     export function portalTravel(): MCFunctionFields.SoundValue {
@@ -12939,7 +14899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=69
     //% blockId=mcfunction_sound_registry_portal_trigger
     //% block="sound portal.trigger"
     export function portalTrigger(): MCFunctionFields.SoundValue {
@@ -12947,7 +14907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=68
     //% blockId=mcfunction_sound_registry_power_off_sculk_sensor
     //% block="sound power.off.sculk_sensor"
     export function powerOffSculkSensor(): MCFunctionFields.SoundValue {
@@ -12955,7 +14915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=67
     //% blockId=mcfunction_sound_registry_power_on_sculk_sensor
     //% block="sound power.on.sculk_sensor"
     export function powerOnSculkSensor(): MCFunctionFields.SoundValue {
@@ -12963,7 +14923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=66
     //% blockId=mcfunction_sound_registry_pumpkin_carve
     //% block="sound pumpkin.carve"
     export function pumpkinCarve(): MCFunctionFields.SoundValue {
@@ -12971,7 +14931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=65
     //% blockId=mcfunction_sound_registry_raid_horn
     //% block="sound raid.horn"
     export function raidHorn(): MCFunctionFields.SoundValue {
@@ -12979,7 +14939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=64
     //% blockId=mcfunction_sound_registry_random_anvil_break
     //% block="sound random.anvil_break"
     export function randomAnvilBreak(): MCFunctionFields.SoundValue {
@@ -12987,7 +14947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=63
     //% blockId=mcfunction_sound_registry_random_anvil_land
     //% block="sound random.anvil_land"
     export function randomAnvilLand(): MCFunctionFields.SoundValue {
@@ -12995,7 +14955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=62
     //% blockId=mcfunction_sound_registry_random_anvil_use
     //% block="sound random.anvil_use"
     export function randomAnvilUse(): MCFunctionFields.SoundValue {
@@ -13003,7 +14963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=61
     //% blockId=mcfunction_sound_registry_random_bow
     //% block="sound random.bow"
     export function randomBow(): MCFunctionFields.SoundValue {
@@ -13011,7 +14971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=60
     //% blockId=mcfunction_sound_registry_random_bowhit
     //% block="sound random.bowhit"
     export function randomBowhit(): MCFunctionFields.SoundValue {
@@ -13019,7 +14979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=59
     //% blockId=mcfunction_sound_registry_random_break
     //% block="sound random.break"
     export function randomBreak(): MCFunctionFields.SoundValue {
@@ -13027,7 +14987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=58
     //% blockId=mcfunction_sound_registry_random_burp
     //% block="sound random.burp"
     export function randomBurp(): MCFunctionFields.SoundValue {
@@ -13035,7 +14995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=57
     //% blockId=mcfunction_sound_registry_random_chestclosed
     //% block="sound random.chestclosed"
     export function randomChestclosed(): MCFunctionFields.SoundValue {
@@ -13043,7 +15003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=56
     //% blockId=mcfunction_sound_registry_random_chestopen
     //% block="sound random.chestopen"
     export function randomChestopen(): MCFunctionFields.SoundValue {
@@ -13051,7 +15011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=55
     //% blockId=mcfunction_sound_registry_random_click
     //% block="sound random.click"
     export function randomClick(): MCFunctionFields.SoundValue {
@@ -13059,7 +15019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=54
     //% blockId=mcfunction_sound_registry_random_door_close
     //% block="sound random.door_close"
     export function randomDoorClose(): MCFunctionFields.SoundValue {
@@ -13067,7 +15027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=53
     //% blockId=mcfunction_sound_registry_random_door_open
     //% block="sound random.door_open"
     export function randomDoorOpen(): MCFunctionFields.SoundValue {
@@ -13075,7 +15035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=52
     //% blockId=mcfunction_sound_registry_random_drink
     //% block="sound random.drink"
     export function randomDrink(): MCFunctionFields.SoundValue {
@@ -13083,7 +15043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=51
     //% blockId=mcfunction_sound_registry_random_drink_honey
     //% block="sound random.drink_honey"
     export function randomDrinkHoney(): MCFunctionFields.SoundValue {
@@ -13091,7 +15051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=90
     //% blockId=mcfunction_sound_registry_random_eat
     //% block="sound random.eat"
     export function randomEat(): MCFunctionFields.SoundValue {
@@ -13099,7 +15059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=89
     //% blockId=mcfunction_sound_registry_random_enderchestclosed
     //% block="sound random.enderchestclosed"
     export function randomEnderchestclosed(): MCFunctionFields.SoundValue {
@@ -13107,7 +15067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=88
     //% blockId=mcfunction_sound_registry_random_enderchestopen
     //% block="sound random.enderchestopen"
     export function randomEnderchestopen(): MCFunctionFields.SoundValue {
@@ -13115,7 +15075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=87
     //% blockId=mcfunction_sound_registry_random_explode
     //% block="sound random.explode"
     export function randomExplode(): MCFunctionFields.SoundValue {
@@ -13123,7 +15083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=86
     //% blockId=mcfunction_sound_registry_random_fizz
     //% block="sound random.fizz"
     export function randomFizz(): MCFunctionFields.SoundValue {
@@ -13131,7 +15091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=85
     //% blockId=mcfunction_sound_registry_random_fuse
     //% block="sound random.fuse"
     export function randomFuse(): MCFunctionFields.SoundValue {
@@ -13139,7 +15099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=84
     //% blockId=mcfunction_sound_registry_random_glass
     //% block="sound random.glass"
     export function randomGlass(): MCFunctionFields.SoundValue {
@@ -13147,7 +15107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=83
     //% blockId=mcfunction_sound_registry_random_hurt
     //% block="sound random.hurt"
     export function randomHurt(): MCFunctionFields.SoundValue {
@@ -13155,7 +15115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=82
     //% blockId=mcfunction_sound_registry_random_levelup
     //% block="sound random.levelup"
     export function randomLevelup(): MCFunctionFields.SoundValue {
@@ -13163,7 +15123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=81
     //% blockId=mcfunction_sound_registry_random_lever_click
     //% block="sound random.lever_click"
     export function randomLeverClick(): MCFunctionFields.SoundValue {
@@ -13171,7 +15131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=80
     //% blockId=mcfunction_sound_registry_random_orb
     //% block="sound random.orb"
     export function randomOrb(): MCFunctionFields.SoundValue {
@@ -13179,7 +15139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=79
     //% blockId=mcfunction_sound_registry_random_pop
     //% block="sound random.pop"
     export function randomPop(): MCFunctionFields.SoundValue {
@@ -13187,7 +15147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=78
     //% blockId=mcfunction_sound_registry_random_pop2
     //% block="sound random.pop2"
     export function randomPop2(): MCFunctionFields.SoundValue {
@@ -13195,7 +15155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=77
     //% blockId=mcfunction_sound_registry_random_potion_brewed
     //% block="sound random.potion.brewed"
     export function randomPotionBrewed(): MCFunctionFields.SoundValue {
@@ -13203,7 +15163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=76
     //% blockId=mcfunction_sound_registry_random_screenshot
     //% block="sound random.screenshot"
     export function randomScreenshot(): MCFunctionFields.SoundValue {
@@ -13211,7 +15171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=75
     //% blockId=mcfunction_sound_registry_random_shulkerboxclosed
     //% block="sound random.shulkerboxclosed"
     export function randomShulkerboxclosed(): MCFunctionFields.SoundValue {
@@ -13219,7 +15179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=74
     //% blockId=mcfunction_sound_registry_random_shulkerboxopen
     //% block="sound random.shulkerboxopen"
     export function randomShulkerboxopen(): MCFunctionFields.SoundValue {
@@ -13227,7 +15187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=73
     //% blockId=mcfunction_sound_registry_random_splash
     //% block="sound random.splash"
     export function randomSplash(): MCFunctionFields.SoundValue {
@@ -13235,7 +15195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=72
     //% blockId=mcfunction_sound_registry_random_stone_click
     //% block="sound random.stone_click"
     export function randomStoneClick(): MCFunctionFields.SoundValue {
@@ -13243,7 +15203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=71
     //% blockId=mcfunction_sound_registry_random_swim
     //% block="sound random.swim"
     export function randomSwim(): MCFunctionFields.SoundValue {
@@ -13251,7 +15211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=70
     //% blockId=mcfunction_sound_registry_random_toast
     //% block="sound random.toast"
     export function randomToast(): MCFunctionFields.SoundValue {
@@ -13259,7 +15219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=69
     //% blockId=mcfunction_sound_registry_random_toast_recipe_unlocking_in
     //% block="sound random.toast_recipe_unlocking_in"
     export function randomToastRecipeUnlockingIn(): MCFunctionFields.SoundValue {
@@ -13267,7 +15227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=68
     //% blockId=mcfunction_sound_registry_random_toast_recipe_unlocking_out
     //% block="sound random.toast_recipe_unlocking_out"
     export function randomToastRecipeUnlockingOut(): MCFunctionFields.SoundValue {
@@ -13275,7 +15235,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=67
     //% blockId=mcfunction_sound_registry_random_totem
     //% block="sound random.totem"
     export function randomTotem(): MCFunctionFields.SoundValue {
@@ -13283,7 +15243,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=66
     //% blockId=mcfunction_sound_registry_random_wood_click
     //% block="sound random.wood_click"
     export function randomWoodClick(): MCFunctionFields.SoundValue {
@@ -13291,7 +15251,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=65
     //% blockId=mcfunction_sound_registry_record_11
     //% block="sound record.11"
     export function record11(): MCFunctionFields.SoundValue {
@@ -13299,7 +15259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=64
     //% blockId=mcfunction_sound_registry_record_13
     //% block="sound record.13"
     export function record13(): MCFunctionFields.SoundValue {
@@ -13307,7 +15267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=63
     //% blockId=mcfunction_sound_registry_record_5
     //% block="sound record.5"
     export function record5(): MCFunctionFields.SoundValue {
@@ -13315,7 +15275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=62
     //% blockId=mcfunction_sound_registry_record_blocks
     //% block="sound record.blocks"
     export function recordBlocks(): MCFunctionFields.SoundValue {
@@ -13323,7 +15283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=61
     //% blockId=mcfunction_sound_registry_record_bounce
     //% block="sound record.bounce"
     export function recordBounce(): MCFunctionFields.SoundValue {
@@ -13331,7 +15291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=60
     //% blockId=mcfunction_sound_registry_record_cat
     //% block="sound record.cat"
     export function recordCat(): MCFunctionFields.SoundValue {
@@ -13339,7 +15299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=59
     //% blockId=mcfunction_sound_registry_record_chirp
     //% block="sound record.chirp"
     export function recordChirp(): MCFunctionFields.SoundValue {
@@ -13347,7 +15307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=58
     //% blockId=mcfunction_sound_registry_record_creator
     //% block="sound record.creator"
     export function recordCreator(): MCFunctionFields.SoundValue {
@@ -13355,7 +15315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=57
     //% blockId=mcfunction_sound_registry_record_creator_music_box
     //% block="sound record.creator_music_box"
     export function recordCreatorMusicBox(): MCFunctionFields.SoundValue {
@@ -13363,7 +15323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=56
     //% blockId=mcfunction_sound_registry_record_far
     //% block="sound record.far"
     export function recordFar(): MCFunctionFields.SoundValue {
@@ -13371,7 +15331,15 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=55
+    //% blockId=mcfunction_sound_registry_record_flurry
+    //% block="sound record.flurry"
+    export function recordFlurry(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("record.flurry");
+    }
+
+    //% group="Registry"
+    //% weight=54
     //% blockId=mcfunction_sound_registry_record_lava_chicken
     //% block="sound record.lava_chicken"
     export function recordLavaChicken(): MCFunctionFields.SoundValue {
@@ -13379,7 +15347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=53
     //% blockId=mcfunction_sound_registry_record_mall
     //% block="sound record.mall"
     export function recordMall(): MCFunctionFields.SoundValue {
@@ -13387,7 +15355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=52
     //% blockId=mcfunction_sound_registry_record_mellohi
     //% block="sound record.mellohi"
     export function recordMellohi(): MCFunctionFields.SoundValue {
@@ -13395,7 +15363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=51
     //% blockId=mcfunction_sound_registry_record_otherside
     //% block="sound record.otherside"
     export function recordOtherside(): MCFunctionFields.SoundValue {
@@ -13403,7 +15371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=90
     //% blockId=mcfunction_sound_registry_record_pigstep
     //% block="sound record.pigstep"
     export function recordPigstep(): MCFunctionFields.SoundValue {
@@ -13411,7 +15379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=89
     //% blockId=mcfunction_sound_registry_record_precipice
     //% block="sound record.precipice"
     export function recordPrecipice(): MCFunctionFields.SoundValue {
@@ -13419,7 +15387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=88
     //% blockId=mcfunction_sound_registry_record_relic
     //% block="sound record.relic"
     export function recordRelic(): MCFunctionFields.SoundValue {
@@ -13427,7 +15395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=87
     //% blockId=mcfunction_sound_registry_record_stal
     //% block="sound record.stal"
     export function recordStal(): MCFunctionFields.SoundValue {
@@ -13435,7 +15403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=86
     //% blockId=mcfunction_sound_registry_record_strad
     //% block="sound record.strad"
     export function recordStrad(): MCFunctionFields.SoundValue {
@@ -13443,7 +15411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=85
     //% blockId=mcfunction_sound_registry_record_tears
     //% block="sound record.tears"
     export function recordTears(): MCFunctionFields.SoundValue {
@@ -13451,7 +15419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=84
     //% blockId=mcfunction_sound_registry_record_wait
     //% block="sound record.wait"
     export function recordWait(): MCFunctionFields.SoundValue {
@@ -13459,7 +15427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=83
     //% blockId=mcfunction_sound_registry_record_ward
     //% block="sound record.ward"
     export function recordWard(): MCFunctionFields.SoundValue {
@@ -13467,7 +15435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=82
     //% blockId=mcfunction_sound_registry_resonate_amethyst_block
     //% block="sound resonate.amethyst_block"
     export function resonateAmethystBlock(): MCFunctionFields.SoundValue {
@@ -13475,7 +15443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=81
     //% blockId=mcfunction_sound_registry_respawn_anchor_ambient
     //% block="sound respawn_anchor.ambient"
     export function respawnAnchorAmbient(): MCFunctionFields.SoundValue {
@@ -13483,7 +15451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_respawn_anchor_charge
     //% block="sound respawn_anchor.charge"
     export function respawnAnchorCharge(): MCFunctionFields.SoundValue {
@@ -13491,7 +15459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_respawn_anchor_deplete
     //% block="sound respawn_anchor.deplete"
     export function respawnAnchorDeplete(): MCFunctionFields.SoundValue {
@@ -13499,7 +15467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
     //% blockId=mcfunction_sound_registry_respawn_anchor_set_spawn
     //% block="sound respawn_anchor.set_spawn"
     export function respawnAnchorSetSpawn(): MCFunctionFields.SoundValue {
@@ -13507,7 +15475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=77
     //% blockId=mcfunction_sound_registry_scrape
     //% block="sound scrape"
     export function scrape(): MCFunctionFields.SoundValue {
@@ -13515,7 +15483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=76
     //% blockId=mcfunction_sound_registry_shatter_decorated_pot
     //% block="sound shatter.decorated_pot"
     export function shatterDecoratedPot(): MCFunctionFields.SoundValue {
@@ -13523,7 +15491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=75
     //% blockId=mcfunction_sound_registry_shriek_sculk_shrieker
     //% block="sound shriek.sculk_shrieker"
     export function shriekSculkShrieker(): MCFunctionFields.SoundValue {
@@ -13531,7 +15499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=74
     //% blockId=mcfunction_sound_registry_sign_dye_use
     //% block="sound sign.dye.use"
     export function signDyeUse(): MCFunctionFields.SoundValue {
@@ -13539,7 +15507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=73
     //% blockId=mcfunction_sound_registry_sign_ink_sac_use
     //% block="sound sign.ink_sac.use"
     export function signInkSacUse(): MCFunctionFields.SoundValue {
@@ -13547,7 +15515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=72
     //% blockId=mcfunction_sound_registry_smithing_table_use
     //% block="sound smithing_table.use"
     export function smithingTableUse(): MCFunctionFields.SoundValue {
@@ -13555,7 +15523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=71
     //% blockId=mcfunction_sound_registry_sponge_absorb
     //% block="sound sponge.absorb"
     export function spongeAbsorb(): MCFunctionFields.SoundValue {
@@ -13563,7 +15531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=70
     //% blockId=mcfunction_sound_registry_spread_sculk
     //% block="sound spread.sculk"
     export function spreadSculk(): MCFunctionFields.SoundValue {
@@ -13571,7 +15539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=69
     //% blockId=mcfunction_sound_registry_step_amethyst_block
     //% block="sound step.amethyst_block"
     export function stepAmethystBlock(): MCFunctionFields.SoundValue {
@@ -13579,7 +15547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=68
     //% blockId=mcfunction_sound_registry_step_amethyst_cluster
     //% block="sound step.amethyst_cluster"
     export function stepAmethystCluster(): MCFunctionFields.SoundValue {
@@ -13587,7 +15555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=67
     //% blockId=mcfunction_sound_registry_step_ancient_debris
     //% block="sound step.ancient_debris"
     export function stepAncientDebris(): MCFunctionFields.SoundValue {
@@ -13595,7 +15563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=66
     //% blockId=mcfunction_sound_registry_step_azalea
     //% block="sound step.azalea"
     export function stepAzalea(): MCFunctionFields.SoundValue {
@@ -13603,7 +15571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=65
     //% blockId=mcfunction_sound_registry_step_azalea_leaves
     //% block="sound step.azalea_leaves"
     export function stepAzaleaLeaves(): MCFunctionFields.SoundValue {
@@ -13611,7 +15579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=64
     //% blockId=mcfunction_sound_registry_step_bamboo_wood
     //% block="sound step.bamboo_wood"
     export function stepBambooWood(): MCFunctionFields.SoundValue {
@@ -13619,7 +15587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=63
     //% blockId=mcfunction_sound_registry_step_bamboo_wood_hanging_sign
     //% block="sound step.bamboo_wood_hanging_sign"
     export function stepBambooWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -13627,7 +15595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=62
     //% blockId=mcfunction_sound_registry_step_basalt
     //% block="sound step.basalt"
     export function stepBasalt(): MCFunctionFields.SoundValue {
@@ -13635,7 +15603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=61
     //% blockId=mcfunction_sound_registry_step_big_dripleaf
     //% block="sound step.big_dripleaf"
     export function stepBigDripleaf(): MCFunctionFields.SoundValue {
@@ -13643,7 +15611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=60
     //% blockId=mcfunction_sound_registry_step_bone_block
     //% block="sound step.bone_block"
     export function stepBoneBlock(): MCFunctionFields.SoundValue {
@@ -13651,7 +15619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=59
     //% blockId=mcfunction_sound_registry_step_calcite
     //% block="sound step.calcite"
     export function stepCalcite(): MCFunctionFields.SoundValue {
@@ -13659,7 +15627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=58
     //% blockId=mcfunction_sound_registry_step_candle
     //% block="sound step.candle"
     export function stepCandle(): MCFunctionFields.SoundValue {
@@ -13667,7 +15635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=57
     //% blockId=mcfunction_sound_registry_step_cave_vines
     //% block="sound step.cave_vines"
     export function stepCaveVines(): MCFunctionFields.SoundValue {
@@ -13675,7 +15643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=56
     //% blockId=mcfunction_sound_registry_step_chain
     //% block="sound step.chain"
     export function stepChain(): MCFunctionFields.SoundValue {
@@ -13683,7 +15651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=55
     //% blockId=mcfunction_sound_registry_step_cherry_leaves
     //% block="sound step.cherry_leaves"
     export function stepCherryLeaves(): MCFunctionFields.SoundValue {
@@ -13691,7 +15659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=54
     //% blockId=mcfunction_sound_registry_step_cherry_wood
     //% block="sound step.cherry_wood"
     export function stepCherryWood(): MCFunctionFields.SoundValue {
@@ -13699,7 +15667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=53
     //% blockId=mcfunction_sound_registry_step_cherry_wood_hanging_sign
     //% block="sound step.cherry_wood_hanging_sign"
     export function stepCherryWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -13707,7 +15675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=52
     //% blockId=mcfunction_sound_registry_step_chiseled_bookshelf
     //% block="sound step.chiseled_bookshelf"
     export function stepChiseledBookshelf(): MCFunctionFields.SoundValue {
@@ -13715,7 +15683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=51
     //% blockId=mcfunction_sound_registry_step_cloth
     //% block="sound step.cloth"
     export function stepCloth(): MCFunctionFields.SoundValue {
@@ -13723,7 +15691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=90
     //% blockId=mcfunction_sound_registry_step_copper
     //% block="sound step.copper"
     export function stepCopper(): MCFunctionFields.SoundValue {
@@ -13731,7 +15699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=89
     //% blockId=mcfunction_sound_registry_step_copper_bulb
     //% block="sound step.copper_bulb"
     export function stepCopperBulb(): MCFunctionFields.SoundValue {
@@ -13739,7 +15707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=88
     //% blockId=mcfunction_sound_registry_step_copper_grate
     //% block="sound step.copper_grate"
     export function stepCopperGrate(): MCFunctionFields.SoundValue {
@@ -13747,7 +15715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=87
     //% blockId=mcfunction_sound_registry_step_coral
     //% block="sound step.coral"
     export function stepCoral(): MCFunctionFields.SoundValue {
@@ -13755,7 +15723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=86
     //% blockId=mcfunction_sound_registry_step_decorated_pot
     //% block="sound step.decorated_pot"
     export function stepDecoratedPot(): MCFunctionFields.SoundValue {
@@ -13763,7 +15731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=85
     //% blockId=mcfunction_sound_registry_step_deepslate
     //% block="sound step.deepslate"
     export function stepDeepslate(): MCFunctionFields.SoundValue {
@@ -13771,7 +15739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=84
     //% blockId=mcfunction_sound_registry_step_deepslate_bricks
     //% block="sound step.deepslate_bricks"
     export function stepDeepslateBricks(): MCFunctionFields.SoundValue {
@@ -13779,7 +15747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=83
     //% blockId=mcfunction_sound_registry_step_dirt_with_roots
     //% block="sound step.dirt_with_roots"
     export function stepDirtWithRoots(): MCFunctionFields.SoundValue {
@@ -13787,7 +15755,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=82
     //% blockId=mcfunction_sound_registry_step_dripstone_block
     //% block="sound step.dripstone_block"
     export function stepDripstoneBlock(): MCFunctionFields.SoundValue {
@@ -13795,7 +15763,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=81
     //% blockId=mcfunction_sound_registry_step_frog_spawn
     //% block="sound step.frog_spawn"
     export function stepFrogSpawn(): MCFunctionFields.SoundValue {
@@ -13803,7 +15771,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_step_froglight
     //% block="sound step.froglight"
     export function stepFroglight(): MCFunctionFields.SoundValue {
@@ -13811,7 +15779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_step_grass
     //% block="sound step.grass"
     export function stepGrass(): MCFunctionFields.SoundValue {
@@ -13819,7 +15787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
     //% blockId=mcfunction_sound_registry_step_gravel
     //% block="sound step.gravel"
     export function stepGravel(): MCFunctionFields.SoundValue {
@@ -13827,7 +15795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=77
     //% blockId=mcfunction_sound_registry_step_hanging_roots
     //% block="sound step.hanging_roots"
     export function stepHangingRoots(): MCFunctionFields.SoundValue {
@@ -13835,7 +15803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=76
     //% blockId=mcfunction_sound_registry_step_hanging_sign
     //% block="sound step.hanging_sign"
     export function stepHangingSign(): MCFunctionFields.SoundValue {
@@ -13843,7 +15811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=75
     //% blockId=mcfunction_sound_registry_step_heavy_core
     //% block="sound step.heavy_core"
     export function stepHeavyCore(): MCFunctionFields.SoundValue {
@@ -13851,7 +15819,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=74
     //% blockId=mcfunction_sound_registry_step_honey_block
     //% block="sound step.honey_block"
     export function stepHoneyBlock(): MCFunctionFields.SoundValue {
@@ -13859,7 +15827,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=73
     //% blockId=mcfunction_sound_registry_step_iron
     //% block="sound step.iron"
     export function stepIron(): MCFunctionFields.SoundValue {
@@ -13867,7 +15835,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=72
     //% blockId=mcfunction_sound_registry_step_ladder
     //% block="sound step.ladder"
     export function stepLadder(): MCFunctionFields.SoundValue {
@@ -13875,7 +15843,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=71
     //% blockId=mcfunction_sound_registry_step_moss
     //% block="sound step.moss"
     export function stepMoss(): MCFunctionFields.SoundValue {
@@ -13883,7 +15851,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=70
     //% blockId=mcfunction_sound_registry_step_nether_brick
     //% block="sound step.nether_brick"
     export function stepNetherBrick(): MCFunctionFields.SoundValue {
@@ -13891,7 +15859,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=69
     //% blockId=mcfunction_sound_registry_step_nether_gold_ore
     //% block="sound step.nether_gold_ore"
     export function stepNetherGoldOre(): MCFunctionFields.SoundValue {
@@ -13899,7 +15867,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=68
     //% blockId=mcfunction_sound_registry_step_nether_sprouts
     //% block="sound step.nether_sprouts"
     export function stepNetherSprouts(): MCFunctionFields.SoundValue {
@@ -13907,7 +15875,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=67
     //% blockId=mcfunction_sound_registry_step_nether_wart
     //% block="sound step.nether_wart"
     export function stepNetherWart(): MCFunctionFields.SoundValue {
@@ -13915,7 +15883,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=66
     //% blockId=mcfunction_sound_registry_step_nether_wood
     //% block="sound step.nether_wood"
     export function stepNetherWood(): MCFunctionFields.SoundValue {
@@ -13923,7 +15891,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=65
     //% blockId=mcfunction_sound_registry_step_nether_wood_hanging_sign
     //% block="sound step.nether_wood_hanging_sign"
     export function stepNetherWoodHangingSign(): MCFunctionFields.SoundValue {
@@ -13931,7 +15899,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=64
     //% blockId=mcfunction_sound_registry_step_netherite
     //% block="sound step.netherite"
     export function stepNetherite(): MCFunctionFields.SoundValue {
@@ -13939,7 +15907,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=63
     //% blockId=mcfunction_sound_registry_step_netherrack
     //% block="sound step.netherrack"
     export function stepNetherrack(): MCFunctionFields.SoundValue {
@@ -13947,7 +15915,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=62
     //% blockId=mcfunction_sound_registry_step_nylium
     //% block="sound step.nylium"
     export function stepNylium(): MCFunctionFields.SoundValue {
@@ -13955,7 +15923,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=61
     //% blockId=mcfunction_sound_registry_step_pink_petals
     //% block="sound step.pink_petals"
     export function stepPinkPetals(): MCFunctionFields.SoundValue {
@@ -13963,7 +15931,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=60
     //% blockId=mcfunction_sound_registry_step_pointed_dripstone
     //% block="sound step.pointed_dripstone"
     export function stepPointedDripstone(): MCFunctionFields.SoundValue {
@@ -13971,7 +15939,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=59
     //% blockId=mcfunction_sound_registry_step_powder_snow
     //% block="sound step.powder_snow"
     export function stepPowderSnow(): MCFunctionFields.SoundValue {
@@ -13979,7 +15947,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=58
     //% blockId=mcfunction_sound_registry_step_roots
     //% block="sound step.roots"
     export function stepRoots(): MCFunctionFields.SoundValue {
@@ -13987,7 +15955,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=57
     //% blockId=mcfunction_sound_registry_step_sand
     //% block="sound step.sand"
     export function stepSand(): MCFunctionFields.SoundValue {
@@ -13995,7 +15963,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=56
     //% blockId=mcfunction_sound_registry_step_sculk
     //% block="sound step.sculk"
     export function stepSculk(): MCFunctionFields.SoundValue {
@@ -14003,7 +15971,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=55
     //% blockId=mcfunction_sound_registry_step_sculk_catalyst
     //% block="sound step.sculk_catalyst"
     export function stepSculkCatalyst(): MCFunctionFields.SoundValue {
@@ -14011,7 +15979,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=54
     //% blockId=mcfunction_sound_registry_step_sculk_sensor
     //% block="sound step.sculk_sensor"
     export function stepSculkSensor(): MCFunctionFields.SoundValue {
@@ -14019,7 +15987,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=53
     //% blockId=mcfunction_sound_registry_step_sculk_shrieker
     //% block="sound step.sculk_shrieker"
     export function stepSculkShrieker(): MCFunctionFields.SoundValue {
@@ -14027,7 +15995,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=52
     //% blockId=mcfunction_sound_registry_step_sculk_vein
     //% block="sound step.sculk_vein"
     export function stepSculkVein(): MCFunctionFields.SoundValue {
@@ -14035,7 +16003,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=51
     //% blockId=mcfunction_sound_registry_step_shroomlight
     //% block="sound step.shroomlight"
     export function stepShroomlight(): MCFunctionFields.SoundValue {
@@ -14043,7 +16011,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=90
     //% blockId=mcfunction_sound_registry_step_slime
     //% block="sound step.slime"
     export function stepSlime(): MCFunctionFields.SoundValue {
@@ -14051,7 +16019,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=89
     //% blockId=mcfunction_sound_registry_step_snow
     //% block="sound step.snow"
     export function stepSnow(): MCFunctionFields.SoundValue {
@@ -14059,7 +16027,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=88
     //% blockId=mcfunction_sound_registry_step_soul_sand
     //% block="sound step.soul_sand"
     export function stepSoulSand(): MCFunctionFields.SoundValue {
@@ -14067,7 +16035,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=87
     //% blockId=mcfunction_sound_registry_step_soul_soil
     //% block="sound step.soul_soil"
     export function stepSoulSoil(): MCFunctionFields.SoundValue {
@@ -14075,7 +16043,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=86
     //% blockId=mcfunction_sound_registry_step_sponge
     //% block="sound step.sponge"
     export function stepSponge(): MCFunctionFields.SoundValue {
@@ -14083,7 +16051,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=85
     //% blockId=mcfunction_sound_registry_step_spore_blossom
     //% block="sound step.spore_blossom"
     export function stepSporeBlossom(): MCFunctionFields.SoundValue {
@@ -14091,7 +16059,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=84
     //% blockId=mcfunction_sound_registry_step_stem
     //% block="sound step.stem"
     export function stepStem(): MCFunctionFields.SoundValue {
@@ -14099,7 +16067,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=83
     //% blockId=mcfunction_sound_registry_step_stone
     //% block="sound step.stone"
     export function stepStone(): MCFunctionFields.SoundValue {
@@ -14107,7 +16075,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=82
     //% blockId=mcfunction_sound_registry_step_suspicious_gravel
     //% block="sound step.suspicious_gravel"
     export function stepSuspiciousGravel(): MCFunctionFields.SoundValue {
@@ -14115,7 +16083,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=81
     //% blockId=mcfunction_sound_registry_step_suspicious_sand
     //% block="sound step.suspicious_sand"
     export function stepSuspiciousSand(): MCFunctionFields.SoundValue {
@@ -14123,7 +16091,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=80
     //% blockId=mcfunction_sound_registry_step_tuff
     //% block="sound step.tuff"
     export function stepTuff(): MCFunctionFields.SoundValue {
@@ -14131,7 +16099,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=79
     //% blockId=mcfunction_sound_registry_step_tuff_bricks
     //% block="sound step.tuff_bricks"
     export function stepTuffBricks(): MCFunctionFields.SoundValue {
@@ -14139,7 +16107,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=78
     //% blockId=mcfunction_sound_registry_step_vines
     //% block="sound step.vines"
     export function stepVines(): MCFunctionFields.SoundValue {
@@ -14147,7 +16115,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=77
     //% blockId=mcfunction_sound_registry_step_web
     //% block="sound step.web"
     export function stepWeb(): MCFunctionFields.SoundValue {
@@ -14155,7 +16123,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=76
     //% blockId=mcfunction_sound_registry_step_wet_sponge
     //% block="sound step.wet_sponge"
     export function stepWetSponge(): MCFunctionFields.SoundValue {
@@ -14163,7 +16131,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=75
     //% blockId=mcfunction_sound_registry_step_wood
     //% block="sound step.wood"
     export function stepWood(): MCFunctionFields.SoundValue {
@@ -14171,7 +16139,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=74
     //% blockId=mcfunction_sound_registry_tile_piston_in
     //% block="sound tile.piston.in"
     export function tilePistonIn(): MCFunctionFields.SoundValue {
@@ -14179,7 +16147,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=73
     //% blockId=mcfunction_sound_registry_tile_piston_out
     //% block="sound tile.piston.out"
     export function tilePistonOut(): MCFunctionFields.SoundValue {
@@ -14187,7 +16155,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=72
     //% blockId=mcfunction_sound_registry_tilt_down_big_dripleaf
     //% block="sound tilt_down.big_dripleaf"
     export function tiltDownBigDripleaf(): MCFunctionFields.SoundValue {
@@ -14195,7 +16163,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=71
     //% blockId=mcfunction_sound_registry_tilt_up_big_dripleaf
     //% block="sound tilt_up.big_dripleaf"
     export function tiltUpBigDripleaf(): MCFunctionFields.SoundValue {
@@ -14203,7 +16171,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=70
     //% blockId=mcfunction_sound_registry_trial_spawner_ambient
     //% block="sound trial_spawner.ambient"
     export function trialSpawnerAmbient(): MCFunctionFields.SoundValue {
@@ -14211,7 +16179,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=69
     //% blockId=mcfunction_sound_registry_trial_spawner_ambient_ominous
     //% block="sound trial_spawner.ambient_ominous"
     export function trialSpawnerAmbientOminous(): MCFunctionFields.SoundValue {
@@ -14219,7 +16187,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=68
     //% blockId=mcfunction_sound_registry_trial_spawner_break
     //% block="sound trial_spawner.break"
     export function trialSpawnerBreak(): MCFunctionFields.SoundValue {
@@ -14227,7 +16195,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=67
     //% blockId=mcfunction_sound_registry_trial_spawner_charge_activate
     //% block="sound trial_spawner.charge_activate"
     export function trialSpawnerChargeActivate(): MCFunctionFields.SoundValue {
@@ -14235,7 +16203,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=66
     //% blockId=mcfunction_sound_registry_trial_spawner_close_shutter
     //% block="sound trial_spawner.close_shutter"
     export function trialSpawnerCloseShutter(): MCFunctionFields.SoundValue {
@@ -14243,7 +16211,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=65
     //% blockId=mcfunction_sound_registry_trial_spawner_detect_player
     //% block="sound trial_spawner.detect_player"
     export function trialSpawnerDetectPlayer(): MCFunctionFields.SoundValue {
@@ -14251,7 +16219,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=64
     //% blockId=mcfunction_sound_registry_trial_spawner_eject_item
     //% block="sound trial_spawner.eject_item"
     export function trialSpawnerEjectItem(): MCFunctionFields.SoundValue {
@@ -14259,7 +16227,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=63
     //% blockId=mcfunction_sound_registry_trial_spawner_hit
     //% block="sound trial_spawner.hit"
     export function trialSpawnerHit(): MCFunctionFields.SoundValue {
@@ -14267,7 +16235,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=62
+    //% blockId=mcfunction_sound_registry_trial_spawner_jump
+    //% block="sound trial_spawner.jump"
+    export function trialSpawnerJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("trial_spawner.jump");
+    }
+
+    //% group="Registry"
+    //% weight=61
+    //% blockId=mcfunction_sound_registry_trial_spawner_land
+    //% block="sound trial_spawner.land"
+    export function trialSpawnerLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("trial_spawner.land");
+    }
+
+    //% group="Registry"
+    //% weight=60
     //% blockId=mcfunction_sound_registry_trial_spawner_open_shutter
     //% block="sound trial_spawner.open_shutter"
     export function trialSpawnerOpenShutter(): MCFunctionFields.SoundValue {
@@ -14275,7 +16259,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=59
     //% blockId=mcfunction_sound_registry_trial_spawner_place
     //% block="sound trial_spawner.place"
     export function trialSpawnerPlace(): MCFunctionFields.SoundValue {
@@ -14283,7 +16267,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=58
     //% blockId=mcfunction_sound_registry_trial_spawner_spawn_mob
     //% block="sound trial_spawner.spawn_mob"
     export function trialSpawnerSpawnMob(): MCFunctionFields.SoundValue {
@@ -14291,7 +16275,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=57
     //% blockId=mcfunction_sound_registry_trial_spawner_step
     //% block="sound trial_spawner.step"
     export function trialSpawnerStep(): MCFunctionFields.SoundValue {
@@ -14299,7 +16283,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=56
     //% blockId=mcfunction_sound_registry_ui_cartography_table_take_result
     //% block="sound ui.cartography_table.take_result"
     export function uiCartographyTableTakeResult(): MCFunctionFields.SoundValue {
@@ -14307,7 +16291,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=55
     //% blockId=mcfunction_sound_registry_ui_drawer_close
     //% block="sound ui.drawer_close"
     export function uiDrawerClose(): MCFunctionFields.SoundValue {
@@ -14315,7 +16299,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=54
     //% blockId=mcfunction_sound_registry_ui_drawer_open
     //% block="sound ui.drawer_open"
     export function uiDrawerOpen(): MCFunctionFields.SoundValue {
@@ -14323,7 +16307,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=53
     //% blockId=mcfunction_sound_registry_ui_hardcore_disable
     //% block="sound ui.hardcore_disable"
     export function uiHardcoreDisable(): MCFunctionFields.SoundValue {
@@ -14331,7 +16315,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=52
     //% blockId=mcfunction_sound_registry_ui_hardcore_enable
     //% block="sound ui.hardcore_enable"
     export function uiHardcoreEnable(): MCFunctionFields.SoundValue {
@@ -14339,7 +16323,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=51
     //% blockId=mcfunction_sound_registry_ui_hardcore_toggle_press
     //% block="sound ui.hardcore_toggle_press"
     export function uiHardcoreTogglePress(): MCFunctionFields.SoundValue {
@@ -14347,7 +16331,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=90
     //% blockId=mcfunction_sound_registry_ui_loom_select_pattern
     //% block="sound ui.loom.select_pattern"
     export function uiLoomSelectPattern(): MCFunctionFields.SoundValue {
@@ -14355,7 +16339,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=89
     //% blockId=mcfunction_sound_registry_ui_loom_take_result
     //% block="sound ui.loom.take_result"
     export function uiLoomTakeResult(): MCFunctionFields.SoundValue {
@@ -14363,7 +16347,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=88
     //% blockId=mcfunction_sound_registry_ui_reject
     //% block="sound ui.reject"
     export function uiReject(): MCFunctionFields.SoundValue {
@@ -14371,7 +16355,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=87
     //% blockId=mcfunction_sound_registry_ui_stonecutter_take_result
     //% block="sound ui.stonecutter.take_result"
     export function uiStonecutterTakeResult(): MCFunctionFields.SoundValue {
@@ -14379,7 +16363,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=86
     //% blockId=mcfunction_sound_registry_use_ancient_debris
     //% block="sound use.ancient_debris"
     export function useAncientDebris(): MCFunctionFields.SoundValue {
@@ -14387,7 +16371,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=85
     //% blockId=mcfunction_sound_registry_use_basalt
     //% block="sound use.basalt"
     export function useBasalt(): MCFunctionFields.SoundValue {
@@ -14395,7 +16379,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=84
     //% blockId=mcfunction_sound_registry_use_bone_block
     //% block="sound use.bone_block"
     export function useBoneBlock(): MCFunctionFields.SoundValue {
@@ -14403,7 +16387,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=83
     //% blockId=mcfunction_sound_registry_use_candle
     //% block="sound use.candle"
     export function useCandle(): MCFunctionFields.SoundValue {
@@ -14411,7 +16395,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=82
     //% blockId=mcfunction_sound_registry_use_cave_vines
     //% block="sound use.cave_vines"
     export function useCaveVines(): MCFunctionFields.SoundValue {
@@ -14419,7 +16403,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=81
     //% blockId=mcfunction_sound_registry_use_chain
     //% block="sound use.chain"
     export function useChain(): MCFunctionFields.SoundValue {
@@ -14427,7 +16411,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=80
     //% blockId=mcfunction_sound_registry_use_cloth
     //% block="sound use.cloth"
     export function useCloth(): MCFunctionFields.SoundValue {
@@ -14435,7 +16419,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=79
     //% blockId=mcfunction_sound_registry_use_copper
     //% block="sound use.copper"
     export function useCopper(): MCFunctionFields.SoundValue {
@@ -14443,7 +16427,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=78
     //% blockId=mcfunction_sound_registry_use_coral
     //% block="sound use.coral"
     export function useCoral(): MCFunctionFields.SoundValue {
@@ -14451,7 +16435,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=77
     //% blockId=mcfunction_sound_registry_use_deepslate
     //% block="sound use.deepslate"
     export function useDeepslate(): MCFunctionFields.SoundValue {
@@ -14459,7 +16443,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=76
     //% blockId=mcfunction_sound_registry_use_deepslate_bricks
     //% block="sound use.deepslate_bricks"
     export function useDeepslateBricks(): MCFunctionFields.SoundValue {
@@ -14467,7 +16451,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=75
     //% blockId=mcfunction_sound_registry_use_dirt_with_roots
     //% block="sound use.dirt_with_roots"
     export function useDirtWithRoots(): MCFunctionFields.SoundValue {
@@ -14475,7 +16459,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=74
     //% blockId=mcfunction_sound_registry_use_dripstone_block
     //% block="sound use.dripstone_block"
     export function useDripstoneBlock(): MCFunctionFields.SoundValue {
@@ -14483,7 +16467,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=73
     //% blockId=mcfunction_sound_registry_use_grass
     //% block="sound use.grass"
     export function useGrass(): MCFunctionFields.SoundValue {
@@ -14491,7 +16475,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=72
     //% blockId=mcfunction_sound_registry_use_gravel
     //% block="sound use.gravel"
     export function useGravel(): MCFunctionFields.SoundValue {
@@ -14499,7 +16483,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=71
     //% blockId=mcfunction_sound_registry_use_hanging_roots
     //% block="sound use.hanging_roots"
     export function useHangingRoots(): MCFunctionFields.SoundValue {
@@ -14507,7 +16491,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=70
     //% blockId=mcfunction_sound_registry_use_honey_block
     //% block="sound use.honey_block"
     export function useHoneyBlock(): MCFunctionFields.SoundValue {
@@ -14515,7 +16499,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=69
     //% blockId=mcfunction_sound_registry_use_ladder
     //% block="sound use.ladder"
     export function useLadder(): MCFunctionFields.SoundValue {
@@ -14523,7 +16507,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=68
     //% blockId=mcfunction_sound_registry_use_moss
     //% block="sound use.moss"
     export function useMoss(): MCFunctionFields.SoundValue {
@@ -14531,7 +16515,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=67
     //% blockId=mcfunction_sound_registry_use_nether_brick
     //% block="sound use.nether_brick"
     export function useNetherBrick(): MCFunctionFields.SoundValue {
@@ -14539,7 +16523,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=66
     //% blockId=mcfunction_sound_registry_use_nether_gold_ore
     //% block="sound use.nether_gold_ore"
     export function useNetherGoldOre(): MCFunctionFields.SoundValue {
@@ -14547,7 +16531,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=65
     //% blockId=mcfunction_sound_registry_use_nether_sprouts
     //% block="sound use.nether_sprouts"
     export function useNetherSprouts(): MCFunctionFields.SoundValue {
@@ -14555,7 +16539,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=64
     //% blockId=mcfunction_sound_registry_use_nether_wart
     //% block="sound use.nether_wart"
     export function useNetherWart(): MCFunctionFields.SoundValue {
@@ -14563,7 +16547,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=63
     //% blockId=mcfunction_sound_registry_use_netherite
     //% block="sound use.netherite"
     export function useNetherite(): MCFunctionFields.SoundValue {
@@ -14571,7 +16555,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=62
     //% blockId=mcfunction_sound_registry_use_netherrack
     //% block="sound use.netherrack"
     export function useNetherrack(): MCFunctionFields.SoundValue {
@@ -14579,7 +16563,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=61
     //% blockId=mcfunction_sound_registry_use_nylium
     //% block="sound use.nylium"
     export function useNylium(): MCFunctionFields.SoundValue {
@@ -14587,7 +16571,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=60
     //% blockId=mcfunction_sound_registry_use_pointed_dripstone
     //% block="sound use.pointed_dripstone"
     export function usePointedDripstone(): MCFunctionFields.SoundValue {
@@ -14595,7 +16579,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=59
     //% blockId=mcfunction_sound_registry_use_roots
     //% block="sound use.roots"
     export function useRoots(): MCFunctionFields.SoundValue {
@@ -14603,7 +16587,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=58
     //% blockId=mcfunction_sound_registry_use_sand
     //% block="sound use.sand"
     export function useSand(): MCFunctionFields.SoundValue {
@@ -14611,7 +16595,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=57
     //% blockId=mcfunction_sound_registry_use_sculk_sensor
     //% block="sound use.sculk_sensor"
     export function useSculkSensor(): MCFunctionFields.SoundValue {
@@ -14619,7 +16603,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=56
     //% blockId=mcfunction_sound_registry_use_shroomlight
     //% block="sound use.shroomlight"
     export function useShroomlight(): MCFunctionFields.SoundValue {
@@ -14627,7 +16611,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=55
     //% blockId=mcfunction_sound_registry_use_slime
     //% block="sound use.slime"
     export function useSlime(): MCFunctionFields.SoundValue {
@@ -14635,7 +16619,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=54
     //% blockId=mcfunction_sound_registry_use_snow
     //% block="sound use.snow"
     export function useSnow(): MCFunctionFields.SoundValue {
@@ -14643,7 +16627,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=53
     //% blockId=mcfunction_sound_registry_use_soul_sand
     //% block="sound use.soul_sand"
     export function useSoulSand(): MCFunctionFields.SoundValue {
@@ -14651,7 +16635,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=52
     //% blockId=mcfunction_sound_registry_use_soul_soil
     //% block="sound use.soul_soil"
     export function useSoulSoil(): MCFunctionFields.SoundValue {
@@ -14659,7 +16643,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=51
     //% blockId=mcfunction_sound_registry_use_spore_blossom
     //% block="sound use.spore_blossom"
     export function useSporeBlossom(): MCFunctionFields.SoundValue {
@@ -14667,7 +16651,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=90
     //% blockId=mcfunction_sound_registry_use_stem
     //% block="sound use.stem"
     export function useStem(): MCFunctionFields.SoundValue {
@@ -14675,7 +16659,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=89
     //% blockId=mcfunction_sound_registry_use_stone
     //% block="sound use.stone"
     export function useStone(): MCFunctionFields.SoundValue {
@@ -14683,7 +16667,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=88
     //% blockId=mcfunction_sound_registry_use_vines
     //% block="sound use.vines"
     export function useVines(): MCFunctionFields.SoundValue {
@@ -14691,7 +16675,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=87
     //% blockId=mcfunction_sound_registry_use_wood
     //% block="sound use.wood"
     export function useWood(): MCFunctionFields.SoundValue {
@@ -14699,7 +16683,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=86
     //% blockId=mcfunction_sound_registry_vault_activate
     //% block="sound vault.activate"
     export function vaultActivate(): MCFunctionFields.SoundValue {
@@ -14707,7 +16691,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=85
     //% blockId=mcfunction_sound_registry_vault_ambient
     //% block="sound vault.ambient"
     export function vaultAmbient(): MCFunctionFields.SoundValue {
@@ -14715,7 +16699,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=84
     //% blockId=mcfunction_sound_registry_vault_break
     //% block="sound vault.break"
     export function vaultBreak(): MCFunctionFields.SoundValue {
@@ -14723,7 +16707,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=83
     //% blockId=mcfunction_sound_registry_vault_close_shutter
     //% block="sound vault.close_shutter"
     export function vaultCloseShutter(): MCFunctionFields.SoundValue {
@@ -14731,7 +16715,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=82
     //% blockId=mcfunction_sound_registry_vault_deactivate
     //% block="sound vault.deactivate"
     export function vaultDeactivate(): MCFunctionFields.SoundValue {
@@ -14739,7 +16723,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=81
     //% blockId=mcfunction_sound_registry_vault_eject_item
     //% block="sound vault.eject_item"
     export function vaultEjectItem(): MCFunctionFields.SoundValue {
@@ -14747,7 +16731,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=80
     //% blockId=mcfunction_sound_registry_vault_hit
     //% block="sound vault.hit"
     export function vaultHit(): MCFunctionFields.SoundValue {
@@ -14755,7 +16739,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=79
     //% blockId=mcfunction_sound_registry_vault_insert_item
     //% block="sound vault.insert_item"
     export function vaultInsertItem(): MCFunctionFields.SoundValue {
@@ -14763,7 +16747,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=78
     //% blockId=mcfunction_sound_registry_vault_insert_item_fail
     //% block="sound vault.insert_item_fail"
     export function vaultInsertItemFail(): MCFunctionFields.SoundValue {
@@ -14771,7 +16755,23 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=77
+    //% blockId=mcfunction_sound_registry_vault_jump
+    //% block="sound vault.jump"
+    export function vaultJump(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("vault.jump");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_sound_registry_vault_land
+    //% block="sound vault.land"
+    export function vaultLand(): MCFunctionFields.SoundValue {
+        return MCFunctionFields.sound("vault.land");
+    }
+
+    //% group="Registry"
+    //% weight=75
     //% blockId=mcfunction_sound_registry_vault_open_shutter
     //% block="sound vault.open_shutter"
     export function vaultOpenShutter(): MCFunctionFields.SoundValue {
@@ -14779,7 +16779,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=74
     //% blockId=mcfunction_sound_registry_vault_place
     //% block="sound vault.place"
     export function vaultPlace(): MCFunctionFields.SoundValue {
@@ -14787,7 +16787,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=73
     //% blockId=mcfunction_sound_registry_vault_reject_rewarded_player
     //% block="sound vault.reject_rewarded_player"
     export function vaultRejectRewardedPlayer(): MCFunctionFields.SoundValue {
@@ -14795,7 +16795,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=72
     //% blockId=mcfunction_sound_registry_vault_step
     //% block="sound vault.step"
     export function vaultStep(): MCFunctionFields.SoundValue {
@@ -14803,7 +16803,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=71
     //% blockId=mcfunction_sound_registry_vr_stutterturn
     //% block="sound vr.stutterturn"
     export function vrStutterturn(): MCFunctionFields.SoundValue {
@@ -14811,7 +16811,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=70
     //% blockId=mcfunction_sound_registry_wind_charge_burst
     //% block="sound wind_charge.burst"
     export function windChargeBurst(): MCFunctionFields.SoundValue {

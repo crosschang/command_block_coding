@@ -537,6 +537,12 @@
     "animation.wolf.tail_default",
     "animation.zombie.attack_bare_hand",
     "animation.zombie.swimming",
-    "animation.zombie.baby_attack_bare_hand"
+    "animation.zombie.baby_attack_bare_hand",
+    "animation.cat.baby_sneak",
+    "animation.cat.baby_sprint",
+    "animation.cat.baby_walk",
+    "animation.frostbite.arms_idle",
+    "animation.frostbite.baby_arms_idle",
+    "animation.sheep.baby_grazing"
   ]
 }

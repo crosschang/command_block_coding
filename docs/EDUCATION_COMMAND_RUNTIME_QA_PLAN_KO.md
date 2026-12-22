@@ -275,6 +275,30 @@ macOS Education 1.26.32, 확장 v0.0.30, 안정 브릿지 v0.0.11, Beta APIs 끔
 
 **3단계 집계**는 30건 중 통과 23건, 실패 7건이다. `STRUCTURE LOAD` 세 건은 확장 검증 호출 뒤 브릿지 요청이 없었고, `PLACE` 네 건은 브릿지가 요청을 받은 뒤 배치 결과가 확인되지 않았다. [12단계 재현 절차](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#12단계-실패-재현과-최종-판정)
 
+#### PLACE 실행 경로 확인 · 2026-12-20
+
+PXT 0.0.33에서 기존 QA의 네 분기와 위치 생략·명시 입력 총 여덟 건을 검증했다. 원래 ID, 좌표, 지그소 깊이, 불리언과 물 채움 옵션이 모두 그대로 컴파일됐다. 안정 행동팩 v0.0.12에 들어 있는 실제 디코더로 수신 메시지를 풀었을 때도 명령이 동일했다. 로컬 모의 실행은 각 입력을 `player.runCommand()`에 한 번 전달했고 성공 건수 0을 `ZERO_RESULT`로 처리했다. 모의 실행에서 게임의 배치나 권한을 판정할 수는 없다.
+
+기존 실게임의 같은 월드·좌표 대조에서 FEATURE와 STRUCTURE는 기본 채팅으로 배치됐다. 네 분기 모두 브릿지에서 배치가 없었다. Bedrock 공식 명령 문서는 PLACE에 Admin 권한과 치트가 필요하다고 명시한다. 공식 권한 설명에 따르면 Admin 명령은 스크립트나 자동 명령 환경에서 실행할 수 없다. Education 엔진에서 각 요청에 적용한 제한의 상세 이유는 당시 로그에 없으므로, 먼저 실행 출처 차이를 확인한다. [PLACE 명령](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/place?view=minecraft-bedrock-stable) · [권한 단계](https://learn.microsoft.com/en-us/minecraft/creator/documents/scripting/custom-commands#permission-levels)
+
+**최소 재현 방법.** 기존 `CBX QA`와 `UsedThis`에서 안정 행동팩 v0.0.12를 그대로 사용한다. 오버월드 기존 시험 구역에서 잔디 위가 비고 되돌릴 수 있는 한 지점을 쓴다. 아래 좌표는 과거 시험 위치 후보이며 현재 월드에서도 같은 조건인지 먼저 확인한다. 플레이어를 그 위치 가까이에 두고, 두 경로에서 같은 좌표와 같은 원래 상태를 사용한다.
+
+```typescript
+player.onChat("qaPlaceProbe", function () {
+    Command.placeFeatureByKind(
+        Command.PlaceFeatureKind.Feature,
+        "minecraft:undecorated_jungle_tree_feature",
+        MCFunctionPositionFields.absolute(-1006, 92, -965)
+    )
+})
+```
+
+1. JS → 블록 → JS 왕복 후 실행한다. 준비 표시를 확인하고, 먼저 같은 좌표의 공기와 아래 잔디를 게임에서 확인한다. `qaPlaceProbe`를 한 번 실행해 요청 ID·최종 응답과 실제 원목 유무를 기록한다.
+2. 원래 상태를 확인한 뒤 같은 플레이어의 게임 채팅에서 `/place feature minecraft:undecorated_jungle_tree_feature -1006 92 -965`를 한 번 실행한다. 같은 위치에서 원목을 확인한 다음 시험으로 바뀐 구역을 원복한다.
+3. 두 경로 모두 실패하면 지형·좌표·로드 상태를 먼저 재확인한다. 브릿지에서만 배치되지 않으면 실행 출처 차이로 기록한다. 브릿지가 0을 반환하는데 실제 원목이 생긴다면 반환값 해석을 별도 문제로 분리하고 같은 요청을 재전송하지 않는다. 필요할 때만 해당 위치의 청크 로드 여부를 Script API 진단으로 확인한다. [Dimension API](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/dimension?view=minecraft-bedrock-stable)
+
+**연관 명령의 실행 기준.** `SETMAXPLAYERS`는 Host 권한이며 기본 채팅에서는 인원 상한이 바뀌었다. `WSSERVER`와 `SCRIPT`는 Admin 권한이다. WSSERVER는 기본 명령의 서버 접속 요청까지 확인했고, SCRIPT 진단은 기본 명령의 산출물을 확인했다. 세 명령은 브릿지에 새 실행 경로를 추가하기 전에 호스트 권한, 게임의 연결 세션 및 산출물 조건을 각각 확인한다. [SETMAXPLAYERS](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/setmaxplayers?view=minecraft-bedrock-stable) · [WSSERVER](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/wsserver?view=minecraft-bedrock-stable) · [SCRIPT](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/script?view=minecraft-bedrock-stable)
+
 ### 공통 진행 절차
 
 1. Codex CLI에서 이번 묶음과 관련된 기존 회귀 테스트, 브릿지 진단, 게임 기본 조회를 먼저 확인한다. 회귀 테스트는 명령 생성과 옵션을 검증한 근거로 기록한다. 실게임 판정은 실제 실행과 월드 관찰을 바탕으로 내린다.
@@ -308,6 +332,31 @@ macOS Education 1.26.32, 확장 v0.0.30, 안정 브릿지 v0.0.11, Beta APIs 끔
 2. 수정한 항목은 해당 입력과 인접한 명령 분기를 다시 시험한다. 별도로 여러 명령을 이어 실행하는 대표 시나리오에서 순서와 상태 전달을 확인한다.
 3. 이전 통합 QA는 같은 확장·게임 버전과 같은 실행 경로 및 팩 조건이 확인되는 항목에 한해 증거를 연결한다. 예를 들어 이전 `packstack`의 68개 반환은 조회 동작의 증거이며, 기본 명령과 전체 개수 대조는 6단계에 남긴다.
 4. 최종 결과에 명령별 판정표, 수정이 필요한 항목과 재현 입력, 환경 조건 때문에 남은 항목을 포함한다. 기준 SHA, Minecraft Education 버전, 활성 팩과 Beta APIs 조건을 결과와 함께 남긴다.
+
+### 남은 검증 순서 · 2026-12-20
+
+기존 `UsedThis`와 기존 QA 월드를 사용한다. 월드와 프로젝트를 새로 만들거나 복제하지 않는다. 확장 커밋과 활성 팩을 확인하고, 게임과 브릿지는 같은 시작 상태에서 비교한다.
+
+| 순서 | 범위 | 실행과 판정 |
+| --- | --- | --- |
+| 1 | 베타 조회 3건 | 기존 `CBX Integration Beta QA 030`, Beta APIs 활성, 통합 베타 행동팩 v0.0.13에서 아래 표를 진행한다. 각 입력의 요청 ID와 최종 응답, 브릿지가 표시한 실제 값과 게임 기본 명령의 값을 각각 기록한다. |
+| 2 | PXT 0.0.33 수정 재시험 | 안정판 `CBX QA`에서 `STRUCTURE LOAD` 90도·X 반전, `AGENT` 감지와 슬롯 수량, 관리 명령 전용 블록의 미리보기 차단을 먼저 확인한다. RAW의 RELOAD 내보내기 차단과 네 관리 명령의 내보내기 허용은 생성 결과로 확인한다. |
+| 3 | 배치 및 선택적 취소 | PLACE는 [위의 한 건 대조](#place-실행-경로-확인--2026-12-20)부터 진행한다. SCHEDULE은 `qaopt_a`에 함수 A·B, `qaopt_b`에 함수 A를 예약한 뒤 영역 `qaopt_a`의 함수 A만 취소한다. A 영역 로드 후 A=0·B=1, B 영역 로드 후 A=1·B=1을 확인한다. |
+| 4 | 교사 운영·개발 명령 | SETMAXPLAYERS는 `/list`의 인원 상한, WSSERVER는 연결 요청과 실제 세션 수립, SCRIPT는 진단 산출물이나 디버거 연결을 각각 기준으로 삼는다. 먼저 기본 명령과 브릿지의 실행 환경을 비교한다. SETWORLDSPAWN은 원복을 전제로 하지 않는 교사용 지속 설정으로 다룬다. |
+
+| 베타 조회 | 기존 MakeCode 입력 | 게임 기본 대조 |
+| --- | --- | --- |
+| ABILITY 전체 | `qaoptability 1` | 같은 플레이어의 `/ability @s` |
+| MOBEVENT | `qa2mob` | `/mobevent minecraft:wandering_trader_event` |
+| GAMETEST POS | `qa11gt 4 0` | 등록한 시험 구조물의 같은 블록을 조준해 `/gametest pos` |
+
+기존 채팅 핸들러가 없으면 해당 조회 호출만 추가하고 블록 왕복 후 실행한다. GameTest 구조물이 없거나 기본 명령이 좌표를 출력하지 않으면 POS는 준비 미충족으로 남긴다. `DONE`이나 게임 채팅 안내만 표시되면 실제 조회값 출력은 미충족이다. 베타에서도 값이 표시되지 않으면 각 값을 읽을 수 있는 API를 먼저 확인하고, 읽을 수 있는 값만 브릿지 채팅에 연결한다. 안정판에서 이미 통과한 EVENT와 영역 이름만 지정한 SCHEDULE 취소는 기존 증거를 재사용한다.
+
+#### 베타 조회 기능을 안정판에 반영하는 기준
+
+1. 베타에서 브릿지가 표시한 실제 값이 같은 환경의 게임 기본 명령과 일치한 조회만 반영 후보로 삼는다. 사용한 API 이름, Script API 모듈 버전, Education 버전, 활성 팩과 입력을 기록한다.
+2. 지원이 확인된 코드는 안정·베타가 공통으로 쓸 수 있게 정리한다. 현재 안정판에서 해당 API가 런타임에 노출되고 동작이 확인되면 안정 행동팩에 적용한다. 베타 모듈에서만 로드되는 API는 현 안정 행동팩의 모듈 의존성에 추가하지 않는다. 런타임에서 API가 없으면 기존 게임 채팅 안내를 사용한다.
+3. Education 업데이트 후 기존 안정 `CBX QA`에서 Beta APIs를 끈 상태로 행동팩이 로드되는지 확인한다. 같은 조회와 기본 명령의 값이 일치하면 안정판 지원으로 판정한다. 이미 안정판에서 검증한 대표 조회와 브릿지 실행도 한 건씩 함께 확인한다.
 
 #### 베타 조회 실게임 결과 · 2026-12-20
 
@@ -452,6 +501,444 @@ Education 1.26.32, 기존 `CBX QA`와 `UsedThis`, 확장 커밋 `8bd353b` 기준
 
 확장에서는 단독 `inspectdata`를 같은 API에 연결해 `AGENT inspectdata · <값>`으로 표시한다. 기존 선택 방향을 전달하며 `0`도 출력한다. 기존 `qa9agentqa 3`으로 수정 확장 반영 후 두 축을 다시 확인할 수 있다. 이 시점의 실게임 검증은 기본 API 대조이며, 확장의 채팅 출력은 로컬 회귀에서 검증했다.
 
+##### AGENT inspectdata 수정 확장 실게임 판정
+
+Education 1.26.32의 기존 `CBX QA`와 `UsedThis`에서 업데이트한 확장 `91b0823`으로 `QA-09-019`를 재시험했다. JavaScript → 블록 → JavaScript 왕복 뒤 `InspectData`와 `Up`이 유지됐다. Agent 위 `(10,203,27)`에 같은 참나무 통나무를 놓고 `qa9agentqa 3`을 축별로 한 번씩 실행했다. 채팅의 `AGENT inspectdata`는 `pillar_axis=x`에서 `1`, `z`에서 `2`, 추가로 `y`에서 `0`을 표시했다. 세 건 모두 후속 반환 표식을 확인했다. 게임 기본 블록 조건으로 시험 상태를 대조하고 통나무를 제거한 뒤 같은 칸이 공기임을 확인했다. 단독 Agent 값 표시 `QA-09-015~022`는 앞선 일곱 건과 이번 재시험을 합쳐 8건 통과다.
+
+##### SCHEDULE 영역·함수 선택 취소 실게임 판정 · 2026-12-20
+
+Education 1.26.32의 기존 `CBX QA`와 `UsedThis`에서 `QA-07-029`의 실제 예약 취소를 재검증했다. 게임 기본 명령으로 `qaopt_a`에 `qa7/mark_a`와 `qa7/mark_b`, `qaopt_b`에 `qa7/mark_a`를 한 번씩 예약했다. 첫 준비 시도에서 일부 예약만 접수돼 시험용 예약을 비우고 다시 준비했다. 본시험 직전에는 세 건 모두 접수됐고 `cbx_qa7_runs`에서 A=0, B=0이었다.
+
+`UsedThis`에 `qa7selectcancel` 핸들러를 추가했다. JavaScript → 블록 → JavaScript 왕복에서 `Command.scheduleAreaClearNamed("qaopt_a", "qa7/mark_a")`의 두 인수가 유지됐다. 해당 입력을 한 번 실행했고 브릿지 요청 `q557245_1`에서 `DONE`(steps=1, stateChecks=0, rxTick=doneTick=3759745), `P4O2D_ACK_DONE`(native_command, poll=1), `QA07_SELECT_CANCEL_RETURN`을 확인했다. 취소 동작은 MakeCode 브릿지 경로로 검증했다.
+
+| 로드한 영역 | 실행된 함수 | 관찰한 점수 |
+| --- | --- | --- |
+| `qaopt_a` (X·Z 3072–3087) | `QA7 MARK B` 한 번. `mark_a`는 취소됨. | A=0, B=1 |
+| `qaopt_b` (X·Z 3200–3215) | `QA7 MARK A` 한 번. | A=1, B=1 |
+
+영역과 함수가 모두 일치하는 한 건만 취소되어 통과했다. 게임 기본 명령으로 두 시험 영역에 남은 예약이 없음을 확인하고 두 틱 영역을 제거했다. 전체 차원 조회에서 틱 영역이 없었고 A·B 점수는 각각 0으로 복원했다. `UsedThis`에는 재시험용 핸들러를 남겼다.
+
+##### PLACE FEATURE 실행 경로 재현 · 2026-12-20
+
+Education 1.26.32의 기존 `CBX QA`와 `UsedThis`에서 `QA-03-027`의 위치 명시형을 재시험했다. 현재 QA 플랫폼 위 오버월드 `(13,245,49)`를 사용했다. 시험 공간 `(3,244,39)~(23,267,59)`을 메모리 구조물로 저장한 뒤 Y=244에 9×9 잔디를 깔고 기준점이 공기임을 확인했다. 플레이어는 `(13,220,49)`에 머물렀다. `qaPlaceProbe`에 `Command.placeFeatureByKind(Command.PlaceFeatureKind.Feature, "minecraft:undecorated_jungle_tree_feature", MCFunctionPositionFields.absolute(13, 245, 49))`를 넣고 JavaScript → 블록 → JavaScript 왕복 후 실행했다.
+
+| 경로 | 응답 | 실제 결과 |
+| --- | --- | --- |
+| MakeCode → 브릿지 | `q293320_1`에서 `CHUNK_ACCEPT`, `ZERO_RESULT`(successCount=0, cause=UNCONFIRMED), `P4O2H_ACK_ZERO_RESULT`(poll=1), `QA03_PLACE_RETURN` 확인 | 기준점은 계속 공기였다. |
+| 게임 채팅에서 `/place feature minecraft:undecorated_jungle_tree_feature 13 245 49` | 배치 성공 | 같은 기준점에서 `testforblock`으로 `jungle_log`를 확인했다. |
+
+같은 좌표와 지면에서 브릿지의 명령 실행 경로에서만 실패했다. 엔진의 상세 거절 사유를 직접 관찰하지 못했다. 현 브릿지의 실행 함수는 `player.runCommand(line)`을 사용한다. Microsoft는 Bedrock의 `/place`에 Admin 권한을 명시한다. 공식 변경 이력의 `@minecraft/server` 1.19.0에는 별도 배치 API인 `Dimension.placeFeature`·`placeFeatureRule`과 `StructureManager.placeJigsaw`·`placeJigsawStructure`가 추가된 것으로 기록돼 있다. 현재 Education에서 해당 메서드가 실제로 노출되고 같은 배치 결과를 내는지는 별도 검증 대상이다. [PLACE 명령](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/place?view=minecraft-bedrock-stable) · [서버 API 변경 이력](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/changelog?view=minecraft-bedrock-stable#1190)
+
+메모리 구조물을 불러와 공간을 복원한 뒤 잔디와 줄기 위치가 모두 공기임을 확인하고 임시 구조물 백업을 제거했다. `UsedThis`에 재시험 핸들러를 남겼다.
+
+##### PLACE FEATURE 공식 Script API 실게임 판정
+
+기존 `CBX QA`에 `CBX PLACE API QA` v1.0.0 진단 팩을 활성화했다. 이 팩은 안정 `@minecraft/server` 2.8.0을 사용한다. `/scriptevent cbxplaceqa:probe check`에서 `placeFeature`, `placeFeatureRule`, `placeJigsaw`, `placeJigsawStructure` 모두 `function`을 반환했다.
+
+같은 오버월드 좌표 `(13,245,49)`와 9×9 잔디 조건에서 `/scriptevent cbxplaceqa:probe feature`를 한 번 실행했다. `Dimension.placeFeature("minecraft:undecorated_jungle_tree_feature", target, true)`가 `true`를 반환했고 `getBlock(target)`에서 `minecraft:jungle_log`를 확인했다. 시험 영역을 메모리 백업에서 복원한 뒤 지면과 기준점이 공기인 것을 확인했다(`RESTORED air=true`). FEATURE의 직접 API 배치 경로는 확인했으며, 나머지 세 분기는 메서드 로드까지만 확인했다. MakeCode 브릿지 연결은 이 시험 범위에 포함되지 않았다.
+
+##### PLACE FEATURE 브릿지 v0.0.16 시험 빌드와 통합 순서
+
+안정·베타 행동팩 v0.0.16에서 플레이어가 MakeCode로 보낸 단독 `place feature`를 `Dimension.placeFeature`에 연결했다. Admin 권한을 확인하고 플레이어 차원에서 위치 생략, 절대 좌표, 상대 좌표, 시선 기준 좌표를 처리한다. API의 `false`는 기존 `ZERO_RESULT`로 전달하고 API가 없거나 예외를 반환하면 오류로 기록한다. 확장이나 내보내기 문법의 갱신은 필요 없다. 로컬에서 월드 설정 회귀 21건, API 연결 모의 검증, GameTest 회귀, 두 팩의 압축 무결성을 확인했다.
+
+v0.0.16은 FEATURE 연결을 검증하기 위한 시험 빌드로 보관한다. PLACE 공통 브릿지를 적용하기 전에 기존 `CBX QA`와 진단 팩에서 아래 세 분기의 직접 API 배치를 확인한다. 각 시험은 동일한 초기 상태에서 기본 명령과 API 호출을 비교한다. 반환값이나 배치 범위, 새로 배치된 블록, 핵심 옵션의 효과, 원복을 확인한 분기만 통합 대상으로 확정한다.
+
+| 다음 케이스 | API와 관찰 대상 |
+| --- | --- |
+| `QA-03-028` FEATURERULE | 현재 QA 월드에서 뒤틀린 숲의 지면을 찾아 기본 명령으로 `minecraft:warped_roots_feature`의 배치 조건을 확인한다. 같은 상태에서 `Dimension.placeFeatureRule`의 반환값과 뿌리 배치를 함께 확인한다. |
+| `QA-03-029` JIGSAW | 여유 있는 빈 시험 공간에서 `minecraft:trail_ruins/buildings`, `minecraft:building_anchor`, 깊이 1로 `StructureManager.placeJigsaw`가 반환하는 배치 범위와 실제 블록을 확인한다. 지그소 보존, 엔티티 포함, 물 채움은 각 설정의 효과를 관찰할 수 있는 입력으로 대조한다. |
+| `QA-03-030` STRUCTURE | 배치 범위를 사전에 확보할 수 있는 구조물을 골라 원래 블록을 저장하고 시험한다. `StructureManager.placeJigsawStructure`가 반환한 배치 범위와 실제 블록을 확인하며 시작 높이 무시 옵션을 독립 대조한다. |
+
+직접 API 배치 시험을 마친 후 `UsedThis`에서 검증된 분기를 브릿지로 대조한다. FEATURE는 오버월드 `(13,245,49)`의 원본 공간을 저장하고 Y=244에 9×9 잔디를 준비한다. `P4O2H_READY`를 확인하고 `qaPlaceProbe` 한 번으로 브릿지의 `DONE`·`ACK_DONE`, 실제 `minecraft:jungle_log`, 원복을 확인한다. 위치 생략형은 플레이어 발밑의 별도 잔디 지점에서 확인한다.
+
+##### PLACE 나머지 세 분기 직접 API 진단 준비 · 2026-12-21
+
+`CBX PLACE API QA` v1.1.0 진단 팩을 준비했다. 기존 `CBX QA`에서 진단 팩만 갱신하고 활성 브릿지와 실험 설정을 유지한다. 오버월드 QA 플랫폼 `(13,220,49)`에서 `/scriptevent cbxplaceqa:probe check`의 `v1.1.0`과 네 메서드를 확인한 뒤 아래 입력을 한 건씩 진행한다.
+
+| 입력 접미사 | 실제 배치 근거 |
+| --- | --- |
+| `rule` | 오버월드의 잔디 시험대에서 기본 평원 규칙을 호출한다. `returned=true`와 `plants=true`를 함께 관찰한다. 부적합하면 바이옴 및 바닥 조건을 확인해 별도의 적합 지점에서 대조한다. |
+| `jigsaw`, `jigsaw-keep` | 기본 유적 조각 풀과 깊이 1을 사용한다. `withinBackup=true` 및 반환 범위 안에 새 블록을 확인하고 `jigsaws`로 보존 옵션을 대조한다. |
+| `structure`, `structure-explicit` | 자연 생성 규칙이 없는 한 블록짜리 QA 구조를 사용한다. 반환 범위와 실제 금 블록 위치로 기본 시작 높이와 지정 높이를 대조한다. 기본 게임 구조물 옵션 전체 검증은 별도다. |
+
+각 실행 뒤 `RESTORED backupVolumeAir=true`를 확인한다. `ABORT`나 `ERROR`는 출력 내용과 함께 기록하고, JIGSAW의 반환 범위가 백업 구역 밖이면 다음 입력 전에 원복 상태를 확인한다. JavaScript 구문, 압축 무결성, 호출·원복 모의 검증을 통과했다. 팩 가져오기와 실게임 판정은 대기 중이다.
+
+##### PLACE 세 분기 직접 API 1차 판정 · 2026-12-21
+
+기존 `CBX QA`에서 진단 팩 v1.1.0으로 실행했다. 다섯 API 호출 각각에서 `RESTORED backupVolumeAir=true`를 확인했다.
+
+| 케이스 | 실제 결과 |
+| --- | --- |
+| `QA-03-028` FEATURERULE | 오버월드 `(13,245,49)`의 25×25 잔디 시험대에서 평원 규칙은 API에서 `returned=false, plants=false`, 기본 명령에서도 배치 불가였다. 같은 시험대에서 기본 명령의 정글 규칙 `minecraft:jungle_after_surface_tall_grass_feature_rules`는 성공했고, 원복 직전에 시험대 위의 블록 107개를 공기로 바꾸는 것을 확인했다. 원래 블록을 복원하고 임시 백업을 제거했다. |
+| `QA-03-029` JIGSAW | 기본 유적 조각 풀·깊이 1에서 두 호출 모두 `(6,270,39)~(20,284,54)`, `blocks=true`, `withinBackup=true`였다. `keepJigsaws=false`는 지그소 없음, `true`는 지그소 있음으로 실제 옵션 효과를 확인했다. |
+| `QA-03-030` STRUCTURE | 금 블록 시험 구조는 `ignoreStartHeight=false`에서 `(13,248,49)`, `true`에서 `(13,244,49)`에 실제 배치됐다. 반환 범위의 최소 Z는 두 호출 모두 50이었다. 이 시험에서는 반환 범위만으로 실제 블록의 위치나 원복 범위를 판정하지 않았다. |
+
+진단 팩 v1.1.1에 `/scriptevent cbxplaceqa:probe rule-jungle`을 추가했다. 기본 명령에서 성공한 정글 규칙을 같은 좌표와 지면에서 API로 대조한다. JIGSAW·STRUCTURE의 엔티티 포함과 물 채움 옵션 효과는 별도 대조 대상으로 남는다.
+
+##### FEATURERULE 정글 규칙 직접 API 판정
+
+기존 `CBX QA`에서 진단 팩 v1.1.1을 확인하고 `/scriptevent cbxplaceqa:probe rule-jungle`을 한 번 실행했다. 기본 명령이 성공한 좌표 `(13,245,49)`와 같은 25×25 잔디 조건에서 `Dimension.placeFeatureRule`에 `minecraft:jungle_after_surface_tall_grass_feature_rules`를 전달했다. `returned=true`와 `plants=true`로 실제 식물 배치를 확인했고 `RESTORED backupVolumeAir=true`로 시험 구역 원복을 확인했다. 앞선 시험을 합쳐 PLACE 네 분기의 직접 API 배치 성공 사례를 확보했다. 엔티티 포함과 물 채움의 옵션별 효과 및 MakeCode 브릿지 통합은 별도 검증 대상이다.
+
+##### PLACE 엔티티 포함·물 채움 옵션 진단 준비
+
+`CBX PLACE API QA` v1.2.0에 자연 생성 규칙이 없는 작은 시험 조각을 추가했다. 조각에는 지그소 연결점, 석재 벽돌 계단 한 개, 갑옷 거치대 한 개가 있다. 동일한 조각을 단독 JIGSAW와 STRUCTURE 양쪽에 사용한다. 현재 활성 브릿지와 월드 실험 설정을 유지하고 기존 `CBX QA`의 플랫폼 `(13,220,49)`에서 진단 팩의 `check` 응답으로 버전을 확인한다.
+
+`/scriptevent cbxplaceqa:probe options <jigsaw|structure> <시험>`을 한 건씩 실행한다. 두 경로 각각에서 다음 네 건을 대조한다.
+
+| 시험 | 예상 결과 |
+| --- | --- |
+| `exclude-entities` | 마른 공간에 계단 1개, 갑옷 거치대 0개 |
+| `include-entities` | 동일한 마른 공간에 계단 1개, 갑옷 거치대 1개 |
+| `ignore-water` | 계단이 기존 물과 겹치고 `isWaterlogged=false` |
+| `keep-water` | 계단이 기존 물과 겹치고 `isWaterlogged=true` |
+
+물 대조는 엔티티 포함을 끄고, 엔티티 대조는 마른 공간에서 한다. 각 입력 뒤 `OPTION_ENTITIES_REMAINING 0`과 `RESTORED backupVolumeAir=true`를 확인한다. JS 구문, 조각 데이터 생성 후 재해석, 압축 무결성 및 8건의 모의 호출·원복 검증을 통과했다. 엔진의 시험 조각 로드와 옵션 효과는 팩 적용 후 실게임에서 판정한다. [지그소 구조물 공식 예제](https://github.com/microsoft/minecraft-samples/tree/main/jigsaws/basic_dungeon) · [물 채움 옵션](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/liquidsettings?view=minecraft-bedrock-stable)
+
+##### PLACE 엔티티 포함·물 채움 옵션 실게임 판정
+
+기존 `CBX QA`에서 `CBX PLACE API QA` v1.2.0을 확인하고 두 직접 API에서 각각 네 입력을 실행했다. 배치 입력 좌표는 `(13,250,49)`였고, 여덟 건 모두 석재 벽돌 계단 한 개가 `(12,249,49)`에 배치됐다.
+
+| API | 엔티티 제외 → 포함 | 물 채움 무시 → 적용 | 판정 |
+| --- | --- | --- | --- |
+| `StructureManager.placeJigsaw` | 갑옷 거치대 0개 → 1개 | 계단 `isWaterlogged=false → true` | 4건 통과 |
+| `StructureManager.placeJigsawStructure` | 갑옷 거치대 0개 → 1개 | 계단 `isWaterlogged=false → true` | 4건 통과 |
+
+물 시험 네 건에서 시작 물 영역과 계단 위치가 겹쳤고, 여덟 건 모두 `match=true`, `OPTION_ENTITIES_REMAINING 0`, `RESTORED backupVolumeAir=true`를 확인했다. 이번 판정은 시험 조각의 직접 API 호출 결과이며, MakeCode 블록에서 브릿지를 거쳐 옵션을 전달하는 경로는 통합 시험에서 확인한다.
+
+##### PLACE 네 분기 브릿지 v0.0.17 통합 준비
+
+브릿지의 플레이어별 요청에서 최상위 `place feature`, `place featurerule`, `place jigsaw`, `place structure`를 검증된 Script API 네 경로에 연결했다. 단독 요청과 순서형 묶음의 최상위 명령이 같은 경로를 사용한다. 생략·절대·상대·시선 기준 좌표는 요청 플레이어의 차원과 위치를 기준으로 해석한다. 명시한 옵션은 API로 전달하고 생략한 옵션은 API 기본값을 사용한다. FEATURE·FEATURERULE의 `false`는 `ZERO_RESULT`이며 JIGSAW·STRUCTURE의 유효한 배치 범위는 완료로 응답한다. Admin 권한이 필요하다. JIGSAW 깊이의 Script API 지원 범위는 1–20이다. 0을 포함한 범위 밖 값은 명시적 오류로 응답한다. `execute … run place`는 기존 네이티브 명령 경로를 따른다. [구조물 API](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/structuremanager?view=minecraft-bedrock-stable#placejigsaw)
+
+안정·베타 행동팩 v0.0.17을 별도로 빌드했다. PXT 0.0.35를 사용한다. 월드 설정 회귀 21건, 순서형 브릿지·GameTest 회귀, 네 분기의 실제 수신기 모의 시험에서 명령 해석·옵션 전달·권한·응답을 확인했다. 실게임 통합 시험은 기존 `CBX QA`에서 현재 팩과 같은 종류의 v0.0.17을 적용한 뒤 `UsedThis`로 진행한다. 요청 완료와 실제 블록, 갑옷 거치대 및 계단의 물 채움 상태를 각각 확인한다. 기존 진단 팩 v1.2.0의 시험 조각은 JIGSAW·STRUCTURE 대조에 재사용한다.
+
+##### PLACE v0.0.17 MakeCode 통합 실게임 판정 · 2026-12-21
+
+기존 `CBX QA`의 `UsedThis`에서 JS→블록→JS 왕복과 `P4O2H_READY`를 확인했다. 브릿지 수신기는 `PONG v0.0.17`로 확인했고 구조 조각은 기존 진단 팩의 `cbxplaceqa:options_fixture`를 재사용했다. 아래 요청 ID의 공통 접두사는 `q619124_`다.
+
+| `qaPlace17` 입력 | 브릿지 응답 | 실제 월드 결과 |
+| --- | --- | --- |
+| 1 · FEATURE | `3 DONE / ACK_DONE` | `(13,245,49)` 정글 원목 확인 |
+| 2 · FEATURERULE | `4 DONE / ACK_DONE` | 정글 규칙 실행 후 시험대 위에 새 블록 107개 확인 |
+| 7 / 3 · JIGSAW 엔티티 제외 / 포함 | `5 / 6 DONE / ACK_DONE` | 둘 다 `(12,249,49)` 석재 벽돌 계단 배치. 갑옷 거치대 0개 / 1개 |
+| 4 / 8 · STRUCTURE 엔티티 제외 / 포함 | `7 / 8 DONE / ACK_DONE` | 둘 다 같은 계단 배치. 갑옷 거치대 0개 / 1개 |
+| 5 · `execute if entity @s run place feature` | `1 ZERO_RESULT / ACK_ZERO_RESULT`, `cause=UNCONFIRMED` | 배치 위치는 공기. 같은 입력을 게임 채팅에서 직접 실행하면 정글 원목 배치 성공 |
+| 6 · `execute unless entity @s run place feature` | `2 ZERO_RESULT / ACK_ZERO_RESULT`, `cause=UNCONFIRMED` | 거짓 조건에서 예상한 응답. 독립 블록 조회 증거는 미확보 |
+
+v0.0.17 수신 코드에서 Script API 분기는 명령 줄이 `place`로 시작할 때만 적용된다. `execute … run place`는 게임 명령 호출로 전달된다. 위 시험에서 참 조건의 실패를 재현했으며 게임 명령 호출이 0을 반환하는 세부 원인은 미확정이다. 중첩 FEATURERULE·JIGSAW·STRUCTURE와 MakeCode 경유 물 채움 대조는 미실행이다. 물 채움 효과의 직접 API 판정은 위 기록에 있다.
+
+시험 범위 `(-3,244,33)~(29,267,65)`는 메모리 백업으로 원복했다. 공기 세 지점과 거치대 부재를 `QA17_RESTORED`로 확인하고 백업을 삭제했다. 재시험용 `qaPlace17`은 `UsedThis`에 유지했다.
+
+##### PLACE v0.0.18 조건·위치 경유 배치 재시험
+
+플레이어별 브릿지 요청의 `execute if/unless entity`와 `positioned <좌표>`는 게임 엔진에서 전체 실행 조건을 확인한다. 통과하면 해당 위치를 기존 PLACE Script API 함수에 넘긴다. 여러 실행 위치로 갈라지거나 차원·방향이 바뀌는 구문은 기존 게임 명령 경로를 사용한다. PXT 버전과 내보내기 형식은 그대로다. 안정·베타 v0.0.18 팩을 빌드했고 수신기 모의 시험에서 참·거짓·위치·권한·기존 경로를 확인했다. 아래 실게임 결과는 미확인이다.
+
+기존 `CBX QA`와 `UsedThis`에서 현재 월드에 맞는 v0.0.18 팩을 적용한다. `/scriptevent cbxlivedialogue:ping qaplace`의 `PONG v0.0.18`과 MakeCode의 `P4O2H_READY`를 확인한다. 기존 시험과 동일하게 오버월드 `(-3,244,33)~(29,267,65)`를 메모리에 백업하고 Y=244에 잔디 시험대를 준비한다.
+
+| 순서 | 입력 | 기대 결과 |
+| --- | --- | --- |
+| 1 | 기존 `qaPlace17 6` | `ZERO_RESULT / ACK_ZERO_RESULT`, `(13,245,49)`에 공기 유지 |
+| 2 | 기존 `qaPlace17 5` | `DONE / ACK_DONE`, `(13,245,49)`에 정글 원목 |
+| 3 | 아래 `qaPlace18pos` | `DONE / ACK_DONE`, `(16,245,49)`에 정글 원목, `(13,245,49)`에는 공기 유지 |
+
+2번 직후 시험대 위 배치물을 비운 다음 3번을 실행한다. 좌표의 블록은 게임 채팅의 `/testforblock`으로 독립 확인한다. 마지막에 메모리 백업을 불러오고 임시 구조물을 삭제한다.
+
+```typescript
+player.onChat("qaPlace18pos", function () {
+    Command.execute(
+        Command.executePositionContext(
+            Command.ExecutePositionContextMode.Positioned,
+            MCFunctionPositionFields.absolute(16, 245, 49),
+            Command.executeIfEntity(
+                Command.ExecutePolarity.If,
+                MCFunctionFields.targetSelector(
+                    MCFunctionFields.self(MCFunctionFields.noSelectorCondition())
+                ),
+                Command.executeEnd()
+            )
+        ),
+        MCFunctionExecuteRun.placeFeature(
+            "minecraft:undecorated_jungle_tree_feature",
+            MCFunctionPositionFields.relative(0, 0, 0)
+        )
+    )
+})
+```
+
+##### PLACE v0.0.18 재시험과 SETBLOCK 대조 실게임 판정 · 2026-12-21
+
+Minecraft Education 1.26.32의 기존 `CBX QA`와 `UsedThis`에서 `PONG v0.0.18`, `P4O2H_READY`를 확인했다. 시험은 `qa18run 1~4`로 묶었고 기존 코드를 유지한 채 JS→블록→JS 왕복 후 각 입력을 한 번씩 보냈다.
+
+| 입력 | 브릿지 응답 | 게임 기본 조회 결과 |
+| --- | --- | --- |
+| `qa18run 1` · `unless entity @s → place feature` | `q653121_1 ZERO_RESULT / ACK_ZERO_RESULT` | `(13,245,49)` 공기 유지. 거짓 조건 통과 |
+| `qa18run 2` · `if entity @s → place feature` | `q653121_2 DONE / ACK_DONE` | `(13,245,49)`에 정글 원목 확인. v0.0.17 실패 재현 케이스 통과 |
+| `qa18run 3` · `positioned 16 245 49 if entity @s → place feature ~ ~ ~` | `q653121_3 DONE / ACK_DONE` | `(16,245,49)`에 정글 원목, 첫 배치 지점 `(13,245,49)`은 공기 |
+| `qa18run 4` · `positioned 20 245 49 if entity @s → setblock ~ ~ ~ gold_block` | `q653121_4 DONE / ACK_DONE` | `/testforblock`으로 `(20,245,49)` 금 블록 확인. 기존 실행 경로 대조 통과 |
+
+3번의 첫 월드 조회는 브릿지 수신 전에 실행돼 불일치였다. `ACK_DONE` 후 조회만 반복해 통과를 확인했다. 각 브릿지 응답은 `poll=1`이었고 시험 명령을 재전송한 건은 없다. 메모리 백업 `cbx_place18_qa`로 월드를 복원하고 시험 지점 네 곳의 공기 및 임시 백업 삭제를 확인했다. `qa18run`은 `UsedThis`에 남겼다.
+
+##### PLACE v0.0.18 중첩 나머지 세 분기와 물 채움 실게임 판정 · 2026-12-21
+
+Education 1.26.32의 기존 `CBX QA`와 `UsedThis`에서 `PONG v0.0.18`, 진단 팩 v1.2.1 및 `P4O2H_READY`를 확인했다. 기존 코드를 유지하며 `qa18place 1~5`를 추가했고 JS→블록→JS 왕복과 실행을 확인했다. 각 케이스는 `execute if entity @s`를 사용했다.
+
+| 입력 | 브릿지 응답 | 실제 월드 판정 |
+| --- | --- | --- |
+| `qa18place 1` · FEATURERULE | `q664262_1 DONE / ACK_DONE` | 정글 규칙 실행 뒤 잔디 시험대 위에서 새 블록 107개 확인 |
+| `qa18place 2` · JIGSAW, 물 채움 무시 | `q631012_1 DONE / ACK_DONE` | 석재 벽돌 계단, `isWaterlogged=false` |
+| `qa18place 3` · JIGSAW, 물 채움 적용 | `q631012_2 DONE / ACK_DONE` | 석재 벽돌 계단, `isWaterlogged=true` |
+| `qa18place 4` · STRUCTURE, 물 채움 무시 | `q631012_3 DONE / ACK_DONE` | 석재 벽돌 계단, `isWaterlogged=false` |
+| `qa18place 5` · STRUCTURE, 물 채움 적용 | `q631012_4 DONE / ACK_DONE` | 석재 벽돌 계단, `isWaterlogged=true` |
+
+물 채움은 유리 수조의 같은 물 영역 `(9,247,45)~(17,252,53)`과 시험 조각 `cbxplaceqa:options_fixture`를 사용했다. 배치 좌표는 `(13,250,49)`이며, 읽기 전용 `/scriptevent cbxplaceqa:probe read-stair`로 계단 좌표 `(12,249,49)`의 실제 블록과 물 채움 상태를 확인했다. 케이스 사이에는 수조 내부만 초기화해 다시 물을 채웠다. 지그소 보존과 엔티티 포함은 네 물 채움 시험에서 껐다.
+
+초기 FEATURERULE 결과가 늦게 표시돼 실행 상태를 대조하고 프로그램을 다시 시작했다. 첫 실행은 완료에 도달했고 재입력은 브릿지에서 `CHUNK_BUSY`와 `NO_MATCHING_BEGIN`으로 거부됐다. 따로 넣은 대조 요청은 `ASSEMBLY_TIMEOUT executed=0`으로 종료됐다. 이후 각 물 채움 입력은 한 번씩 실행했고 성공 응답은 모두 `poll=1`이었다.
+
+수조를 비우고 메모리 백업 `cbx_place18_water`로 원복했다. 계단·잔디·수조 대표 지점과 수조 아래 한 지점의 공기, 시험 거치대 부재, 임시 백업 삭제를 확인했다. `UsedThis`에는 블록 왕복이 확인된 `qa18place`만 남겼다. 이번 실게임 판정은 `if entity @s` 경로에 해당한다. `as`, `at`, `in`, `rotated`가 포함된 중첩 PLACE는 별도다.
+
+##### PLACE v0.0.18 AS·AT·IN·ROTATED 실게임 대조 · 2026-12-21
+
+Education 1.26.32의 기존 `CBX QA`, `UsedThis`, 브릿지 v0.0.18과 PLACE 진단 팩의 기존 구조 조각으로 검증했다. `qa18ctx 1~5`의 JS→블록→JS 왕복과 각 요청의 시작·종료 표식을 확인했다. 각 블록 입력은 한 번씩 실행했다. 다섯 요청은 `q141799_1~5`, `ZERO_RESULT / ACK_ZERO_RESULT`, `cause=UNCONFIRMED`, `poll=1`이었다. 이어서 같은 조항과 배치 인수를 게임 채팅에서 직접 실행했다.
+
+| 입력 | 조항과 배치 | MakeCode 브릿지 뒤 | 게임 채팅 직접 실행 뒤 |
+| --- | --- | --- | --- |
+| `qa18ctx 1` | `as @s`, FEATURE 절대 좌표 `13 245 49` | 공기 | 오버월드 `(13,245,49)` 정글 원목 |
+| `qa18ctx 2` | `positioned 2 250 2 at @s`, FEATURE `~3 ~25 ~` | 공기 | 오버월드 `(16,245,49)` 정글 원목 |
+| `qa18ctx 3` | `positioned 16.25 245 49.25 rotated -90 0`, FEATURE `^ ^ ^3` | 공기 | 오버월드 `(19,245,49)` 정글 원목 |
+| `qa18ctx 4` | `in nether positioned 14 103 51`, STRUCTURE `cbxplaceqa:options_fixture ~ ~ ~ true false false ignore_waterlogging` | 공기 | 네더 `(13,102,51)` 석재 벽돌 계단 |
+| `qa18ctx 5` | `as @s at @s in overworld positioned 16.25 245 49.25 rotated -90 0`, FEATURE `^ ^ ^6` | 공기 | 오버월드 `(22,245,49)` 정글 원목 |
+
+현재 수신기의 검증된 PLACE Script API 경로는 실행자·차원·회전을 유지하는 `if/unless entity`와 `positioned` 조항을 처리한다. 이번 조항은 브릿지의 일반 게임 명령 호출로 넘어간다. 동일 입력이 게임 채팅에서 실제로 배치됐으므로 이 다섯 조합은 MakeCode 기준 실패다. `as`·`at`은 `@s` 한 대상의 결과이고 여러 대상 분기는 이번 시험 범위 밖이다.
+
+오버월드 `(-3,244,33)~(32,267,65)`와 네더 `(8,97,45)~(20,111,57)`를 각각 원복했다. 대표 시험 지점 여섯 곳의 공기 상태를 확인했고, 메모리 백업 두 개와 임시 네더 틱 영역 `cbx18_ctx_nether`를 제거했다. 플레이어는 오버월드 플랫폼에 머물렀다. `qa18ctx`는 기존 `UsedThis`에 남겼다.
+
+##### 모던 EXECUTE 조합의 다른 RUN 명령 실게임 대조 · 2026-12-21
+
+Education 1.26.32의 기존 `CBX QA`와 `UsedThis`에서 `qa18combo 1~3`을 추가하고 JS→블록→JS 왕복 뒤 각각 한 번 실행했다. 앞의 `qa18ctx 5`와 동일한 `execute as @s at @s in overworld positioned 16.25 245 49.25 rotated -90 0 run …`에서 끝 명령만 바꿨다. 세 건 모두 브릿지의 일반 게임 명령 경로에서 `DONE / P4O2D_ACK_DONE`과 `poll=1`을 확인했다.
+
+| 입력 | 끝 명령 | 브릿지 요청 | 실제 결과 |
+| --- | --- | --- | --- |
+| `qa18combo 1` | `setblock ^ ^ ^6 gold_block` | `q811619_1` | 회전을 반영한 `(22,245,49)`에 금 블록, 기준점 `(16,245,49)`은 공기 |
+| `qa18combo 2` | `scoreboard players add qa18_counter qa18combo 1` | `q811619_2` | 기본 점수 조회에서 완료 전 0, 완료 후 정확히 1 |
+| `qa18combo 3` | `say QA18_OTHER_RUN_SAY` | `q811619_3` | 호스트 채팅에 시험 메시지 1회 |
+
+같은 조합에서 앞의 `run place`는 `ZERO_RESULT`였고, 이번 대조 세 건은 통과했다. 비교 범위는 오버월드의 `@s` 한 대상이다. 다른 차원으로 실행 문맥을 바꾸거나 여러 대상을 지정한 일반 RUN 조합은 이번 대조 범위 밖이다. 시험 블록을 공기로 복구해 `testforblock`으로 확인했고, 임시 목표 `qa18combo`도 삭제를 확인했다. 재현용 코드는 `UsedThis`에 남겼다.
+
+##### 모던 EXECUTE 후속 대조 · SCHEDULE·STRUCTURE LOAD·GAMETEST POS
+
+기존 `CBX QA`와 `UsedThis`에서 MakeCode 화면을 복구한 뒤 받은 Skydive 실게임 보고 기준이다. `qa18str`·`qa18sch`에서 JS→블록→JS 왕복과 `P4O2H_READY`를 확인했다.
+
+| 명령 | 브릿지 응답 | 실제 결과와 판정 |
+| --- | --- | --- |
+| `SCHEDULE` 선택 취소 | `qa18sch` 1회, `q599057_1 DONE / ACK_DONE` | A 영역만 로드한 뒤 A=0·B=1, B 영역까지 로드한 뒤 A=1·B=1. 통과. 시험 예약과 틱 영역 정리 및 점수 0·0 복원 확인. |
+| `STRUCTURE LOAD` | `qa18str` 미발신, 요청 ID 없음 | 기본 LOAD에서 시험 구조가 없음을 확인했다. 원본·도착 구역은 공기였다. 시험 구조를 새로 저장한 뒤 재개. |
+| `GAMETEST POS` | 세 대조 입력 미발신, 요청 ID 없음 | 시험 구조 준비와 조준을 마치지 못했다. 구조 변경 없음. 기본 `/gametest pos`가 구조 이름과 좌표를 표시하는 상태를 먼저 확보한 뒤 재개. |
+
+STRUCTURE LOAD 재시험은 기존 `CBX QA`의 `UsedThis`에서 `qa18str`을 한 번 실행했다. 메모리 시험 구조 `qa3loadfix1220`을 다시 저장하고 `as @s at @s in overworld positioned 16.25 245 49.25 rotated -90 0 run structure load qa3loadfix1220 ^ ^ ^6 90_degrees x`를 브릿지로 실행했다. `q337891_1 DONE / P4O2D_ACK_DONE`(`poll=1`)과 반환 표식을 확인했다. 기본 게임 명령은 Y만 246으로 옮겨 대조 층에 실행했다. 실행 전 두 층의 차이를 확인했고 실행 후 `(21,245,48)~(23,245,51)`의 12칸이 대조 층과 일치했다. 통과. 메모리 백업으로 두 층과 원본 구역을 원복하고 대표 지점 네 곳이 공기인 것과 임시 구조 두 개의 삭제를 확인했다. GameTest POS 조합 검증은 남아 있다.
+
+##### GameTest POS 모던 EXECUTE 조합 실게임 대조
+
+Education 1.26.32의 기존 `CBX QA`와 `UsedThis`에서 `qa11gt 3 0`으로 `qa11:sized`를 배치·등록했다(`q337891_2 DONE / ACK_DONE`, `stateChecks=1`). 플레이어 위치는 `(13.10,220.00,49.56)`이며 구조의 기준 블록 위 바닥을 조준했다. 같은 조준 상태에서 네 경로를 한 번씩 비교했다. 신규 `qa18gt` 시험 핸들러는 JS→블록→JS 왕복 뒤 입력 보존과 `P4O2H_READY`를 확인했다.
+
+| 경로 | 브릿지 응답 | 채팅 표시 |
+| --- | --- | --- |
+| 게임 채팅 `/gametest pos` | 해당 없음 | `qa11:sized`의 상대 위치 `0, 1, 0` |
+| 게임 채팅 `/execute as @s at @s in overworld positioned ~ ~ ~ rotated ~ ~ run gametest pos` | 해당 없음 | 동일한 상대 위치 `0, 1, 0` |
+| MakeCode 단독 `qa18gt 1` | `q843957_1 DONE / ACK_DONE`, `stateChecks=1`, `poll=1` | 동일한 상대 좌표 `0, 1, 0` |
+| MakeCode 전체 조합 `qa18gt 2` | `q843957_2 DONE / ACK_DONE`, `native_command`, `stateChecks=0`, `poll=1` | 반환 표식만 표시되고 구조 이름·좌표 미표시 |
+
+조합의 브릿지 실행은 완료됐고 좌표 표시 기준은 미충족이다. 수신기의 `runGameTestPreview`는 정확히 `gametest pos`인 단독 줄만 조회 처리하므로, 조합은 일반 게임 명령 경로로 실행된다. 이번 조합은 실행자 한 명과 현재 위치·회전·차원을 유지했다. 위치나 회전을 실제로 바꾸는 조합은 별도 검증한다.
+
+메모리 백업으로 시험 플랫폼을 원복하고 구조가 사라졌음을 확인했다. 같은 시선의 기본 POS는 블록을 찾을 수 없다고 표시했다. 백업 `qa18gtbackup`을 삭제하고 `qa18gt` 재현 코드를 `UsedThis`에 남겼다.
+
+##### 행동팩 v0.0.19의 PLACE·GameTest POS 조합 보완
+
+`PLACE` 네 분기와 `GameTest POS`가 같은 실행 문맥 계산을 사용한다. 지원하는 조항은 `as @s`, `at @s`, `in`, 좌표형 `positioned`, 각도형 `rotated`, 기존 `if/unless entity`다. 여러 대상을 선택하거나 지원 범위 밖 조항을 쓰면 기존 게임 명령 경로를 사용한다. 차원을 바꾼 뒤 X·Z를 정할 수 없는 입력은 추정하지 않는다. 바뀐 차원에서의 시험은 절대 X·Z를 지정한다.
+
+`GameTest POS`는 같은 위치·시선이면 기존 플레이어 시선 조회를 재사용한다. 실행 문맥이 달라지면 계산한 시선에서 처음 닿는 블록을 찾아 등록된 시험 구조의 상대 좌표를 채팅에 표시한다. 기본 명령의 성공도 확인한다. 시선으로 블록을 찾을 수 없거나 구조를 확인할 수 없으면 좌표 조회 불가로 응답한다. [Dimension.getBlockFromRay](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/dimension?view=minecraft-bedrock-stable#getblockfromray) · [Entity.getHeadLocation](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/entity?view=minecraft-bedrock-stable#getheadlocation)
+
+모의 회귀에서 `PLACE`의 상대·로컬 좌표와 차원 변경, 기본 시선 유지와 실제 위치·회전 변경을 각각 적용한 POS, 그리고 후속 명령이 있는 순서 실행을 확인했다. `run setblock`의 일반 명령 경로 대조도 통과했다. 안정판 및 베타판 v0.0.19의 파일, UUID, API 의존성을 확인했다. 확장 PXT 버전은 0.0.35다.
+
+실게임 재검증은 신규 팩을 기존 QA 환경에 적용한 뒤 진행한다. 우선 `qa18ctx 1~5`와 `qa18gt 1~2`를 재사용한다. GameTest 구조는 `qa11gt 3 0`으로 준비한다. `qa18gt 2`는 이전 결과 `0, 1, 0`과 대조하고, 위치·회전을 바꿔 다른 시험 블록을 가리키는 입력 한 건은 같은 기본 조합과 추가 대조한다.
+
+##### 모던 EXECUTE 공통 조합 명령별 재검증 계획 · 2026-12-22
+
+기존 `CBX QA`와 `UsedThis`에서 `as → at → in → positioned → rotated → run` 순서를 공유한다. 실제 대조 구문은 `execute as <시험 실행자 한 명> at @s in <차원> positioned <기준점> rotated -90 0 run <명령>`이다. 한 묶음에서 같은 실행자·차원·기준점을 쓰고 끝 명령을 바꾼다. 카메라·소리·개인 스폰처럼 플레이어가 대상인 명령은 플레이어로 준비하고, TP·SUMMON은 시험 거치대를 사용한다. 차원 변경은 준비된 안전 구역이 있는 쌍 한 개로 확인한다. 차원을 바꿀 때는 절대 X·Z를 지정한다. GameTest의 기존 시선 대조는 상대 위치·회전 `~ ~ ~`, `~ ~`인 `qa18gt 2`를 재사용한다.
+
+기준점 `B`의 X·Z는 소수로 기록한다. yaw=-90°, pitch=0°에서는 `~2 ~1 ~-3`과 `^3 ^1 ^2`가 같은 점을 가리킨다. 게임 채팅과 MakeCode는 동일한 시작 상태에서 건별로 비교한다. 요청을 각각 한 번만 보내고, 완료 응답·실제 효과·원복을 기록한다. 준비 실패, 요청 미발신, 브릿지 오류, 완료 뒤 효과 불일치를 각각 구분한다.
+
+| 명령 | 기존 실게임 증거 | 공통 조합의 재검증과 판정 |
+| --- | --- | --- |
+| `PLACE` | v0.0.18의 네 하위 명령은 제한된 조합에서 실제 배치 확인. `qa18ctx 1~5`는 게임 채팅 배치, MakeCode는 미배치. | v0.0.19에서 기존 `qa18ctx 1~5`를 재사용한다. 전체 조합을 쓰는 FEATURE와 실제 네더 배치를 우선 확인한다. FEATURERULE·JIGSAW·STRUCTURE는 같은 조합에서 각 한 건씩 실제 배치를 대조하고, 수조가 준비된 경우 JIGSAW·STRUCTURE의 물 채움 상태도 확인한다. |
+| `GameTest POS` | v0.0.18에서 채팅의 조합과 MakeCode 단독은 `0, 1, 0`, MakeCode 조합은 완료됐으나 좌표 미표시. | `qa11gt 3 0`으로 구조를 등록한다. `qa18gt 2`에서 구조 이름과 `0, 1, 0`을 확인하고, 위치·회전을 바꿔 실제로 다른 발판을 가리키는 입력 한 건을 게임 채팅과 비교한다. |
+| `TP`, `SUMMON` | 회전된 TP의 앞쪽 이동과 눈 기준으로 앞쪽에 소환한 대표 시험이 통과했다. | `tp @s`와 `summon minecraft:armor_stand`에 `~2 ~1 ~-3`과 `^3 ^1 ^2`를 각각 한 번씩 넣는다. 실제 도착 차원·좌표 및 개체 수를 확인하고, 각 시험 후 거치대를 복귀시키거나 제거한다. 총 네 건. |
+| `CAMERA` | 8단계에서 단독 자유 시점의 위치·회전·바라보기, 전환과 복귀가 통과했다. | `camera @s set minecraft:free pos ^ ^ ^3 facing <절대 좌표 표식>` 한 건을 실행한다. 위치와 보는 방향을 구분할 수 있는 표식 두 곳을 화면에서 대조하고 `camera @s clear`로 복귀한다. |
+| `PARTICLE` | 8단계에서 위치 생략과 절대 좌표의 실제 불꽃을 확인했다. | `particle minecraft:basic_flame_particle ^ ^ ^3` 한 건을 실행한다. 짧은 화면 기록으로 실행자 발밑과 조합의 끝점을 구분한다. |
+| `PLAYSOUND` | 8단계에서 단독 입력의 수신 대상·위치·거리별 음량을 확인했다. | 플레이어를 같은 자리에 둔 채 `playsound note.pling @s ~ ~ ~`의 실행 기준점을 소리가 나는 시험 위치에 둔다. 같은 발신점·청취 위치로 기본 명령과 들리는 결과를 대조한다. |
+| `SPAWNPOINT` | 4단계에서 단독 `spawnpoint @s ~6 ~ ~`의 실제 재생성이 통과했다. | 개인 스폰 원복이 가능한 상태에서만 `spawnpoint @s ~2 ~1 ~-3` 한 건을 실행한다. 실제 재생성 좌표를 확인하고 개인 스폰·위치·시험 설정을 복구한다. |
+| `SETBLOCK`, `SCOREBOARD`, `SAY` | 전체 조합의 `qa18combo 1~3`에서 회전 위치의 금 블록, 점수 정확히 +1, 메시지 한 번을 확인했다. | 같은 입력을 v0.0.19에서 재사용한다. 월드 블록, 실제 점수, 실제 채팅을 각각 확인한다. |
+| `STRUCTURE LOAD`, `SCHEDULE` | `qa18str`에서 기본 배치와 12칸 일치, `qa18sch`에서 선택 취소 후 점수 0/1 → 1/1 확인. | 같은 시험 구조와 예약 준비를 복원한 뒤 각 한 건씩 재실행한다. 실제 방향·위치와 실제 선택 취소 효과를 이전 결과와 비교한다. |
+
+전용 처리의 경계 대조는 네 건이다. `execute run place`, `execute run gametest pos`, 그리고 `execute … run execute if entity … run place`의 참·거짓을 본다. 조항 없는 형태와 중첩 형태는 공통 조합 한 번으로 판정할 수 없으므로 별도 입력을 쓴다. 거짓 분기에서는 블록이 생기지 않는지 본다. 일반 명령이 채팅과 MakeCode에서 같은 효과를 내면 게임 명령 경로를 유지한다. 브릿지에서만 차이가 재현되면 명령 생성, 네이티브 실행, 실제 효과 확인 중 어느 단계에서 차이가 나는지 확인한 뒤 PLACE와 같은 전용 처리가 필요한지 판단한다.
+
+`LOCATE BIOME`과 `GameTest CREATE`는 후속 후보로 남겨 둔다. 전자는 바뀐 위치·차원에서의 바이옴 좌표, 후자는 새 위치에 배치한 구조를 POS에서 읽는지 확인한다. 일반 실행 경로의 추가 명령을 찾는 이번 묶음에서는 구현을 변경하지 않는다.
+
+###### UsedThis 시험 코드와 입력
+
+[시험 코드](../tests/EDUCATION_COMMAND_RUNTIME_QA_EXECUTE_COMMON_MAIN.ts)를 기존 `UsedThis`의 JavaScript 끝에 한 번 붙인다. JS→블록→JS 왕복 뒤 실행하고 브릿지 `PONG v0.0.19`와 `P4O2H_READY`를 확인한다. `qa19ready`는 시험 입력이 등록됐는지만 확인한다. 각 채팅 입력은 대상 명령 한 개만 제출한다. `QA19 … RETURN`은 핸들러가 복귀한 표시이며, 완료 여부는 요청 ID의 최종 응답으로 판단한다.
+
+| 채팅 입력 | 번호와 준비 |
+| --- | --- |
+| `qa19place <번호>` | 1~5는 `qa18ctx` 재현. 1~3·5는 오버월드 잔디 시험대, 4는 네더 `(14,103,51)` 주변 백업·로드와 PLACE 진단 팩이 필요하다. 6은 정글 규칙용 25×25 잔디 시험대다. 7·8은 JIGSAW, 9·10은 STRUCTURE이며 각각 물 채움 무시·적용이다. 매번 수조를 초기화하고 `/scriptevent cbxplaceqa:probe read-stair`로 계단 상태를 확인한다. 11은 5와 같은 위치의 거짓 조건이다. |
+| `qa19pos <번호>` | 1은 기존 규격의 CREATE 및 등록, 2는 단독 POS, 3은 현재 시선을 유지한 조합, 4는 바뀐 시선의 조합, 5는 후속 CREATE 등록 대조다. 구조를 만들기 전에 주변을 메모리에 백업한다. 2·3은 같은 발판을 조준한다. 4·5는 `qa19aim <x> <y> <z>`와 `qa19angle <yaw> <pitch>`를 먼저 입력한다. `qa19aim`은 정수 X·Z의 블록 중앙에 0.5를 더한다. 4번의 기본 명령 대조가 다른 등록 발판을 가리키는지 먼저 확인한다. 5번은 다른 빈 구역에서 구조를 배치한 뒤 단독 POS로 등록 여부를 확인한다. |
+| `qa19run 1~4` | 오버월드의 시험 거치대 하나에만 `qa19_actor` 태그를 붙인다. 네더에 도착점 `(16.25,104,48.25)`의 바닥·빈 공간·로드 상태를 준비한다. 1·2는 상대·시선 기준 TP다. 같은 시험 거치대를 매번 오버월드 출발점에 되돌린다. 3·4는 상대·시선 기준 SUMMON이다. 새 거치대 이름 `QA19Spawn`과 위치를 확인한 뒤 그 거치대만 제거한다. |
+| `qa19run 5~8` | 5 CAMERA의 표시 위치는 `(19.25,224,49.25)`, 조준 표식은 `(22.5,219,49.5)`다. `/camera @s clear`로 복귀한다. 6 PARTICLE은 `(19.25,221,49.25)`, 7 PLAYSOUND의 음원은 `(16.25,220,49.25)`다. 8 SPAWNPOINT는 개인 스폰 원복을 준비하고 `(18.25,220,46.25)` 주변으로 실제 재생성되는지 확인한다. |
+| `qa19run 9~14` | 9 SETBLOCK은 `(22,245,49)`에 금 블록. 10 SCOREBOARD는 새 목표 `qa19combo`의 `qa19_counter`를 0으로 준비한 뒤 1을 확인하고 목표를 제거한다. 11 SAY는 `QA19_OTHER_RUN_SAY` 한 번. 12 STRUCTURE LOAD는 메모리 구조 `qa3loadfix1220`을 다시 저장한 뒤 90°·X 반전을 대조한다. 13 SCHEDULE은 `qaopt_a`에 A·B, `qaopt_b`에 A를 각 한 건 예약하고 선택 취소 결과 0/1 → 1/1을 확인한다. 14 LOCATE BIOME은 후속 범위의 기준선이며, 사용 가능한 경우 기본 네더 바이옴 좌표와 비교한다. |
+| `qa19edge <번호>` | 1은 조항 없는 PLACE, 2는 조항 없는 GameTest POS, 3·4는 중첩 PLACE의 참·거짓이다. PLACE 기준점은 `(22,245,49)`이며 실행 사이에 반드시 공기 상태와 잔디 바닥을 복구한다. 2번은 `qa19pos 1`로 등록 후 발판을 조준한다. |
+
+이 코드는 시험용 월드 상태를 자동으로 만들거나 정리하지 않는다. 시험 구역 백업, 게임 기본 명령 대조, 대상 확인과 원복은 케이스별로 진행한다. GameTest 조합과 영역·함수 지정 SCHEDULE은 RAW RUN을 사용한다. 해당 조합은 기본 명령줄과 동일한 문법을 시험한다.
+
+###### v0.0.19 실게임 중간 결과
+
+기존 `CBX QA`의 `UsedThis` 끝에 시험 코드를 한 번 추가하고 JS→블록→JS 왕복, `P4O2H_READY`, `PONG v0.0.19 source=Entity` 및 `qa19ready`를 확인했다. 시험 코드는 `UsedThis`에 유지했다. 요청이 발신된 입력은 34개 중 14개다. 공통 요청 ID 접두사는 `q706244_`다.
+
+| 입력 | 브릿지 최종 응답 | 게임에서 확인한 결과 |
+| --- | --- | --- |
+| `qa19run 11·9·10` | `_1`·`_2`·`_3` `DONE` 및 `ACK_DONE` | 채팅 표식 한 번, `(22,245,49)`에만 금 블록, 시험 점수 0→1을 각각 확인했다. 금 블록 자리는 공기로 복원했고 목표 `qa19combo`는 삭제했다. |
+| `qa19pos 1·2·3` | `_4`·`_5`·`_6` `DONE` 및 `ACK_DONE` | `qa11:sized` 구조 생성과 등록을 확인했다. 같은 발판을 조준한 단독 POS, 시선 유지 조합, 기본 `/gametest pos`가 모두 상대 좌표 `(0,1,0)`을 표시했다. |
+| `qa19pos 4` | `_7` `READBACK_UNAVAILABLE`, `completed=0` | `(11.5,220,49.5)`, yaw 0°, pitch 7°를 지정했다. 같은 기본 EXECUTE가 기존 좌표 `(0,1,0)`을 표시했지만 브릿지는 좌표를 표시하지 않았다. 기본 명령이 다른 발판을 가리키는 기준을 확보하지 못해 의도한 변경 시선 검증은 재시험으로 남긴다. |
+| `qa19edge 2` | `_8` `DONE` 및 `ACK_DONE`, `stateChecks=0` | 조항 없는 `execute run gametest pos`는 브릿지 완료 뒤 상대 좌표가 표시되지 않았다. 기본 조항 없는 명령의 출력 대조는 미확인이다. |
+| `qa19run 5` | `_9` `DONE` 및 `ACK_DONE` | 게임 화면이 플랫폼을 내려다보는 자유 시점으로 바뀌었고 같은 기본 EXECUTE와 화면 구도가 일치했다. 좌표 표식 두 곳을 별도로 설치한 정밀 대조는 하지 않았다. `camera @s clear`로 복귀했다. |
+| `qa19place 5·11` | `_11` `DONE`, `_10`·`_12` 예상 `ZERO_RESULT` 및 `_12`의 `ACK_ZERO_RESULT` | 5번은 완료 뒤 `(22,245,49)`의 정글 원목과 `(16,245,49)`의 공기를 확인했다. 11번은 최초 조회가 다음 입력과 겹쳐 독립된 초기 상태에서 재시험했고 두 좌표의 공기를 확인했다. |
+| `qa19edge 4` | `_13` `ACK_ZERO_RESULT` | 중첩 거짓 조건에서 `(22,245,49)`와 `(16,245,49)`가 모두 공기였다. |
+| `qa19edge 3·1` | `_14`·`_15` `ZERO_RESULT` 및 `ACK_ZERO_RESULT` | 중첩 참 조건과 조항 없는 PLACE 모두 브릿지에서 기대한 원목이 생기지 않았다. 기본 채팅에서 각각 `execute as @s at @s in overworld positioned 16.25 245 49.25 rotated -90 0 run execute if entity @s run place feature minecraft:undecorated_jungle_tree_feature ^ ^ ^6` 및 `execute run place feature minecraft:undecorated_jungle_tree_feature 22 245 49`를 입력하니 배치에 성공했고 각각 `(22,245,49)`의 실제 원목을 확인했다. |
+
+GameTest와 PLACE는 시험 구역을 메모리 백업으로 복원하고 두 백업을 삭제했다. 미실행 20건은 `qa19place 1~4·6~10`, `qa19pos 5`, `qa19run 1~4·6~8·12~14`다. `PLAYSOUND`는 현재 세션의 오디오 녹음이 지원되지 않아 발신하지 않았다. GameTest 4번과 경계 2번은 미실행 건과 별도로 남긴다.
+
+###### 후속 네 건 · v0.0.20 브릿지
+
+`CBX QA`에서 GameTest 기본 동작을 추가 대조했다. 같은 발판을 실제로 조준하면 `/gametest pos`, `/execute run gametest pos`, `positioned 13.1 220 49.56 rotated 180 -45`를 포함한 기본 EXECUTE가 모두 `qa11:sized`의 `(0,1,0)`을 표시했다. 반대로 플레이어가 하늘을 보면서 EXECUTE에 `rotated 0 7`을 지정하면 게임은 보고 있는 블록을 찾을 수 없다고 응답했다. 시험 구조와 시점을 원복하고 메모리 백업을 삭제했다.
+
+브릿지 v0.0.20은 조항 없는 실행과 지원 범위 내 중첩 실행에서도 PLACE를 기존 Script API 배치 처리로 연결한다. 중첩 조항은 원래 순서대로 기본 명령으로 검사하고 조건이 통과한 경우에만 배치한다. GameTest POS는 전체 기본 명령으로 실행 여부를 확인하고 실제 플레이어가 조준한 등록 구조의 좌표를 표시한다. 안정판·베타판 팩을 별도 빌드했으며 기존 `UsedThis` 시험 코드를 재사용한다. 두 수신기 회귀 테스트와 팩을 사용한 조회 회귀 테스트는 통과했다.
+
+v0.0.20을 적용한 뒤 `PONG v0.0.20`과 `P4O2H_READY`를 확인한다. 다음 네 건만 기존 월드에서 재시험하고 미실행 20건의 판정은 유지한다.
+
+| 입력 | 합격 기준 |
+| --- | --- |
+| `qa19edge 1` | 잔디 바닥 위의 공기를 확인한 뒤 실행한다. `ACK_DONE`과 `(22,245,49)`의 정글 원목을 기본 조회로 확인하고 시험 구역을 복원한다. |
+| `qa19edge 3` | 구역을 초기 상태로 복원한 뒤 따로 실행한다. `ACK_DONE`, `(22,245,49)`의 정글 원목, `(16,245,49)`의 공기를 확인하고 시험 구역을 복원한다. |
+| `qa19edge 2` | 백업한 구역에서 `qa19pos 1`로 구조를 등록한 뒤 발판을 직접 조준한다. 기본 `/execute run gametest pos`와 구조 이름·상대 좌표가 같고 `ACK_DONE` 및 `stateChecks=1`이 나와야 한다. |
+| `qa19pos 4` | 같은 발판을 직접 조준한 상태에서 `qa19aim 13 220 49`, `qa19angle 180 -45`를 입력한다. 기본 `/execute as @s at @s in overworld positioned 13.5 220 49.5 rotated 180 -45 run gametest pos`와 구조 이름·상대 좌표가 같아야 한다. 확인 후 시험 구조를 복원하고 백업을 삭제한다. |
+
+**실게임 결과 4건 모두 통과.** 기존 `CBX QA`에서 `PONG v0.0.20 source=Entity`와 기존 `UsedThis`의 `QA19_READY`를 확인했다. 각 대상 요청에 `DONE`과 `ACK_DONE poll=1`이 표시됐다.
+
+| 입력 | 요청 ID | 관찰 결과 |
+| --- | --- | --- |
+| `qa19edge 1` | `q424152_1` | 기본 블록 조회로 `(22,245,49)`의 정글 원목과 `(16,245,49)`의 공기를 확인했다. |
+| `qa19edge 3` | `q424152_2` | 첫 배치를 원복한 뒤 두 좌표의 공기와 잔디 바닥을 다시 확인하고 실행했다. 목표 좌표에만 정글 원목이 생겼다. |
+| `qa19edge 2` | `q424152_4` | 구조 등록은 `q424152_3`으로 확인했다. 기본 명령과 브릿지 모두 `qa11:sized` 상대 좌표 `(0,1,0)`을 표시했고 브릿지는 `stateChecks=1`이었다. |
+| `qa19pos 4` | `q424152_5` | 위 표의 위치와 회전을 지정한 채 같은 발판을 직접 조준했다. 기본 명령과 브릿지 모두 `qa11:sized` 상대 좌표 `(0,1,0)`을 표시했고 브릿지는 `stateChecks=1`이었다. |
+
+PLACE와 GameTest 구역을 복원하고 메모리 백업 두 개를 삭제했다. 플레이어 시점을 복귀시켰다. 네 건의 재검증을 마감했고 전체 계획의 미실행 20건은 이번 범위 밖이었다.
+
+###### 미실행 20건 후속 검증 · v0.0.20
+
+기존 `CBX QA`와 `UsedThis`를 사용했다. `PONG v0.0.20 source=Entity`, `QA19_READY`, PLACE 진단 팩의 `READ_STAIR` 응답을 확인했다. 아래 ID는 `q424152_` 접두사를 공유한다. 기본 채팅 명령으로 준비·조회·대조하고 대상 요청은 기존 MakeCode 코드로 보냈다.
+
+| 입력 | 브릿지 응답 | 실게임 결과 |
+| --- | --- | --- |
+| `qa19place 1·2·3` | `_6`·`_7`·`_8` `DONE / ACK_DONE` | 각각 `(13,245,49)`, `(16,245,49)`, `(19,245,49)`에서 정글 원목 확인. 케이스 사이에 구역 복원 및 잔디 재설치. 통과. |
+| `qa19place 4` | `_18` `DONE / ACK_DONE` | 네더 `(13,102,51)`이 공기에서 석재 벽돌 계단으로 바뀌었다. 통과. |
+| `qa19place 6` | `_9` `DONE / ACK_DONE` | 25×25 잔디 시험대 위 블록 영역이 빈 대조층과 실행 전에는 일치했고 실행 후에는 달라졌다. 규칙 배치 효과 확인. |
+| `qa19place 7·8` | `_10` 접수 확인, `_11` `DONE / ACK_DONE` | 지그소 무시·적용에서 모두 `(12,249,49)`에 석재 벽돌 계단이 생겼고 진단 결과는 각각 `waterlogged=false`, `true`였다. 7번 최종 브릿지 응답은 캡처에서 미확인. |
+| `qa19place 9·10` | `_12`·`_13` `DONE / ACK_DONE` | 구조물 무시·적용에서 같은 계단의 물 채움 상태가 각각 `false`, `true`였다. 통과. |
+| `qa19pos 5` | `_15` `ZERO_RESULT / ACK_ZERO_RESULT`, 후속 단독 POS `_16` `READBACK_UNAVAILABLE` | `qa19aim 17 220 49`, `qa19angle 0 7`로 실행해 `qa19:scoped`가 실제 생성됐다. `(17.10,220,49.56)`에서 발판을 조준하니 기본 `/gametest pos`는 `(0,1,0)`을 표시했으나 브릿지는 좌표를 표시하지 않았다. 생성 확인과 POS 등록이 불일치했다. |
+| `qa19run 1·2` | `_19`·`_20` `DONE / ACK_DONE` | 두 좌표 표기 모두 네더 `(16.25,104,48.25)` 반경 0.3의 시험 거치대가 확인됐다. 1번 뒤 오버월드에 복귀시키고 2번 실행. 통과. |
+| `qa19run 3·4` | `_21`·`_22` `DONE / ACK_DONE` | 네더의 같은 위치에서 `QA19Spawn`을 각각 찾았다. 3번 개체를 제거한 뒤 4번을 실행했다. 통과. |
+| `qa19run 6` | `_24`·`_25` `DONE / ACK_DONE` | 자유 카메라로 예상 위치 `(19.25,221,49.25)`를 조준했다. 재시험에서 사용자가 화면 중앙의 짧은 불꽃을 확인했다. |
+| `qa19run 7` | `_26` `DONE / ACK_DONE` | 사용자가 짧은 음표 소리를 확인했다. |
+| `qa19run 8` | `_27` `DONE / ACK_DONE` | `nl1`의 실제 부활 후 기본 선택자로 목표 `(18,220,46)` 반경 2를 확인했다. `QA20_RESPAWN_MATCH` 출력. |
+| `qa19run 12` | `_14` `DONE / ACK_DONE` | 금 블록과 붉은 양털로 구분한 3×2×3 원본을 90°·X 반전으로 배치했다. 기본 명령을 Y만 5 높여 실행했고 두 대조 영역의 112칸이 일치했다. 통과. |
+| `qa19run 13` | `_17` `DONE / ACK_DONE` | 예약 세 건 접수 뒤 A/B 점수 `0/0 → 0/1 → 1/1`. 영역 A의 함수 A만 취소됐다. 통과. |
+| `qa19run 14` | `_23` `READBACK_UNAVAILABLE` | 같은 시작 위치와 차원을 지정한 기본 명령은 네더 현무암 삼각주 `(-274,83,-173)`을 표시했다. 브릿지는 기본 확인용 명령 전체를 안내했다. 안내 경로 확인. 브릿지 좌표 반환은 확인되지 않았다. |
+
+오버월드 배치·수조·구조물과 네더 구역을 백업으로 원복했다. 시험 거치대, 임시 구조 및 틱 영역을 제거했고 SCHEDULE 점수는 `0/0`으로 되돌렸다. 파티클용 카메라를 해제했다.
+
+미실행이었던 20건을 모두 실행했다. 게임 결과 일치 18건 중 `qa19place 7`은 최종 브릿지 응답 증거가 없다. LOCATE는 안정판 조회 불가 안내와 기본 명령 대조를 확인했고, GameTest POS 조합 한 건은 브릿지 결과 불일치로 남겼다.
+
+사용자가 확인한 기존 개인 스폰 미설정 상태로 되돌렸다. `keepinventory`를 부활 시험 중에만 켰으며, 이후 `false`로 조회됐다. 플레이어를 시험 직전 좌표 `(13.10,220,49.56)`로 되돌렸다.
+
+###### 베타 검증 기능의 안정판 포함 확인 · v0.0.20
+
+별도 배포 파일 `CBXBridgeScopedQueries_v0.0.20.mcpack`과 `CBXBridgeScopedQueriesBeta_v0.0.20.mcpack`을 직접 비교했다. 두 팩은 같은 17개 파일을 포함하며 `manifest.json`을 제외한 16개 파일은 바이트 단위로 일치한다. v0.0.15에서 통합한 실행기, 조회기, 값 반환 코드와 GameTest 처리가 v0.0.20 안정판에도 들어 있다. 안정판의 `@minecraft/server 2.8.0`과 베타판의 `2.9.0-beta`는 각각 기존대로 유지한다.
+
+| 베타 QA에서 확인한 기능 | v0.0.20 안정판의 사용 조건과 확인 범위 |
+| --- | --- |
+| 단독 `LOCATE BIOME` 채팅 좌표 및 MakeCode 좌표 반환 | 런타임에 `findClosestBiome` 또는 `calculateClosestBiomeFromSeed`가 노출되면 공유 코드가 좌표를 제공한다. 시드 계산 결과는 시드 기준으로 구분한다. 두 메서드가 모두 없으면 채팅은 기본 명령 안내, MakeCode 값 조회는 `UNSUPPORTED`를 반환한다. `LOCATE STRUCTURE`와 `execute … run locate biome`은 현재 기본 명령 안내를 사용한다. |
+| `playerWaypoints` 조회 및 `everyone`·`off` 설정 | 런타임이 해당 게임 규칙을 제공하고 실행 권한을 충족할 때 설정값을 다시 읽어 확인한다. 해당 API를 사용할 수 없으면 조회 실패 또는 기본 명령 안내를 기록한다. |
+| 현재 날씨 조회 | `getWeather`를 사용할 수 있을 때 현재값을 조회한다. 그 외에는 관측값·저장값의 출처를 구분하며 기록이 없으면 조회 불가로 표시한다. |
+| GameTest POS 조준 좌표 | 게임에서 GameTest 명령을 허용하고 브릿지에 등록된 구조를 식별할 수 있을 때 좌표를 표시한다. v0.0.20 실게임에서 확인한 `execute … run gametest create` 이후 등록 불일치는 위의 미실행 후속 검증 결과에 남긴다. |
+
+안정판 패키지에서 추출한 조회 수신기의 모의 시험과 실행기·GameTest·PLACE 회귀 시험을 통과했다. 이번 확인은 패키지 비교와 모의 시험으로 진행했다. 위 표의 API 가용 조건은 Education 업데이트 후 안정판 의존성을 검토하고, 기존 `CBX QA`와 `UsedThis`에서 `qa12beta 1~4`, 날씨 조회, GameTest POS를 다시 실행해 판정한다. 패키지는 별도로 배포하고 이 문서에 검증 기록을 유지한다.
+
+###### 중첩 GameTest CREATE 등록 보완 · v0.0.21
+
+v0.0.20에서 `qa19pos 5`의 중첩 CREATE는 기본 명령으로 실행됐지만, 브릿지의 구조 등록 경로에는 들어가지 않았다. v0.0.21은 지원하는 EXECUTE 조합에서 CREATE를 찾고, 계산한 실행 차원과 위치 주변을 실행 전후로 비교한다. 새 구조 블록 하나와 고유한 바닥 형태를 확인하면 기본 명령의 성공 횟수가 0인 경우에도 구조를 등록하고 `stateChecks=1`을 기록한다. 실행 위치를 해석할 수 없는 조합에는 기본 명령 실행을 유지한다. POS는 기존처럼 플레이어가 직접 조준한 블록을 조회한다.
+
+별도 배포 파일 `CBXBridgeScopedQueries_v0.0.21.mcpack`과 `CBXBridgeScopedQueriesBeta_v0.0.21.mcpack`을 빌드했다. 두 팩의 공통 파일 일치와 압축 무결성, GameTest·PLACE 회귀, 안정판 패키지의 조회·실행기 모의 시험을 확인했다. GameTest 회귀에는 실제 플레이어와 다른 차원·위치에서 성공 횟수 0을 반환하는 CREATE 뒤 POS 조회 및 새 구조가 없는 0 응답을 포함했다.
+
+실게임 재검증은 기존 `CBX QA`와 `UsedThis`에서 한다. `PONG v0.0.21`을 확인하고 시험 구역을 백업한 뒤 `qa19aim 17 220 49`, `qa19angle 0 7`, `qa19pos 5`를 실행한다. `qa19:scoped` 등록 메시지와 `ACK_DONE`, `stateChecks=1`을 확인한다. 실제 발판을 조준해 기본 `/gametest pos`와 `qa19pos 2`의 구조 이름과 상대 좌표를 대조한다. 조준하지 않은 경우를 한 번 대조한 뒤 시험 구역을 원복한다. v0.0.21 실게임 결과는 아래에 기록했다.
+
+**안정판 v0.0.21 실게임 · 3층 EXECUTE**
+
+기존 `CBX QA`의 `UsedThis`에 `qa21deep 1~3`을 추가하고 JavaScript → 블록 → JavaScript로 왕복한 뒤 실행했다. `P4O2H_READY`와 `PONG v0.0.21 source=Entity`를 확인했다. 공통 입력은 `execute as @s at @s run execute in <차원> positioned <좌표> run execute rotated <yaw> <pitch> run <명령>`이다.
+
+| 입력 | 브릿지 응답 | 실게임 결과 |
+| --- | --- | --- |
+| `qa21deep 1` · SETBLOCK | `q169566_1 DONE / ACK_DONE poll=1` | 네더 `(13.25,103,45.25)`, 회전 `0 0`, 로컬 좌표 `^ ^ ^6`로 실행했다. 기본 조회에서 대상 `(13,103,51)`이 공기에서 금 블록으로 바뀌었다. |
+| `qa21deep 2` · PLACE FEATURE | `q169566_2 DONE / ACK_DONE poll=1` | 오버월드 `(16.25,245,49.25)`, 회전 `-90 0`, 로컬 좌표 `^ ^ ^6`로 실행했다. `(22,245,49)`에 정글 원목이 생겼고 시작점 `(16,245,49)`은 공기였다. 최초 조회는 브릿지 완료 전이어서 실패했고 완료 후 일치했다. |
+| `qa21deep 3` → `qa19pos 2` · CREATE → POS | `q169566_3`과 `_4 DONE / ACK_DONE poll=1`, 각각 `stateChecks=1` | 오버월드 `(17,220,49)`, 회전 `0 7`에서 만든 `qa21:deep`이 POS 조회용으로 등록됐다. `(17.10,220,49.56)`에서 발판을 직접 조준하니 기본 `/gametest pos`와 브릿지 결과가 모두 `(0,1,0)`이었다. |
+| 하늘을 조준한 `qa19pos 2` | `q169566_5 READBACK_UNAVAILABLE / ACK_READBACK_UNAVAILABLE poll=1` | 좌표 대신 발판을 직접 조준하라는 안내가 표시됐다. |
+
+세 건 모두 기대 결과와 일치했다. 네더 금 블록을 공기로 원복하고 틱 영역 `qa21nether`를 제거했다. 오버월드 PLACE·GameTest 구역을 메모리 백업으로 복구하고 대표 블록을 조회한 뒤 백업을 삭제했다. 플레이어는 `(13.10,220,49.56)`로 돌려놓고 시선을 수평으로 맞췄다. 시험용 JavaScript는 `UsedThis`에 남겼다.
+
+**안정판 v0.0.21 실게임 · 3층 EXECUTE 절 순서와 선택자**
+
+기존 `CBX QA`와 `UsedThis`를 사용했다. `qa21ctx 1~5`를 추가해 JavaScript → 블록 → JavaScript로 전환하고 `P4O2H_READY`, `PONG v0.0.21`을 확인했다. 플레이어는 오버월드 `(13.10,220,49.56)`, yaw 0, pitch 0이다. 실행마다 브릿지 완료와 기본 블록 조회를 대조했다.
+
+| 입력 | 브릿지 응답 | 실게임 결과 |
+| --- | --- | --- |
+| `qa21ctx 1` · 안쪽 `at @s` 뒤 PLACE | `q140275_1 DONE / ACK_DONE` | 중간 층에서 네더, 절대 좌표, yaw -90을 지정한 뒤 안쪽 `at @s`로 실행 차원·위치·방향을 되돌렸다. 오버월드 `(13,245,55)`가 정글 원목, 회전이 유지됐을 경우의 대조점 `(19,245,49)`는 공기였다. |
+| `qa21ctx 2` · `rotated → positioned ^ ^ ^6` 뒤 PLACE | `q140275_2 DONE / ACK_DONE` | 절대 시작점 `(16.25,245,49.25)`에서 yaw -90을 먼저 적용한 결과 `(22,245,49)`가 정글 원목, `(16,245,55)`는 공기였다. 완료 전 조회에서 원목이 보이지 않아 후속 기본 조회로 확인했다. |
+| `qa21ctx 3` · `positioned ^ ^ ^6 → rotated` 뒤 PLACE | `q140275_4 DONE / ACK_DONE` | 같은 시작점에서 로컬 위치를 먼저 적용하니 `(16,245,55)`가 정글 원목이었고, 2번 좌표는 공기였다. |
+| `qa21ctx 4` · 거치대 선택자 뒤 SETBLOCK | `q140275_3 DONE / ACK_DONE` | `qa21ctxstand` 태그의 갑옷 거치대 한 개를 `as → at @s`로 선택했다. `^ ^1 ^2`를 기준으로 `(17,221,51)`이 금 블록이 됐고, 플레이어를 기준으로 한 대조점 `(13,221,51)`은 공기였다. |
+| `qa21ctx 5` · 거치대 선택자 뒤 PLACE | `q140275_5 ACK_ZERO_RESULT poll=1` | 브릿지 경유 뒤 목표 `(17,245,55)`와 플레이어 기준점 `(13,245,55)` 모두 공기였다. 기본 채팅에서 같은 3층 명령을 실행하니 성공 메시지와 목표의 정글 원목을 확인했다. 같은 거치대 문맥의 기본 조건 명령에서도 목표 잔디를 확인했다. |
+
+거치대를 선택하는 PLACE는 현재 브릿지의 전용 배치 경로에서 벗어나 기본 명령 호출로 전달된다. 이번 대조에서 기본 채팅은 성공했고 브릿지 호출은 배치에 실패했다. 기본 명령 호출이 0을 반환한 내부 원인은 확인하지 않았다. 거치대 선택자를 쓴 GameTest의 구조 등록은 이번 범위에 포함하지 않았다.
+
+모든 PLACE 구역을 백업으로 원복하고 금 블록 표식을 공기로 되돌렸다. 전용 거치대와 임시 백업을 제거했고 `QA21_CTX_RESTORED`로 대표 블록과 거치대 부재를 확인했다. `qa21ctx` 시험 코드는 `UsedThis`에 유지한다.
+
+**v0.0.22 · 단일 엔티티 기준 PLACE 보완**
+
+`qa21ctx 5`의 `as @e[type=armor_stand,tag=qa21ctxstand,c=1] at @s`가 일반 명령 호출로 넘어가던 경로를 수정했다. PLACE의 전체 중첩 구문에서 `as @e[…]` 또는 `at @e[…]` 한 곳을 지원한다. 게임이 선택자를 한 번 평가하며, 브릿지는 선택된 엔티티를 임시 태그로 고정해 뒤에 붙은 조건을 게임에서 검사한다. `as`는 실행자만 바꾸고, `at`은 엔티티의 차원·위치·회전을 가져온다. 태그는 배치 전에 제거한다. 대상이 없으면 배치 없이 0 응답을, 대상이 여러 개면 배치 없이 `PLACE_SCOPE_REQUIRES_SINGLE_ENTITY`를 반환한다.
+
+기존 `@s`, 갑옷 거치대, 돼지, 네더에서 선택한 엔티티, 선택자 0·복수 대상, 거짓 조건, 권한과 임시 태그 정리를 모의 시험했다. GameTest·조회·일반 명령의 회귀 시험도 통과했다. 안정판과 베타판 v0.0.22의 매니페스트 외 파일이 일치함을 확인했다.
+
+실게임 재검증은 기존 `CBX QA`와 `UsedThis`에서 `PONG v0.0.22` 확인 후 진행한다. 먼저 `qa21ctx 4`로 기존 거치대 기준 SETBLOCK을 대조하고, 원복한 뒤 같은 거치대에서 `qa21ctx 5`의 브릿지 완료와 `(17,245,55)` 실배치를 확인한다. 다른 엔티티 한 종류와 단일 `at @e[…]`를 추가 대조한다. 실게임 결과는 아래에 기록했다.
+
+**안정판 v0.0.22 실게임 결과**
+
+기존 `CBX QA`와 `UsedThis`에서 `P4O2H_READY` 및 `PONG v0.0.22 source=Entity`를 확인했다. 기존 `qa21ctx 4·5`를 재사용하고 `qa22entity 1~3`을 추가한 뒤 JavaScript → 블록 → JavaScript로 전환하고 실행했다.
+
+| 입력 | 최종 브릿지 응답 | 기본 조회로 확인한 실게임 결과 |
+| --- | --- | --- |
+| `qa21ctx 4` · 거치대 기준 SETBLOCK | `q230728_1 DONE / ACK_DONE` | 거치대 기준 `(17,221,51)`에 금 블록이 생겼고 플레이어 기준 대조점 `(13,221,51)`은 공기였다. 금 블록을 다시 공기로 돌렸다. |
+| `qa22entity 2` · 대상 없음 | `q230728_2 ZERO_RESULT / ACK_ZERO_RESULT` | 거치대·돼지 쪽 배치 후보 두 곳 모두 공기였다. |
+| `qa22entity 3` · 거치대와 돼지 두 개체 선택 | `q230728_3 ACK_ERROR`, `PLACE_SCOPE_REQUIRES_SINGLE_ENTITY` | 두 후보 모두 공기였다. 양쪽 엔티티의 태그 목록에는 시험용으로 직접 부여한 태그만 남았다. |
+| `qa21ctx 5` · `as @e[…] at @s` 뒤 거치대 기준 PLACE | `q230728_4 DONE / ACK_DONE` | v0.0.21에서 실패했던 동일 입력으로 `(17,245,55)`에 정글 원목이 생겼다. 플레이어 기준과 돼지 기준 대조점은 공기였다. |
+| `qa22entity 1` · `at @e[type=pig,tag=qa22pig,c=1]` 뒤 PLACE | `q230728_5 DONE / ACK_DONE` | 돼지 `(24.25,220,49.25)`를 기준으로 25블록 위, yaw 0에서 로컬 좌표 `^ ^ ^6`을 적용했다. `(24,245,55)`가 정글 원목이었고 플레이어·거치대 기준 대조점은 공기였다. |
+
+다섯 건 모두 기대 결과와 일치했다. 성공 뒤에도 엔티티에 임시 선택 태그가 남지 않았다. 위치 시험 구역을 메모리 백업으로 복구하고 시험 엔티티와 백업을 제거했다. 기본 조회에서 배치 칸·잔디·금 블록의 공기 복원과 시험 엔티티 부재를 확인했다. `qa22entity`는 기존 프로젝트에 유지한다.
+
 ### 교사·개발자 명령의 실행 경로
 
 | 명령 | 기존 실게임 증거 | 수업·개발에서 사용할 경로 |
@@ -463,3 +950,30 @@ Education 1.26.32, 기존 `CBX QA`와 `UsedThis`, 확장 커밋 `8bd353b` 기준
 MakeCode에서 세 명령군을 실행하면 `PREVIEW_GAME_CHAT_REQUIRED` 안내를 표시한다. 전용 블록, RAW COMMAND, 중첩 EXECUTE, 순서형 함수 및 대화 미리보기에 같은 기준을 적용한다. 확장의 내보내기용 명령 텍스트는 유지하며 게임이 각 명령의 권한을 판단한다.
 
 [Microsoft SETMAXPLAYERS](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/setmaxplayers) · [Microsoft WSSERVER](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/wsserver?view=minecraft-bedrock-stable) · [Microsoft SCRIPT](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/script?view=minecraft-bedrock-stable) · [Microsoft 명령 권한 수준](https://learn.microsoft.com/en-us/minecraft/creator/documents/scripting/custom-commands?view=minecraft-bedrock-stable#permission-levels)
+
+#### 베타 월드 실게임 확인
+
+기존 `CBX Integration Beta QA 030`과 `UsedThis`에서 확인했다. 사용자가 업데이트한 확장으로 JavaScript → 블록 → JavaScript 왕복 후 새 시험 호출의 보존과 `P4O2H_READY`를 확인했다. 행동팩 수신기는 `PONG v0.0.22`를 반환했다.
+
+| 시험 입력 | 관찰 결과 |
+| --- | --- |
+| `qabetaadmin 1 39` | SETMAXPLAYERS의 `PREVIEW_GAME_CHAT_REQUIRED`가 표시됐다. 기본 `/list`는 전후 최대 인원 40을 표시했다. |
+| `qabetaadmin 2 40`, `3 40`, `4 40` | WSSERVER, SCRIPT PROFILER 종료, 두 단계 EXECUTE를 포함한 RAW SCRIPT에 각각 `PREVIEW_GAME_CHAT_REQUIRED`가 표시됐다. 각 입력에 대응하는 브릿지 요청 ID는 화면에 표시되지 않았다. |
+| `qabetaadmin 5 40` | Script API에서 `playerWaypoints=Everyone`을 표시했다. `q288081_1`은 `DONE` 및 `ACK_DONE`을 반환했다. 게임의 `/gamerule` 전체 목록은 `playerWaypoints = everyone`을 표시했다. 개별 `/gamerule playerwaypoints`는 값을 생략한 자리에 구문 오류를 표시했다. |
+| `qa12beta 1` | 스칼라 조회 `READY` 후 평원 좌표 `281 71 -5`를 반환했다. 같은 위치에서 기본 `/locate biome minecraft:plains`도 동일 좌표를 표시했다. |
+
+월드 설정을 변경할 필요는 없었으며 시험 JavaScript는 `UsedThis`에 남겼다. 실제 WebSocket 세션 수립, 디버거 연결, 다른 베타 조회 항목은 이번 확인 범위에 포함하지 않았다.
+
+### 안정판 마감 확인 · 브릿지 응답 시간과 스니퍼 애니메이션
+
+기존 `CBX QA`와 `UsedThis`에서 확장 `v0.0.37`, 행동팩 수신기 `PONG v0.0.22`, `P4O2H_READY`를 확인했다. 시험 코드를 추가하고 JavaScript → 블록 → JavaScript 왕복 후 실행했다.
+
+| 입력 | 요청 ID | 시작 → 수신 → 실행 완료 → 응답 확인 종료 | 구간별 경과 |
+| --- | --- | --- | --- |
+| `qafinishsay 1` | `q708292_1` | 4551226 → 4551261 → 4551261 → 4551268 | 35 / 0 / 7틱, 전체 42틱 |
+| `qafinishsay 2` | `q708292_2` | 4551749 → 4551778 → 4551778 → 4551786 | 29 / 0 / 8틱, 전체 37틱 |
+| `qafinishsay 3` | `q708292_3` | 4552144 → 4552167 → 4552167 → 4552175 | 23 / 0 / 8틱, 전체 31틱 |
+
+시작은 MakeCode 채팅 처리 함수 안의 게임 시간이며 응답 확인 종료는 `VERIFY_EXIT`다. `CHUNK_ACCEPT`의 개별 틱은 출력되지 않아 순서만 확인했고, 수신에는 `DONE` 로그의 `rxTick`을 사용했다. 첫 요청에는 응답 통로 확인이 포함됐다. 세 요청 모두 `CHUNK_ACCEPT`, 번호별 SAY 1회, `DONE`, `ACK_DONE poll=1` 순으로 관찰됐다. 장시간 지연과 중복 출력은 이번 단일 명령 표본 3건에서 재현되지 않았다. 이전 장시간 지연의 원인은 미확정이다.
+
+`qafinishsniffer`는 `animation.sniffer.dig`를 시험용 스니퍼 `CBX_QA_SNIFFER`에 재생했다. 시각 확인을 위해 완료 응답 후 2회 더 실행했다. 세 요청 `q708292_4~6`은 모두 `DONE / ACK_DONE poll=1`이었다. 마지막 요청에서 앞다리를 내밀고 머리를 바닥 쪽으로 낮추는 동작을 화면으로 확인했다. 시험용 스니퍼를 제거한 뒤 기본 `/testfor`가 일치하는 대상이 없다고 표시했다. 시험 코드는 `UsedThis`에 남겼다. 날씨의 정확한 종료 틱은 이번에 재시험하지 않았다.

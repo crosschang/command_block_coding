@@ -401,4 +401,9 @@ namespace MCFunctionFogLibrary {
     //% block="fog minecraft:fog_warped_forest"
     //% tooltip="Mojang Vanilla RP; distance: air, weather, water; volumetric density: none specified; media coefficients: none specified. These are JSON fields, not proof of in-game rendering; missing types can inherit another fog layer."
     export function fogWarpedForest(): FogValue { return new FogValue("minecraft:fog_warped_forest"); }
+    //% group="Air + Water + Weather" weight=50
+    //% blockId=mcfunction_fog_builtin_ice_caves
+    //% block="fog minecraft:fog_ice_caves"
+    //% tooltip="Mojang Vanilla RP; distance: air, weather, water; volumetric density: air; media coefficients: air. These are JSON fields, not proof of in-game rendering; missing types can inherit another fog layer."
+    export function fogIceCaves(): FogValue { return new FogValue("minecraft:fog_ice_caves"); }
 }

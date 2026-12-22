@@ -33,6 +33,7 @@ namespace MCFunctionBlockStateRegistry {
         if (stateId == "bite_counter") return ValueKind.Number;
         if (stateId == "bloom") return ValueKind.Boolean;
         if (stateId == "books_stored") return ValueKind.Number;
+        if (stateId == "bottom") return ValueKind.Boolean;
         if (stateId == "brewing_stand_slot_a_bit") return ValueKind.Boolean;
         if (stateId == "brewing_stand_slot_b_bit") return ValueKind.Boolean;
         if (stateId == "brewing_stand_slot_c_bit") return ValueKind.Boolean;
@@ -78,11 +79,14 @@ namespace MCFunctionBlockStateRegistry {
         if (stateId == "lever_direction") return ValueKind.String;
         if (stateId == "liquid_depth") return ValueKind.Number;
         if (stateId == "lit") return ValueKind.Boolean;
+        if (stateId == "locked") return ValueKind.Boolean;
         if (stateId == "minecraft:block_face") return ValueKind.String;
         if (stateId == "minecraft:cardinal_direction") return ValueKind.String;
+        if (stateId == "minecraft:connection_down") return ValueKind.Boolean;
         if (stateId == "minecraft:connection_east") return ValueKind.Boolean;
         if (stateId == "minecraft:connection_north") return ValueKind.Boolean;
         if (stateId == "minecraft:connection_south") return ValueKind.Boolean;
+        if (stateId == "minecraft:connection_up") return ValueKind.Boolean;
         if (stateId == "minecraft:connection_west") return ValueKind.Boolean;
         if (stateId == "minecraft:corner") return ValueKind.String;
         if (stateId == "minecraft:facing_direction") return ValueKind.String;
@@ -109,7 +113,11 @@ namespace MCFunctionBlockStateRegistry {
         if (stateId == "propagule_stage") return ValueKind.Number;
         if (stateId == "rail_data_bit") return ValueKind.Boolean;
         if (stateId == "rail_direction") return ValueKind.Number;
+        if (stateId == "redstone_east") return ValueKind.String;
+        if (stateId == "redstone_north") return ValueKind.String;
         if (stateId == "redstone_signal") return ValueKind.Number;
+        if (stateId == "redstone_south") return ValueKind.String;
+        if (stateId == "redstone_west") return ValueKind.String;
         if (stateId == "rehydration_level") return ValueKind.Number;
         if (stateId == "repeater_delay") return ValueKind.Number;
         if (stateId == "respawn_anchor_charge") return ValueKind.Number;
@@ -169,6 +177,10 @@ namespace MCFunctionBlockStateRegistry {
         if (stateId == "pillar_axis") return value == "y" || value == "x" || value == "z";
         if (stateId == "portal_axis") return value == "unknown" || value == "x" || value == "z";
         if (stateId == "potent_sulfur_state") return value == "dry" || value == "wet" || value == "dormant" || value == "erupting" || value == "continuous";
+        if (stateId == "redstone_east") return value == "none" || value == "side" || value == "up";
+        if (stateId == "redstone_north") return value == "none" || value == "side" || value == "up";
+        if (stateId == "redstone_south") return value == "none" || value == "side" || value == "up";
+        if (stateId == "redstone_west") return value == "none" || value == "side" || value == "up";
         if (stateId == "sea_grass_type") return value == "default" || value == "double_top" || value == "double_bot";
         if (stateId == "structure_block_type") return value == "data" || value == "save" || value == "load" || value == "corner" || value == "invalid" || value == "export";
         if (stateId == "torch_facing_direction") return value == "unknown" || value == "west" || value == "east" || value == "north" || value == "south" || value == "top";
@@ -229,6 +241,7 @@ namespace MCFunctionBlockStateRegistry {
         if (stateId == "attached_bit") return true;
         if (stateId == "big_dripleaf_head") return true;
         if (stateId == "bloom") return true;
+        if (stateId == "bottom") return true;
         if (stateId == "brewing_stand_slot_a_bit") return true;
         if (stateId == "brewing_stand_slot_b_bit") return true;
         if (stateId == "brewing_stand_slot_c_bit") return true;
@@ -251,9 +264,12 @@ namespace MCFunctionBlockStateRegistry {
         if (stateId == "item_frame_map_bit") return true;
         if (stateId == "item_frame_photo_bit") return true;
         if (stateId == "lit") return true;
+        if (stateId == "locked") return true;
+        if (stateId == "minecraft:connection_down") return true;
         if (stateId == "minecraft:connection_east") return true;
         if (stateId == "minecraft:connection_north") return true;
         if (stateId == "minecraft:connection_south") return true;
+        if (stateId == "minecraft:connection_up") return true;
         if (stateId == "minecraft:connection_west") return true;
         if (stateId == "natural") return true;
         if (stateId == "occupied_bit") return true;
@@ -417,6 +433,7 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:brick_slab",
         "minecraft:brick_stairs",
         "minecraft:brick_wall",
+        "minecraft:brittle_ice",
         "minecraft:brown_candle",
         "minecraft:brown_candle_cake",
         "minecraft:brown_carpet",
@@ -447,6 +464,11 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:cactus_flower",
         "minecraft:cake",
         "minecraft:calcite",
+        "minecraft:calcite_double_slab",
+        "minecraft:calcite_pillar",
+        "minecraft:calcite_slab",
+        "minecraft:calcite_stairs",
+        "minecraft:calcite_wall",
         "minecraft:calibrated_sculk_sensor",
         "minecraft:camera",
         "minecraft:campfire",
@@ -486,11 +508,13 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:chiseled_copper",
         "minecraft:chiseled_deepslate",
         "minecraft:chiseled_nether_bricks",
+        "minecraft:chiseled_packed_ice",
         "minecraft:chiseled_polished_blackstone",
         "minecraft:chiseled_quartz_block",
         "minecraft:chiseled_red_sandstone",
         "minecraft:chiseled_resin_bricks",
         "minecraft:chiseled_sandstone",
+        "minecraft:chiseled_soulshale",
         "minecraft:chiseled_stone_bricks",
         "minecraft:chiseled_sulfur",
         "minecraft:chiseled_tuff",
@@ -951,6 +975,8 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:horn_coral_fan",
         "minecraft:horn_coral_wall_fan",
         "minecraft:ice",
+        "minecraft:ice_crystal",
+        "minecraft:icicle",
         "minecraft:infested_chiseled_stone_bricks",
         "minecraft:infested_cobblestone",
         "minecraft:infested_cracked_stone_bricks",
@@ -1206,6 +1232,11 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:oxidized_double_cut_copper_slab",
         "minecraft:oxidized_lightning_rod",
         "minecraft:packed_ice",
+        "minecraft:packed_ice_brick_double_slab",
+        "minecraft:packed_ice_brick_slab",
+        "minecraft:packed_ice_brick_stairs",
+        "minecraft:packed_ice_brick_wall",
+        "minecraft:packed_ice_bricks",
         "minecraft:packed_mud",
         "minecraft:pale_hanging_moss",
         "minecraft:pale_moss_block",
@@ -1276,6 +1307,16 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:polished_blackstone_slab",
         "minecraft:polished_blackstone_stairs",
         "minecraft:polished_blackstone_wall",
+        "minecraft:polished_calcite",
+        "minecraft:polished_calcite_brick_double_slab",
+        "minecraft:polished_calcite_brick_slab",
+        "minecraft:polished_calcite_brick_stairs",
+        "minecraft:polished_calcite_brick_wall",
+        "minecraft:polished_calcite_bricks",
+        "minecraft:polished_calcite_double_slab",
+        "minecraft:polished_calcite_slab",
+        "minecraft:polished_calcite_stairs",
+        "minecraft:polished_calcite_wall",
         "minecraft:polished_cinnabar",
         "minecraft:polished_cinnabar_double_slab",
         "minecraft:polished_cinnabar_slab",
@@ -1466,6 +1507,11 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:smooth_stone_slab",
         "minecraft:sniffer_egg",
         "minecraft:snow",
+        "minecraft:snow_brick_double_slab",
+        "minecraft:snow_brick_slab",
+        "minecraft:snow_brick_stairs",
+        "minecraft:snow_brick_wall",
+        "minecraft:snow_bricks",
         "minecraft:snow_layer",
         "minecraft:soul_campfire",
         "minecraft:soul_fire",
@@ -1883,6 +1929,7 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:vertical_half",
         "minecraft:corner,upside_down_bit,weirdo_direction",
         "wall_connection_type_east,wall_connection_type_north,wall_connection_type_south,wall_connection_type_west,wall_post_bit",
+        "age",
         "candles,lit",
         "lit",
         "",
@@ -1913,6 +1960,11 @@ namespace MCFunctionBlockStateRegistry {
         "",
         "bite_counter",
         "",
+        "minecraft:vertical_half",
+        "pillar_axis",
+        "minecraft:vertical_half",
+        "minecraft:corner,upside_down_bit,weirdo_direction",
+        "wall_connection_type_east,wall_connection_type_north,wall_connection_type_south,wall_connection_type_west,wall_post_bit",
         "minecraft:cardinal_direction,sculk_sensor_phase",
         "",
         "extinguished,minecraft:cardinal_direction",
@@ -1953,6 +2005,7 @@ namespace MCFunctionBlockStateRegistry {
         "",
         "",
         "",
+        "",
         "pillar_axis",
         "",
         "",
@@ -1961,8 +2014,9 @@ namespace MCFunctionBlockStateRegistry {
         "",
         "",
         "",
-        "age",
         "",
+        "age",
+        "minecraft:connection_down,minecraft:connection_east,minecraft:connection_north,minecraft:connection_south,minecraft:connection_up,minecraft:connection_west",
         "",
         "minecraft:vertical_half",
         "minecraft:vertical_half",
@@ -2302,7 +2356,7 @@ namespace MCFunctionBlockStateRegistry {
         "moisturized_amount",
         "in_wall_bit,minecraft:cardinal_direction,open_bit",
         "",
-        "age",
+        "age,minecraft:connection_east,minecraft:connection_north,minecraft:connection_south,minecraft:connection_up,minecraft:connection_west",
         "",
         "",
         "coral_fan_direction",
@@ -2417,6 +2471,8 @@ namespace MCFunctionBlockStateRegistry {
         "coral_fan_direction",
         "coral_direction",
         "",
+        "minecraft:block_face",
+        "attached_bit,dripstone_thickness,hanging",
         "",
         "",
         "",
@@ -2672,6 +2728,11 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:vertical_half",
         "facing_direction,powered_bit",
         "",
+        "minecraft:vertical_half",
+        "minecraft:vertical_half",
+        "minecraft:corner,upside_down_bit,weirdo_direction",
+        "wall_connection_type_east,wall_connection_type_north,wall_connection_type_south,wall_connection_type_west,wall_post_bit",
+        "",
         "",
         "tip",
         "",
@@ -2756,6 +2817,16 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:vertical_half",
         "minecraft:vertical_half",
         "minecraft:corner,upside_down_bit,weirdo_direction",
+        "wall_connection_type_east,wall_connection_type_north,wall_connection_type_south,wall_connection_type_west,wall_post_bit",
+        "",
+        "minecraft:vertical_half",
+        "minecraft:vertical_half",
+        "minecraft:corner,upside_down_bit,weirdo_direction",
+        "wall_connection_type_east,wall_connection_type_north,wall_connection_type_south,wall_connection_type_west,wall_post_bit",
+        "",
+        "minecraft:vertical_half",
+        "minecraft:vertical_half",
+        "minecraft:corner,upside_down_bit,weirdo_direction",
         "",
         "minecraft:vertical_half",
         "minecraft:vertical_half",
@@ -2793,7 +2864,7 @@ namespace MCFunctionBlockStateRegistry {
         "potent_sulfur_state",
         "",
         "minecraft:cardinal_direction,output_lit_bit,output_subtract_bit",
-        "minecraft:cardinal_direction,repeater_delay",
+        "locked,minecraft:cardinal_direction,repeater_delay",
         "",
         "minecraft:vertical_half",
         "minecraft:vertical_half",
@@ -2875,7 +2946,7 @@ namespace MCFunctionBlockStateRegistry {
         "",
         "",
         "torch_facing_direction",
-        "redstone_signal",
+        "redstone_east,redstone_north,redstone_signal,redstone_south,redstone_west",
         "age",
         "",
         "conditional_bit,facing_direction",
@@ -2894,7 +2965,7 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:vertical_half",
         "minecraft:corner,upside_down_bit,weirdo_direction",
         "wall_connection_type_east,wall_connection_type_north,wall_connection_type_south,wall_connection_type_west,wall_post_bit",
-        "stability,stability_check",
+        "bottom,stability,stability_check",
         "",
         "bloom",
         "sculk_sensor_phase",
@@ -2931,6 +3002,11 @@ namespace MCFunctionBlockStateRegistry {
         "minecraft:vertical_half",
         "minecraft:vertical_half",
         "cracked_state",
+        "",
+        "minecraft:vertical_half",
+        "minecraft:vertical_half",
+        "minecraft:corner,upside_down_bit,weirdo_direction",
+        "wall_connection_type_east,wall_connection_type_north,wall_connection_type_south,wall_connection_type_west,wall_post_bit",
         "",
         "covered_bit,height",
         "extinguished,minecraft:cardinal_direction",
@@ -3051,7 +3127,7 @@ namespace MCFunctionBlockStateRegistry {
         "",
         "torch_facing_direction",
         "minecraft:cardinal_direction,output_lit_bit,output_subtract_bit",
-        "minecraft:cardinal_direction,repeater_delay",
+        "locked,minecraft:cardinal_direction,repeater_delay",
         "minecraft:cardinal_direction,ominous,vault_state",
         "pillar_axis",
         "vine_direction_bits",

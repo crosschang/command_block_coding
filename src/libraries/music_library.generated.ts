@@ -20,110 +20,6 @@ namespace MCFunctionMusicLibrary {
 
     //% group="Registry"
     //% weight=89
-    //% blockId=mcfunction_music_track_registry_music_game_basalt_deltas
-    //% block="track music.game.basalt_deltas"
-    export function musicGameBasaltDeltas(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.basalt_deltas");
-    }
-
-    //% group="Registry"
-    //% weight=88
-    //% blockId=mcfunction_music_track_registry_music_game_creative
-    //% block="track music.game.creative"
-    export function musicGameCreative(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.creative");
-    }
-
-    //% group="Registry"
-    //% weight=87
-    //% blockId=mcfunction_music_track_registry_music_game_credits
-    //% block="track music.game.credits"
-    export function musicGameCredits(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.credits");
-    }
-
-    //% group="Registry"
-    //% weight=86
-    //% blockId=mcfunction_music_track_registry_music_game_crimson_forest
-    //% block="track music.game.crimson_forest"
-    export function musicGameCrimsonForest(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.crimson_forest");
-    }
-
-    //% group="Registry"
-    //% weight=85
-    //% blockId=mcfunction_music_track_registry_music_game_end
-    //% block="track music.game.end"
-    export function musicGameEnd(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.end");
-    }
-
-    //% group="Registry"
-    //% weight=84
-    //% blockId=mcfunction_music_track_registry_music_game_endboss
-    //% block="track music.game.endboss"
-    export function musicGameEndboss(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.endboss");
-    }
-
-    //% group="Registry"
-    //% weight=83
-    //% blockId=mcfunction_music_track_registry_music_game_frozen_peaks
-    //% block="track music.game.frozen_peaks"
-    export function musicGameFrozenPeaks(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.frozen_peaks");
-    }
-
-    //% group="Registry"
-    //% weight=82
-    //% blockId=mcfunction_music_track_registry_music_game_meadow
-    //% block="track music.game.meadow"
-    export function musicGameMeadow(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.meadow");
-    }
-
-    //% group="Registry"
-    //% weight=81
-    //% blockId=mcfunction_music_track_registry_music_game_nether
-    //% block="track music.game.nether"
-    export function musicGameNether(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.nether");
-    }
-
-    //% group="Registry"
-    //% weight=80
-    //% blockId=mcfunction_music_track_registry_music_game_nether_wastes
-    //% block="track music.game.nether_wastes"
-    export function musicGameNetherWastes(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.nether_wastes");
-    }
-
-    //% group="Registry"
-    //% weight=79
-    //% blockId=mcfunction_music_track_registry_music_game_soulsand_valley
-    //% block="track music.game.soulsand_valley"
-    export function musicGameSoulsandValley(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.soulsand_valley");
-    }
-
-    //% group="Registry"
-    //% weight=78
-    //% blockId=mcfunction_music_track_registry_music_game_swamp_music
-    //% block="track music.game.swamp_music"
-    export function musicGameSwampMusic(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.swamp_music");
-    }
-
-    //% group="Registry"
-    //% weight=77
-    //% blockId=mcfunction_music_track_registry_music_game_water
-    //% block="track music.game.water"
-    export function musicGameWater(): MCFunctionFields.MusicTrackValue {
-        return MCFunctionFields.musicTrack("music.game.water");
-    }
-
-    //% group="Registry"
-    //% weight=76
     //% blockId=mcfunction_music_track_registry_music_game_and_wild_equal_chance
     //% block="track music.game_and_wild_equal_chance"
     export function musicGameAndWildEqualChance(): MCFunctionFields.MusicTrackValue {
@@ -131,11 +27,115 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=88
     //% blockId=mcfunction_music_track_registry_music_game_and_wild_favor_game
     //% block="track music.game_and_wild_favor_game"
     export function musicGameAndWildFavorGame(): MCFunctionFields.MusicTrackValue {
         return MCFunctionFields.musicTrack("music.game_and_wild_favor_game");
+    }
+
+    //% group="Registry"
+    //% weight=87
+    //% blockId=mcfunction_music_track_registry_music_game_basalt_deltas
+    //% block="track music.game.basalt_deltas"
+    export function musicGameBasaltDeltas(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.basalt_deltas");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_music_track_registry_music_game_creative
+    //% block="track music.game.creative"
+    export function musicGameCreative(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.creative");
+    }
+
+    //% group="Registry"
+    //% weight=85
+    //% blockId=mcfunction_music_track_registry_music_game_credits
+    //% block="track music.game.credits"
+    export function musicGameCredits(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.credits");
+    }
+
+    //% group="Registry"
+    //% weight=84
+    //% blockId=mcfunction_music_track_registry_music_game_crimson_forest
+    //% block="track music.game.crimson_forest"
+    export function musicGameCrimsonForest(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.crimson_forest");
+    }
+
+    //% group="Registry"
+    //% weight=83
+    //% blockId=mcfunction_music_track_registry_music_game_end
+    //% block="track music.game.end"
+    export function musicGameEnd(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.end");
+    }
+
+    //% group="Registry"
+    //% weight=82
+    //% blockId=mcfunction_music_track_registry_music_game_endboss
+    //% block="track music.game.endboss"
+    export function musicGameEndboss(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.endboss");
+    }
+
+    //% group="Registry"
+    //% weight=81
+    //% blockId=mcfunction_music_track_registry_music_game_frozen_peaks
+    //% block="track music.game.frozen_peaks"
+    export function musicGameFrozenPeaks(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.frozen_peaks");
+    }
+
+    //% group="Registry"
+    //% weight=80
+    //% blockId=mcfunction_music_track_registry_music_game_meadow
+    //% block="track music.game.meadow"
+    export function musicGameMeadow(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.meadow");
+    }
+
+    //% group="Registry"
+    //% weight=79
+    //% blockId=mcfunction_music_track_registry_music_game_nether
+    //% block="track music.game.nether"
+    export function musicGameNether(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.nether");
+    }
+
+    //% group="Registry"
+    //% weight=78
+    //% blockId=mcfunction_music_track_registry_music_game_nether_wastes
+    //% block="track music.game.nether_wastes"
+    export function musicGameNetherWastes(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.nether_wastes");
+    }
+
+    //% group="Registry"
+    //% weight=77
+    //% blockId=mcfunction_music_track_registry_music_game_soulsand_valley
+    //% block="track music.game.soulsand_valley"
+    export function musicGameSoulsandValley(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.soulsand_valley");
+    }
+
+    //% group="Registry"
+    //% weight=76
+    //% blockId=mcfunction_music_track_registry_music_game_swamp_music
+    //% block="track music.game.swamp_music"
+    export function musicGameSwampMusic(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.swamp_music");
+    }
+
+    //% group="Registry"
+    //% weight=75
+    //% blockId=mcfunction_music_track_registry_music_game_water
+    //% block="track music.game.water"
+    export function musicGameWater(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("music.game.water");
     }
 
     //% group="Registry"
@@ -364,6 +364,14 @@ namespace MCFunctionMusicLibrary {
 
     //% group="Registry"
     //% weight=86
+    //% blockId=mcfunction_music_track_registry_record_flurry
+    //% block="track record.flurry"
+    export function recordFlurry(): MCFunctionFields.MusicTrackValue {
+        return MCFunctionFields.musicTrack("record.flurry");
+    }
+
+    //% group="Registry"
+    //% weight=85
     //% blockId=mcfunction_music_track_registry_record_lava_chicken
     //% block="track record.lava_chicken"
     export function recordLavaChicken(): MCFunctionFields.MusicTrackValue {
@@ -371,7 +379,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=84
     //% blockId=mcfunction_music_track_registry_record_mall
     //% block="track record.mall"
     export function recordMall(): MCFunctionFields.MusicTrackValue {
@@ -379,7 +387,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=83
     //% blockId=mcfunction_music_track_registry_record_mellohi
     //% block="track record.mellohi"
     export function recordMellohi(): MCFunctionFields.MusicTrackValue {
@@ -387,7 +395,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=82
     //% blockId=mcfunction_music_track_registry_record_otherside
     //% block="track record.otherside"
     export function recordOtherside(): MCFunctionFields.MusicTrackValue {
@@ -395,7 +403,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=81
     //% blockId=mcfunction_music_track_registry_record_pigstep
     //% block="track record.pigstep"
     export function recordPigstep(): MCFunctionFields.MusicTrackValue {
@@ -403,7 +411,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=80
     //% blockId=mcfunction_music_track_registry_record_precipice
     //% block="track record.precipice"
     export function recordPrecipice(): MCFunctionFields.MusicTrackValue {
@@ -411,7 +419,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=79
     //% blockId=mcfunction_music_track_registry_record_relic
     //% block="track record.relic"
     export function recordRelic(): MCFunctionFields.MusicTrackValue {
@@ -419,7 +427,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=78
     //% blockId=mcfunction_music_track_registry_record_stal
     //% block="track record.stal"
     export function recordStal(): MCFunctionFields.MusicTrackValue {
@@ -427,7 +435,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=77
     //% blockId=mcfunction_music_track_registry_record_strad
     //% block="track record.strad"
     export function recordStrad(): MCFunctionFields.MusicTrackValue {
@@ -435,7 +443,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=76
     //% blockId=mcfunction_music_track_registry_record_tears
     //% block="track record.tears"
     export function recordTears(): MCFunctionFields.MusicTrackValue {
@@ -443,7 +451,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=75
     //% blockId=mcfunction_music_track_registry_record_wait
     //% block="track record.wait"
     export function recordWait(): MCFunctionFields.MusicTrackValue {
@@ -451,7 +459,7 @@ namespace MCFunctionMusicLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=74
     //% blockId=mcfunction_music_track_registry_record_ward
     //% block="track record.ward"
     export function recordWard(): MCFunctionFields.MusicTrackValue {

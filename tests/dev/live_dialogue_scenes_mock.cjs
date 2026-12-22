@@ -56,7 +56,7 @@ function makeCode(code, deliver = () => true) {
 }
 
 async function verify() {
-    const messages = [], forms = [], timers = [], replies = [], commands = [];
+    const messages = [], forms = [], timers = [], replies = [], commands = [], timingLogs = [];
     const formContents = [];
     let receive, leave, score = 0;
     const player = { id: 'student', typeId: 'minecraft:player', isValid: true, commandPermissionLevel: 1,
@@ -69,10 +69,14 @@ async function verify() {
     const script = file => fs.readFileSync(file, 'utf8')
         .replace(/^import .*;\r?\n/gm, '').replace(/^export function /gm, 'function ');
     const receiver = script(process.argv[2]);
+    const localizerPath = path.join(path.dirname(process.argv[2]), 'localization.js');
+    const localizer = script(fs.existsSync(localizerPath) ? localizerPath :
+        path.join(root, '../ProjectSrc/CBXLiveDialogue/localization.js'));
     const executor = vm.createContext({
         system: { run() {}, afterEvents: { scriptEventReceive: { subscribe() {} } } },
         previewWeatherRevision: () => 0, recordPreviewWeather() {},
     });
+    vm.runInContext(localizer, executor);
     vm.runInContext(script(process.argv[3] ||
         path.join(root, '../ProjectSrc/CBXExecuteBridge/execution.js')), executor);
     class Form {
@@ -92,12 +96,15 @@ async function verify() {
         }
     }
     const dialogue = vm.createContext({
-        console, ActionFormData: Form, FormCancelationReason: { UserBusy: 'busy' },
+        console: { warn: line => timingLogs.push(line) },
+        ActionFormData: Form, FormCancelationReason: { UserBusy: 'busy' },
         CommandPermissionLevel: { GameDirectors: 1 },
-        system: { runTimeout(handler, ticks) { if (ticks !== 2400) timers.push(handler); },
+        system: { currentTick: 0,
+            runTimeout(handler, ticks) { if (ticks !== 2400) timers.push([handler, ticks]); },
             afterEvents: { scriptEventReceive: { subscribe(handler) { receive = handler; } } } },
         world: { afterEvents: { playerLeave: { subscribe(handler) { leave = handler; } } } },
     });
+    vm.runInContext(localizer, dialogue);
     vm.runInContext(receiver, dialogue);
     const npc = { isValid: true, typeId: 'minecraft:npc', nameTag: '이름표',
         getComponent(type) {
@@ -116,12 +123,15 @@ async function verify() {
     });
     const deliver = line => {
         const [, id, data] = /^scriptevent (\S+) (.+)$/.exec(line);
+        dialogue.system.currentTick++;
         receive({ id, message: data, sourceEntity: player });
         return true;
     };
     const flush = async () => {
         while (timers.length) {
-            timers.shift()();
+            const [handler, ticks] = timers.shift();
+            dialogue.system.currentTick += ticks;
+            handler();
             await new Promise(resolve => setImmediate(resolve));
         }
     };
@@ -157,12 +167,33 @@ async function verify() {
     replies.push({ canceled: true });
     makeCode(linkedDialogue, deliver);
     await flush();
-    assert.equal(forms.at(-1)[0], '§0§rminecraft:npc');
+    assert.equal(forms.at(-1)[0], '§0§rminecraft:\nnpc');
     npc.typeId = 'school:quest_guide';
     replies.push({ canceled: true });
     makeCode(linkedDialogue, deliver);
     await flush();
-    assert.equal(forms.at(-1)[0], '§0§rschool:quest_guide');
+    assert.equal(forms.at(-1)[0], '§0§rschool:\nquest_g…');
+    assert.equal(timingLogs.length, 0);
+    receive({ id: 'cbxlivedialogue:timing', message: 'on', sourceEntity: player });
+    npc.nameTag = '마을 안내원 테스트 긴 이름';
+    replies.push({ canceled: true, cancelationReason: 'busy' }, { selection: 0 }, { canceled: true });
+    makeCode(linkedDialogue, deliver);
+    await flush();
+    assert.deepEqual(forms.slice(-3).map(([title]) => title), Array(3).fill('§0§r마을 안내원\n테스트 긴…'));
+    assert.equal(npc.nameTag, '마을 안내원 테스트 긴 이름');
+    const [, begin, commit, ready, show] = /begin=(\d+) commit=(\d+) ready=(\d+) show=(\d+)/.exec(timingLogs[0]);
+    assert(+begin < +commit);
+    assert(+commit <= +ready);
+    assert.equal(+show - +ready, 30);
+    assert(timingLogs.some(line => line.includes('result=UserBusy attempt=1')));
+    assert(timingLogs.some(line => line.includes('scene=village attempt=2')));
+    receive({ id: 'cbxlivedialogue:timing', message: 'off', sourceEntity: player });
+    npc.nameTag = 'Forest Welcome Guide for Visitors';
+    replies.push({ canceled: true });
+    makeCode(linkedDialogue, deliver);
+    await flush();
+    assert.equal(forms.at(-1)[0], '§0§rForest\nWelcome…');
+    assert(!messages.at(-2).includes('begin='));
     linkedTargets = [npc, { ...npc }];
     const linkedCount = forms.length;
     makeCode(linkedDialogue, deliver);
@@ -227,6 +258,20 @@ async function verify() {
     await flush();
     assert.equal(forms.length, shown);
     assert(messages.some(line => line.includes("REJECTED") && line.includes("BUTTON_LIMIT choices")));
+    for (const [locale, title, button, fallback] of [
+        ['ko_KR', 'CBX 팝업 시험', '확인', '[번역 없음: lesson.name]'],
+        ['en_US', 'CBX Popup Test', 'OK', '[Missing translation: lesson.name]'],
+        ['ja_JP', 'CBX ポップアップテスト', '確認', '[翻訳なし: lesson.name]'],
+    ]) {
+        player.clientSystemInfo = { locale };
+        replies.push({ canceled: true });
+        deliver('scriptevent cbxlivedialogue:probe run');
+        await flush();
+        assert.deepEqual(forms.at(-1), [title, [button]]);
+        const render = dialogue.prepareText({ rawtext: [{ translate: 'lesson.name' }] }, () => undefined);
+        assert.equal(render(player), fallback);
+    }
+    delete player.clientSystemInfo;
     leave({ playerId: player.id });
 
     const missing = makeCode(author('이동', 'unknown'));

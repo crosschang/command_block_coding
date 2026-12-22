@@ -468,6 +468,14 @@ namespace MCFunctionFamilyLibrary {
 
     //% group="Registry"
     //% weight=73
+    //% blockId=mcfunction_family_registry_frostbite
+    //% block="family frostbite"
+    export function frostbite(): string {
+        return "frostbite";
+    }
+
+    //% group="Registry"
+    //% weight=72
     //% blockId=mcfunction_family_registry_ghast
     //% block="family ghast"
     export function ghast(): string {
@@ -475,7 +483,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=71
     //% blockId=mcfunction_family_registry_goat
     //% block="family goat"
     export function goat(): string {
@@ -483,7 +491,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=70
     //% blockId=mcfunction_family_registry_guardian
     //% block="family guardian"
     export function guardian(): string {
@@ -491,7 +499,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=69
     //% blockId=mcfunction_family_registry_guardian_elder
     //% block="family guardian_elder"
     export function guardianElder(): string {
@@ -499,7 +507,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=68
     //% blockId=mcfunction_family_registry_happy_ghast
     //% block="family happy_ghast"
     export function happyGhast(): string {
@@ -507,7 +515,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=67
     //% blockId=mcfunction_family_registry_hoglin
     //% block="family hoglin"
     export function hoglin(): string {
@@ -515,7 +523,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=66
     //% blockId=mcfunction_family_registry_hoglin_adult
     //% block="family hoglin_adult"
     export function hoglinAdult(): string {
@@ -523,7 +531,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=65
     //% blockId=mcfunction_family_registry_hoglin_baby
     //% block="family hoglin_baby"
     export function hoglinBaby(): string {
@@ -531,7 +539,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=64
     //% blockId=mcfunction_family_registry_hoglin_huntable
     //% block="family hoglin_huntable"
     export function hoglinHuntable(): string {
@@ -539,7 +547,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=63
     //% blockId=mcfunction_family_registry_horse
     //% block="family horse"
     export function horse(): string {
@@ -547,7 +555,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=62
     //% blockId=mcfunction_family_registry_husk
     //% block="family husk"
     export function husk(): string {
@@ -555,7 +563,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=61
     //% blockId=mcfunction_family_registry_husk_rider
     //% block="family husk_rider"
     export function huskRider(): string {
@@ -563,7 +571,15 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=60
+    //% blockId=mcfunction_family_registry_ice_ball
+    //% block="family ice_ball"
+    export function iceBall(): string {
+        return "ice_ball";
+    }
+
+    //% group="Registry"
+    //% weight=59
     //% blockId=mcfunction_family_registry_illager
     //% block="family illager"
     export function illager(): string {
@@ -571,7 +587,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_family_registry_inanimate
     //% block="family inanimate"
     export function inanimate(): string {
@@ -579,7 +595,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_family_registry_irongolem
     //% block="family irongolem"
     export function irongolem(): string {
@@ -587,7 +603,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=56
     //% blockId=mcfunction_family_registry_leatherworker
     //% block="family leatherworker"
     export function leatherworker(): string {
@@ -595,7 +611,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=55
     //% blockId=mcfunction_family_registry_librarian
     //% block="family librarian"
     export function librarian(): string {
@@ -603,7 +619,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=54
     //% blockId=mcfunction_family_registry_lightning
     //% block="family lightning"
     export function lightning(): string {
@@ -611,7 +627,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=53
     //% blockId=mcfunction_family_registry_lingering_potion
     //% block="family lingering_potion"
     export function lingeringPotion(): string {
@@ -619,7 +635,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=52
     //% blockId=mcfunction_family_registry_llama
     //% block="family llama"
     export function llama(): string {
@@ -627,7 +643,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=51
     //% blockId=mcfunction_family_registry_llama_spit
     //% block="family llama_spit"
     export function llamaSpit(): string {
@@ -635,7 +651,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_family_registry_magmacube
     //% block="family magmacube"
     export function magmacube(): string {
@@ -643,7 +659,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_family_registry_minecart
     //% block="family minecart"
     export function minecart(): string {
@@ -651,7 +667,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_family_registry_mob
     //% block="family mob"
     export function mob(): string {
@@ -659,7 +675,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_family_registry_monster
     //% block="family monster"
     export function monster(): string {
@@ -667,7 +683,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_family_registry_mule
     //% block="family mule"
     export function mule(): string {
@@ -675,7 +691,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_family_registry_mushroomcow
     //% block="family mushroomcow"
     export function mushroomcow(): string {
@@ -683,7 +699,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_family_registry_nautilus
     //% block="family nautilus"
     export function nautilus(): string {
@@ -691,7 +707,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_family_registry_nitwit
     //% block="family nitwit"
     export function nitwit(): string {
@@ -699,7 +715,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_family_registry_npc
     //% block="family npc"
     export function npc(): string {
@@ -707,7 +723,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_family_registry_ocelot
     //% block="family ocelot"
     export function ocelot(): string {
@@ -715,7 +731,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_family_registry_pacified
     //% block="family pacified"
     export function pacified(): string {
@@ -723,7 +739,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_family_registry_panda
     //% block="family panda"
     export function panda(): string {
@@ -731,7 +747,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_family_registry_panda_aggressive
     //% block="family panda_aggressive"
     export function pandaAggressive(): string {
@@ -739,7 +755,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_family_registry_parched
     //% block="family parched"
     export function parched(): string {
@@ -747,7 +763,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_family_registry_parrot_tame
     //% block="family parrot_tame"
     export function parrotTame(): string {
@@ -755,7 +771,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_family_registry_parrot_wild
     //% block="family parrot_wild"
     export function parrotWild(): string {
@@ -763,7 +779,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=74
     //% blockId=mcfunction_family_registry_peasant
     //% block="family peasant"
     export function peasant(): string {
@@ -771,7 +787,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_family_registry_phantom
     //% block="family phantom"
     export function phantom(): string {
@@ -779,7 +795,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_family_registry_pig
     //% block="family pig"
     export function pig(): string {
@@ -787,7 +803,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_family_registry_piglin
     //% block="family piglin"
     export function piglin(): string {
@@ -795,7 +811,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_family_registry_piglin_brute
     //% block="family piglin_brute"
     export function piglinBrute(): string {
@@ -803,7 +819,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_family_registry_piglin_hunter
     //% block="family piglin_hunter"
     export function piglinHunter(): string {
@@ -811,7 +827,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=68
     //% blockId=mcfunction_family_registry_pillager
     //% block="family pillager"
     export function pillager(): string {
@@ -819,7 +835,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=67
     //% blockId=mcfunction_family_registry_player
     //% block="family player"
     export function player(): string {
@@ -827,7 +843,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=66
     //% blockId=mcfunction_family_registry_polarbear
     //% block="family polarbear"
     export function polarbear(): string {
@@ -835,7 +851,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=65
     //% blockId=mcfunction_family_registry_priest
     //% block="family priest"
     export function priest(): string {
@@ -843,7 +859,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=64
     //% blockId=mcfunction_family_registry_projectile
     //% block="family projectile"
     export function projectile(): string {
@@ -851,7 +867,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=63
     //% blockId=mcfunction_family_registry_pufferfish
     //% block="family pufferfish"
     export function pufferfish(): string {
@@ -859,7 +875,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=62
     //% blockId=mcfunction_family_registry_rabbit
     //% block="family rabbit"
     export function rabbit(): string {
@@ -867,7 +883,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=61
     //% blockId=mcfunction_family_registry_ravager
     //% block="family ravager"
     export function ravager(): string {
@@ -875,7 +891,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=60
     //% blockId=mcfunction_family_registry_salmon
     //% block="family salmon"
     export function salmon(): string {
@@ -883,7 +899,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=59
     //% blockId=mcfunction_family_registry_sheep
     //% block="family sheep"
     export function sheep(): string {
@@ -891,7 +907,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_family_registry_shepherd
     //% block="family shepherd"
     export function shepherd(): string {
@@ -899,7 +915,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_family_registry_shulker
     //% block="family shulker"
     export function shulker(): string {
@@ -907,7 +923,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=56
     //% blockId=mcfunction_family_registry_shulker_bullet
     //% block="family shulker_bullet"
     export function shulkerBullet(): string {
@@ -915,7 +931,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=55
     //% blockId=mcfunction_family_registry_silverfish
     //% block="family silverfish"
     export function silverfish(): string {
@@ -923,7 +939,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=54
     //% blockId=mcfunction_family_registry_skeleton
     //% block="family skeleton"
     export function skeleton(): string {
@@ -931,7 +947,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=53
     //% blockId=mcfunction_family_registry_skeletonhorse
     //% block="family skeletonhorse"
     export function skeletonhorse(): string {
@@ -939,7 +955,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=52
     //% blockId=mcfunction_family_registry_slime
     //% block="family slime"
     export function slime(): string {
@@ -947,7 +963,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=51
     //% blockId=mcfunction_family_registry_small_fireball
     //% block="family small_fireball"
     export function smallFireball(): string {
@@ -955,7 +971,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_family_registry_sniffer
     //% block="family sniffer"
     export function sniffer(): string {
@@ -963,7 +979,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_family_registry_snowball
     //% block="family snowball"
     export function snowball(): string {
@@ -971,7 +987,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_family_registry_snowgolem
     //% block="family snowgolem"
     export function snowgolem(): string {
@@ -979,7 +995,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_family_registry_spider
     //% block="family spider"
     export function spider(): string {
@@ -987,7 +1003,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_family_registry_splash_potion
     //% block="family splash_potion"
     export function splashPotion(): string {
@@ -995,7 +1011,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_family_registry_squid
     //% block="family squid"
     export function squid(): string {
@@ -1003,7 +1019,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_family_registry_stone_mason
     //% block="family stone_mason"
     export function stoneMason(): string {
@@ -1011,7 +1027,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_family_registry_stray
     //% block="family stray"
     export function stray(): string {
@@ -1019,7 +1035,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_family_registry_strider
     //% block="family strider"
     export function strider(): string {
@@ -1027,7 +1043,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_family_registry_strider_adult
     //% block="family strider_adult"
     export function striderAdult(): string {
@@ -1035,7 +1051,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_family_registry_strider_baby
     //% block="family strider_baby"
     export function striderBaby(): string {
@@ -1043,7 +1059,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_family_registry_sulfur_cube
     //% block="family sulfur_cube"
     export function sulfurCube(): string {
@@ -1051,7 +1067,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_family_registry_tadpole
     //% block="family tadpole"
     export function tadpole(): string {
@@ -1059,7 +1075,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_family_registry_thrown_trident
     //% block="family thrown_trident"
     export function thrownTrident(): string {
@@ -1067,7 +1083,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_family_registry_tnt
     //% block="family tnt"
     export function tnt(): string {
@@ -1075,7 +1091,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_family_registry_toolsmith
     //% block="family toolsmith"
     export function toolsmith(): string {
@@ -1083,7 +1099,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=74
     //% blockId=mcfunction_family_registry_trader_llama
     //% block="family trader_llama"
     export function traderLlama(): string {
@@ -1091,7 +1107,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_family_registry_tripodcamera
     //% block="family tripodcamera"
     export function tripodcamera(): string {
@@ -1099,7 +1115,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_family_registry_tropicalfish
     //% block="family tropicalfish"
     export function tropicalfish(): string {
@@ -1107,7 +1123,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_family_registry_turtle
     //% block="family turtle"
     export function turtle(): string {
@@ -1115,7 +1131,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_family_registry_undead
     //% block="family undead"
     export function undead(): string {
@@ -1123,7 +1139,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_family_registry_unskilled
     //% block="family unskilled"
     export function unskilled(): string {
@@ -1131,7 +1147,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=68
     //% blockId=mcfunction_family_registry_vex
     //% block="family vex"
     export function vex(): string {
@@ -1139,7 +1155,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=67
     //% blockId=mcfunction_family_registry_villager
     //% block="family villager"
     export function villager(): string {
@@ -1147,7 +1163,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=66
     //% blockId=mcfunction_family_registry_vindicator
     //% block="family vindicator"
     export function vindicator(): string {
@@ -1155,7 +1171,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=65
     //% blockId=mcfunction_family_registry_wandering_trader
     //% block="family wandering_trader"
     export function wanderingTrader(): string {
@@ -1163,7 +1179,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=64
     //% blockId=mcfunction_family_registry_wandering_trader_despawning
     //% block="family wandering_trader_despawning"
     export function wanderingTraderDespawning(): string {
@@ -1171,7 +1187,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=63
     //% blockId=mcfunction_family_registry_warden
     //% block="family warden"
     export function warden(): string {
@@ -1179,7 +1195,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=62
     //% blockId=mcfunction_family_registry_weaponsmith
     //% block="family weaponsmith"
     export function weaponsmith(): string {
@@ -1187,7 +1203,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=61
     //% blockId=mcfunction_family_registry_wind_charge
     //% block="family wind_charge"
     export function windCharge(): string {
@@ -1195,7 +1211,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=60
     //% blockId=mcfunction_family_registry_wind_charge_projectile
     //% block="family wind_charge_projectile"
     export function windChargeProjectile(): string {
@@ -1203,7 +1219,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=59
     //% blockId=mcfunction_family_registry_witch
     //% block="family witch"
     export function witch(): string {
@@ -1211,7 +1227,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_family_registry_wither
     //% block="family wither"
     export function wither(): string {
@@ -1219,7 +1235,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_family_registry_wither_skull
     //% block="family wither_skull"
     export function witherSkull(): string {
@@ -1227,7 +1243,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=56
     //% blockId=mcfunction_family_registry_wither_skull_dangerous
     //% block="family wither_skull_dangerous"
     export function witherSkullDangerous(): string {
@@ -1235,7 +1251,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=55
     //% blockId=mcfunction_family_registry_wolf
     //% block="family wolf"
     export function wolf(): string {
@@ -1243,7 +1259,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=54
     //% blockId=mcfunction_family_registry_xp_bottle
     //% block="family xp_bottle"
     export function xpBottle(): string {
@@ -1251,7 +1267,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=53
     //% blockId=mcfunction_family_registry_zoglin
     //% block="family zoglin"
     export function zoglin(): string {
@@ -1259,7 +1275,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=52
     //% blockId=mcfunction_family_registry_zoglin_adult
     //% block="family zoglin_adult"
     export function zoglinAdult(): string {
@@ -1267,7 +1283,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=51
     //% blockId=mcfunction_family_registry_zoglin_baby
     //% block="family zoglin_baby"
     export function zoglinBaby(): string {
@@ -1275,7 +1291,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_family_registry_zombie
     //% block="family zombie"
     export function zombie(): string {
@@ -1283,7 +1299,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_family_registry_zombie_nautilus
     //% block="family zombie_nautilus"
     export function zombieNautilus(): string {
@@ -1291,7 +1307,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_family_registry_zombie_pigman
     //% block="family zombie_pigman"
     export function zombiePigman(): string {
@@ -1299,7 +1315,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_family_registry_zombie_rider
     //% block="family zombie_rider"
     export function zombieRider(): string {
@@ -1307,7 +1323,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_family_registry_zombie_villager
     //% block="family zombie_villager"
     export function zombieVillager(): string {
@@ -1315,7 +1331,7 @@ namespace MCFunctionFamilyLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_family_registry_zombiehorse
     //% block="family zombiehorse"
     export function zombiehorse(): string {

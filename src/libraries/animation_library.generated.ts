@@ -1,5 +1,5 @@
 /** AUTO-GENERATED: original block IDs preserved; grouping derived from Mojang vanilla client_entity references. */
-//% groups='["Direct Input","Creeper","Agent","Allay","Armadillo","Armor Stand","Arrow","Axolotl","Bat","Bee","Blaze","Breeze","Camel","Cat","Chicken","Cod","Copper Golem","Cow","Creaking","Dolphin","Drowned","Ender Crystal","Ender Dragon","Enderman","Endermite","Evocation Fang","Evocation Illager","Fireworks Rocket","Fox","Frog","Ghast","Goat","Happy Ghast","Player","Iron Golem","Llama Spit","Llama","Magma Cube","Mooshroom","Npc","Ocelot","Panda","Parrot","Phantom","Pig","Piglin","Pillager","Polar Bear","Pufferfish","Rabbit","Ravager","Salmon","Sheep","Shulker Bullet","Shulker","Silverfish","Skeleton","Sniffer","Snow Golem","Strider","Sulfur Cube","Tadpole","Tripod Camera","Tropicalfish","Turtle","Vex","Villager V2","Vindicator","Warden","Witch","Wither","Wither Skeleton","Wolf","Shared / Common","Unmapped"]'
+//% groups='["Direct Input","Creeper","Agent","Allay","Armadillo","Armor Stand","Arrow","Axolotl","Bat","Bee","Blaze","Breeze","Camel","Cat","Chicken","Cod","Copper Golem","Cow","Creaking","Dolphin","Drowned","Ender Crystal","Ender Dragon","Enderman","Endermite","Evocation Fang","Evocation Illager","Fireworks Rocket","Fox","Frog","Ghast","Goat","Happy Ghast","Player","Iron Golem","Llama Spit","Llama","Magma Cube","Mooshroom","Npc","Ocelot","Panda","Parrot","Phantom","Pig","Piglin","Pillager","Polar Bear","Pufferfish","Rabbit","Ravager","Salmon","Sheep","Shulker Bullet","Shulker","Silverfish","Skeleton","Sniffer","Snow Golem","Strider","Sulfur Cube","Tadpole","Tripod Camera","Tropicalfish","Turtle","Vex","Villager V2","Vindicator","Warden","Witch","Wither","Wither Skeleton","Wolf","Frostbite","Shared / Common","Unmapped"]'
 namespace MCFunctionAnimationLibrary {
     //% group="Creeper" weight=90
     //% blockId=mcfunction_animation_reference_creeper_swelling
@@ -955,7 +955,7 @@ namespace MCFunctionAnimationLibrary {
     export function animationReactTorso2(): AnimationValue {
         return new AnimationValue("animation.react_torso_2");
     }
-    //% group="Drowned" weight=50
+    //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_drowned_attack_rotations
     //% block="animation.drowned.attack.rotations"
     export function animationDrownedAttackRotations(): AnimationValue {
@@ -3217,6 +3217,42 @@ namespace MCFunctionAnimationLibrary {
     export function animationZombieBabyAttackBareHand(): AnimationValue {
         return new AnimationValue("animation.zombie.baby_attack_bare_hand");
     }
+    //% group="Cat" weight=50
+    //% blockId=mcfunction_animation_reference_cat_baby_sneak
+    //% block="animation.cat.baby_sneak"
+    export function animationCatBabySneak(): AnimationValue {
+        return new AnimationValue("animation.cat.baby_sneak");
+    }
+    //% group="Cat" weight=50
+    //% blockId=mcfunction_animation_reference_cat_baby_sprint
+    //% block="animation.cat.baby_sprint"
+    export function animationCatBabySprint(): AnimationValue {
+        return new AnimationValue("animation.cat.baby_sprint");
+    }
+    //% group="Cat" weight=50
+    //% blockId=mcfunction_animation_reference_cat_baby_walk
+    //% block="animation.cat.baby_walk"
+    export function animationCatBabyWalk(): AnimationValue {
+        return new AnimationValue("animation.cat.baby_walk");
+    }
+    //% group="Frostbite" weight=50
+    //% blockId=mcfunction_animation_reference_frostbite_arms_idle
+    //% block="animation.frostbite.arms_idle"
+    export function animationFrostbiteArmsIdle(): AnimationValue {
+        return new AnimationValue("animation.frostbite.arms_idle");
+    }
+    //% group="Frostbite" weight=50
+    //% blockId=mcfunction_animation_reference_frostbite_baby_arms_idle
+    //% block="animation.frostbite.baby_arms_idle"
+    export function animationFrostbiteBabyArmsIdle(): AnimationValue {
+        return new AnimationValue("animation.frostbite.baby_arms_idle");
+    }
+    //% group="Sheep" weight=50
+    //% blockId=mcfunction_animation_reference_sheep_baby_grazing
+    //% block="animation.sheep.baby_grazing"
+    export function animationSheepBabyGrazing(): AnimationValue {
+        return new AnimationValue("animation.sheep.baby_grazing");
+    }
 }
 /** Backward-compatibility: old controller APIs and block IDs stay callable, but are hidden from the new toolbox. */
 namespace MCFunctionAnimationLibrary {
@@ -4294,10 +4330,16 @@ namespace MCFunctionAnimationLibrary {
     export function animationControllerZombieSwimming(): ControllerValue {
         return new ControllerValue("controller.animation.zombie.swimming");
     }
+    //% blockHidden=true
+    //% blockId=mcfunction_animation_controller_reference_frostbite_attack
+    //% block="controller.animation.frostbite.attack"
+    export function animationControllerFrostbiteAttack(): ControllerValue {
+        return new ControllerValue("controller.animation.frostbite.attack");
+    }
 }
 
 /** Separate MakeCode category for official animation controllers. */
-//% groups='["Direct Input","Creeper","Agent","Allay","Armadillo","Armor Stand","Axolotl","Bat","Bee","Blaze","Breeze","Camel Husk","Camel","Cat","Copper Golem","Creaking","Dolphin","Drowned","Enderman","Endermite","Evocation Illager","Fox","Frog","Ghast","Happy Ghast","Hoglin","Iron Golem","Llama","Magma Cube","Mooshroom","Ocelot","Panda","Parrot","Player","Phantom","Pillager","Polar Bear","Rabbit","Ravager","Sheep","Shulker","Silverfish","Sniffer","Snow Golem","Sulfur Cube","Tadpole","Tripod Camera","Turtle","Vex","Villager V2","Villager","Vindicator","Warden","Witch","Wither","Wither Skeleton","Wolf","Shared / Common","Unmapped"]'
+//% groups='["Direct Input","Creeper","Agent","Allay","Armadillo","Armor Stand","Axolotl","Bat","Bee","Blaze","Breeze","Camel Husk","Camel","Cat","Copper Golem","Creaking","Dolphin","Drowned","Enderman","Endermite","Evocation Illager","Fox","Frog","Ghast","Happy Ghast","Hoglin","Iron Golem","Llama","Magma Cube","Mooshroom","Ocelot","Panda","Parrot","Player","Phantom","Pillager","Polar Bear","Rabbit","Ravager","Sheep","Shulker","Silverfish","Sniffer","Snow Golem","Sulfur Cube","Tadpole","Tripod Camera","Turtle","Vex","Villager V2","Villager","Vindicator","Warden","Witch","Wither","Wither Skeleton","Wolf","Frostbite","Shared / Common","Unmapped"]'
 namespace MCFunctionAnimationControllerLibrary {
     //% group="Creeper" weight=90
     //% blockId=mcfunction_animation_controller_library_creeper_swelling
@@ -5372,5 +5414,11 @@ namespace MCFunctionAnimationControllerLibrary {
     //% block="controller.animation.zombie.swimming"
     export function animationControllerZombieSwimming(): MCFunctionAnimationLibrary.ControllerValue {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.zombie.swimming");
+    }
+    //% group="Frostbite" weight=50
+    //% blockId=mcfunction_animation_controller_library_frostbite_attack
+    //% block="controller.animation.frostbite.attack"
+    export function animationControllerFrostbiteAttack(): MCFunctionAnimationLibrary.ControllerValue {
+        return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.frostbite.attack");
     }
 }

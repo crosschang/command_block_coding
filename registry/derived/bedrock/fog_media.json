@@ -373,6 +373,20 @@
         "air"
       ]
     },
+    "minecraft:fog_ice_caves": {
+      "id": "minecraft:fog_ice_caves",
+      "distance": [
+        "air",
+        "weather",
+        "water"
+      ],
+      "volumetric": [
+        "air"
+      ],
+      "volumetricScattering": [
+        "air"
+      ]
+    },
     "minecraft:fog_ice_mountains": {
       "id": "minecraft:fog_ice_mountains",
       "distance": [

@@ -9,7 +9,7 @@
  */
 
 //% color="#E67E22" weight=83 icon="\uf0e7" block="EVENT"
-//% groups='["Direct Input","Allay","Armadillo","Arrow","Axolotl","Bee","Blaze","Boat","Bogged","Breeze","Camel","Camel Husk","Cat","Cave Spider","Chest Boat","Chicken","Command Block Minecart","Copper Golem","Cow","Creaking","Creeper","Dolphin","Donkey","Drowned","Egg","Ender Crystal","Ender Dragon","Ender Pearl","Enderman","Evocation Illager","Fireball","Fishing Hook","Fox","Frog","Glow Squid","Goat","Guardian","Happy Ghast","Hoglin","Hopper Minecart","Horse","Husk","Iron Golem","Llama","Magma Cube","Mooshroom","Mule","Nautilus","Ocelot","Panda","Parched","Parrot","Pig","Piglin","Piglin Brute","Pillager","Player","Polar Bear","Pufferfish","Rabbit","Ravager","Salmon","Sheep","Shulker","Silverfish","Skeleton","Skeleton Horse","Slime","Sniffer","Snow Golem","Spider","Squid","Stray","Strider","Sulfur Cube","Tadpole","Tnt","Tnt Minecart","Trader Llama","Tropicalfish","Turtle","Vex","Villager","Villager V2","Vindicator","Wandering Trader","Warden","Witch","Wither","Wither Skeleton","Wither Skull","Wither Skull Dangerous","Wolf","Zoglin","Zombie","Zombie Horse","Zombie Nautilus","Zombie Pigman","Zombie Villager","Zombie Villager V2"]'
+//% groups='["Direct Input","Allay","Armadillo","Arrow","Axolotl","Bee","Blaze","Boat","Bogged","Breeze","Camel","Camel Husk","Cat","Cave Spider","Chest Boat","Chicken","Command Block Minecart","Copper Golem","Cow","Creaking","Creeper","Dolphin","Donkey","Drowned","Egg","Ender Crystal","Ender Dragon","Ender Pearl","Enderman","Evocation Illager","Fireball","Fishing Hook","Fox","Frog","Frostbite","Glow Squid","Goat","Guardian","Happy Ghast","Hoglin","Hopper Minecart","Horse","Husk","Iron Golem","Llama","Magma Cube","Mooshroom","Mule","Nautilus","Ocelot","Panda","Parched","Parrot","Pig","Piglin","Piglin Brute","Pillager","Player","Polar Bear","Pufferfish","Rabbit","Ravager","Salmon","Sheep","Shulker","Silverfish","Skeleton","Skeleton Horse","Slime","Sniffer","Snow Golem","Spider","Squid","Stray","Strider","Sulfur Cube","Tadpole","Tnt","Tnt Minecart","Trader Llama","Tropicalfish","Turtle","Vex","Villager","Villager V2","Vindicator","Wandering Trader","Warden","Witch","Wither","Wither Skeleton","Wither Skull","Wither Skull Dangerous","Wolf","Zoglin","Zombie","Zombie Horse","Zombie Nautilus","Zombie Pigman","Zombie Villager","Zombie Villager V2"]'
 namespace MCFunctionEntityEventLibrary {
 
     //% group="Direct Input"
@@ -1600,6 +1600,14 @@ namespace MCFunctionEntityEventLibrary {
 
     //% group="Drowned"
     //% weight=83
+    //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_convert_to_zombie
+    //% block="drowned event minecraft:convert_to_zombie"
+    export function drownedConvertToZombie(): string {
+        return "minecraft:convert_to_zombie";
+    }
+
+    //% group="Drowned"
+    //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_entity_born
     //% block="drowned event minecraft:entity_born"
     export function drownedEntityBorn(): string {
@@ -1607,7 +1615,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Drowned"
-    //% weight=82
+    //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_entity_spawned
     //% block="drowned event minecraft:entity_spawned"
     export function drownedEntitySpawned(): string {
@@ -1615,7 +1623,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Drowned"
-    //% weight=81
+    //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_has_target
     //% block="drowned event minecraft:has_target"
     export function drownedHasTarget(): string {
@@ -1623,7 +1631,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Drowned"
-    //% weight=80
+    //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_lost_target
     //% block="drowned event minecraft:lost_target"
     export function drownedLostTarget(): string {
@@ -1631,7 +1639,23 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Drowned"
-    //% weight=79
+    //% weight=78
+    //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_start_transforming_into_zombie
+    //% block="drowned event minecraft:start_transforming_into_zombie"
+    export function drownedStartTransformingIntoZombie(): string {
+        return "minecraft:start_transforming_into_zombie";
+    }
+
+    //% group="Drowned"
+    //% weight=77
+    //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_stop_transforming
+    //% block="drowned event minecraft:stop_transforming"
+    export function drownedStopTransforming(): string {
+        return "minecraft:stop_transforming";
+    }
+
+    //% group="Drowned"
+    //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_switch_to_melee
     //% block="drowned event minecraft:switch_to_melee"
     export function drownedSwitchToMelee(): string {
@@ -1639,7 +1663,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Drowned"
-    //% weight=78
+    //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_switch_to_ranged
     //% block="drowned event minecraft:switch_to_ranged"
     export function drownedSwitchToRanged(): string {
@@ -1956,6 +1980,126 @@ namespace MCFunctionEntityEventLibrary {
     //% block="frog event spawn_warm"
     export function frogSpawnWarm(): string {
         return "spawn_warm";
+    }
+
+    //% group="Frostbite"
+    //% weight=90
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_adult
+    //% block="frostbite event minecraft:as_adult"
+    export function frostbiteAsAdult(): string {
+        return "minecraft:as_adult";
+    }
+
+    //% group="Frostbite"
+    //% weight=89
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_baby
+    //% block="frostbite event minecraft:as_baby"
+    export function frostbiteAsBaby(): string {
+        return "minecraft:as_baby";
+    }
+
+    //% group="Frostbite"
+    //% weight=88
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_baby_jockey
+    //% block="frostbite event minecraft:as_baby_jockey"
+    export function frostbiteAsBabyJockey(): string {
+        return "minecraft:as_baby_jockey";
+    }
+
+    //% group="Frostbite"
+    //% weight=87
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_ranged_adult
+    //% block="frostbite event minecraft:as_ranged_adult"
+    export function frostbiteAsRangedAdult(): string {
+        return "minecraft:as_ranged_adult";
+    }
+
+    //% group="Frostbite"
+    //% weight=86
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_ranged_baby
+    //% block="frostbite event minecraft:as_ranged_baby"
+    export function frostbiteAsRangedBaby(): string {
+        return "minecraft:as_ranged_baby";
+    }
+
+    //% group="Frostbite"
+    //% weight=85
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_ranged_baby_jockey
+    //% block="frostbite event minecraft:as_ranged_baby_jockey"
+    export function frostbiteAsRangedBabyJockey(): string {
+        return "minecraft:as_ranged_baby_jockey";
+    }
+
+    //% group="Frostbite"
+    //% weight=84
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_convert_to_zombie
+    //% block="frostbite event minecraft:convert_to_zombie"
+    export function frostbiteConvertToZombie(): string {
+        return "minecraft:convert_to_zombie";
+    }
+
+    //% group="Frostbite"
+    //% weight=83
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_disable_mode_switcher
+    //% block="frostbite event minecraft:disable_mode_switcher"
+    export function frostbiteDisableModeSwitcher(): string {
+        return "minecraft:disable_mode_switcher";
+    }
+
+    //% group="Frostbite"
+    //% weight=82
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_enable_mode_switcher
+    //% block="frostbite event minecraft:enable_mode_switcher"
+    export function frostbiteEnableModeSwitcher(): string {
+        return "minecraft:enable_mode_switcher";
+    }
+
+    //% group="Frostbite"
+    //% weight=81
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_entity_born
+    //% block="frostbite event minecraft:entity_born"
+    export function frostbiteEntityBorn(): string {
+        return "minecraft:entity_born";
+    }
+
+    //% group="Frostbite"
+    //% weight=80
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_entity_spawned
+    //% block="frostbite event minecraft:entity_spawned"
+    export function frostbiteEntitySpawned(): string {
+        return "minecraft:entity_spawned";
+    }
+
+    //% group="Frostbite"
+    //% weight=79
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_start_transforming_into_zombie
+    //% block="frostbite event minecraft:start_transforming_into_zombie"
+    export function frostbiteStartTransformingIntoZombie(): string {
+        return "minecraft:start_transforming_into_zombie";
+    }
+
+    //% group="Frostbite"
+    //% weight=78
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_stop_transforming
+    //% block="frostbite event minecraft:stop_transforming"
+    export function frostbiteStopTransforming(): string {
+        return "minecraft:stop_transforming";
+    }
+
+    //% group="Frostbite"
+    //% weight=77
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_switch_to_melee
+    //% block="frostbite event minecraft:switch_to_melee"
+    export function frostbiteSwitchToMelee(): string {
+        return "minecraft:switch_to_melee";
+    }
+
+    //% group="Frostbite"
+    //% weight=76
+    //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_switch_to_ranged
+    //% block="frostbite event minecraft:switch_to_ranged"
+    export function frostbiteSwitchToRanged(): string {
+        return "minecraft:switch_to_ranged";
     }
 
     //% group="Glow Squid"
@@ -2432,6 +2576,14 @@ namespace MCFunctionEntityEventLibrary {
 
     //% group="Husk"
     //% weight=87
+    //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_convert_to_frostbite
+    //% block="husk event minecraft:convert_to_frostbite"
+    export function huskConvertToFrostbite(): string {
+        return "minecraft:convert_to_frostbite";
+    }
+
+    //% group="Husk"
+    //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_convert_to_zombie
     //% block="husk event minecraft:convert_to_zombie"
     export function huskConvertToZombie(): string {
@@ -2439,7 +2591,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Husk"
-    //% weight=86
+    //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_entity_born
     //% block="husk event minecraft:entity_born"
     export function huskEntityBorn(): string {
@@ -2447,7 +2599,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Husk"
-    //% weight=85
+    //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_entity_spawned
     //% block="husk event minecraft:entity_spawned"
     export function huskEntitySpawned(): string {
@@ -2455,7 +2607,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Husk"
-    //% weight=84
+    //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_on_start_riding_camel_husk
     //% block="husk event minecraft:on_start_riding_camel_husk"
     export function huskOnStartRidingCamelHusk(): string {
@@ -2463,7 +2615,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Husk"
-    //% weight=83
+    //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_on_stop_riding_camel_husk
     //% block="husk event minecraft:on_stop_riding_camel_husk"
     export function huskOnStopRidingCamelHusk(): string {
@@ -2471,7 +2623,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Husk"
-    //% weight=82
+    //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_spawn_as_rider
     //% block="husk event minecraft:spawn_as_rider"
     export function huskSpawnAsRider(): string {
@@ -2479,7 +2631,15 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Husk"
-    //% weight=81
+    //% weight=80
+    //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_start_transforming_into_frostbite
+    //% block="husk event minecraft:start_transforming_into_frostbite"
+    export function huskStartTransformingIntoFrostbite(): string {
+        return "minecraft:start_transforming_into_frostbite";
+    }
+
+    //% group="Husk"
+    //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_start_transforming_into_zombie
     //% block="husk event minecraft:start_transforming_into_zombie"
     export function huskStartTransformingIntoZombie(): string {
@@ -2487,7 +2647,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Husk"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_stop_transforming
     //% block="husk event minecraft:stop_transforming"
     export function huskStopTransforming(): string {
@@ -4792,6 +4952,14 @@ namespace MCFunctionEntityEventLibrary {
 
     //% group="Sulfur Cube"
     //% weight=88
+    //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_cold
+    //% block="sulfur_cube event minecraft:become_cold"
+    export function sulfurCubeBecomeCold(): string {
+        return "minecraft:become_cold";
+    }
+
+    //% group="Sulfur Cube"
+    //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_explosive
     //% block="sulfur_cube event minecraft:become_explosive"
     export function sulfurCubeBecomeExplosive(): string {
@@ -4799,7 +4967,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=87
+    //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_fast_flat
     //% block="sulfur_cube event minecraft:become_fast_flat"
     export function sulfurCubeBecomeFastFlat(): string {
@@ -4807,7 +4975,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=86
+    //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_fast_sliding
     //% block="sulfur_cube event minecraft:become_fast_sliding"
     export function sulfurCubeBecomeFastSliding(): string {
@@ -4815,7 +4983,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=85
+    //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_high_resistance
     //% block="sulfur_cube event minecraft:become_high_resistance"
     export function sulfurCubeBecomeHighResistance(): string {
@@ -4823,7 +4991,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=84
+    //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_hot
     //% block="sulfur_cube event minecraft:become_hot"
     export function sulfurCubeBecomeHot(): string {
@@ -4831,7 +4999,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=83
+    //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_light
     //% block="sulfur_cube event minecraft:become_light"
     export function sulfurCubeBecomeLight(): string {
@@ -4839,7 +5007,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=82
+    //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_regular
     //% block="sulfur_cube event minecraft:become_regular"
     export function sulfurCubeBecomeRegular(): string {
@@ -4847,7 +5015,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=81
+    //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_slow_bouncy
     //% block="sulfur_cube event minecraft:become_slow_bouncy"
     export function sulfurCubeBecomeSlowBouncy(): string {
@@ -4855,7 +5023,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=80
+    //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_slow_flat
     //% block="sulfur_cube event minecraft:become_slow_flat"
     export function sulfurCubeBecomeSlowFlat(): string {
@@ -4863,7 +5031,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=79
+    //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_slow_sliding
     //% block="sulfur_cube event minecraft:become_slow_sliding"
     export function sulfurCubeBecomeSlowSliding(): string {
@@ -4871,7 +5039,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=78
+    //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_sticky
     //% block="sulfur_cube event minecraft:become_sticky"
     export function sulfurCubeBecomeSticky(): string {
@@ -4879,7 +5047,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=77
+    //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_entity_born
     //% block="sulfur_cube event minecraft:entity_born"
     export function sulfurCubeEntityBorn(): string {
@@ -4887,7 +5055,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=76
+    //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_entity_spawned
     //% block="sulfur_cube event minecraft:entity_spawned"
     export function sulfurCubeEntitySpawned(): string {
@@ -4895,7 +5063,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=75
+    //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_block_absorbed
     //% block="sulfur_cube event minecraft:on_block_absorbed"
     export function sulfurCubeOnBlockAbsorbed(): string {
@@ -4903,7 +5071,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=74
+    //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_block_ejected
     //% block="sulfur_cube event minecraft:on_block_ejected"
     export function sulfurCubeOnBlockEjected(): string {
@@ -4911,7 +5079,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=73
+    //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_gain_target
     //% block="sulfur_cube event minecraft:on_gain_target"
     export function sulfurCubeOnGainTarget(): string {
@@ -4919,7 +5087,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=72
+    //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_lose_target
     //% block="sulfur_cube event minecraft:on_lose_target"
     export function sulfurCubeOnLoseTarget(): string {
@@ -4927,7 +5095,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=71
+    //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_pickup_timeout
     //% block="sulfur_cube event minecraft:on_pickup_timeout"
     export function sulfurCubeOnPickupTimeout(): string {
@@ -4935,7 +5103,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=70
+    //% weight=69
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_sheared
     //% block="sulfur_cube event minecraft:on_sheared"
     export function sulfurCubeOnSheared(): string {
@@ -4943,7 +5111,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=69
+    //% weight=68
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_spawn_medium
     //% block="sulfur_cube event minecraft:spawn_medium"
     export function sulfurCubeSpawnMedium(): string {
@@ -4951,7 +5119,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=68
+    //% weight=67
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_spawn_small
     //% block="sulfur_cube event minecraft:spawn_small"
     export function sulfurCubeSpawnSmall(): string {
@@ -4959,7 +5127,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=67
+    //% weight=66
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_try_priming
     //% block="sulfur_cube event minecraft:try_priming"
     export function sulfurCubeTryPriming(): string {
@@ -4967,7 +5135,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Sulfur Cube"
-    //% weight=66
+    //% weight=65
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_try_priming_on_explosion
     //% block="sulfur_cube event minecraft:try_priming_on_explosion"
     export function sulfurCubeTryPrimingOnExplosion(): string {
@@ -6344,6 +6512,14 @@ namespace MCFunctionEntityEventLibrary {
 
     //% group="Zombie"
     //% weight=86
+    //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_convert_to_frostbite
+    //% block="zombie event minecraft:convert_to_frostbite"
+    export function zombieConvertToFrostbite(): string {
+        return "minecraft:convert_to_frostbite";
+    }
+
+    //% group="Zombie"
+    //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_entity_born
     //% block="zombie event minecraft:entity_born"
     export function zombieEntityBorn(): string {
@@ -6351,7 +6527,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Zombie"
-    //% weight=85
+    //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_entity_spawned
     //% block="zombie event minecraft:entity_spawned"
     export function zombieEntitySpawned(): string {
@@ -6359,7 +6535,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Zombie"
-    //% weight=84
+    //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_on_start_riding_zombie_horse
     //% block="zombie event minecraft:on_start_riding_zombie_horse"
     export function zombieOnStartRidingZombieHorse(): string {
@@ -6367,7 +6543,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Zombie"
-    //% weight=83
+    //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_on_stop_riding_zombie_horse
     //% block="zombie event minecraft:on_stop_riding_zombie_horse"
     export function zombieOnStopRidingZombieHorse(): string {
@@ -6375,7 +6551,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Zombie"
-    //% weight=82
+    //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_spawn_as_rider
     //% block="zombie event minecraft:spawn_as_rider"
     export function zombieSpawnAsRider(): string {
@@ -6383,7 +6559,7 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Zombie"
-    //% weight=81
+    //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_start_transforming_into_drowned
     //% block="zombie event minecraft:start_transforming_into_drowned"
     export function zombieStartTransformingIntoDrowned(): string {
@@ -6391,7 +6567,15 @@ namespace MCFunctionEntityEventLibrary {
     }
 
     //% group="Zombie"
-    //% weight=80
+    //% weight=79
+    //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_start_transforming_into_frostbite
+    //% block="zombie event minecraft:start_transforming_into_frostbite"
+    export function zombieStartTransformingIntoFrostbite(): string {
+        return "minecraft:start_transforming_into_frostbite";
+    }
+
+    //% group="Zombie"
+    //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_stop_transforming
     //% block="zombie event minecraft:stop_transforming"
     export function zombieStopTransforming(): string {

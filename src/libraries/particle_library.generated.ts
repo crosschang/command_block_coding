@@ -628,6 +628,22 @@ namespace MCFunctionParticleLibrary {
 
     //% group="Registry"
     //% weight=53
+    //% blockId=mcfunction_particle_registry_minecraft_freezing_ambient
+    //% block="particle minecraft:freezing_ambient"
+    export function freezingAmbient(): MCFunctionFields.ParticleValue {
+        return MCFunctionFields.particle("minecraft:freezing_ambient");
+    }
+
+    //% group="Registry"
+    //% weight=52
+    //% blockId=mcfunction_particle_registry_minecraft_freezing_emitter
+    //% block="particle minecraft:freezing_emitter"
+    export function freezingEmitter(): MCFunctionFields.ParticleValue {
+        return MCFunctionFields.particle("minecraft:freezing_emitter");
+    }
+
+    //% group="Registry"
+    //% weight=51
     //% blockId=mcfunction_particle_registry_minecraft_geyser_base
     //% block="particle minecraft:geyser_base"
     export function geyserBase(): MCFunctionFields.ParticleValue {
@@ -635,7 +651,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_particle_registry_minecraft_geyser_plume
     //% block="particle minecraft:geyser_plume"
     export function geyserPlume(): MCFunctionFields.ParticleValue {
@@ -643,7 +659,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_particle_registry_minecraft_geyser_poof
     //% block="particle minecraft:geyser_poof"
     export function geyserPoof(): MCFunctionFields.ParticleValue {
@@ -651,7 +667,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_particle_registry_minecraft_glow_particle
     //% block="particle minecraft:glow_particle"
     export function glowParticle(): MCFunctionFields.ParticleValue {
@@ -659,7 +675,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_particle_registry_minecraft_green_flame_particle
     //% block="particle minecraft:green_flame_particle"
     export function greenFlameParticle(): MCFunctionFields.ParticleValue {
@@ -667,7 +683,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_particle_registry_minecraft_guardian_attack_particle
     //% block="particle minecraft:guardian_attack_particle"
     export function guardianAttackParticle(): MCFunctionFields.ParticleValue {
@@ -675,7 +691,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_particle_registry_minecraft_guardian_water_move_particle
     //% block="particle minecraft:guardian_water_move_particle"
     export function guardianWaterMoveParticle(): MCFunctionFields.ParticleValue {
@@ -683,7 +699,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_particle_registry_minecraft_heart_particle
     //% block="particle minecraft:heart_particle"
     export function heartParticle(): MCFunctionFields.ParticleValue {
@@ -691,7 +707,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_particle_registry_minecraft_honey_drip_particle
     //% block="particle minecraft:honey_drip_particle"
     export function honeyDripParticle(): MCFunctionFields.ParticleValue {
@@ -699,7 +715,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_particle_registry_minecraft_huge_explosion_lab_misc_emitter
     //% block="particle minecraft:huge_explosion_lab_misc_emitter"
     export function hugeExplosionLabMiscEmitter(): MCFunctionFields.ParticleValue {
@@ -707,7 +723,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_particle_registry_minecraft_huge_explosion_emitter
     //% block="particle minecraft:huge_explosion_emitter"
     export function hugeExplosionEmitter(): MCFunctionFields.ParticleValue {
@@ -715,7 +731,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_particle_registry_minecraft_ice_evaporation_emitter
     //% block="particle minecraft:ice_evaporation_emitter"
     export function iceEvaporationEmitter(): MCFunctionFields.ParticleValue {
@@ -723,7 +739,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_particle_registry_minecraft_infested_ambient
     //% block="particle minecraft:infested_ambient"
     export function infestedAmbient(): MCFunctionFields.ParticleValue {
@@ -731,7 +747,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_particle_registry_minecraft_infested_emitter
     //% block="particle minecraft:infested_emitter"
     export function infestedEmitter(): MCFunctionFields.ParticleValue {
@@ -739,7 +755,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_particle_registry_minecraft_ink_emitter
     //% block="particle minecraft:ink_emitter"
     export function inkEmitter(): MCFunctionFields.ParticleValue {
@@ -747,7 +763,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_particle_registry_minecraft_knockback_roar_particle
     //% block="particle minecraft:knockback_roar_particle"
     export function knockbackRoarParticle(): MCFunctionFields.ParticleValue {
@@ -755,7 +771,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_particle_registry_minecraft_lab_table_heatblock_dust_particle
     //% block="particle minecraft:lab_table_heatblock_dust_particle"
     export function labTableHeatblockDustParticle(): MCFunctionFields.ParticleValue {
@@ -763,7 +779,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=74
     //% blockId=mcfunction_particle_registry_minecraft_lab_table_misc_mystical_particle
     //% block="particle minecraft:lab_table_misc_mystical_particle"
     export function labTableMiscMysticalParticle(): MCFunctionFields.ParticleValue {
@@ -771,7 +787,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_particle_registry_minecraft_large_explosion
     //% block="particle minecraft:large_explosion"
     export function largeExplosion(): MCFunctionFields.ParticleValue {
@@ -779,7 +795,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_particle_registry_minecraft_lava_drip_particle
     //% block="particle minecraft:lava_drip_particle"
     export function lavaDripParticle(): MCFunctionFields.ParticleValue {
@@ -787,7 +803,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_particle_registry_minecraft_lava_particle
     //% block="particle minecraft:lava_particle"
     export function lavaParticle(): MCFunctionFields.ParticleValue {
@@ -795,7 +811,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_particle_registry_minecraft_llama_spit_smoke
     //% block="particle minecraft:llama_spit_smoke"
     export function llamaSpitSmoke(): MCFunctionFields.ParticleValue {
@@ -803,7 +819,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_particle_registry_minecraft_magic_critical_hit_emitter
     //% block="particle minecraft:magic_critical_hit_emitter"
     export function magicCriticalHitEmitter(): MCFunctionFields.ParticleValue {
@@ -811,7 +827,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=68
     //% blockId=mcfunction_particle_registry_minecraft_magnesium_salts_emitter
     //% block="particle minecraft:magnesium_salts_emitter"
     export function magnesiumSaltsEmitter(): MCFunctionFields.ParticleValue {
@@ -819,7 +835,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=67
     //% blockId=mcfunction_particle_registry_minecraft_mob_block_spawn_emitter
     //% block="particle minecraft:mob_block_spawn_emitter"
     export function mobBlockSpawnEmitter(): MCFunctionFields.ParticleValue {
@@ -827,7 +843,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=66
     //% blockId=mcfunction_particle_registry_minecraft_mob_portal
     //% block="particle minecraft:mob_portal"
     export function mobPortal(): MCFunctionFields.ParticleValue {
@@ -835,7 +851,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=65
     //% blockId=mcfunction_particle_registry_minecraft_mobflame_emitter
     //% block="particle minecraft:mobflame_emitter"
     export function mobflameEmitter(): MCFunctionFields.ParticleValue {
@@ -843,7 +859,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=64
     //% blockId=mcfunction_particle_registry_minecraft_mobflame_single
     //% block="particle minecraft:mobflame_single"
     export function mobflameSingle(): MCFunctionFields.ParticleValue {
@@ -851,7 +867,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=63
     //% blockId=mcfunction_particle_registry_minecraft_mobspell_emitter
     //% block="particle minecraft:mobspell_emitter"
     export function mobspellEmitter(): MCFunctionFields.ParticleValue {
@@ -859,7 +875,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=62
     //% blockId=mcfunction_particle_registry_minecraft_mobspell_ambient
     //% block="particle minecraft:mobspell_ambient"
     export function mobspellAmbient(): MCFunctionFields.ParticleValue {
@@ -867,7 +883,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=61
     //% blockId=mcfunction_particle_registry_minecraft_mobspell_lingering
     //% block="particle minecraft:mobspell_lingering"
     export function mobspellLingering(): MCFunctionFields.ParticleValue {
@@ -875,7 +891,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=60
     //% blockId=mcfunction_particle_registry_minecraft_mycelium_dust_particle
     //% block="particle minecraft:mycelium_dust_particle"
     export function myceliumDustParticle(): MCFunctionFields.ParticleValue {
@@ -883,7 +899,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=59
     //% blockId=mcfunction_particle_registry_minecraft_nautilus_bubbles_particle
     //% block="particle minecraft:nautilus_bubbles_particle"
     export function nautilusBubblesParticle(): MCFunctionFields.ParticleValue {
@@ -891,7 +907,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_particle_registry_minecraft_nectar_drip_particle
     //% block="particle minecraft:nectar_drip_particle"
     export function nectarDripParticle(): MCFunctionFields.ParticleValue {
@@ -899,7 +915,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_particle_registry_minecraft_note_particle
     //% block="particle minecraft:note_particle"
     export function noteParticle(): MCFunctionFields.ParticleValue {
@@ -907,7 +923,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=56
     //% blockId=mcfunction_particle_registry_minecraft_noxious_gas_particle
     //% block="particle minecraft:noxious_gas_particle"
     export function noxiousGasParticle(): MCFunctionFields.ParticleValue {
@@ -915,7 +931,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=55
     //% blockId=mcfunction_particle_registry_minecraft_obsidian_glow_dust_particle
     //% block="particle minecraft:obsidian_glow_dust_particle"
     export function obsidianGlowDustParticle(): MCFunctionFields.ParticleValue {
@@ -923,7 +939,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=54
     //% blockId=mcfunction_particle_registry_minecraft_obsidian_tear_particle
     //% block="particle minecraft:obsidian_tear_particle"
     export function obsidianTearParticle(): MCFunctionFields.ParticleValue {
@@ -931,7 +947,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=53
     //% blockId=mcfunction_particle_registry_minecraft_ominous_spawning_particle
     //% block="particle minecraft:ominous_spawning_particle"
     export function ominousSpawningParticle(): MCFunctionFields.ParticleValue {
@@ -939,7 +955,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=52
     //% blockId=mcfunction_particle_registry_minecraft_oozing_ambient
     //% block="particle minecraft:oozing_ambient"
     export function oozingAmbient(): MCFunctionFields.ParticleValue {
@@ -947,7 +963,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=51
     //% blockId=mcfunction_particle_registry_minecraft_oozing_emitter
     //% block="particle minecraft:oozing_emitter"
     export function oozingEmitter(): MCFunctionFields.ParticleValue {
@@ -955,7 +971,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_particle_registry_minecraft_orange_poplar_leaves_particle
     //% block="particle minecraft:orange_poplar_leaves_particle"
     export function orangePoplarLeavesParticle(): MCFunctionFields.ParticleValue {
@@ -963,7 +979,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_particle_registry_minecraft_pale_oak_leaves_particle
     //% block="particle minecraft:pale_oak_leaves_particle"
     export function paleOakLeavesParticle(): MCFunctionFields.ParticleValue {
@@ -971,7 +987,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_particle_registry_minecraft_pause_mob_growth
     //% block="particle minecraft:pause_mob_growth"
     export function pauseMobGrowth(): MCFunctionFields.ParticleValue {
@@ -979,7 +995,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_particle_registry_minecraft_phantom_trail_particle
     //% block="particle minecraft:phantom_trail_particle"
     export function phantomTrailParticle(): MCFunctionFields.ParticleValue {
@@ -987,7 +1003,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_particle_registry_minecraft_portal_directional
     //% block="particle minecraft:portal_directional"
     export function portalDirectional(): MCFunctionFields.ParticleValue {
@@ -995,7 +1011,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_particle_registry_minecraft_portal_east_west
     //% block="particle minecraft:portal_east_west"
     export function portalEastWest(): MCFunctionFields.ParticleValue {
@@ -1003,7 +1019,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_particle_registry_minecraft_portal_north_south
     //% block="particle minecraft:portal_north_south"
     export function portalNorthSouth(): MCFunctionFields.ParticleValue {
@@ -1011,7 +1027,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_particle_registry_minecraft_portal_reverse_particle
     //% block="particle minecraft:portal_reverse_particle"
     export function portalReverseParticle(): MCFunctionFields.ParticleValue {
@@ -1019,7 +1035,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_particle_registry_minecraft_raid_omen_ambient
     //% block="particle minecraft:raid_omen_ambient"
     export function raidOmenAmbient(): MCFunctionFields.ParticleValue {
@@ -1027,7 +1043,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_particle_registry_minecraft_raid_omen_emitter
     //% block="particle minecraft:raid_omen_emitter"
     export function raidOmenEmitter(): MCFunctionFields.ParticleValue {
@@ -1035,7 +1051,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_particle_registry_minecraft_rain_splash_particle
     //% block="particle minecraft:rain_splash_particle"
     export function rainSplashParticle(): MCFunctionFields.ParticleValue {
@@ -1043,7 +1059,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_particle_registry_minecraft_red_poplar_leaves_particle
     //% block="particle minecraft:red_poplar_leaves_particle"
     export function redPoplarLeavesParticle(): MCFunctionFields.ParticleValue {
@@ -1051,7 +1067,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_particle_registry_minecraft_redstone_ore_dust_particle
     //% block="particle minecraft:redstone_ore_dust_particle"
     export function redstoneOreDustParticle(): MCFunctionFields.ParticleValue {
@@ -1059,7 +1075,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_particle_registry_minecraft_redstone_repeater_dust_particle
     //% block="particle minecraft:redstone_repeater_dust_particle"
     export function redstoneRepeaterDustParticle(): MCFunctionFields.ParticleValue {
@@ -1067,7 +1083,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_particle_registry_minecraft_redstone_torch_dust_particle
     //% block="particle minecraft:redstone_torch_dust_particle"
     export function redstoneTorchDustParticle(): MCFunctionFields.ParticleValue {
@@ -1075,7 +1091,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_particle_registry_minecraft_redstone_wire_dust_particle
     //% block="particle minecraft:redstone_wire_dust_particle"
     export function redstoneWireDustParticle(): MCFunctionFields.ParticleValue {
@@ -1083,7 +1099,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=74
     //% blockId=mcfunction_particle_registry_minecraft_reset_mob_growth
     //% block="particle minecraft:reset_mob_growth"
     export function resetMobGrowth(): MCFunctionFields.ParticleValue {
@@ -1091,7 +1107,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_particle_registry_minecraft_rising_border_dust_particle
     //% block="particle minecraft:rising_border_dust_particle"
     export function risingBorderDustParticle(): MCFunctionFields.ParticleValue {
@@ -1099,7 +1115,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_particle_registry_minecraft_sculk_charge_particle
     //% block="particle minecraft:sculk_charge_particle"
     export function sculkChargeParticle(): MCFunctionFields.ParticleValue {
@@ -1107,7 +1123,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_particle_registry_minecraft_sculk_charge_pop_particle
     //% block="particle minecraft:sculk_charge_pop_particle"
     export function sculkChargePopParticle(): MCFunctionFields.ParticleValue {
@@ -1115,7 +1131,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_particle_registry_minecraft_sculk_sensor_redstone_particle
     //% block="particle minecraft:sculk_sensor_redstone_particle"
     export function sculkSensorRedstoneParticle(): MCFunctionFields.ParticleValue {
@@ -1123,7 +1139,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_particle_registry_minecraft_sculk_soul_particle
     //% block="particle minecraft:sculk_soul_particle"
     export function sculkSoulParticle(): MCFunctionFields.ParticleValue {
@@ -1131,7 +1147,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=68
     //% blockId=mcfunction_particle_registry_minecraft_shriek_particle
     //% block="particle minecraft:shriek_particle"
     export function shriekParticle(): MCFunctionFields.ParticleValue {
@@ -1139,7 +1155,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=67
     //% blockId=mcfunction_particle_registry_minecraft_shulker_bullet
     //% block="particle minecraft:shulker_bullet"
     export function shulkerBullet(): MCFunctionFields.ParticleValue {
@@ -1147,7 +1163,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=66
     //% blockId=mcfunction_particle_registry_minecraft_silverfish_grief_emitter
     //% block="particle minecraft:silverfish_grief_emitter"
     export function silverfishGriefEmitter(): MCFunctionFields.ParticleValue {
@@ -1155,7 +1171,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=65
     //% blockId=mcfunction_particle_registry_minecraft_small_flame_particle
     //% block="particle minecraft:small_flame_particle"
     export function smallFlameParticle(): MCFunctionFields.ParticleValue {
@@ -1163,7 +1179,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=64
     //% blockId=mcfunction_particle_registry_minecraft_small_soul_fire_flame
     //% block="particle minecraft:small_soul_fire_flame"
     export function smallSoulFireFlame(): MCFunctionFields.ParticleValue {
@@ -1171,7 +1187,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=63
     //% blockId=mcfunction_particle_registry_minecraft_smash_ground_particle
     //% block="particle minecraft:smash_ground_particle"
     export function smashGroundParticle(): MCFunctionFields.ParticleValue {
@@ -1179,7 +1195,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=62
     //% blockId=mcfunction_particle_registry_minecraft_smash_ground_particle_center
     //% block="particle minecraft:smash_ground_particle_center"
     export function smashGroundParticleCenter(): MCFunctionFields.ParticleValue {
@@ -1187,7 +1203,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=61
     //% blockId=mcfunction_particle_registry_minecraft_sneeze
     //% block="particle minecraft:sneeze"
     export function sneeze(): MCFunctionFields.ParticleValue {
@@ -1195,7 +1211,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=60
     //% blockId=mcfunction_particle_registry_minecraft_snowflake_particle
     //% block="particle minecraft:snowflake_particle"
     export function snowflakeParticle(): MCFunctionFields.ParticleValue {
@@ -1203,7 +1219,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=59
     //% blockId=mcfunction_particle_registry_minecraft_sonic_explosion
     //% block="particle minecraft:sonic_explosion"
     export function sonicExplosion(): MCFunctionFields.ParticleValue {
@@ -1211,7 +1227,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_particle_registry_minecraft_soul_particle
     //% block="particle minecraft:soul_particle"
     export function soulParticle(): MCFunctionFields.ParticleValue {
@@ -1219,7 +1235,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_particle_registry_minecraft_sparkler_emitter
     //% block="particle minecraft:sparkler_emitter"
     export function sparklerEmitter(): MCFunctionFields.ParticleValue {
@@ -1227,7 +1243,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=58
+    //% weight=56
     //% blockId=mcfunction_particle_registry_minecraft_splash_spell_emitter
     //% block="particle minecraft:splash_spell_emitter"
     export function splashSpellEmitter(): MCFunctionFields.ParticleValue {
@@ -1235,7 +1251,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=57
+    //% weight=55
     //% blockId=mcfunction_particle_registry_minecraft_sponge_absorb_water_particle
     //% block="particle minecraft:sponge_absorb_water_particle"
     export function spongeAbsorbWaterParticle(): MCFunctionFields.ParticleValue {
@@ -1243,7 +1259,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=56
+    //% weight=54
     //% blockId=mcfunction_particle_registry_minecraft_spore_blossom_ambient_particle
     //% block="particle minecraft:spore_blossom_ambient_particle"
     export function sporeBlossomAmbientParticle(): MCFunctionFields.ParticleValue {
@@ -1251,7 +1267,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=55
+    //% weight=53
     //% blockId=mcfunction_particle_registry_minecraft_spore_blossom_shower_particle
     //% block="particle minecraft:spore_blossom_shower_particle"
     export function sporeBlossomShowerParticle(): MCFunctionFields.ParticleValue {
@@ -1259,7 +1275,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=54
+    //% weight=52
     //% blockId=mcfunction_particle_registry_minecraft_squid_flee_particle
     //% block="particle minecraft:squid_flee_particle"
     export function squidFleeParticle(): MCFunctionFields.ParticleValue {
@@ -1267,7 +1283,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=53
+    //% weight=51
     //% blockId=mcfunction_particle_registry_minecraft_squid_ink_bubble
     //% block="particle minecraft:squid_ink_bubble"
     export function squidInkBubble(): MCFunctionFields.ParticleValue {
@@ -1275,7 +1291,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=52
+    //% weight=90
     //% blockId=mcfunction_particle_registry_minecraft_squid_move_particle
     //% block="particle minecraft:squid_move_particle"
     export function squidMoveParticle(): MCFunctionFields.ParticleValue {
@@ -1283,7 +1299,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=51
+    //% weight=89
     //% blockId=mcfunction_particle_registry_minecraft_stunned_emitter
     //% block="particle minecraft:stunned_emitter"
     export function stunnedEmitter(): MCFunctionFields.ParticleValue {
@@ -1291,7 +1307,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=90
+    //% weight=88
     //% blockId=mcfunction_particle_registry_minecraft_sulfur_bubble_particle
     //% block="particle minecraft:sulfur_bubble_particle"
     export function sulfurBubbleParticle(): MCFunctionFields.ParticleValue {
@@ -1299,7 +1315,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=89
+    //% weight=87
     //% blockId=mcfunction_particle_registry_minecraft_sulfur_cube_goo
     //% block="particle minecraft:sulfur_cube_goo"
     export function sulfurCubeGoo(): MCFunctionFields.ParticleValue {
@@ -1307,7 +1323,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=88
+    //% weight=86
     //% blockId=mcfunction_particle_registry_minecraft_totem_particle
     //% block="particle minecraft:totem_particle"
     export function totemParticle(): MCFunctionFields.ParticleValue {
@@ -1315,7 +1331,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=87
+    //% weight=85
     //% blockId=mcfunction_particle_registry_minecraft_totem_manual
     //% block="particle minecraft:totem_manual"
     export function totemManual(): MCFunctionFields.ParticleValue {
@@ -1323,7 +1339,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_particle_registry_minecraft_trial_omen_ambient
     //% block="particle minecraft:trial_omen_ambient"
     export function trialOmenAmbient(): MCFunctionFields.ParticleValue {
@@ -1331,7 +1347,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_particle_registry_minecraft_trial_omen_emitter
     //% block="particle minecraft:trial_omen_emitter"
     export function trialOmenEmitter(): MCFunctionFields.ParticleValue {
@@ -1339,7 +1355,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_particle_registry_minecraft_trial_omen_single
     //% block="particle minecraft:trial_omen_single"
     export function trialOmenSingle(): MCFunctionFields.ParticleValue {
@@ -1347,7 +1363,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_particle_registry_minecraft_trial_spawner_detection
     //% block="particle minecraft:trial_spawner_detection"
     export function trialSpawnerDetection(): MCFunctionFields.ParticleValue {
@@ -1355,7 +1371,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_particle_registry_minecraft_trial_spawner_detection_ominous
     //% block="particle minecraft:trial_spawner_detection_ominous"
     export function trialSpawnerDetectionOminous(): MCFunctionFields.ParticleValue {
@@ -1363,7 +1379,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_particle_registry_minecraft_underwater_torch_particle
     //% block="particle minecraft:underwater_torch_particle"
     export function underwaterTorchParticle(): MCFunctionFields.ParticleValue {
@@ -1371,7 +1387,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_particle_registry_minecraft_vault_connection_particle
     //% block="particle minecraft:vault_connection_particle"
     export function vaultConnectionParticle(): MCFunctionFields.ParticleValue {
@@ -1379,7 +1395,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_particle_registry_minecraft_vibration_signal
     //% block="particle minecraft:vibration_signal"
     export function vibrationSignal(): MCFunctionFields.ParticleValue {
@@ -1387,7 +1403,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_particle_registry_minecraft_villager_angry
     //% block="particle minecraft:villager_angry"
     export function villagerAngry(): MCFunctionFields.ParticleValue {
@@ -1395,7 +1411,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_particle_registry_minecraft_villager_happy
     //% block="particle minecraft:villager_happy"
     export function villagerHappy(): MCFunctionFields.ParticleValue {
@@ -1403,7 +1419,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=74
     //% blockId=mcfunction_particle_registry_minecraft_warden_dig
     //% block="particle minecraft:warden_dig"
     export function wardenDig(): MCFunctionFields.ParticleValue {
@@ -1411,7 +1427,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_particle_registry_minecraft_water_drip_particle
     //% block="particle minecraft:water_drip_particle"
     export function waterDripParticle(): MCFunctionFields.ParticleValue {
@@ -1419,7 +1435,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_particle_registry_minecraft_water_evaporation_actor_emitter
     //% block="particle minecraft:water_evaporation_actor_emitter"
     export function waterEvaporationActorEmitter(): MCFunctionFields.ParticleValue {
@@ -1427,7 +1443,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_particle_registry_minecraft_water_evaporation_bucket_emitter
     //% block="particle minecraft:water_evaporation_bucket_emitter"
     export function waterEvaporationBucketEmitter(): MCFunctionFields.ParticleValue {
@@ -1435,7 +1451,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_particle_registry_minecraft_water_evaporation_manual
     //% block="particle minecraft:water_evaporation_manual"
     export function waterEvaporationManual(): MCFunctionFields.ParticleValue {
@@ -1443,7 +1459,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_particle_registry_minecraft_water_splash_particle
     //% block="particle minecraft:water_splash_particle"
     export function waterSplashParticle(): MCFunctionFields.ParticleValue {
@@ -1451,7 +1467,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=70
+    //% weight=68
     //% blockId=mcfunction_particle_registry_minecraft_water_splash_particle_manual
     //% block="particle minecraft:water_splash_particle_manual"
     export function waterSplashParticleManual(): MCFunctionFields.ParticleValue {
@@ -1459,7 +1475,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=69
+    //% weight=67
     //% blockId=mcfunction_particle_registry_minecraft_water_wake_particle
     //% block="particle minecraft:water_wake_particle"
     export function waterWakeParticle(): MCFunctionFields.ParticleValue {
@@ -1467,7 +1483,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=68
+    //% weight=66
     //% blockId=mcfunction_particle_registry_minecraft_wax_particle
     //% block="particle minecraft:wax_particle"
     export function waxParticle(): MCFunctionFields.ParticleValue {
@@ -1475,7 +1491,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=67
+    //% weight=65
     //% blockId=mcfunction_particle_registry_minecraft_weaving_ambient
     //% block="particle minecraft:weaving_ambient"
     export function weavingAmbient(): MCFunctionFields.ParticleValue {
@@ -1483,7 +1499,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=66
+    //% weight=64
     //% blockId=mcfunction_particle_registry_minecraft_weaving_emitter
     //% block="particle minecraft:weaving_emitter"
     export function weavingEmitter(): MCFunctionFields.ParticleValue {
@@ -1491,7 +1507,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=65
+    //% weight=63
     //% blockId=mcfunction_particle_registry_minecraft_white_smoke_particle
     //% block="particle minecraft:white_smoke_particle"
     export function whiteSmokeParticle(): MCFunctionFields.ParticleValue {
@@ -1499,7 +1515,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=64
+    //% weight=62
     //% blockId=mcfunction_particle_registry_minecraft_wind_charged_ambient
     //% block="particle minecraft:wind_charged_ambient"
     export function windChargedAmbient(): MCFunctionFields.ParticleValue {
@@ -1507,7 +1523,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=63
+    //% weight=61
     //% blockId=mcfunction_particle_registry_minecraft_wind_charged_emitter
     //% block="particle minecraft:wind_charged_emitter"
     export function windChargedEmitter(): MCFunctionFields.ParticleValue {
@@ -1515,7 +1531,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=62
+    //% weight=60
     //% blockId=mcfunction_particle_registry_minecraft_wind_explosion_emitter
     //% block="particle minecraft:wind_explosion_emitter"
     export function windExplosionEmitter(): MCFunctionFields.ParticleValue {
@@ -1523,7 +1539,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=61
+    //% weight=59
     //% blockId=mcfunction_particle_registry_minecraft_witchspell_emitter
     //% block="particle minecraft:witchspell_emitter"
     export function witchspellEmitter(): MCFunctionFields.ParticleValue {
@@ -1531,7 +1547,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=60
+    //% weight=58
     //% blockId=mcfunction_particle_registry_minecraft_wither_boss_invulnerable
     //% block="particle minecraft:wither_boss_invulnerable"
     export function witherBossInvulnerable(): MCFunctionFields.ParticleValue {
@@ -1539,7 +1555,7 @@ namespace MCFunctionParticleLibrary {
     }
 
     //% group="Registry"
-    //% weight=59
+    //% weight=57
     //% blockId=mcfunction_particle_registry_minecraft_yellow_poplar_leaves_particle
     //% block="particle minecraft:yellow_poplar_leaves_particle"
     export function yellowPoplarLeavesParticle(): MCFunctionFields.ParticleValue {

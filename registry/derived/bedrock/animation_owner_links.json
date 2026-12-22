@@ -9,6 +9,7 @@
       "minecraft:ender_pearl",
       "minecraft:eye_of_ender_signal",
       "minecraft:fireball",
+      "minecraft:ice_ball",
       "minecraft:lingering_potion",
       "minecraft:small_fireball",
       "minecraft:snowball",
@@ -274,7 +275,16 @@
       "minecraft:cat",
       "minecraft:ocelot"
     ],
+    "animation.cat.baby_sneak": [
+      "minecraft:cat"
+    ],
+    "animation.cat.baby_sprint": [
+      "minecraft:cat"
+    ],
     "animation.cat.baby_transform": [
+      "minecraft:cat"
+    ],
+    "animation.cat.baby_walk": [
       "minecraft:cat"
     ],
     "animation.cat.lie_down": [
@@ -415,7 +425,8 @@
       "minecraft:drowned"
     ],
     "animation.drowned.attack.rotations": [
-      "minecraft:drowned"
+      "minecraft:drowned",
+      "minecraft:frostbite"
     ],
     "animation.drowned.attack.rotations.v1.0": [
       "minecraft:drowned"
@@ -539,6 +550,12 @@
     ],
     "animation.frog.walk": [
       "minecraft:frog"
+    ],
+    "animation.frostbite.arms_idle": [
+      "minecraft:frostbite"
+    ],
+    "animation.frostbite.baby_arms_idle": [
+      "minecraft:frostbite"
     ],
     "animation.ghast.move": [
       "minecraft:ghast"
@@ -747,6 +764,7 @@
     "animation.humanoid.attack.rotations": [
       "minecraft:bogged",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:pillager",
@@ -805,6 +823,7 @@
       "minecraft:bogged",
       "minecraft:drowned",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -857,6 +876,7 @@
     "animation.humanoid.brandish_spear": [
       "minecraft:bogged",
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:player",
@@ -891,6 +911,7 @@
     "animation.humanoid.charging": [
       "minecraft:bogged",
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:player",
@@ -917,6 +938,7 @@
     "animation.humanoid.damage_nearby_mobs": [
       "minecraft:bogged",
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:player",
@@ -946,6 +968,7 @@
     "animation.humanoid.holding": [
       "minecraft:bogged",
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:pillager",
@@ -979,6 +1002,7 @@
       "minecraft:bogged",
       "minecraft:drowned",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -1012,6 +1036,7 @@
       "minecraft:bogged",
       "minecraft:drowned",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -1044,6 +1069,7 @@
       "minecraft:bogged",
       "minecraft:drowned",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -1084,6 +1110,7 @@
       "minecraft:bogged",
       "minecraft:drowned",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:pillager",
@@ -1110,6 +1137,7 @@
     "animation.humanoid.riding.arms": [
       "minecraft:bogged",
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -1139,6 +1167,7 @@
       "minecraft:bogged",
       "minecraft:drowned",
       "minecraft:evocation_illager",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -1150,12 +1179,14 @@
       "minecraft:wither_skeleton",
       "minecraft:zombie",
       "minecraft:zombie_pigman",
+      "minecraft:zombie_villager",
       "minecraft:zombie_villager_v2"
     ],
     "animation.humanoid.riding.legs": [
       "minecraft:bogged",
       "minecraft:drowned",
       "minecraft:evocation_illager",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -1183,6 +1214,7 @@
     ],
     "animation.humanoid.sneaking": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",
@@ -1225,6 +1257,7 @@
     "animation.humanoid.use_item_progress": [
       "minecraft:bogged",
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:player",
@@ -1655,6 +1688,9 @@
     "animation.salmon.swim": [
       "minecraft:salmon"
     ],
+    "animation.sheep.baby_grazing": [
+      "minecraft:sheep"
+    ],
     "animation.sheep.baby_transform": [
       "minecraft:sheep"
     ],
@@ -1942,6 +1978,7 @@
     ],
     "animation.zombie.attack_bare_hand": [
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:zombie",
       "minecraft:zombie_pigman",
@@ -1950,18 +1987,22 @@
     ],
     "animation.zombie.baby_attack_bare_hand": [
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:zombie",
       "minecraft:zombie_pigman",
+      "minecraft:zombie_villager",
       "minecraft:zombie_villager_v2"
     ],
     "animation.zombie.melee_spear_hold": [
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:zombie",
       "minecraft:zombie_pigman",
       "minecraft:zombie_villager_v2"
     ],
     "animation.zombie.melee_spear_use": [
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:zombie",
       "minecraft:zombie_pigman",
@@ -1970,6 +2011,7 @@
     "animation.zombie.swimming": [
       "minecraft:bogged",
       "minecraft:drowned",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",
@@ -2152,6 +2194,9 @@
     "controller.animation.frog.general": [
       "minecraft:frog"
     ],
+    "controller.animation.frostbite.attack": [
+      "minecraft:frostbite"
+    ],
     "controller.animation.ghast.move": [
       "minecraft:ghast"
     ],
@@ -2173,6 +2218,7 @@
     "controller.animation.humanoid.attack": [
       "minecraft:bogged",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:pillager",
@@ -2207,6 +2253,7 @@
     "controller.animation.humanoid.bob": [
       "minecraft:bogged",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:pillager",
@@ -2233,6 +2280,7 @@
     ],
     "controller.animation.humanoid.brandish_spear": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",
@@ -2246,6 +2294,7 @@
     ],
     "controller.animation.humanoid.charging": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",
@@ -2259,6 +2308,7 @@
     ],
     "controller.animation.humanoid.damage_nearby_mobs": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",
@@ -2272,6 +2322,7 @@
     ],
     "controller.animation.humanoid.holding": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",
@@ -2287,6 +2338,7 @@
       "minecraft:bogged",
       "minecraft:drowned",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -2304,6 +2356,7 @@
       "minecraft:zombie_villager_v2"
     ],
     "controller.animation.humanoid.melee_spear": [
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:piglin",
       "minecraft:zombie",
@@ -2313,6 +2366,7 @@
     "controller.animation.humanoid.move": [
       "minecraft:bogged",
       "minecraft:enderman",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:pillager",
@@ -2327,6 +2381,7 @@
     ],
     "controller.animation.humanoid.riding": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:piglin",
@@ -2347,6 +2402,7 @@
     ],
     "controller.animation.humanoid.sneaking": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",
@@ -2369,6 +2425,7 @@
     ],
     "controller.animation.humanoid.use_item_progress": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",
@@ -2672,6 +2729,7 @@
     ],
     "controller.animation.zombie.swimming": [
       "minecraft:bogged",
+      "minecraft:frostbite",
       "minecraft:husk",
       "minecraft:parched",
       "minecraft:skeleton",

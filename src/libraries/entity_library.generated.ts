@@ -996,6 +996,22 @@ namespace MCFunctionEntityLibrary {
 
     //% group="Registry"
     //% weight=87
+    //% blockId=mcfunction_entitie_registry_minecraft_frostbite
+    //% block="entity minecraft:frostbite"
+    export function frostbite(): MCFunctionFields.EntityValue {
+        return MCFunctionFields.entity("minecraft:frostbite");
+    }
+
+    //% group="Registry"
+    //% weight=86
+    //% blockId=mcfunction_entitie_registry_minecraft_ice_ball
+    //% block="entity minecraft:ice_ball"
+    export function iceBall(): MCFunctionFields.EntityValue {
+        return MCFunctionFields.entity("minecraft:ice_ball");
+    }
+
+    //% group="Registry"
+    //% weight=85
     //% blockId=mcfunction_entitie_registry_minecraft_ice_bomb
     //% block="entity minecraft:ice_bomb"
     export function iceBomb(): MCFunctionFields.EntityValue {
@@ -1003,7 +1019,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=86
+    //% weight=84
     //% blockId=mcfunction_entitie_registry_minecraft_item
     //% block="entity minecraft:item"
     export function item(): MCFunctionFields.EntityValue {
@@ -1011,7 +1027,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=85
+    //% weight=83
     //% blockId=mcfunction_entitie_registry_minecraft_lingering_potion
     //% block="entity minecraft:lingering_potion"
     export function lingeringPotion(): MCFunctionFields.EntityValue {
@@ -1019,7 +1035,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=84
+    //% weight=82
     //% blockId=mcfunction_entitie_registry_minecraft_llama_spit
     //% block="entity minecraft:llama_spit"
     export function llamaSpit(): MCFunctionFields.EntityValue {
@@ -1027,7 +1043,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=83
+    //% weight=81
     //% blockId=mcfunction_entitie_registry_minecraft_moving_block
     //% block="entity minecraft:moving_block"
     export function movingBlock(): MCFunctionFields.EntityValue {
@@ -1035,7 +1051,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=82
+    //% weight=80
     //% blockId=mcfunction_entitie_registry_minecraft_ominous_item_spawner
     //% block="entity minecraft:ominous_item_spawner"
     export function ominousItemSpawner(): MCFunctionFields.EntityValue {
@@ -1043,7 +1059,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=81
+    //% weight=79
     //% blockId=mcfunction_entitie_registry_minecraft_painting
     //% block="entity minecraft:painting"
     export function painting(): MCFunctionFields.EntityValue {
@@ -1051,7 +1067,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=80
+    //% weight=78
     //% blockId=mcfunction_entitie_registry_minecraft_player
     //% block="entity minecraft:player"
     export function player(): MCFunctionFields.EntityValue {
@@ -1059,7 +1075,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=79
+    //% weight=77
     //% blockId=mcfunction_entitie_registry_minecraft_shield
     //% block="entity minecraft:shield"
     export function shield(): MCFunctionFields.EntityValue {
@@ -1067,7 +1083,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=78
+    //% weight=76
     //% blockId=mcfunction_entitie_registry_minecraft_shulker_bullet
     //% block="entity minecraft:shulker_bullet"
     export function shulkerBullet(): MCFunctionFields.EntityValue {
@@ -1075,7 +1091,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=77
+    //% weight=75
     //% blockId=mcfunction_entitie_registry_minecraft_small_fireball
     //% block="entity minecraft:small_fireball"
     export function smallFireball(): MCFunctionFields.EntityValue {
@@ -1083,7 +1099,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=76
+    //% weight=74
     //% blockId=mcfunction_entitie_registry_minecraft_thrown_trident
     //% block="entity minecraft:thrown_trident"
     export function thrownTrident(): MCFunctionFields.EntityValue {
@@ -1091,7 +1107,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=75
+    //% weight=73
     //% blockId=mcfunction_entitie_registry_minecraft_tripod_camera
     //% block="entity minecraft:tripod_camera"
     export function tripodCamera(): MCFunctionFields.EntityValue {
@@ -1099,7 +1115,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=74
+    //% weight=72
     //% blockId=mcfunction_entitie_registry_minecraft_villager_v2
     //% block="entity minecraft:villager_v2"
     export function villagerV2(): MCFunctionFields.EntityValue {
@@ -1107,7 +1123,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=73
+    //% weight=71
     //% blockId=mcfunction_entitie_registry_minecraft_wither_skull
     //% block="entity minecraft:wither_skull"
     export function witherSkull(): MCFunctionFields.EntityValue {
@@ -1115,7 +1131,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=72
+    //% weight=70
     //% blockId=mcfunction_entitie_registry_minecraft_wither_skull_dangerous
     //% block="entity minecraft:wither_skull_dangerous"
     export function witherSkullDangerous(): MCFunctionFields.EntityValue {
@@ -1123,7 +1139,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     //% group="Registry"
-    //% weight=71
+    //% weight=69
     //% blockId=mcfunction_entitie_registry_minecraft_zombie_villager_v2
     //% block="entity minecraft:zombie_villager_v2"
     export function zombieVillagerV2(): MCFunctionFields.EntityValue {
