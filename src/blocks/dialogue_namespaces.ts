@@ -9,7 +9,7 @@ namespace DialogueScene {
     //% group="C-shaped" weight=140
     //% blockId=mcresource_ns_dialogue_scene_define
     //% blockHidden=true
-    //% block="SCENE (C자형) $sceneTag NPC name $npcName text $message"
+    //% block="SCENE (C-shaped) $sceneTag NPC name $npcName text $message"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
     //% npcName.shadow="mcresource_text_plain"
     //% message.shadow="mcresource_text_translate"
@@ -73,7 +73,7 @@ namespace DialogueButton {
     //% group="C-shaped" weight=140
     //% blockId=mcresource_ns_dialogue_button
     //% blockHidden=true
-    //% block="BUTTON (C자형) name $name"
+    //% block="BUTTON (C-shaped) name $name"
     //% name.shadow="mcresource_text_plain"
     //% handlerStatement=1
     //% inlineInputMode=external
@@ -99,7 +99,7 @@ namespace DialogueButton {
     //% group="Alternatives" weight=91
     //% blockId=mcresource_ns_dialogue_typed_button_none
     //% blockHidden=true
-    //% block="BUTTON 없음"
+    //% block="no BUTTON"
     export function none(): DialogueFile.ChoiceValue {
         return DialogueFile.buttonNone();
     }
@@ -120,7 +120,7 @@ namespace DialogueEvent {
     //% group="C-shaped" weight=140
     //% blockId=mcresource_ns_dialogue_scene_open_section
     //% blockHidden=true
-    //% block="OPEN (C자형) — when NPC dialogue opens"
+    //% block="OPEN (C-shaped) when NPC dialogue opens"
     //% handlerStatement=1
     export function openSection(handler: () => void): void {
         DialogueFile.openSection(handler);
@@ -129,7 +129,7 @@ namespace DialogueEvent {
     //% group="C-shaped" weight=139
     //% blockId=mcresource_ns_dialogue_scene_close_section
     //% blockHidden=true
-    //% block="CLOSE (C자형) — when NPC dialogue closes"
+    //% block="CLOSE (C-shaped) when NPC dialogue closes"
     //% handlerStatement=1
     export function closeSection(handler: () => void): void {
         DialogueFile.closeSection(handler);
@@ -177,7 +177,7 @@ namespace DialogueEvent {
     //% group="Alternatives" weight=92
     //% blockId=mcresource_ns_dialogue_typed_open_none
     //% blockHidden=true
-    //% block="OPEN 없음"
+    //% block="no OPEN"
     export function openNone(): DialogueFile.OpenSlotValue {
         return DialogueFile.openNone();
     }
@@ -185,7 +185,7 @@ namespace DialogueEvent {
     //% group="Alternatives" weight=91
     //% blockId=mcresource_ns_dialogue_typed_close_none
     //% blockHidden=true
-    //% block="CLOSE 없음"
+    //% block="no CLOSE"
     export function closeNone(): DialogueFile.CloseSlotValue {
         return DialogueFile.closeNone();
     }

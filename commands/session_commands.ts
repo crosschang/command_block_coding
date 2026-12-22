@@ -1,17 +1,17 @@
 namespace MCFunctionAST {
     export enum CodeBuilderLock {
-        //% block="URL 설정 유지"
+        //% block="keep URL settings"
         Preserve,
-        //% block="켜기"
+        //% block="on"
         On,
-        //% block="끄기"
+        //% block="off"
         Off
     }
 
     export enum CodeBuilderEditor {
-        //% block="URL 설정 유지"
+        //% block="keep URL settings"
         Preserve,
-        //% block="블록"
+        //% block="Blocks"
         Blocks,
         //% block="JavaScript"
         JavaScript,
@@ -20,11 +20,11 @@ namespace MCFunctionAST {
     }
 
     export enum CodeBuilderLanguage {
-        //% block="URL 설정 유지"
+        //% block="keep URL settings"
         Preserve,
-        //% block="한국어"
+        //% block="Korean"
         Korean,
-        //% block="영어"
+        //% block="English"
         English
     }
 
@@ -78,7 +78,7 @@ namespace MCFunctionAST {
     ];
 
     export enum OptionalCommandFlag {
-        //% block="사용 안 함"
+        //% block="not set"
         Omitted,
         //% block="true"
         True,
@@ -124,11 +124,11 @@ namespace MCFunctionAST {
     }
 
     export enum PermissionLevel {
-        //% block="방문자"
+        //% block="visitor"
         Visitor,
-        //% block="구성원"
+        //% block="member"
         Member,
-        //% block="운영자"
+        //% block="operator"
         Operator
     }
 

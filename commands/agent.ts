@@ -36,26 +36,26 @@ namespace MCFunctionAST {
     ];
 
     export enum AgentDirection {
-        //% block="앞"
+        //% block="forward"
         Forward,
-        //% block="뒤"
+        //% block="back"
         Back,
-        //% block="왼쪽"
+        //% block="left"
         Left,
-        //% block="오른쪽"
+        //% block="right"
         Right,
-        //% block="위"
+        //% block="up"
         Up,
-        //% block="아래"
+        //% block="down"
         Down
     }
 
     export const agentDirectionTokens = ["forward", "back", "left", "right", "up", "down"];
 
     export enum AgentTurn {
-        //% block="왼쪽"
+        //% block="left"
         Left,
-        //% block="오른쪽"
+        //% block="right"
         Right
     }
 

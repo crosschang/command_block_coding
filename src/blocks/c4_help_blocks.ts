@@ -68,9 +68,9 @@ namespace Command {
         } as MCFunctionAST.TellRawCommand);
     }
 
-    /** 지우기, 초기화, 시간 설정은 TITLE의 동작 블록을 함께 사용합니다. */
+    /** Use the TITLE action blocks to clear, reset or set timings. */
     //% blockId=command_titleraw_unified group="TITLERAW" weight=111
-    //% block="TITLERAW 플레이어 $target 동작 $action"
+    //% block="TITLERAW player $target action $action"
     //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_titleraw_show"
     //% inlineInputMode=external
     export function titleRaw(target: MCFunctionFields.TargetValue, action: TitleActionValue): void {
@@ -88,7 +88,7 @@ namespace Command {
     }
 
     //% blockId=mcfunction_titleraw_show group="TITLERAW" weight=100
-    //% block="표시 위치 $location 메시지 $message"
+    //% block="display at $location message $message"
     //% message.shadow="mcresource_text_raw"
     export function titleRawShow(location: TitleLocationChoice, message: ResourceText.Value): TitleActionValue {
         let action = new TitleActionValue(MCFunctionAST.TitleAction.Show, <MCFunctionAST.TitleLocation><number>location);
@@ -164,7 +164,7 @@ namespace Command {
     }
 
     //% blockId=command_replaceitem_unified group="REPLACEITEM" weight=111
-    //% block="REPLACEITEM 위치 $destination 아이템 $item || 기존 아이템 $handling | 개수 $count | 데이터 $data | 구성 요소 $components"
+    //% block="REPLACEITEM destination $destination item $item || existing item $handling | count $count | data $data | components $components"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% destination.shadow="mcfunction_replaceitem_destination_block" item.shadow="mcfunction_item_custom_id"
     //% handling.shadow="mcfunction_replaceitem_destroy" count.shadow="mcfunction_give_count"
@@ -185,7 +185,7 @@ namespace Command {
     }
 
     //% blockId=mcfunction_replaceitem_destination_block group="REPLACEITEM" weight=102
-    //% block="블록 좌표 $position 슬롯 $slotId"
+    //% block="block position $position slot $slotId"
     //% position.shadow="mcfunction_position_absolute" slotId.defl=0
     export function replaceItemDestinationBlock(position: MCFunctionPositionFields.PositionValue,
         slotId: number): ReplaceItemDestinationValue {
@@ -195,7 +195,7 @@ namespace Command {
     }
 
     //% blockId=mcfunction_replaceitem_destination_entity group="REPLACEITEM" weight=101
-    //% block="엔티티 $target 장비 $slot 슬롯 $slotId"
+    //% block="entity $target equipment $slot slot $slotId"
     //% target.shadow="mcfunction_target_selector" slotId.defl=0
     export function replaceItemDestinationEntity(target: MCFunctionFields.TargetValue,
         slot: MCFunctionAST.SlotLocation, slotId: number): ReplaceItemDestinationValue {

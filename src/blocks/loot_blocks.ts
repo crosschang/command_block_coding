@@ -110,7 +110,7 @@ namespace Command {
     }
 
     //% blockId=mcfunction_loot_count_none blockHidden=true
-    //% block="slot count 사용 안 함"
+    //% block="default slot count"
     export function lootCountNone(): LootSlotCountValue {
         return new LootSlotCountValue();
     }
@@ -136,7 +136,7 @@ namespace Command {
     }
 
     //% blockId=mcfunction_loot_tool_none blockHidden=true
-    //% block="tool 사용 안 함"
+    //% block="no tool"
     export function lootToolNone(): LootToolValue {
         return new LootToolValue();
     }

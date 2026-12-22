@@ -34,7 +34,7 @@ namespace Command {
 
     //% blockId=mcfunction_structure_save_options_none
     //% blockHidden=true
-    //% block="SAVE 옵션 사용 안 함"
+    //% block="default SAVE options"
     export function structureSaveOptionsNone(): MCFunctionAST.StructureSaveOptions {
         let options = new MCFunctionAST.StructureSaveOptions();
         options.omitted = true;
@@ -43,7 +43,7 @@ namespace Command {
 
     //% blockId=mcfunction_structure_load_options_none
     //% blockHidden=true
-    //% block="LOAD 옵션 사용 안 함"
+    //% block="default LOAD options"
     export function structureLoadOptionsNone(): MCFunctionAST.StructureLoadOptions {
         let options = new MCFunctionAST.StructureLoadOptions(MCFunctionAST.StructureRotation.None);
         options.omitted = true;

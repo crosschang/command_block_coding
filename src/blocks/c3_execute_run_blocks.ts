@@ -629,7 +629,7 @@ namespace MCFunctionExecuteRun {
     //% group="TELL" weight=110
     //% blockId=mcfunction_execute_run_group_tell
     //% blockNamespace=ExecuteOne
-    //% block="run TELL $target message $message || 명령어 $alias"
+    //% block="run TELL $target message $message || command alias $alias"
     //% target.shadow="mcfunction_selector_self"
     //% message.shadow="text" message.defl="Hello!"
     //% inlineInputMode=external expandableArgumentMode="enabled"

@@ -25,9 +25,9 @@ namespace MCFunctionAST {
     }
 
     export enum ScriptCaptureAction {
-        //% block="시작"
+        //% block="start"
         Start,
-        //% block="종료"
+        //% block="stop"
         Stop
     }
 

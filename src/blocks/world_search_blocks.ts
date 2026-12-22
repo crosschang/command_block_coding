@@ -30,7 +30,7 @@ namespace Command {
     }
 
     //% blockId=mcfunction_spread_height_none blockHidden=true
-    //% block="max height 사용 안 함"
+    //% block="no maximum height"
     export function spreadHeightNone(): SpreadCoordinateValue {
         return new SpreadCoordinateValue();
     }
@@ -84,9 +84,9 @@ namespace Command {
     }
 
     export enum TestForScanChoice {
-        //% block="공기 포함"
+        //% block="include air"
         All = MCFunctionAST.ExecuteScan.All,
-        //% block="기준 영역의 공기 무시"
+        //% block="ignore air in the source area"
         Masked = MCFunctionAST.ExecuteScan.Masked
     }
 
@@ -95,9 +95,9 @@ namespace Command {
         constructor(check: MCFunctionAST.TestForCheck) { this.check = check; }
     }
 
-    /** 연결한 검사에 맞는 Minecraft 명령을 생성합니다. */
+    /** Build a Minecraft command for the connected check. */
     //% blockId=command_testfor_unified group="TESTFOR" weight=110
-    //% block="TESTFOR 검사 $check"
+    //% block="TESTFOR check $check"
     //% check.shadow="mcfunction_testfor_entity_check"
     export function testFor(check: TestForCheckValue): void {
         let command: MCFunctionAST.TestForCommand = {
@@ -107,20 +107,20 @@ namespace Command {
     }
 
     //% blockId=mcfunction_testfor_entity_check group="TESTFOR" weight=109
-    //% block="TESTFOR 대상 확인 $target"
+    //% block="TESTFOR target $target"
     //% target.shadow="mcfunction_testfor_nearest_player"
     export function testForEntityCheck(target: MCFunctionFields.TargetValue): TestForCheckValue {
         return new TestForCheckValue({ kind: MCFunctionAST.TestForKind.Entity, target: target ? target.target : undefined });
     }
 
     //% blockId=mcfunction_testfor_nearest_player group="TESTFOR" blockHidden=true
-    //% block="가장 가까운 플레이어 @p"
+    //% block="nearest player @p"
     export function testForNearestPlayer(): MCFunctionFields.TargetValue {
         return MCFunctionFields.targetSelector(MCFunctionFields.nearestPlayer(MCFunctionFields.noSelectorCondition()));
     }
 
     //% blockId=mcfunction_testforblock_check group="TESTFOR" weight=108
-    //% block="TESTFORBLOCK 좌표 $position 블록 $block || 상태 $states"
+    //% block="TESTFORBLOCK position $position block $block || states $states"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% position.shadow="mcfunction_position_relative" block.shadow="mcfunction_block_custom_id"
     //% states.shadow="mcfunction_block_states_none"
@@ -135,7 +135,7 @@ namespace Command {
     }
 
     //% blockId=mcfunction_testforblocks_check group="TESTFOR" weight=107
-    //% block="TESTFORBLOCKS 기준 영역 시작 $begin 끝 $end | 비교 영역 시작 $destination || 비교 방식 $scan"
+    //% block="TESTFORBLOCKS source from $begin to $end | comparison area begins at $destination || scan mode $scan"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% begin.shadow="mcfunction_position_absolute" end.shadow="mcfunction_position_absolute"
     //% destination.shadow="mcfunction_position_absolute" scan.defl=Command.TestForScanChoice.All

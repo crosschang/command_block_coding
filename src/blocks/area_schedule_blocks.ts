@@ -79,7 +79,7 @@ namespace Command {
         return new ScheduleDelayModeValue(mode);
     }
 
-    /** SCHEDULE의 사각형 또는 원형 범위 블록을 연결하세요. */
+    /** Connect a rectangular or circular area block from SCHEDULE. */
     //% blockId=command_ticking_area_add_unified group="TICKINGAREA" weight=101
     //% block="TICKINGAREA add $area || name $name | $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external

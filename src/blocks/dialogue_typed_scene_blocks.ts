@@ -72,7 +72,7 @@ namespace DialogueFile {
     //% group="Structured Scene" weight=116
     //% blockId=mcresource_dialogue_typed_open_none
     //% blockHidden=true
-    //% block="OPEN 없음"
+    //% block="no OPEN"
     export function openNone(): OpenSlotValue {
         return new OpenSlotValue([]);
     }
@@ -80,7 +80,7 @@ namespace DialogueFile {
     //% group="Structured Scene" weight=115
     //% blockId=mcresource_dialogue_typed_close_none
     //% blockHidden=true
-    //% block="CLOSE 없음"
+    //% block="no CLOSE"
     export function closeNone(): CloseSlotValue {
         return new CloseSlotValue([]);
     }
@@ -88,7 +88,7 @@ namespace DialogueFile {
     //% group="Structured Scene" weight=114
     //% blockId=mcresource_dialogue_typed_button_none
     //% blockHidden=true
-    //% block="BUTTON 없음"
+    //% block="no BUTTON"
     export function buttonNone(): ChoiceValue {
         return new ChoiceValue(undefined);
     }

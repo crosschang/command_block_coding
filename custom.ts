@@ -119,9 +119,9 @@ namespace Command {
     /** Add a note without running a Minecraft command. */
     //% blockId=command_comment
     //% group="COMMENT" weight=100
-    //% block="# 주석 %text"
+    //% block="# comment %text"
     //% text.shadow="text"
-    //% text.defl="스코어보드 테스트 준비"
+    //% text.defl="Prepare scoreboard test"
     export function comment(text: string): void {
         executeCommand(MCFunctionAST.createCommandComment(text));
     }
@@ -347,12 +347,12 @@ namespace Command {
     }
 
     /**
-     * 엔티티를 소환합니다. 방향을 지정할 때 위치를 생략하면 현재 위치를 사용합니다.
-     * @param spawnEvent 생성 이벤트를 쓰려면 회전이나 바라볼 대상을 지정하세요.
+     * Summon an entity. If you specify an orientation and omit the position, the current position is used.
+     * @param spawnEvent Specify a rotation or facing target when using a spawn event.
      */
     //% blockId=mcfunction_summon_unified
     //% group="SUMMON" weight=110
-    //% block="SUMMON 엔티티 $entity || 이름표 $nameTag | 위치 $spawnPosition | 방향 $orientation | 생성 이벤트 $spawnEvent"
+    //% block="SUMMON entity $entity || name $nameTag | position $spawnPosition | orientation $orientation | spawn event $spawnEvent"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% entity.shadow="mcfunction_entity_custom_id" spawnPosition.shadow="mcfunction_position_relative"
     //% orientation.shadow="mcfunction_summon_orientation_none"

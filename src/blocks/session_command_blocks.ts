@@ -1,13 +1,13 @@
 namespace Command {
     /**
-     * 플레이어에게 MakeCode 튜토리얼을 지정합니다. 커맨드 블록에서 직접 실행할 때는
-     * 대상에 @p 등을, NPC 버튼에서는 @initiator를 사용합니다.
-     * @param autoOpen 켜면 즉시 열고, 끄면 플레이어가 C 키를 눌러 열 수 있습니다.
-     * @param url MakeCode 튜토리얼 URL
-     * @param language MakeCode 편집기의 표시 언어
+     * Assign a MakeCode tutorial to a player. Use a target selector such as @p in a command block,
+     * and use @initiator for an NPC button.
+     * @param autoOpen Open immediately when enabled. Otherwise the player can press C to open it.
+     * @param url MakeCode tutorial URL
+     * @param language display language for the MakeCode editor
      */
     //% blockId=command_codebuilder_navigate blockNamespace=Education group="CODEBUILDER" weight=110
-    //% block="CODEBUILDER 튜토리얼 지정 대상 $target | 즉시 열기 $autoOpen | URL $url || 튜토리얼 잠금 $lock | 시작 편집기 $editor | 편집기 표시 언어 $language"
+    //% block="CODEBUILDER assign tutorial to $target | open now $autoOpen | URL $url || lock tutorial $lock | starting editor $editor | editor language $language"
     //% target.shadow="mcfunction_target_selector" autoOpen.shadow="toggleOnOff" autoOpen.defl=true
     //% url.shadow="text" url.defl="" inlineInputMode=external expandableArgumentMode="toggle"
     export function codeBuilderNavigate(target: MCFunctionFields.TargetValue, autoOpen: boolean, url: string,
@@ -17,9 +17,9 @@ namespace Command {
             target, autoOpen, url, lock, editor, language));
     }
 
-    /** 지정한 플레이어의 Code Builder 세션을 초기화합니다. */
+    /** Reset the specified player's Code Builder session. */
     //% blockId=command_codebuilder_reset blockNamespace=Education group="CODEBUILDER" weight=109
-    //% block="CODEBUILDER 초기화 대상 $target"
+    //% block="CODEBUILDER reset for $target"
     //% target.shadow="mcfunction_target_selector"
     export function codeBuilderReset(target: MCFunctionFields.TargetValue): void {
         Command.executeAudioCommand(MCFunctionBlocks.createCodeBuilderResetCommand(target));
@@ -34,9 +34,9 @@ namespace Command {
     }
 
     export enum ResourceUriManageAction {
-        //% block="조회 (미지원)"
+        //% block="query (unsupported)"
         Show = MCFunctionAST.ResourceUriAction.Show,
-        //% block="모든 링크 초기화"
+        //% block="clear all links"
         Clear = MCFunctionAST.ResourceUriAction.Clear
     }
 
@@ -57,9 +57,9 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(manage));
     }
 
-    /** 기본 또는 이름별 리소스 링크를 지정한 URI로 설정합니다. */
+    /** Set the default or named resource link to the specified URI. */
     //% blockId=command_resourceuri_configure blockNamespace=Education group="RESOURCEURI" weight=111
-    //% block="RESOURCEURI 설정 대상 $target URI $uri"
+    //% block="RESOURCEURI set link for $target URI $uri"
     //% target.shadow="mcfunction_resourceuri_target_default"
     //% uri.shadow="text" uri.defl=""
     export function resourceUriConfigure(target: ResourceUriTargetValue, uri?: string): void {
@@ -68,7 +68,7 @@ namespace Command {
     }
 
     //% blockId=command_resourceuri_clear_target blockNamespace=Education group="RESOURCEURI" weight=108
-    //% block="RESOURCEURI 링크 비우기 $target"
+    //% block="RESOURCEURI clear link $target"
     //% target.shadow="mcfunction_resourceuri_target_default"
     export function resourceUriClearTarget(target: ResourceUriTargetValue): void {
         executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(
@@ -77,20 +77,20 @@ namespace Command {
     }
 
     //% blockId=mcfunction_resourceuri_target_default blockNamespace=Education group="RESOURCEURI" weight=106
-    //% block="기본 리소스"
+    //% block="default resource"
     export function resourceUriTargetDefault(): ResourceUriTargetValue {
         return new ResourceUriTargetValue(MCFunctionAST.ResourceUriAction.Default);
     }
 
     //% blockId=mcfunction_resourceuri_target_named blockNamespace=Education group="RESOURCEURI" weight=105
-    //% block="이름 $name"
+    //% block="name $name"
     //% name.shadow="text" name.defl="Lesson"
     export function resourceUriTargetNamed(name: string): ResourceUriTargetValue {
         return new ResourceUriTargetValue(MCFunctionAST.ResourceUriAction.Named, name);
     }
 
     //% blockId=command_resourceuri blockNamespace=Education group="RESOURCEURI" weight=110 blockHidden=true
-    //% block="RESOURCEURI 조회 (미지원)"
+    //% block="RESOURCEURI query (unsupported)"
     export function resourceUri(): void {
         Command.executeAudioCommand(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Show));
     }
@@ -155,7 +155,7 @@ namespace Command {
     }
 
     //% blockId=command_kick group="KICK" weight=110
-    //% block="KICK player $target reason $reason (내보내기 전용)"
+    //% block="KICK player $target reason $reason (export only)"
     //% target.shadow="mcfunction_target_named_player"
     //% reason.shadow="text" reason.defl="Session ended"
     //% inlineInputMode=external
@@ -164,15 +164,15 @@ namespace Command {
     }
 
     export enum OperatorAction {
-        //% block="부여"
+        //% block="grant"
         Grant,
-        //% block="해제"
+        //% block="remove"
         Revoke
     }
 
-    /** 지정한 플레이어에게 운영자 권한을 부여하거나 해제합니다. */
+    /** Grant or remove operator permissions for the specified player. */
     //% blockId=command_operator_unified group="OP / DEOP" weight=111
-    //% block="OP / DEOP 플레이어 $target 운영자 권한 $action (내보내기 전용)"
+    //% block="OP / DEOP player $target operator permission $action (export only)"
     //% target.shadow="mcfunction_target_named_player" action.defl=Command.OperatorAction.Grant
     export function setOperator(target: MCFunctionFields.TargetValue, action: OperatorAction): void {
         let grant: boolean = undefined;
@@ -185,22 +185,22 @@ namespace Command {
     }
 
     //% blockId=command_op group="OP / DEOP" weight=110 blockHidden=true
-    //% block="OP player $target (내보내기 전용)"
+    //% block="OP player $target (export only)"
     //% target.shadow="mcfunction_target_named_player"
     export function op(target: MCFunctionFields.TargetValue): void {
         Command.executeAudioCommand(MCFunctionBlocks.createOperatorCommand(target, true));
     }
 
     //% blockId=command_deop group="OP / DEOP" weight=109 blockHidden=true
-    //% block="DEOP player $target (내보내기 전용)"
+    //% block="DEOP player $target (export only)"
     //% target.shadow="mcfunction_target_named_player"
     export function deop(target: MCFunctionFields.TargetValue): void {
         Command.executeAudioCommand(MCFunctionBlocks.createOperatorCommand(target, false));
     }
 
-    /** 플레이어의 권한을 설정합니다. 권한 값은 Education의 명령 문법을 따릅니다. */
+    /** Set the player's permission level using Minecraft Education command syntax. */
     //% blockId=command_permission_set group="PERMISSION" weight=110
-    //% block="PERMISSION SET 플레이어 $target (내보내기 전용) || 권한 $permission"
+    //% block="PERMISSION SET player $target (export only) || permission $permission"
     //% target.shadow="mcfunction_target_named_player"
     //% expandableArgumentMode="enabled"
     export function permissionSet(target: MCFunctionFields.TargetValue, permission?: MCFunctionAST.PermissionLevel): void {
@@ -212,14 +212,14 @@ namespace Command {
         executeAudioCommand(command);
     }
 
-    /** 접속자 목록을 표시합니다. 미리보기에서 조회 브릿지 행동 팩을 사용합니다. */
+    /** List connected players. Preview uses the bridge behavior pack to fetch the list. */
     //% blockId=command_list_players group="LIST" weight=110
     //% block="LIST connected players"
     export function listPlayers(): void {
         executeAudioCommand({ kind: MCFunctionAST.CommandKind.ListPlayers });
     }
 
-    /** 미리보기에서 팩 개수를 표시합니다. 이름·UUID·버전은 게임 채팅에서 상세 명령으로 확인하세요. */
+    /** Show the pack count in Preview. Use the verbose command in game chat for names, UUIDs and versions. */
     //% blockId=command_packstack group="PACKSTACK" weight=110
     //% block="PACKSTACK list $stackType packs || $details"
     //% expandableArgumentMode="enabled"
@@ -231,15 +231,15 @@ namespace Command {
     }
 
     export enum ReloadChoice {
-        //% block="기본"
+        //% block="default"
         Default,
-        //% block="전체 (all)"
+        //% block="all"
         All
     }
 
-    /** 표시 전용입니다. 어떤 옵션을 선택해도 실행하거나 명령어로 내보내지 않습니다. */
+    /** This block is for display only. No option runs or exports the command. */
     //% blockId=command_reload_disabled group="RELOAD" weight=110
-    //% block="RELOAD $scope (실행 비활성)"
+    //% block="RELOAD $scope (execution disabled)"
     //% scope.defl=Command.ReloadChoice.Default
     export function reload(scope: ReloadChoice): void {
         // Keep the selected option in the editor without adding a command to any execution or export path.

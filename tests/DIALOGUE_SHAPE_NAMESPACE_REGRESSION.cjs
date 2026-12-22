@@ -28,8 +28,11 @@ test('the Dialogue toolbox is split by block shape into exactly two new namespac
   assert.match(source,/namespace DialogueC \{/);
   assert.match(source,/namespace DialogueOne \{/);
   assert.doesNotMatch(source,/namespace Dialogue(?:Scene|Button|Event) \{/);
-  assert.ok(source.includes('block="DIALOGUE C자형"'));
-  assert.ok(source.includes('block="DIALOGUE 원블록"'));
+  assert.ok(source.includes('block="DIALOGUE C-shaped blocks"'));
+  assert.ok(source.includes('block="DIALOGUE single block"'));
+  const korean=JSON.parse(read('_locales/ko/command_block_coding-strings.json'));
+  assert.equal(korean['DialogueC|block'],'DIALOGUE C자형');
+  assert.equal(korean['DialogueOne|block'],'DIALOGUE 원블록');
   const existing=ids(source).filter(id=>id!==nextSceneId);
   assert.equal(ids(source).length,18);
   assert.deepEqual(existing.slice(0,5),cIds);

@@ -142,7 +142,7 @@ namespace MCFunctionResourceDialoguePreview {
 namespace ResourceFiles {
     //% group="Preview" weight=100
     //% blockId=mcresource_dialogue_live_preview
-    //% block="대화 미리보기 시작 장면 $sceneTag || 언어 $locale"
+    //% block="Preview dialogue from scene $sceneTag || language $locale"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
     //% locale.shadow="text" locale.defl="ko_KR"
     //% expandableArgumentMode="enabled"

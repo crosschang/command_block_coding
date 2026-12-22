@@ -37,14 +37,14 @@ namespace Command {
     }
 
     export enum PlaceFeatureKind {
-        //% block="기능"
+        //% block="feature"
         Feature = MCFunctionAST.PlaceKind.Feature,
-        //% block="기능 규칙"
+        //% block="feature rule"
         FeatureRule = MCFunctionAST.PlaceKind.FeatureRule
     }
 
     //% blockId=command_place_feature_unified group="PLACE" weight=111
-    //% block="PLACE $kind ID $id || 위치 $position"
+    //% block="PLACE $kind ID $id || position $position"
     //% id.shadow="text" id.defl="minecraft:undecorated_jungle_tree_feature"
     //% expandableArgumentMode="enabled" position.shadow="mcfunction_place_position_none"
     export function placeFeatureByKind(kind: PlaceFeatureKind, id: string,
@@ -134,20 +134,20 @@ namespace Command {
     }
 
     //% blockId=mcfunction_place_position_none blockHidden=true
-    //% block="position 사용 안 함"
+    //% block="default position"
     export function placePositionNone(): MCFunctionPositionFields.PositionValue {
         return new MCFunctionPositionFields.PositionValue(undefined);
     }
 
     //% blockId=mcfunction_place_options_none blockHidden=true
-    //% block="options 사용 안 함"
+    //% block="default options"
     export function placeOptionsNone(): PlaceOptionsValue { return new PlaceOptionsValue(); }
 
     //% blockId=mcfunction_place_flag_none blockHidden=true
-    //% block="사용 안 함"
+    //% block="not set"
     export function placeFlagNone(): PlaceFlagValue { return new PlaceFlagValue(); }
 
     //% blockId=mcfunction_place_liquid_none blockHidden=true
-    //% block="liquid 사용 안 함"
+    //% block="default liquid setting"
     export function placeLiquidNone(): PlaceLiquidValue { return new PlaceLiquidValue(); }
 }

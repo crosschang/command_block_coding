@@ -56,9 +56,9 @@ namespace Command {
         }
     }
 
-    /** 플레이어의 개인 스폰 지점을 설정하거나 초기화합니다. */
+    /** Set or clear a player's personal spawn point. */
     //% blockId=command_spawnpoint_unified group="SPAWNPOINT" weight=111
-    //% block="SPAWNPOINT $action || 대상 $target"
+    //% block="SPAWNPOINT $action || target $target"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% action.shadow="mcfunction_spawnpoint_action_set" target.shadow="mcfunction_target_selector"
     export function playerSpawnPoint(action: SpawnPointActionValue, target?: MCFunctionFields.TargetValue): void {
@@ -69,16 +69,16 @@ namespace Command {
         }
     }
 
-    /** 위치를 명시하면 대상 플레이어도 지정해야 합니다. */
+    /** Specify a target player when providing a position. */
     //% blockId=mcfunction_spawnpoint_action_set group="SPAWNPOINT" weight=103
-    //% block="설정 || 위치 $position"
+    //% block="set || position $position"
     //% expandableArgumentMode="enabled" position.shadow="mcfunction_position_absolute"
     export function spawnPointActionSet(position?: MCFunctionPositionFields.PositionValue): SpawnPointActionValue {
         return new SpawnPointActionValue(false, position);
     }
 
     //% blockId=mcfunction_spawnpoint_action_clear group="SPAWNPOINT" weight=102
-    //% block="초기화"
+    //% block="reset"
     export function spawnPointActionClear(): SpawnPointActionValue {
         return new SpawnPointActionValue(true);
     }

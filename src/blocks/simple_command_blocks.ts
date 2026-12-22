@@ -128,7 +128,7 @@ namespace Command {
     }
     //% blockId=command_tell
     //% group="TELL" weight=100
-    //% block="TELL $target message $message || 명령어 $alias"
+    //% block="TELL $target message $message || command alias $alias"
     //% target.shadow="mcfunction_selector_self"
     //% message.shadow="text" message.defl="Hello!"
     //% inlineInputMode=external expandableArgumentMode="enabled"
@@ -147,7 +147,7 @@ namespace Command {
     }
 
     //% blockId=command_time_set_unified group="TIME" weight=101
-    //% block="TIME 설정 $value"
+    //% block="TIME set $value"
     //% value.shadow="mcfunction_time_value_preset"
     export function timeSet(value: TimeSetValue): void {
         executeAudioCommand(MCFunctionBlocks.createTimeCommand(
@@ -156,13 +156,13 @@ namespace Command {
     }
 
     //% blockId=mcfunction_time_value_preset group="TIME" weight=96
-    //% block="시간대 $preset"
+    //% block="time of day $preset"
     export function timeValuePreset(preset: TimePresetChoice): TimeSetValue {
         return new TimeSetValue(MCFunctionAST.TimeAction.SetPreset, <MCFunctionAST.TimePreset><number>preset);
     }
 
     //% blockId=mcfunction_time_value_ticks group="TIME" weight=95
-    //% block="틱 $ticks" ticks.defl=6000
+    //% block="ticks $ticks" ticks.defl=6000
     export function timeValueTicks(ticks: number): TimeSetValue {
         return new TimeSetValue(MCFunctionAST.TimeAction.SetTicks, undefined, ticks);
     }
@@ -203,9 +203,9 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createWeatherCommand(<MCFunctionAST.WeatherType><number>weather, duration ? duration.duration : undefined));
     }
 
-    /** 현재 날씨 조회 명령을 생성합니다. 미리보기 결과는 브릿지 연결 작업에서 지원합니다. */
+    /** Query current weather. Preview uses the bridge behavior pack for the result. */
     //% blockId=command_weather_query group="WEATHER" weight=99
-    //% block="WEATHER 현재 날씨 조회"
+    //% block="WEATHER query current weather"
     export function weatherQuery(): void {
         executeAudioCommand({ kind: MCFunctionAST.CommandKind.WeatherQuery });
     }
@@ -239,9 +239,9 @@ namespace Command {
             <MCFunctionAST.InputPermissionState><number>state));
     }
 
-    /** 플레이어의 입력 권한 조회 명령을 생성합니다. 미리보기 결과는 브릿지 연결 작업에서 지원합니다. */
+    /** Query a player's input permission. Preview uses the bridge behavior pack for the result. */
     //% blockId=command_inputpermission_query group="INPUTPERMISSION" weight=99
-    //% block="INPUTPERMISSION 조회 대상 $target 권한 $permission || 상태 필터 $state"
+    //% block="INPUTPERMISSION query target $target permission $permission || state filter $state"
     //% target.shadow="mcfunction_selector_self"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     export function inputPermissionQuery(target: MCFunctionFields.SelectorValue,

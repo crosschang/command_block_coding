@@ -4,10 +4,10 @@
  * All APIs delegate to preserved DialogueFile implementations; AST is unchanged.
  */
 
-//% color=#B97132 weight=85 icon="\uf086" block="DIALOGUE C자형"
-//% groups='["파일","장면","버튼","이벤트"]'
+//% color=#B97132 weight=85 icon="\uf086" block="DIALOGUE C-shaped blocks"
+//% groups='["Files","Scenes","Buttons","Events"]'
 namespace DialogueC {
-    //% group="파일"
+    //% group="Files"
     //% blockId=mcresource_shape_c_file
     //% block="Dialogue JSON file $fileId format $formatVersion"
     //% fileId.shadow="text" fileId.defl="npc/intro"
@@ -18,9 +18,9 @@ namespace DialogueC {
         DialogueFile.define(fileId,formatVersion,handler);
     }
 
-    //% group="장면"
+    //% group="Scenes"
     //% blockId=mcresource_shape_c_scene
-    //% block="SCENE (C자형) $sceneTag NPC name $npcName text $message"
+    //% block="SCENE (C-shaped) $sceneTag NPC name $npcName text $message"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
     //% npcName.shadow="mcresource_text_plain"
     //% message.shadow="mcresource_text_translate"
@@ -31,10 +31,10 @@ namespace DialogueC {
         DialogueFile.scene(sceneTag,npcName,message,handler);
     }
 
-    //% group="버튼"
-    /** 장면 한 개에 버튼을 최대 6개까지 넣을 수 있습니다. */
+    //% group="Buttons"
+    /** A scene can have up to six buttons. */
     //% blockId=mcresource_shape_c_button
-    //% block="BUTTON (C자형) name $name"
+    //% block="BUTTON (C-shaped) name $name"
     //% name.shadow="mcresource_text_plain"
     //% handlerStatement=1
     //% inlineInputMode=external
@@ -42,35 +42,35 @@ namespace DialogueC {
         DialogueFile.button(name,handler);
     }
 
-    //% group="버튼"
+    //% group="Buttons"
     //% blockId=mcresource_shape_c_button_next_scene
-    //% block="다음 장면 $sceneTag"
+    //% block="next scene $sceneTag"
     //% sceneTag.shadow="text" sceneTag.defl="next_scene"
     export function nextScene(sceneTag: string): void {
         DialogueFile.nextScene(sceneTag);
     }
 
-    //% group="이벤트"
+    //% group="Events"
     //% blockId=mcresource_shape_c_open_section
-    //% block="OPEN (C자형) — when NPC dialogue opens"
+    //% block="OPEN (C-shaped) when NPC dialogue opens"
     //% handlerStatement=1
     export function openSection(handler: () => void): void {
         DialogueFile.openSection(handler);
     }
 
-    //% group="이벤트"
+    //% group="Events"
     //% blockId=mcresource_shape_c_close_section
-    //% block="CLOSE (C자형) — when NPC dialogue closes"
+    //% block="CLOSE (C-shaped) when NPC dialogue closes"
     //% handlerStatement=1
     export function closeSection(handler: () => void): void {
         DialogueFile.closeSection(handler);
     }
         }
 
-//% color=#6484A5 weight=84 icon="\uf0c9" block="DIALOGUE 원블록"
-//% groups='["장면","버튼","이벤트","명령"]'
+//% color=#6484A5 weight=84 icon="\uf0c9" block="DIALOGUE single block"
+//% groups='["Scenes","Buttons","Events","Commands"]'
         namespace DialogueOne {
-    //% group="장면"
+    //% group="Scenes"
     //% blockId=mcresource_shape_one_scene_choices
     //% block="scene choices $sceneTag NPC name $npcName text $message | button 1 $choice1 || button 2 $choice2 | button 3 $choice3 | button 4 $choice4 | button 5 $choice5 | button 6 $choice6"
     //% expandableArgumentMode=enabled
@@ -91,7 +91,7 @@ namespace DialogueC {
         DialogueFile.sceneChoices(sceneTag,npcName,message,choice1,choice2,choice3,choice4,choice5,choice6);
     }
 
-    //% group="장면"
+    //% group="Scenes"
     //% blockId=mcresource_shape_one_scene_typed
     //% block="SCENE $sceneTag NPC $npcName text $message | OPEN $open | CLOSE $close | BUTTON 1 $button1 || BUTTON 2 $button2 | BUTTON 3 $button3 | BUTTON 4 $button4 | BUTTON 5 $button5 | BUTTON 6 $button6"
     //% expandableArgumentMode=enabled
@@ -114,7 +114,7 @@ namespace DialogueC {
         DialogueFile.typedScene(sceneTag,npcName,message,open,close,button1,button2,button3,button4,button5,button6);
     }
 
-    //% group="버튼"
+    //% group="Buttons"
     //% blockId=mcresource_shape_one_button_choice
     //% block="button choice name $name run $command || next command $command2 | next command $command3"
     //% expandableArgumentMode=enabled
@@ -128,14 +128,14 @@ namespace DialogueC {
         return DialogueFile.buttonChoice(name,command,command2,command3);
     }
 
-    //% group="버튼"
+    //% group="Buttons"
     //% blockId=mcresource_shape_one_button_none
-    //% block="BUTTON 없음"
+    //% block="no BUTTON"
     export function none(): DialogueFile.ChoiceValue {
         return DialogueFile.buttonNone();
     }
 
-    //% group="이벤트"
+    //% group="Events"
     //% blockId=mcresource_shape_one_open_slot
     //% block="OPEN || command 1 $line1 | command 2 $line2 | command 3 $line3 | command 4 $line4"
     //% expandableArgumentMode=enabled
@@ -149,7 +149,7 @@ namespace DialogueC {
         return DialogueFile.openSlot(line1,line2,line3,line4);
     }
 
-    //% group="이벤트"
+    //% group="Events"
     //% blockId=mcresource_shape_one_close_slot
     //% block="CLOSE || command 1 $line1 | command 2 $line2 | command 3 $line3 | command 4 $line4"
     //% expandableArgumentMode=enabled
@@ -163,21 +163,21 @@ namespace DialogueC {
         return DialogueFile.closeSlot(line1,line2,line3,line4);
     }
 
-    //% group="이벤트"
+    //% group="Events"
     //% blockId=mcresource_shape_one_open_none
-    //% block="OPEN 없음"
+    //% block="no OPEN"
     export function openNone(): DialogueFile.OpenSlotValue {
         return DialogueFile.openNone();
     }
 
-    //% group="이벤트"
+    //% group="Events"
     //% blockId=mcresource_shape_one_close_none
-    //% block="CLOSE 없음"
+    //% block="no CLOSE"
     export function closeNone(): DialogueFile.CloseSlotValue {
         return DialogueFile.closeNone();
     }
 
-    //% group="명령"
+    //% group="Commands"
     //% blockId=mcresource_shape_one_button_command
     //% block="button command $line"
     //% line.shadow="text" line.defl="give @initiator minecraft:gold_ingot"
@@ -185,7 +185,7 @@ namespace DialogueC {
         DialogueFile.buttonCommand(line);
     }
 
-    //% group="명령"
+    //% group="Commands"
     //% blockId=mcresource_shape_one_section_command
     //% block="scene OPEN / CLOSE command $line"
     //% line.shadow="text" line.defl="say hello"
@@ -193,7 +193,7 @@ namespace DialogueC {
         DialogueFile.sectionCommand(line);
     }
 
-    //% group="명령"
+    //% group="Commands"
     //% blockId=mcresource_shape_one_on_open
     //% block="on open command $line"
     //% line.shadow="text" line.defl="say dialogue opened"
@@ -201,7 +201,7 @@ namespace DialogueC {
         DialogueFile.onOpen(line);
     }
 
-    //% group="명령"
+    //% group="Commands"
     //% blockId=mcresource_shape_one_on_close
     //% block="on close command $line"
     //% line.shadow="text" line.defl="say dialogue closed"
