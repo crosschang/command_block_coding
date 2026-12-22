@@ -1,5 +1,4 @@
 /** MakeCode value blocks for the shared Position AST. */
-//% color="#6A5ACD" weight=88 icon="\uf041" block="POSITION"
 namespace MCFunctionPositionFields {
     export class PositionValue {
         position: MCFunctionAST.Position;
@@ -10,6 +9,7 @@ namespace MCFunctionPositionFields {
     }
 
     //% blockId=mcfunction_position_absolute
+    //% blockNamespace=MCFunctionFields group="Coordinates"
     //% block="absolute position x $x y $y z $z"
     //% x.defl=0
     //% y.defl=64
@@ -25,6 +25,7 @@ namespace MCFunctionPositionFields {
     }
 
     //% blockId=mcfunction_position_relative
+    //% blockNamespace=MCFunctionFields group="Coordinates"
     //% block="relative position x ~$x y ~$y z ~$z"
     //% x.defl=0
     //% y.defl=0
@@ -40,6 +41,7 @@ namespace MCFunctionPositionFields {
     }
 
     //% blockId=mcfunction_position_local
+    //% blockNamespace=MCFunctionFields group="Coordinates"
     //% block="local position x ^$x y ^$y z ^$z"
     //% x.defl=0
     //% y.defl=0

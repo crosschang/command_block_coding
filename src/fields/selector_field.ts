@@ -5,8 +5,8 @@
  * 실제 명령 의미는 내부 Selector AST가 보존한다.
  */
 
-//% color="#6A5ACD" weight=90 icon="\uf05b" block="SELECTOR"
-//% groups='["Selector Targets", "Selector Conditions", "Common Values", "others"]'
+//% color="#6A5ACD" weight=90 icon="\uf05b" block="SELECTORS, COORDINATES AND ROTATION"
+//% groups='["Selector Targets", "Selector Conditions", "Coordinates", "Rotation", "Common Values", "others"]'
 namespace MCFunctionFields {
 
     // ---------------------------------------------------------------------

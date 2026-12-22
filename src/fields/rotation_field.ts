@@ -1,5 +1,4 @@
 /** MakeCode value blocks for the shared Rotation AST. */
-//% color="#6A5ACD" weight=87 icon="\uf2f1" block="ROTATION"
 namespace MCFunctionRotationFields {
     export class RotationValue {
         rotation: MCFunctionAST.Rotation;
@@ -10,6 +9,7 @@ namespace MCFunctionRotationFields {
     }
 
     //% blockId=mcfunction_rotation_absolute
+    //% blockNamespace=MCFunctionFields group="Rotation"
     //% block="absolute rotation yaw $yaw pitch $pitch"
     //% yaw.defl=0
     //% pitch.defl=0
@@ -23,6 +23,7 @@ namespace MCFunctionRotationFields {
     }
 
     //% blockId=mcfunction_rotation_relative
+    //% blockNamespace=MCFunctionFields group="Rotation"
     //% block="relative rotation yaw ~$yaw pitch ~$pitch"
     //% yaw.defl=0
     //% pitch.defl=0

@@ -5,6 +5,7 @@
 namespace MCFunctionExecuteRun {
     //% group="TAG" weight=108
     //% blockId=mcfunction_execute_run_group_tag_list
+    //% blockNamespace=ExecuteOne
     //% block="run TAG target $target LIST"
     //% target.shadow="mcfunction_selector_self"
     export function tagList(target: MCFunctionFields.SelectorValue): Command.ExecuteRunValue {

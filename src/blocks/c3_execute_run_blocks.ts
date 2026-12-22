@@ -1,10 +1,8 @@
 /** C3 EXECUTE RUN command reporters.
- * A separate MakeCode category with groups; each returns the canonical AST wrapper
+ * Run reporters shown in the ExecuteOne toolbox category return the canonical AST wrapper
  * accepted by Command.execute(...). Legacy Command.executeRunX() still works.
  * Do not serialize .mcfunction strings here.
  */
-//% color="#7651A8" weight=95 icon="\uf04b" block="EXECUTE RUN"
-//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "PARTICLE", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RIDE", "SAY", "SCOREBOARD", "SCRIPTEVENT", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
 namespace MCFunctionExecuteRun {
     //% blockId=mcfunction_execute_run_group_toggledownfall group="WEATHER" weight=90
     //% blockNamespace=ExecuteOne

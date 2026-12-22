@@ -15,6 +15,7 @@ const resource=read('src/project/resource_project.ts');
 const codec=read('src/project/resource_codec.ts');
 const coreExecute=read('src/blocks/c3_execute_blocks.ts');
 const runBlocks=read('src/blocks/c3_execute_run_blocks.ts');
+const tagListRun=read('src/blocks/c3_tag_list_run_blocks.ts');
 const pxt=JSON.parse(read('pxt.json'));
 const functionFile=read('function_file.ts');
 const commandBlocks=read('custom.ts');
@@ -101,6 +102,8 @@ test('namespace/toolbox metadata preserves original Execute and RUN IDs',()=>{
  assert.match(coreExecute,/blockId=command_execute_unified[\s\S]*?blockHidden=true/);
  assert.match(runBlocks,/blockId=mcfunction_execute_run_group_nested_execute[\s\S]*?blockHidden=true/);
  assert.ok((runBlocks.match(/blockNamespace=ExecuteOne/g)||[]).length>30);
+ assert.match(tagListRun,/blockId=mcfunction_execute_run_group_tag_list\s*\n\s*\/\/% blockNamespace=ExecuteOne/);
+ assert.doesNotMatch(runBlocks,/block="EXECUTE RUN"/);
  assert.match(codec,/MCFunctionCompiler\.compileCommand\(items\[i\]\)/);
 });
 test('C-shaped Execute preserves AST clause ordering and delegates once',()=>{
