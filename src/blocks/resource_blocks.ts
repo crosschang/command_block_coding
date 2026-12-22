@@ -185,9 +185,9 @@ namespace DialogueFile {
         return MCFunctionResourceProject.outputText("dialogue/" + fileId + ".json");
     }
 }
-/** Export plan is pure data. File creation/packaging is a separate Converter step. */
-//% color=#607D8B weight=82 icon="\uf1c5" block="RESOURCE OUTPUT"
-//% groups='["Preview", "Inspect", "Diagnostics"]'
+/** Preview and validate dialogue. Keep the resource export plan available for conversion. */
+//% color=#607D8B weight=82 icon="\uf1c5" block="DIALOGUE PREVIEW"
+//% groups='["Preview", "Diagnostics"]'
 namespace ResourceFiles {
     export enum DialogueLanguage {
         //% block="Korean (ko_KR)"
@@ -227,12 +227,11 @@ namespace ResourceFiles {
         MCFunctionResourcePreview.openNpcDialogue(sceneTag, locale);
     }
 
-    /** Compiler-ready records for the future pack exporter; no files written yet. */
+    /** Compiled paths and contents for the converter. */
     export function outputs(): MCFunctionResource.ResourceOutput[] {
         return MCFunctionResourceProject.outputPlan();
     }
-    //% group="Inspect" weight=99
-    //% blockId=mcresource_file_paths
+    //% blockId=mcresource_file_paths blockHidden=true
     //% block="generated resource paths"
     export function paths(): string {
         let files = outputs();
@@ -243,8 +242,7 @@ namespace ResourceFiles {
         }
         return result;
     }
-    //% group="Inspect" weight=98
-    //% blockId=mcresource_file_content
+    //% blockId=mcresource_file_content blockHidden=true
     //% block="generated resource text $path"
     //% path.shadow="text" path.defl="dialogue/npc/intro.json"
     export function text(path: string): string {

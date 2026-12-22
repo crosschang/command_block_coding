@@ -8,7 +8,7 @@ namespace MCFunctionResourceDialoguePreview {
     let sequence = 0;
     let sending = false;
 
-    function snapshot(start: string, locale: string): string {
+    function snapshot(start: string, locale: string, open?: MCFunctionAST.DialogueCommand): string {
         const docs = MCFunctionResourceProject.dialogueDocuments();
         const sceneTags: string[] = [];
         const scenes: MCFunctionResource.DialogueScene[] = [];
@@ -32,7 +32,12 @@ namespace MCFunctionResourceDialoguePreview {
             return MCFunctionResourceCodec.text(value);
         }
         const quote = MCFunctionResourceCodec.quote;
-        let data = "{\"start\":" + quote(start) + ",\"locale\":" + quote(locale) + ",\"scenes\":[";
+        let data = "{\"start\":" + quote(start) + ",\"locale\":" + quote(locale);
+        if (open) {
+            data += ",\"open\":{\"npc\":" + quote(MCFunctionCompiler.compilePlayerTarget(open.npc)) +
+                ",\"player\":" + quote(MCFunctionCompiler.compilePlayerTarget(open.player)) + "}";
+        }
+        data += ",\"scenes\":[";
         for (let i = 0; i < reachable.length; i++) {
             const scene = scenes[sceneTags.indexOf(reachable[i])];
             if (!scene) return "";
@@ -76,7 +81,24 @@ namespace MCFunctionResourceDialoguePreview {
         return data + "]}";
     }
 
-    export function show(start: string, locale: string): void {
+    export function tryOpen(command: MCFunctionAST.CommandNode): boolean {
+        if (command.kind !== MCFunctionAST.CommandKind.Dialogue) return false;
+        const dialogue = <MCFunctionAST.DialogueCommand>command;
+        if (dialogue.action !== MCFunctionAST.DialogueAction.Open || !dialogue.sceneName) return false;
+        if (FunctionFile.isRunningPreviewFunction()) return false;
+        const documents = MCFunctionResourceProject.dialogueDocuments();
+        for (let i = 0; i < documents.length; i++) {
+            const scenes = documents[i].scenes;
+            for (let j = 0; j < scenes.length; j++) {
+                if (scenes[j].sceneTag !== dialogue.sceneName) continue;
+                show(dialogue.sceneName, "ko_KR", dialogue);
+                return true;
+            }
+        }
+        return false;
+    }
+
+    export function show(start: string, locale: string, open?: MCFunctionAST.DialogueCommand): void {
         if (!MCFunctionResourceProject.allowDialoguePreview()) return;
         if (sending) {
             MCFunctionPreview.previewSay("대화 데이터를 보내는 중입니다.");
@@ -88,7 +110,7 @@ namespace MCFunctionResourceDialoguePreview {
             MCFunctionPreview.previewSay(issues[i].message);
             return;
         }
-        const data = snapshot(start, locale);
+        const data = snapshot(start, locale, open);
         if (data === undefined) return;
         if (!data) {
             MCFunctionPreview.previewSay("시작 장면을 찾을 수 없습니다. " + start);

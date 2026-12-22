@@ -306,6 +306,10 @@ namespace FunctionFile {
         return collectingTickValues;
     }
 
+    export function isRunningPreviewFunction(): boolean {
+        return functionExecutionDepth > 0;
+    }
+
     /** Bridge route configuration is Preview metadata, not function/tick content. */
     export function allowBridgeConfiguration(): boolean {
         if (MCFunctionResourceProject.rejectInDefinition("Preview control")) return false;

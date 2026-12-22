@@ -67,3 +67,15 @@ test('only NPC dialogue is offered for new dialogue blocks', () => {
     assert.doesNotMatch(annotationBefore('mcresource_open_npc_dialogue', 'export function openNpcDialogue('), /blockHidden/);
     assert.match(annotationBefore('mcresource_preview_dialogue', 'export function previewDialogue('), /\bblockHidden=true\b/);
 });
+
+test('resource output blocks stay compatible without appearing in the preview toolbox', () => {
+    for (const [id, signature] of [
+        ['mcresource_file_paths', 'export function paths(): string'],
+        ['mcresource_file_content', 'export function text(path: string): string'],
+    ]) {
+        assert.match(annotationBefore(id, signature), /\bblockHidden=true\b/);
+    }
+    assert.doesNotMatch(annotationBefore('mcresource_file_diagnostics',
+        'export function diagnostics()'), /blockHidden/);
+    assert.match(src, /return MCFunctionResourceProject\.outputPlan\(\)/);
+});

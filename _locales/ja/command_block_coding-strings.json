@@ -2,6 +2,8 @@
     "{id:category}BLOCK ID": "ブロック ID",
     "{id:category}DIALOGUE C-shaped blocks": "DIALOGUE C 字型ブロック",
     "{id:category}DIALOGUE single block": "DIALOGUE 単一ブロック",
+    "{id:category}DIALOGUE PREVIEW": "会話プレビュー",
+    "ResourceFiles|block": "会話プレビュー",
     "{id:category}ENTITY ID": "エンティティ ID",
     "{id:category}EXECUTE C-shaped blocks": "EXECUTE C 字型ブロック",
     "{id:category}EXECUTE single block": "EXECUTE 単一ブロック",

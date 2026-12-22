@@ -108,6 +108,7 @@ namespace Command {
             return;
         }
 
+        if (MCFunctionResourceDialoguePreview.tryOpen(command)) return;
         executeValidatedCommandNow(command);
     }
 

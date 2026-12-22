@@ -57,8 +57,9 @@ function makeCode(code, deliver = () => true) {
 
 async function verify() {
     const messages = [], forms = [], timers = [], replies = [], commands = [];
+    const formContents = [];
     let receive, leave, score = 0;
-    const player = { id: 'student', typeId: 'minecraft:player', isValid: true,
+    const player = { id: 'student', typeId: 'minecraft:player', isValid: true, commandPermissionLevel: 1,
         runCommand(line) {
             commands.push(line);
             if (line === 'scoreboard players add qa9test qa9_btn044 1') score++;
@@ -85,18 +86,34 @@ async function verify() {
         async show(target) {
             assert.equal(target, player);
             forms.push([this.heading, this.buttons]);
+            formContents.push(this.text);
             assert.ok(replies.length, 'expected an intentional form response');
             return replies.shift();
         }
     }
     const dialogue = vm.createContext({
         console, ActionFormData: Form, FormCancelationReason: { UserBusy: 'busy' },
+        CommandPermissionLevel: { GameDirectors: 1 },
         system: { runTimeout(handler, ticks) { if (ticks !== 2400) timers.push(handler); },
             afterEvents: { scriptEventReceive: { subscribe(handler) { receive = handler; } } } },
         world: { afterEvents: { playerLeave: { subscribe(handler) { leave = handler; } } } },
     });
     vm.runInContext(receiver, dialogue);
-    dialogue.registerDialoguePreview('qa', executor.runDialogueButtonCommands);
+    const npc = { isValid: true, typeId: 'minecraft:npc', nameTag: '이름표',
+        getComponent(type) {
+            assert.equal(type, 'minecraft:npc');
+            return { name: '마을 안내원' };
+        } };
+    const seenTargets = [];
+    let linkedTargets = [npc];
+    dialogue.registerDialoguePreview('qa', executor.runDialogueButtonCommands, (caller, target, scope, useTargets) => {
+        assert.equal(caller, player);
+        assert.equal(scope, '');
+        seenTargets.push(target);
+        if (target === '@e[tag=guide]') return useTargets(linkedTargets);
+        assert.equal(target, '@s');
+        return useTargets([player]);
+    });
     const deliver = line => {
         const [, id, data] = /^scriptevent (\S+) (.+)$/.exec(line);
         receive({ id, message: data, sourceEntity: player });
@@ -117,6 +134,52 @@ async function verify() {
     const exported = JSON.parse(first.context.ResourceFiles.text('dialogue/village.json'));
     const native = exported['minecraft:npc_dialogue'].scenes[0].buttons[0].commands;
     assert.deepEqual(native, ['/dialogue open @s @initiator square']);
+
+    const linkedDialogue = author('광장으로', 'square').replace('ResourceFiles.previewLiveDialogue("village");', `
+        const npcTarget = MCFunctionFields.targetSelector(MCFunctionFields.allEntities(
+            MCFunctionFields.addTagFilter("guide", false, MCFunctionFields.noSelectorCondition())));
+        const recipient = MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()));
+        Command.dialogue(npcTarget, Command.dialogueActionOpen(recipient, "village"));
+    `);
+    replies.push({ selection: 0 }, { canceled: true });
+    makeCode(linkedDialogue, deliver);
+    await flush();
+    assert.deepEqual(seenTargets.splice(0), ['@e[tag=guide]', '@s']);
+    assert.deepEqual(forms.slice(-2).map(([title]) => title), ['§0§r마을 안내원', '§0§r마을 안내원']);
+    assert.equal(formContents.at(-2), '§l마을§r\n\n안내');
+    assert.equal(formContents.at(-1), '§l광장§r\n\n광장입니다');
+    npc.getComponent = () => { throw new Error('unsupported component'); };
+    replies.push({ canceled: true });
+    makeCode(linkedDialogue, deliver);
+    await flush();
+    assert.equal(forms.at(-1)[0], '§0§r이름표');
+    npc.nameTag = '   ';
+    replies.push({ canceled: true });
+    makeCode(linkedDialogue, deliver);
+    await flush();
+    assert.equal(forms.at(-1)[0], '§0§rminecraft:npc');
+    npc.typeId = 'school:quest_guide';
+    replies.push({ canceled: true });
+    makeCode(linkedDialogue, deliver);
+    await flush();
+    assert.equal(forms.at(-1)[0], '§0§rschool:quest_guide');
+    linkedTargets = [npc, { ...npc }];
+    const linkedCount = forms.length;
+    makeCode(linkedDialogue, deliver);
+    await flush();
+    assert.equal(forms.length, linkedCount);
+    assert(messages.some(line => line.endsWith('NPC_TARGET_REQUIRES_ONE_ENTITY')));
+    player.commandPermissionLevel = 0;
+    makeCode(linkedDialogue, deliver);
+    await flush();
+    assert.equal(forms.length, linkedCount);
+    assert(messages.some(line => line.endsWith('DIALOGUE_PERMISSION_REQUIRED')));
+    player.commandPermissionLevel = 1;
+    const nativeOpen = makeCode(linkedDialogue.replace('Command.dialogue(npcTarget,',
+        'RuntimeBridge.select(RuntimeBridge.Transport.Original);\nCommand.dialogue(npcTarget,')
+        .replace('dialogueActionOpen(recipient, "village")', 'dialogueActionOpen(recipient, "installed")'));
+    assert(nativeOpen.messages.includes('dialogue open @e[tag=guide] @s installed'));
+
     replies.push({ selection: 0 }, { selection: 0 });
     makeCode(author('항구로 변경', 'harbor'), deliver);
     await flush();
@@ -187,7 +250,7 @@ async function verify() {
     const interrupted = makeCode(author('이동', 'square'), line => !line.includes(':part '));
     assert(interrupted.sent.at(-1).includes(':cancel '));
     assert(!interrupted.sent.some(line => line.includes(':commit ')));
-    console.log('PASS: scoped blocks, scene transitions, updated snapshots, six-button limit, and native dialogue export.');
+    console.log('PASS: linked NPC names and type IDs, preview permissions, scene transitions, six-button limit, and native dialogue export.');
 }
 
 verify().catch(error => { console.error(error); process.exitCode = 1; });
