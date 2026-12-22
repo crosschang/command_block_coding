@@ -158,7 +158,11 @@ namespace MCFunctionResourceValidator {
             checkCommands(s.onCloseCommands,out);
             if (s.buttons.length > 6)
                 issue(out,MCFunctionValidator.ValidationLevel.Error,"DIALOGUE_BUTTON_LIMIT",
-                    s.sceneTag + " 장면에는 버튼을 최대 6개까지 넣을 수 있습니다. 현재 " + s.buttons.length + "개입니다.");
+                    MCFunctionNotice.format(MCFunctionNotice.text(
+                        "{0} 장면에는 버튼을 최대 6개까지 넣을 수 있습니다. 현재 {1}개입니다.",
+                        "Scene {0} has {1} buttons. A scene may have up to 6 buttons.",
+                        "シーン {0} にボタンが {1} 個あります。上限は 6 個です。"),
+                        [s.sceneTag, "" + s.buttons.length]));
             for (let j = 0; j < s.buttons.length; j++) {
                 checkText(s.buttons[j].name,"button",languages,out);
                 if (s.buttons[j].name == undefined)
@@ -221,7 +225,11 @@ namespace MCFunctionResourceValidator {
                     const next = scene.buttons[b].nextScene;
                     if (next !== undefined && (!token(next,false) || sceneTags.indexOf(next) < 0)) {
                         issue(out,MCFunctionValidator.ValidationLevel.Error,"DIALOGUE_NEXT_SCENE_MISSING",
-                            scene.sceneTag + " 장면의 " + (b + 1) + "번 버튼이 연결한 장면을 찾을 수 없습니다. " + next);
+                            MCFunctionNotice.format(MCFunctionNotice.text(
+                                "{0} 장면의 {1}번 버튼이 연결한 장면을 찾을 수 없습니다. {2}",
+                                "Button {1} in scene {0} refers to a missing scene: {2}",
+                                "シーン {0} のボタン {1} が参照するシーン {2} が見つかりません。"),
+                                [scene.sceneTag, "" + (b + 1), next]));
                     }
                 }
             }

@@ -101,7 +101,10 @@ namespace MCFunctionResourceDialoguePreview {
     export function show(start: string, locale: string, open?: MCFunctionAST.DialogueCommand): void {
         if (!MCFunctionResourceProject.allowDialoguePreview()) return;
         if (sending) {
-            MCFunctionPreview.previewSay("대화 데이터를 보내는 중입니다.");
+            MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                "대화 데이터를 보내는 중입니다.",
+                "Sending dialogue data.",
+                "ダイアログデータを送信しています。"));
             return;
         }
         const issues = MCFunctionResourceProject.validate();
@@ -113,13 +116,19 @@ namespace MCFunctionResourceDialoguePreview {
         const data = snapshot(start, locale, open);
         if (data === undefined) return;
         if (!data) {
-            MCFunctionPreview.previewSay("시작 장면을 찾을 수 없습니다. " + start);
+            MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                "시작 장면을 찾을 수 없습니다. ",
+                "Start scene not found: ",
+                "開始シーンが見つかりません: ") + start);
             return;
         }
         const encodedLength = data.length * 4;
         const count = Math.ceil(encodedLength / chunkSize);
         if (count > maxChunks) {
-            MCFunctionPreview.previewSay("대화가 너무 깁니다. 미리보기 시작 장면의 범위를 줄이세요.");
+            MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                "대화가 너무 깁니다. 미리보기 시작 장면의 범위를 줄이세요.",
+                "The dialogue is too long. Reduce the range of scenes in the preview.",
+                "ダイアログが長すぎます。プレビューするシーンの範囲を狭めてください。"));
             return;
         }
         let hash = 0;
@@ -144,19 +153,28 @@ namespace MCFunctionResourceDialoguePreview {
     function sendSnapshot(id: string, encoded: string, count: number, hash: number): void {
         const event = "scriptevent " + eventPrefix;
         if (!player.execute(event + "begin " + id + " " + count + " " + encoded.length + " " + hash)) {
-            MCFunctionPreview.previewSay("대화 시험 팩으로 보내기 요청을 시작하지 못했습니다.");
+            MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                "대화 시험 팩으로 보내기 요청을 시작하지 못했습니다.",
+                "Could not start sending dialogue data to the preview pack.",
+                "プレビューパックへのダイアログ送信を開始できませんでした。"));
             return;
         }
         for (let i = 0; i < count; i++) {
             if (!player.execute(event + "part " + id + " " + i + " " + encoded.substr(i * chunkSize, chunkSize))) {
                 player.execute(event + "cancel " + id);
-                MCFunctionPreview.previewSay("대화 데이터 전송이 중단됐습니다.");
+                MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                    "대화 데이터 전송이 중단됐습니다.",
+                    "The dialogue transfer was interrupted.",
+                    "ダイアログのデータ転送が中断されました。"));
                 return;
             }
         }
         if (!player.execute(event + "commit " + id)) {
             player.execute(event + "cancel " + id);
-            MCFunctionPreview.previewSay("대화 데이터 전송 완료를 확인하지 못했습니다.");
+            MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                "대화 데이터 전송 완료를 확인하지 못했습니다.",
+                "Could not confirm that the dialogue transfer finished.",
+                "ダイアログのデータ転送完了を確認できませんでした。"));
         }
     }
 }

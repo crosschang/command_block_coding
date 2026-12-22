@@ -15,6 +15,11 @@ const env = {
     say: (msg) => output.push(['say',msg]),
   },
   MCFunctionProject: {createTickFile: ()=>({values:[]})},
+  MCFunctionResourceProject: {rejectInDefinition: ()=>false},
+  ExecuteC: {rejectNestedDefinition: ()=>false},
+  loops: {runInBackground: ()=>{}},
+  RuntimeBridge: {willUseChunkedFunctionPreview: ()=>false, initializePreview: ()=>{}},
+  MCFunctionOrderedPreview: {recordExecutionStage: ()=>{}, isEnabled: ()=>false},
   MCFunctionValidator: {ValidationLevel:{Error:0,Warning:1,Info:2}, hasError: (issues)=>issues.some(i=>i.level===0)},
   MCFunctionPreview: {
     previewSay: (msg)=>output.push(['preview',msg]),
@@ -24,16 +29,18 @@ const env = {
   Math, console,
 };
 vm.createContext(env);
-for (const file of ['src/preview/diagnostic_store.ts','function_file.ts']) {
+for (const file of ['src/preview/notice_language.ts','src/preview/diagnostic_store.ts','function_file.ts']) {
   const source=fs.readFileSync(path.join(__dirname,'../../',file),'utf8');
   const compiled = ts.transpileModule(source, {compilerOptions:{target:ts.ScriptTarget.ES5,module:ts.ModuleKind.None}}).outputText;
   vm.runInContext(compiled,env,{filename:file});
 }
 assert(!env.MCFunctionDiagnostics.isReservedChatCommand('cbi_diag'));
 assert(env.MCFunctionDiagnostics.isReservedChatCommand('?'));
-assert(env.MCFunctionDiagnostics.isReservedChatCommand('cbi_page'));
+assert(!env.MCFunctionDiagnostics.isReservedChatCommand('cbi_page'));
+assert(env.MCFunctionDiagnostics.isReservedChatCommand('?2'));
+env.Preview.setNoticeLanguage(env.MCFunctionNotice.Language.English);
 env.MCFunctionDiagnostics.ensureChatRegistered();
-assert.deepStrictEqual(Object.keys(chat).sort(), ['?','cbi_page']);
+assert.deepStrictEqual(Object.keys(chat).sort(), ['?','?1']);
 assert.equal(env.MCFunctionDiagnostics.chatCommandName,undefined);
 env.FunctionFile.define('cbi_diag', function(){});
 assert(Object.prototype.hasOwnProperty.call(chat,'cbi_diag'), 'user-defined function needs a runnable chat handler');

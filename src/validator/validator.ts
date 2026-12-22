@@ -2743,14 +2743,23 @@ namespace MCFunctionValidator {
             addIssue(issues, ValidationLevel.Error, "RESOURCEURI_NAME", "Only RESOURCEURI NAMED takes a name, and it is required.");
         }
         if (action == MCFunctionAST.ResourceUriAction.Show) {
-            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_QUERY_UNSUPPORTED", "RESOURCEURI 조회는 지원되지 않습니다.");
+            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_QUERY_UNSUPPORTED", MCFunctionNotice.text(
+                    "RESOURCEURI 조회는 지원되지 않습니다.",
+                    "RESOURCEURI lookup is unsupported.",
+                    "RESOURCEURI の照会はサポートされていません。"));
         }
         if (command.clearTargetUri === true) {
             if (!linkTarget || command.uri != undefined) {
-                addIssue(issues, ValidationLevel.Error, "RESOURCEURI_CLEAR_TARGET", "링크 비우기에는 기본 또는 이름별 대상을 지정하세요.");
+                addIssue(issues, ValidationLevel.Error, "RESOURCEURI_CLEAR_TARGET", MCFunctionNotice.text(
+                    "링크 비우기에는 기본 또는 이름별 대상을 지정하세요.",
+                    "Choose the default link or a named link to clear.",
+                    "削除する既定リンクまたは名前付きリンクを指定してください。"));
             }
         } else if (linkTarget ? !validSingleLineArgument(command.uri) : command.uri != undefined) {
-            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_URI", "링크를 설정하려면 URI를 입력하세요. 비우려면 링크 비우기 블록을 사용하세요.");
+            addIssue(issues, ValidationLevel.Error, "RESOURCEURI_URI", MCFunctionNotice.text(
+                    "링크를 설정하려면 URI를 입력하세요. 비우려면 링크 비우기 블록을 사용하세요.",
+                    "Enter a URI to set a link. Use the clear-link block to remove it.",
+                    "リンクを設定するには URI を入力してください。削除するにはリンクを削除するブロックを使ってください。"));
         }
         return issues;
     }
@@ -3525,7 +3534,10 @@ namespace MCFunctionValidator {
                 addIssue(issues, ValidationLevel.Error, "RAW_EMPTY_COMMAND", "RAW COMMAND cannot be empty.");
             } else if (MCFunctionAST.rawCommandRestriction(raw.raw) == MCFunctionAST.RawCommandRestriction.Disabled) {
                 addIssue(issues, ValidationLevel.Error, "RAW_RELOAD_DISABLED",
-                    "RELOAD는 실행하거나 내보낼 수 없습니다.");
+                    MCFunctionNotice.text(
+                    "RELOAD는 실행하거나 내보낼 수 없습니다.",
+                    "RELOAD cannot be run or exported.",
+                    "RELOAD は実行もエクスポートもできません。"));
             }
         }
 

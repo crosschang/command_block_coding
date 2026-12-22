@@ -36,7 +36,10 @@ namespace MCFunctionResourceProject {
     }
     export function allowDialoguePreview(): boolean {
         if (!FunctionFile.allowBridgeConfiguration()) return false;
-        return !captureStructureError("DIALOGUE_PREVIEW_CONTEXT", "대화 미리보기는 장면이나 언어 정의 밖에서 실행하세요.");
+        return !captureStructureError("DIALOGUE_PREVIEW_CONTEXT", MCFunctionNotice.text(
+            "대화 미리보기는 장면이나 언어 정의 밖에서 실행하세요.",
+            "Run the dialogue preview outside scene and language definitions.",
+            "ダイアログのプレビューは、シーンや言語の定義の外で実行してください。"));
     }
     function canDefine(label: string): boolean {
         if (activeLanguage || activeDialogue) {
@@ -218,12 +221,18 @@ namespace MCFunctionResourceProject {
     }
     export function buttonNextScene(sceneTag: string): void {
         if (!activeButton) {
-            record("DIALOGUE_NEXT_SCENE_CONTEXT: 다음 장면은 버튼 안에 넣으세요.");
+            record(MCFunctionNotice.text(
+                "DIALOGUE_NEXT_SCENE_CONTEXT: 다음 장면은 버튼 안에 넣으세요.",
+                "DIALOGUE_NEXT_SCENE_CONTEXT: Put the next scene inside a button.",
+                "DIALOGUE_NEXT_SCENE_CONTEXT: 次のシーンはボタンの中に指定してください。"));
             return;
         }
         if (activeButton.nextScene !== undefined) {
-            record("DIALOGUE_NEXT_SCENE_DUPLICATE: " + activeScene.sceneTag +
-                " 장면의 " + activeScene.buttons.length + "번 버튼에 다음 장면을 하나만 지정하세요.");
+            record("DIALOGUE_NEXT_SCENE_DUPLICATE: " + MCFunctionNotice.format(MCFunctionNotice.text(
+                "{0} 장면의 {1}번 버튼에 다음 장면을 하나만 지정하세요.",
+                "Specify only one next scene for button {1} in scene {0}.",
+                "シーン {0} のボタン {1} には次のシーンを 1 つだけ指定してください。"),
+                [activeScene.sceneTag, "" + activeScene.buttons.length]));
             return;
         }
         activeButton.nextScene = sceneTag || "";

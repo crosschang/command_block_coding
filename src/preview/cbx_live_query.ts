@@ -391,7 +391,7 @@ namespace MCFunctionLiveQuery {
                 result.status = "UNAVAILABLE";
             } else {
                 const sources = ["CURRENT", "OBSERVED", "SAVED"];
-                const conditions = ["맑음", "비", "뇌우"];
+                const conditions = [MCFunctionNotice.text("맑음", "Clear", "晴れ"), MCFunctionNotice.text("비", "Rain", "雨"), MCFunctionNotice.text("뇌우", "Thunder", "雷雨")];
                 result.status = sources[Math.floor((value - 1) / 3)];
                 result.items.push(conditions[(value - 1) % 3]);
                 result.total = 1;

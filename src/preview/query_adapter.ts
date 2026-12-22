@@ -30,7 +30,10 @@ namespace MCFunctionPreview {
         RuntimeBridge.initializePreview();
         if (!MCFunctionCBX12Bridge.isEnabled()) return false;
         if (!MCFunctionLiveQuery.requestPlayerListDisplay()) {
-            previewSay("WARNING [LIST_QUERY_SEND_FAILED] 접속자 목록을 요청하지 못했습니다. 조회 브릿지 행동 팩을 확인하세요.");
+            previewSay(MCFunctionNotice.text(
+                "WARNING [LIST_QUERY_SEND_FAILED] 접속자 목록을 요청하지 못했습니다. 조회 브릿지 행동 팩을 확인하세요.",
+                "WARNING [LIST_QUERY_SEND_FAILED] Could not request the player list. Check the query bridge behavior pack.",
+                "WARNING [LIST_QUERY_SEND_FAILED] プレイヤー一覧を照会できませんでした。照会ブリッジのビヘイビアーパックを確認してください。"));
         }
         return true;
     }
@@ -48,8 +51,15 @@ namespace MCFunctionPreview {
             command.kind == MCFunctionAST.CommandKind.Scoreboard || command.kind == MCFunctionAST.CommandKind.Tag)
             return false;
         const hint = command.kind === MCFunctionAST.CommandKind.PackStack ?
-            "게임 채팅에서 /" + MCFunctionCompiler.compileCommand(command) + "을 실행하세요." :
-            "조회 결과를 보려면 통합 브릿지 행동 팩을 사용하세요.";
+            MCFunctionNotice.format(MCFunctionNotice.text(
+                "게임 채팅에서 /{0}을 실행하세요.",
+                "Run /{0} in game chat.",
+                "ゲーム内チャットで /{0} を実行してください。"),
+                [MCFunctionCompiler.compileCommand(command)]) :
+            MCFunctionNotice.text(
+                "조회 결과를 보려면 통합 브릿지 행동 팩을 사용하세요.",
+                "Use the unified bridge behavior pack to show the result.",
+                "照会結果を表示するには、統合ブリッジのビヘイビアーパックを使用してください。");
         previewSay("INFO [QUERY_BRIDGE_UNAVAILABLE] " + hint);
         return true;
     }
@@ -221,8 +231,11 @@ namespace MCFunctionPreview {
     }
 
     function showSessionBooleanSetting(label: string, value: string): void {
-        previewSay("INFO [SESSION_KNOWN] " + label + " = " + (value || "알 수 없음") +
-            " · 이번 실행에서 성공 응답을 받은 마지막 블록 설정");
+        previewSay("INFO [SESSION_KNOWN] " + label + " = " + (value || MCFunctionNotice.text("알 수 없음", "unknown", "不明")) +
+            MCFunctionNotice.text(
+                " · 이번 실행에서 성공 응답을 받은 마지막 블록 설정",
+                " · Last block setting confirmed in this run",
+                " · 今回の実行で最後に成功を確認したブロックの設定"));
     }
 
     /**
@@ -297,11 +310,18 @@ namespace MCFunctionPreview {
             }
             case MCFunctionAST.CommandKind.GameTest:
                 if ((<MCFunctionAST.GameTestCommand>command).action == MCFunctionAST.GameTestAction.Position)
-                    previewSay("GameTest 좌표가 표시되지 않으면 시험 구조의 블록을 조준하고 게임 채팅에서 /gametest pos를 실행하세요.");
+                    previewSay(MCFunctionNotice.text(
+                        "GameTest 좌표가 표시되지 않으면 시험 구조의 블록을 조준하고 게임 채팅에서 /gametest pos를 실행하세요.",
+                        "If no GameTest coordinates appear, aim at a block in the test structure and run /gametest pos in game chat.",
+                        "GameTest の座標が表示されない場合は、テスト構造物のブロックに照準を合わせ、ゲーム内チャットで /gametest pos を実行してください。"));
                 return;
         }
         if (query) {
-            previewSay("조회값은 게임 채팅에서 /" + MCFunctionCompiler.compileCommand(command) + " 명령으로 확인하세요.");
+            previewSay(MCFunctionNotice.format(MCFunctionNotice.text(
+                "조회값은 게임 채팅에서 /{0} 명령으로 확인하세요.",
+                "Check the value with /{0} in game chat.",
+                "照会結果はゲーム内チャットで /{0} を実行して確認してください。"),
+                [MCFunctionCompiler.compileCommand(command)]));
         }
     }
 

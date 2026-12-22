@@ -120,10 +120,16 @@ namespace MCFunctionRuntime {
     export function rejectRestrictedPreview(command: MCFunctionAST.CommandNode): boolean {
         switch (previewRestriction(command)) {
             case MCFunctionAST.RawCommandRestriction.GameChatOnly:
-                MCFunctionPreview.previewSay("INFO [PREVIEW_GAME_CHAT_REQUIRED] 게임 채팅에서 월드 호스트(SETMAXPLAYERS) 또는 관리자(CONNECT·WSSERVER·SCRIPT) 권한으로 직접 실행하세요.");
+                MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                    "INFO [PREVIEW_GAME_CHAT_REQUIRED] 게임 채팅에서 월드 호스트(SETMAXPLAYERS) 또는 관리자(CONNECT·WSSERVER·SCRIPT) 권한으로 직접 실행하세요.",
+                    "INFO [PREVIEW_GAME_CHAT_REQUIRED] Run the command in game chat as the world host (SETMAXPLAYERS) or an administrator (CONNECT, WSSERVER, SCRIPT).",
+                    "INFO [PREVIEW_GAME_CHAT_REQUIRED] ワールドのホスト（SETMAXPLAYERS）または管理者（CONNECT・WSSERVER・SCRIPT）としてゲーム内チャットで実行してください。"));
                 return true;
             case MCFunctionAST.RawCommandRestriction.ExportOnly:
-                MCFunctionPreview.previewSay("INFO [PREVIEW_EXPORT_ONLY] 권한 변경과 강제 퇴장 블록은 mcfunction 내보내기에서 사용할 수 있습니다.");
+                MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                    "INFO [PREVIEW_EXPORT_ONLY] 권한 변경과 강제 퇴장 블록은 mcfunction 내보내기에서 사용할 수 있습니다.",
+                    "INFO [PREVIEW_EXPORT_ONLY] Permission changes and player removal can be used in exported mcfunction files.",
+                    "INFO [PREVIEW_EXPORT_ONLY] 権限の変更とプレイヤーの退出は、エクスポートした mcfunction ファイルで使用できます。"));
                 return true;
         }
         return false;

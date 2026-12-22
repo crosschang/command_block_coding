@@ -129,8 +129,14 @@ namespace MCFunctionOrderedPreview {
             loops.pause(SLOW_REQUEST_NOTICE_MS);
             if (progressRequestId != id) return;
             progressNoticeShown = true;
-            report("INFO [P4O2H_WAITING] Minecraft 응답 대기 중 · " + name,
-                "Minecraft 응답을 기다리는 중이에요.");
+            report(MCFunctionNotice.text(
+                "INFO [P4O2H_WAITING] Minecraft 응답 대기 중 · ",
+                "INFO [P4O2H_WAITING] Waiting for Minecraft · ",
+                "INFO [P4O2H_WAITING] Minecraft の応答待ち · ") + name,
+                MCFunctionNotice.text(
+                    "Minecraft 응답을 기다리는 중이에요.",
+                    "Waiting for Minecraft to respond.",
+                    "Minecraft の応答を待っています。"));
         });
     }
 
@@ -254,7 +260,10 @@ namespace MCFunctionOrderedPreview {
         readbackReady = good ? 1 : -1;
         if (explicit) MCFunctionPreview.previewSay(good
             ? "INFO [P4O2H_PLAYER_SCORE_PASS] @s receipt 0/2/3/9 and nonce verified."
-            : "ERROR [P4O2H_PLAYER_SCORE_FAIL] 브릿지 응답 확인에 실패했습니다.");
+            : MCFunctionNotice.text(
+                "ERROR [P4O2H_PLAYER_SCORE_FAIL] 브릿지 응답 확인에 실패했습니다.",
+                "ERROR [P4O2H_PLAYER_SCORE_FAIL] Could not verify the bridge response.",
+                "ERROR [P4O2H_PLAYER_SCORE_FAIL] ブリッジの応答を確認できませんでした。"));
         else if (good) report("INFO [P4O2H_PLAYER_SCORE_PASS] @s receipt 0/2/3/9 and nonce verified.");
         return good;
     }
@@ -338,7 +347,10 @@ namespace MCFunctionOrderedPreview {
             } else if (ackTransport == AckTransport.PlayerScoreboard) {
                 if (!resetPlayerScoreboardAck()) {
                     report("ERROR [P4O2H_SCORE_CLEANUP] id=" + id,
-                        "이전 응답을 정리하지 못했어요. 게임 결과를 확인한 뒤 미리보기를 다시 시작하세요.");
+                        MCFunctionNotice.text(
+                            "이전 응답을 정리하지 못했어요. 게임 결과를 확인한 뒤 미리보기를 다시 시작하세요.",
+                            "Could not clear the previous response. Check the game result, then start the preview again.",
+                            "前回の応答を消去できませんでした。ゲームの結果を確認してからプレビューをやり直してください。"));
                     return AckStatus.Error;
                 }
             } else {
@@ -349,19 +361,31 @@ namespace MCFunctionOrderedPreview {
             switch (status) {
                 case AckStatus.Done:
                     report("INFO [P4O2D_ACK_DONE] " + name + " id=" + id + " poll=" + (attempt + 1),
-                        showedProgress ? "명령 실행이 끝났어요." : "");
+                        showedProgress ? MCFunctionNotice.text(
+                            "명령 실행이 끝났어요.",
+                            "Command execution has finished.",
+                            "コマンドの実行が完了しました。") : "");
                     break;
                 case AckStatus.ZeroResult:
                     report("WARNING [P4O2H_ACK_ZERO_RESULT] " + name + " id=" + id + " poll=" + (attempt + 1),
-                        "성공 결과를 확인하지 못했어요. 명령의 조건과 대상을 확인하세요.");
+                        MCFunctionNotice.text(
+                            "성공 결과를 확인하지 못했어요. 명령의 조건과 대상을 확인하세요.",
+                            "Could not verify a successful result. Check the command’s conditions and targets.",
+                            "コマンドの成功を確認できませんでした。条件と対象を確認してください。"));
                     break;
                 case AckStatus.ReadbackUnavailable:
                     report("WARNING [P4O2H_ACK_READBACK_UNAVAILABLE] " + name + " id=" + id + " poll=" + (attempt + 1),
-                        "일부 값을 읽지 못했어요. 채팅에 표시된 조회 안내를 확인하세요.");
+                        MCFunctionNotice.text(
+                            "일부 값을 읽지 못했어요. 채팅에 표시된 조회 안내를 확인하세요.",
+                            "Some values could not be read. Check the lookup instructions in chat.",
+                            "一部の値を読み取れませんでした。チャットの照会案内を確認してください。"));
                     break;
                 default:
                     report("ERROR [P4O2D_ACK_ERROR] " + name + " id=" + id + " poll=" + (attempt + 1),
-                        "명령 실행 중 오류가 발생했어요. 일부 명령이 실행됐을 수 있으니 결과를 확인한 뒤 다시 시도하세요.");
+                        MCFunctionNotice.text(
+                            "명령 실행 중 오류가 발생했어요. 일부 명령이 실행됐을 수 있으니 결과를 확인한 뒤 다시 시도하세요.",
+                            "An error occurred. Some commands may have run, so check the result before retrying.",
+                            "コマンドの実行中にエラーが発生しました。一部のコマンドが実行されている可能性があるため、結果を確認してから再試行してください。"));
                     break;
             }
             return status;
@@ -375,7 +399,10 @@ namespace MCFunctionOrderedPreview {
         else if (ackTransport == AckTransport.PlayerScoreboard)
             resetPlayerScoreboardAck();
         report("WARNING [P4O2D_ACK_TIMEOUT] " + name + " id=" + id,
-            "아직 완료 응답을 받지 못했어요. 같은 명령을 다시 보내기 전에 게임 결과를 확인하세요.");
+            MCFunctionNotice.text(
+                "아직 완료 응답을 받지 못했어요. 같은 명령을 다시 보내기 전에 게임 결과를 확인하세요.",
+                "The completion response has not arrived. Check the game result before sending the same command again.",
+                "完了の応答が届いていません。同じコマンドを再送する前にゲームの結果を確認してください。"));
         return AckStatus.Timeout;
     }
 
@@ -427,11 +454,20 @@ namespace MCFunctionOrderedPreview {
         progressRequestId = "";
         lastReceipt = status;
         recordExecutionStage("ERROR " + reason);
-        let notice = "명령을 준비하지 못했어요. 블록의 입력과 함수 정의를 확인하세요.";
+        let notice = MCFunctionNotice.text(
+            "명령을 준비하지 못했어요. 블록의 입력과 함수 정의를 확인하세요.",
+            "Could not prepare the command. Check the block inputs and function definitions.",
+            "コマンドを準備できませんでした。ブロックの入力と関数の定義を確認してください。");
         if (reason == "READBACK")
-            notice = "Minecraft 응답을 확인할 수 없어요. CBX 행동팩이 활성화되어 있는지 확인하세요.";
+            notice = MCFunctionNotice.text(
+                "Minecraft 응답을 확인할 수 없어요. CBX 행동팩이 활성화되어 있는지 확인하세요.",
+                "Could not confirm a Minecraft response. Check that the CBX behavior pack is active.",
+                "Minecraft の応答を確認できません。CBX ビヘイビアーパックが有効か確認してください。");
         else if (reason == "SEND_FAILED")
-            notice = "명령 전송을 확인하지 못했어요. 다시 보내기 전에 게임 결과를 확인하세요.";
+            notice = MCFunctionNotice.text(
+                "명령 전송을 확인하지 못했어요. 다시 보내기 전에 게임 결과를 확인하세요.",
+                "Could not verify the submission. Check the game result before sending the command again.",
+                "送信を確認できませんでした。もう一度送信する前にゲームの結果を確認してください。");
         report("ERROR [P4O2H_CHUNK_" + reason + "] id=" + lastId, notice);
         inFlight = false;
     }
@@ -537,7 +573,10 @@ namespace MCFunctionOrderedPreview {
         prepared: PreparedChunk, showProgress: boolean, functionPreview = false): void {
         if (inFlight) {
             report("ERROR [P4O2D_ACK_BUSY] " + name,
-                "이전 명령의 응답을 기다리는 중이에요. 완료된 뒤 다시 실행하세요.");
+                MCFunctionNotice.text(
+                    "이전 명령의 응답을 기다리는 중이에요. 완료된 뒤 다시 실행하세요.",
+                    "Waiting for the previous command to respond. Run again after it finishes.",
+                    "前のコマンドの応答を待っています。完了してから実行してください。"));
             return;
         }
         inFlight = true;
@@ -609,7 +648,10 @@ namespace MCFunctionOrderedPreview {
                 return;
             }
             if (!chunked && MCFunctionRuntime.displayQueryLeaf(nodes[i])) {
-                MCFunctionPreview.previewSay("INFO [QUERY_BRIDGE_UNAVAILABLE] 통합 브릿지 행동 팩이 필요합니다.");
+                MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                    "INFO [QUERY_BRIDGE_UNAVAILABLE] 통합 브릿지 행동 팩이 필요합니다.",
+                    "INFO [QUERY_BRIDGE_UNAVAILABLE] The unified bridge behavior pack is required.",
+                    "INFO [QUERY_BRIDGE_UNAVAILABLE] 統合ブリッジのビヘイビアーパックが必要です。"));
                 markRejected();
                 return;
             }
@@ -621,7 +663,10 @@ namespace MCFunctionOrderedPreview {
         trace("SUBMIT_ENTER " + name, "pending");
         if (inFlight) {
             report("ERROR [P4O2D_ACK_BUSY] " + name,
-                "이전 명령의 응답을 기다리는 중이에요. 완료된 뒤 다시 실행하세요.");
+                MCFunctionNotice.text(
+                    "이전 명령의 응답을 기다리는 중이에요. 완료된 뒤 다시 실행하세요.",
+                    "Waiting for the previous command to respond. Run again after it finishes.",
+                    "前のコマンドの応答を待っています。完了してから実行してください。"));
             return;
         }
         lastId = "";

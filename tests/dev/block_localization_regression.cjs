@@ -23,7 +23,8 @@ const shadowsByKey = new Map();
 const koreanToolboxLabels = new Set([
     '{id:category}LANG FILE', '{id:group}LANG FILE', '{id:group}Entries'
 ]);
-const publicKoreanLabels = new Set();
+const publicLabels = new Set();
+const publicHelpKeys = new Set();
 const koreanSyntax = new Map([
     ['Command.dialogueActionChange|block', /\bchange\b/],
     ['Command.ExecutePolarity.Unless|block', /\bunless\b/],
@@ -87,8 +88,15 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
                 }
             }
             if (hasBlock && ts.isFunctionDeclaration(node)) {
-                for (const doc of node.jsDoc || [])
+                for (const doc of node.jsDoc || []) {
                     assert.doesNotMatch(doc.getText(tree), /[가-힣]/, file + ' ' + qualifiedName + ' default tooltip');
+                    if (hidden || file.endsWith('.generated.ts')) continue;
+                    if (doc.comment) publicHelpKeys.add(qualifiedName);
+                    for (const tag of doc.tags || []) {
+                        if (ts.isJSDocParameterTag(tag) && tag.comment)
+                            publicHelpKeys.add(qualifiedName + '|param|' + tag.name.getText(tree));
+                    }
+                }
                 if (blockId && blockLabels.has(key)) {
                     blockKeyById.set(blockId, key);
                     shadowsByKey.set(key, shadowIds);
@@ -99,7 +107,7 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
             }
             if (!hidden && !file.endsWith('.generated.ts') && blockLabels.has(key) &&
                 (!ts.isFunctionDeclaration(node) || blockId))
-                publicKoreanLabels.add(key);
+                publicLabels.add(key);
         }
 
         const childPath = container && name ? [...pathParts, name] : pathParts;
@@ -156,13 +164,24 @@ for (const language of ['ja', 'ko']) {
         if (requiredCommandFamilies.test(key)) assert(strings[key], language + ' ' + key);
     }
     for (const key of requiredLabels) assert(strings[key], language + ' ' + key);
+    for (const key of publicLabels) {
+        const source = blockLabels.get(key);
+        if (/^(?:[<>=!%*/+-]+|[dD]?[xyzXYZ]|\d+|tell|msg|w)$/.test(source)) continue;
+        assert(strings[key] || strings['{id:category}' + source], language + ' ' + key);
+    }
+    for (const key of publicHelpKeys) assert(help[key], language + ' ' + key);
+    for (const group of groupNames) assert(strings['{id:group}' + group], language + ' group ' + group);
+    const namespaceLabels = new Set([...blockLabels].filter(([key]) => !key.includes('.'))
+        .filter(([key]) => strings[key]).map(([, label]) => label));
+    for (const category of categoryNames) {
+        assert(strings['{id:category}' + category] || namespaceLabels.has(category), language + ' category ' + category);
+    }
+    if (language === 'ja') {
+        for (const table of [strings, help])
+            for (const [key, text] of Object.entries(table)) assert.doesNotMatch(text, /[가-힣]/, key);
+    }
     if (language === 'ko') {
         for (const key of koreanToolboxLabels) assert(strings[key], language + ' ' + key);
-        for (const key of publicKoreanLabels) {
-            const source = blockLabels.get(key);
-            if (/^(?:[<>=!%*/+-]+|[dD]?[xyzXYZ]|\d+|tell|msg|w)$/.test(source)) continue;
-            assert(strings[key] || strings['{id:category}' + source], language + ' ' + key);
-        }
         for (const [key, syntax] of koreanSyntax) assert.match(strings[key], syntax, language + ' ' + key);
         for (const [key, text] of Object.entries(strings)) assert.doesNotMatch(text, /[ぁ-ゟ゠-ヿ]/, key);
     }

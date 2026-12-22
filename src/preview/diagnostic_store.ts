@@ -213,23 +213,34 @@ namespace MCFunctionDiagnostics {
     }
 
     /**
-     * Central UI-string entry point for future localization.
+     * Localize the viewer separately from recorded validation details.
      * Diagnostic codes and Validator messages remain untouched source data.
      * Changing the display language should not change the AST or diagnostics.
      */
     function uiText(key: string): string {
-        if (key == "notExecuted") return "Diagnostic only; not executed.";
-        if (key == "allowed") return "execution allowed.";
-        if (key == "blocked") return "execution blocked.";
-        if (key == "noProblems") return "no problems found.";
-        if (key == "useAll") return "for project diagnostics.";
-        if (key == "allHint") return "All: ? or ?1, ?2... One: functionName? (no space).";
+        if (key == "notExecuted") return MCFunctionNotice.text("진단만 표시했습니다. 명령은 실행하지 않았습니다.",
+            "Diagnostic only; not executed.", "診断を表示しました。コマンドは実行していません。");
+        if (key == "allowed") return MCFunctionNotice.text("실행 가능.", "execution allowed.", "実行できます。");
+        if (key == "blocked") return MCFunctionNotice.text("실행 차단.", "execution blocked.", "実行できません。");
+        if (key == "noProblems") return MCFunctionNotice.text("문제 없음.", "no problems found.", "問題はありません。");
+        if (key == "allHint") return MCFunctionNotice.text("전체: ? 또는 ?1, ?2… 개별 함수: 함수이름? (공백 없음).",
+            "All: ? or ?1, ?2... One: functionName? (no space).", "全体: ? または ?1、?2… 関数別: 関数名?（空白なし）。");
         if (key == "diagTitle") return "DIAG";
-        if (key == "pageTitle") return "page";
-        if (key == "nextPage") return "Next: ?";
-        if (key == "detailsHint") return "Details: functionName?";
-        if (key == "invalidPage") return "Invalid page. Choose 1..";
+        if (key == "pageTitle") return MCFunctionNotice.text("페이지", "page", "ページ");
+        if (key == "nextPage") return MCFunctionNotice.text("다음: ?", "Next: ?", "次: ?");
+        if (key == "detailsHint") return MCFunctionNotice.text("상세: 함수이름?", "Details: functionName?", "詳細: 関数名?");
         return key;
+    }
+
+    function summaryCounts(errors: number, warnings: number, info: number): string {
+        return MCFunctionNotice.format(MCFunctionNotice.text("오류 {0}개, 경고 {1}개, 정보 {2}개.",
+            "{0} error(s), {1} warning(s), {2} info.", "エラー {0} 件、警告 {1} 件、情報 {2} 件。"),
+            ["" + errors, "" + warnings, "" + info]);
+    }
+
+    export function refreshNoticeLanguage(): void {
+        for (let i = 0; i < cachedDetailNames.length; i++) refreshFunctionDisplayCache(cachedDetailNames[i]);
+        rebuildPageCache();
     }
 
     /**
@@ -329,7 +340,7 @@ namespace MCFunctionDiagnostics {
         let lines: string[] = [];
         lines.push(
             "mcfunction " + functionName + ": " + uiText("blocked") + " " +
-            errors + " error(s), " + warnings + " warning(s), " + info + " info."
+            summaryCounts(errors, warnings, info)
         );
 
         let found = false;
@@ -344,8 +355,11 @@ namespace MCFunctionDiagnostics {
         }
         if (!found) {
             lines.push(
-                "No stored diagnostic details for " + functionName +
-                ". Use " + allDiagnosticsChatCommandName() + " " + uiText("useAll")
+                MCFunctionNotice.format(MCFunctionNotice.text(
+                    "{0}의 진단 상세 기록이 없습니다. 전체 진단은 {1}를 입력하세요.",
+                    "No stored diagnostic details for {0}. Use {1} for project diagnostics.",
+                    "{0} の診断記録がありません。プロジェクトの診断は {1} を入力してください。"),
+                    [functionName, allDiagnosticsChatCommandName()])
             );
         }
         showLines(lines);
@@ -369,8 +383,7 @@ namespace MCFunctionDiagnostics {
 
         let lines: string[] = [];
         lines.push(
-            "mcfunction " + functionName + ": " + warnings +
-            " warning(s), " + info + " info; " + uiText("allowed")
+            "mcfunction " + functionName + ": " + summaryCounts(0, warnings, info) + " " + uiText("allowed")
         );
 
         for (let i = 0; i < records.length; i++) {
@@ -420,7 +433,8 @@ namespace MCFunctionDiagnostics {
     export function showBlockedExecutionHint(functionName: string): void {
         emitCompactLine(
             "mcfunction " + functionName + ": " + uiText("blocked") + " " +
-            "Type " + functionName + "? for details."
+            MCFunctionNotice.format(MCFunctionNotice.text("상세 내역은 {0}?를 입력하세요.",
+                "Type {0}? for details.", "詳細は {0}? を入力してください。"), [functionName])
         );
     }
 
@@ -570,7 +584,10 @@ namespace MCFunctionDiagnostics {
             return;
         }
         if (page < 1 || page > pages || page != Math.floor(page)) {
-            emitCompactLine(uiText("diagTitle") + " " + uiText("invalidPage") + pages + " Use ?1..?" + pages + ".");
+            emitCompactLine(uiText("diagTitle") + " " + MCFunctionNotice.format(MCFunctionNotice.text(
+                "잘못된 페이지입니다. ?1부터 ?{0}까지 입력할 수 있습니다.",
+                "Invalid page. Use ?1 through ?{0}.",
+                "無効なページです。?1 から ?{0} まで入力できます。"), ["" + pages]));
             return;
         }
         emitCompactLine(cachedPageTexts[page - 1]);
@@ -583,8 +600,7 @@ namespace MCFunctionDiagnostics {
         let info = countLevel(MCFunctionValidator.ValidationLevel.Info);
         if (errors + warnings + info == 0) return;
         showLines([
-            "Diagnostics: " + errors + " error(s), " + warnings +
-            " warning(s), " + info + " info. " + uiText("allHint")
+            "DIAG " + summaryCounts(errors, warnings, info) + " " + uiText("allHint")
         ]);
     }
 

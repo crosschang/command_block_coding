@@ -678,11 +678,20 @@ namespace FunctionFile {
             chunkPreparationScheduled = false;
             if (anyPrepared && !chunkReadyDiagnosticShown && MCFunctionOrderedPreview.isDiagnosticsEnabled()) {
                 chunkReadyDiagnosticShown = true;
-                MCFunctionPreview.previewSay("INFO [P4O2H_READY] 함수 전송 준비 완료");
+                MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                    "INFO [P4O2H_READY] 함수 전송 준비 완료",
+                    "INFO [P4O2H_READY] Functions ready to send",
+                    "INFO [P4O2H_READY] 関数の送信準備が完了しました"));
             }
             if (waitingNoticeShown) {
-                MCFunctionPreview.previewSay(anyPrepared ? "함수 실행 준비가 끝났어요." :
-                    "함수를 미리 준비하지 못했어요. 함수 정의와 실행 결과를 확인하세요.");
+                MCFunctionPreview.previewSay(anyPrepared ? MCFunctionNotice.text(
+                    "함수 실행 준비가 끝났어요.",
+                    "Functions are ready to run.",
+                    "関数を実行する準備が完了しました。") :
+                    MCFunctionNotice.text(
+                        "함수를 미리 준비하지 못했어요. 함수 정의와 실행 결과를 확인하세요.",
+                        "Could not prepare the functions. Check their definitions and the execution result.",
+                        "関数を事前に準備できませんでした。関数の定義と実行結果を確認してください。"));
             }
         });
         loops.runInBackground(function () {
@@ -690,7 +699,10 @@ namespace FunctionFile {
             if (!chunkPreparationScheduled || chunkPreparationRun != run ||
                 !RuntimeBridge.willUseChunkedFunctionPreview()) return;
             waitingNoticeShown = true;
-            MCFunctionPreview.previewSay("함수 실행을 준비하는 중이에요.");
+            MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                "함수 실행을 준비하는 중이에요.",
+                "Preparing functions to run.",
+                "関数を実行する準備をしています。"));
         });
     }
 
@@ -745,6 +757,14 @@ namespace FunctionFile {
 namespace Preview {
     let diagnosticGuideShown = false;
 
+    /** Set the language for Preview notices. Place this before defining or running functions. */
+    //% blockId=cbx_preview_notice_language group="Diagnostics"
+    //% block="Set Preview notice language to $language"
+    export function setNoticeLanguage(language: MCFunctionNotice.Language): void {
+        if (FunctionFile.allowBridgeConfiguration() && MCFunctionNotice.setLanguage(language))
+            MCFunctionDiagnostics.refreshNoticeLanguage();
+    }
+
     /** Show detailed bridge request and response logs. Classroom notices stay visible. */
     //% blockId=cbx_preview_diagnostics group="Diagnostics"
     //% block="Show diagnostics $enabled"
@@ -757,7 +777,7 @@ namespace Preview {
     //% block="Show preview guide"
     //% weight=100
     export function ready(): void {
-        Command.say("MCFunction Preview Ready")
+        Command.say(MCFunctionNotice.text("함수 미리보기 준비 완료", "MCFunction Preview Ready", "関数のプレビュー準備が完了しました"));
         // Show the guidance once, after top-level FunctionFile.define calls.
         // This is Preview metadata; it is never part of .mcfunction output.
         if (!diagnosticGuideShown) {
