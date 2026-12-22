@@ -17,6 +17,23 @@ const localizedGroups = new Set([
     'STRUCTURE', 'WEATHER'
 ]);
 const requiredLabels = new Set(['ResourceFiles.previewLiveDialogue|block']);
+const koreanToolboxes = new Set(['ExecuteOne', 'LanguageFile', 'DialogueOne']);
+const blockKeyById = new Map();
+const shadowsByKey = new Map();
+const koreanToolboxLabels = new Set([
+    '{id:category}LANG FILE', '{id:group}LANG FILE', '{id:group}Entries'
+]);
+const publicKoreanLabels = new Set();
+const koreanSyntax = new Map([
+    ['Command.dialogueActionChange|block', /\bchange\b/],
+    ['Command.ExecutePolarity.Unless|block', /\bunless\b/],
+    ['Command.ExecuteTargetContextMode.At|block', /\bat\b/],
+    ['Command.CameraFovActionChoice.Set|block', /\bfov_set\b/],
+    ['Command.timeSet|block', /\bTIME SET\b/],
+    ['ExecuteC.positioned|block', /\bpositioned\b/],
+    ['MCFunctionExecuteRun.placeFeatureRule|block', /\bPLACE FEATURERULE\b/],
+    ['MCFunctionExecuteRun.structureLoad|block', /\bSTRUCTURE LOAD\b/]
+]);
 
 for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
     const source = fs.readFileSync(path.join(root, file), 'utf8');
@@ -40,15 +57,20 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
             const qualifiedName = [...pathParts, name].join('.');
             const key = qualifiedName + '|block';
             let hasBlock = false;
-            let hasBlockId = false;
+            let blockId;
             let hidden = false;
             let groupName;
+            let drawer = pathParts[0];
+            const shadowIds = [];
             for (const range of ts.getLeadingCommentRanges(source, node.getFullStart()) || []) {
                 const annotation = source.slice(range.pos, range.end);
                 if (!annotation.startsWith('//%')) continue;
                 hasBlock ||= /\bblock(?:Id|=)/.test(annotation);
-                hasBlockId ||= /\bblockId=/.test(annotation);
+                blockId ||= /\bblockId=(\w+)/.exec(annotation)?.[1];
                 hidden ||= /\b(?:hidden|blockHidden)=true\b/.test(annotation);
+                drawer = /\bblockNamespace=(\w+)/.exec(annotation)?.[1] || drawer;
+                for (const [, shadowId] of annotation.matchAll(/\b\w+\.shadow="([^"]+)"/g))
+                    shadowIds.push(shadowId);
                 assert.doesNotMatch(annotation, /[가-힣]/, file + ' ' + qualifiedName + ' default block metadata');
                 for (const [, parameter] of annotation.matchAll(/\b(\w+)\.defl="[^"]+"/g))
                     defaultKeys.add(qualifiedName + '|param|' + parameter + '|defl');
@@ -67,10 +89,17 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
             if (hasBlock && ts.isFunctionDeclaration(node)) {
                 for (const doc of node.jsDoc || [])
                     assert.doesNotMatch(doc.getText(tree), /[가-힣]/, file + ' ' + qualifiedName + ' default tooltip');
-                if (hasBlockId && blockLabels.has(key) && !hidden && !file.endsWith('.generated.ts') &&
-                    localizedGroups.has(groupName || pathParts[0]))
-                    requiredLabels.add(key);
+                if (blockId && blockLabels.has(key)) {
+                    blockKeyById.set(blockId, key);
+                    shadowsByKey.set(key, shadowIds);
+                    if (!hidden && !file.endsWith('.generated.ts') && localizedGroups.has(groupName || pathParts[0]))
+                        requiredLabels.add(key);
+                    if (!hidden && koreanToolboxes.has(drawer)) koreanToolboxLabels.add(key);
+                }
             }
+            if (!hidden && !file.endsWith('.generated.ts') && blockLabels.has(key) &&
+                (!ts.isFunctionDeclaration(node) || blockId))
+                publicKoreanLabels.add(key);
         }
 
         const childPath = container && name ? [...pathParts, name] : pathParts;
@@ -78,6 +107,14 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
     }
 
     visit(tree);
+}
+
+// Include extension blocks used as default inputs in the Korean toolbox.
+for (const key of koreanToolboxLabels) {
+    for (const id of shadowsByKey.get(key) || []) {
+        const shadowKey = blockKeyById.get(id);
+        if (shadowKey) koreanToolboxLabels.add(shadowKey);
+    }
 }
 
 // Keep optional inputs in the same section and preserve MakeCode's field breaks.
@@ -119,6 +156,16 @@ for (const language of ['ja', 'ko']) {
         if (requiredCommandFamilies.test(key)) assert(strings[key], language + ' ' + key);
     }
     for (const key of requiredLabels) assert(strings[key], language + ' ' + key);
+    if (language === 'ko') {
+        for (const key of koreanToolboxLabels) assert(strings[key], language + ' ' + key);
+        for (const key of publicKoreanLabels) {
+            const source = blockLabels.get(key);
+            if (/^(?:[<>=!%*/+-]+|[dD]?[xyzXYZ]|\d+|tell|msg|w)$/.test(source)) continue;
+            assert(strings[key] || strings['{id:category}' + source], language + ' ' + key);
+        }
+        for (const [key, syntax] of koreanSyntax) assert.match(strings[key], syntax, language + ' ' + key);
+        for (const [key, text] of Object.entries(strings)) assert.doesNotMatch(text, /[ぁ-ゟ゠-ヿ]/, key);
+    }
     console.log(language + ' ' + Object.keys(strings).length + ' block strings and ' +
         Object.keys(help).length + ' help strings verified');
 }
