@@ -4,8 +4,8 @@
  * One-block mode delegates to the existing typed chain and RUN reporters.
  * Never assemble command-line text in a block.
  */
-//% color=#7651A8 weight=102 icon="\uf04b" block="EXECUTE C자형"
-//% groups='["C자형","실행 조건","위치와 회전","Execute 원블록 연결용","RUN"]'
+//% color=#7651A8 weight=102 icon="\uf04b" block="EXECUTE C-shaped blocks"
+//% groups='["C-shaped","Execution conditions","Position and rotation","Single-block clauses","RUN"]'
 namespace ExecuteC {
     class Draft {
         clauses: MCFunctionAST.ExecuteClause[];
@@ -84,9 +84,9 @@ namespace ExecuteC {
         }
     }
 
-    //% group="C자형" weight=150
+    //% group="C-shaped" weight=150
     //% blockId=mcfunction_execute_c_root
-    //% block="EXECUTE (C자형)"
+    //% block="EXECUTE (C-shaped)"
     //% handlerStatement=1
     export function execute(handler: () => void): void {
         if (active) { fail("Nested EXECUTE C blocks are not supported; use RUN EXECUTE."); return; }
@@ -124,47 +124,47 @@ namespace ExecuteC {
         }
     }
 
-    //% group="실행 조건" weight=145
+    //% group="Execution conditions" weight=145
     //% blockId=mcfunction_execute_c_as
     //% block="as entity $target"
     //% target.shadow="mcfunction_target_selector"
     export function asEntity(target: MCFunctionFields.TargetValue): void {
         append(Command.executeAs(target, Command.executeEnd()));
     }
-    //% group="실행 조건" weight=144
+    //% group="Execution conditions" weight=144
     //% blockId=mcfunction_execute_c_at
     //% block="at entity $target"
     //% target.shadow="mcfunction_target_selector"
     export function atEntity(target: MCFunctionFields.TargetValue): void {
         append(Command.executeAt(target, Command.executeEnd()));
     }
-    //% group="실행 조건" weight=143
+    //% group="Execution conditions" weight=143
     //% blockId=mcfunction_execute_c_in
     //% block="in dimension $dimension"
     export function inDimension(dimension: Command.ExecuteDimensionChoice): void {
         append(Command.executeIn(dimension, Command.executeEnd()));
     }
-    //% group="위치와 회전" weight=142
+    //% group="Position and rotation" weight=142
     //% blockId=mcfunction_execute_c_positioned
     //% block="positioned $position"
     //% position.shadow="mcfunction_position_absolute"
     export function positioned(position: MCFunctionPositionFields.PositionValue): void {
         append(Command.executePositioned(position, Command.executeEnd()));
     }
-    //% group="위치와 회전" weight=141
+    //% group="Position and rotation" weight=141
     //% blockId=mcfunction_execute_c_rotated
     //% block="rotated $rotation"
     export function rotated(rotation: MCFunctionRotationFields.RotationValue): void {
         append(Command.executeRotated(rotation, Command.executeEnd()));
     }
-    //% group="위치와 회전" weight=140
+    //% group="Position and rotation" weight=140
     //% blockId=mcfunction_execute_c_facing_position
     //% block="facing position $position"
     //% position.shadow="mcfunction_position_absolute"
     export function facingPosition(position: MCFunctionPositionFields.PositionValue): void {
         append(Command.executeFacingPosition(position, Command.executeEnd()));
     }
-    //% group="위치와 회전" weight=139
+    //% group="Position and rotation" weight=139
     //% blockId=mcfunction_execute_c_facing_entity
     //% block="facing entity $target anchor $anchor"
     //% target.shadow="mcfunction_target_selector"
@@ -172,20 +172,20 @@ namespace ExecuteC {
         anchor: Command.ExecuteAnchorChoice): void {
         append(Command.executeFacingEntity(target, anchor, Command.executeEnd()));
     }
-    //% group="위치와 회전" weight=138
+    //% group="Position and rotation" weight=138
     //% blockId=mcfunction_execute_c_align
     //% block="align axes $axes"
     //% axes.shadow="text" axes.defl="xyz"
     export function align(axes: string): void {
         append(Command.executeAlign(axes, Command.executeEnd()));
     }
-    //% group="위치와 회전" weight=137
+    //% group="Position and rotation" weight=137
     //% blockId=mcfunction_execute_c_anchored
     //% block="anchored $anchor"
     export function anchored(anchor: Command.ExecuteAnchorChoice): void {
         append(Command.executeAnchored(anchor, Command.executeEnd()));
     }
-    //% group="실행 조건" weight=136
+    //% group="Execution conditions" weight=136
     //% blockId=mcfunction_execute_c_if_entity
     //% block="$mode entity $target"
     //% target.shadow="mcfunction_target_selector"
@@ -193,7 +193,7 @@ namespace ExecuteC {
         target: MCFunctionFields.TargetValue): void {
         append(Command.executeIfEntity(mode, target, Command.executeEnd()));
     }
-    //% group="실행 조건" weight=135
+    //% group="Execution conditions" weight=135
     //% blockId=mcfunction_execute_c_if_block
     //% block="$mode block at $position block $block"
     //% position.shadow="mcfunction_position_absolute"
@@ -202,7 +202,7 @@ namespace ExecuteC {
         position: MCFunctionPositionFields.PositionValue, block: MCFunctionFields.BlockValue): void {
         append(Command.executeIfBlock(mode, position, block, Command.executeEnd()));
     }
-    //% group="실행 조건" weight=134
+    //% group="Execution conditions" weight=134
     //% blockId=mcfunction_execute_c_if_blocks
     //% block="$mode blocks from $begin to $end destination $dest scan $scan"
     export function ifBlocks(mode: Command.ExecutePolarity,
@@ -210,7 +210,7 @@ namespace ExecuteC {
         dest: MCFunctionPositionFields.PositionValue, scan: Command.ExecuteScanChoice): void {
         append(Command.executeIfBlocks(mode, begin, end, dest, scan, Command.executeEnd()));
     }
-    //% group="실행 조건" weight=133
+    //% group="Execution conditions" weight=133
     //% blockId=mcfunction_execute_c_if_score
     //% block="$mode score target $target objective $objective matches $range"
     //% target.shadow="mcfunction_target_selector"
@@ -219,7 +219,7 @@ namespace ExecuteC {
         objective: string, range: MCFunctionFields.RangeValue): void {
         append(Command.executeIfScore(mode, target, objective, range, Command.executeEnd()));
     }
-    //% group="실행 조건" weight=132
+    //% group="Execution conditions" weight=132
     //% blockId=mcfunction_execute_c_if_score_compare
     //% block="$mode score target $target objective $objective $comparison source $source source objective $sourceObjective"
     //% target.shadow="mcfunction_target_selector"
@@ -233,9 +233,9 @@ namespace ExecuteC {
         append(Command.executeIfScoreCompare(mode, target, objective, comparison,
             source, sourceObjective, Command.executeEnd()));
     }
-    //% group="Execute 원블록 연결용" weight=129
+    //% group="Single-block clauses" weight=129
     //% blockId=mcfunction_execute_c_clause
-    //% block="Execute 원블록 연결용 $value"
+    //% block="use single-block clause $value"
     //% value.shadow="mcfunction_execute_end"
     export function clause(value: Command.ExecuteClauseValue): void {
         append(value);
@@ -243,7 +243,7 @@ namespace ExecuteC {
 
     //% group="RUN" weight=160
     //% blockId=mcfunction_execute_c_run_container
-    //% block="RUN (C자형)"
+    //% block="RUN (C-shaped)"
     //% handlerStatement=1
     export function runC(handler: () => void): void {
         if (!active) { fail("RUN C belongs inside EXECUTE C."); return; }
@@ -273,10 +273,10 @@ namespace ExecuteC {
     }
 }
 
-//% color=#7651A8 weight=101 icon="\uf04b" block="EXECUTE 원블록"
-//% groups='["실행", "조립", "AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "PARTICLE", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RIDE", "SAY", "SCOREBOARD", "SCRIPTEVENT", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
+//% color=#7651A8 weight=101 icon="\uf04b" block="EXECUTE single block"
+//% groups='["Run", "Build", "AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "PARTICLE", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RIDE", "SAY", "SCOREBOARD", "SCRIPTEVENT", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
 namespace ExecuteOne {
-    //% group="실행" weight=140
+    //% group="Run" weight=140
     //% blockId=mcfunction_execute_one_execute
     //% block="EXECUTE clauses $clauses RUN $run"
     //% clauses.shadow="mcfunction_execute_end"
@@ -286,7 +286,7 @@ namespace ExecuteOne {
         run: Command.ExecuteRunValue): void {
         Command.execute(clauses, run);
     }
-    //% group="조립" weight=139
+    //% group="Build" weight=139
     //% blockId=mcfunction_execute_one_command
     //% block="EXECUTE command clauses $clauses RUN $run"
     //% clauses.shadow="mcfunction_execute_end"

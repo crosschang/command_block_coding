@@ -706,7 +706,7 @@ namespace Command {
     /** Face a position after teleporting to a position destination. */
     //% blockId=mcfunction_tp_orientation_facing_position
     //% group="TELEPORT" weight=96
-    //% block="facing position $facingPosition"
+    //% block="face position $facingPosition"
     //% facingPosition.shadow="mcfunction_position_relative"
     export function teleportFacingPositionOption(
         facingPosition: MCFunctionPositionFields.PositionValue
@@ -737,7 +737,7 @@ namespace Command {
     /** Facing a named player or selector uses the same typed target reporter. */
     //% blockId=mcfunction_tp_orientation_facing_target
     //% group="TELEPORT" weight=95
-    //% block="facing entity $facingEntity"
+    //% block="face entity $facingEntity"
     //% facingEntity.shadow="mcfunction_target_selector"
     //% inlineInputMode=external
     export function teleportFacingTargetOption(
@@ -751,9 +751,9 @@ namespace Command {
 
 
 
-    /** 대상을 생략하면 이 명령을 실행하는 자신을 이동합니다. */
+    /** If the target is omitted, the command moves the executor. */
     //% blockId=mcfunction_tp_unified group="TELEPORT" weight=101
-    //% block="TP 목적지 $destination 블록 충돌 검사 $checkForBlocks || 이동 대상 $victim | 방향 $orientation"
+    //% block="TP destination $destination check for blocks $checkForBlocks || target $victim | orientation $orientation"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% destination.shadow="mcfunction_tp_destination_position"
     //% victim.shadow="mcfunction_tp_victim_self" orientation.shadow="mcfunction_tp_orientation_none"
@@ -769,13 +769,13 @@ namespace Command {
     }
 
     //% blockId=mcfunction_tp_victim_self group="TELEPORT" weight=94 blockHidden=true
-    //% block="실행자 자신 (대상 생략)"
+    //% block="executor (@s)"
     export function teleportImplicitVictim(): MCFunctionFields.TargetValue {
         return new MCFunctionFields.TargetValue(undefined);
     }
 
     //% blockId=mcfunction_tp_orientation_none group="TELEPORT" weight=93
-    //% block="방향 유지"
+    //% block="keep current orientation"
     export function teleportNoOrientation(): TeleportOrientationValue {
         return new TeleportOrientationValue(undefined);
     }

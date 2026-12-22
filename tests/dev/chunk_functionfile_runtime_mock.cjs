@@ -76,7 +76,7 @@ function fixture(options={}){
  }
  function flush(){while(jobs.length){system.currentTick++;jobs.shift()()}}
  function flushBackground(){while(background.length)background.shift()()}
- const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,InputPermissionCategory:{Camera:1},TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native,flushBackground);return system.currentTick}},loops:{pause:()=>flush(),runInBackground:f=>background.push(f),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
+ const ctx=vm.createContext({console,Math,Number,Set,Map,system,world,InputPermissionCategory:{Camera:1},TimeQuery:{GameTime:1},gameplay:{timeQuery:()=>{clockStages.push(ctx.MCFunctionOrderedPreview.lastClockStage());if(options.onClock)options.onClock(ctx,native,flushBackground);return system.currentTick}},loops:{pause:duration=>{flush();if(options.onPause)options.onPause(duration,flushBackground)},runInBackground:f=>background.push(f),forever:()=>{throw Error('unexpected background worker')}},player:{onChat:(n,f)=>chats[n]=f,say:s=>out.push(s),execute:command}});
  vm.runInContext(queries,ctx);
  if(resourceReceiver) vm.runInContext("(function () {\n" + resourceReceiver + "\n})();", ctx);
  vm.runInContext(receiver,ctx);flush();world.scoreboard.addObjective('cbx_ff1');
@@ -105,6 +105,7 @@ const comments=fixture();comments.ctx.RuntimeBridge.initializePreview();comments
 const integrity=fixture();integrity.ctx.RuntimeBridge.initializePreview();integrity.ctx.MCFunctionOrderedPreview.submit('bad_line',[integrity.ctx.MCFunctionAST.createRawCommand('say a\nb')]);assert.equal(integrity.ctx.MCFunctionOrderedPreview.lastAckStatus(),7);assert.equal(integrity.executed.length,0);
 
 const execute = fixture();
+execute.ctx.Preview.diagnostics(true);
 vm.runInContext(`
     function compareScore(value) {
         return Command.executeIfScore(Command.ExecutePolarity.If,
@@ -225,7 +226,7 @@ if (queries) {
  assert(scoped.out.some(s=>s.includes('/packstack client verbose exclude-vanilla')));
  assert(scoped.out.some(s=>s.includes('팩 2개')));
  assert(scoped.out.some(s=>s.includes('say AFTER_PACKSTACK')));
- assert(scoped.out.some(s=>s.includes('ACK_READBACK_UNAVAILABLE')));
+ assert(scoped.out.some(s=>s.includes('일부 값을 읽지 못했어요')));
 
  const areas=fixture();
  vm.runInContext(`
@@ -265,22 +266,49 @@ vm.runInContext(`
     FunctionFile.define("target", function () { Command.say("ORIGINAL") })
 `,prepared.ctx);
 prepared.flushBackground();
-assert.equal(prepared.out.filter(s=>s.includes("P4O2H_READY")).length,1);
+assert.equal(prepared.out.filter(s=>s.includes("P4O2H_READY") || s.includes("함수 실행 준비가 끝났어요.")).length,0);
 assert.equal(prepared.executed.length,0,"preparation never executes the authored commands");
 const compile=prepared.ctx.MCFunctionCompiler.compileCommand;
 prepared.ctx.MCFunctionCompiler.compileCommand=()=>{throw Error("must reuse prepared packet")};
 assert.equal(prepared.run("caller"),2);
 prepared.flushBackground();
 assert.deepEqual(prepared.executed,["say ORIGINAL"]);
-assert(prepared.out.some(s=>s.includes("ACK_DONE")&&s.includes("실행 완료")));
-assert(!prepared.out.some(s=>s.includes("P4O2H_WAITING")));
+assert(!prepared.out.some(s=>/P4O2H (?:CHUNK_BEGIN|CHUNK_ACCEPT|DONE)|ACK_DONE|PLAYER_SCORE_PASS/.test(s)));
+assert(!prepared.out.some(s=>s.includes("응답을 기다리는 중") || s.includes("명령 실행이 끝났어요")));
+assert(!prepared.native.some(s=>s.startsWith("scriptevent cbxp4o2h:diagnostics ")));
 prepared.ctx.MCFunctionCompiler.compileCommand=compile;
 vm.runInContext('FunctionFile.define("target", function () { Command.say("REDEFINED") })',prepared.ctx);
 assert.equal(prepared.run("caller"),2,"a request before the second preparation still sees the latest definition");
 prepared.flushBackground();
 assert.equal(prepared.run("caller"),2);
 assert.deepEqual(prepared.executed,["say ORIGINAL","say REDEFINED","say REDEFINED"]);
-assert.equal(prepared.out.filter(s=>s.includes("P4O2H_READY")).length,1);
+assert.equal(prepared.out.filter(s=>s.includes("P4O2H_READY")).length,0);
+
+const diagnostic = fixture();
+diagnostic.ctx.Preview.diagnostics(true);
+diagnostic.flushBackground();
+assert.equal(diagnostic.out.filter(s=>s.includes("P4O2H_READY")).length,1);
+assert.equal(diagnostic.run("ffready"),2);
+assert.equal(diagnostic.native.filter(s=>s.startsWith("scriptevent cbxp4o2h:diagnostics ")).length,1);
+for (const marker of ["CHUNK_BEGIN", "CHUNK_ACCEPT", "P4O2H DONE", "ACK_DONE"])
+ assert(diagnostic.out.some(s=>s.includes(marker)), marker);
+diagnostic.ctx.Preview.diagnostics(false);
+const oldOutput = diagnostic.out.length;
+assert.equal(diagnostic.run("ffready"),2);
+assert(!diagnostic.out.slice(oldOutput).some(s=>/CHUNK_BEGIN|CHUNK_ACCEPT|P4O2H DONE|ACK_DONE/.test(s)));
+
+let firedPreparationTimer = false;
+const slowlyPrepared = fixture({onPause(duration,runTimers){
+ if(duration!==100 || firedPreparationTimer)return;
+ firedPreparationTimer=true;
+ runTimers();
+}});
+slowlyPrepared.flushBackground();
+const preparationMessages = slowlyPrepared.out.filter(s=>s.includes("함수 실행을 준비하는 중이에요.") ||
+ s.includes("함수 실행 준비가 끝났어요."));
+assert.equal(preparationMessages.length,2);
+assert(preparationMessages[0].includes("준비하는 중"));
+assert(preparationMessages[1].includes("준비가 끝났어요"));
 
 let ranTimer=false;
 const delayed=fixture({onClock(_ctx,_native,runTimers){
@@ -291,8 +319,9 @@ const delayed=fixture({onClock(_ctx,_native,runTimers){
 delayed.flushBackground();
 assert.equal(delayed.run("ffready"),2);
 delayed.flushBackground();
-assert.equal(delayed.out.filter(s=>s.includes("P4O2H_WAITING")).length,1);
-assert(delayed.out.findIndex(s=>s.includes("P4O2H_WAITING")) < delayed.out.findIndex(s=>s.includes("ACK_DONE")));
+assert.equal(delayed.out.filter(s=>s.includes("Minecraft 응답을 기다리는 중이에요.")).length,1);
+assert(delayed.out.findIndex(s=>s.includes("응답을 기다리는 중")) <
+ delayed.out.findIndex(s=>s.includes("명령 실행이 끝났어요.")));
 assert.equal(delayed.run("fffalse"),9);
 assert(!delayed.out.some(s=>s.includes("ACK_ZERO_RESULT")&&s.includes("실행 완료")));
 
@@ -300,7 +329,7 @@ const pending=fixture({holdReceipt:true});
 pending.flushBackground();
 assert.equal(pending.run("ffready"),4);
 pending.flushBackground();
-assert(pending.out.some(s=>s.includes("WARNING [P4O2D_ACK_TIMEOUT]")&&s.includes("아직 완료 응답을 받지 못했습니다")));
+assert(pending.out.some(s=>s.includes("아직 완료 응답을 받지 못했어요")&&s.includes("다시 보내기 전에")));
 assert(!pending.out.some(s=>s.includes("실행 완료")||s.includes("P4O2H_WAITING")));
 assert.equal(pending.native.filter(s=>s.startsWith("scriptevent cbxp4o2h:commit ")).length,1);
 fs.rmSync(temp,{recursive:true,force:true});

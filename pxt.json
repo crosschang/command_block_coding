@@ -201,7 +201,11 @@
         "src/libraries/fog_library.generated.ts",
         "commands/b4_actions.ts",
         "src/blocks/b4_blocks.ts",
-        "src/blocks/camera_blocks.ts"
+        "src/blocks/camera_blocks.ts",
+        "_locales/ja/command_block_coding-strings.json",
+        "_locales/ko/command_block_coding-strings.json",
+        "_locales/ja/command_block_coding-jsdocs-strings.json",
+        "_locales/ko/command_block_coding-jsdocs-strings.json"
     ],
     "testFiles": [
         "test.ts"

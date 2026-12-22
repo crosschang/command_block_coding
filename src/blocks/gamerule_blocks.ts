@@ -7,14 +7,14 @@ namespace Command {
 
     //% blockId=mcfunction_gamerule_list_action
     //% group="GAMERULE" weight=96
-    //% block="list gamerules"
+    //% block="list game rules"
     export function gameruleListAction(): GameRuleOperationValue {
         return new GameRuleOperationValue(MCFunctionBlocks.createGameRuleCommand(MCFunctionAST.GameRuleAction.List));
     }
 
     //% blockId=mcfunction_gamerule_query_action
     //% group="GAMERULE" weight=95
-    //% block="query gamerule $rule"
+    //% block="query game rule $rule"
     //% rule.shadow="mcfunction_gamerule_registry_keepinventory"
     export function gameruleQueryAction(rule: MCFunctionGameruleLibrary.GameRuleRef): GameRuleOperationValue {
         return new GameRuleOperationValue(MCFunctionBlocks.createGameRuleCommand(
@@ -23,7 +23,7 @@ namespace Command {
 
     //% blockId=mcfunction_gamerule_boolean_action
     //% group="GAMERULE" weight=94
-    //% block="set boolean gamerule $rule to $value"
+    //% block="set boolean game rule $rule to $value"
     //% rule.shadow="mcfunction_gamerule_registry_keepinventory"
     export function gameruleBooleanAction(
         rule: MCFunctionGameruleLibrary.GameRuleRef,
@@ -38,7 +38,7 @@ namespace Command {
 
     //% blockId=mcfunction_gamerule_integer_action
     //% group="GAMERULE" weight=93
-    //% block="set integer gamerule $rule to $value"
+    //% block="set integer game rule $rule to $value"
     //% rule.shadow="mcfunction_gamerule_registry_randomtickspeed"
     //% value.defl=1
     export function gameruleIntegerAction(
@@ -51,7 +51,7 @@ namespace Command {
 
     //% blockId=mcfunction_gamerule_enum_action
     //% group="GAMERULE" weight=92
-    //% block="set enum gamerule $rule to $value"
+    //% block="set game rule $rule to option $value"
     //% rule.shadow="mcfunction_gamerule_registry_playerwaypoints"
     //% value.shadow="text"
     //% value.defl="everyone"

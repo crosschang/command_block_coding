@@ -16,6 +16,7 @@ namespace MCFunctionOrderedPreview {
     const PLAYER_NONCE_OBJECTIVE = "cbxo2hn";
     const SCORE_OBJECTIVE = "cbxo2f";
     const SCORE_FAKE_PREFIX = "cbx2f_";
+    const CHUNK_DIAGNOSTICS = "cbxp4o2h:diagnostics";
     const CHUNK_BEGIN = "cbxp4o2h:begin";
     const CHUNK_PART = "cbxp4o2h:part";
     const CHUNK_COMMIT = "cbxp4o2h:commit";
@@ -69,6 +70,17 @@ namespace MCFunctionOrderedPreview {
     let lastReceipt = AckStatus.Idle;
     let lastId = "";
     // Diagnostic only; OFF by default. No command or transport rewriting.
+    let diagnosticsEnabled = false;
+
+    export function setDiagnosticsEnabled(value: boolean): void { diagnosticsEnabled = value; }
+    export function isDiagnosticsEnabled(): boolean { return diagnosticsEnabled; }
+
+    // Student-facing notices remain visible when detailed diagnostics are off.
+    function report(detail: string, notice = ""): void {
+        if (diagnosticsEnabled) MCFunctionPreview.previewSay(detail + (notice ? " · " + notice : ""));
+        else if (notice) MCFunctionPreview.previewSay(notice);
+    }
+
     let traceEnabled = false;
     export function setTraceEnabled(value: boolean): void { traceEnabled = value; }
     function trace(step: string, id: string): void {
@@ -108,13 +120,17 @@ namespace MCFunctionOrderedPreview {
     const ACK_POLL_LIMIT = 13; // first quick poll + 12 standard fallback polls
     const SLOW_REQUEST_NOTICE_MS = 3000;
     let progressRequestId = "";
+    let progressNoticeShown = false;
 
     function startProgressNotice(name: string, id: string): void {
         progressRequestId = id;
+        progressNoticeShown = false;
         loops.runInBackground(function () {
             loops.pause(SLOW_REQUEST_NOTICE_MS);
             if (progressRequestId != id) return;
-            MCFunctionPreview.previewSay("INFO [P4O2H_WAITING] Minecraft 응답 대기 중 · " + name);
+            progressNoticeShown = true;
+            report("INFO [P4O2H_WAITING] Minecraft 응답 대기 중 · " + name,
+                "Minecraft 응답을 기다리는 중이에요.");
         });
     }
 
@@ -149,7 +165,7 @@ namespace MCFunctionOrderedPreview {
     export function probeReadback(): boolean {
         if (inFlight) return false;
         if (ackTransport == AckTransport.Scoreboard) return probeScoreboardReadback();
-        if (ackTransport == AckTransport.PlayerScoreboard) return probePlayerScoreboardReadback();
+        if (ackTransport == AckTransport.PlayerScoreboard) return probePlayerScoreboardReadback(true);
         let marker = "cbxo2d_cal_" + sessionToken;
         let absentBefore = player.execute("testfor @s[tag=" + marker + "]");
         let added = player.execute("tag @s add " + marker);
@@ -210,7 +226,7 @@ namespace MCFunctionOrderedPreview {
 
     /** Require actual @s score readback before enabling player-scoped ACK.
      * This test never touches the old cbxo2f fake-player objective. */
-    function probePlayerScoreboardReadback(): boolean {
+    function probePlayerScoreboardReadback(explicit = false): boolean {
         let a = PLAYER_ACK_OBJECTIVE;
         let n = PLAYER_NONCE_OBJECTIVE;
         // Every calibration value is overwritten before it is read.
@@ -236,9 +252,10 @@ namespace MCFunctionOrderedPreview {
             errorSet && error && zeroSet && zero && zeroNotDone && zeroNotError &&
             codeSet && codeRead && clearedA && clearedN;
         readbackReady = good ? 1 : -1;
-        MCFunctionPreview.previewSay(good
+        if (explicit) MCFunctionPreview.previewSay(good
             ? "INFO [P4O2H_PLAYER_SCORE_PASS] @s receipt 0/2/3/9 and nonce verified."
-            : "ERROR [P4O2H_PLAYER_SCORE_FAIL] Player-scoped ACK disabled.");
+            : "ERROR [P4O2H_PLAYER_SCORE_FAIL] 브릿지 응답 확인에 실패했습니다.");
+        else if (good) report("INFO [P4O2H_PLAYER_SCORE_PASS] @s receipt 0/2/3/9 and nonce verified.");
         return good;
     }
 
@@ -246,7 +263,7 @@ namespace MCFunctionOrderedPreview {
         let code = playerRequestCode(id);
         let check = "scoreboard players test @s " + PLAYER_NONCE_OBJECTIVE + " " + code + " " + code;
         if (!player.execute(check)) {
-            MCFunctionPreview.previewSay("ERROR [P4O2H_NONCE_MISMATCH] id=" + id);
+            report("ERROR [P4O2H_NONCE_MISMATCH] id=" + id);
             return AckStatus.Error;
         }
         let base = "scoreboard players test @s " + PLAYER_ACK_OBJECTIVE + " ";
@@ -255,7 +272,7 @@ namespace MCFunctionOrderedPreview {
         if (player.execute(base + "9 9")) return AckStatus.ZeroResult;
         if (player.execute(base + "0 0")) return AckStatus.Submitted;
         if (player.execute(base + "10 10")) return AckStatus.ReadbackUnavailable;
-        MCFunctionPreview.previewSay("ERROR [P4O2H_UNKNOWN_PLAYER_SCORE] id=" + id);
+        report("ERROR [P4O2H_UNKNOWN_PLAYER_SCORE] id=" + id);
         return AckStatus.Error;
     }
 
@@ -311,8 +328,8 @@ namespace MCFunctionOrderedPreview {
             loops.pause(attempt == 0 ? 1 : ACK_POLL_PAUSE);
             let status = readAck(id);
             if (status == AckStatus.Submitted) continue;
-            let showProgress = progressRequestId == id;
-            if (showProgress) progressRequestId = "";
+            let showedProgress = progressRequestId == id && progressNoticeShown;
+            if (progressRequestId == id) progressRequestId = "";
             if (ackTransport == AckTransport.Scoreboard) {
                 if (!resetScoreboardAck(id)) {
                     MCFunctionPreview.previewSay("ERROR [P4O2F_SCORE_CLEANUP] id=" + id);
@@ -320,7 +337,8 @@ namespace MCFunctionOrderedPreview {
                 }
             } else if (ackTransport == AckTransport.PlayerScoreboard) {
                 if (!resetPlayerScoreboardAck()) {
-                    MCFunctionPreview.previewSay("ERROR [P4O2H_SCORE_CLEANUP] id=" + id);
+                    report("ERROR [P4O2H_SCORE_CLEANUP] id=" + id,
+                        "이전 응답을 정리하지 못했어요. 게임 결과를 확인한 뒤 미리보기를 다시 시작하세요.");
                     return AckStatus.Error;
                 }
             } else {
@@ -328,12 +346,24 @@ namespace MCFunctionOrderedPreview {
                 player.execute("tag @s remove " + ACK_DONE + id);
                 player.execute("tag @s remove " + ACK_ERROR + id);
             }
-            MCFunctionPreview.previewSay((status == AckStatus.Done
-                ? "INFO [P4O2D_ACK_DONE] " : status == AckStatus.ZeroResult
-                ? "WARNING [P4O2H_ACK_ZERO_RESULT] " : status == AckStatus.ReadbackUnavailable
-                ? "WARNING [P4O2H_ACK_READBACK_UNAVAILABLE] " : "ERROR [P4O2D_ACK_ERROR] ") +
-                name + " id=" + id + " poll=" + (attempt + 1) +
-                (showProgress && status == AckStatus.Done ? " · 실행 완료" : ""));
+            switch (status) {
+                case AckStatus.Done:
+                    report("INFO [P4O2D_ACK_DONE] " + name + " id=" + id + " poll=" + (attempt + 1),
+                        showedProgress ? "명령 실행이 끝났어요." : "");
+                    break;
+                case AckStatus.ZeroResult:
+                    report("WARNING [P4O2H_ACK_ZERO_RESULT] " + name + " id=" + id + " poll=" + (attempt + 1),
+                        "성공 결과를 확인하지 못했어요. 명령의 조건과 대상을 확인하세요.");
+                    break;
+                case AckStatus.ReadbackUnavailable:
+                    report("WARNING [P4O2H_ACK_READBACK_UNAVAILABLE] " + name + " id=" + id + " poll=" + (attempt + 1),
+                        "일부 값을 읽지 못했어요. 채팅에 표시된 조회 안내를 확인하세요.");
+                    break;
+                default:
+                    report("ERROR [P4O2D_ACK_ERROR] " + name + " id=" + id + " poll=" + (attempt + 1),
+                        "명령 실행 중 오류가 발생했어요. 일부 명령이 실행됐을 수 있으니 결과를 확인한 뒤 다시 시도하세요.");
+                    break;
+            }
             return status;
         }
         // A late server completion after timeout can still change world state.
@@ -344,8 +374,8 @@ namespace MCFunctionOrderedPreview {
             resetScoreboardAck(id);
         else if (ackTransport == AckTransport.PlayerScoreboard)
             resetPlayerScoreboardAck();
-        MCFunctionPreview.previewSay("WARNING [P4O2D_ACK_TIMEOUT] " + name +
-            " id=" + id + " · 아직 완료 응답을 받지 못했습니다.");
+        report("WARNING [P4O2D_ACK_TIMEOUT] " + name + " id=" + id,
+            "아직 완료 응답을 받지 못했어요. 같은 명령을 다시 보내기 전에 게임 결과를 확인하세요.");
         return AckStatus.Timeout;
     }
 
@@ -397,7 +427,12 @@ namespace MCFunctionOrderedPreview {
         progressRequestId = "";
         lastReceipt = status;
         recordExecutionStage("ERROR " + reason);
-        MCFunctionPreview.previewSay("ERROR [P4O2H_CHUNK_" + reason + "] id=" + lastId);
+        let notice = "명령을 준비하지 못했어요. 블록의 입력과 함수 정의를 확인하세요.";
+        if (reason == "READBACK")
+            notice = "Minecraft 응답을 확인할 수 없어요. CBX 행동팩이 활성화되어 있는지 확인하세요.";
+        else if (reason == "SEND_FAILED")
+            notice = "명령 전송을 확인하지 못했어요. 다시 보내기 전에 게임 결과를 확인하세요.";
+        report("ERROR [P4O2H_CHUNK_" + reason + "] id=" + lastId, notice);
         inFlight = false;
     }
     function sendChunkFrame(command: string): boolean {
@@ -501,7 +536,8 @@ namespace MCFunctionOrderedPreview {
     function submitChunk(name: string, nodes: MCFunctionAST.CommandNode[],
         prepared: PreparedChunk, showProgress: boolean, functionPreview = false): void {
         if (inFlight) {
-            MCFunctionPreview.previewSay("ERROR [P4O2D_ACK_BUSY] " + name);
+            report("ERROR [P4O2D_ACK_BUSY] " + name,
+                "이전 명령의 응답을 기다리는 중이에요. 완료된 뒤 다시 실행하세요.");
             return;
         }
         inFlight = true;
@@ -540,6 +576,8 @@ namespace MCFunctionOrderedPreview {
         if (!sendChunkFrame("scoreboard players test @s " + PLAYER_ACK_OBJECTIVE + " 0 0")) return;
         clockMark("PREPARED");
         let count = Math.ceil(plan.length / CHUNK_CHARS);
+        // Optional and backward compatible: a receiver may ignore this event.
+        if (diagnosticsEnabled) player.execute("scriptevent " + CHUNK_DIAGNOSTICS + " " + id);
         recordExecutionStage("BEGIN_BEFORE parts=" + count);
         if (!sendChunkFrame("scriptevent " + CHUNK_BEGIN + " " + id + " " + count + " " + plan.length + " " + hash)) return;
         for (let i = 0; i < count; i++) {
@@ -582,7 +620,8 @@ namespace MCFunctionOrderedPreview {
         }
         trace("SUBMIT_ENTER " + name, "pending");
         if (inFlight) {
-            MCFunctionPreview.previewSay("ERROR [P4O2D_ACK_BUSY] " + name);
+            report("ERROR [P4O2D_ACK_BUSY] " + name,
+                "이전 명령의 응답을 기다리는 중이에요. 완료된 뒤 다시 실행하세요.");
             return;
         }
         lastId = "";

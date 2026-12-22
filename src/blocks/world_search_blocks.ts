@@ -41,13 +41,13 @@ namespace Command {
     }
 
     export enum LocateChoice {
-        //% block="바이옴"
+        //% block="biome"
         Biome = MCFunctionAST.LocateKind.Biome,
-        //% block="구조물"
+        //% block="structure"
         Structure = MCFunctionAST.LocateKind.Structure
     }
 
-    /** 새 청크 제한은 구조물을 찾을 때만 사용할 수 있습니다. */
+    /** The new-chunk option is available only when locating a structure. */
     //% blockId=command_locate_unified group="LOCATE" weight=111
     //% block="LOCATE $kind ID $id || $options"
     //% id.shadow="text" id.defl="minecraft:plains"
@@ -78,7 +78,7 @@ namespace Command {
     }
 
     //% blockId=mcfunction_locate_chunks_none blockHidden=true
-    //% block="new chunks only 사용 안 함"
+    //% block="no new-chunk restriction"
     export function locateNewChunksNone(): LocateNewChunksValue {
         return new LocateNewChunksValue();
     }

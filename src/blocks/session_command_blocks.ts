@@ -25,7 +25,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createCodeBuilderResetCommand(target));
     }
 
-    /** 서버에 연결하는 명령입니다. 관리자 권한으로 게임 채팅에서 실행합니다. */
+    /** Connect to a server. Run this command in game chat with administrator permissions. */
     //% blockId=command_wsserver group="WSSERVER" weight=110
     //% block="CONNECT / WSSERVER server $serverUri"
     //% serverUri.shadow="text" serverUri.defl=""
@@ -214,14 +214,14 @@ namespace Command {
 
     /** 접속자 목록을 표시합니다. 미리보기에서 조회 브릿지 행동 팩을 사용합니다. */
     //% blockId=command_list_players group="LIST" weight=110
-    //% block="LIST 접속자 목록"
+    //% block="LIST connected players"
     export function listPlayers(): void {
         executeAudioCommand({ kind: MCFunctionAST.CommandKind.ListPlayers });
     }
 
     /** 미리보기에서 팩 개수를 표시합니다. 이름·UUID·버전은 게임 채팅에서 상세 명령으로 확인하세요. */
     //% blockId=command_packstack group="PACKSTACK" weight=110
-    //% block="PACKSTACK $stackType 팩 목록 || $details"
+    //% block="PACKSTACK list $stackType packs || $details"
     //% expandableArgumentMode="enabled"
     export function packStack(stackType: MCFunctionAST.PackStackType, details?: MCFunctionAST.PackStackDetails): void {
         let command: MCFunctionAST.PackStackCommand = {

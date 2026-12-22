@@ -38,7 +38,9 @@ namespace FunctionFile {
     let preparedChunks: MCFunctionOrderedPreview.PreparedChunk[] = [];
     let chunkPreparationScheduled = false;
     let definitionRevision = 0;
-    let chunkReadyNoticeShown = false;
+    let chunkPreparationRun = 0;
+    let chunkReadyDiagnosticShown = false;
+    const CHUNK_PREPARATION_NOTICE_MS = 3000;
     let registeredChatFunctionNames: string[] = [];
     let registeredChatDiagnosticNames: string[] = [];
 
@@ -645,6 +647,8 @@ namespace FunctionFile {
     function scheduleChunkPreparation(): void {
         if (chunkPreparationScheduled) return;
         chunkPreparationScheduled = true;
+        let run = ++chunkPreparationRun;
+        let waitingNoticeShown = false;
         loops.runInBackground(function () {
             // Coalesce consecutive declarations before resolving forward references.
             let revision = definitionRevision;
@@ -653,8 +657,10 @@ namespace FunctionFile {
                 revision = definitionRevision;
                 loops.pause(100);
             }
-            chunkPreparationScheduled = false;
-            if (!RuntimeBridge.willUseChunkedFunctionPreview()) return;
+            if (!RuntimeBridge.willUseChunkedFunctionPreview()) {
+                chunkPreparationScheduled = false;
+                return;
+            }
             let anyPrepared = false;
             for (let i = 0; i < functionNames.length; i++) {
                 const nodes = buildOrderedPlan(functionNames[i], 0, false);
@@ -665,10 +671,22 @@ namespace FunctionFile {
                     anyPrepared = true;
                 }
             }
-            if (anyPrepared && !chunkReadyNoticeShown) {
-                chunkReadyNoticeShown = true;
-                MCFunctionPreview.previewSay("INFO [P4O2H_READY] 실행 준비 완료");
+            chunkPreparationScheduled = false;
+            if (anyPrepared && !chunkReadyDiagnosticShown && MCFunctionOrderedPreview.isDiagnosticsEnabled()) {
+                chunkReadyDiagnosticShown = true;
+                MCFunctionPreview.previewSay("INFO [P4O2H_READY] 함수 전송 준비 완료");
             }
+            if (waitingNoticeShown) {
+                MCFunctionPreview.previewSay(anyPrepared ? "함수 실행 준비가 끝났어요." :
+                    "함수를 미리 준비하지 못했어요. 함수 정의와 실행 결과를 확인하세요.");
+            }
+        });
+        loops.runInBackground(function () {
+            loops.pause(CHUNK_PREPARATION_NOTICE_MS);
+            if (!chunkPreparationScheduled || chunkPreparationRun != run ||
+                !RuntimeBridge.willUseChunkedFunctionPreview()) return;
+            waitingNoticeShown = true;
+            MCFunctionPreview.previewSay("함수 실행을 준비하는 중이에요.");
         });
     }
 
@@ -723,8 +741,16 @@ namespace FunctionFile {
 namespace Preview {
     let diagnosticGuideShown = false;
 
+    /** Show detailed bridge request and response logs. Classroom notices stay visible. */
+    //% blockId=cbx_preview_diagnostics group="Diagnostics"
+    //% block="Show diagnostics $enabled"
+    //% enabled.shadow="toggleOnOff" enabled.defl=true
+    export function diagnostics(enabled: boolean): void {
+        if (FunctionFile.allowBridgeConfiguration()) MCFunctionOrderedPreview.setDiagnosticsEnabled(enabled);
+    }
+
     //% blockId=mcfunction_preview_ready
-    //% block="▶ PREVIEW READY"
+    //% block="Show preview guide"
     //% weight=100
     export function ready(): void {
         Command.say("MCFunction Preview Ready")
@@ -736,60 +762,60 @@ namespace Preview {
         }
     }
 
-    /** 서버나 클라이언트 팩의 개수를 요청합니다. 이름·UUID·버전은 게임 채팅의 /packstack verbose에서 확인합니다. */
-    //% blockId=cbx_preview_request_pack_count group="조회"
-    //% block="팩 개수 조회 요청 $stack | $details"
+    /** Request a server or client pack count. Use /packstack verbose in game chat for names, UUIDs and versions. */
+    //% blockId=cbx_preview_request_pack_count group="Queries"
+    //% block="Request $stack pack count | $details"
     export function requestPackCount(stack: MCFunctionAST.PackStackType,
         details: MCFunctionAST.PackStackDetails = MCFunctionAST.PackStackDetails.Default): MCFunctionLiveQuery.Ticket {
         return MCFunctionLiveQuery.requestPackCount(stack, details);
     }
 
-    /** 날씨와 함께 실측값, 이벤트 관측값, 저장 관측값 중 어느 것인지 돌려줍니다. */
-    //% blockId=cbx_preview_request_weather group="조회"
-    //% block="날씨 조회 요청"
+    /** Request the weather and the source of the reported result. */
+    //% blockId=cbx_preview_request_weather group="Queries"
+    //% block="Request weather"
     export function requestWeather(): MCFunctionLiveQuery.Ticket {
         return MCFunctionLiveQuery.requestWeather();
     }
 
-    /** 내 위치를 기준으로 가까운 바이옴을 찾습니다. Minecraft Education 26.32에서는 Beta APIs가 필요합니다. */
-    //% blockId=cbx_preview_request_biome group="조회"
-    //% block="가까운 바이옴 좌표 조회 요청 $biome"
+    /** Request the nearest biome from your position. Minecraft Education 26.32 requires Beta APIs for this request. */
+    //% blockId=cbx_preview_request_biome group="Queries"
+    //% block="Request nearest $biome biome position"
     //% biome.defl="minecraft:plains"
     export function requestClosestBiome(biome: string): MCFunctionLiveQuery.Ticket {
         return MCFunctionLiveQuery.requestClosestBiome(biome);
     }
 
-    /** 요청 후 다른 이벤트에서 읽습니다. PENDING은 서버 응답 대기 상태입니다. */
-    //% blockId=cbx_preview_read_query group="조회"
-    //% block="조회 요청 $ticket 결과 읽기"
+    /** Read the result in a later event. PENDING means the server has not replied yet. */
+    //% blockId=cbx_preview_read_query group="Queries"
+    //% block="Read result of request $ticket"
     export function readQuery(ticket: MCFunctionLiveQuery.Ticket): MCFunctionLiveQuery.Result {
         if (FunctionFile.allowBridgeConfiguration()) return MCFunctionLiveQuery.tryRead(ticket);
         return MCFunctionLiveQuery.tryRead(undefined);
     }
 
-    //% blockId=cbx_preview_query_status group="조회"
-    //% block="조회 결과 $result 의 상태"
+    //% blockId=cbx_preview_query_status group="Queries"
+    //% block="Status of query result $result"
     export function queryStatus(result: MCFunctionLiveQuery.Result): string {
         return MCFunctionLiveQuery.status(result);
     }
 
-    /** 결과가 없으면 -1을 반환합니다. 팩 개수 0과 구별됩니다. */
-    //% blockId=cbx_preview_pack_count group="조회"
-    //% block="조회 결과 $result 의 팩 개수"
+    /** Returns -1 when no result is available. Zero is a valid pack count. */
+    //% blockId=cbx_preview_pack_count group="Queries"
+    //% block="Pack count from result $result"
     export function packCount(result: MCFunctionLiveQuery.Result): number {
         return result && result.ok && result.kind == MCFunctionLiveQuery.Kind.PackCount ? result.numberValue : -1;
     }
 
-    /** 맑음, 비, 뇌우를 반환합니다. 값이 없으면 빈 문자열입니다. */
-    //% blockId=cbx_preview_weather_text group="조회"
-    //% block="조회 결과 $result 의 날씨"
+    /** Returns clear, rain or thunder. Returns an empty string when no result is available. */
+    //% blockId=cbx_preview_weather_text group="Queries"
+    //% block="Weather from result $result"
     export function weatherText(result: MCFunctionLiveQuery.Result): string {
         return result && result.ok && result.kind == MCFunctionLiveQuery.Kind.Weather ? result.items[0] : "";
     }
 
-    /** 성공 상태를 확인한 뒤 사용합니다. 좌표는 요청한 플레이어의 차원 기준입니다. */
-    //% blockId=cbx_preview_biome_position group="조회"
-    //% block="조회 결과 $result 의 바이옴 위치"
+    /** Use after confirming success. The position is in the requesting player’s dimension. */
+    //% blockId=cbx_preview_biome_position group="Queries"
+    //% block="Biome position from result $result"
     export function biomePosition(result: MCFunctionLiveQuery.Result): MCFunctionPositionFields.PositionValue {
         if (!result || !result.ok || result.kind != MCFunctionLiveQuery.Kind.ClosestBiome) return undefined;
         const coordinates = result.items[0].split(" ");

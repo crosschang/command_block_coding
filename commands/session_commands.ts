@@ -138,18 +138,18 @@ namespace MCFunctionAST {
     }
 
     export enum PackStackType {
-        //% block="서버"
+        //% block="server"
         Server,
-        //% block="클라이언트"
+        //% block="client"
         Client
     }
 
     export enum PackStackDetails {
-        //% block="기본 목록"
+        //% block="basic list"
         Default,
-        //% block="상세 목록"
+        //% block="detailed list"
         Verbose,
-        //% block="상세 목록 (기본 팩 제외)"
+        //% block="detailed list without built-in packs"
         VerboseWithoutVanilla
     }
 

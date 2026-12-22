@@ -1,0 +1,14 @@
+{
+    "Command.locate": "新しいチャンクに限定する設定は、構造物を探すときだけ使えます。",
+    "Command.setMaxPlayers": "プレイヤー数の上限はワールドのホストがゲーム内チャットで変更します。",
+    "Command.teleportUnified": "対象を省略すると、コマンドの実行者が移動します。",
+    "Command.wsServer": "サーバーに接続します。管理者権限でゲーム内チャットから実行します。",
+    "Preview.biomePosition": "取得の成功を確認してから使います。座標はリクエストしたプレイヤーのディメンション内の位置です。",
+    "Preview.diagnostics": "ブリッジのリクエストと応答の詳細ログを表示します。授業用のお知らせは引き続き表示されます。",
+    "Preview.packCount": "結果が取得できない場合は -1 を返します。0 は有効なパック数です。",
+    "Preview.readQuery": "後続のイベントで結果を読み取ります。PENDING はサーバーからの応答待ちです。",
+    "Preview.requestClosestBiome": "現在地から最寄りのバイオームを取得します。Minecraft Education 26.32 では Beta APIs が必要です。",
+    "Preview.requestPackCount": "サーバーやクライアントのパック数を取得します。名前、UUID、バージョンはゲーム内チャットで /packstack verbose を実行すると確認できます。",
+    "Preview.requestWeather": "天気と、取得結果がどこから得られたかを確認します。",
+    "Preview.weatherText": "晴れ、雨、雷雨の値を返します。結果が取得できない場合は空の文字列を返します。"
+}

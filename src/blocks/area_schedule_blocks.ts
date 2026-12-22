@@ -19,14 +19,14 @@ namespace Command {
 
     //% blockId=mcfunction_area_preload_none
     //% blockHidden=true
-    //% block="preload 사용 안 함"
+    //% block="preload unchanged"
     export function areaPreloadNone(): AreaPreloadValue {
         return new AreaPreloadValue();
     }
 
     //% blockId=mcfunction_schedule_delay_mode_none
     //% blockHidden=true
-    //% block="예약 방식 사용 안 함"
+    //% block="default delay mode"
     export function scheduleDelayModeNone(): ScheduleDelayModeValue {
         return new ScheduleDelayModeValue();
     }
@@ -60,14 +60,14 @@ namespace Command {
     }
 
     //% blockId=mcfunction_schedule_circle group="SCHEDULE"
-    //% block="area circle at $center radius $radius chunks"
+    //% block="circular area at $center with radius $radius chunks"
     //% center.shadow="mcfunction_position_relative" radius.defl=1
     export function scheduleCircle(center: MCFunctionPositionFields.PositionValue, radius: number): AreaValue {
         return new AreaValue(MCFunctionBlocks.createCircleArea(center, radius));
     }
 
     //% blockId=mcfunction_schedule_named_area group="SCHEDULE"
-    //% block="ticking area name $name"
+    //% block="ticking area named $name"
     //% name.shadow="text" name.defl="lesson"
     export function scheduleNamedArea(name: string): AreaValue {
         return new AreaValue({kind: MCFunctionAST.AreaKind.Named, name: name});
@@ -81,7 +81,7 @@ namespace Command {
 
     /** SCHEDULE의 사각형 또는 원형 범위 블록을 연결하세요. */
     //% blockId=command_ticking_area_add_unified group="TICKINGAREA" weight=101
-    //% block="TICKINGAREA 추가 $area || 이름 $name | $preload"
+    //% block="TICKINGAREA add $area || name $name | $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% area.shadow="mcfunction_schedule_box" name.shadow="text" name.defl="lesson"
     //% preload.shadow="mcfunction_area_preload_none"
@@ -115,7 +115,7 @@ namespace Command {
     }
 
     //% blockId=command_ticking_area_remove group="TICKINGAREA"
-    //% block="TICKINGAREA REMOVE $reference"
+    //% block="TICKINGAREA remove $reference"
     //% reference.shadow="mcfunction_area_reference_name"
     export function tickingAreaRemove(reference: Command.TickingAreaReferenceValue): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Remove,
@@ -123,7 +123,7 @@ namespace Command {
     }
 
     //% blockId=command_ticking_area_preload group="TICKINGAREA"
-    //% block="TICKINGAREA PRELOAD $reference || $preload"
+    //% block="TICKINGAREA preload $reference || $preload"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% reference.shadow="mcfunction_area_reference_name"
     //% preload.shadow="mcfunction_area_preload_none"
@@ -133,7 +133,7 @@ namespace Command {
     }
 
     //% blockId=command_ticking_area_list group="TICKINGAREA"
-    //% block="TICKINGAREA LIST || all dimensions $allDimensions"
+    //% block="TICKINGAREA list || all dimensions $allDimensions"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     export function tickingAreaList(allDimensions?: boolean): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.List,
@@ -141,14 +141,14 @@ namespace Command {
     }
 
     //% blockId=command_ticking_area_remove_all group="TICKINGAREA"
-    //% block="TICKINGAREA REMOVE ALL"
+    //% block="TICKINGAREA remove all"
     export function tickingAreaRemoveAll(): void {
         executeAudioCommand(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.RemoveAll));
     }
 
     /** Schedule a function file available to Minecraft in the active behavior pack. */
     //% blockId=command_schedule_delay_add group="SCHEDULE"
-    //% block="SCHEDULE DELAY ADD $functionId after $time $unit || $mode"
+    //% block="SCHEDULE run $functionId after $time $unit || $mode"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% functionId.shadow="text" functionId.defl="lesson/init" time.defl=20
     //% mode.shadow="mcfunction_schedule_delay_mode_none"
@@ -159,16 +159,16 @@ namespace Command {
     }
 
     export enum ScheduleCancelScope {
-        //% block="함수의 모든 예약"
+        //% block="all scheduled runs"
         All = MCFunctionAST.ScheduleAction.Clear,
-        //% block="지연 실행"
+        //% block="delayed runs"
         Delay = MCFunctionAST.ScheduleAction.DelayClear,
-        //% block="구역 로드 시 실행"
+        //% block="runs when an area loads"
         Area = MCFunctionAST.ScheduleAction.AreaClearFunction
     }
 
     //% blockId=command_schedule_cancel group="SCHEDULE" weight=101
-    //% block="SCHEDULE 취소 $scope 함수 $functionId"
+    //% block="SCHEDULE cancel $scope for function $functionId"
     //% functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleCancel(scope: ScheduleCancelScope, functionId: string): void {
         let action = scope === ScheduleCancelScope.All || scope === ScheduleCancelScope.Delay ||
@@ -192,7 +192,7 @@ namespace Command {
 
     /** Schedule a function file available to Minecraft in the active behavior pack. */
     //% blockId=command_schedule_area_add group="SCHEDULE"
-    //% block="SCHEDULE ON AREA LOADED $area run $functionId"
+    //% block="SCHEDULE run $functionId when area $area loads"
     //% area.shadow="mcfunction_schedule_named_area" functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleAreaAdd(area: AreaValue, functionId: string): void {
         executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaAdd, functionId,
@@ -207,7 +207,7 @@ namespace Command {
     }
 
     //% blockId=command_schedule_area_clear_named group="SCHEDULE"
-    //% block="SCHEDULE ON AREA LOADED CLEAR TICKING AREA $name || function $functionId"
+    //% block="SCHEDULE cancel runs for ticking area $name || function $functionId"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% name.shadow="text" name.defl="lesson" functionId.shadow="text" functionId.defl=""
     export function scheduleAreaClearNamed(name: string, functionId?: string): void {
