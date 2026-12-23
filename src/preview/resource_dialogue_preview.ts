@@ -180,6 +180,7 @@ namespace MCFunctionResourceDialoguePreview {
 }
 
 namespace ResourceFiles {
+    /** Opens a preview of the authored dialogue scene. Select a locale to resolve its translation keys. */
     //% group="Preview" weight=100
     //% blockId=mcresource_dialogue_live_preview
     //% block="Preview dialogue from scene $sceneTag || language $locale"

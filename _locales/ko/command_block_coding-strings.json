@@ -1409,5 +1409,6 @@
     "{id:group}Air + Water + Weather": "공기·물·날씨",
     "{id:group}Powder Snow": "가루눈",
     "{id:category}EVENT": "EVENT 엔티티 이벤트",
-    "{id:category}SPAWN EVENT": "스폰 이벤트"
+    "{id:category}SPAWN EVENT": "스폰 이벤트",
+    "{id:group}Frostbite": "프로스트바이트 (Frostbite)"
 }

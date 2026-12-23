@@ -18,6 +18,7 @@ namespace MCFunctionItemComponents {
         return MCFunctionFields.block(blockId);
     }
 
+    /** Starts a component list without optional item properties. */
     //% group="Item Components"
     //% weight=90
     //% blockId=mcfunction_item_components
@@ -26,6 +27,7 @@ namespace MCFunctionItemComponents {
         return MCFunctionFields.itemComponents();
     }
 
+    /** Adds a block that this item may break in the supported restricted game modes. */
     //% group="Item Components"
     //% weight=89
     //% blockId=mcfunction_item_component_can_destroy
@@ -39,6 +41,7 @@ namespace MCFunctionItemComponents {
         return MCFunctionFields.addCanDestroy(components, blockValue);
     }
 
+    /** Adds a block on which this item may be placed in supported restricted game modes. */
     //% group="Item Components"
     //% weight=88
     //% blockId=mcfunction_item_component_can_place_on
@@ -52,6 +55,7 @@ namespace MCFunctionItemComponents {
         return MCFunctionFields.addCanPlaceOn(components, blockValue);
     }
 
+    /** Adds the property that prevents the item from being dropped or removed from the inventory. */
     //% group="Item Components"
     //% weight=87
     //% blockId=mcfunction_item_component_lock_inventory
@@ -63,6 +67,7 @@ namespace MCFunctionItemComponents {
         return MCFunctionFields.lockInInventory(components);
     }
 
+    /** Adds the property that locks the item in its inventory slot. */
     //% group="Item Components"
     //% weight=86
     //% blockId=mcfunction_item_component_lock_slot
@@ -74,6 +79,7 @@ namespace MCFunctionItemComponents {
         return MCFunctionFields.lockInSlot(components);
     }
 
+    /** Adds the property that keeps the item when its owner dies. */
     //% group="Item Components"
     //% weight=85
     //% blockId=mcfunction_item_component_keep_on_death

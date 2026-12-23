@@ -244,7 +244,7 @@ namespace Command {
         return new GiveDataValue(data);
     }
 
-    /**
+    /*
      * Give an item.
      *
      * Bedrock optional tail order:
@@ -255,6 +255,7 @@ namespace Command {
      * Count/data use object reporters because MakeCode expandable primitive
      * defaults cannot distinguish "collapsed / absent" from 0 or 1 reliably.
      */
+    /** Gives an item to selected players. Optional arguments are count, data and item components, in that order. Unconnected count or data inputs are omitted. */
     //% blockId=command_give
     //% group="GIVE" weight=90
     //% block="GIVE target $target item $item || $count $data $components"
@@ -567,7 +568,7 @@ namespace Command {
         );
     }
 
-    /**
+    /*
      * Unified EFFECT command block.
      *
      * Required:
@@ -582,6 +583,7 @@ namespace Command {
      * CLEAR owns its optional effect inside the clear reporter so the command
      * block itself remains one canonical EFFECT block.
      */
+    /** Applies or clears a status effect. For applying an effect, optional inputs follow duration, amplifier and hide particles in that order. */
     //% blockId=mcfunction_effect
     //% group="EFFECT" weight=100
     //% block="EFFECT target $target action $action || $duration $amplifier $particles"
@@ -752,7 +754,7 @@ namespace Command {
 
 
 
-    /** If the target is omitted, the command moves the executor. */
+    /** Teleports the executing entity or a selected target to a destination, with optional orientation and block collision checking. */
     //% blockId=mcfunction_tp_unified group="TELEPORT" weight=101
     //% block="TP destination $destination check for blocks $checkForBlocks || target $victim | orientation $orientation"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -775,6 +777,7 @@ namespace Command {
         return new MCFunctionFields.TargetValue(undefined);
     }
 
+    /** Keeps the target's existing rotation when teleporting. */
     //% blockId=mcfunction_tp_orientation_none group="TELEPORT" weight=93
     //% block="keep current orientation"
     export function teleportNoOrientation(): TeleportOrientationValue {
@@ -1172,6 +1175,7 @@ namespace Command {
         }
     }
 
+    /** Specifies how SETBLOCK handles an existing block at the destination. */
     //% blockId=mcfunction_setblock_mode
     //% group="SETBLOCK" weight=99
     //% block="mode $mode"
@@ -1229,6 +1233,7 @@ namespace Command {
         }
     }
 
+    /** Replaces blocks throughout the selected area. */
     //% blockId=mcfunction_fill_replace
     //% group="FILL" weight=99
     //% block="replace all"
@@ -1236,6 +1241,7 @@ namespace Command {
         return new FillHandlingValue(MCFunctionAST.FillMode.Replace);
     }
 
+    /** Replaces only blocks matching the selected identifier and optional states. */
     //% blockId=mcfunction_fill_replace_only
     //% group="FILL" weight=98
     //% block="replace only block $block || states $states"
@@ -1259,6 +1265,7 @@ namespace Command {
         return value;
     }
 
+    /** Destroys existing blocks before filling the area; destroyed blocks may drop items. */
     //% blockId=mcfunction_fill_destroy
     //% group="FILL" weight=97
     //% block="destroy"
@@ -1266,6 +1273,7 @@ namespace Command {
         return new FillHandlingValue(MCFunctionAST.FillMode.Destroy);
     }
 
+    /** Fills the outside of the area and clears its interior to air. */
     //% blockId=mcfunction_fill_hollow
     //% group="FILL" weight=96
     //% block="hollow"
@@ -1273,6 +1281,7 @@ namespace Command {
         return new FillHandlingValue(MCFunctionAST.FillMode.Hollow);
     }
 
+    /** Fills only air blocks, preserving existing blocks. */
     //% blockId=mcfunction_fill_keep
     //% group="FILL" weight=95
     //% block="keep"
@@ -1280,6 +1289,7 @@ namespace Command {
         return new FillHandlingValue(MCFunctionAST.FillMode.Keep);
     }
 
+    /** Fills only the outer surface, preserving existing interior blocks. */
     //% blockId=mcfunction_fill_outline
     //% group="FILL" weight=94
     //% block="outline"
@@ -1349,6 +1359,7 @@ namespace Command {
         }
     }
 
+    /** Copies all source blocks, including air. */
     //% blockId=mcfunction_clone_mask_replace
     //% group="CLONE" weight=99
     //% block="replace mask"
@@ -1356,6 +1367,7 @@ namespace Command {
         return new CloneMaskValue(MCFunctionAST.CloneMaskKind.Replace);
     }
 
+    /** Copies non-air source blocks only, leaving destination blocks underneath air unchanged. */
     //% blockId=mcfunction_clone_mask_masked
     //% group="CLONE" weight=98
     //% block="masked"
@@ -1363,6 +1375,7 @@ namespace Command {
         return new CloneMaskValue(MCFunctionAST.CloneMaskKind.Masked);
     }
 
+    /** Copies only source blocks matching the selected ID and optional states. */
     //% blockId=mcfunction_clone_mask_filtered
     //% group="CLONE" weight=97
     //% block="filtered block $block || states $states"
@@ -1386,6 +1399,7 @@ namespace Command {
         return value;
     }
 
+    /** Chooses how CLONE handles overlapping regions or moves the source blocks. */
     //% blockId=mcfunction_clone_mode
     //% group="CLONE" weight=96
     //% block="mode $mode"

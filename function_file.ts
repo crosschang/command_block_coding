@@ -773,6 +773,7 @@ namespace Preview {
         if (FunctionFile.allowBridgeConfiguration()) MCFunctionOrderedPreview.setDiagnosticsEnabled(enabled);
     }
 
+    /** Shows the Preview readiness guide in game; it is not included in exported function files. */
     //% blockId=mcfunction_preview_ready
     //% block="Show preview guide"
     //% weight=100
@@ -817,6 +818,7 @@ namespace Preview {
         return MCFunctionLiveQuery.tryRead(undefined);
     }
 
+    /** Returns a query result's status, such as waiting for a response or completed. */
     //% blockId=cbx_preview_query_status group="Queries"
     //% block="Status of query result $result"
     export function queryStatus(result: MCFunctionLiveQuery.Result): string {

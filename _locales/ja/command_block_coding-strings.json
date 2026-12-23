@@ -1149,5 +1149,6 @@
     "{id:group}Air + Water + Weather": "空気・水・天候",
     "{id:group}Powder Snow": "粉雪",
     "{id:category}EVENT": "EVENT エンティティイベント",
-    "{id:category}SPAWN EVENT": "スポーンイベント"
+    "{id:category}SPAWN EVENT": "スポーンイベント",
+    "{id:group}Frostbite": "フロストバイト (Frostbite)"
 }

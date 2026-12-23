@@ -4,6 +4,7 @@ namespace Command {
         constructor(coordinate?: MCFunctionAST.Coordinate) { this.coordinate = coordinate; }
     }
 
+    /** Spreads selected targets around the center, respecting minimum distance and maximum range. */
     //% blockId=command_spreadplayers group="SPREADPLAYERS" weight=110
     //% block="SPREADPLAYERS center x $x z $z minimum distance $minimumDistance max range $maxRange target $target || max height $maxHeight"
     //% x.shadow="mcfunction_spread_coordinate_absolute" z.shadow="mcfunction_spread_coordinate_absolute"
@@ -15,6 +16,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createSpreadPlayersCommand(x, z, minimumDistance, maxRange, target, maxHeight));
     }
 
+    /** Provides a fixed world coordinate for a spread center axis. */
     //% blockId=mcfunction_spread_coordinate_absolute group="SPREADPLAYERS" weight=100
     //% block="spread coordinate $value"
     //% value.defl=0
@@ -22,6 +24,7 @@ namespace Command {
         return new SpreadCoordinateValue(MCFunctionAST.createCoordinate(MCFunctionAST.CoordinateMode.Absolute, value));
     }
 
+    /** Provides an offset from the current execution position for a spread center axis. */
     //% blockId=mcfunction_spread_coordinate_relative group="SPREADPLAYERS" weight=99
     //% block="spread coordinate ~$value"
     //% value.defl=0
@@ -47,7 +50,7 @@ namespace Command {
         Structure = MCFunctionAST.LocateKind.Structure
     }
 
-    /** The new-chunk option is available only when locating a structure. */
+    /** Searches for a biome or structure by ID. The new-chunks-only option applies to structure searches. */
     //% blockId=command_locate_unified group="LOCATE" weight=111
     //% block="LOCATE $kind ID $id || $options"
     //% id.shadow="text" id.defl="minecraft:plains"
@@ -71,6 +74,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createLocateCommand(MCFunctionAST.LocateKind.Structure, structure, options));
     }
 
+    /** Specifies whether structure search is restricted to newly generated chunks. */
     //% blockId=mcfunction_locate_chunks group="LOCATE" weight=100
     //% block="new chunks only $enabled"
     export function locateNewChunks(enabled: MCFunctionFields.BooleanLiteral): LocateNewChunksValue {
@@ -106,6 +110,7 @@ namespace Command {
         executeAudioCommand(command);
     }
 
+    /** Tests whether an entity matching the target selector exists. */
     //% blockId=mcfunction_testfor_entity_check group="TESTFOR" weight=109
     //% block="TESTFOR target $target"
     //% target.shadow="mcfunction_testfor_nearest_player"
@@ -119,6 +124,7 @@ namespace Command {
         return MCFunctionFields.targetSelector(MCFunctionFields.nearestPlayer(MCFunctionFields.noSelectorCondition()));
     }
 
+    /** Tests whether the block at a position matches the ID and optional states. */
     //% blockId=mcfunction_testforblock_check group="TESTFOR" weight=108
     //% block="TESTFORBLOCK position $position block $block || states $states"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -134,6 +140,7 @@ namespace Command {
         });
     }
 
+    /** Compares the source block region with another region beginning at the destination position. */
     //% blockId=mcfunction_testforblocks_check group="TESTFOR" weight=107
     //% block="TESTFORBLOCKS source from $begin to $end | comparison area begins at $destination || scan mode $scan"
     //% expandableArgumentMode="enabled" inlineInputMode=external

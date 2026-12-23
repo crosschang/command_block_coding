@@ -17,6 +17,7 @@ namespace Command {
         Till
     }
 
+    /** Runs the chosen movement or action in the specified direction for the executor's Agent. */
     //% blockId=command_agent_movement blockNamespace=Education group="AGENT" weight=130
     //% block="AGENT action $action direction $direction"
     export function agentMoveOrAct(action: AgentMovementAction, direction: MCFunctionAST.AgentDirection): void {
@@ -38,6 +39,7 @@ namespace Command {
         InspectData
     }
 
+    /** Queries a block or redstone in the specified direction of the Agent. Some result paths need additional verification. */
     //% blockId=command_agent_sense blockNamespace=Education group="AGENT" weight=99
     //% block="AGENT $action direction $direction"
     export function agentSense(action: AgentSenseAction, direction: MCFunctionAST.AgentDirection): void {
@@ -57,6 +59,7 @@ namespace Command {
         GetItemDetail
     }
 
+    /** Queries item count, free space or item details in an Agent inventory slot. */
     //% blockId=command_agent_slot_query blockNamespace=Education group="AGENT" weight=95
     //% block="AGENT $action slot $slot"
     //% slot.min=1 slot.max=27 slot.defl=1
@@ -74,12 +77,14 @@ namespace Command {
         executeAgent(MCFunctionAST.AgentAction.Move, { direction: direction });
     }
 
+    /** Turns the executor's Agent in the specified direction. */
     //% blockId=command_agent_turn blockNamespace=Education group="AGENT" weight=129
     //% block="AGENT turn $turn"
     export function agentTurn(turn: MCFunctionAST.AgentTurn): void {
         executeAgent(MCFunctionAST.AgentAction.Turn, { turn: turn });
     }
 
+    /** Teleports the executor's Agent to the specified position. */
     //% blockId=command_agent_tp blockNamespace=Education group="AGENT" weight=128
     //% block="AGENT teleport to $position"
     //% position.shadow="mcfunction_position_relative"
@@ -106,6 +111,7 @@ namespace Command {
         executeAgent(MCFunctionAST.AgentAction.Destroy, { direction: direction });
     }
 
+    /** Places an item from the selected Agent inventory slot in the specified direction. */
     //% blockId=command_agent_place blockNamespace=Education group="AGENT" weight=117
     //% block="AGENT place from slot $slot direction $direction"
     //% slot.min=1 slot.max=27 slot.defl=1
@@ -128,6 +134,7 @@ namespace Command {
         executeAgent(MCFunctionAST.AgentAction.Collect, { itemId: itemId == undefined ? "all" : itemId });
     }
 
+    /** Moves the specified item count between two Agent inventory slots. */
     //% blockId=command_agent_transfer blockNamespace=Education group="AGENT" weight=109
     //% block="AGENT transfer from slot $slot count $count to slot $destinationSlot"
     //% slot.min=1 slot.max=27 slot.defl=1 destinationSlot.min=1 destinationSlot.max=27 destinationSlot.defl=2
@@ -136,6 +143,7 @@ namespace Command {
         executeAgent(MCFunctionAST.AgentAction.Transfer, { slot: slot, destinationSlot: destinationSlot, count: count });
     }
 
+    /** Sets the item, count and data value in the selected Agent inventory slot. */
     //% blockId=command_agent_setitem blockNamespace=Education group="AGENT" weight=108
     //% block="AGENT set item in slot $slot | item $itemId | count $count data value $data"
     //% slot.min=1 slot.max=27 slot.defl=1 count.min=1 count.defl=1 data.min=0 data.defl=0
@@ -145,6 +153,7 @@ namespace Command {
             { slot: slot, itemId: itemId, count: count, data: data });
     }
 
+    /** Drops the specified item count from an Agent slot in the chosen direction. */
     //% blockId=command_agent_drop blockNamespace=Education group="AGENT" weight=107
     //% block="AGENT drop from slot $slot count $count direction $direction"
     //% slot.min=1 slot.max=27 slot.defl=1 count.min=1 count.defl=1
@@ -152,6 +161,7 @@ namespace Command {
         executeAgent(MCFunctionAST.AgentAction.Drop, { slot: slot, count: count, direction: direction });
     }
 
+    /** Drops all items from the Agent inventory in the chosen direction. */
     //% blockId=command_agent_dropall blockNamespace=Education group="AGENT" weight=106
     //% block="AGENT drop all items $direction"
     //% direction.defl=MCFunctionAST.AgentDirection.Down

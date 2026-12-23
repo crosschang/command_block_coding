@@ -225,6 +225,7 @@ namespace MCFunctionFields {
         }
     }
 
+    /** Ends the selector condition chain without adding another filter. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_no_condition
     //% block="no more conditions"
@@ -315,6 +316,7 @@ namespace MCFunctionFields {
     // Selector 조건 블록
     // ---------------------------------------------------------------------
 
+    /** Filters entities by type. Use exclude to select other types, then connect the next condition. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_entity_type_condition
     //% block="type $entity|exclude $exclude|next $next"
@@ -343,6 +345,7 @@ namespace MCFunctionFields {
         return condition;
     }
 
+    /** Adds a text filter such as name, tag or family; exclude reverses the match. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_text_condition
     //% block="$conditionType value $value|exclude $exclude|next $next"
@@ -389,6 +392,7 @@ namespace MCFunctionFields {
         return condition;
     }
 
+    /** Filters players by game mode; exclude reverses the match. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_gamemode_condition
     //% block="gamemode $mode|exclude $exclude|next $next"
@@ -416,6 +420,7 @@ namespace MCFunctionFields {
         return condition;
     }
 
+    /** Adds a numeric selector condition using the chosen filter and value. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_number_condition
     //% block="$conditionType value $value|next $next"
@@ -477,6 +482,7 @@ namespace MCFunctionFields {
         return condition;
     }
 
+    /** Filters targets by a selected numeric range condition. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_range_condition
     //% block="$conditionType $range|next $next"
@@ -1033,6 +1039,7 @@ namespace MCFunctionFields {
         return condition;
     }
 
+    /** Selects targets whose score in the named objective matches the range. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_score_filter
     //% block="score objective $objective|range $range|next $next"
@@ -1062,6 +1069,7 @@ namespace MCFunctionFields {
         return condition;
     }
 
+    /** Selects targets carrying an item in the specified quantity range. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_hasitem_filter
     //% block="has item $item|quantity $quantity|next $next"
@@ -1092,6 +1100,7 @@ namespace MCFunctionFields {
         return condition;
     }
 
+    /** Filters by item quantity and optional inventory location, slot and data value. */
     //% group="Selector Conditions"
     //% blockId=mcfunction_selector_hasitem_advanced
     //% block="has item details $item|quantity $quantity|location $location|slot $slot|data $data|next $next"
@@ -1191,6 +1200,7 @@ namespace MCFunctionFields {
     // @initiator            → Dialogue 전용, 조건 사용 불가
     // ---------------------------------------------------------------------
 
+    /** Selects all players matching the connected conditions (`@a`). */
     //% group="Selector Targets"
     //% blockId=mcfunction_selector_all_players
     //% block="all players @a $conditions"
@@ -1214,6 +1224,7 @@ namespace MCFunctionFields {
         );
     }
 
+    /** Selects all entities matching the connected conditions (`@e`). */
     //% group="Selector Targets"
     //% blockId=mcfunction_selector_all_entities
     //% block="all entities @e $conditions"
@@ -1237,6 +1248,7 @@ namespace MCFunctionFields {
         );
     }
 
+    /** Selects the executing player's Agent in Education (`@c`), subject to applicable conditions. */
     //% blockId=mcfunction_selector_own_agent blockNamespace=Education group="AGENT SELECTORS"
     //% block="my agent @c $conditions"
     //% conditions.shadow="mcfunction_selector_no_condition"
@@ -1256,6 +1268,7 @@ namespace MCFunctionFields {
         return new SelectorValue(selector);
     }
 
+    /** Selects the nearest matching entity (`@n`) when supported by the game version. */
     //% group="Selector Targets"
     //% blockId=mcfunction_selector_nearest_entity
     //% block="nearest entity @n $conditions"
@@ -1266,6 +1279,7 @@ namespace MCFunctionFields {
         return new SelectorValue(selector);
     }
 
+    /** Selects the nearest matching player from the execution position (`@p`). */
     //% group="Selector Targets"
     //% blockId=mcfunction_selector_nearest_player
     //% block="nearest player @p $conditions"
@@ -1289,6 +1303,7 @@ namespace MCFunctionFields {
         );
     }
 
+    /** Selects a random matching player (`@r`). */
     //% group="Selector Targets"
     //% blockId=mcfunction_selector_random_player
     //% block="random player @r $conditions"
@@ -1312,6 +1327,7 @@ namespace MCFunctionFields {
         );
     }
 
+    /** Selects the current executing entity (`@s`), if it matches the conditions. */
     //% group="Selector Targets"
     //% blockId=mcfunction_selector_self
     //% block="self @s $conditions"
@@ -1335,6 +1351,7 @@ namespace MCFunctionFields {
         );
     }
 
+    /** Selects the player who initiated an NPC dialogue, in supported dialogue contexts. */
     //% group="Selector Targets"
     //% blockId=mcfunction_selector_initiator
     //% block="dialogue initiator @initiator"

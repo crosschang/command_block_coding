@@ -77,6 +77,7 @@ namespace Command {
         return new SpawnPointActionValue(false, position);
     }
 
+    /** Creates the operation that clears a player's personal spawn point. */
     //% blockId=mcfunction_spawnpoint_action_clear group="SPAWNPOINT" weight=102
     //% block="reset"
     export function spawnPointActionClear(): SpawnPointActionValue {

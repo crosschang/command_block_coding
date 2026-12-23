@@ -1,4 +1,5 @@
 namespace Command {
+    /** Gives or removes the selected recipe for the target players. */
     //% blockId=command_recipe group="RECIPE" weight=110
     //% block="RECIPE $action player $target recipe $recipe"
     //% target.shadow="mcfunction_target_selector"
@@ -9,6 +10,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createRecipeCommand(action, target, recipe));
     }
 
+    /** Selects all recipes instead of an individual recipe ID. */
     //% blockId=mcfunction_recipe_all group="RECIPE" weight=100
     //% block="all recipes"
     export function recipeAll(): string { return "*"; }
@@ -43,6 +45,7 @@ namespace Command {
         FeatureRule = MCFunctionAST.PlaceKind.FeatureRule
     }
 
+    /** Places a registered feature or feature rule by ID, optionally specifying a position. */
     //% blockId=command_place_feature_unified group="PLACE" weight=111
     //% block="PLACE $kind ID $id || position $position"
     //% id.shadow="text" id.defl="minecraft:undecorated_jungle_tree_feature"
@@ -73,6 +76,7 @@ namespace Command {
             rule, { position: MCFunctionBlocks.areaPosition(position) }));
     }
 
+    /** Places a jigsaw generation from a pool and target, bounded by maximum depth. */
     //% blockId=command_place_jigsaw group="PLACE" weight=108
     //% block="PLACE JIGSAW pool $pool target $jigsawTarget max depth $maxDepth || options $options"
     //% pool.shadow="text" jigsawTarget.shadow="text" maxDepth.defl=1
@@ -83,6 +87,7 @@ namespace Command {
             pool, options ? options.options : undefined, jigsawTarget, maxDepth));
     }
 
+    /** Places a registered world-generation structure by ID with optional placement settings. */
     //% blockId=command_place_structure group="PLACE" weight=107
     //% block="PLACE STRUCTURE $structure || options $options"
     //% structure.shadow="text" structure.defl="minecraft:trial_chambers"
@@ -92,6 +97,7 @@ namespace Command {
             structure, options ? options.options : undefined));
     }
 
+    /** Specifies position, jigsaw retention, entity inclusion and liquid handling for placement. */
     //% blockId=mcfunction_place_jigsaw_options group="PLACE" weight=100
     //% block="PLACE JIGSAW options position $position || keep jigsaws $keepJigsaws include entities $includeEntities liquid $liquid"
     //% position.shadow="mcfunction_place_position_none"
@@ -103,6 +109,7 @@ namespace Command {
         return placeStructureOptions(position, undefined, keepJigsaws, includeEntities, liquid);
     }
 
+    /** Specifies the position and optional start-height, jigsaw, entity and liquid settings for structure placement. */
     //% blockId=mcfunction_place_structure_options group="PLACE" weight=99
     //% block="PLACE STRUCTURE options position $position || ignore start height $ignoreStartHeight keep jigsaws $keepJigsaws include entities $includeEntities liquid $liquid"
     //% position.shadow="mcfunction_place_position_none" ignoreStartHeight.shadow="mcfunction_place_flag_none"
@@ -121,12 +128,14 @@ namespace Command {
         });
     }
 
+    /** Supplies a true or false option to a PLACE setting slot. */
     //% blockId=mcfunction_place_flag group="PLACE" weight=98
     //% block="PLACE option $value"
     export function placeFlag(value: MCFunctionFields.BooleanLiteral): PlaceFlagValue {
         return new PlaceFlagValue(MCFunctionFields.booleanLiteralValue(value));
     }
 
+    /** Chooses how PLACE handles liquids during placement. */
     //% blockId=mcfunction_place_liquid group="PLACE" weight=97
     //% block="PLACE liquid $value"
     export function placeLiquid(value: MCFunctionAST.PlaceLiquid): PlaceLiquidValue {

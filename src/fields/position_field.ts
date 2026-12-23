@@ -8,6 +8,7 @@ namespace MCFunctionPositionFields {
         }
     }
 
+    /** Uses fixed world coordinates X, Y and Z. */
     //% blockId=mcfunction_position_absolute
     //% blockNamespace=MCFunctionFields group="Coordinates"
     //% block="absolute position x $x y $y z $z"
@@ -24,6 +25,7 @@ namespace MCFunctionPositionFields {
         );
     }
 
+    /** Uses offsets from the current execution position; zero preserves that axis. */
     //% blockId=mcfunction_position_relative
     //% blockNamespace=MCFunctionFields group="Coordinates"
     //% block="relative position x ~$x y ~$y z ~$z"
@@ -40,6 +42,7 @@ namespace MCFunctionPositionFields {
         );
     }
 
+    /** Uses offsets based on the current facing: left, up and forward. */
     //% blockId=mcfunction_position_local
     //% blockNamespace=MCFunctionFields group="Coordinates"
     //% block="local position x ^$x y ^$y z ^$z"

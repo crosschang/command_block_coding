@@ -2,6 +2,7 @@
 //% color="#AB47BC" weight=84 icon="\uf001" block="MUSIC TRACK"
 //% groups='["Direct Input", "Registry"]'
 namespace MCFunctionMusicLibrary {
+    /** Supplies a music track identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_music_custom_id
     //% block="music direct track $trackId"

@@ -114,18 +114,21 @@ namespace Command {
         element: MCFunctionAST.HudElement;
         constructor(element: MCFunctionAST.HudElement) { this.element = element; }
     }
+    /** Chooses the HUD element to show, hide or reset. */
     //% blockId=mcfunction_hud_element_choice
     //% group="HUD" weight=95
     //% block="HUD element $element"
     export function hudElement(element: HudElementChoice): HudElementValue {
         return new HudElementValue(<MCFunctionAST.HudElement><number>element);
     }
+    /** Specifies how long the weather lasts in game ticks. */
     //% blockId=mcfunction_weather_duration_seconds
     //% group="WEATHER" weight=90
     //% block="duration ticks $duration" duration.defl=300
     export function weatherDuration(duration: number): WeatherDurationValue {
         return new WeatherDurationValue(duration);
     }
+    /** Sends a private message to selected players using the chosen command alias. */
     //% blockId=command_tell
     //% group="TELL" weight=100
     //% block="TELL $target message $message || command alias $alias"
@@ -146,6 +149,7 @@ namespace Command {
         }
     }
 
+    /** Sets the world's time of day to a preset or tick value. */
     //% blockId=command_time_set_unified group="TIME" weight=101
     //% block="TIME set $value"
     //% value.shadow="mcfunction_time_value_preset"
@@ -155,12 +159,14 @@ namespace Command {
             value ? value.preset : undefined, value ? value.ticks : undefined));
     }
 
+    /** Selects a named time-of-day preset for TIME SET. */
     //% blockId=mcfunction_time_value_preset group="TIME" weight=96
     //% block="time of day $preset"
     export function timeValuePreset(preset: TimePresetChoice): TimeSetValue {
         return new TimeSetValue(MCFunctionAST.TimeAction.SetPreset, <MCFunctionAST.TimePreset><number>preset);
     }
 
+    /** Specifies a time-of-day value in game ticks. */
     //% blockId=mcfunction_time_value_ticks group="TIME" weight=95
     //% block="ticks $ticks" ticks.defl=6000
     export function timeValueTicks(ticks: number): TimeSetValue {
@@ -179,12 +185,14 @@ namespace Command {
     export function timeSetTicks(ticks: number): void {
         executeAudioCommand(MCFunctionBlocks.createTimeCommand(MCFunctionAST.TimeAction.SetTicks, undefined, ticks));
     }
+    /** Advances the world time by the specified number of ticks. */
     //% blockId=command_time_add_ticks
     //% group="TIME" weight=98
     //% block="TIME add ticks $ticks" ticks.defl=1000
     export function timeAddTicks(ticks: number): void {
         executeAudioCommand(MCFunctionBlocks.createTimeCommand(MCFunctionAST.TimeAction.AddTicks, undefined, ticks));
     }
+    /** Queries the selected time value, such as daytime, gametime or day. */
     //% blockId=command_time_query
     //% group="TIME" weight=97
     //% block="TIME query $query"
@@ -193,6 +201,7 @@ namespace Command {
             MCFunctionAST.TimeAction.Query, undefined, undefined,
             <MCFunctionAST.TimeQueryKind><number>query));
     }
+    /** Sets the world's weather with an optional duration in ticks. */
     //% blockId=command_weather_set
     //% group="WEATHER" weight=100
     //% block="WEATHER $weather || $duration"
@@ -203,18 +212,20 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createWeatherCommand(<MCFunctionAST.WeatherType><number>weather, duration ? duration.duration : undefined));
     }
 
-    /** Query current weather. Preview uses the bridge behavior pack for the result. */
+    /** Queries current weather. Preview uses the bridge behavior pack for the result. */
     //% blockId=command_weather_query group="WEATHER" weight=99
     //% block="WEATHER query current weather"
     export function weatherQuery(): void {
         executeAudioCommand({ kind: MCFunctionAST.CommandKind.WeatherQuery });
     }
+    /** Changes the world's game difficulty. */
     //% blockId=command_difficulty_set
     //% group="DIFFICULTY" weight=100
     //% block="DIFFICULTY $difficulty"
     export function difficultySet(difficulty: DifficultyChoice): void {
         executeAudioCommand(MCFunctionBlocks.createDifficultyCommand(<MCFunctionAST.DifficultyType><number>difficulty));
     }
+    /** Changes the visibility of a selected HUD element for the target players. */
     //% blockId=command_hud_set
     //% group="HUD" weight=100
     //% block="HUD target $target $visibility || $element"
@@ -227,6 +238,7 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createHudCommand(target ? target.selector : undefined, <MCFunctionAST.HudVisibility><number>visibility,
             element ? element.element : undefined));
     }
+    /** Enables or disables the specified input permission for the target players. */
     //% blockId=command_inputpermission_set
     //% group="INPUTPERMISSION" weight=100
     //% block="INPUTPERMISSION target $target permission $permission state $state"
@@ -239,7 +251,7 @@ namespace Command {
             <MCFunctionAST.InputPermissionState><number>state));
     }
 
-    /** Query a player's input permission. Preview uses the bridge behavior pack for the result. */
+    /** Queries a player's input permission. Preview uses the bridge behavior pack for the result. */
     //% blockId=command_inputpermission_query group="INPUTPERMISSION" weight=99
     //% block="INPUTPERMISSION query target $target permission $permission || state filter $state"
     //% target.shadow="mcfunction_selector_self"

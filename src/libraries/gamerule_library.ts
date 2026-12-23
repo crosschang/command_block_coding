@@ -6,6 +6,7 @@ namespace MCFunctionGameruleLibrary {
         ruleId: string;
         constructor(ruleId: string) { this.ruleId = ruleId; }
     }
+    /** Supplies a game rule identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_gamerule_direct
     //% block="gamerule direct value $ruleId"

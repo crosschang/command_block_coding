@@ -2,6 +2,7 @@
 //% color="#58708A" weight=87 icon="\uf1b2" block="BLOCK ID"
 //% groups='["Direct Input", "Registry"]'
 namespace MCFunctionBlockLibrary {
+    /** Supplies a block identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_block_custom_id

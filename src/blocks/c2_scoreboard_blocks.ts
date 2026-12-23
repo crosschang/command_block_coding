@@ -62,6 +62,7 @@ namespace Command {
         //% block=">< (swap)"
         Swap = 8
     }
+    /** Runs the selected scoreboard objective or player-score operation. */
     //% group="SCOREBOARD" weight=120
     //% blockId=command_scoreboard_unified
     //% block="SCOREBOARD action $action"
@@ -137,6 +138,7 @@ namespace Command {
         cmd.objective = objective;
         return new ScoreboardActionValue(cmd);
     }
+    /** Creates a query listing the scoreboard objectives. */
     //% group="SCOREBOARD" weight=108
     //% blockId=mcfunction_scoreboard_objective_list
     //% block="list objectives"
@@ -169,6 +171,7 @@ namespace Command {
         cmd.sortOrder = <MCFunctionAST.ScoreboardSortOrder><number>sort;
         return new ScoreboardActionValue(cmd);
     }
+    /** Creates an operation to set, add or remove the specified score amount. */
     //% group="SCOREBOARD" weight=105
     //% blockId=mcfunction_scoreboard_players_score
     //% block="players $mode target $target objective $objective amount $count"
@@ -187,6 +190,7 @@ namespace Command {
         cmd.count = count;
         return new ScoreboardActionValue(cmd);
     }
+    /** Creates an operation removing the target's score in one objective or all objectives. */
     //% group="SCOREBOARD" weight=104
     //% blockId=mcfunction_scoreboard_players_reset
     //% block="reset score target $target || objective $objective"
@@ -200,6 +204,7 @@ namespace Command {
         if (objective && objective.length > 0) cmd.objective = objective;
         return new ScoreboardActionValue(cmd);
     }
+    /** Creates a query listing tracked score holders or the selected holder's scores. */
     //% group="SCOREBOARD" weight=103
     //% blockId=mcfunction_scoreboard_players_list
     //% block="list players || target $target"
@@ -210,6 +215,7 @@ namespace Command {
         if (target) cmd.target = target.target;
         return new ScoreboardActionValue(cmd);
     }
+    /** Creates an arithmetic or comparison operation using another scoreboard value. */
     //% group="SCOREBOARD" weight=102
     //% blockId=mcfunction_scoreboard_players_operation
     //% block="score $target objective $objective $operator source $source source objective $sourceObjective"
@@ -229,6 +235,7 @@ namespace Command {
         cmd.sourceObjective = sourceObjective;
         return new ScoreboardActionValue(cmd);
     }
+    /** Creates a test for a score between the specified minimum and optional maximum. */
     //% group="SCOREBOARD" weight=101
     //% blockId=mcfunction_scoreboard_players_test
     //% block="test score target $target objective $objective min $minimum || max $maximum"
@@ -246,6 +253,7 @@ namespace Command {
         if (maximum && maximum.length > 0) cmd.maximum = maximum;
         return new ScoreboardActionValue(cmd);
     }
+    /** Creates an operation assigning a random score within the specified range. */
     //% group="SCOREBOARD" weight=100
     //% blockId=mcfunction_scoreboard_players_random
     //% block="random score target $target objective $objective min $minimum max $maximum"

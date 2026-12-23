@@ -4,6 +4,7 @@
  * Do not serialize .mcfunction strings here.
  */
 namespace MCFunctionExecuteRun {
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Toggles precipitation in the world. */
     //% blockId=mcfunction_execute_run_group_toggledownfall group="WEATHER" weight=90
     //% blockNamespace=ExecuteOne
     //% block="run TOGGLEDOWNFALL"
@@ -11,6 +12,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createToggleDownfallCommand());
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Queries or changes the specified mob event setting, according to the supplied option. */
     //% blockId=mcfunction_execute_run_group_mobevent group="MOBEVENT" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run MOBEVENT $event || value $value"
@@ -20,6 +22,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createMobEventCommand(event, value));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs DAYLOCK, optionally providing the daylight-cycle lock value. */
     //% blockId=mcfunction_execute_run_group_daylock group="TIME" weight=90
     //% blockNamespace=ExecuteOne
     //% block="run DAYLOCK || lock $lock"
@@ -28,6 +31,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createDayLockCommand(lock));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sends a message with a namespaced event ID to a Script API receiver. A compatible active pack is required for handling. */
     //% blockId=mcfunction_execute_run_group_scriptevent group="SCRIPTEVENT" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run SCRIPTEVENT ID $messageId message $message"
@@ -38,6 +42,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createScriptEventCommand(messageId, message));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Broadcasts an action-style chat message attributed to the executor. */
     //% blockId=mcfunction_execute_run_group_me group="ME" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run ME $message"
@@ -46,6 +51,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createMeCommand(message));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Gives or removes the selected recipe for the target players. */
     //% blockId=mcfunction_execute_run_group_recipe group="RECIPE" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run RECIPE $action player $target recipe $recipe"
@@ -57,6 +63,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createRecipeCommand(action, target, recipe));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a registered world-generation feature at the specified or current position. */
     //% blockId=mcfunction_execute_run_group_place_feature group="PLACE" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run PLACE FEATURE $feature || position $position"
@@ -67,6 +74,7 @@ namespace MCFunctionExecuteRun {
             feature, { position: MCFunctionBlocks.areaPosition(position) }));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a registered feature rule at the specified or current position. */
     //% blockId=mcfunction_execute_run_group_place_featurerule group="PLACE" weight=109
     //% blockNamespace=ExecuteOne
     //% block="run PLACE FEATURERULE $rule || position $position"
@@ -77,6 +85,7 @@ namespace MCFunctionExecuteRun {
             rule, { position: MCFunctionBlocks.areaPosition(position) }));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a jigsaw generation from a pool and target, bounded by maximum depth. */
     //% blockId=mcfunction_execute_run_group_place_jigsaw group="PLACE" weight=108
     //% blockNamespace=ExecuteOne
     //% block="run PLACE JIGSAW pool $pool target $jigsawTarget max depth $maxDepth || options $options"
@@ -88,6 +97,7 @@ namespace MCFunctionExecuteRun {
             pool, options ? options.options : undefined, jigsawTarget, maxDepth));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a registered world-generation structure by ID with optional placement settings. */
     //% blockId=mcfunction_execute_run_group_place_structure group="PLACE" weight=107
     //% blockNamespace=ExecuteOne
     //% block="run PLACE STRUCTURE $structure || options $options"
@@ -98,6 +108,7 @@ namespace MCFunctionExecuteRun {
             structure, options ? options.options : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Generates loot from the selected source and sends it to the selected destination. */
     //% blockId=mcfunction_execute_run_group_loot group="LOOT" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run LOOT destination $destination source $source"
@@ -107,6 +118,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createLootCommand(destination, source));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Spreads selected targets around the center, respecting minimum distance and maximum range. */
     //% blockId=mcfunction_execute_run_group_spreadplayers group="SPREADPLAYERS" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run SPREADPLAYERS center x $x z $z minimum distance $minimumDistance max range $maxRange target $target || max height $maxHeight"
@@ -120,6 +132,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createSpreadPlayersCommand(x, z, minimumDistance, maxRange, target, maxHeight));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Searches for the specified biome from the execution position. Result availability depends on the runtime. */
     //% blockId=mcfunction_execute_run_group_locate_biome group="LOCATE" weight=110
     //% blockNamespace=ExecuteOne
     //% block="run LOCATE BIOME $biome"
@@ -128,6 +141,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createLocateCommand(MCFunctionAST.LocateKind.Biome, biome));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Searches for the specified structure with optional search settings. */
     //% blockId=mcfunction_execute_run_group_locate_structure group="LOCATE" weight=109
     //% blockNamespace=ExecuteOne
     //% block="run LOCATE STRUCTURE $structure || $options"
@@ -137,6 +151,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createLocateCommand(MCFunctionAST.LocateKind.Structure, structure, options));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Saves the selected block region under a structure name with optional storage settings. */
     //% group="STRUCTURE" weight=100
     //% blockId=mcfunction_execute_run_group_structure_save
     //% blockNamespace=ExecuteOne
@@ -151,6 +166,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureSaveCommand(name, from, to, options));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a saved structure at the specified position with optional rotation and other loading settings. */
     //% group="STRUCTURE" weight=99
     //% blockId=mcfunction_execute_run_group_structure_load
     //% blockNamespace=ExecuteOne
@@ -163,6 +179,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureLoadCommand(name, to, options));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Removes a saved structure by name; it does not remove its already placed blocks. */
     //% group="STRUCTURE" weight=98
     //% blockId=mcfunction_execute_run_group_structure_delete
     //% blockNamespace=ExecuteOne
@@ -172,6 +189,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createStructureDeleteCommand(name));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Adds or removes experience according to the chosen unit and amount; levels and points use different rules. */
     //% group="XP" weight=100
     //% blockId=mcfunction_execute_run_group_xp
     //% blockNamespace=ExecuteOne
@@ -184,6 +202,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createXpCommand(amount, unit, target));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Broadcasts a chat message from the current execution context. */
     //% group="SAY" weight=110
     //% blockId=mcfunction_execute_run_group_say
     //% blockNamespace=ExecuteOne
@@ -192,6 +211,7 @@ namespace MCFunctionExecuteRun {
     export function say(message: string): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createSayCommand(message));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected scoreboard objective or player-score operation. */
     //% group="SCOREBOARD" weight=100
     //% blockId=mcfunction_execute_run_group_scoreboard
     //% blockNamespace=ExecuteOne
@@ -199,6 +219,7 @@ namespace MCFunctionExecuteRun {
     export function scoreboard(action: Command.ScoreboardActionValue): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(action ? MCFunctionBlocks.createScoreboardCommand(action.command) : undefined);
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Uses an explicitly entered Minecraft command line. Enter supported syntax without the leading slash. */
     //% group="RAW COMMAND" weight=90
     //% blockId=mcfunction_execute_run_group_raw
     //% blockNamespace=ExecuteOne
@@ -207,6 +228,7 @@ namespace MCFunctionExecuteRun {
     export function raw(line: string): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionAST.createRawCommand(line));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Calls the function identified by the given name. The function must be available to the chosen runtime. */
     //% group="FUNCTION" weight=106
     //% blockId=mcfunction_execute_run_group_mcfunction
     //% blockNamespace=ExecuteOne
@@ -215,6 +237,7 @@ namespace MCFunctionExecuteRun {
     export function mcfunction(functionId: string): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionAST.createMcFunctionCommand(functionId));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Kills the selected entities, or the executing entity when the target is omitted. */
     //% group="KILL" weight=106
     //% blockId=mcfunction_execute_run_group_kill
     //% blockNamespace=ExecuteOne
@@ -306,6 +329,7 @@ namespace MCFunctionExecuteRun {
             from ? from.position : undefined, to ? to.position : undefined,
             block ? block.blockId : "", states ? states.states : undefined));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected game-rule query or setting operation. */
     //% group="GAMERULE" weight=103
     //% blockId=mcfunction_execute_run_group_gamerule
     //% blockNamespace=ExecuteOne
@@ -313,6 +337,7 @@ namespace MCFunctionExecuteRun {
     export function gamerule(action: Command.GameRuleOperationValue): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(action ? action.command : undefined);
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected mount, dismount or summon operation for target entities. */
     //% group="RIDE" weight=103
     //% blockId=mcfunction_execute_run_group_ride
     //% blockNamespace=ExecuteOne
@@ -329,6 +354,7 @@ namespace MCFunctionExecuteRun {
             action ? action.rideRule : undefined, action ? action.spawnEvent : undefined,
             action ? action.nameTag : undefined));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected dialogue operation for the NPC. Authored scenes may use the dialogue preview bridge. */
     //% group="DIALOGUE" weight=100
     //% blockId=mcfunction_execute_run_group_dialogue
     //% blockNamespace=ExecuteOne
@@ -374,6 +400,7 @@ namespace MCFunctionExecuteRun {
             list, run ? run.command : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Plays a registered animation on the selected entities with optional playback settings. */
     //% group="PLAYANIMATION" weight=110
     //% blockId=mcfunction_execute_run_group_playanimation
     //% blockNamespace=ExecuteOne
@@ -394,6 +421,7 @@ namespace MCFunctionExecuteRun {
             options ? options.controllerId : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected fog-stack operation for target players. */
     //% group="FOG" weight=110
     //% blockId=mcfunction_execute_run_group_fog
     //% blockNamespace=ExecuteOne
@@ -410,6 +438,7 @@ namespace MCFunctionExecuteRun {
             action ? action.fogId : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies the specified amount of damage to target entities with an optional cause. */
     //% group="DAMAGE" weight=110
     //% blockId=mcfunction_execute_run_group_damage
     //% blockNamespace=ExecuteOne
@@ -424,6 +453,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createDamageCommand(
             target ? target.target : undefined, amount, cause ? cause.id : undefined));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies damage with a specified cause and attacking entity. */
     //% group="DAMAGE" weight=109
     //% blockId=mcfunction_execute_run_group_damage_from_entity
     //% blockNamespace=ExecuteOne
@@ -441,6 +471,7 @@ namespace MCFunctionExecuteRun {
             damager ? damager.target : undefined, MCFunctionAST.DamageAction.FromEntity));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Triggers the specified entity event, with an optional owner type hint for validation. */
     //% group="EVENT" weight=110
     //% blockId=mcfunction_execute_run_group_event
     //% blockNamespace=ExecuteOne
@@ -456,6 +487,7 @@ namespace MCFunctionExecuteRun {
             target ? target.target : undefined, eventId, ownerEntityId));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the chosen control scheme for selected players. */
     //% group="CONTROLSCHEME" weight=110
     //% blockId=mcfunction_execute_run_group_controlscheme_set
     //% blockNamespace=ExecuteOne
@@ -468,6 +500,7 @@ namespace MCFunctionExecuteRun {
             target ? target.target : undefined, MCFunctionAST.ControlSchemeAction.Set,
             <MCFunctionAST.ControlSchemeType><number>scheme));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clears the control scheme override for selected players. */
     //% group="CONTROLSCHEME" weight=109
     //% blockId=mcfunction_execute_run_group_controlscheme_clear
     //% blockNamespace=ExecuteOne
@@ -478,6 +511,7 @@ namespace MCFunctionExecuteRun {
             target ? target.target : undefined, MCFunctionAST.ControlSchemeAction.Clear));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies aim-assist settings for selected players. */
     //% group="AIMASSIST" weight=110
     //% blockId=mcfunction_execute_run_group_aimassist_set
     //% blockNamespace=ExecuteOne
@@ -496,6 +530,7 @@ namespace MCFunctionExecuteRun {
             options ? options.mode : undefined,
             options ? options.presetId : undefined));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clears active aim-assist settings for selected players. */
     //% group="AIMASSIST" weight=109
     //% blockId=mcfunction_execute_run_group_aimassist_clear
     //% blockNamespace=ExecuteOne
@@ -505,6 +540,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createAimAssistCommand(
             target ? target.target : undefined, MCFunctionAST.AimAssistAction.Clear));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies an aim-assist preset identified by ID. */
     //% group="AIMASSIST" weight=108
     //% blockId=mcfunction_execute_run_group_aimassist_preset
     //% blockNamespace=ExecuteOne
@@ -518,6 +554,7 @@ namespace MCFunctionExecuteRun {
             undefined, undefined, undefined, undefined, presetId));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clone a region using optional mask/filter and clone mode reporters. */
     //% group="CLONE" weight=110
     //% blockId=mcfunction_execute_run_group_clone
     //% blockNamespace=ExecuteOne
@@ -542,6 +579,7 @@ namespace MCFunctionExecuteRun {
             mask && mask.hasFilterStates ? mask.filterBlockStates : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Emit a Bedrock/Education particle at the executor or an optional Position. */
     //% group="PARTICLE" weight=110
     //% blockId=mcfunction_execute_run_group_particle
     //% blockNamespace=ExecuteOne
@@ -556,6 +594,7 @@ namespace MCFunctionExecuteRun {
             particle ? particle.particleId : "", position ? position.position : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Plays a sound for selected players with optional position, volume, pitch and minimum volume. */
     //% group="SOUND" weight=110
     //% blockId=mcfunction_execute_run_group_playsound
     //% blockNamespace=ExecuteOne
@@ -580,6 +619,7 @@ namespace MCFunctionExecuteRun {
             volume ? volume.value : undefined, pitch ? pitch.value : undefined,
             minimumVolume ? minimumVolume.value : undefined));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Stops the specified sound, or all sounds when the sound is omitted. */
     //% group="SOUND" weight=109
     //% blockId=mcfunction_execute_run_group_stopsound
     //% blockNamespace=ExecuteOne
@@ -594,6 +634,7 @@ namespace MCFunctionExecuteRun {
             target ? target.selector : undefined, sound ? sound.soundId : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected music playback, stop or volume operation. */
     //% group="MUSIC" weight=110
     //% blockId=mcfunction_execute_run_group_music
     //% blockNamespace=ExecuteOne
@@ -604,6 +645,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(operation ? operation.command : undefined);
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies the chosen enchantment to the targeted player's held item at the specified level. */
     //% group="ENCHANT" weight=110
     //% blockId=mcfunction_execute_run_group_enchant
     //% blockNamespace=ExecuteOne
@@ -624,6 +666,7 @@ namespace MCFunctionExecuteRun {
             level ? level.value : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sends a private message to selected players using the chosen command alias. */
     //% group="TELL" weight=110
     //% blockId=mcfunction_execute_run_group_tell
     //% blockNamespace=ExecuteOne
@@ -637,6 +680,7 @@ namespace MCFunctionExecuteRun {
             target ? target.selector : undefined, message, alias));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world time to the selected time-of-day preset. */
     //% group="TIME" weight=110
     //% blockId=mcfunction_execute_run_group_time_preset
     //% blockNamespace=ExecuteOne
@@ -645,6 +689,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createTimeCommand(
             MCFunctionAST.TimeAction.SetPreset, <MCFunctionAST.TimePreset><number>preset));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world time to a specified tick value. */
     //% group="TIME" weight=109
     //% blockId=mcfunction_execute_run_group_time_ticks
     //% blockNamespace=ExecuteOne
@@ -653,6 +698,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createTimeCommand(
             MCFunctionAST.TimeAction.SetTicks, undefined, ticks));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Advances the world time by the specified number of ticks. */
     //% group="TIME" weight=108
     //% blockId=mcfunction_execute_run_group_time_add
     //% blockNamespace=ExecuteOne
@@ -661,6 +707,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createTimeCommand(
             MCFunctionAST.TimeAction.AddTicks, undefined, ticks));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Queries the selected time value, such as daytime, gametime or day. */
     //% group="TIME" weight=107
     //% blockId=mcfunction_execute_run_group_time_query
     //% blockNamespace=ExecuteOne
@@ -671,6 +718,7 @@ namespace MCFunctionExecuteRun {
             <MCFunctionAST.TimeQueryKind><number>query));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world's weather with an optional duration in ticks. */
     //% group="WEATHER" weight=110
     //% blockId=mcfunction_execute_run_group_weather
     //% blockNamespace=ExecuteOne
@@ -684,6 +732,7 @@ namespace MCFunctionExecuteRun {
             <MCFunctionAST.WeatherType><number>weather, duration ? duration.duration : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Changes the world's game difficulty. */
     //% group="DIFFICULTY" weight=110
     //% blockId=mcfunction_execute_run_group_difficulty
     //% blockNamespace=ExecuteOne
@@ -693,6 +742,7 @@ namespace MCFunctionExecuteRun {
             <MCFunctionAST.DifficultyType><number>difficulty));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Starts camera shake for selected players, with optional intensity, duration and type. */
     //% group="CAMERASHAKE" weight=110
     //% blockId=mcfunction_execute_run_group_camerashake_add
     //% blockNamespace=ExecuteOne
@@ -712,6 +762,7 @@ namespace MCFunctionExecuteRun {
             seconds ? seconds.value : undefined,
             shakeType ? shakeType.value : undefined));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Stops camera shake for selected players. */
     //% group="CAMERASHAKE" weight=109
     //% blockId=mcfunction_execute_run_group_camerashake_stop
     //% blockNamespace=ExecuteOne
@@ -723,6 +774,7 @@ namespace MCFunctionExecuteRun {
             target ? target.selector : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected camera action for the target players. Some actions require compatible presets or resources. */
     //% group="CAMERA" weight=110
     //% blockId=mcfunction_execute_run_group_camera
     //% blockNamespace=ExecuteOne
@@ -736,6 +788,7 @@ namespace MCFunctionExecuteRun {
             target ? target.selector : undefined, action ? action.command : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Changes the visibility of a selected HUD element for the target players. */
     //% group="HUD" weight=110
     //% blockId=mcfunction_execute_run_group_hud
     //% blockNamespace=ExecuteOne
@@ -752,6 +805,7 @@ namespace MCFunctionExecuteRun {
             element ? element.element : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Enables or disables the specified input permission for the target players. */
     //% group="INPUTPERMISSION" weight=110
     //% blockId=mcfunction_execute_run_group_inputpermission
     //% blockNamespace=ExecuteOne
@@ -767,6 +821,7 @@ namespace MCFunctionExecuteRun {
             <MCFunctionAST.InputPermissionState><number>state));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets a player's personal spawn point, optionally specifying a target and position. */
     //% group="SPAWNPOINT" weight=110
     //% blockId=mcfunction_execute_run_group_spawnpoint
     //% blockNamespace=ExecuteOne
@@ -782,6 +837,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createSpawnPointCommand(
             mode, target ? target.target : undefined, position ? position.position : undefined));
     }
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clears a player's personal spawn point. */
     //% group="SPAWNPOINT" weight=109
     //% blockId=mcfunction_execute_run_group_clearspawnpoint
     //% blockNamespace=ExecuteOne
@@ -794,6 +850,7 @@ namespace MCFunctionExecuteRun {
             target ? target.target : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world spawn position, optionally providing coordinates. */
     //% group="SETWORLDSPAWN" weight=110
     //% blockId=mcfunction_execute_run_group_setworldspawn
     //% blockNamespace=ExecuteOne
@@ -806,6 +863,7 @@ namespace MCFunctionExecuteRun {
             position ? position.position : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Set game mode for the executor or an optional player target. */
     //% group="GAMEMODE" weight=110
     //% blockId=mcfunction_execute_run_group_gamemode
     //% blockNamespace=ExecuteOne
@@ -819,6 +877,7 @@ namespace MCFunctionExecuteRun {
             mode, target ? target.selector : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clear player inventory items. Optional Bedrock argument order is target -> item -> data -> maxCount. */
     //% group="CLEAR" weight=110
     //% blockId=mcfunction_execute_run_group_clear
     //% blockNamespace=ExecuteOne
@@ -837,6 +896,7 @@ namespace MCFunctionExecuteRun {
             data ? data.data : undefined, maxCount ? maxCount.maxCount : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies or clears a status effect. For applying an effect, optional inputs follow duration, amplifier and hide particles in that order. */
     //% group="EFFECT" weight=110
     //% blockId=mcfunction_execute_run_group_effect
     //% blockNamespace=ExecuteOne
@@ -865,6 +925,7 @@ namespace MCFunctionExecuteRun {
     // C3 RUN parity wrappers: mirror the established Command variants.
     // Keep the original simple RUN blockIds above for backward compatibility.
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Summons the specified entity with an optional name and position. */
     //% group="SUMMON" weight=109
     //% blockId=mcfunction_execute_run_summon_simple_full
     //% blockNamespace=ExecuteOne
@@ -881,6 +942,7 @@ namespace MCFunctionExecuteRun {
             spawnPosition ? spawnPosition.position : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Summons an entity at a position using the selected orientation and optional spawn event and name. */
     //% group="SUMMON" weight=108
     //% blockId=mcfunction_execute_run_summon_advanced
     //% blockNamespace=ExecuteOne
@@ -902,6 +964,7 @@ namespace MCFunctionExecuteRun {
             spawnEvent, nameTag));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Teleports the executing entity to a destination with optional orientation and collision checking. */
     //% group="TELEPORT" weight=109
     //% blockId=mcfunction_execute_run_tp_self
     //% blockNamespace=ExecuteOne
@@ -919,6 +982,7 @@ namespace MCFunctionExecuteRun {
             MCFunctionFields.booleanLiteralValue(checkForBlocks)));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Teleports the selected entity to a destination with optional orientation and collision checking. */
     //% group="TELEPORT" weight=108
     //% blockId=mcfunction_execute_run_tp_target
     //% blockNamespace=ExecuteOne
@@ -939,6 +1003,7 @@ namespace MCFunctionExecuteRun {
             MCFunctionFields.booleanLiteralValue(checkForBlocks)));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Manage tags stored on entities. */
     //% group="TAG" weight=106
     //% blockId=mcfunction_execute_run_tag_action
     //% blockNamespace=ExecuteOne
@@ -954,6 +1019,7 @@ namespace MCFunctionExecuteRun {
             action ? action.name : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Gives an item to selected players. Optional arguments are count, data and item components, in that order. Unconnected count or data inputs are omitted. */
     //% group="GIVE" weight=106
     //% blockId=mcfunction_execute_run_give_full
     //% blockNamespace=ExecuteOne
@@ -978,6 +1044,7 @@ namespace MCFunctionExecuteRun {
             components ? components.components : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Set one block using shared Position / Block / block-state values. */
     //% group="SETBLOCK" weight=109
     //% blockId=mcfunction_execute_run_setblock_full
     //% blockNamespace=ExecuteOne
@@ -999,6 +1066,7 @@ namespace MCFunctionExecuteRun {
             mode ? mode.mode : undefined));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Fill a region with a block, optional block states, and fill handling. */
     //% group="FILL" weight=106
     //% blockId=mcfunction_execute_run_fill_full
     //% blockNamespace=ExecuteOne

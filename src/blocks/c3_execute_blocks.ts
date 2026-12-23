@@ -88,6 +88,7 @@ namespace Command {
         }
         executeC3ThroughRuntime(cmd);
     }
+    /** Ends the chain of EXECUTE conditions and context changes. */
     //% group="EXECUTE" weight=124
     //% blockId=mcfunction_execute_end
     //% blockNamespace=ExecuteOne
@@ -96,6 +97,7 @@ namespace Command {
     function clause(k: MCFunctionAST.ExecuteClauseKind, next?: ExecuteClauseValue): ExecuteClauseValue {
         return new ExecuteClauseValue({kind:k},next);
     }
+    /** Adds an if or unless condition based on whether matching entities exist. */
     //% group="EXECUTE" weight=123
     //% blockId=mcfunction_execute_if_entity
     //% blockNamespace=ExecuteOne
@@ -116,6 +118,7 @@ namespace Command {
         //% block="rotated as"
         RotatedAs = 1
     }
+    /** Copies either the position or the rotation of a selected entity, as chosen by the mode. */
     //% group="EXECUTE" weight=124
     //% blockId=mcfunction_execute_as_context_compact
     //% blockNamespace=ExecuteOne
@@ -131,6 +134,7 @@ namespace Command {
         v.clause.target = target ? target.target : undefined;
         return v;
     }
+    /** Adds a condition checking a specific block at the selected position. */
     //% group="EXECUTE" weight=122
     //% blockId=mcfunction_execute_if_block
     //% blockNamespace=ExecuteOne
@@ -147,6 +151,7 @@ namespace Command {
         v.clause.blockId=block ? block.blockId : "";
         return v;
     }
+    /** Adds a condition comparing two block regions. The scan mode controls which blocks are compared. */
     //% group="EXECUTE" weight=121
     //% blockId=mcfunction_execute_if_blocks
     //% blockNamespace=ExecuteOne
@@ -165,6 +170,7 @@ namespace Command {
         v.clause.scan=<MCFunctionAST.ExecuteScan><number>scan;
         return v;
     }
+    /** Adds a condition matching both the block identifier and the specified states at a position. */
     //% group="EXECUTE" weight=121
     //% blockId=mcfunction_execute_if_block_states
     //% blockNamespace=ExecuteOne
@@ -196,6 +202,7 @@ namespace Command {
         //% block="facing position"
         FacingPosition = 1
     }
+    /** Uses as to change the executor, or at to use the target's position, rotation and dimension. */
     //% group="EXECUTE" weight=124
     //% blockId=mcfunction_execute_target_context_compact
     //% blockNamespace=ExecuteOne
@@ -212,6 +219,7 @@ namespace Command {
         v.clause.target = target ? target.target : undefined;
         return v;
     }
+    /** Uses positioned to change the execution position, or facing to change the facing toward a position. */
     //% group="EXECUTE" weight=123
     //% blockId=mcfunction_execute_position_context_compact
     //% blockNamespace=ExecuteOne
@@ -265,6 +273,7 @@ namespace Command {
         let v=clause(MCFunctionAST.ExecuteClauseKind.Positioned,next);
         v.clause.position=position ? position.position : undefined; return v;
     }
+    /** Changes the dimension in which subsequent EXECUTE clauses and RUN are evaluated. */
     //% group="EXECUTE" weight=117
     //% blockId=mcfunction_execute_in
     //% blockNamespace=ExecuteOne
@@ -274,6 +283,7 @@ namespace Command {
         let v=clause(MCFunctionAST.ExecuteClauseKind.In,next);
         v.clause.dimension=<MCFunctionAST.ExecuteDimension><number>dimension; return v;
     }
+    /** Changes the execution rotation without teleporting the executor. */
     //% group="EXECUTE" weight=116
     //% blockId=mcfunction_execute_rotated
     //% blockNamespace=ExecuteOne
@@ -295,6 +305,7 @@ namespace Command {
         if (position) v.clause.facing=MCFunctionAST.createFacingPosition(position.position);
         return v;
     }
+    /** Turns the execution direction toward the selected entity's feet or eyes. */
     //% group="EXECUTE" weight=114
     //% blockId=mcfunction_execute_facing_entity
     //% blockNamespace=ExecuteOne
@@ -311,6 +322,7 @@ namespace Command {
         }
         return v;
     }
+    /** Rounds down the selected execution-position axes to block coordinates. */
     //% group="EXECUTE" weight=113
     //% blockId=mcfunction_execute_align
     //% blockNamespace=ExecuteOne
@@ -320,6 +332,7 @@ namespace Command {
     export function executeAlign(axes: string, next: ExecuteClauseValue): ExecuteClauseValue {
         let v=clause(MCFunctionAST.ExecuteClauseKind.Align,next); v.clause.axes=axes; return v;
     }
+    /** Chooses feet or eyes as the anchor for local execution coordinates. */
     //% group="EXECUTE" weight=113
     //% blockId=mcfunction_execute_anchored
     //% blockNamespace=ExecuteOne
@@ -330,6 +343,7 @@ namespace Command {
         v.clause.anchor=anchor == ExecuteAnchorChoice.Eyes ? MCFunctionAST.EntityAnchor.Eyes : MCFunctionAST.EntityAnchor.Feet;
         return v;
     }
+    /** Adds a condition testing a score against a numeric range. */
     //% group="EXECUTE" weight=112
     //% blockId=mcfunction_execute_if_score
     //% blockNamespace=ExecuteOne
@@ -358,6 +372,7 @@ namespace Command {
         //% block=">="
         GreaterOrEqual = 4
     }
+    /** Adds a condition comparing scores from two targets or objectives. */
     //% group="EXECUTE" weight=112
     //% blockId=mcfunction_execute_if_score_compare
     //% blockNamespace=ExecuteOne

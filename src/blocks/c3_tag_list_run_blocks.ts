@@ -3,6 +3,7 @@
  * Reuses the SAME TAG AST and selector field as the normal TAG block.
  */
 namespace MCFunctionExecuteRun {
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Lists tags attached to the selected target entity or entities. */
     //% group="TAG" weight=108
     //% blockId=mcfunction_execute_run_group_tag_list
     //% blockNamespace=ExecuteOne

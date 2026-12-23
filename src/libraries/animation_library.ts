@@ -9,6 +9,7 @@ namespace MCFunctionAnimationLibrary {
         id: string;
         constructor(id: string) { this.id = id; }
     }
+    /** Supplies a animation identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_animation_custom_id
     //% block="animation ID $id"
@@ -30,6 +31,7 @@ namespace MCFunctionAnimationLibrary {
  *  The canonical value type is still the existing ControllerValue. */
 //% color="#6648A8" weight=81 icon="\uf085" block="ANIMATION CONTROLLER"
 namespace MCFunctionAnimationControllerLibrary {
+    /** Supplies a animation controller identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_animation_controller_custom_id
     //% block="animation controller ID $id"

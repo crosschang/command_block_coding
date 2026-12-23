@@ -7,6 +7,7 @@
 //% color=#B97132 weight=85 icon="\uf086" block="DIALOGUE C-shaped blocks"
 //% groups='["Files","Scenes","Buttons","Events"]'
 namespace DialogueC {
+    /** Defines a dialogue JSON file with a file identifier, format version and contained scenes. */
     //% group="Files"
     //% blockId=mcresource_shape_c_file
     //% block="Dialogue JSON file $fileId format $formatVersion"
@@ -18,6 +19,7 @@ namespace DialogueC {
         DialogueFile.define(fileId,formatVersion,handler);
     }
 
+    /** Defines a dialogue scene with its identifier, NPC name, message and nested actions. */
     //% group="Scenes"
     //% blockId=mcresource_shape_c_scene
     //% block="SCENE (C-shaped) $sceneTag NPC name $npcName text $message"
@@ -42,6 +44,7 @@ namespace DialogueC {
         DialogueFile.button(name,handler);
     }
 
+    /** Adds a transition to the specified dialogue scene. */
     //% group="Buttons"
     //% blockId=mcresource_shape_c_button_next_scene
     //% block="next scene $sceneTag"
@@ -50,6 +53,7 @@ namespace DialogueC {
         DialogueFile.nextScene(sceneTag);
     }
 
+    /** Contains commands to run when the NPC dialogue opens. */
     //% group="Events"
     //% blockId=mcresource_shape_c_open_section
     //% block="OPEN (C-shaped) when NPC dialogue opens"
@@ -58,6 +62,7 @@ namespace DialogueC {
         DialogueFile.openSection(handler);
     }
 
+    /** Contains commands to run when the NPC dialogue closes. */
     //% group="Events"
     //% blockId=mcresource_shape_c_close_section
     //% block="CLOSE (C-shaped) when NPC dialogue closes"
@@ -70,6 +75,7 @@ namespace DialogueC {
 //% color=#6484A5 weight=84 icon="\uf0c9" block="DIALOGUE single block"
 //% groups='["Scenes","Buttons","Events","Commands"]'
         namespace DialogueOne {
+    /** Defines a dialogue scene with its NPC name, message and up to six button choices. */
     //% group="Scenes"
     //% blockId=mcresource_shape_one_scene_choices
     //% block="scene choices $sceneTag NPC name $npcName text $message | button 1 $choice1 || button 2 $choice2 | button 3 $choice3 | button 4 $choice4 | button 5 $choice5 | button 6 $choice6"
@@ -91,6 +97,7 @@ namespace DialogueC {
         DialogueFile.sceneChoices(sceneTag,npcName,message,choice1,choice2,choice3,choice4,choice5,choice6);
     }
 
+    /** Defines a scene with optional open and close actions and up to six buttons. */
     //% group="Scenes"
     //% blockId=mcresource_shape_one_scene_typed
     //% block="SCENE $sceneTag NPC $npcName text $message | OPEN $open | CLOSE $close | BUTTON 1 $button1 || BUTTON 2 $button2 | BUTTON 3 $button3 | BUTTON 4 $button4 | BUTTON 5 $button5 | BUTTON 6 $button6"
@@ -114,6 +121,7 @@ namespace DialogueC {
         DialogueFile.typedScene(sceneTag,npcName,message,open,close,button1,button2,button3,button4,button5,button6);
     }
 
+    /** Creates a dialogue button with a displayed label and up to three command lines. */
     //% group="Buttons"
     //% blockId=mcresource_shape_one_button_choice
     //% block="button choice name $name run $command || next command $command2 | next command $command3"
@@ -128,6 +136,7 @@ namespace DialogueC {
         return DialogueFile.buttonChoice(name,command,command2,command3);
     }
 
+    /** Leaves the optional dialogue button unassigned. */
     //% group="Buttons"
     //% blockId=mcresource_shape_one_button_none
     //% block="no BUTTON"
@@ -135,6 +144,7 @@ namespace DialogueC {
         return DialogueFile.buttonNone();
     }
 
+    /** Creates the list of commands to execute when the scene opens. */
     //% group="Events"
     //% blockId=mcresource_shape_one_open_slot
     //% block="OPEN || command 1 $line1 | command 2 $line2 | command 3 $line3 | command 4 $line4"
@@ -149,6 +159,7 @@ namespace DialogueC {
         return DialogueFile.openSlot(line1,line2,line3,line4);
     }
 
+    /** Creates the list of commands to execute when the scene closes. */
     //% group="Events"
     //% blockId=mcresource_shape_one_close_slot
     //% block="CLOSE || command 1 $line1 | command 2 $line2 | command 3 $line3 | command 4 $line4"
@@ -163,6 +174,7 @@ namespace DialogueC {
         return DialogueFile.closeSlot(line1,line2,line3,line4);
     }
 
+    /** Leaves the scene's open actions unassigned. */
     //% group="Events"
     //% blockId=mcresource_shape_one_open_none
     //% block="no OPEN"
@@ -170,6 +182,7 @@ namespace DialogueC {
         return DialogueFile.openNone();
     }
 
+    /** Leaves the scene's close actions unassigned. */
     //% group="Events"
     //% blockId=mcresource_shape_one_close_none
     //% block="no CLOSE"
@@ -177,6 +190,7 @@ namespace DialogueC {
         return DialogueFile.closeNone();
     }
 
+    /** Adds a raw command line to the current dialogue button. */
     //% group="Commands"
     //% blockId=mcresource_shape_one_button_command
     //% block="button command $line"
@@ -185,6 +199,7 @@ namespace DialogueC {
         DialogueFile.buttonCommand(line);
     }
 
+    /** Adds a raw command line to the current OPEN or CLOSE section. */
     //% group="Commands"
     //% blockId=mcresource_shape_one_section_command
     //% block="scene OPEN / CLOSE command $line"
@@ -193,6 +208,7 @@ namespace DialogueC {
         DialogueFile.sectionCommand(line);
     }
 
+    /** Adds a raw command line that executes when the dialogue opens. */
     //% group="Commands"
     //% blockId=mcresource_shape_one_on_open
     //% block="on open command $line"
@@ -201,6 +217,7 @@ namespace DialogueC {
         DialogueFile.onOpen(line);
     }
 
+    /** Adds a raw command line that executes when the dialogue closes. */
     //% group="Commands"
     //% blockId=mcresource_shape_one_on_close
     //% block="on close command $line"

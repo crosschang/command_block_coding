@@ -6,6 +6,7 @@ namespace ResourceText {
         text: MCFunctionResource.TextValue;
         constructor(text: MCFunctionResource.TextValue) { this.text = text; }
     }
+    /** Creates a plain text value for resource fields that accept text. */
     //% blockId=mcresource_text_plain
     //% group="Text" weight=100
     //% block="plain text $value"
@@ -13,6 +14,7 @@ namespace ResourceText {
     export function plain(value: string): Value {
         return new Value(MCFunctionResource.plain(value));
     }
+    /** Creates a literal text component for a composed RawText message. */
     //% blockId=mcresource_text_raw
     //% group="Text" weight=99
     //% block="RawText text $value"
@@ -21,6 +23,7 @@ namespace ResourceText {
         return new Value(MCFunctionResource.raw({
             kind: MCFunctionResource.TextPartKind.Text, value: value}));
     }
+    /** Creates a message component that resolves a translation key in the active language resources. */
     //% blockId=mcresource_text_translate
     //% group="Translate" weight=100
     //% block="translate key $key"
@@ -29,6 +32,7 @@ namespace ResourceText {
         return new Value(MCFunctionResource.raw({
             kind: MCFunctionResource.TextPartKind.Translate, value: key}));
     }
+    /** Adds one or two substitution arguments to a translation-key message. */
     //% blockId=mcresource_text_translate_with
     //% group="Translate" weight=99
     //% block="translate $key with $arg1 || second $arg2"
@@ -42,6 +46,7 @@ namespace ResourceText {
         return new Value(MCFunctionResource.raw({
             kind: MCFunctionResource.TextPartKind.Translate, value: key, withValues: args}));
     }
+    /** Uses composed RawText values as the substitution arguments of a translation key. */
     //% blockId=mcresource_text_translate_with_raw
     //% group="Translate" weight=98
     //% block="translate $key with RawText $args"
@@ -53,6 +58,7 @@ namespace ResourceText {
             withRawText: args && args.text ? MCFunctionResource.join(args.text, undefined) : undefined
         }));
     }
+    /** Creates a message component displaying the entities selected by the selector. */
     //% blockId=mcresource_text_selector
     //% group="Dynamic" weight=100
     //% block="RawText selector $selector"
@@ -61,6 +67,7 @@ namespace ResourceText {
         return new Value(MCFunctionResource.raw({
             kind: MCFunctionResource.TextPartKind.Selector, value: selector}));
     }
+    /** Creates a message component displaying the named holder's score in the specified objective. */
     //% blockId=mcresource_text_score
     //% group="Dynamic" weight=99
     //% block="RawText score name $name objective $objective"
@@ -70,6 +77,7 @@ namespace ResourceText {
         return new Value(MCFunctionResource.raw({
             kind: MCFunctionResource.TextPartKind.Score, value: name, objective: objective}));
     }
+    /** Combines two RawText components in their specified order. */
     //% blockId=mcresource_text_join
     //% group="Combine" weight=100
     //% block="RawText join $first then $second"
@@ -88,6 +96,7 @@ namespace ResourceText {
 //% color=#47966B weight=84 icon="\uf1ab" block="LANG FILE"
 //% groups='["LANG FILE", "Entries"]'
 namespace LanguageFile {
+    /** Defines a language resource file and contains its translation entries. */
     //% blockId=mcresource_lang_file_define
     //% group="LANG FILE" weight=100
     //% block="LANG file $locale"
@@ -97,6 +106,7 @@ namespace LanguageFile {
     export function define(locale: string, handler: () => void): void {
         MCFunctionResourceProject.defineLanguage(locale,handler);
     }
+    /** Adds a translation key and value to the current language file, with an optional comment. */
     //% blockId=mcresource_lang_entry
     //% group="Entries" weight=95
     //% block="translation key $key value $value || translator comment $comment"
@@ -248,6 +258,7 @@ namespace ResourceFiles {
     export function text(path: string): string {
         return MCFunctionResourceProject.outputText(path);
     }
+    /** Displays validation diagnostics for the defined language and dialogue resources. */
     //% group="Diagnostics" weight=97
     //% blockId=mcresource_file_diagnostics
     //% block="resource validation report"

@@ -1,5 +1,6 @@
 /** Structure blocks use the common command validation and execution path. */
 namespace Command {
+    /** Saves the selected block region under a structure name with optional storage settings. */
     //% blockId=command_structure_save
     //% group="STRUCTURE" weight=100
     //% block="STRUCTURE SAVE $name from $from to $to || options $options"
@@ -13,6 +14,7 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createStructureSaveCommand(name, from, to, options));
     }
 
+    /** Places a saved structure at the specified position with optional rotation and other loading settings. */
     //% blockId=command_structure_load
     //% group="STRUCTURE" weight=99
     //% block="STRUCTURE LOAD $name at $to || options $options"
@@ -24,6 +26,7 @@ namespace Command {
     export function structureLoad(name: string, to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureLoadOptions): void {
         executeAudioCommand(MCFunctionBlocks.createStructureLoadCommand(name, to, options));
     }
+    /** Removes a saved structure by name; it does not remove its already placed blocks. */
     //% group="STRUCTURE" weight=98
     //% blockId=command_structure_delete
     //% block="STRUCTURE DELETE $name"
@@ -50,6 +53,7 @@ namespace Command {
         return options;
     }
 
+    /** Chooses the storage mode for saving a structure. */
     //% group="STRUCTURE" weight=94
     //% blockId=mcfunction_structure_save_mode
     //% block="save mode $mode"
@@ -57,6 +61,7 @@ namespace Command {
         return new MCFunctionAST.StructureSaveOptions(mode);
     }
 
+    /** Specifies whether entities and blocks are saved, and optionally the storage mode. */
     //% group="STRUCTURE" weight=93
     //% blockId=mcfunction_structure_save_options
     //% block="save include entities $entities || mode $mode | include blocks $blocks"
@@ -68,6 +73,7 @@ namespace Command {
     }
 
     /**
+     * Specifies structure rotation, mirror, contents, waterlogging and optional placement integrity and seed.
      * @param integrity percentage of blocks to place, eg: 100
      * @param seed seed for randomized block placement, eg: my_seed
      */
@@ -84,6 +90,7 @@ namespace Command {
     }
 
     /**
+     * Specifies animated structure loading, including rotation, mirror, animation and optional duration and placement settings.
      * @param seconds animation duration, eg: 1
      * @param integrity percentage of blocks to place, eg: 100
      * @param seed seed for randomized block placement, eg: my_seed

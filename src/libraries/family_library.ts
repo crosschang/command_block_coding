@@ -2,6 +2,7 @@
 //% color="#6A5ACD" weight=84 icon="\uf0c0" block="FAMILY"
 //% groups='["Direct Input", "Registry"]'
 namespace MCFunctionFamilyLibrary {
+    /** Supplies a entity family identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_family_custom_id

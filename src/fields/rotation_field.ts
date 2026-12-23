@@ -8,6 +8,7 @@ namespace MCFunctionRotationFields {
         }
     }
 
+    /** Sets horizontal yaw and vertical pitch to absolute angles. */
     //% blockId=mcfunction_rotation_absolute
     //% blockNamespace=MCFunctionFields group="Rotation"
     //% block="absolute rotation yaw $yaw pitch $pitch"
@@ -22,6 +23,7 @@ namespace MCFunctionRotationFields {
         );
     }
 
+    /** Adds yaw and pitch offsets to the current rotation. */
     //% blockId=mcfunction_rotation_relative
     //% blockNamespace=MCFunctionFields group="Rotation"
     //% block="relative rotation yaw ~$yaw pitch ~$pitch"

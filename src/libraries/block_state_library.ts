@@ -134,6 +134,7 @@ namespace MCFunctionBlockStateLibrary {
         return "down_east_west";
     }
 
+    /** Selects the pillar's axis for blocks that support the pillar_axis state. */
     //% group="ORIENTATION" weight=100
     //% blockId=mcfunction_block_state_library_pillar_axis
     //% block="pillar axis $axis"
@@ -143,6 +144,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Sets the cardinal direction state on a compatible block. */
     //% group="ORIENTATION" weight=99
     //% blockId=mcfunction_block_state_library_cardinal_direction
     //% block="cardinal direction $direction"
@@ -152,6 +154,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Sets the namespaced facing-direction state of a compatible block. */
     //% group="ORIENTATION" weight=98
     //% blockId=mcfunction_block_state_library_minecraft_facing_direction
     //% block="minecraft facing direction $direction"
@@ -161,6 +164,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Sets the numeric facing direction state of a compatible block. */
     //% group="ORIENTATION" weight=97
     //% blockId=mcfunction_block_state_library_facing_direction
     //% block="facing direction $direction"
@@ -170,6 +174,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Sets the direction state of a compatible block. */
     //% group="ORIENTATION" weight=96
     //% blockId=mcfunction_block_state_library_direction
     //% block="direction $direction"
@@ -179,6 +184,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies the attachment and orientation of a lever. */
     //% group="ORIENTATION" weight=95
     //% blockId=mcfunction_block_state_library_lever_direction
     //% block="lever direction $direction"
@@ -188,6 +194,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies whether a compatible door or gate is open. */
     //% group="ACTIVATION" weight=100
     //% blockId=mcfunction_block_state_library_open_bit
     //% block="open bit $value"
@@ -197,6 +204,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies whether a compatible button is pressed. */
     //% group="ACTIVATION" weight=99
     //% blockId=mcfunction_block_state_library_button_pressed_bit
     //% block="button pressed bit $value"
@@ -206,6 +214,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies the powered state of a compatible block. */
     //% group="ACTIVATION" weight=98
     //% blockId=mcfunction_block_state_library_powered_bit
     //% block="powered bit $value"
@@ -215,6 +224,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies the triggered state on a compatible block. */
     //% group="ACTIVATION" weight=97
     //% blockId=mcfunction_block_state_library_triggered_bit
     //% block="triggered bit $value"
@@ -224,6 +234,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies whether a compatible block is upside down. */
     //% group="STRUCTURE" weight=100
     //% blockId=mcfunction_block_state_library_upside_down_bit
     //% block="upside down bit $value"
@@ -233,6 +244,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies the hinge side of a compatible door. */
     //% group="STRUCTURE" weight=99
     //% blockId=mcfunction_block_state_library_door_hinge_bit
     //% block="door hinge bit $value"
@@ -242,6 +254,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies whether the block is the upper part of a compatible multi-block object. */
     //% group="STRUCTURE" weight=98
     //% blockId=mcfunction_block_state_library_upper_block_bit
     //% block="upper block bit $value"
@@ -251,6 +264,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies whether a compatible gate is set into a wall. */
     //% group="STRUCTURE" weight=97
     //% blockId=mcfunction_block_state_library_in_wall_bit
     //% block="in wall bit $value"
@@ -260,6 +274,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Specifies the upper or lower vertical half of a compatible block. */
     //% group="STRUCTURE" weight=96
     //% blockId=mcfunction_block_state_library_vertical_half
     //% block="vertical half $value"
@@ -272,6 +287,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
+    /** Creates a block state with a text value. Use the exact state key and allowed value. */
     //% group="CUSTOM" weight=100
     //% blockId=mcfunction_block_state_library_custom_text
     //% block="custom state $key text $value"
@@ -282,6 +298,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState(key, value));
     }
 
+    /** Creates a block state with a numeric value. Use a value supported by the block. */
     //% group="CUSTOM" weight=99
     //% blockId=mcfunction_block_state_library_custom_number
     //% block="custom state $key number $value"
@@ -291,6 +308,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState(key, value));
     }
 
+    /** Creates a block state with a true or false value. */
     //% group="CUSTOM" weight=98
     //% blockId=mcfunction_block_state_library_custom_boolean
     //% block="custom state $key boolean $value"

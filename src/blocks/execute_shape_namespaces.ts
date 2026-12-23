@@ -84,6 +84,7 @@ namespace ExecuteC {
         }
     }
 
+    /** Combines execution context, conditions and RUN commands inside a C-shaped block. Put conditions before RUN. */
     //% group="C-shaped" weight=150
     //% blockId=mcfunction_execute_c_root
     //% block="EXECUTE (C-shaped)"
@@ -124,6 +125,7 @@ namespace ExecuteC {
         }
     }
 
+    /** Changes the executing entity without changing the execution position. */
     //% group="Execution conditions" weight=145
     //% blockId=mcfunction_execute_c_as
     //% block="as entity $target"
@@ -131,6 +133,7 @@ namespace ExecuteC {
     export function asEntity(target: MCFunctionFields.TargetValue): void {
         append(Command.executeAs(target, Command.executeEnd()));
     }
+    /** Uses the target entity's position, rotation and dimension without changing the executor. */
     //% group="Execution conditions" weight=144
     //% blockId=mcfunction_execute_c_at
     //% block="at entity $target"
@@ -138,12 +141,14 @@ namespace ExecuteC {
     export function atEntity(target: MCFunctionFields.TargetValue): void {
         append(Command.executeAt(target, Command.executeEnd()));
     }
+    /** Changes the dimension in which subsequent EXECUTE clauses and RUN are evaluated. */
     //% group="Execution conditions" weight=143
     //% blockId=mcfunction_execute_c_in
     //% block="in dimension $dimension"
     export function inDimension(dimension: Command.ExecuteDimensionChoice): void {
         append(Command.executeIn(dimension, Command.executeEnd()));
     }
+    /** Changes the execution position used by later conditions and commands. */
     //% group="Position and rotation" weight=142
     //% blockId=mcfunction_execute_c_positioned
     //% block="positioned $position"
@@ -151,12 +156,14 @@ namespace ExecuteC {
     export function positioned(position: MCFunctionPositionFields.PositionValue): void {
         append(Command.executePositioned(position, Command.executeEnd()));
     }
+    /** Changes the execution rotation without teleporting the executor. */
     //% group="Position and rotation" weight=141
     //% blockId=mcfunction_execute_c_rotated
     //% block="rotated $rotation"
     export function rotated(rotation: MCFunctionRotationFields.RotationValue): void {
         append(Command.executeRotated(rotation, Command.executeEnd()));
     }
+    /** Changes the execution direction to face the specified position. */
     //% group="Position and rotation" weight=140
     //% blockId=mcfunction_execute_c_facing_position
     //% block="facing position $position"
@@ -164,6 +171,7 @@ namespace ExecuteC {
     export function facingPosition(position: MCFunctionPositionFields.PositionValue): void {
         append(Command.executeFacingPosition(position, Command.executeEnd()));
     }
+    /** Turns the execution direction toward the selected entity's feet or eyes. */
     //% group="Position and rotation" weight=139
     //% blockId=mcfunction_execute_c_facing_entity
     //% block="facing entity $target anchor $anchor"
@@ -172,6 +180,7 @@ namespace ExecuteC {
         anchor: Command.ExecuteAnchorChoice): void {
         append(Command.executeFacingEntity(target, anchor, Command.executeEnd()));
     }
+    /** Rounds down the selected execution-position axes to block coordinates. */
     //% group="Position and rotation" weight=138
     //% blockId=mcfunction_execute_c_align
     //% block="align axes $axes"
@@ -179,12 +188,14 @@ namespace ExecuteC {
     export function align(axes: string): void {
         append(Command.executeAlign(axes, Command.executeEnd()));
     }
+    /** Chooses feet or eyes as the anchor for local execution coordinates. */
     //% group="Position and rotation" weight=137
     //% blockId=mcfunction_execute_c_anchored
     //% block="anchored $anchor"
     export function anchored(anchor: Command.ExecuteAnchorChoice): void {
         append(Command.executeAnchored(anchor, Command.executeEnd()));
     }
+    /** Adds an if or unless condition based on whether matching entities exist. */
     //% group="Execution conditions" weight=136
     //% blockId=mcfunction_execute_c_if_entity
     //% block="$mode entity $target"
@@ -193,6 +204,7 @@ namespace ExecuteC {
         target: MCFunctionFields.TargetValue): void {
         append(Command.executeIfEntity(mode, target, Command.executeEnd()));
     }
+    /** Adds a condition checking a specific block at the selected position. */
     //% group="Execution conditions" weight=135
     //% blockId=mcfunction_execute_c_if_block
     //% block="$mode block at $position block $block"
@@ -202,6 +214,7 @@ namespace ExecuteC {
         position: MCFunctionPositionFields.PositionValue, block: MCFunctionFields.BlockValue): void {
         append(Command.executeIfBlock(mode, position, block, Command.executeEnd()));
     }
+    /** Adds a condition comparing two block regions. The scan mode controls which blocks are compared. */
     //% group="Execution conditions" weight=134
     //% blockId=mcfunction_execute_c_if_blocks
     //% block="$mode blocks from $begin to $end destination $dest scan $scan"
@@ -210,6 +223,7 @@ namespace ExecuteC {
         dest: MCFunctionPositionFields.PositionValue, scan: Command.ExecuteScanChoice): void {
         append(Command.executeIfBlocks(mode, begin, end, dest, scan, Command.executeEnd()));
     }
+    /** Adds a condition testing a score against a numeric range. */
     //% group="Execution conditions" weight=133
     //% blockId=mcfunction_execute_c_if_score
     //% block="$mode score target $target objective $objective matches $range"
@@ -219,6 +233,7 @@ namespace ExecuteC {
         objective: string, range: MCFunctionFields.RangeValue): void {
         append(Command.executeIfScore(mode, target, objective, range, Command.executeEnd()));
     }
+    /** Adds a condition comparing scores from two targets or objectives. */
     //% group="Execution conditions" weight=132
     //% blockId=mcfunction_execute_c_if_score_compare
     //% block="$mode score target $target objective $objective $comparison source $source source objective $sourceObjective"
@@ -233,6 +248,7 @@ namespace ExecuteC {
         append(Command.executeIfScoreCompare(mode, target, objective, comparison,
             source, sourceObjective, Command.executeEnd()));
     }
+    /** Inserts a compatible single-block clause into the C-shaped EXECUTE sequence. */
     //% group="Single-block clauses" weight=129
     //% blockId=mcfunction_execute_c_clause
     //% block="use single-block clause $value"
@@ -241,6 +257,7 @@ namespace ExecuteC {
         append(value);
     }
 
+    /** Contains commands to run after all preceding EXECUTE clauses are satisfied. */
     //% group="RUN" weight=160
     //% blockId=mcfunction_execute_c_run_container
     //% block="RUN (C-shaped)"
@@ -276,6 +293,7 @@ namespace ExecuteC {
 //% color=#7651A8 weight=101 icon="\uf04b" block="EXECUTE single block"
 //% groups='["Run", "Build", "AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "PARTICLE", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RIDE", "SAY", "SCOREBOARD", "SCRIPTEVENT", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
 namespace ExecuteOne {
+    /** Combines a connected clause chain with a RUN action to execute a command in the chosen context. */
     //% group="Run" weight=140
     //% blockId=mcfunction_execute_one_execute
     //% block="EXECUTE clauses $clauses RUN $run"
@@ -286,6 +304,7 @@ namespace ExecuteOne {
         run: Command.ExecuteRunValue): void {
         Command.execute(clauses, run);
     }
+    /** Runs a command value using a connected chain of EXECUTE clauses. */
     //% group="Build" weight=139
     //% blockId=mcfunction_execute_one_command
     //% block="EXECUTE command clauses $clauses RUN $run"

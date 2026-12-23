@@ -5,6 +5,7 @@ namespace Command {
         constructor(command: MCFunctionAST.GameRuleCommand) { this.command = command; }
     }
 
+    /** Creates the operation that lists game rules and their current values. */
     //% blockId=mcfunction_gamerule_list_action
     //% group="GAMERULE" weight=96
     //% block="list game rules"
@@ -12,6 +13,7 @@ namespace Command {
         return new GameRuleOperationValue(MCFunctionBlocks.createGameRuleCommand(MCFunctionAST.GameRuleAction.List));
     }
 
+    /** Creates a query for the current value of one game rule. */
     //% blockId=mcfunction_gamerule_query_action
     //% group="GAMERULE" weight=95
     //% block="query game rule $rule"
@@ -21,6 +23,7 @@ namespace Command {
             MCFunctionAST.GameRuleAction.Query, rule ? rule.ruleId : ""));
     }
 
+    /** Sets an on/off game rule to true or false. */
     //% blockId=mcfunction_gamerule_boolean_action
     //% group="GAMERULE" weight=94
     //% block="set boolean game rule $rule to $value"
@@ -36,6 +39,7 @@ namespace Command {
         ));
     }
 
+    /** Specifies an integer value for a numeric game rule. */
     //% blockId=mcfunction_gamerule_integer_action
     //% group="GAMERULE" weight=93
     //% block="set integer game rule $rule to $value"
@@ -49,6 +53,7 @@ namespace Command {
             undefined, value));
     }
 
+    /** Specifies one of the options accepted by the chosen game rule. */
     //% blockId=mcfunction_gamerule_enum_action
     //% group="GAMERULE" weight=92
     //% block="set game rule $rule to option $value"
@@ -63,6 +68,7 @@ namespace Command {
             undefined, undefined, value));
     }
 
+    /** Runs the selected game-rule query or setting operation. */
     //% blockId=command_gamerule_unified
     //% group="GAMERULE" weight=110
     //% block="GAMERULE $operation"

@@ -26,6 +26,7 @@ namespace Command {
         constructor(rule: MCFunctionAST.RideTeleportRule,
             fill?: MCFunctionAST.RideFillType) { this.teleportRule = rule; this.fillType = fill; }
     }
+    /** Specifies how riders and mounts are teleported, with an optional seat-filling rule. */
     //% blockId=mcfunction_ride_start_options
     //% group="RIDE" weight=97
     //% block="ride teleport $teleport || fill $fill"
@@ -42,6 +43,7 @@ namespace Command {
         constructor(rule?: MCFunctionAST.RideSummonRule, eventId?: string,
             nameTag?: string) { this.rule = rule; this.eventId = eventId; this.nameTag = nameTag; }
     }
+    /** Specifies the riding rule and optional spawn event and name for the summoned mount. */
     //% blockId=mcfunction_ride_summon_ride_options
     //% group="RIDE" weight=96
     //% block="summon ride rule $rule || spawn event $eventId name $nameTag"
@@ -54,6 +56,7 @@ namespace Command {
             eventId && eventId.length > 0 ? eventId : undefined,
             nameTag && nameTag.length > 0 ? nameTag : undefined);
     }
+    /** Specifies the spawn event and optional name for the summoned rider. */
     //% blockId=mcfunction_ride_summon_rider_options
     //% group="RIDE" weight=95
     //% block="summon rider spawn event $eventId || name $nameTag"
@@ -193,6 +196,7 @@ namespace Command {
             this.nameTag = nameTag;
         }
     }
+    /** Creates an operation to mount the specified entity, subject to riding rules. */
     //% blockId=mcfunction_ride_action_start
     //% group="RIDE" weight=108
     //% block="start riding mount $mount || options $options"
@@ -207,18 +211,21 @@ namespace Command {
             options ? options.teleportRule : undefined,
             options ? options.fillType : undefined);
     }
+    /** Creates an operation to dismount from the current mount. */
     //% blockId=mcfunction_ride_action_stop
     //% group="RIDE" weight=107
     //% block="stop riding"
     export function rideActionStop(): RideActionValue {
         return new RideActionValue(MCFunctionAST.RideAction.StopRiding);
     }
+    /** Creates an operation to remove riders from the target mount. */
     //% blockId=mcfunction_ride_action_evict
     //% group="RIDE" weight=106
     //% block="evict riders"
     export function rideActionEvict(): RideActionValue {
         return new RideActionValue(MCFunctionAST.RideAction.EvictRiders);
     }
+    /** Creates an operation to summon a rider onto a target mount, if supported. */
     //% blockId=mcfunction_ride_action_summon_rider
     //% group="RIDE" weight=105
     //% block="summon rider entity $entity || options $options"
@@ -234,6 +241,7 @@ namespace Command {
             options ? options.eventId : undefined,
             options ? options.nameTag : undefined);
     }
+    /** Creates an operation to summon a mount for the selected riders. */
     //% blockId=mcfunction_ride_action_summon_ride
     //% group="RIDE" weight=104
     //% block="summon mount entity $entity || options $options"
@@ -249,6 +257,7 @@ namespace Command {
             options ? options.eventId : undefined,
             options ? options.nameTag : undefined);
     }
+    /** Runs the selected mount, dismount or summon operation for target entities. */
     //% blockId=command_ride_unified
     //% group="RIDE" weight=125
     //% block="RIDE target $target action $action"
@@ -279,6 +288,7 @@ namespace Command {
             this.action = action; this.player = player; this.sceneName = sceneName;
         }
     }
+    /** Creates an operation to open an NPC dialogue for a player, optionally choosing a scene. */
     //% blockId=mcfunction_dialogue_action_open
     //% group="DIALOGUE" weight=108
     //% block="open to player $player || scene $sceneName"
@@ -292,6 +302,7 @@ namespace Command {
             player ? player.target : undefined,
             sceneName && sceneName.length > 0 ? sceneName : undefined);
     }
+    /** Creates an operation to change the assigned NPC dialogue scene, optionally for a player. */
     //% blockId=mcfunction_dialogue_action_change
     //% group="DIALOGUE" weight=107
     //% block="change scene $sceneName || player $player"
@@ -304,6 +315,7 @@ namespace Command {
         return new DialogueActionValue(MCFunctionAST.DialogueAction.Change,
             player ? player.target : undefined, sceneName);
     }
+    /** Runs the selected dialogue operation for the NPC. Authored scenes may use the dialogue preview bridge. */
     //% blockId=command_dialogue_unified
     //% group="DIALOGUE" weight=125
     //% block="DIALOGUE NPC $npc action $action"

@@ -19,6 +19,7 @@ namespace Command {
         Rotational = 1
     }
 
+    /** Specifies how strongly the player's camera shakes. */
     //% blockId=mcfunction_camerashake_intensity
     //% group="CAMERASHAKE" weight=95
     //% block="shake intensity $value" value.defl=0.5
@@ -26,6 +27,7 @@ namespace Command {
         return new CameraShakeIntensityValue(value);
     }
 
+    /** Specifies the camera shake duration in seconds. */
     //% blockId=mcfunction_camerashake_seconds
     //% group="CAMERASHAKE" weight=94
     //% block="shake seconds $value" value.defl=2
@@ -33,6 +35,7 @@ namespace Command {
         return new CameraShakeSecondsValue(value);
     }
 
+    /** Chooses positional or rotational camera shake. */
     //% blockId=mcfunction_camerashake_type
     //% group="CAMERASHAKE" weight=93
     //% block="shake type $type"
@@ -41,6 +44,7 @@ namespace Command {
             MCFunctionAST.CameraShakeType.Rotational : MCFunctionAST.CameraShakeType.Positional);
     }
 
+    /** Starts camera shake for selected players, with optional intensity, duration and type. */
     //% blockId=command_camerashake_add
     //% group="CAMERASHAKE" weight=100
     //% block="CAMERASHAKE add target $target || $intensity $seconds $shakeType"
@@ -64,6 +68,7 @@ namespace Command {
         ));
     }
 
+    /** Stops camera shake for selected players. */
     //% blockId=command_camerashake_stop
     //% group="CAMERASHAKE" weight=99
     //% block="CAMERASHAKE stop || target $target"

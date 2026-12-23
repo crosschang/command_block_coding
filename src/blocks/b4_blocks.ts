@@ -22,6 +22,7 @@ namespace Command {
         }
     }
 
+    /** Specifies the time in seconds to blend out of the animation. */
     //% blockId=mcfunction_playanimation_blend_seconds
     //% group="PLAYANIMATION" weight=97
     //% block="blend out $seconds seconds"
@@ -29,6 +30,7 @@ namespace Command {
     export function animationBlend(seconds: number): PlayAnimationBlendValue {
         return new PlayAnimationBlendValue(seconds);
     }
+    /** Specifies the stop-condition expression used by PLAYANIMATION. */
     //% blockId=mcfunction_playanimation_stop_expression
     //% group="PLAYANIMATION" weight=96
     //% block="stop when $expression"
@@ -55,6 +57,7 @@ namespace Command {
             controller ? controller.id : undefined);
     }
 
+    /** Plays a registered animation on the selected entities with optional playback settings. */
     //% blockId=command_playanimation
     //% group="PLAYANIMATION" weight=115
     //% block="PLAYANIMATION entity $target animation $animation || options $options"
@@ -86,6 +89,7 @@ namespace Command {
             this.fogId = fogId;
         }
     }
+    /** Adds a fog definition to the player's fog stack using a user-defined identifier. */
     //% blockId=mcfunction_fog_action_push
     //% group="FOG" weight=99
     //% block="push fog $fogId as $userId"
@@ -96,6 +100,7 @@ namespace Command {
         return new FogActionValue(MCFunctionAST.FogAction.Push,
             userId, fogId ? fogId.id : undefined);
     }
+    /** Removes the most recent layer with the specified user-defined fog identifier. */
     //% blockId=mcfunction_fog_action_pop
     //% group="FOG" weight=98
     //% block="pop fog ID $userId"
@@ -103,6 +108,7 @@ namespace Command {
     export function fogPop(userId: string): FogActionValue {
         return new FogActionValue(MCFunctionAST.FogAction.Pop, userId);
     }
+    /** Removes all fog layers matching the specified user-defined identifier. */
     //% blockId=mcfunction_fog_action_remove
     //% group="FOG" weight=97
     //% block="remove all fog with ID $userId"
@@ -110,6 +116,7 @@ namespace Command {
     export function fogRemove(userId: string): FogActionValue {
         return new FogActionValue(MCFunctionAST.FogAction.Remove, userId);
     }
+    /** Runs the selected fog-stack operation for target players. */
     //% blockId=command_fog
     //% group="FOG" weight=114
     //% block="FOG player $target action $action"

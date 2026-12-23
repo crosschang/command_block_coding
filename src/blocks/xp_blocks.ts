@@ -1,5 +1,6 @@
 /** Use the common Command capture and Preview path for experience changes. */
 namespace Command {
+    /** Adds or removes experience according to the chosen unit and amount; levels and points use different rules. */
     //% blockId=command_xp
     //% group="XP" weight=100
     //% block="XP $amount $unit || target $target"

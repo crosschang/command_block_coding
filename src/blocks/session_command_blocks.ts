@@ -1,7 +1,6 @@
 namespace Command {
     /**
-     * Assign a MakeCode tutorial to a player. Use a target selector such as @p in a command block,
-     * and use @initiator for an NPC button.
+     * Assigns a MakeCode tutorial to a player. In a command block use a target selector such as `@p`; in an NPC button use `@initiator` when supported.
      * @param autoOpen Open immediately when enabled. Otherwise the player can press C to open it.
      * @param url MakeCode tutorial URL
      * @param language display language for the MakeCode editor
@@ -49,6 +48,7 @@ namespace Command {
         }
     }
 
+    /** Runs the selected resource-link display or clear operation. */
     //% blockId=command_resourceuri_manage blockNamespace=Education group="RESOURCEURI" weight=112
     //% block="RESOURCEURI $action"
     export function resourceUriManage(action: ResourceUriManageAction): void {
@@ -67,6 +67,7 @@ namespace Command {
             target ? target.action : <MCFunctionAST.ResourceUriAction>-1, target ? target.name : undefined, uri));
     }
 
+    /** Clears the specified default or named resource link. */
     //% blockId=command_resourceuri_clear_target blockNamespace=Education group="RESOURCEURI" weight=108
     //% block="RESOURCEURI clear link $target"
     //% target.shadow="mcfunction_resourceuri_target_default"
@@ -76,12 +77,14 @@ namespace Command {
             undefined, true));
     }
 
+    /** Selects the default resource link for a resource URI operation. */
     //% blockId=mcfunction_resourceuri_target_default blockNamespace=Education group="RESOURCEURI" weight=106
     //% block="default resource"
     export function resourceUriTargetDefault(): ResourceUriTargetValue {
         return new ResourceUriTargetValue(MCFunctionAST.ResourceUriAction.Default);
     }
 
+    /** Selects a resource link by its assigned name. */
     //% blockId=mcfunction_resourceuri_target_named blockNamespace=Education group="RESOURCEURI" weight=105
     //% block="name $name"
     //% name.shadow="text" name.defl="Lesson"
@@ -118,12 +121,14 @@ namespace Command {
             name, uri));
     }
 
+    /** Toggles precipitation in the world. */
     //% blockId=command_toggledownfall group="WEATHER" weight=90
     //% block="TOGGLEDOWNFALL"
     export function toggleDownfall(): void {
         Command.executeAudioCommand(MCFunctionBlocks.createToggleDownfallCommand());
     }
 
+    /** Queries or changes the specified mob event setting, according to the supplied option. */
     //% blockId=command_mobevent group="MOBEVENT" weight=110
     //% block="MOBEVENT $event || value $value"
     //% expandableArgumentMode="enabled"
@@ -131,6 +136,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createMobEventCommand(event, value));
     }
 
+    /** Runs DAYLOCK, optionally providing the daylight-cycle lock value. */
     //% blockId=command_daylock group="TIME" weight=90
     //% block="DAYLOCK || lock $lock"
     //% expandableArgumentMode="enabled"
@@ -138,6 +144,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createDayLockCommand(lock));
     }
 
+    /** Sends a message with a namespaced event ID to a Script API receiver. A compatible active pack is required for handling. */
     //% blockId=command_scriptevent group="SCRIPTEVENT" weight=110
     //% block="SCRIPTEVENT ID $messageId message $message"
     //% messageId.shadow="text" messageId.defl="lesson:start"
@@ -147,6 +154,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createScriptEventCommand(messageId, message));
     }
 
+    /** Broadcasts an action-style chat message attributed to the executor. */
     //% blockId=command_me group="ME" weight=110
     //% block="ME $message"
     //% message.shadow="text" message.defl="is ready"
@@ -154,6 +162,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createMeCommand(message));
     }
 
+    /** Generates a command to remove a player from the session. Preview execution is disabled; export only. */
     //% blockId=command_kick group="KICK" weight=110
     //% block="KICK player $target reason $reason (export only)"
     //% target.shadow="mcfunction_target_named_player"
@@ -170,7 +179,7 @@ namespace Command {
         Revoke
     }
 
-    /** Grant or remove operator permissions for the specified player. */
+    /** Generates a command granting or revoking operator permissions for the selected player. Export only; Preview execution is disabled. */
     //% blockId=command_operator_unified group="OP / DEOP" weight=111
     //% block="OP / DEOP player $target operator permission $action (export only)"
     //% target.shadow="mcfunction_target_named_player" action.defl=Command.OperatorAction.Grant
@@ -198,7 +207,7 @@ namespace Command {
         Command.executeAudioCommand(MCFunctionBlocks.createOperatorCommand(target, false));
     }
 
-    /** Set the player's permission level using Minecraft Education command syntax. */
+    /** Generates an Education command setting a player's permission level. Export only; Preview execution is disabled. */
     //% blockId=command_permission_set group="PERMISSION" weight=110
     //% block="PERMISSION SET player $target (export only) || permission $permission"
     //% target.shadow="mcfunction_target_named_player"

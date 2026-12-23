@@ -2,6 +2,7 @@
 //% color="#C98900" weight=88 icon="\uf06b" block="ITEM ID"
 //% groups='["Direct Input", "Registry"]'
 namespace MCFunctionItemLibrary {
+    /** Supplies a item identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_item_custom_id

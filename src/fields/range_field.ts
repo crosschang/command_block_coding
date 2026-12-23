@@ -12,6 +12,7 @@ namespace MCFunctionFields {
         }
     }
 
+    /** Matches numbers greater than or equal to the minimum, with no upper limit. */
     //% group="Common Values"
     //% blockId=mcfunction_range_min
     //% block="range $min or more"
@@ -24,6 +25,7 @@ namespace MCFunctionFields {
         );
     }
 
+    /** Matches numbers less than or equal to the maximum, with no lower limit. */
     //% group="Common Values"
     //% blockId=mcfunction_range_max
     //% block="range $max or less"
@@ -36,6 +38,7 @@ namespace MCFunctionFields {
         );
     }
 
+    /** Matches a value within the inclusive minimum and maximum. */
     //% group="Common Values"
     //% blockId=mcfunction_range_min_max
     //% block="range $min to $max"

@@ -18,6 +18,7 @@ namespace Command {
             this.fadeIn = fadeIn; this.stay = stay; this.fadeOut = fadeOut;
         }
     }
+    /** Creates a title, subtitle or action-bar message to display on screen. */
     //% group="TITLE" weight=100
     //% blockId=mcfunction_title_show
     //% block="show $location text $message"
@@ -26,14 +27,17 @@ namespace Command {
         return new TitleActionValue(MCFunctionAST.TitleAction.Show,
             <MCFunctionAST.TitleLocation><number>location, message);
     }
+    /** Creates an operation clearing the currently displayed title. */
     //% group="TITLE" weight=99
     //% blockId=mcfunction_title_clear
     //% block="clear title"
     export function titleClear(): TitleActionValue { return new TitleActionValue(MCFunctionAST.TitleAction.Clear); }
+    /** Creates an operation resetting title display settings. */
     //% group="TITLE" weight=98
     //% blockId=mcfunction_title_reset
     //% block="reset title"
     export function titleReset(): TitleActionValue { return new TitleActionValue(MCFunctionAST.TitleAction.Reset); }
+    /** Specifies title fade-in, stay and fade-out durations in game ticks. */
     //% group="TITLE" weight=97
     //% blockId=mcfunction_title_times
     //% block="times fadeIn $fadeIn stay $stay fadeOut $fadeOut"
@@ -42,6 +46,7 @@ namespace Command {
         return new TitleActionValue(MCFunctionAST.TitleAction.Times,
             undefined, undefined, fadeIn, stay, fadeOut);
     }
+    /** Runs the selected title display or timing operation for target players. */
     //% group="TITLE" weight=110
     //% blockId=command_title
     //% block="TITLE player $target action $action"
@@ -56,6 +61,7 @@ namespace Command {
             action ? action.fadeOut : undefined));
     }
 
+    /** Sends a composed RawText message to selected players. */
     //% group="TELLRAW" weight=110
     //% blockId=command_tellraw
     //% block="TELLRAW player $target message $message"
@@ -68,7 +74,7 @@ namespace Command {
         } as MCFunctionAST.TellRawCommand);
     }
 
-    /** Use the TITLE action blocks to clear, reset or set timings. */
+    /** Displays a composed RawText screen message. Use the shared TITLE actions for clear, reset and timing. */
     //% blockId=command_titleraw_unified group="TITLERAW" weight=111
     //% block="TITLERAW player $target action $action"
     //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_titleraw_show"
@@ -87,6 +93,7 @@ namespace Command {
         executeAudioCommand(command);
     }
 
+    /** Creates a screen message using RawText, allowing translations and dynamic values. */
     //% blockId=mcfunction_titleraw_show group="TITLERAW" weight=100
     //% block="display at $location message $message"
     //% message.shadow="mcresource_text_raw"
@@ -132,12 +139,14 @@ namespace Command {
         handling: MCFunctionAST.ReplaceItemHandling;
         constructor(handling: MCFunctionAST.ReplaceItemHandling) { this.handling = handling; }
     }
+    /** Keeps the old item if the destination slot is occupied. */
     //% group="REPLACEITEM" weight=99
     //% blockId=mcfunction_replaceitem_keep
     //% block="keep old item"
     export function replaceItemKeep(): ReplaceItemHandlingValue {
         return new ReplaceItemHandlingValue(MCFunctionAST.ReplaceItemHandling.Keep);
     }
+    /** Replaces the old item in the destination slot. */
     //% group="REPLACEITEM" weight=98
     //% blockId=mcfunction_replaceitem_destroy
     //% block="destroy old item"
@@ -163,6 +172,7 @@ namespace Command {
         }
     }
 
+    /** Replaces an item in the specified block container or entity slot, with optional amount, data and components. */
     //% blockId=command_replaceitem_unified group="REPLACEITEM" weight=111
     //% block="REPLACEITEM destination $destination item $item || existing item $handling | count $count | data $data | components $components"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -184,6 +194,7 @@ namespace Command {
         executeAudioCommand(command);
     }
 
+    /** Specifies a block container position and slot index for item replacement. */
     //% blockId=mcfunction_replaceitem_destination_block group="REPLACEITEM" weight=102
     //% block="block position $position slot $slotId"
     //% position.shadow="mcfunction_position_absolute" slotId.defl=0
@@ -194,6 +205,7 @@ namespace Command {
         return destination;
     }
 
+    /** Specifies the entity, inventory or equipment slot type and slot index for replacement. */
     //% blockId=mcfunction_replaceitem_destination_entity group="REPLACEITEM" weight=101
     //% block="entity $target equipment $slot slot $slotId"
     //% target.shadow="mcfunction_target_selector" slotId.defl=0
@@ -252,6 +264,7 @@ namespace Command {
             this.action = action; this.ability = ability; this.value = value;
         }
     }
+    /** Creates an Education ability-setting operation with the chosen value. */
     //% blockNamespace=Education group="ABILITY" weight=100
     //% blockId=mcfunction_ability_set
     //% block="set ability $ability to $value"
@@ -260,6 +273,7 @@ namespace Command {
         return new AbilityActionValue(MCFunctionAST.AbilityAction.Set, ability,
             MCFunctionFields.booleanLiteralValue(value));
     }
+    /** Creates a query for one ability or all abilities. Preview output may be limited. */
     //% blockNamespace=Education group="ABILITY" weight=99
     //% blockId=mcfunction_ability_query
     //% block="query abilities || name $ability"
@@ -268,6 +282,7 @@ namespace Command {
     export function abilityQuery(ability?: string): AbilityActionValue {
         return new AbilityActionValue(MCFunctionAST.AbilityAction.Query, ability);
     }
+    /** Runs the selected Education ability operation for target players. */
     //% blockNamespace=Education group="ABILITY" weight=110
     //% blockId=command_ability
     //% block="ABILITY player $target action $action"
@@ -279,12 +294,14 @@ namespace Command {
             action ? action.action : <MCFunctionAST.AbilityAction>-1,
             action ? action.ability : undefined, action ? action.value : undefined));
     }
+    /** Toggles the executing player's World Builder privilege in Education. */
     //% blockNamespace=Education group="WORLDBUILDER" weight=110
     //% blockId=command_worldbuilder
     //% block="WORLDBUILDER toggle for executor"
     export function worldBuilder(): void {
         executeAudioCommand(MCFunctionBlocks.createWorldBuilderCommand());
     }
+    /** Runs IMMUTABLEWORLD, optionally providing the Education world-editing restriction value. */
     //% blockNamespace=Education group="IMMUTABLEWORLD" weight=110
     //% blockId=command_immutableworld
     //% block="IMMUTABLEWORLD || value $value"

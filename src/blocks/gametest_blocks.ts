@@ -49,7 +49,10 @@ namespace Command {
         }
     }
 
-    /** @param rotationSteps rotation steps, eg: 0 */
+    /**
+     * Runs a registered GameTest once or repeatedly, with optional rotation.
+     * @param rotationSteps rotation steps, eg: 0
+     */
     //% blockId=command_gametest_run_unified group="GAMETEST" weight=109
     //% block="GAMETEST run $name mode $mode || rotation steps $rotationSteps"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -62,12 +65,14 @@ namespace Command {
         }
     }
 
+    /** Selects a single execution of the GameTest. */
     //% blockId=mcfunction_gametest_run_once group="GAMETEST" weight=99
     //% block="run once"
     export function gameTestRunOnceMode(): GameTestRunModeValue {
         return new GameTestRunModeValue(false);
     }
 
+    /** Selects repeated GameTest execution and whether to stop at the first failure. */
     //% blockId=mcfunction_gametest_run_repeat group="GAMETEST" weight=98
     //% block="repeat $repeatCount times stop on failure $stopOnFailure"
     //% stopOnFailure.shadow="toggleOnOff" stopOnFailure.defl=true repeatCount.defl=2

@@ -2,6 +2,7 @@
 //% color="#2E8B57" weight=89 icon="\uf1b0" block="ENTITY ID"
 //% groups='["Direct Input", "Registry"]'
 namespace MCFunctionEntityLibrary {
+    /** Supplies a entity identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_entity_custom_id

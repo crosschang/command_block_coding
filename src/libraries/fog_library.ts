@@ -6,6 +6,7 @@ namespace MCFunctionFogLibrary {
         id: string;
         constructor(id: string) { this.id = id; }
     }
+    /** Supplies a fog identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input" weight=99
     //% blockId=mcfunction_fog_custom_id
     //% block="fog custom ID $id"

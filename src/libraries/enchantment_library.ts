@@ -12,6 +12,7 @@ namespace MCFunctionEnchantmentLibrary {
             this.numericId = numericId;
         }
     }
+    /** Supplies a enchantment identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_enchantment_direct
     //% block="enchantment direct value $name"
@@ -19,6 +20,7 @@ namespace MCFunctionEnchantmentLibrary {
     export function custom(name: string): EnchantmentRef {
         return new EnchantmentRef(MCFunctionAST.EnchantmentIdKind.Name, name);
     }
+    /** Returns a numeric enchantment identifier for commands that accept that form. */
     //% group="Numeric ID" weight=99
     //% blockId=mcfunction_enchantment_numeric
     //% block="enchantment numeric ID $id"

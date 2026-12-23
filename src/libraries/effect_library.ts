@@ -2,6 +2,7 @@
 //% color="#7E57C2" weight=86 icon="\uf0e7" block="EFFECT ID"
 //% groups='["Direct Input", "Registry"]'
 namespace MCFunctionEffectLibrary {
+    /** Supplies a effect identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_effect_custom_id
