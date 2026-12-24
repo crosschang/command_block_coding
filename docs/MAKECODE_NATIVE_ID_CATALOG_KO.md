@@ -65,3 +65,17 @@
 3. 30개 보류값의 Education 지원/레거시 변환, 상태/데이터 보존 방식을 개별 검토.
 4. Registry 도움말 누락 백로그 진행, 최종 통합 QA에서 대표 명령 실행 확인.
 
+## 7. 사용자 후속 실게임 관찰 (2026-12-24)
+
+아래는 사용자 직접 확인 보고이며 이 개발 세션에서 재실행한 검증은 아니다. 정확한 게임 버전, 시험 명령 문자열, 개별 데이터값과 표지판 종류는 미제공이므로 전체 커맨드/변형의 PASS로 확대하지 않는다.
+
+| 항목 | 사용자 관찰 | 후속 처리 |
+|---|---|---|
+| 침대 | 색상별로 별도 ID가 제공되지 않는 게임 제약 | 단일 `minecraft:bed`는 Registry 직접 사용 가능. 색상별 MakeCode 상수를 무조건 같은 ID로 변환하지 않고 색상/데이터 보류 유지 |
+| 빈 지도 / 채워진 지도 | 두 종류 구분 확인 | 기존 `EMPTY_MAP → minecraft:empty_map`, `MAP → minecraft:filled_map` 유지 |
+| 빈 위치 지도 | 획득한 장소를 기준으로 지도에 해당 위치가 자동으로 들어가는 동작 확인 | 사용자 관찰 기록. `EMPTY_LOCATOR_MAP`의 정확한 명령 ID/data 및 일반 빈 지도와의 차이는 별도 검증 전까지 보류 |
+| 표지판 | 사용자가 SETBLOCK 설치 성공 확인 (앞서 설치 안 된다는 관찰은 정정함) | GIVE용 item ID와 SETBLOCK용 block ID를 구분해 기존 매핑 유지. 시험한 정확한 ID/종류와 조건은 미확인, 모든 표지판으로 확대 금지 |
+
+공식 참고: [Minecraft 지도 제작대 설명](https://www.minecraft.net/sv-se/article/block-week--cartography-table), [Bedrock GIVE 명령](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/give?view=minecraft-bedrock-stable), [Bedrock Block Enum](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/block?view=minecraft-bedrock-stable). 이 공식 Bedrock 자료와 별개로 Education에서의 사용자 관찰 범위를 유지한다.
+
+이번 기록으로 1,211개 매핑/30개 보류 수치와 소스, 기존 QA 판정, Extension 버전은 변경하지 않는다.
