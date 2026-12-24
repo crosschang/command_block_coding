@@ -135,10 +135,24 @@ function blockShape(text) {
 for (const language of ['ja', 'ko']) {
     const prefix = '_locales/' + language + '/' + manifest.name;
     const stringsPath = prefix + '-strings.json';
-    const helpPath = prefix + '-jsdocs-strings.json';
+    // PXT packageLocalizationStringsAsync loads name + "-jsdoc", not "-jsdocs".
+    // The example in the official localization guide has the plural spelling;
+    // follow the actual loader and genDocs implementation instead.
+    const helpPath = prefix + '-jsdoc-strings.json';
+    const obsoleteHelpPath = prefix + '-jsdocs-strings.json';
+    assert(!manifest.files.includes(obsoleteHelpPath), 'PXT does not load ' + obsoleteHelpPath);
+    assert(!fs.existsSync(path.join(root, obsoleteHelpPath)), 'Remove obsolete ' + obsoleteHelpPath);
     for (const file of [stringsPath, helpPath]) assert(manifest.files.includes(file), file);
     const strings = require(path.join(root, stringsPath));
     const help = require(path.join(root, helpPath));
+    // PXT merges jsdoc strings first, then block strings. Avoid silently
+    // overwriting tooltips, and keep the two visible EXECUTE roots translated.
+    for (const key of Object.keys(help)) assert(!Object.hasOwn(strings, key), 'Tooltip collision: ' + key);
+    for (const key of ['ExecuteOne.execute', 'ExecuteOne.command', 'ExecuteC.execute']) {
+        assert(help[key], language + ' ' + key + ' toolbox help');
+        assert.match(help[key], language === 'ko' ? /[가-힣]/ : /[ぁ-ゟ゠-ヿ]/,
+            language + ' ' + key + ' untranslated toolbox help');
+    }
 
     for (const [key, text] of Object.entries(strings)) {
         assert.equal(typeof text, 'string', key);

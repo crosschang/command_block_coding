@@ -94,7 +94,9 @@ function checkOrWrite(p, expected) {
 }
 const localized = [];
 for (const lang of ['ko','ja']) {
-    const p = '_locales/' + lang + '/command_block_coding-jsdocs-strings.json';
+    const manifest = json('pxt.json');
+    const p = '_locales/' + lang + '/' + manifest.name + '-jsdoc-strings.json';
+    assert(manifest.files.includes(p), 'PXT help resource must be registered: ' + p);
     const table = json(p);
     const marker = lang === 'ko' ? ' Bedrock Registry 허용값:' : ' Bedrock Registry の許容値:';
     for (const key of Object.keys(table)) {
