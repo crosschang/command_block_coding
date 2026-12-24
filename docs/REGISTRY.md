@@ -144,6 +144,15 @@ The stable common reporter APIs remain hand-authored so existing saved Blocks do
 not break. `block_state_library.generated.ts` adds typed reporters for additional
 vanilla states after Registry update.
 
+The Toolbox has one **BLOCK STATES** category. The State Chain group contains
+`add` and `none`; the remaining groups contain state-specific key/value
+reporters and direct/custom inputs. The chain accepts any reporter of type
+`BlockStateEntryValue`. Each typed reporter shows the exact command key and
+its own allowed-value dropdown (e.g. `minecraft:cardinal_direction = north`).
+Localized labels retain the literal command key and value; explanatory glosses
+may accompany them. The `blockNamespace` metadata only changes Toolbox placement;
+existing namespace names, block IDs, function signatures and AST values remain unchanged.
+
 Generated Runtime metadata in `block_state_registry.generated.ts` supports:
 
 ```text

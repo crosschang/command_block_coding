@@ -578,7 +578,7 @@ function Generate-BlockStateLibrary() {
         [void]$Lines.Add('    //% group=' + (Quote-JsString $Group))
         [void]$Lines.Add('    //% weight=' + $Weight)
         [void]$Lines.Add('    //% blockId=' + $BlockId)
-        [void]$Lines.Add('    //% block=' + (Quote-JsString ($StateId + ' $value')))
+        [void]$Lines.Add('    //% block=' + (Quote-JsString ($StateId + ' = $value')))
         if ($Type -eq 'boolean') {
             [void]$Lines.Add('    export function ' + $FunctionName + '(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {')
             [void]$Lines.Add('        return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState(' + (Quote-JsString $StateId) + ', MCFunctionFields.booleanLiteralValue(value)));')

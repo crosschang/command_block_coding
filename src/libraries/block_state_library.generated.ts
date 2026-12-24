@@ -13,7 +13,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=90
     //% blockId=mcfunction_block_state_registry_active
-    //% block="active $value"
+    //% block="active = $value"
     export function stateActive(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("active", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -56,7 +56,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=89
     //% blockId=mcfunction_block_state_registry_age
-    //% block="age $value"
+    //% block="age = $value"
     export function stateAge(value: StateAgeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("age", value));
     }
@@ -64,7 +64,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=88
     //% blockId=mcfunction_block_state_registry_age_bit
-    //% block="age_bit $value"
+    //% block="age_bit = $value"
     export function stateAgeBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("age_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -72,7 +72,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=87
     //% blockId=mcfunction_block_state_registry_attached_bit
-    //% block="attached_bit $value"
+    //% block="attached_bit = $value"
     export function stateAttachedBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("attached_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -99,7 +99,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=86
     //% blockId=mcfunction_block_state_registry_attachment
-    //% block="attachment $value"
+    //% block="attachment = $value"
     export function stateAttachment(value: StateAttachmentValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("attachment", textAttachment(value)));
     }
@@ -123,7 +123,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=85
     //% blockId=mcfunction_block_state_registry_bamboo_leaf_size
-    //% block="bamboo_leaf_size $value"
+    //% block="bamboo_leaf_size = $value"
     export function stateBambooLeafSize(value: StateBambooLeafSizeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("bamboo_leaf_size", textBambooLeafSize(value)));
     }
@@ -144,7 +144,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="VARIANT / APPEARANCE"
     //% weight=84
     //% blockId=mcfunction_block_state_registry_bamboo_stalk_thickness
-    //% block="bamboo_stalk_thickness $value"
+    //% block="bamboo_stalk_thickness = $value"
     export function stateBambooStalkThickness(value: StateBambooStalkThicknessValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("bamboo_stalk_thickness", textBambooStalkThickness(value)));
     }
@@ -152,7 +152,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=83
     //% blockId=mcfunction_block_state_registry_big_dripleaf_head
-    //% block="big_dripleaf_head $value"
+    //% block="big_dripleaf_head = $value"
     export function stateBigDripleafHead(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("big_dripleaf_head", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -179,7 +179,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=82
     //% blockId=mcfunction_block_state_registry_big_dripleaf_tilt
-    //% block="big_dripleaf_tilt $value"
+    //% block="big_dripleaf_tilt = $value"
     export function stateBigDripleafTilt(value: StateBigDripleafTiltValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("big_dripleaf_tilt", textBigDripleafTilt(value)));
     }
@@ -204,7 +204,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=81
     //% blockId=mcfunction_block_state_registry_bite_counter
-    //% block="bite_counter $value"
+    //% block="bite_counter = $value"
     export function stateBiteCounter(value: StateBiteCounterValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("bite_counter", value));
     }
@@ -212,7 +212,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=80
     //% blockId=mcfunction_block_state_registry_bloom
-    //% block="bloom $value"
+    //% block="bloom = $value"
     export function stateBloom(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("bloom", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -351,7 +351,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=79
     //% blockId=mcfunction_block_state_registry_books_stored
-    //% block="books_stored $value"
+    //% block="books_stored = $value"
     export function stateBooksStored(value: StateBooksStoredValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("books_stored", value));
     }
@@ -359,7 +359,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=78
     //% blockId=mcfunction_block_state_registry_bottom
-    //% block="bottom $value"
+    //% block="bottom = $value"
     export function stateBottom(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("bottom", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -367,7 +367,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=77
     //% blockId=mcfunction_block_state_registry_brewing_stand_slot_a_bit
-    //% block="brewing_stand_slot_a_bit $value"
+    //% block="brewing_stand_slot_a_bit = $value"
     export function stateBrewingStandSlotABit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("brewing_stand_slot_a_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -375,7 +375,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=76
     //% blockId=mcfunction_block_state_registry_brewing_stand_slot_b_bit
-    //% block="brewing_stand_slot_b_bit $value"
+    //% block="brewing_stand_slot_b_bit = $value"
     export function stateBrewingStandSlotBBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("brewing_stand_slot_b_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -383,7 +383,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=75
     //% blockId=mcfunction_block_state_registry_brewing_stand_slot_c_bit
-    //% block="brewing_stand_slot_c_bit $value"
+    //% block="brewing_stand_slot_c_bit = $value"
     export function stateBrewingStandSlotCBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("brewing_stand_slot_c_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -402,7 +402,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=74
     //% blockId=mcfunction_block_state_registry_brushed_progress
-    //% block="brushed_progress $value"
+    //% block="brushed_progress = $value"
     export function stateBrushedProgress(value: StateBrushedProgressValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("brushed_progress", value));
     }
@@ -410,7 +410,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=73
     //% blockId=mcfunction_block_state_registry_can_summon
-    //% block="can_summon $value"
+    //% block="can_summon = $value"
     export function stateCanSummon(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("can_summon", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -429,7 +429,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=72
     //% blockId=mcfunction_block_state_registry_candles
-    //% block="candles $value"
+    //% block="candles = $value"
     export function stateCandles(value: StateCandlesValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("candles", value));
     }
@@ -453,7 +453,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=71
     //% blockId=mcfunction_block_state_registry_cauldron_liquid
-    //% block="cauldron_liquid $value"
+    //% block="cauldron_liquid = $value"
     export function stateCauldronLiquid(value: StateCauldronLiquidValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("cauldron_liquid", textCauldronLiquid(value)));
     }
@@ -472,7 +472,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=70
     //% blockId=mcfunction_block_state_registry_cluster_count
-    //% block="cluster_count $value"
+    //% block="cluster_count = $value"
     export function stateClusterCount(value: StateClusterCountValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("cluster_count", value));
     }
@@ -501,7 +501,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=69
     //% blockId=mcfunction_block_state_registry_composter_fill_level
-    //% block="composter_fill_level $value"
+    //% block="composter_fill_level = $value"
     export function stateComposterFillLevel(value: StateComposterFillLevelValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("composter_fill_level", value));
     }
@@ -509,7 +509,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=68
     //% blockId=mcfunction_block_state_registry_conditional_bit
-    //% block="conditional_bit $value"
+    //% block="conditional_bit = $value"
     export function stateConditionalBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("conditional_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -528,7 +528,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=67
     //% blockId=mcfunction_block_state_registry_coral_direction
-    //% block="coral_direction $value"
+    //% block="coral_direction = $value"
     export function stateCoralDirection(value: StateCoralDirectionValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("coral_direction", value));
     }
@@ -543,7 +543,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=66
     //% blockId=mcfunction_block_state_registry_coral_fan_direction
-    //% block="coral_fan_direction $value"
+    //% block="coral_fan_direction = $value"
     export function stateCoralFanDirection(value: StateCoralFanDirectionValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("coral_fan_direction", value));
     }
@@ -551,7 +551,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=65
     //% blockId=mcfunction_block_state_registry_covered_bit
-    //% block="covered_bit $value"
+    //% block="covered_bit = $value"
     export function stateCoveredBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("covered_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -575,7 +575,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=64
     //% blockId=mcfunction_block_state_registry_cracked_state
-    //% block="cracked_state $value"
+    //% block="cracked_state = $value"
     export function stateCrackedState(value: StateCrackedStateValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("cracked_state", textCrackedState(value)));
     }
@@ -583,7 +583,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=63
     //% blockId=mcfunction_block_state_registry_crafting
-    //% block="crafting $value"
+    //% block="crafting = $value"
     export function stateCrafting(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("crafting", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -607,7 +607,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=62
     //% blockId=mcfunction_block_state_registry_creaking_heart_state
-    //% block="creaking_heart_state $value"
+    //% block="creaking_heart_state = $value"
     export function stateCreakingHeartState(value: StateCreakingHeartStateValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("creaking_heart_state", textCreakingHeartState(value)));
     }
@@ -615,7 +615,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=61
     //% blockId=mcfunction_block_state_registry_dead_bit
-    //% block="dead_bit $value"
+    //% block="dead_bit = $value"
     export function stateDeadBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("dead_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -634,7 +634,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="SPECIAL / EDUCATION"
     //% weight=60
     //% blockId=mcfunction_block_state_registry_deprecated
-    //% block="deprecated $value"
+    //% block="deprecated = $value"
     export function stateDeprecated(value: StateDeprecatedValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("deprecated", value));
     }
@@ -642,7 +642,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=59
     //% blockId=mcfunction_block_state_registry_disarmed_bit
-    //% block="disarmed_bit $value"
+    //% block="disarmed_bit = $value"
     export function stateDisarmedBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("disarmed_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -650,7 +650,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=58
     //% blockId=mcfunction_block_state_registry_drag_down
-    //% block="drag_down $value"
+    //% block="drag_down = $value"
     export function stateDragDown(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("drag_down", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -680,7 +680,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="VARIANT / APPEARANCE"
     //% weight=57
     //% blockId=mcfunction_block_state_registry_dripstone_thickness
-    //% block="dripstone_thickness $value"
+    //% block="dripstone_thickness = $value"
     export function stateDripstoneThickness(value: StateDripstoneThicknessValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("dripstone_thickness", textDripstoneThickness(value)));
     }
@@ -688,7 +688,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=56
     //% blockId=mcfunction_block_state_registry_end_portal_eye_bit
-    //% block="end_portal_eye_bit $value"
+    //% block="end_portal_eye_bit = $value"
     export function stateEndPortalEyeBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("end_portal_eye_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -696,7 +696,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=55
     //% blockId=mcfunction_block_state_registry_explode_bit
-    //% block="explode_bit $value"
+    //% block="explode_bit = $value"
     export function stateExplodeBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("explode_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -704,7 +704,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=54
     //% blockId=mcfunction_block_state_registry_extinguished
-    //% block="extinguished $value"
+    //% block="extinguished = $value"
     export function stateExtinguished(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("extinguished", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -729,7 +729,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=53
     //% blockId=mcfunction_block_state_registry_fill_level
-    //% block="fill_level $value"
+    //% block="fill_level = $value"
     export function stateFillLevel(value: StateFillLevelValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("fill_level", value));
     }
@@ -772,7 +772,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=52
     //% blockId=mcfunction_block_state_registry_ground_sign_direction
-    //% block="ground_sign_direction $value"
+    //% block="ground_sign_direction = $value"
     export function stateGroundSignDirection(value: StateGroundSignDirectionValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("ground_sign_direction", value));
     }
@@ -835,7 +835,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=51
     //% blockId=mcfunction_block_state_registry_growing_plant_age
-    //% block="growing_plant_age $value"
+    //% block="growing_plant_age = $value"
     export function stateGrowingPlantAge(value: StateGrowingPlantAgeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("growing_plant_age", value));
     }
@@ -862,7 +862,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=90
     //% blockId=mcfunction_block_state_registry_growth
-    //% block="growth $value"
+    //% block="growth = $value"
     export function stateGrowth(value: StateGrowthValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("growth", value));
     }
@@ -870,7 +870,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=89
     //% blockId=mcfunction_block_state_registry_hanging
-    //% block="hanging $value"
+    //% block="hanging = $value"
     export function stateHanging(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("hanging", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -878,7 +878,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=88
     //% blockId=mcfunction_block_state_registry_head_piece_bit
-    //% block="head_piece_bit $value"
+    //% block="head_piece_bit = $value"
     export function stateHeadPieceBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("head_piece_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -905,7 +905,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=87
     //% blockId=mcfunction_block_state_registry_height
-    //% block="height $value"
+    //% block="height = $value"
     export function stateHeight(value: StateHeightValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("height", value));
     }
@@ -928,7 +928,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=86
     //% blockId=mcfunction_block_state_registry_honey_level
-    //% block="honey_level $value"
+    //% block="honey_level = $value"
     export function stateHoneyLevel(value: StateHoneyLevelValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("honey_level", value));
     }
@@ -971,7 +971,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=85
     //% blockId=mcfunction_block_state_registry_huge_mushroom_bits
-    //% block="huge_mushroom_bits $value"
+    //% block="huge_mushroom_bits = $value"
     export function stateHugeMushroomBits(value: StateHugeMushroomBitsValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("huge_mushroom_bits", value));
     }
@@ -979,7 +979,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=84
     //% blockId=mcfunction_block_state_registry_infiniburn_bit
-    //% block="infiniburn_bit $value"
+    //% block="infiniburn_bit = $value"
     export function stateInfiniburnBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("infiniburn_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -987,7 +987,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=83
     //% blockId=mcfunction_block_state_registry_item_frame_map_bit
-    //% block="item_frame_map_bit $value"
+    //% block="item_frame_map_bit = $value"
     export function stateItemFrameMapBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("item_frame_map_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -995,7 +995,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=82
     //% blockId=mcfunction_block_state_registry_item_frame_photo_bit
-    //% block="item_frame_photo_bit $value"
+    //% block="item_frame_photo_bit = $value"
     export function stateItemFramePhotoBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("item_frame_photo_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1058,7 +1058,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=81
     //% blockId=mcfunction_block_state_registry_kelp_age
-    //% block="kelp_age $value"
+    //% block="kelp_age = $value"
     export function stateKelpAge(value: StateKelpAgeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("kelp_age", value));
     }
@@ -1101,7 +1101,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=80
     //% blockId=mcfunction_block_state_registry_liquid_depth
-    //% block="liquid_depth $value"
+    //% block="liquid_depth = $value"
     export function stateLiquidDepth(value: StateLiquidDepthValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("liquid_depth", value));
     }
@@ -1109,7 +1109,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=79
     //% blockId=mcfunction_block_state_registry_lit
-    //% block="lit $value"
+    //% block="lit = $value"
     export function stateLit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("lit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1117,7 +1117,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=78
     //% blockId=mcfunction_block_state_registry_locked
-    //% block="locked $value"
+    //% block="locked = $value"
     export function stateLocked(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("locked", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1150,7 +1150,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=77
     //% blockId=mcfunction_block_state_registry_minecraft_block_face
-    //% block="minecraft:block_face $value"
+    //% block="minecraft:block_face = $value"
     export function stateMinecraftBlockFace(value: StateMinecraftBlockFaceValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("minecraft:block_face", textMinecraftBlockFace(value)));
     }
@@ -1158,7 +1158,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=76
     //% blockId=mcfunction_block_state_registry_minecraft_connection_down
-    //% block="minecraft:connection_down $value"
+    //% block="minecraft:connection_down = $value"
     export function stateMinecraftConnectionDown(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_down", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1166,7 +1166,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=75
     //% blockId=mcfunction_block_state_registry_minecraft_connection_east
-    //% block="minecraft:connection_east $value"
+    //% block="minecraft:connection_east = $value"
     export function stateMinecraftConnectionEast(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_east", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1174,7 +1174,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=74
     //% blockId=mcfunction_block_state_registry_minecraft_connection_north
-    //% block="minecraft:connection_north $value"
+    //% block="minecraft:connection_north = $value"
     export function stateMinecraftConnectionNorth(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_north", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1182,7 +1182,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=73
     //% blockId=mcfunction_block_state_registry_minecraft_connection_south
-    //% block="minecraft:connection_south $value"
+    //% block="minecraft:connection_south = $value"
     export function stateMinecraftConnectionSouth(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_south", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1190,7 +1190,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=72
     //% blockId=mcfunction_block_state_registry_minecraft_connection_up
-    //% block="minecraft:connection_up $value"
+    //% block="minecraft:connection_up = $value"
     export function stateMinecraftConnectionUp(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_up", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1198,7 +1198,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=71
     //% blockId=mcfunction_block_state_registry_minecraft_connection_west
-    //% block="minecraft:connection_west $value"
+    //% block="minecraft:connection_west = $value"
     export function stateMinecraftConnectionWest(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_west", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1228,7 +1228,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=70
     //% blockId=mcfunction_block_state_registry_minecraft_corner
-    //% block="minecraft:corner $value"
+    //% block="minecraft:corner = $value"
     export function stateMinecraftCorner(value: StateMinecraftCornerValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("minecraft:corner", textMinecraftCorner(value)));
     }
@@ -1255,7 +1255,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=69
     //% blockId=mcfunction_block_state_registry_moisturized_amount
-    //% block="moisturized_amount $value"
+    //% block="moisturized_amount = $value"
     export function stateMoisturizedAmount(value: StateMoisturizedAmountValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("moisturized_amount", value));
     }
@@ -1394,7 +1394,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=68
     //% blockId=mcfunction_block_state_registry_multi_face_direction_bits
-    //% block="multi_face_direction_bits $value"
+    //% block="multi_face_direction_bits = $value"
     export function stateMultiFaceDirectionBits(value: StateMultiFaceDirectionBitsValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("multi_face_direction_bits", value));
     }
@@ -1402,7 +1402,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=67
     //% blockId=mcfunction_block_state_registry_natural
-    //% block="natural $value"
+    //% block="natural = $value"
     export function stateNatural(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("natural", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1410,7 +1410,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=66
     //% blockId=mcfunction_block_state_registry_occupied_bit
-    //% block="occupied_bit $value"
+    //% block="occupied_bit = $value"
     export function stateOccupiedBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("occupied_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1418,7 +1418,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=65
     //% blockId=mcfunction_block_state_registry_ominous
-    //% block="ominous $value"
+    //% block="ominous = $value"
     export function stateOminous(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("ominous", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1469,7 +1469,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=64
     //% blockId=mcfunction_block_state_registry_orientation
-    //% block="orientation $value"
+    //% block="orientation = $value"
     export function stateOrientation(value: StateOrientationValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("orientation", textOrientation(value)));
     }
@@ -1477,7 +1477,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=63
     //% blockId=mcfunction_block_state_registry_output_lit_bit
-    //% block="output_lit_bit $value"
+    //% block="output_lit_bit = $value"
     export function stateOutputLitBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("output_lit_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1485,7 +1485,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=62
     //% blockId=mcfunction_block_state_registry_output_subtract_bit
-    //% block="output_subtract_bit $value"
+    //% block="output_subtract_bit = $value"
     export function stateOutputSubtractBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("output_subtract_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1509,7 +1509,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=61
     //% blockId=mcfunction_block_state_registry_pale_moss_carpet_side_east
-    //% block="pale_moss_carpet_side_east $value"
+    //% block="pale_moss_carpet_side_east = $value"
     export function statePaleMossCarpetSideEast(value: StatePaleMossCarpetSideEastValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("pale_moss_carpet_side_east", textPaleMossCarpetSideEast(value)));
     }
@@ -1533,7 +1533,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=60
     //% blockId=mcfunction_block_state_registry_pale_moss_carpet_side_north
-    //% block="pale_moss_carpet_side_north $value"
+    //% block="pale_moss_carpet_side_north = $value"
     export function statePaleMossCarpetSideNorth(value: StatePaleMossCarpetSideNorthValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("pale_moss_carpet_side_north", textPaleMossCarpetSideNorth(value)));
     }
@@ -1557,7 +1557,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=59
     //% blockId=mcfunction_block_state_registry_pale_moss_carpet_side_south
-    //% block="pale_moss_carpet_side_south $value"
+    //% block="pale_moss_carpet_side_south = $value"
     export function statePaleMossCarpetSideSouth(value: StatePaleMossCarpetSideSouthValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("pale_moss_carpet_side_south", textPaleMossCarpetSideSouth(value)));
     }
@@ -1581,7 +1581,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=58
     //% blockId=mcfunction_block_state_registry_pale_moss_carpet_side_west
-    //% block="pale_moss_carpet_side_west $value"
+    //% block="pale_moss_carpet_side_west = $value"
     export function statePaleMossCarpetSideWest(value: StatePaleMossCarpetSideWestValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("pale_moss_carpet_side_west", textPaleMossCarpetSideWest(value)));
     }
@@ -1589,7 +1589,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=57
     //% blockId=mcfunction_block_state_registry_persistent_bit
-    //% block="persistent_bit $value"
+    //% block="persistent_bit = $value"
     export function statePersistentBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("persistent_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1613,7 +1613,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=56
     //% blockId=mcfunction_block_state_registry_portal_axis
-    //% block="portal_axis $value"
+    //% block="portal_axis = $value"
     export function statePortalAxis(value: StatePortalAxisValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("portal_axis", textPortalAxis(value)));
     }
@@ -1643,7 +1643,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=55
     //% blockId=mcfunction_block_state_registry_potent_sulfur_state
-    //% block="potent_sulfur_state $value"
+    //% block="potent_sulfur_state = $value"
     export function statePotentSulfurState(value: StatePotentSulfurStateValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("potent_sulfur_state", textPotentSulfurState(value)));
     }
@@ -1662,7 +1662,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=54
     //% blockId=mcfunction_block_state_registry_powered_shelf_type
-    //% block="powered_shelf_type $value"
+    //% block="powered_shelf_type = $value"
     export function statePoweredShelfType(value: StatePoweredShelfTypeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("powered_shelf_type", value));
     }
@@ -1683,7 +1683,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=53
     //% blockId=mcfunction_block_state_registry_propagule_stage
-    //% block="propagule_stage $value"
+    //% block="propagule_stage = $value"
     export function statePropaguleStage(value: StatePropaguleStageValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("propagule_stage", value));
     }
@@ -1691,7 +1691,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=52
     //% blockId=mcfunction_block_state_registry_rail_data_bit
-    //% block="rail_data_bit $value"
+    //% block="rail_data_bit = $value"
     export function stateRailDataBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("rail_data_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -1722,7 +1722,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=51
     //% blockId=mcfunction_block_state_registry_rail_direction
-    //% block="rail_direction $value"
+    //% block="rail_direction = $value"
     export function stateRailDirection(value: StateRailDirectionValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("rail_direction", value));
     }
@@ -1746,7 +1746,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=90
     //% blockId=mcfunction_block_state_registry_redstone_east
-    //% block="redstone_east $value"
+    //% block="redstone_east = $value"
     export function stateRedstoneEast(value: StateRedstoneEastValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("redstone_east", textRedstoneEast(value)));
     }
@@ -1770,7 +1770,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=89
     //% blockId=mcfunction_block_state_registry_redstone_north
-    //% block="redstone_north $value"
+    //% block="redstone_north = $value"
     export function stateRedstoneNorth(value: StateRedstoneNorthValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("redstone_north", textRedstoneNorth(value)));
     }
@@ -1813,7 +1813,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=88
     //% blockId=mcfunction_block_state_registry_redstone_signal
-    //% block="redstone_signal $value"
+    //% block="redstone_signal = $value"
     export function stateRedstoneSignal(value: StateRedstoneSignalValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("redstone_signal", value));
     }
@@ -1837,7 +1837,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=87
     //% blockId=mcfunction_block_state_registry_redstone_south
-    //% block="redstone_south $value"
+    //% block="redstone_south = $value"
     export function stateRedstoneSouth(value: StateRedstoneSouthValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("redstone_south", textRedstoneSouth(value)));
     }
@@ -1861,7 +1861,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=86
     //% blockId=mcfunction_block_state_registry_redstone_west
-    //% block="redstone_west $value"
+    //% block="redstone_west = $value"
     export function stateRedstoneWest(value: StateRedstoneWestValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("redstone_west", textRedstoneWest(value)));
     }
@@ -1880,7 +1880,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=85
     //% blockId=mcfunction_block_state_registry_rehydration_level
-    //% block="rehydration_level $value"
+    //% block="rehydration_level = $value"
     export function stateRehydrationLevel(value: StateRehydrationLevelValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("rehydration_level", value));
     }
@@ -1899,7 +1899,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=84
     //% blockId=mcfunction_block_state_registry_repeater_delay
-    //% block="repeater_delay $value"
+    //% block="repeater_delay = $value"
     export function stateRepeaterDelay(value: StateRepeaterDelayValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("repeater_delay", value));
     }
@@ -1920,7 +1920,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=83
     //% blockId=mcfunction_block_state_registry_respawn_anchor_charge
-    //% block="respawn_anchor_charge $value"
+    //% block="respawn_anchor_charge = $value"
     export function stateRespawnAnchorCharge(value: StateRespawnAnchorChargeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("respawn_anchor_charge", value));
     }
@@ -1939,7 +1939,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=82
     //% blockId=mcfunction_block_state_registry_rotation
-    //% block="rotation $value"
+    //% block="rotation = $value"
     export function stateRotation(value: StateRotationValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("rotation", value));
     }
@@ -1956,7 +1956,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=81
     //% blockId=mcfunction_block_state_registry_sculk_sensor_phase
-    //% block="sculk_sensor_phase $value"
+    //% block="sculk_sensor_phase = $value"
     export function stateSculkSensorPhase(value: StateSculkSensorPhaseValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("sculk_sensor_phase", value));
     }
@@ -1980,7 +1980,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="VARIANT / APPEARANCE"
     //% weight=80
     //% blockId=mcfunction_block_state_registry_sea_grass_type
-    //% block="sea_grass_type $value"
+    //% block="sea_grass_type = $value"
     export function stateSeaGrassType(value: StateSeaGrassTypeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("sea_grass_type", textSeaGrassType(value)));
     }
@@ -2007,7 +2007,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=79
     //% blockId=mcfunction_block_state_registry_stability
-    //% block="stability $value"
+    //% block="stability = $value"
     export function stateStability(value: StateStabilityValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("stability", value));
     }
@@ -2015,7 +2015,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ACTIVATION"
     //% weight=78
     //% blockId=mcfunction_block_state_registry_stability_check
-    //% block="stability_check $value"
+    //% block="stability_check = $value"
     export function stateStabilityCheck(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("stability_check", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -2048,7 +2048,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="VARIANT / APPEARANCE"
     //% weight=77
     //% blockId=mcfunction_block_state_registry_structure_block_type
-    //% block="structure_block_type $value"
+    //% block="structure_block_type = $value"
     export function stateStructureBlockType(value: StateStructureBlockTypeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("structure_block_type", textStructureBlockType(value)));
     }
@@ -2056,7 +2056,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=76
     //% blockId=mcfunction_block_state_registry_suspended_bit
-    //% block="suspended_bit $value"
+    //% block="suspended_bit = $value"
     export function stateSuspendedBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("suspended_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -2064,7 +2064,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=75
     //% blockId=mcfunction_block_state_registry_tip
-    //% block="tip $value"
+    //% block="tip = $value"
     export function stateTip(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("tip", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -2072,7 +2072,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=74
     //% blockId=mcfunction_block_state_registry_toggle_bit
-    //% block="toggle_bit $value"
+    //% block="toggle_bit = $value"
     export function stateToggleBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("toggle_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -2105,7 +2105,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=73
     //% blockId=mcfunction_block_state_registry_torch_facing_direction
-    //% block="torch_facing_direction $value"
+    //% block="torch_facing_direction = $value"
     export function stateTorchFacingDirection(value: StateTorchFacingDirectionValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("torch_facing_direction", textTorchFacingDirection(value)));
     }
@@ -2128,7 +2128,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=72
     //% blockId=mcfunction_block_state_registry_trial_spawner_state
-    //% block="trial_spawner_state $value"
+    //% block="trial_spawner_state = $value"
     export function stateTrialSpawnerState(value: StateTrialSpawnerStateValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("trial_spawner_state", value));
     }
@@ -2155,7 +2155,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=71
     //% blockId=mcfunction_block_state_registry_turtle_egg_count
-    //% block="turtle_egg_count $value"
+    //% block="turtle_egg_count = $value"
     export function stateTurtleEggCount(value: StateTurtleEggCountValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("turtle_egg_count", textTurtleEggCount(value)));
     }
@@ -2218,7 +2218,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=70
     //% blockId=mcfunction_block_state_registry_twisting_vines_age
-    //% block="twisting_vines_age $value"
+    //% block="twisting_vines_age = $value"
     export function stateTwistingVinesAge(value: StateTwistingVinesAgeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("twisting_vines_age", value));
     }
@@ -2226,7 +2226,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=69
     //% blockId=mcfunction_block_state_registry_update_bit
-    //% block="update_bit $value"
+    //% block="update_bit = $value"
     export function stateUpdateBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("update_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -2253,7 +2253,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="OTHER"
     //% weight=68
     //% blockId=mcfunction_block_state_registry_vault_state
-    //% block="vault_state $value"
+    //% block="vault_state = $value"
     export function stateVaultState(value: StateVaultStateValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("vault_state", textVaultState(value)));
     }
@@ -2296,7 +2296,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=67
     //% blockId=mcfunction_block_state_registry_vine_direction_bits
-    //% block="vine_direction_bits $value"
+    //% block="vine_direction_bits = $value"
     export function stateVineDirectionBits(value: StateVineDirectionBitsValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("vine_direction_bits", value));
     }
@@ -2320,7 +2320,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=66
     //% blockId=mcfunction_block_state_registry_wall_connection_type_east
-    //% block="wall_connection_type_east $value"
+    //% block="wall_connection_type_east = $value"
     export function stateWallConnectionTypeEast(value: StateWallConnectionTypeEastValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("wall_connection_type_east", textWallConnectionTypeEast(value)));
     }
@@ -2344,7 +2344,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=65
     //% blockId=mcfunction_block_state_registry_wall_connection_type_north
-    //% block="wall_connection_type_north $value"
+    //% block="wall_connection_type_north = $value"
     export function stateWallConnectionTypeNorth(value: StateWallConnectionTypeNorthValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("wall_connection_type_north", textWallConnectionTypeNorth(value)));
     }
@@ -2368,7 +2368,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=64
     //% blockId=mcfunction_block_state_registry_wall_connection_type_south
-    //% block="wall_connection_type_south $value"
+    //% block="wall_connection_type_south = $value"
     export function stateWallConnectionTypeSouth(value: StateWallConnectionTypeSouthValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("wall_connection_type_south", textWallConnectionTypeSouth(value)));
     }
@@ -2392,7 +2392,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=63
     //% blockId=mcfunction_block_state_registry_wall_connection_type_west
-    //% block="wall_connection_type_west $value"
+    //% block="wall_connection_type_west = $value"
     export function stateWallConnectionTypeWest(value: StateWallConnectionTypeWestValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("wall_connection_type_west", textWallConnectionTypeWest(value)));
     }
@@ -2400,7 +2400,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="STRUCTURE"
     //% weight=62
     //% blockId=mcfunction_block_state_registry_wall_post_bit
-    //% block="wall_post_bit $value"
+    //% block="wall_post_bit = $value"
     export function stateWallPostBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("wall_post_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
@@ -2463,7 +2463,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="LEVEL / GROWTH"
     //% weight=61
     //% blockId=mcfunction_block_state_registry_weeping_vines_age
-    //% block="weeping_vines_age $value"
+    //% block="weeping_vines_age = $value"
     export function stateWeepingVinesAge(value: StateWeepingVinesAgeValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("weeping_vines_age", value));
     }
@@ -2482,7 +2482,7 @@ namespace MCFunctionBlockStateLibrary {
     //% group="ORIENTATION"
     //% weight=60
     //% blockId=mcfunction_block_state_registry_weirdo_direction
-    //% block="weirdo_direction $value"
+    //% block="weirdo_direction = $value"
     export function stateWeirdoDirection(value: StateWeirdoDirectionValue): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("weirdo_direction", value));
     }

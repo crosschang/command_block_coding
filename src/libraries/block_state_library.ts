@@ -9,8 +9,8 @@
  * such as `facing_direction` and namespaced states such as
  * `minecraft:facing_direction`; namespace presence alone does not mean Add-on-only.
  */
-//% color="#58708A" weight=85 icon="\uf1b2" block="BLOCK STATE LIBRARY"
-//% groups='["ORIENTATION", "ACTIVATION", "STRUCTURE", "LEVEL / GROWTH", "VARIANT / APPEARANCE", "SPECIAL / EDUCATION", "OTHER", "CUSTOM"]'
+//% color="#58708A" weight=86 icon="\uf1b2" block="BLOCK STATES"
+//% groups='["STATE CHAIN", "ORIENTATION", "ACTIVATION", "STRUCTURE", "LEVEL / GROWTH", "VARIANT / APPEARANCE", "SPECIAL / EDUCATION", "OTHER", "CUSTOM"]'
 namespace MCFunctionBlockStateLibrary {
     export enum PillarAxis {
         //% block="x"
@@ -76,7 +76,7 @@ namespace MCFunctionBlockStateLibrary {
     }
 
     export enum LeverDirection {
-        //% block="down east-west"
+        //% block="down_east_west"
         DownEastWest = 0,
         //% block="east"
         East = 1,
@@ -86,11 +86,11 @@ namespace MCFunctionBlockStateLibrary {
         South = 3,
         //% block="north"
         North = 4,
-        //% block="up north-south"
+        //% block="up_north_south"
         UpNorthSouth = 5,
-        //% block="up east-west"
+        //% block="up_east_west"
         UpEastWest = 6,
-        //% block="down north-south"
+        //% block="down_north_south"
         DownNorthSouth = 7
     }
 
@@ -137,7 +137,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Selects the pillar's axis for blocks that support the pillar_axis state. */
     //% group="ORIENTATION" weight=100
     //% blockId=mcfunction_block_state_library_pillar_axis
-    //% block="pillar axis $axis"
+    //% block="pillar_axis = $axis"
     export function pillarAxis(axis: PillarAxis): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createStringBlockState("pillar_axis", axisText(axis))
@@ -147,7 +147,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Sets the cardinal direction state on a compatible block. */
     //% group="ORIENTATION" weight=99
     //% blockId=mcfunction_block_state_library_cardinal_direction
-    //% block="cardinal direction $direction"
+    //% block="minecraft:cardinal_direction = $direction"
     export function cardinalDirection(direction: CardinalDirection): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createStringBlockState("minecraft:cardinal_direction", cardinalText(direction))
@@ -157,7 +157,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Sets the namespaced facing-direction state of a compatible block. */
     //% group="ORIENTATION" weight=98
     //% blockId=mcfunction_block_state_library_minecraft_facing_direction
-    //% block="minecraft facing direction $direction"
+    //% block="minecraft:facing_direction = $direction"
     export function minecraftFacingDirection(direction: FacingDirectionText): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createStringBlockState("minecraft:facing_direction", facingText(direction))
@@ -167,7 +167,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Sets the numeric facing direction state of a compatible block. */
     //% group="ORIENTATION" weight=97
     //% blockId=mcfunction_block_state_library_facing_direction
-    //% block="facing direction $direction"
+    //% block="facing_direction = $direction"
     export function facingDirection(direction: FacingDirectionIndex): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createNumberBlockState("facing_direction", direction)
@@ -177,7 +177,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Sets the direction state of a compatible block. */
     //% group="ORIENTATION" weight=96
     //% blockId=mcfunction_block_state_library_direction
-    //% block="direction $direction"
+    //% block="direction = $direction"
     export function direction(direction: DirectionIndex): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createNumberBlockState("direction", direction)
@@ -187,7 +187,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies the attachment and orientation of a lever. */
     //% group="ORIENTATION" weight=95
     //% blockId=mcfunction_block_state_library_lever_direction
-    //% block="lever direction $direction"
+    //% block="lever_direction = $direction"
     export function leverDirection(direction: LeverDirection): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createStringBlockState("lever_direction", leverText(direction))
@@ -197,7 +197,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies whether a compatible door or gate is open. */
     //% group="ACTIVATION" weight=100
     //% blockId=mcfunction_block_state_library_open_bit
-    //% block="open bit $value"
+    //% block="open_bit = $value"
     export function openBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createBooleanBlockState("open_bit", MCFunctionFields.booleanLiteralValue(value))
@@ -207,7 +207,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies whether a compatible button is pressed. */
     //% group="ACTIVATION" weight=99
     //% blockId=mcfunction_block_state_library_button_pressed_bit
-    //% block="button pressed bit $value"
+    //% block="button_pressed_bit = $value"
     export function buttonPressedBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createBooleanBlockState("button_pressed_bit", MCFunctionFields.booleanLiteralValue(value))
@@ -217,7 +217,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies the powered state of a compatible block. */
     //% group="ACTIVATION" weight=98
     //% blockId=mcfunction_block_state_library_powered_bit
-    //% block="powered bit $value"
+    //% block="powered_bit = $value"
     export function poweredBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createBooleanBlockState("powered_bit", MCFunctionFields.booleanLiteralValue(value))
@@ -227,7 +227,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies the triggered state on a compatible block. */
     //% group="ACTIVATION" weight=97
     //% blockId=mcfunction_block_state_library_triggered_bit
-    //% block="triggered bit $value"
+    //% block="triggered_bit = $value"
     export function triggeredBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createBooleanBlockState("triggered_bit", MCFunctionFields.booleanLiteralValue(value))
@@ -237,7 +237,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies whether a compatible block is upside down. */
     //% group="STRUCTURE" weight=100
     //% blockId=mcfunction_block_state_library_upside_down_bit
-    //% block="upside down bit $value"
+    //% block="upside_down_bit = $value"
     export function upsideDownBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createBooleanBlockState("upside_down_bit", MCFunctionFields.booleanLiteralValue(value))
@@ -247,7 +247,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies the hinge side of a compatible door. */
     //% group="STRUCTURE" weight=99
     //% blockId=mcfunction_block_state_library_door_hinge_bit
-    //% block="door hinge bit $value"
+    //% block="door_hinge_bit = $value"
     export function doorHingeBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createBooleanBlockState("door_hinge_bit", MCFunctionFields.booleanLiteralValue(value))
@@ -257,7 +257,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies whether the block is the upper part of a compatible multi-block object. */
     //% group="STRUCTURE" weight=98
     //% blockId=mcfunction_block_state_library_upper_block_bit
-    //% block="upper block bit $value"
+    //% block="upper_block_bit = $value"
     export function upperBlockBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createBooleanBlockState("upper_block_bit", MCFunctionFields.booleanLiteralValue(value))
@@ -267,7 +267,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies whether a compatible gate is set into a wall. */
     //% group="STRUCTURE" weight=97
     //% blockId=mcfunction_block_state_library_in_wall_bit
-    //% block="in wall bit $value"
+    //% block="in_wall_bit = $value"
     export function inWallBit(value: MCFunctionFields.BooleanLiteral): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createBooleanBlockState("in_wall_bit", MCFunctionFields.booleanLiteralValue(value))
@@ -277,7 +277,7 @@ namespace MCFunctionBlockStateLibrary {
     /** Specifies the upper or lower vertical half of a compatible block. */
     //% group="STRUCTURE" weight=96
     //% blockId=mcfunction_block_state_library_vertical_half
-    //% block="vertical half $value"
+    //% block="minecraft:vertical_half = $value"
     export function verticalHalf(value: VerticalHalf): MCFunctionBlockStateFields.BlockStateEntryValue {
         return MCFunctionBlockStateFields.entry(
             MCFunctionAST.createStringBlockState(

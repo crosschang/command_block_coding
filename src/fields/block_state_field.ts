@@ -1,5 +1,4 @@
 /** MakeCode value blocks for Bedrock block_state_array syntax. */
-//% color="#58708A" weight=86 icon="\uf1b2" block="BLOCK STATES"
 namespace MCFunctionBlockStateFields {
     export class BlockStatesValue {
         states: MCFunctionAST.BlockStates;
@@ -38,6 +37,8 @@ namespace MCFunctionBlockStateFields {
     }
 
     /** End a block-state chain. */
+    //% blockNamespace=MCFunctionBlockStateLibrary
+    //% group="STATE CHAIN" weight=119
     //% blockId=mcfunction_block_states_none
     //% block="no more block states"
     export function none(): BlockStatesValue {
@@ -46,8 +47,10 @@ namespace MCFunctionBlockStateFields {
 
 
     /** Add one library/custom block-state entry to a state set. */
+    //% blockNamespace=MCFunctionBlockStateLibrary
+    //% group="STATE CHAIN" weight=120
     //% blockId=mcfunction_block_states_add
-    //% block="state $state next $next"
+    //% block="state and value $state next $next"
     //% inlineInputMode=external
     //% state.shadow="mcfunction_block_state_library_pillar_axis"
     //% next.shadow="mcfunction_block_states_none"
@@ -59,6 +62,8 @@ namespace MCFunctionBlockStateFields {
     }
 
     /** Add a string-valued block state. */
+    //% blockNamespace=MCFunctionBlockStateLibrary
+    //% group="CUSTOM" weight=90
     //% blockId=mcfunction_block_state_string
     //% block="block state $key text $value next $next"
     //% inlineInputMode=external
@@ -79,6 +84,8 @@ namespace MCFunctionBlockStateFields {
     }
 
     /** Add a numeric block state. */
+    //% blockNamespace=MCFunctionBlockStateLibrary
+    //% group="CUSTOM" weight=89
     //% blockId=mcfunction_block_state_number
     //% block="block state $key number $value next $next"
     //% inlineInputMode=external
@@ -98,6 +105,8 @@ namespace MCFunctionBlockStateFields {
     }
 
     /** Add a literal true/false block state. */
+    //% blockNamespace=MCFunctionBlockStateLibrary
+    //% group="CUSTOM" weight=88
     //% blockId=mcfunction_block_state_boolean
     //% block="block state $key boolean $value next $next"
     //% inlineInputMode=external
