@@ -13,6 +13,8 @@ if ($ExpectedVersion -and $ExpectedVersion -ne $GeneratorVersion) {
 Write-Host "Registry generator v$GeneratorVersion"
 
 $Root = Split-Path -Parent $PSScriptRoot
+# Required for the PXT Registry label sync; check before writing generated files.
+$NodeCommand = Get-Command node -CommandType Application -ErrorAction Stop
 $SourceDir = Join-Path $Root 'registry\source\bedrock'
 $DerivedDir = Join-Path $Root 'registry\derived\bedrock'
 $OutDir = Join-Path $Root 'src\libraries'
@@ -980,9 +982,7 @@ function Generate-GroupedEventLibrary(
             $Value = Quote-JsString $EventId
             $BlockWeight = 90 - ($Index % 40)
             $BlockText = $EntityLocal + ' ' + $Prefix + ' ' + $EventId
-            if ($Kind -eq 'spawn_events' -and $RecommendedSet.ContainsKey($EventId)) {
-                $BlockText = $EntityLocal + ' recommended spawn event ' + $EventId
-            }
+            # Keep recommendation metadata and ordering, not a distinct toolbox label.
             @(
                 ('    //% group="' + $GroupLabel + '"'),
                 "    //% weight=$BlockWeight",
@@ -1286,3 +1286,8 @@ if ($Changed.Count -gt 0 -and -not $Check) {
 elseif ($Changed.Count -eq 0) {
     Write-Host 'Generated Registry files are up to date.'
 }
+
+# The same scope is used for regular, audio-only and combined Registry updates.
+$LabelMode = if ($Check) { '--check' } else { '--write' }
+& $NodeCommand.Source (Join-Path $PSScriptRoot 'sync_registry_labels.cjs') $LabelMode --scope core
+if ($LASTEXITCODE -ne 0) { throw 'Core Registry locale synchronization failed.' }

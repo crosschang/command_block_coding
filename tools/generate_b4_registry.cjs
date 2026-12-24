@@ -231,3 +231,10 @@ for(const [file,expected] of plans){
 }
 console.log(`${check?'Check':'Generation'} finished: ${changes} changed; legacy registry outputs untouched.`);
 if(check && changes) process.exitCode=1;
+// --root is used for isolated candidate generation without an extension
+// manifest or locale resources. Only sync labels in the live extension.
+if(rootIndex < 0 && !(check && changes)) {
+  const {planRegistryLabels, applyRegistryLabels} = require('./sync_registry_labels.cjs');
+  const localeChanges = applyRegistryLabels(planRegistryLabels({root, scope:'b4'}),check);
+  if(check && localeChanges) process.exitCode=1;
+}

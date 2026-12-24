@@ -72,6 +72,26 @@ From the project root in a VS Code PowerShell terminal:
 
 Generated files live in `src/libraries/*_library.generated.ts` and must not be edited by hand.
 
+Core Registry generation now also synchronizes its Korean/Japanese fixed-ID
+reporter labels. Node.js is required for this local generation step (no npm
+packages are required). The B4 generator/updater synchronizes the camera/fog
+label scope separately; the isolated B4 candidate generation does not edit
+live locale files.
+
+To synchronize or check labels independently after generating reporters:
+
+```powershell
+node tools/sync_registry_labels.cjs --write
+node tools/sync_registry_labels.cjs --check
+```
+
+`--scope core` and `--scope b4` limit the operation to one generator's
+managed namespaces. The ordinary Registry, audio, B4, and combined updater
+flows run the matching synchronization when they generate reporters. A
+check-only or skip-generate operation does not write translations. The tool
+uses the registered PXT `*-strings.json` files; do not add individual
+generated translations by hand.
+
 ## Update for a Minecraft release
 
 Check upstream changes without modifying the project:
@@ -277,6 +297,12 @@ recommendedEvents
 This preserves the previous evidence-backed spawn-oriented subset as an authoring hint while
 making every owner event available to SUMMON authoring.
 
+Toolbox display now uses a single `spawn event` label for every owner event
+(also Korean `스폰 이벤트` and Japanese `スポーンイベント`). It does not require
+any event to be supplied to SUMMON. The evidence-backed recommendation metadata,
+ordering/weights and validation policy remain unchanged; only the visible
+distinction `recommended spawn event` has been removed.
+
 Validation policy:
 
 ```text
@@ -311,3 +337,36 @@ For an official Mojang update, preserve the prior Registry snapshot under `regis
 ### 0.0.41 Sound / Music observations
 
 The starter Sound Registry adds `record.cat` and the starter Music Registry adds `record.11` based on 2026-10-12 Minecraft Education listening reports. These entries carry `verifiedBy` metadata and are **not** labeled as all-version official catalog support. `update_audio_registry.ps1 -Apply` preserves those annotated runtime observations if missing from an upstream download, while the authoritative Mojang catalog is still fetched and validated separately.
+
+
+## Registry labels (2026-12-24)
+
+- Fixed reporter labels use the exact returned command ID. Translate only the
+  type prefix in Korean/Japanese, for example `블록 minecraft:stone`,
+  `효과 speed`, `마법 부여 sharpness`, and `안개 minecraft:fog_default`.
+  The English source block label and original reporter function/block ID
+  remain stable, except for removing the visible spawn-event recommendation
+  prefix. Owner-scoped events retain their owner tokens.
+- All 7,404 current fixed-ID reporters in 14 prefixed categories receive
+  Korean/Japanese labels (core 7,316; B4 camera/fog 88). The two generated
+  direct event inputs also receive labels. The 722 visible animation/controller
+  IDs are already self-identifying and keep their original labels. The 126
+  block-state reporters, their literal values and localized explanatory
+  glosses, shared Boolean inputs, and existing JSDoc are not reworked.
+- `sync_registry_labels.cjs` checks the exact ID in each generated reporter's
+  return expression, preserves hand-authored translations in its namespaces,
+  removes stale generated function labels there, and does not modify other
+  categories, groups, parameter strings, or JSDoc. Newly generated reporters
+  get matching labels automatically. In the B4 update path both locale edits
+  are planned against staged candidate reporters before updating live files.
+- Current label files are about 778 KB (Korean) and 811 KB (Japanese), together
+  about 1.40 MB larger than before. This is uncompressed JSON size, not actual
+  editor memory or download time. Actual Education MakeCode load latency,
+  toolbox rendering/search and JS-to-Blocks round trip remain a QA gate.
+- The 8,126 fixed-ID reporters' individual help/tooltip localization is a
+  separate scope; the currently existing help files are unchanged.
+
+Development checks: `node tools/sync_registry_labels.cjs --check` and
+`node tests/dev/registry_label_regression.cjs` (the latter requires TypeScript
+available to Node) verify exact IDs, full label coverage, candidate additions
+and stale-label removal, mismatch rejection and scope preservation.

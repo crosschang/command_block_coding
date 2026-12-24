@@ -6,11 +6,16 @@ const sourceRoot=path.resolve(__dirname,'..');
 const fixture=path.join(__dirname,'fixtures');
 const jsons=['camera_presets','animations','animation_controllers','fogs'];
 const generated=['camera_preset','animation','fog'];
+const localeFiles=['ko','ja'].map(lang=>'_locales/'+lang+'/command_block_coding-strings.json');
 function hash(file){return crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');}
 function fresh({copyOwnerLinks=false,copyFogMedia=false}={}){
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'b4-reg-'));
  for(const part of ['tools','src/libraries','registry/source/bedrock'])fs.mkdirSync(path.join(dir,part),{recursive:true});
- for(const name of ['generate_b4_registry.cjs','update_b4_registry.cjs'])fs.copyFileSync(path.join(sourceRoot,'tools',name),path.join(dir,'tools',name));
+ for(const name of ['generate_b4_registry.cjs','update_b4_registry.cjs','sync_registry_labels.cjs'])fs.copyFileSync(path.join(sourceRoot,'tools',name),path.join(dir,'tools',name));
+ // The live B4 generator/updater now also synchronizes its own PXT labels.
+ for(const rel of ['pxt.json',...localeFiles,'src/libraries/camera_preset_library.ts','src/libraries/fog_library.ts']){
+   const to=path.join(dir,rel);fs.mkdirSync(path.dirname(to),{recursive:true});fs.copyFileSync(path.join(sourceRoot,rel),to);
+ }
  for(const name of jsons)fs.copyFileSync(path.join(sourceRoot,'registry/source/bedrock',name+'.json'),path.join(dir,'registry/source/bedrock',name+'.json'));
  for(const name of generated)fs.copyFileSync(path.join(sourceRoot,'src/libraries',name+'_library.generated.ts'),path.join(dir,'src/libraries',name+'_library.generated.ts'));
  // The generated animation reporters depend on official owner links once populated.
@@ -39,9 +44,11 @@ function cleanup(dir){fs.rmSync(dir,{recursive:true,force:true});}
 test('B4 generator reproduces current reporters byte for byte and never alters legacy output',()=>{
  const dir=fresh({copyOwnerLinks:true,copyFogMedia:true});try{
   const before=generated.map(n=>hash(path.join(dir,'src/libraries',n+'_library.generated.ts')));
+  const labelsBefore=localeFiles.map(rel=>hash(path.join(dir,rel)));
   const p=run(dir,'generate_b4_registry.cjs',['--check']);assert.equal(p.status,0,p.stderr+p.stdout);
   const gen=run(dir,'generate_b4_registry.cjs');assert.equal(gen.status,0,gen.stderr+p.stdout);
   assert.deepEqual(generated.map(n=>hash(path.join(dir,'src/libraries',n+'_library.generated.ts'))),before);
+  assert.deepEqual(localeFiles.map(rel=>hash(path.join(dir,rel))),labelsBefore);
   assert.equal(fs.readFileSync(path.join(dir,'src/libraries','legacy_library.generated.ts'),'utf8'),'// LEGACY SENTINEL\n');
  }finally{cleanup(dir);}
 });
@@ -329,4 +336,33 @@ test('FOG 80-plus IDs are preserved and new media info never deletes older ID me
   for(const id of catalog.items)assert.ok(next.includes(id),`Existing FOG lost: ${id}`);
   assert.equal(run(dir,'generate_b4_registry.cjs',['--check']).status,0);
  }finally{cleanup(dir);}
+});
+
+
+test('B4 updater stages and synchronizes only its own localized fixed-ID labels',()=>{
+ const dir=fresh(),newFixture=fs.mkdtempSync(path.join(os.tmpdir(),'b4-locale-fixture-'));
+ try{
+  fs.copyFileSync(path.join(fixture,'camera.md'),path.join(newFixture,'camera.md'));
+  const fogs=JSON.parse(fs.readFileSync(path.join(fixture,'fogs.json'),'utf8'));
+  fogs.push({'minecraft:fog_settings':{description:{identifier:'minecraft:fog_locale_fixture'}}});
+  fs.writeFileSync(path.join(newFixture,'fogs.json'),JSON.stringify(fogs));
+  const snapshots=localeFiles.map(rel=>JSON.parse(fs.readFileSync(path.join(dir,rel),'utf8')));
+  const before=localeFiles.map(rel=>hash(path.join(dir,rel)));
+  const args=['--fixtures',newFixture,'--skip-official-animations'];
+  let p=run(dir,'update_b4_registry.cjs',args);assert.equal(p.status,0,p.stderr+p.stdout);
+  assert.deepEqual(localeFiles.map(rel=>hash(path.join(dir,rel))),before);
+  p=run(dir,'update_b4_registry.cjs',['--apply',...args]);assert.equal(p.status,0,p.stderr+p.stdout);
+  for(const [i,rel] of localeFiles.entries()){
+   const table=JSON.parse(fs.readFileSync(path.join(dir,rel),'utf8'));
+   const added='MCFunctionFogLibrary.fogLocaleFixture|block';
+   assert.equal(table[added],(i===0?'안개':'フォグ')+' minecraft:fog_locale_fixture');
+   const changes=[...new Set([...Object.keys(table),...Object.keys(snapshots[i])])].filter(k=>table[k]!==snapshots[i][k]);
+   assert(changes.includes(added));
+   assert(changes.every(k=>/^MCFunction(?:Fog|CameraPreset)Library\./.test(k)),'B4 must not touch legacy labels');
+  }
+  p=run(dir,'generate_b4_registry.cjs',['--check']);assert.equal(p.status,0,p.stderr+p.stdout);
+  const synchronized=localeFiles.map(rel=>hash(path.join(dir,rel)));
+  p=run(dir,'update_b4_registry.cjs',['--apply',...args]);assert.equal(p.status,0,p.stderr+p.stdout);
+  assert.deepEqual(localeFiles.map(rel=>hash(path.join(dir,rel))),synchronized);
+ }finally{cleanup(dir);cleanup(newFixture);}
 });

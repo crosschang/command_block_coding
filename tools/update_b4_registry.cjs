@@ -5,6 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const os=require('node:os');
 const { spawnSync }=require('node:child_process');
+const {planRegistryLabels, applyRegistryLabels}=require('./sync_registry_labels.cjs');
 const root=path.resolve(__dirname,'..');
 const sourceDir=path.join(root,'registry/source/bedrock');
 const argv=process.argv.slice(2);
@@ -301,6 +302,9 @@ async function main(){
    else if(fs.existsSync(fogMediaTarget))fs.copyFileSync(fogMediaTarget,stageFogMedia);
    const validate=spawnSync(process.execPath,[path.join(__dirname,'generate_b4_registry.cjs'),'--root',stagingRoot],{encoding:'utf8'});
    if(validate.status!==0)throw Error('Generated reporter validation failed: '+(validate.stderr||validate.stdout));
+   // Validate candidate B4 locale edits before updating any live snapshot.
+   // --skip-generate leaves reporters and their locale entries unchanged.
+   const labelPlan=skipGenerate?null:planRegistryLabels({root,scope:'b4',generatedRoot:stagingRoot});
    for(const [file,json] of next){
      if(file==='@ownerLinks'||file==='@fogMedia'){
        const target=file==='@ownerLinks'?ownerTarget:fogMediaTarget;
@@ -325,6 +329,7 @@ async function main(){
        fs.copyFileSync(path.join(stageOut,file),target);
        console.log('GENERATED '+path.relative(root,target));
      }
+     applyRegistryLabels(labelPlan);
    }
  }finally{fs.rmSync(stagingRoot,{recursive:true,force:true});}
  console.log('B4 update complete; legacy registry sources/scripts were not touched. Review git diff.');
