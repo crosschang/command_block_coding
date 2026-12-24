@@ -1,0 +1,84 @@
+{
+  "targetVersion": "2.2.14",
+  "sourceUrl": "https://cdn.makecode.com/blob/8409769c048943ae2666f2308ee25f13491a425c/target.js",
+  "sourceSha256": "4cf3cf8d31a789562a30a235b3fa71149b48f4a59f73613d7e1446dbf8515081",
+  "entries": [
+    {
+      "kind": "item",
+      "enumMember": "Item.IronShovel",
+      "symbol": "IRON_SHOVEL",
+      "value": 256,
+      "commandId": "minecraft:iron_shovel"
+    },
+    {
+      "kind": "item",
+      "enumMember": "Item.Diamond",
+      "symbol": "DIAMOND",
+      "value": 264,
+      "commandId": "minecraft:diamond"
+    },
+    {
+      "kind": "item",
+      "enumMember": "Item.NetheriteSword",
+      "symbol": "NETHERITE_SWORD",
+      "value": 798,
+      "commandId": "minecraft:netherite_sword"
+    },
+    {
+      "kind": "block",
+      "enumMember": "Block.Grass",
+      "symbol": "GRASS",
+      "value": 2,
+      "commandId": "minecraft:grass_block"
+    },
+    {
+      "kind": "block",
+      "enumMember": "Block.Stone",
+      "symbol": "STONE",
+      "value": 1,
+      "commandId": "minecraft:stone"
+    },
+    {
+      "kind": "block",
+      "enumMember": "Block.StickyPiston",
+      "symbol": "STICKY_PISTON",
+      "value": 29,
+      "commandId": "minecraft:sticky_piston"
+    },
+    {
+      "kind": "animal",
+      "enumMember": "AnimalMob.Chicken",
+      "symbol": "CHICKEN",
+      "value": 10,
+      "commandId": "minecraft:chicken"
+    },
+    {
+      "kind": "animal",
+      "enumMember": "AnimalMob.Pig",
+      "symbol": "PIG",
+      "value": 12,
+      "commandId": "minecraft:pig"
+    },
+    {
+      "kind": "animal",
+      "enumMember": "AnimalMob.CopperGolem",
+      "symbol": "COPPER_GOLEM",
+      "value": 147,
+      "commandId": "minecraft:copper_golem"
+    },
+    {
+      "kind": "monster",
+      "enumMember": "MonsterMob.Zombie",
+      "symbol": "ZOMBIE",
+      "value": 32,
+      "commandId": "minecraft:zombie"
+    },
+    {
+      "kind": "monster",
+      "enumMember": "MonsterMob.Skeleton",
+      "symbol": "SKELETON",
+      "value": 34,
+      "commandId": "minecraft:skeleton"
+    }
+  ]
+}

@@ -88,6 +88,8 @@
         "src/compiler/compiler.ts",
         "src/parser/mcfunction_parser.ts",
         "src/registry/registry_lookup.generated.ts",
+        "src/registry/makecode_native_pilot.generated.ts",
+        "src/registry/makecode_native_pilot.ts",
         "src/registry/block_state_registry.generated.ts",
         "src/registry/entity_event_registry.generated.ts",
         "src/validator/validator.ts",
