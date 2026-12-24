@@ -1,9 +1,11 @@
 # MakeCode 기본 선택 블록 → 커맨드 ID 변환 시험판
 
+> **과거 시험판 기록.** 후속 매핑과 현재 QA는 [MAKECODE_NATIVE_ID_CATALOG_KO.md](MAKECODE_NATIVE_ID_CATALOG_KO.md)를 참조한다. 아래 11개 매핑 및 미등록 GRANITE 시험은 당시 0.0.39 소스 기준이다. 후속 매핑에서는 GRANITE가 지원되므로 아래의 기존 오류 시험을 그대로 사용하지 않는다.
+
 - 기록일: 2026-12-24
 - Extension: `command_block_coding` (기존 `pxt.json.version` 0.0.39 유지)
 - 시험 대상 Minecraft Education MakeCode target: **2.2.14** (PXT 13.2.21)
-- 상태: 대표 매핑 구현 및 정적/모의 검증 완료, **실게임 및 MakeCode 블록 변환 QA 대기**
+- 상태: 대표 매핑 구현 및 정적/모의 검증 완료. 이후 0.0.40에서 사용자 제공 MakeCode UI 및 JS↔Blocks 검증 결과 4종 PASS, **실제 명령 실행은 미검증**.
 - 전체 Registry 도움말 누락은 별도 [백로그](REGISTRY_BLOCK_HELP_BACKLOG_KO.md) 유지.
 
 ## 1. 목표와 범위
@@ -86,3 +88,17 @@ player.onChat("native_unmapped", function () {
 ```
 
 위 코드는 시험 제안이다. 게임에서 수행한 JavaScript/Blocks 결과가 아니며, 소환 시험은 다른 플레이어와 떨어진 안전한 QA 구역에서 수행한다. `native_unmapped`은 실제 설치가 일어나면 FAIL이다.
+
+## 5. 사용자 제공 QA 결과 (2026-12-24)
+
+기존 UsedThis의 확장 갱신 및 화면 검증 후 전달받은 QA 결과를 기록한다. 이미지 제공 결과이며 이 개발 대화에서 직접 게임을 조작한 결과는 아니다.
+
+| 항목 | 결과 | 확인 내용 |
+|---|---|---|
+| ID 카테고리 및 선택기 위치 | PASS | 아이템 / 엔티티 / 블록 ID, 선택기 4종 Registry 위 표시 |
+| 이미지 및 연결 | PASS | BREAD → GIVE, PIG·CREEPER → SUMMON, SAND → SETBLOCK |
+| JavaScript ↔ Blocks | PASS | BREAD·PIG·CREEPER·SAND 보존, JS에서 COOKIE로 변경 시 쿠키 표시 |
+| 기존 코드 보존 | PASS | 임시 시험 제거, 빈 시작하면 블록 복원, 기존 run 이벤트와 원래 두 블록 최종 확인 |
+| 실제 명령 실행 | 미검증 | 실제 커맨드는 실행하지 않음 |
+
+당시 PIG를 제외한 위 대표 QA 선택값은 11개 변환표에 없었으므로 UI 연결·값 유지 PASS를 문자열 매핑/게임 실행 PASS로 확대하지 않는다.

@@ -9,7 +9,9 @@ const root = path.resolve(__dirname, '../..');
 const read = p => fs.readFileSync(path.join(root,p),'utf8');
 const json = p => JSON.parse(read(p));
 const manifest = json('pxt.json');
-const data = json('registry/source/makecode/native_id_pilot_2.2.14.json');
+const data = json('registry/source/makecode/native_ids_2.2.14.json');
+const mapped = data.entries.filter(e=>e.status==='mapped');
+const pending = data.entries.filter(e=>e.status==='pending');
 const specs = {
     item:['Item','fromMakeCodeItem','minecraftItem','blocks.item'],
     block:['Block','fromMakeCodeBlock','minecraftBlock','blocks.block'],
@@ -79,7 +81,7 @@ const get=(kind,value)=>{
     const [lib,fn]=specs[kind];
     return context['MCFunction'+lib+'Library'][fn](value);
 };
-for(const e of data.entries){
+for(const e of mapped){
     assert.equal(R.lookup(e.kind,e.value),e.commandId);
     const result=get(e.kind,e.value);
     let expected;
@@ -96,8 +98,17 @@ for(const e of data.entries){
     assert.equal(executed.at(-1),expected);
     assert.deepEqual(captured.at(-1),[]);
 }
-assert.equal(executed.length,11);
-const invalidCases=[['item',99999],['block',65537],['animal',148],['monster',147]];
+assert.equal(executed.length,mapped.length);
+// QA-selected values now map even though the first UI test intentionally did not execute them.
+for(const [kind,symbol,id] of [
+    ['item','BREAD','minecraft:bread'],['item','COOKIE','minecraft:cookie'],
+    ['animal','PIG','minecraft:pig'],['monster','CREEPER','minecraft:creeper'],
+    ['block','SAND','minecraft:sand'],['block','GRANITE','minecraft:granite']
+]){
+    const e=data.entries.find(e=>e.kind===kind&&e.symbol===symbol);
+    assert(e && e.commandId===id && R.lookup(kind,e.value)===id,symbol);
+}
+const invalidCases=[...pending.map(e=>[e.kind,e.value]),['item',999999999],['block',999999999],['animal',999999999],['monster',999999999]];
 for(const [kind,value] of invalidCases){
     assert.equal(R.lookup(kind,value),'');
     const result=get(kind,value);
@@ -115,8 +126,9 @@ for(const [kind,value] of invalidCases){
     assert.equal(executed.length,prev);
     assert(notices.at(-1).includes('NATIVE_ID_UNMAPPED'));
 }
-assert.equal(R.lookup('item',1),'');assert.equal(R.lookup('block',264),'');
+assert.equal(R.lookup('unknown',1),'');
+assert.equal(R.lookup('item',1),'');
 assert.equal(context.MCFunctionItemLibrary.custom('lesson:custom'),'lesson:custom');
 assert.equal(context.MCFunctionBlockLibrary.custom('lesson:custom').blockId,'lesson:custom');
 assert.equal(context.MCFunctionEntityLibrary.custom('lesson:custom').entityId,'lesson:custom');
-console.log('PASS: 11 IDs, GIVE/SETBLOCK/SUMMON mocked routes, 4 unmapped cases, optional CLEAR guard, custom IDs.');
+console.log('PASS: '+mapped.length+' mapped IDs, GIVE/SETBLOCK/SUMMON mocked routes, '+invalidCases.length+' unmapped cases, optional CLEAR guard, custom IDs.');
