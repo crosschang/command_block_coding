@@ -18,6 +18,8 @@ const specs = {
 };
 for (const [kind,[library,fn,shadow]] of Object.entries(specs)) {
     const src = read('src/libraries/'+library.toLowerCase()+'_library.ts');
+    const groups = JSON.parse(src.match(/groups='([^']+)'/)[1]);
+    assert.deepEqual(groups, ['Direct Input', 'MakeCode', 'Registry'], library + ' toolbox group order');
     assert(src.includes('blockId=mcfunction_native_'+kind+'_id'));
     assert(src.includes('value.shadow="'+shadow+'"'));
     assert(src.includes('function '+fn+'(value: number)'));

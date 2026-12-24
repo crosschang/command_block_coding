@@ -17,7 +17,7 @@
 | ENTITY ID | MakeCode 동물 ID | `minecraftAnimal` / `mobs.animal` | EntityValue |
 | ENTITY ID | MakeCode 몬스터 ID | `minecraftMonster` / `mobs.monster` | EntityValue |
 
-각 카테고리의 새 **MakeCode** 그룹에 표시한다. 한국어·영어·일본어 블록 설명을 제공한다. 기본 선택기의 첫 항목(IRON_SHOVEL, GRASS, CHICKEN, ZOMBIE)도 변환표에 포함했다. 실제 기본 그림과 선택기 렌더링은 QA에서 확인한다.
+각 카테고리에서 **직접 입력 → MakeCode → Registry** 순서로 표시하도록 그룹 순서를 지정한다. 긴 Registry 목록 아래에서 기본 선택기를 찾을 필요가 없도록 MakeCode 그룹을 Registry 앞에 배치한다. 한국어·영어·일본어 블록 설명을 제공한다. 기본 선택기의 첫 항목(IRON_SHOVEL, GRASS, CHICKEN, ZOMBIE)도 변환표에 포함했다. 실제 기본 그림과 선택기 렌더링은 QA에서 확인한다.
 
 ## 2. 매핑 원본
 
