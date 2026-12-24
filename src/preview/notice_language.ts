@@ -23,6 +23,11 @@ namespace MCFunctionNotice {
         return korean;
     }
 
+    /** Select a translated diagnostic without changing the recorded canonical message. */
+    export function diagnosticText(message: string, korean?: string, japanese?: string): string {
+        return text(korean || message, message, japanese || message);
+    }
+
     export function format(template: string, args: string[]): string {
         let result = "";
         for (let index = 0; index < template.length; index++) {

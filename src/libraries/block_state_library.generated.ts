@@ -1,7 +1,8 @@
 /**
  * AUTO-GENERATED FILE. DO NOT EDIT BY HAND.
  *
- * Source: registry/source/bedrock/block_states.json
+ * Sources: registry/source/bedrock/block_states.json, blocks.json
+ * and registry/derived/bedrock/block_state_usage.json (help examples)
  * Generator: tools/generate_registry.ps1
  *
  * Adds typed reporters for vanilla Block States not already covered by the
@@ -10,6 +11,7 @@
 
 namespace MCFunctionBlockStateLibrary {
 
+    /** Block state active. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:sculk_shrieker. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=90
     //% blockId=mcfunction_block_state_registry_active
@@ -53,6 +55,7 @@ namespace MCFunctionBlockStateLibrary {
         V15 = 15,
     }
 
+    /** Block state age. Bedrock Registry values: 0..15 (integers). Example block IDs (9 listed): minecraft:cactus, minecraft:chorus_flower, minecraft:cocoa. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=89
     //% blockId=mcfunction_block_state_registry_age
@@ -61,6 +64,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("age", value));
     }
 
+    /** Block state age_bit. Bedrock Registry values: false, true. Example block IDs (11 listed): minecraft:oak_sapling, minecraft:acacia_sapling, minecraft:bamboo. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=88
     //% blockId=mcfunction_block_state_registry_age_bit
@@ -69,6 +73,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("age_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state attached_bit. Bedrock Registry values: false, true. Example block IDs (16 listed): minecraft:oak_hanging_sign, minecraft:acacia_hanging_sign, minecraft:bamboo_hanging_sign. Verify Education version support. */
     //% group="OTHER"
     //% weight=87
     //% blockId=mcfunction_block_state_registry_attached_bit
@@ -96,6 +101,7 @@ namespace MCFunctionBlockStateLibrary {
         return "standing";
     }
 
+    /** Block state attachment. Bedrock Registry values: standing, hanging, side, multiple. Example block IDs (2 listed): minecraft:bell, minecraft:grindstone. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=86
     //% blockId=mcfunction_block_state_registry_attachment
@@ -120,6 +126,7 @@ namespace MCFunctionBlockStateLibrary {
         return "no_leaves";
     }
 
+    /** Block state bamboo_leaf_size. Bedrock Registry values: no_leaves, small_leaves, large_leaves. Example block IDs (1 listed): minecraft:bamboo. Verify Education version support. */
     //% group="OTHER"
     //% weight=85
     //% blockId=mcfunction_block_state_registry_bamboo_leaf_size
@@ -141,6 +148,7 @@ namespace MCFunctionBlockStateLibrary {
         return "thin";
     }
 
+    /** Block state bamboo_stalk_thickness. Bedrock Registry values: thin, thick. Example block IDs (1 listed): minecraft:bamboo. Verify Education version support. */
     //% group="VARIANT / APPEARANCE"
     //% weight=84
     //% blockId=mcfunction_block_state_registry_bamboo_stalk_thickness
@@ -149,6 +157,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("bamboo_stalk_thickness", textBambooStalkThickness(value)));
     }
 
+    /** Block state big_dripleaf_head. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:big_dripleaf. Verify Education version support. */
     //% group="OTHER"
     //% weight=83
     //% blockId=mcfunction_block_state_registry_big_dripleaf_head
@@ -176,6 +185,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state big_dripleaf_tilt. Bedrock Registry values: none, unstable, partial_tilt, full_tilt. Example block IDs (1 listed): minecraft:big_dripleaf. Verify Education version support. */
     //% group="OTHER"
     //% weight=82
     //% blockId=mcfunction_block_state_registry_big_dripleaf_tilt
@@ -201,6 +211,7 @@ namespace MCFunctionBlockStateLibrary {
         V6 = 6,
     }
 
+    /** Block state bite_counter. Bedrock Registry values: 0..6 (integers). Example block IDs (1 listed): minecraft:cake. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=81
     //% blockId=mcfunction_block_state_registry_bite_counter
@@ -209,6 +220,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("bite_counter", value));
     }
 
+    /** Block state bloom. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:sculk_catalyst. Verify Education version support. */
     //% group="OTHER"
     //% weight=80
     //% blockId=mcfunction_block_state_registry_bloom
@@ -348,6 +360,7 @@ namespace MCFunctionBlockStateLibrary {
         V63 = 63,
     }
 
+    /** Block state books_stored. Bedrock Registry values: 0..63 (integers). Example block IDs (1 listed): minecraft:chiseled_bookshelf. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=79
     //% blockId=mcfunction_block_state_registry_books_stored
@@ -356,6 +369,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("books_stored", value));
     }
 
+    /** Block state bottom. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:scaffolding. Verify Education version support. */
     //% group="OTHER"
     //% weight=78
     //% blockId=mcfunction_block_state_registry_bottom
@@ -364,6 +378,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("bottom", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state brewing_stand_slot_a_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:brewing_stand. Verify Education version support. */
     //% group="OTHER"
     //% weight=77
     //% blockId=mcfunction_block_state_registry_brewing_stand_slot_a_bit
@@ -372,6 +387,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("brewing_stand_slot_a_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state brewing_stand_slot_b_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:brewing_stand. Verify Education version support. */
     //% group="OTHER"
     //% weight=76
     //% blockId=mcfunction_block_state_registry_brewing_stand_slot_b_bit
@@ -380,6 +396,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("brewing_stand_slot_b_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state brewing_stand_slot_c_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:brewing_stand. Verify Education version support. */
     //% group="OTHER"
     //% weight=75
     //% blockId=mcfunction_block_state_registry_brewing_stand_slot_c_bit
@@ -399,6 +416,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state brushed_progress. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (2 listed): minecraft:suspicious_gravel, minecraft:suspicious_sand. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=74
     //% blockId=mcfunction_block_state_registry_brushed_progress
@@ -407,6 +425,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("brushed_progress", value));
     }
 
+    /** Block state can_summon. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:sculk_shrieker. Verify Education version support. */
     //% group="OTHER"
     //% weight=73
     //% blockId=mcfunction_block_state_registry_can_summon
@@ -426,6 +445,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state candles. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (17 listed): minecraft:black_candle, minecraft:blue_candle, minecraft:brown_candle. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=72
     //% blockId=mcfunction_block_state_registry_candles
@@ -450,6 +470,7 @@ namespace MCFunctionBlockStateLibrary {
         return "water";
     }
 
+    /** Block state cauldron_liquid. Bedrock Registry values: water, lava, powder_snow. Example block IDs (1 listed): minecraft:cauldron. Verify Education version support. */
     //% group="OTHER"
     //% weight=71
     //% blockId=mcfunction_block_state_registry_cauldron_liquid
@@ -469,6 +490,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state cluster_count. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (1 listed): minecraft:sea_pickle. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=70
     //% blockId=mcfunction_block_state_registry_cluster_count
@@ -498,6 +520,7 @@ namespace MCFunctionBlockStateLibrary {
         V8 = 8,
     }
 
+    /** Block state composter_fill_level. Bedrock Registry values: 0..8 (integers). Example block IDs (1 listed): minecraft:composter. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=69
     //% blockId=mcfunction_block_state_registry_composter_fill_level
@@ -506,6 +529,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("composter_fill_level", value));
     }
 
+    /** Block state conditional_bit. Bedrock Registry values: false, true. Example block IDs (3 listed): minecraft:chain_command_block, minecraft:command_block, minecraft:repeating_command_block. Verify Education version support. */
     //% group="OTHER"
     //% weight=68
     //% blockId=mcfunction_block_state_registry_conditional_bit
@@ -525,6 +549,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state coral_direction. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (10 listed): minecraft:brain_coral_wall_fan, minecraft:bubble_coral_wall_fan, minecraft:dead_brain_coral_wall_fan. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=67
     //% blockId=mcfunction_block_state_registry_coral_direction
@@ -540,6 +565,7 @@ namespace MCFunctionBlockStateLibrary {
         V1 = 1,
     }
 
+    /** Block state coral_fan_direction. Bedrock Registry values: 0, 1. Example block IDs (10 listed): minecraft:brain_coral_fan, minecraft:bubble_coral_fan, minecraft:dead_brain_coral_fan. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=66
     //% blockId=mcfunction_block_state_registry_coral_fan_direction
@@ -548,6 +574,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("coral_fan_direction", value));
     }
 
+    /** Block state covered_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:snow_layer. Verify Education version support. */
     //% group="OTHER"
     //% weight=65
     //% blockId=mcfunction_block_state_registry_covered_bit
@@ -572,6 +599,7 @@ namespace MCFunctionBlockStateLibrary {
         return "no_cracks";
     }
 
+    /** Block state cracked_state. Bedrock Registry values: no_cracks, cracked, max_cracked. Example block IDs (2 listed): minecraft:sniffer_egg, minecraft:turtle_egg. Verify Education version support. */
     //% group="OTHER"
     //% weight=64
     //% blockId=mcfunction_block_state_registry_cracked_state
@@ -580,6 +608,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("cracked_state", textCrackedState(value)));
     }
 
+    /** Block state crafting. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:crafter. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=63
     //% blockId=mcfunction_block_state_registry_crafting
@@ -604,6 +633,7 @@ namespace MCFunctionBlockStateLibrary {
         return "uprooted";
     }
 
+    /** Block state creaking_heart_state. Bedrock Registry values: uprooted, dormant, awake. Example block IDs (1 listed): minecraft:creaking_heart. Verify Education version support. */
     //% group="OTHER"
     //% weight=62
     //% blockId=mcfunction_block_state_registry_creaking_heart_state
@@ -612,6 +642,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("creaking_heart_state", textCreakingHeartState(value)));
     }
 
+    /** Block state dead_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:sea_pickle. Verify Education version support. */
     //% group="OTHER"
     //% weight=61
     //% blockId=mcfunction_block_state_registry_dead_bit
@@ -631,6 +662,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state deprecated. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (2 listed): minecraft:bone_block, minecraft:hay_block. Verify Education version support. */
     //% group="SPECIAL / EDUCATION"
     //% weight=60
     //% blockId=mcfunction_block_state_registry_deprecated
@@ -639,6 +671,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("deprecated", value));
     }
 
+    /** Block state disarmed_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:trip_wire. Verify Education version support. */
     //% group="OTHER"
     //% weight=59
     //% blockId=mcfunction_block_state_registry_disarmed_bit
@@ -647,6 +680,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("disarmed_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state drag_down. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:bubble_column. Verify Education version support. */
     //% group="OTHER"
     //% weight=58
     //% blockId=mcfunction_block_state_registry_drag_down
@@ -677,6 +711,7 @@ namespace MCFunctionBlockStateLibrary {
         return "tip";
     }
 
+    /** Block state dripstone_thickness. Bedrock Registry values: tip, frustum, middle, base, merge. Example block IDs (3 listed): minecraft:pointed_dripstone, minecraft:sulfur_spike, minecraft:icicle. Verify Education version support. */
     //% group="VARIANT / APPEARANCE"
     //% weight=57
     //% blockId=mcfunction_block_state_registry_dripstone_thickness
@@ -685,6 +720,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("dripstone_thickness", textDripstoneThickness(value)));
     }
 
+    /** Block state end_portal_eye_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:end_portal_frame. Verify Education version support. */
     //% group="OTHER"
     //% weight=56
     //% blockId=mcfunction_block_state_registry_end_portal_eye_bit
@@ -693,6 +729,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("end_portal_eye_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state explode_bit. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:tnt, minecraft:underwater_tnt. Verify Education version support. */
     //% group="OTHER"
     //% weight=55
     //% blockId=mcfunction_block_state_registry_explode_bit
@@ -701,6 +738,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("explode_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state extinguished. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:campfire, minecraft:soul_campfire. Verify Education version support. */
     //% group="OTHER"
     //% weight=54
     //% blockId=mcfunction_block_state_registry_extinguished
@@ -726,6 +764,7 @@ namespace MCFunctionBlockStateLibrary {
         V6 = 6,
     }
 
+    /** Block state fill_level. Bedrock Registry values: 0..6 (integers). Example block IDs (1 listed): minecraft:cauldron. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=53
     //% blockId=mcfunction_block_state_registry_fill_level
@@ -769,6 +808,7 @@ namespace MCFunctionBlockStateLibrary {
         V15 = 15,
     }
 
+    /** Block state ground_sign_direction. Bedrock Registry values: 0..15 (integers). Example block IDs (27 listed): minecraft:oak_hanging_sign, minecraft:acacia_hanging_sign, minecraft:acacia_standing_sign. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=52
     //% blockId=mcfunction_block_state_registry_ground_sign_direction
@@ -832,6 +872,7 @@ namespace MCFunctionBlockStateLibrary {
         V25 = 25,
     }
 
+    /** Block state growing_plant_age. Bedrock Registry values: 0..25 (integers). Example block IDs (3 listed): minecraft:cave_vines, minecraft:cave_vines_body_with_berries, minecraft:cave_vines_head_with_berries. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=51
     //% blockId=mcfunction_block_state_registry_growing_plant_age
@@ -859,6 +900,7 @@ namespace MCFunctionBlockStateLibrary {
         V7 = 7,
     }
 
+    /** Block state growth. Bedrock Registry values: 0..7 (integers). Example block IDs (13 listed): minecraft:beetroot, minecraft:carrots, minecraft:leaf_litter. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=90
     //% blockId=mcfunction_block_state_registry_growth
@@ -867,6 +909,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("growth", value));
     }
 
+    /** Block state hanging. Bedrock Registry values: false, true. Example block IDs (29 listed): minecraft:oak_hanging_sign, minecraft:acacia_hanging_sign, minecraft:bamboo_hanging_sign. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=89
     //% blockId=mcfunction_block_state_registry_hanging
@@ -875,6 +918,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("hanging", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state head_piece_bit. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:bed, minecraft:straw_bed. Verify Education version support. */
     //% group="OTHER"
     //% weight=88
     //% blockId=mcfunction_block_state_registry_head_piece_bit
@@ -902,6 +946,7 @@ namespace MCFunctionBlockStateLibrary {
         V7 = 7,
     }
 
+    /** Block state height. Bedrock Registry values: 0..7 (integers). Example block IDs (1 listed): minecraft:snow_layer. Verify Education version support. */
     //% group="OTHER"
     //% weight=87
     //% blockId=mcfunction_block_state_registry_height
@@ -925,6 +970,7 @@ namespace MCFunctionBlockStateLibrary {
         V5 = 5,
     }
 
+    /** Block state honey_level. Bedrock Registry values: 0, 1, 2, 3, 4, 5. Example block IDs (2 listed): minecraft:bee_nest, minecraft:beehive. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=86
     //% blockId=mcfunction_block_state_registry_honey_level
@@ -968,6 +1014,7 @@ namespace MCFunctionBlockStateLibrary {
         V15 = 15,
     }
 
+    /** Block state huge_mushroom_bits. Bedrock Registry values: 0..15 (integers). Example block IDs (3 listed): minecraft:brown_mushroom_block, minecraft:mushroom_stem, minecraft:red_mushroom_block. Verify Education version support. */
     //% group="OTHER"
     //% weight=85
     //% blockId=mcfunction_block_state_registry_huge_mushroom_bits
@@ -976,6 +1023,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("huge_mushroom_bits", value));
     }
 
+    /** Block state infiniburn_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:bedrock. Verify Education version support. */
     //% group="OTHER"
     //% weight=84
     //% blockId=mcfunction_block_state_registry_infiniburn_bit
@@ -984,6 +1032,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("infiniburn_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state item_frame_map_bit. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:frame, minecraft:glow_frame. Verify Education version support. */
     //% group="OTHER"
     //% weight=83
     //% blockId=mcfunction_block_state_registry_item_frame_map_bit
@@ -992,6 +1041,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("item_frame_map_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state item_frame_photo_bit. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:frame, minecraft:glow_frame. Verify Education version support. */
     //% group="OTHER"
     //% weight=82
     //% blockId=mcfunction_block_state_registry_item_frame_photo_bit
@@ -1055,6 +1105,7 @@ namespace MCFunctionBlockStateLibrary {
         V25 = 25,
     }
 
+    /** Block state kelp_age. Bedrock Registry values: 0..25 (integers). Example block IDs (1 listed): minecraft:kelp. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=81
     //% blockId=mcfunction_block_state_registry_kelp_age
@@ -1098,6 +1149,7 @@ namespace MCFunctionBlockStateLibrary {
         V15 = 15,
     }
 
+    /** Block state liquid_depth. Bedrock Registry values: 0..15 (integers). Example block IDs (4 listed): minecraft:flowing_lava, minecraft:flowing_water, minecraft:lava. Verify Education version support. */
     //% group="OTHER"
     //% weight=80
     //% blockId=mcfunction_block_state_registry_liquid_depth
@@ -1106,6 +1158,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("liquid_depth", value));
     }
 
+    /** Block state lit. Bedrock Registry values: false, true. Example block IDs (42 listed): minecraft:black_candle, minecraft:black_candle_cake, minecraft:blue_candle. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=79
     //% blockId=mcfunction_block_state_registry_lit
@@ -1114,6 +1167,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("lit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state locked. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:powered_repeater, minecraft:unpowered_repeater. Verify Education version support. */
     //% group="OTHER"
     //% weight=78
     //% blockId=mcfunction_block_state_registry_locked
@@ -1147,6 +1201,7 @@ namespace MCFunctionBlockStateLibrary {
         return "down";
     }
 
+    /** Block state minecraft:block_face. Bedrock Registry values: down, up, north, south, west, east. Example block IDs (5 listed): minecraft:amethyst_cluster, minecraft:large_amethyst_bud, minecraft:medium_amethyst_bud. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=77
     //% blockId=mcfunction_block_state_registry_minecraft_block_face
@@ -1155,6 +1210,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("minecraft:block_face", textMinecraftBlockFace(value)));
     }
 
+    /** Block state minecraft:connection_down. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:chorus_plant. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=76
     //% blockId=mcfunction_block_state_registry_minecraft_connection_down
@@ -1163,6 +1219,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_down", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state minecraft:connection_east. Bedrock Registry values: false, true. Example block IDs (60 listed): minecraft:oak_fence, minecraft:acacia_fence, minecraft:bamboo_fence. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=75
     //% blockId=mcfunction_block_state_registry_minecraft_connection_east
@@ -1171,6 +1228,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_east", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state minecraft:connection_north. Bedrock Registry values: false, true. Example block IDs (60 listed): minecraft:oak_fence, minecraft:acacia_fence, minecraft:bamboo_fence. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=74
     //% blockId=mcfunction_block_state_registry_minecraft_connection_north
@@ -1179,6 +1237,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_north", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state minecraft:connection_south. Bedrock Registry values: false, true. Example block IDs (60 listed): minecraft:oak_fence, minecraft:acacia_fence, minecraft:bamboo_fence. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=73
     //% blockId=mcfunction_block_state_registry_minecraft_connection_south
@@ -1187,6 +1246,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_south", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state minecraft:connection_up. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:chorus_plant, minecraft:fire. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=72
     //% blockId=mcfunction_block_state_registry_minecraft_connection_up
@@ -1195,6 +1255,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("minecraft:connection_up", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state minecraft:connection_west. Bedrock Registry values: false, true. Example block IDs (60 listed): minecraft:oak_fence, minecraft:acacia_fence, minecraft:bamboo_fence. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=71
     //% blockId=mcfunction_block_state_registry_minecraft_connection_west
@@ -1225,6 +1286,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state minecraft:corner. Bedrock Registry values: none, inner_left, inner_right, outer_left, outer_right. Example block IDs (102 listed): minecraft:oak_stairs, minecraft:acacia_stairs, minecraft:andesite_stairs. Verify Education version support. */
     //% group="OTHER"
     //% weight=70
     //% blockId=mcfunction_block_state_registry_minecraft_corner
@@ -1252,6 +1314,7 @@ namespace MCFunctionBlockStateLibrary {
         V7 = 7,
     }
 
+    /** Block state moisturized_amount. Bedrock Registry values: 0..7 (integers). Example block IDs (1 listed): minecraft:farmland. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=69
     //% blockId=mcfunction_block_state_registry_moisturized_amount
@@ -1391,6 +1454,7 @@ namespace MCFunctionBlockStateLibrary {
         V63 = 63,
     }
 
+    /** Block state multi_face_direction_bits. Bedrock Registry values: 0..63 (integers). Example block IDs (3 listed): minecraft:glow_lichen, minecraft:resin_clump, minecraft:sculk_vein. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=68
     //% blockId=mcfunction_block_state_registry_multi_face_direction_bits
@@ -1399,6 +1463,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("multi_face_direction_bits", value));
     }
 
+    /** Block state natural. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:creaking_heart. Verify Education version support. */
     //% group="OTHER"
     //% weight=67
     //% blockId=mcfunction_block_state_registry_natural
@@ -1407,6 +1472,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("natural", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state occupied_bit. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:bed, minecraft:straw_bed. Verify Education version support. */
     //% group="OTHER"
     //% weight=66
     //% blockId=mcfunction_block_state_registry_occupied_bit
@@ -1415,6 +1481,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("occupied_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state ominous. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:trial_spawner, minecraft:vault. Verify Education version support. */
     //% group="OTHER"
     //% weight=65
     //% blockId=mcfunction_block_state_registry_ominous
@@ -1466,6 +1533,7 @@ namespace MCFunctionBlockStateLibrary {
         return "down_east";
     }
 
+    /** Block state orientation. Bedrock Registry values: down_east, down_north, down_south, down_west, up_east, up_north, up_south, up_west, west_up, east_up, north_up, south_up. Example block IDs (1 listed): minecraft:crafter. Verify Education version support. */
     //% group="OTHER"
     //% weight=64
     //% blockId=mcfunction_block_state_registry_orientation
@@ -1474,6 +1542,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("orientation", textOrientation(value)));
     }
 
+    /** Block state output_lit_bit. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:powered_comparator, minecraft:unpowered_comparator. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=63
     //% blockId=mcfunction_block_state_registry_output_lit_bit
@@ -1482,6 +1551,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("output_lit_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state output_subtract_bit. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:powered_comparator, minecraft:unpowered_comparator. Verify Education version support. */
     //% group="OTHER"
     //% weight=62
     //% blockId=mcfunction_block_state_registry_output_subtract_bit
@@ -1506,6 +1576,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state pale_moss_carpet_side_east. Bedrock Registry values: none, short, tall. Example block IDs (1 listed): minecraft:pale_moss_carpet. Verify Education version support. */
     //% group="OTHER"
     //% weight=61
     //% blockId=mcfunction_block_state_registry_pale_moss_carpet_side_east
@@ -1530,6 +1601,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state pale_moss_carpet_side_north. Bedrock Registry values: none, short, tall. Example block IDs (1 listed): minecraft:pale_moss_carpet. Verify Education version support. */
     //% group="OTHER"
     //% weight=60
     //% blockId=mcfunction_block_state_registry_pale_moss_carpet_side_north
@@ -1554,6 +1626,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state pale_moss_carpet_side_south. Bedrock Registry values: none, short, tall. Example block IDs (1 listed): minecraft:pale_moss_carpet. Verify Education version support. */
     //% group="OTHER"
     //% weight=59
     //% blockId=mcfunction_block_state_registry_pale_moss_carpet_side_south
@@ -1578,6 +1651,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state pale_moss_carpet_side_west. Bedrock Registry values: none, short, tall. Example block IDs (1 listed): minecraft:pale_moss_carpet. Verify Education version support. */
     //% group="OTHER"
     //% weight=58
     //% blockId=mcfunction_block_state_registry_pale_moss_carpet_side_west
@@ -1586,6 +1660,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("pale_moss_carpet_side_west", textPaleMossCarpetSideWest(value)));
     }
 
+    /** Block state persistent_bit. Bedrock Registry values: false, true. Example block IDs (14 listed): minecraft:oak_leaves, minecraft:acacia_leaves, minecraft:azalea_leaves. Verify Education version support. */
     //% group="OTHER"
     //% weight=57
     //% blockId=mcfunction_block_state_registry_persistent_bit
@@ -1610,6 +1685,7 @@ namespace MCFunctionBlockStateLibrary {
         return "unknown";
     }
 
+    /** Block state portal_axis. Bedrock Registry values: unknown, x, z. Example block IDs (1 listed): minecraft:portal. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=56
     //% blockId=mcfunction_block_state_registry_portal_axis
@@ -1640,6 +1716,7 @@ namespace MCFunctionBlockStateLibrary {
         return "dry";
     }
 
+    /** Block state potent_sulfur_state. Bedrock Registry values: dry, wet, dormant, erupting, continuous. Example block IDs (1 listed): minecraft:potent_sulfur. Verify Education version support. */
     //% group="OTHER"
     //% weight=55
     //% blockId=mcfunction_block_state_registry_potent_sulfur_state
@@ -1659,6 +1736,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state powered_shelf_type. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (13 listed): minecraft:oak_shelf, minecraft:acacia_shelf, minecraft:bamboo_shelf. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=54
     //% blockId=mcfunction_block_state_registry_powered_shelf_type
@@ -1680,6 +1758,7 @@ namespace MCFunctionBlockStateLibrary {
         V4 = 4,
     }
 
+    /** Block state propagule_stage. Bedrock Registry values: 0, 1, 2, 3, 4. Example block IDs (1 listed): minecraft:mangrove_propagule. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=53
     //% blockId=mcfunction_block_state_registry_propagule_stage
@@ -1688,6 +1767,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("propagule_stage", value));
     }
 
+    /** Block state rail_data_bit. Bedrock Registry values: false, true. Example block IDs (3 listed): minecraft:activator_rail, minecraft:detector_rail, minecraft:golden_rail. Verify Education version support. */
     //% group="OTHER"
     //% weight=52
     //% blockId=mcfunction_block_state_registry_rail_data_bit
@@ -1719,6 +1799,7 @@ namespace MCFunctionBlockStateLibrary {
         V9 = 9,
     }
 
+    /** Block state rail_direction. Bedrock Registry values: 0..9 (integers). Example block IDs (4 listed): minecraft:activator_rail, minecraft:detector_rail, minecraft:golden_rail. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=51
     //% blockId=mcfunction_block_state_registry_rail_direction
@@ -1743,6 +1824,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state redstone_east. Bedrock Registry values: none, side, up. Example block IDs (1 listed): minecraft:redstone_wire. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=90
     //% blockId=mcfunction_block_state_registry_redstone_east
@@ -1767,6 +1849,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state redstone_north. Bedrock Registry values: none, side, up. Example block IDs (1 listed): minecraft:redstone_wire. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=89
     //% blockId=mcfunction_block_state_registry_redstone_north
@@ -1810,6 +1893,7 @@ namespace MCFunctionBlockStateLibrary {
         V15 = 15,
     }
 
+    /** Block state redstone_signal. Bedrock Registry values: 0..15 (integers). Example block IDs (20 listed): minecraft:acacia_pressure_plate, minecraft:bamboo_pressure_plate, minecraft:birch_pressure_plate. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=88
     //% blockId=mcfunction_block_state_registry_redstone_signal
@@ -1834,6 +1918,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state redstone_south. Bedrock Registry values: none, side, up. Example block IDs (1 listed): minecraft:redstone_wire. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=87
     //% blockId=mcfunction_block_state_registry_redstone_south
@@ -1858,6 +1943,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state redstone_west. Bedrock Registry values: none, side, up. Example block IDs (1 listed): minecraft:redstone_wire. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=86
     //% blockId=mcfunction_block_state_registry_redstone_west
@@ -1877,6 +1963,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state rehydration_level. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (1 listed): minecraft:dried_ghast. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=85
     //% blockId=mcfunction_block_state_registry_rehydration_level
@@ -1896,6 +1983,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state repeater_delay. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (2 listed): minecraft:powered_repeater, minecraft:unpowered_repeater. Verify Education version support. */
     //% group="OTHER"
     //% weight=84
     //% blockId=mcfunction_block_state_registry_repeater_delay
@@ -1917,6 +2005,7 @@ namespace MCFunctionBlockStateLibrary {
         V4 = 4,
     }
 
+    /** Block state respawn_anchor_charge. Bedrock Registry values: 0, 1, 2, 3, 4. Example block IDs (1 listed): minecraft:respawn_anchor. Verify Education version support. */
     //% group="OTHER"
     //% weight=83
     //% blockId=mcfunction_block_state_registry_respawn_anchor_charge
@@ -1936,6 +2025,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state rotation. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (1 listed): minecraft:jigsaw. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=82
     //% blockId=mcfunction_block_state_registry_rotation
@@ -1953,6 +2043,7 @@ namespace MCFunctionBlockStateLibrary {
         V2 = 2,
     }
 
+    /** Block state sculk_sensor_phase. Bedrock Registry values: 0, 1, 2. Example block IDs (2 listed): minecraft:calibrated_sculk_sensor, minecraft:sculk_sensor. Verify Education version support. */
     //% group="OTHER"
     //% weight=81
     //% blockId=mcfunction_block_state_registry_sculk_sensor_phase
@@ -1977,6 +2068,7 @@ namespace MCFunctionBlockStateLibrary {
         return "default";
     }
 
+    /** Block state sea_grass_type. Bedrock Registry values: default, double_top, double_bot. Example block IDs (1 listed): minecraft:seagrass. Verify Education version support. */
     //% group="VARIANT / APPEARANCE"
     //% weight=80
     //% blockId=mcfunction_block_state_registry_sea_grass_type
@@ -2004,6 +2096,7 @@ namespace MCFunctionBlockStateLibrary {
         V7 = 7,
     }
 
+    /** Block state stability. Bedrock Registry values: 0..7 (integers). Example block IDs (1 listed): minecraft:scaffolding. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=79
     //% blockId=mcfunction_block_state_registry_stability
@@ -2012,6 +2105,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("stability", value));
     }
 
+    /** Block state stability_check. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:scaffolding. Verify Education version support. */
     //% group="ACTIVATION"
     //% weight=78
     //% blockId=mcfunction_block_state_registry_stability_check
@@ -2045,6 +2139,7 @@ namespace MCFunctionBlockStateLibrary {
         return "data";
     }
 
+    /** Block state structure_block_type. Bedrock Registry values: data, save, load, corner, invalid, export. Example block IDs (1 listed): minecraft:structure_block. Verify Education version support. */
     //% group="VARIANT / APPEARANCE"
     //% weight=77
     //% blockId=mcfunction_block_state_registry_structure_block_type
@@ -2053,6 +2148,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("structure_block_type", textStructureBlockType(value)));
     }
 
+    /** Block state suspended_bit. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:trip_wire. Verify Education version support. */
     //% group="OTHER"
     //% weight=76
     //% blockId=mcfunction_block_state_registry_suspended_bit
@@ -2061,6 +2157,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("suspended_bit", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state tip. Bedrock Registry values: false, true. Example block IDs (1 listed): minecraft:pale_hanging_moss. Verify Education version support. */
     //% group="OTHER"
     //% weight=75
     //% blockId=mcfunction_block_state_registry_tip
@@ -2069,6 +2166,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createBooleanBlockState("tip", MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    /** Block state toggle_bit. Bedrock Registry values: false, true. Example block IDs (2 listed): minecraft:bell, minecraft:hopper. Verify Education version support. */
     //% group="OTHER"
     //% weight=74
     //% blockId=mcfunction_block_state_registry_toggle_bit
@@ -2102,6 +2200,7 @@ namespace MCFunctionBlockStateLibrary {
         return "unknown";
     }
 
+    /** Block state torch_facing_direction. Bedrock Registry values: unknown, west, east, north, south, top. Example block IDs (10 listed): minecraft:copper_torch, minecraft:redstone_torch, minecraft:soul_torch. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=73
     //% blockId=mcfunction_block_state_registry_torch_facing_direction
@@ -2125,6 +2224,7 @@ namespace MCFunctionBlockStateLibrary {
         V5 = 5,
     }
 
+    /** Block state trial_spawner_state. Bedrock Registry values: 0, 1, 2, 3, 4, 5. Example block IDs (1 listed): minecraft:trial_spawner. Verify Education version support. */
     //% group="OTHER"
     //% weight=72
     //% blockId=mcfunction_block_state_registry_trial_spawner_state
@@ -2152,6 +2252,7 @@ namespace MCFunctionBlockStateLibrary {
         return "one_egg";
     }
 
+    /** Block state turtle_egg_count. Bedrock Registry values: one_egg, two_egg, three_egg, four_egg. Example block IDs (1 listed): minecraft:turtle_egg. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=71
     //% blockId=mcfunction_block_state_registry_turtle_egg_count
@@ -2215,6 +2316,7 @@ namespace MCFunctionBlockStateLibrary {
         V25 = 25,
     }
 
+    /** Block state twisting_vines_age. Bedrock Registry values: 0..25 (integers). Example block IDs (1 listed): minecraft:twisting_vines. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=70
     //% blockId=mcfunction_block_state_registry_twisting_vines_age
@@ -2223,6 +2325,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createNumberBlockState("twisting_vines_age", value));
     }
 
+    /** Block state update_bit. Bedrock Registry values: false, true. Example block IDs (15 listed): minecraft:oak_leaves, minecraft:acacia_leaves, minecraft:azalea_leaves. Verify Education version support. */
     //% group="OTHER"
     //% weight=69
     //% blockId=mcfunction_block_state_registry_update_bit
@@ -2250,6 +2353,7 @@ namespace MCFunctionBlockStateLibrary {
         return "inactive";
     }
 
+    /** Block state vault_state. Bedrock Registry values: inactive, active, unlocking, ejecting. Example block IDs (1 listed): minecraft:vault. Verify Education version support. */
     //% group="OTHER"
     //% weight=68
     //% blockId=mcfunction_block_state_registry_vault_state
@@ -2293,6 +2397,7 @@ namespace MCFunctionBlockStateLibrary {
         V15 = 15,
     }
 
+    /** Block state vine_direction_bits. Bedrock Registry values: 0..15 (integers). Example block IDs (1 listed): minecraft:vine. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=67
     //% blockId=mcfunction_block_state_registry_vine_direction_bits
@@ -2317,6 +2422,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state wall_connection_type_east. Bedrock Registry values: none, short, tall. Example block IDs (38 listed): minecraft:andesite_wall, minecraft:blackstone_wall, minecraft:border_block. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=66
     //% blockId=mcfunction_block_state_registry_wall_connection_type_east
@@ -2341,6 +2447,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state wall_connection_type_north. Bedrock Registry values: none, short, tall. Example block IDs (38 listed): minecraft:andesite_wall, minecraft:blackstone_wall, minecraft:border_block. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=65
     //% blockId=mcfunction_block_state_registry_wall_connection_type_north
@@ -2365,6 +2472,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state wall_connection_type_south. Bedrock Registry values: none, short, tall. Example block IDs (38 listed): minecraft:andesite_wall, minecraft:blackstone_wall, minecraft:border_block. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=64
     //% blockId=mcfunction_block_state_registry_wall_connection_type_south
@@ -2389,6 +2497,7 @@ namespace MCFunctionBlockStateLibrary {
         return "none";
     }
 
+    /** Block state wall_connection_type_west. Bedrock Registry values: none, short, tall. Example block IDs (38 listed): minecraft:andesite_wall, minecraft:blackstone_wall, minecraft:border_block. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=63
     //% blockId=mcfunction_block_state_registry_wall_connection_type_west
@@ -2397,6 +2506,7 @@ namespace MCFunctionBlockStateLibrary {
         return MCFunctionBlockStateFields.entry(MCFunctionAST.createStringBlockState("wall_connection_type_west", textWallConnectionTypeWest(value)));
     }
 
+    /** Block state wall_post_bit. Bedrock Registry values: false, true. Example block IDs (38 listed): minecraft:andesite_wall, minecraft:blackstone_wall, minecraft:border_block. Verify Education version support. */
     //% group="STRUCTURE"
     //% weight=62
     //% blockId=mcfunction_block_state_registry_wall_post_bit
@@ -2460,6 +2570,7 @@ namespace MCFunctionBlockStateLibrary {
         V25 = 25,
     }
 
+    /** Block state weeping_vines_age. Bedrock Registry values: 0..25 (integers). Example block IDs (1 listed): minecraft:weeping_vines. Verify Education version support. */
     //% group="LEVEL / GROWTH"
     //% weight=61
     //% blockId=mcfunction_block_state_registry_weeping_vines_age
@@ -2479,6 +2590,7 @@ namespace MCFunctionBlockStateLibrary {
         V3 = 3,
     }
 
+    /** Block state weirdo_direction. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (102 listed): minecraft:oak_stairs, minecraft:acacia_stairs, minecraft:andesite_stairs. Verify Education version support. */
     //% group="ORIENTATION"
     //% weight=60
     //% blockId=mcfunction_block_state_registry_weirdo_direction

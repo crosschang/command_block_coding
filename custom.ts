@@ -53,7 +53,9 @@ namespace Command {
     function reportCommandValidationError(issues: MCFunctionValidator.ValidationIssue[]): void {
         for (let i = 0; i < issues.length; i++) {
             if (issues[i].level == MCFunctionValidator.ValidationLevel.Error) {
-                MCFunctionPreview.previewSay("ERROR [" + issues[i].code + "]: " + issues[i].message);
+                if (!MCFunctionDiagnostics.showStandaloneBlockStateIssue(issues[i])) {
+                    MCFunctionPreview.previewSay("ERROR [" + issues[i].code + "]: " + issues[i].message);
+                }
                 return;
             }
         }
@@ -108,6 +110,7 @@ namespace Command {
             return;
         }
 
+        if (issues.length > 0) MCFunctionDiagnostics.showStandaloneBlockStateWarnings(issues);
         if (MCFunctionResourceDialoguePreview.tryOpen(command)) return;
         executeValidatedCommandNow(command);
     }

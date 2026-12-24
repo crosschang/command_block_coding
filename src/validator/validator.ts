@@ -10,6 +10,9 @@ namespace MCFunctionValidator {
         level: ValidationLevel;
         code: string;
         message: string;
+        // Optional display translations; the canonical diagnostic remains English.
+        messageKo?: string;
+        messageJa?: string;
     }
 
     function addIssue(
@@ -635,20 +638,53 @@ namespace MCFunctionValidator {
         return MCFunctionBlockStateRegistry.ValueKind.Unknown;
     }
 
+    function addBlockStateIssue(
+        issues: ValidationIssue[],
+        level: ValidationLevel,
+        code: string,
+        message: string,
+        messageKo: string,
+        messageJa: string
+    ): void {
+        issues.push({ level: level, code: code, message: message,
+            messageKo: messageKo, messageJa: messageJa });
+    }
+
+    function blockStateInputText(entry: MCFunctionAST.BlockStateEntry): string {
+        if (entry.kind == MCFunctionAST.BlockStateValueKind.String) {
+            let value = entry.stringValue || "";
+            if (value.length > 80) value = value.substr(0, 80) + "...";
+            return value.length > 0 ? value : "(empty)";
+        }
+        if (entry.kind == MCFunctionAST.BlockStateValueKind.Number) return "" + entry.numberValue;
+        if (entry.kind == MCFunctionAST.BlockStateValueKind.Boolean) return entry.booleanValue ? "true" : "false";
+        return "(unsupported)";
+    }
+
+    function blockStateContext(blockId: string, key: string): string {
+        return blockId ? blockId + " / " + key : key;
+    }
+
     function validateKnownBlockStateValue(
         entry: MCFunctionAST.BlockStateEntry,
-        issues: ValidationIssue[]
+        issues: ValidationIssue[],
+        blockId: string
     ): void {
         let expected = MCFunctionBlockStateRegistry.getValueKind(entry.key);
         if (expected == MCFunctionBlockStateRegistry.ValueKind.Unknown) return;
 
         let actual = astBlockStateKind(entry);
         if (actual != expected) {
-            addIssue(
-                issues,
-                ValidationLevel.Error,
-                "BLOCK_STATE_TYPE_MISMATCH",
-                "Block state " + entry.key + " requires a " + blockStateKindName(expected) + " value."
+            let context = blockStateContext(blockId, entry.key);
+            let input = blockStateInputText(entry);
+            let allowedValues = MCFunctionBlockStateRegistry.getAllowedValuesText(entry.key);
+            let expectedType = blockStateKindName(expected);
+            let actualType = blockStateKindName(actual);
+            addBlockStateIssue(
+                issues, ValidationLevel.Error, "BLOCK_STATE_TYPE_MISMATCH",
+                context + ": expected " + expectedType + ", got " + actualType + " (" + input + "). Bedrock values: " + allowedValues + ".",
+                context + ": " + expectedType + " 값이 필요합니다. 입력: " + actualType + " (" + input + "). Bedrock 허용값: " + allowedValues + ".",
+                context + ": " + expectedType + " 型の値が必要です。入力: " + actualType + " (" + input + "). Bedrock の許容値: " + allowedValues + "."
             );
             return;
         }
@@ -663,13 +699,41 @@ namespace MCFunctionValidator {
         }
 
         if (!allowed) {
-            addIssue(
-                issues,
-                ValidationLevel.Error,
-                "BLOCK_STATE_VALUE_INVALID",
-                "Block state " + entry.key + " has a value outside the current Bedrock Registry values."
+            let context = blockStateContext(blockId, entry.key);
+            let input = blockStateInputText(entry);
+            let allowedValues = MCFunctionBlockStateRegistry.getAllowedValuesText(entry.key);
+            let expectedType = blockStateKindName(expected);
+            addBlockStateIssue(
+                issues, ValidationLevel.Error, "BLOCK_STATE_VALUE_INVALID",
+                context + ": value " + input + " is outside the current Bedrock Registry. Allowed " + expectedType + " values: " + allowedValues + ".",
+                context + ": 입력값 " + input + "은 현재 Bedrock Registry의 범위를 벗어납니다. 허용값 (" + expectedType + "): " + allowedValues + ".",
+                context + ": 入力値 " + input + " は現在の Bedrock Registry の範囲外です。許容値 (" + expectedType + "): " + allowedValues + "."
             );
         }
+    }
+
+    function addBlockStateOwnerIssue(
+        issues: ValidationIssue[],
+        code: string,
+        blockId: string,
+        key: string,
+        unknownKey: boolean
+    ): void {
+        let context = blockStateContext(blockId, key);
+        let hasUsage = MCFunctionBlockStateRegistry.hasUsageForBlock(blockId);
+        let states = hasUsage ? MCFunctionBlockStateRegistry.getStateListTextForBlock(blockId) : "";
+        let enChoices = hasUsage ? (states || "none") : "no usage record";
+        let koChoices = hasUsage ? (states || "없음") : "적용 정보 없음";
+        let jaChoices = hasUsage ? (states || "なし") : "適用情報なし";
+        addBlockStateIssue(
+            issues, ValidationLevel.Warning, code,
+            context + (unknownKey ? ": unknown state in the Bedrock Registry. " : ": not listed for this block in the Bedrock Registry. ") +
+                "Listed states: " + enChoices + ". Verify Education version support.",
+            context + (unknownKey ? ": Bedrock Registry에 없는 상태입니다. " : ": Bedrock Registry에서 이 블록의 상태로 확인되지 않습니다. ") +
+                "등록된 상태: " + koChoices + ". Education 버전을 확인하세요.",
+            context + (unknownKey ? ": Bedrock Registry にない状態です。 " : ": Bedrock Registry ではこのブロックの状態として確認できません。 ") +
+                "登録された状態: " + jaChoices + ". Education のバージョンを確認してください。"
+        );
     }
 
     export function validateBlockStates(
@@ -677,11 +741,16 @@ namespace MCFunctionValidator {
         blockId?: string
     ): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
-        let canCheckVanillaBlock = false;
         let contextBlockId = blockId || "";
+        let customBlock = MCFunctionRegistryLookup.isCustomNamespace(contextBlockId);
+        let hasVanillaUsage = false;
+        let canCheckVanillaBlock = false;
 
-        if (contextBlockId && isSafeIdToken(contextBlockId) && !MCFunctionRegistryLookup.isCustomNamespace(contextBlockId)) {
-            canCheckVanillaBlock = MCFunctionRegistryLookup.isKnownBlock(contextBlockId);
+        if (contextBlockId && isSafeIdToken(contextBlockId) && !customBlock) {
+            // Block Enum establishes documented command IDs; the Mojang usage
+            // table independently knows state relationships (including metadata-only IDs).
+            hasVanillaUsage = MCFunctionBlockStateRegistry.hasUsageForBlock(contextBlockId);
+            canCheckVanillaBlock = hasVanillaUsage || MCFunctionRegistryLookup.isKnownBlock(contextBlockId);
         }
 
         for (let i = 0; i < states.entries.length; i++) {
@@ -734,29 +803,21 @@ namespace MCFunctionValidator {
                 );
             }
 
-            if (safeKey) {
+            // A behavior-pack block may reuse vanilla-looking keys with its own
+            // value domain. Explicit custom state IDs also bypass vanilla-only
+            // applicability and value checks. Syntax and duplicate checks above remain.
+            if (safeKey && !customBlock && !MCFunctionRegistryLookup.isCustomNamespace(entry.key)) {
                 if (MCFunctionBlockStateRegistry.isKnownState(entry.key)) {
-                    validateKnownBlockStateValue(entry, issues);
+                    validateKnownBlockStateValue(entry, issues, contextBlockId);
 
                     if (
-                        canCheckVanillaBlock &&
-                        MCFunctionBlockStateRegistry.hasUsageForBlock(contextBlockId) &&
+                        hasVanillaUsage &&
                         !MCFunctionBlockStateRegistry.isStateAllowedForBlock(contextBlockId, entry.key)
                     ) {
-                        addIssue(
-                            issues,
-                            ValidationLevel.Warning,
-                            "BLOCK_STATE_NOT_APPLICABLE",
-                            "Block state " + entry.key + " is not listed for " + contextBlockId + " in the current vanilla block metadata."
-                        );
+                        addBlockStateOwnerIssue(issues, "BLOCK_STATE_NOT_APPLICABLE", contextBlockId, entry.key, false);
                     }
                 } else if (canCheckVanillaBlock && MCFunctionBlockStateRegistry.isCatalogComplete()) {
-                    addIssue(
-                        issues,
-                        ValidationLevel.Warning,
-                        "BLOCK_STATE_UNKNOWN",
-                        "Block state " + entry.key + " is not present in the current vanilla Block State Registry. Preview and export will continue."
-                    );
+                    addBlockStateOwnerIssue(issues, "BLOCK_STATE_UNKNOWN", contextBlockId, entry.key, true);
                 }
             }
         }

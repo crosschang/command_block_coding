@@ -348,6 +348,44 @@ function Get-EnumMemberName([object]$Value, [string]$Type) {
     return $Name
 }
 
+function Get-BlockStateValueText($State) {
+    $Values = @($State.values)
+    if ([string]$State.type -eq 'number' -and $Values.Count -gt 6) {
+        $Numbers = @($Values | ForEach-Object { [double]$_ } | Sort-Object)
+        $Contiguous = $true
+        for ($i = 0; $i -lt $Numbers.Count; $i++) {
+            if ($Numbers[$i] -ne [Math]::Floor($Numbers[$i]) -or ($i -gt 0 -and $Numbers[$i] -ne ($Numbers[$i - 1] + 1))) {
+                $Contiguous = $false
+                break
+            }
+        }
+        if ($Contiguous) {
+            return ([string]$Numbers[0] + '..' + [string]$Numbers[$Numbers.Count - 1] + ' (integers)')
+        }
+    }
+    if ([string]$State.type -eq 'boolean') {
+        return ((@($Values | ForEach-Object { ([string]$_).ToLowerInvariant() })) -join ', ')
+    }
+    return ((@($Values | ForEach-Object { [string]$_ })) -join ', ')
+}
+
+function Get-BlockStateHelpSuffix($State, $Usage, $CommandIds) {
+    $Id = [string]$State.id
+    $Matching = @($Usage.Blocks | Where-Object { $_.states -contains $Id } | ForEach-Object { [string]$_.id })
+    $Documented = @($Matching | Where-Object { $CommandIds.ContainsKey($_) })
+    $Oak = @($Documented | Where-Object { $_ -like 'minecraft:oak_*' })
+    $Examples = New-Object 'System.Collections.Generic.List[string]'
+    $Seen = @{}
+    foreach ($BlockId in @($Oak + $Documented + $Matching)) {
+        if ($Seen.ContainsKey($BlockId)) { continue }
+        $Seen[$BlockId] = $true
+        [void]$Examples.Add($BlockId)
+        if ($Examples.Count -eq 3) { break }
+    }
+    $ExampleText = if ($Examples.Count -gt 0) { $Examples.ToArray() -join ', ' } else { 'none' }
+    return ('Bedrock Registry values: ' + (Get-BlockStateValueText $State) + '. Example block IDs (' + $Matching.Count + ' listed): ' + $ExampleText + '. Verify Education version support.')
+}
+
 function Generate-BlockStateRegistryLookup() {
     $Registry = Read-BlockStateRegistry
     $Usage = Read-ExpandedBlockStateUsage
@@ -395,6 +433,16 @@ function Generate-BlockStateRegistryLookup() {
         '',
         '    export function isKnownState(stateId: string): boolean {',
         '        return getValueKind(stateId) != ValueKind.Unknown;',
+        '    }',
+        '',
+        '    /** Display the exact registry values, with contiguous integer ranges abbreviated. */',
+        '    export function getAllowedValuesText(stateId: string): string {'
+    ) | ForEach-Object { [void]$Lines.Add($_) }
+    foreach ($State in $States) {
+        [void]$Lines.Add('        if (stateId == ' + (Quote-JsString ([string]$State.id)) + ') return ' + (Quote-JsString (Get-BlockStateValueText $State)) + ';')
+    }
+    @(
+        '        return "";',
         '    }',
         '',
         '    export function isAllowedStringValue(stateId: string, value: string): boolean {'
@@ -486,6 +534,13 @@ function Generate-BlockStateRegistryLookup() {
         '        return findSortedIndex(usageBlocks, normalizeVanillaBlockId(blockId)) >= 0;',
         '    }',
         '',
+        '    /** A known usage record can have no state keys; check hasUsageForBlock first. */',
+        '    export function getStateListTextForBlock(blockId: string): string {',
+        '        let index = findSortedIndex(usageBlocks, normalizeVanillaBlockId(blockId));',
+        '        if (index < 0) return "";',
+        '        return usageStateLists[index].split(",").join(", ");',
+        '    }',
+        '',
         '    export function isStateAllowedForBlock(blockId: string, stateId: string): boolean {',
         '        let index = findSortedIndex(usageBlocks, normalizeVanillaBlockId(blockId));',
         '        if (index < 0) return false;',
@@ -501,6 +556,10 @@ function Generate-BlockStateRegistryLookup() {
 
 function Generate-BlockStateLibrary() {
     $Registry = Read-BlockStateRegistry
+    $Usage = Read-ExpandedBlockStateUsage
+    $BlockSpec = $FlatSpecs | Where-Object { $_.Kind -eq 'blocks' } | Select-Object -First 1
+    $CommandIds = @{}
+    Read-FlatRegistryEntries $BlockSpec | ForEach-Object { $CommandIds[[string]$_.id] = $true }
     $States = @($Registry.States | Sort-Object { [string]$_.id })
 
     $HandAuthoredIds = @{}
@@ -516,7 +575,8 @@ function Generate-BlockStateLibrary() {
         '/**',
         ' * AUTO-GENERATED FILE. DO NOT EDIT BY HAND.',
         ' *',
-        ' * Source: registry/source/bedrock/block_states.json',
+        ' * Sources: registry/source/bedrock/block_states.json, blocks.json',
+        ' * and registry/derived/bedrock/block_state_usage.json (help examples)',
         ' * Generator: tools/generate_registry.ps1',
         ' *',
         ' * Adds typed reporters for vanilla Block States not already covered by the',
@@ -575,6 +635,7 @@ function Generate-BlockStateLibrary() {
             [void]$Lines.Add('')
         }
 
+        [void]$Lines.Add('    /** Block state ' + $StateId + '. ' + (Get-BlockStateHelpSuffix $State $Usage $CommandIds) + ' */')
         [void]$Lines.Add('    //% group=' + (Quote-JsString $Group))
         [void]$Lines.Add('    //% weight=' + $Weight)
         [void]$Lines.Add('    //% blockId=' + $BlockId)

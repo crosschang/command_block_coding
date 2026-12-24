@@ -23,10 +23,14 @@ namespace MCFunctionDiagnostics {
         level: MCFunctionValidator.ValidationLevel;
         code: string;
         message: string;
+        messageKo?: string;
+        messageJa?: string;
         source: DiagnosticSource;
     }
 
     let records: DiagnosticRecord[] = [];
+    let standaloneBlockStateWarnings: string[] = [];
+    let standaloneWarningSlot = 0;
     let knownFunctionNames: string[] = [];
     let chatRegistered = false;
     // Page events stay registered for this MakeCode run, even if diagnostics
@@ -127,6 +131,8 @@ namespace MCFunctionDiagnostics {
                 level: issues[i].level,
                 code: issues[i].code,
                 message: issues[i].message,
+                messageKo: issues[i].messageKo,
+                messageJa: issues[i].messageJa,
                 source: DiagnosticSource.Definition
             });
         }
@@ -239,6 +245,8 @@ namespace MCFunctionDiagnostics {
     }
 
     export function refreshNoticeLanguage(): void {
+        standaloneBlockStateWarnings = [];
+        standaloneWarningSlot = 0;
         for (let i = 0; i < cachedDetailNames.length; i++) refreshFunctionDisplayCache(cachedDetailNames[i]);
         rebuildPageCache();
     }
@@ -350,7 +358,7 @@ namespace MCFunctionDiagnostics {
             found = true;
             lines.push(
                 levelText(current.level) + " " + current.code +
-                " " + sourceText(current.source) + ": " + current.message
+                " " + sourceText(current.source) + ": " + MCFunctionNotice.diagnosticText(current.message, current.messageKo, current.messageJa)
             );
         }
         if (!found) {
@@ -394,7 +402,7 @@ namespace MCFunctionDiagnostics {
 
             lines.push(
                 levelText(current.level) + " " + current.code +
-                " " + sourceText(current.source) + ": " + current.message
+                " " + sourceText(current.source) + ": " + MCFunctionNotice.diagnosticText(current.message, current.messageKo, current.messageJa)
             );
         }
         showLines(lines);
@@ -450,6 +458,39 @@ namespace MCFunctionDiagnostics {
         }
     }
 
+    /** Use the same bounded, literal-safe display path for direct block-state errors. */
+    export function showStandaloneBlockStateIssue(issue: MCFunctionValidator.ValidationIssue): boolean {
+        if (issue.code != "BLOCK_STATE_TYPE_MISMATCH" && issue.code != "BLOCK_STATE_VALUE_INVALID" &&
+            issue.code != "BLOCK_STATE_NOT_APPLICABLE" && issue.code != "BLOCK_STATE_UNKNOWN") return false;
+
+        if (issue.level == MCFunctionValidator.ValidationLevel.Warning) {
+            let identity = issue.code + ": " + issue.message;
+            // Keep a bounded recent cache to avoid flooding chat in repeated direct commands.
+            for (let i = 0; i < standaloneBlockStateWarnings.length; i++) {
+                if (standaloneBlockStateWarnings[i] == identity) return true;
+            }
+            if (standaloneBlockStateWarnings.length < 64) {
+                standaloneBlockStateWarnings.push(identity);
+            } else {
+                standaloneBlockStateWarnings[standaloneWarningSlot] = identity;
+                standaloneWarningSlot = (standaloneWarningSlot + 1) % 64;
+            }
+        }
+
+        emitCompactLine(levelText(issue.level) + " " + issue.code + ": " +
+            MCFunctionNotice.diagnosticText(issue.message, issue.messageKo, issue.messageJa));
+        return true;
+    }
+
+    /** Captured FunctionFile diagnostics are displayed through the existing ? viewer. */
+    export function showStandaloneBlockStateWarnings(issues: MCFunctionValidator.ValidationIssue[]): void {
+        for (let i = 0; i < issues.length; i++) {
+            if (issues[i].level == MCFunctionValidator.ValidationLevel.Warning) {
+                showStandaloneBlockStateIssue(issues[i]);
+            }
+        }
+    }
+
     /**
      * Prepare complete display messages (including compact issue groups) BEFORE
      * chat query time. 145 is still only a conservative probe threshold.
@@ -488,7 +529,7 @@ namespace MCFunctionDiagnostics {
             else if (current.level == MCFunctionValidator.ValidationLevel.Info) info++;
             issueLines.push(
                 levelText(current.level) + " " + current.code + " " +
-                sourceText(current.source) + ": " + current.message
+                sourceText(current.source) + ": " + MCFunctionNotice.diagnosticText(current.message, current.messageKo, current.messageJa)
             );
         }
 

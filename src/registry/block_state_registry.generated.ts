@@ -154,6 +154,137 @@ namespace MCFunctionBlockStateRegistry {
         return getValueKind(stateId) != ValueKind.Unknown;
     }
 
+    /** Display the exact registry values, with contiguous integer ranges abbreviated. */
+    export function getAllowedValuesText(stateId: string): string {
+        if (stateId == "active") return "false, true";
+        if (stateId == "age") return "0..15 (integers)";
+        if (stateId == "age_bit") return "false, true";
+        if (stateId == "attached_bit") return "false, true";
+        if (stateId == "attachment") return "standing, hanging, side, multiple";
+        if (stateId == "bamboo_leaf_size") return "no_leaves, small_leaves, large_leaves";
+        if (stateId == "bamboo_stalk_thickness") return "thin, thick";
+        if (stateId == "big_dripleaf_head") return "false, true";
+        if (stateId == "big_dripleaf_tilt") return "none, unstable, partial_tilt, full_tilt";
+        if (stateId == "bite_counter") return "0..6 (integers)";
+        if (stateId == "bloom") return "false, true";
+        if (stateId == "books_stored") return "0..63 (integers)";
+        if (stateId == "bottom") return "false, true";
+        if (stateId == "brewing_stand_slot_a_bit") return "false, true";
+        if (stateId == "brewing_stand_slot_b_bit") return "false, true";
+        if (stateId == "brewing_stand_slot_c_bit") return "false, true";
+        if (stateId == "brushed_progress") return "0, 1, 2, 3";
+        if (stateId == "button_pressed_bit") return "false, true";
+        if (stateId == "can_summon") return "false, true";
+        if (stateId == "candles") return "0, 1, 2, 3";
+        if (stateId == "cauldron_liquid") return "water, lava, powder_snow";
+        if (stateId == "cluster_count") return "0, 1, 2, 3";
+        if (stateId == "composter_fill_level") return "0..8 (integers)";
+        if (stateId == "conditional_bit") return "false, true";
+        if (stateId == "coral_direction") return "0, 1, 2, 3";
+        if (stateId == "coral_fan_direction") return "0, 1";
+        if (stateId == "covered_bit") return "false, true";
+        if (stateId == "cracked_state") return "no_cracks, cracked, max_cracked";
+        if (stateId == "crafting") return "false, true";
+        if (stateId == "creaking_heart_state") return "uprooted, dormant, awake";
+        if (stateId == "dead_bit") return "false, true";
+        if (stateId == "deprecated") return "0, 1, 2, 3";
+        if (stateId == "direction") return "0, 1, 2, 3";
+        if (stateId == "disarmed_bit") return "false, true";
+        if (stateId == "door_hinge_bit") return "false, true";
+        if (stateId == "drag_down") return "false, true";
+        if (stateId == "dripstone_thickness") return "tip, frustum, middle, base, merge";
+        if (stateId == "end_portal_eye_bit") return "false, true";
+        if (stateId == "explode_bit") return "false, true";
+        if (stateId == "extinguished") return "false, true";
+        if (stateId == "facing_direction") return "0, 1, 2, 3, 4, 5";
+        if (stateId == "fill_level") return "0..6 (integers)";
+        if (stateId == "ground_sign_direction") return "0..15 (integers)";
+        if (stateId == "growing_plant_age") return "0..25 (integers)";
+        if (stateId == "growth") return "0..7 (integers)";
+        if (stateId == "hanging") return "false, true";
+        if (stateId == "head_piece_bit") return "false, true";
+        if (stateId == "height") return "0..7 (integers)";
+        if (stateId == "honey_level") return "0, 1, 2, 3, 4, 5";
+        if (stateId == "huge_mushroom_bits") return "0..15 (integers)";
+        if (stateId == "in_wall_bit") return "false, true";
+        if (stateId == "infiniburn_bit") return "false, true";
+        if (stateId == "item_frame_map_bit") return "false, true";
+        if (stateId == "item_frame_photo_bit") return "false, true";
+        if (stateId == "kelp_age") return "0..25 (integers)";
+        if (stateId == "lever_direction") return "down_east_west, east, west, south, north, up_north_south, up_east_west, down_north_south";
+        if (stateId == "liquid_depth") return "0..15 (integers)";
+        if (stateId == "lit") return "false, true";
+        if (stateId == "locked") return "false, true";
+        if (stateId == "minecraft:block_face") return "down, up, north, south, west, east";
+        if (stateId == "minecraft:cardinal_direction") return "south, west, north, east";
+        if (stateId == "minecraft:connection_down") return "false, true";
+        if (stateId == "minecraft:connection_east") return "false, true";
+        if (stateId == "minecraft:connection_north") return "false, true";
+        if (stateId == "minecraft:connection_south") return "false, true";
+        if (stateId == "minecraft:connection_up") return "false, true";
+        if (stateId == "minecraft:connection_west") return "false, true";
+        if (stateId == "minecraft:corner") return "none, inner_left, inner_right, outer_left, outer_right";
+        if (stateId == "minecraft:facing_direction") return "down, up, north, south, west, east";
+        if (stateId == "minecraft:vertical_half") return "bottom, top";
+        if (stateId == "moisturized_amount") return "0..7 (integers)";
+        if (stateId == "multi_face_direction_bits") return "0..63 (integers)";
+        if (stateId == "natural") return "false, true";
+        if (stateId == "occupied_bit") return "false, true";
+        if (stateId == "ominous") return "false, true";
+        if (stateId == "open_bit") return "false, true";
+        if (stateId == "orientation") return "down_east, down_north, down_south, down_west, up_east, up_north, up_south, up_west, west_up, east_up, north_up, south_up";
+        if (stateId == "output_lit_bit") return "false, true";
+        if (stateId == "output_subtract_bit") return "false, true";
+        if (stateId == "pale_moss_carpet_side_east") return "none, short, tall";
+        if (stateId == "pale_moss_carpet_side_north") return "none, short, tall";
+        if (stateId == "pale_moss_carpet_side_south") return "none, short, tall";
+        if (stateId == "pale_moss_carpet_side_west") return "none, short, tall";
+        if (stateId == "persistent_bit") return "false, true";
+        if (stateId == "pillar_axis") return "y, x, z";
+        if (stateId == "portal_axis") return "unknown, x, z";
+        if (stateId == "potent_sulfur_state") return "dry, wet, dormant, erupting, continuous";
+        if (stateId == "powered_bit") return "false, true";
+        if (stateId == "powered_shelf_type") return "0, 1, 2, 3";
+        if (stateId == "propagule_stage") return "0, 1, 2, 3, 4";
+        if (stateId == "rail_data_bit") return "false, true";
+        if (stateId == "rail_direction") return "0..9 (integers)";
+        if (stateId == "redstone_east") return "none, side, up";
+        if (stateId == "redstone_north") return "none, side, up";
+        if (stateId == "redstone_signal") return "0..15 (integers)";
+        if (stateId == "redstone_south") return "none, side, up";
+        if (stateId == "redstone_west") return "none, side, up";
+        if (stateId == "rehydration_level") return "0, 1, 2, 3";
+        if (stateId == "repeater_delay") return "0, 1, 2, 3";
+        if (stateId == "respawn_anchor_charge") return "0, 1, 2, 3, 4";
+        if (stateId == "rotation") return "0, 1, 2, 3";
+        if (stateId == "sculk_sensor_phase") return "0, 1, 2";
+        if (stateId == "sea_grass_type") return "default, double_top, double_bot";
+        if (stateId == "stability") return "0..7 (integers)";
+        if (stateId == "stability_check") return "false, true";
+        if (stateId == "structure_block_type") return "data, save, load, corner, invalid, export";
+        if (stateId == "suspended_bit") return "false, true";
+        if (stateId == "tip") return "false, true";
+        if (stateId == "toggle_bit") return "false, true";
+        if (stateId == "torch_facing_direction") return "unknown, west, east, north, south, top";
+        if (stateId == "trial_spawner_state") return "0, 1, 2, 3, 4, 5";
+        if (stateId == "triggered_bit") return "false, true";
+        if (stateId == "turtle_egg_count") return "one_egg, two_egg, three_egg, four_egg";
+        if (stateId == "twisting_vines_age") return "0..25 (integers)";
+        if (stateId == "update_bit") return "false, true";
+        if (stateId == "upper_block_bit") return "false, true";
+        if (stateId == "upside_down_bit") return "false, true";
+        if (stateId == "vault_state") return "inactive, active, unlocking, ejecting";
+        if (stateId == "vine_direction_bits") return "0..15 (integers)";
+        if (stateId == "wall_connection_type_east") return "none, short, tall";
+        if (stateId == "wall_connection_type_north") return "none, short, tall";
+        if (stateId == "wall_connection_type_south") return "none, short, tall";
+        if (stateId == "wall_connection_type_west") return "none, short, tall";
+        if (stateId == "wall_post_bit") return "false, true";
+        if (stateId == "weeping_vines_age") return "0..25 (integers)";
+        if (stateId == "weirdo_direction") return "0, 1, 2, 3";
+        return "";
+    }
+
     export function isAllowedStringValue(stateId: string, value: string): boolean {
         if (stateId == "attachment") return value == "standing" || value == "hanging" || value == "side" || value == "multiple";
         if (stateId == "bamboo_leaf_size") return value == "no_leaves" || value == "small_leaves" || value == "large_leaves";
@@ -3305,6 +3436,13 @@ namespace MCFunctionBlockStateRegistry {
 
     export function hasUsageForBlock(blockId: string): boolean {
         return findSortedIndex(usageBlocks, normalizeVanillaBlockId(blockId)) >= 0;
+    }
+
+    /** A known usage record can have no state keys; check hasUsageForBlock first. */
+    export function getStateListTextForBlock(blockId: string): string {
+        let index = findSortedIndex(usageBlocks, normalizeVanillaBlockId(blockId));
+        if (index < 0) return "";
+        return usageStateLists[index].split(",").join(", ");
     }
 
     export function isStateAllowedForBlock(blockId: string, stateId: string): boolean {

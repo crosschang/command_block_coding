@@ -134,7 +134,7 @@ namespace MCFunctionBlockStateLibrary {
         return "down_east_west";
     }
 
-    /** Selects the pillar's axis for blocks that support the pillar_axis state. */
+    /** Selects the pillar's axis for blocks that support the pillar_axis state. Bedrock Registry values: y, x, z. Example block IDs (77 listed): minecraft:oak_log, minecraft:oak_wood, minecraft:acacia_log. Verify Education version support. */
     //% group="ORIENTATION" weight=100
     //% blockId=mcfunction_block_state_library_pillar_axis
     //% block="pillar_axis = $axis"
@@ -144,7 +144,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Sets the cardinal direction state on a compatible block. */
+    /** Sets the cardinal direction state on a compatible block. Bedrock Registry values: south, west, north, east. Example block IDs (98 listed): minecraft:oak_shelf, minecraft:acacia_door, minecraft:acacia_fence_gate. Verify Education version support. */
     //% group="ORIENTATION" weight=99
     //% blockId=mcfunction_block_state_library_cardinal_direction
     //% block="minecraft:cardinal_direction = $direction"
@@ -154,7 +154,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Sets the namespaced facing-direction state of a compatible block. */
+    /** Sets the namespaced facing-direction state of a compatible block. Bedrock Registry values: down, up, north, south, west, east. Example block IDs (1 listed): minecraft:observer. Verify Education version support. */
     //% group="ORIENTATION" weight=98
     //% blockId=mcfunction_block_state_library_minecraft_facing_direction
     //% block="minecraft:facing_direction = $direction"
@@ -164,7 +164,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Sets the numeric facing direction state of a compatible block. */
+    /** Sets the numeric facing direction state of a compatible block. Bedrock Registry values: 0, 1, 2, 3, 4, 5. Example block IDs (91 listed): minecraft:oak_hanging_sign, minecraft:acacia_button, minecraft:acacia_hanging_sign. Verify Education version support. */
     //% group="ORIENTATION" weight=97
     //% blockId=mcfunction_block_state_library_facing_direction
     //% block="facing_direction = $direction"
@@ -174,7 +174,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Sets the direction state of a compatible block. */
+    /** Sets the direction state of a compatible block. Bedrock Registry values: 0, 1, 2, 3. Example block IDs (36 listed): minecraft:acacia_trapdoor, minecraft:bamboo_trapdoor, minecraft:bed. Verify Education version support. */
     //% group="ORIENTATION" weight=96
     //% blockId=mcfunction_block_state_library_direction
     //% block="direction = $direction"
@@ -184,7 +184,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies the attachment and orientation of a lever. */
+    /** Specifies the attachment and orientation of a lever. Bedrock Registry values: down_east_west, east, west, south, north, up_north_south, up_east_west, down_north_south. Example block IDs (1 listed): minecraft:lever. Verify Education version support. */
     //% group="ORIENTATION" weight=95
     //% blockId=mcfunction_block_state_library_lever_direction
     //% block="lever_direction = $direction"
@@ -194,7 +194,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies whether a compatible door or gate is open. */
+    /** Specifies whether a compatible door or gate is open. Bedrock Registry values: false, true. Example block IDs (59 listed): minecraft:acacia_door, minecraft:acacia_fence_gate, minecraft:acacia_trapdoor. Verify Education version support. */
     //% group="ACTIVATION" weight=100
     //% blockId=mcfunction_block_state_library_open_bit
     //% block="open_bit = $value"
@@ -204,7 +204,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies whether a compatible button is pressed. */
+    /** Specifies whether a compatible button is pressed. Bedrock Registry values: false, true. Example block IDs (15 listed): minecraft:acacia_button, minecraft:bamboo_button, minecraft:birch_button. Verify Education version support. */
     //% group="ACTIVATION" weight=99
     //% blockId=mcfunction_block_state_library_button_pressed_bit
     //% block="button_pressed_bit = $value"
@@ -214,7 +214,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies the powered state of a compatible block. */
+    /** Specifies the powered state of a compatible block. Bedrock Registry values: false, true. Example block IDs (33 listed): minecraft:oak_shelf, minecraft:acacia_shelf, minecraft:bamboo_shelf. Verify Education version support. */
     //% group="ACTIVATION" weight=98
     //% blockId=mcfunction_block_state_library_powered_bit
     //% block="powered_bit = $value"
@@ -224,7 +224,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies the triggered state on a compatible block. */
+    /** Specifies the triggered state on a compatible block. Bedrock Registry values: false, true. Example block IDs (3 listed): minecraft:crafter, minecraft:dispenser, minecraft:dropper. Verify Education version support. */
     //% group="ACTIVATION" weight=97
     //% blockId=mcfunction_block_state_library_triggered_bit
     //% block="triggered_bit = $value"
@@ -234,7 +234,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies whether a compatible block is upside down. */
+    /** Specifies whether a compatible block is upside down. Bedrock Registry values: false, true. Example block IDs (124 listed): minecraft:oak_stairs, minecraft:acacia_stairs, minecraft:acacia_trapdoor. Verify Education version support. */
     //% group="STRUCTURE" weight=100
     //% blockId=mcfunction_block_state_library_upside_down_bit
     //% block="upside_down_bit = $value"
@@ -244,7 +244,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies the hinge side of a compatible door. */
+    /** Specifies the hinge side of a compatible door. Bedrock Registry values: false, true. Example block IDs (22 listed): minecraft:acacia_door, minecraft:bamboo_door, minecraft:birch_door. Verify Education version support. */
     //% group="STRUCTURE" weight=99
     //% blockId=mcfunction_block_state_library_door_hinge_bit
     //% block="door_hinge_bit = $value"
@@ -254,7 +254,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies whether the block is the upper part of a compatible multi-block object. */
+    /** Specifies whether the block is the upper part of a compatible multi-block object. Bedrock Registry values: false, true. Example block IDs (32 listed): minecraft:acacia_door, minecraft:bamboo_door, minecraft:birch_door. Verify Education version support. */
     //% group="STRUCTURE" weight=98
     //% blockId=mcfunction_block_state_library_upper_block_bit
     //% block="upper_block_bit = $value"
@@ -264,7 +264,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies whether a compatible gate is set into a wall. */
+    /** Specifies whether a compatible gate is set into a wall. Bedrock Registry values: false, true. Example block IDs (13 listed): minecraft:acacia_fence_gate, minecraft:bamboo_fence_gate, minecraft:birch_fence_gate. Verify Education version support. */
     //% group="STRUCTURE" weight=97
     //% blockId=mcfunction_block_state_library_in_wall_bit
     //% block="in_wall_bit = $value"
@@ -274,7 +274,7 @@ namespace MCFunctionBlockStateLibrary {
         );
     }
 
-    /** Specifies the upper or lower vertical half of a compatible block. */
+    /** Specifies the upper or lower vertical half of a compatible block. Bedrock Registry values: bottom, top. Example block IDs (212 listed): minecraft:oak_double_slab, minecraft:oak_slab, minecraft:acacia_double_slab. Verify Education version support. */
     //% group="STRUCTURE" weight=96
     //% blockId=mcfunction_block_state_library_vertical_half
     //% block="minecraft:vertical_half = $value"

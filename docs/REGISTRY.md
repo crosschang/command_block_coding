@@ -166,6 +166,54 @@ Registry applicability is a diagnostic aid, not a replacement for Minecraft
 Runtime. Custom Block IDs and Custom Block States remain available through
 Direct Input.
 
+### Registry coverage and block-state guidance (2026-12-24)
+
+The 2026-12-22 snapshots were compared against Microsoft's current
+[`Block` enum](https://github.com/MicrosoftDocs/minecraft-creator/blob/main/creator/Commands/enums/Block.md)
+and Mojang's [vanilla metadata](https://github.com/Mojang/bedrock-samples/blob/8f675ac1018d3c170a8cc1027421275c7867ad2b/metadata/vanilladata_modules/mojang-blocks.json).
+The relevant data was unchanged:
+
+- Command Block Enum: 1,235 namespaced command IDs.
+- Vanilla metadata: 1,493 block records, 126 used state keys, 716 typed values, 1,833 block/state relations.
+- 317 IDs appear only in vanilla metadata (170 of them have state mappings); 59 appear only in the command enum.
+
+The command enum remains the command-ID Registry; do not silently promote
+metadata-only IDs into the command list. The vanilla usage index independently
+supplies state relationships, including metadata-only blocks. Neither source
+proves that a specific Education version accepts a block or state. An ID absent
+from the command enum still gets the existing `BLOCK_ID_UNKNOWN` warning.
+
+Each of the 126 typed state reporters has help in English, Korean and Japanese:
+actual allowed values (contiguous integer ranges are abbreviated), the number
+of listed block IDs, and up to three exact example IDs. Examples prefer IDs
+also present in the command enum and common oak blocks, but are not an exhaustive
+list or evidence of Education support. The command tokens are not translated.
+
+The Validator keeps the existing severity policy: a recognized vanilla state's
+wrong value type or value is an ERROR; a missing owner/state relationship or
+unknown vanilla state is a WARNING. The four state-specific diagnostics now
+show the block ID, state key, given value/type or listed owner state keys.
+An owner known to have no states is distinguished from a missing usage record.
+The Preview diagnostic viewer selects the Korean, English or Japanese message
+without changing the canonical English ValidationIssue. Direct commands display
+these state warnings without blocking execution; a bounded recent cache avoids
+repeating the same warning on every loop iteration.
+
+Explicit non-`minecraft:` namespace block IDs and state keys bypass vanilla
+value/owner checks, even if a custom block reuses a vanilla-looking state key.
+General command syntax, unsupported AST value kinds, control characters and
+duplicate keys remain validated. Unnamespaced or `minecraft:` typos are not
+treated as custom. Direct input for known vanilla states remains validated.
+
+After a Registry refresh, run the PowerShell generator, then
+`node tools/sync_block_state_guidance.cjs --write` to synchronize only the
+hand-authored JSDoc guidance suffixes and Korean/Japanese state help entries.
+Use `node tools/sync_block_state_guidance.cjs --check` and
+`node tests/dev/block_state_guidance_regression.cjs` to verify the guidance
+and diagnostics; the latter needs TypeScript in Node's module resolution path.
+No new dynamic Toolbox field editor is required.
+
+
 ## Existing Library policy update (0.0.37)
 
 Entity Registry source priority:
