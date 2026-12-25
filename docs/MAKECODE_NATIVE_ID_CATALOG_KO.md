@@ -45,7 +45,7 @@
 |---|---|---|
 | 블록 | TALLGRASS, MUSHROOM0/14/15, STONECUTTER | 레거시 표현/상태/다른 ID와의 충돌 |
 | 블록 | SLATE, POSTER, BOARD | Education 사용자 확인에 따라 SETBLOCK 매핑 대상에서 제외. 원본 보류 행은 유지(9.4절) |
-| 블록 | BANNER | 색상 및 설치 방향 의미 보존 필요 |
+| 블록 | BANNER | 바닥형 대응 근거 확보, 명시적 방향 0 대조 PASS. 확장 매핑은 아직 보류(10절) |
 | 아이템 | 16개 침대 색상(BED_ITEM 포함) | 단일 문자열 bed만으로 기존 색상 정보 보존 불가 |
 | 아이템 | ROSE_RED, CACTUS_GREEN, DANDELION_YELLOW, CLOWNFISH | 신규 상수와 동일 ID 충돌 가능성, 역사적 별칭 검토 |
 | 아이템 | EMPTY_LOCATOR_MAP | empty_map에서 지도 데이터 구분 필요 |
@@ -108,7 +108,7 @@
 
 - 기준 소스는 `703ded3`, Extension `0.0.40`, MakeCode target `2.2.14`다. 사용자가 알려 준 게임 버전은 Education **26.34**, Bedrock **26.71**이다. 제공된 보고서 자체에는 클라이언트 버전 확인 기록이 없다.
 - 근거는 사용자 직접 관찰과 제공된 `CBX-지도-QA-Education-Bedrock.md`, `CBX-침대-색상-QA-Education.md`다. Education 채팅 명령의 지급 결과를 정리했다. 이번 문서 갱신 중 게임을 재실행하지 않았다. Bedrock 26.71 실게임, 확장 경유 실행 및 침대 SETBLOCK은 미검증이다.
-- 현재 [상수 원본](../registry/source/makecode/native_ids_2.2.14.json)은 **1,241개 중 1,211개 정적 매핑, 30개 보류**다. 보류 중 17개는 GIVE 변환 근거를 확보했다. 나머지 13개 중 칠판 3개는 SETBLOCK 대상에서 제외하고 아이템 4개와 블록 6개를 추가 조사한다. 이번 기록으로 원본 매핑 상태를 변경하지 않았다.
+- 현재 [상수 원본](../registry/source/makecode/native_ids_2.2.14.json)은 **1,241개 중 1,211개 정적 매핑, 30개 보류**다. 보류 중 17개는 GIVE 변환 근거를 확보했다. 나머지 13개 중 칠판 3개는 SETBLOCK 대상에서 제외한다. 이후 현수막 1개의 바닥형 대응 근거도 확보했다(10절). 추가 조사 대상은 아이템 4개와 블록 5개다. 이번 기록으로 원본 매핑 상태를 변경하지 않았다.
 
 ### 9.1. Education GIVE 지도
 
@@ -178,7 +178,60 @@ MakeCode **블록** 상수 `BED`(26)는 이미 `minecraft:bed`로 매핑돼 있�
 
 ### 9.5. 다음 검증 순서
 
-1. **매핑 추가 조사 10개** — 아이템 `ROSE_RED`, `CACTUS_GREEN`, `DANDELION_YELLOW`, `CLOWNFISH`는 현대 ID와의 동등성을 확인한다. 블록 `MUSHROOM0`, `MUSHROOM14`, `MUSHROOM15`는 표면 상태, `TALLGRASS`, `STONECUTTER`, `BANNER`는 각각 종류·레거시 ID·설치 방향과 색상 보존을 확인한다.
+1. **매핑 추가 조사 9개** — 아이템 `ROSE_RED`, `CACTUS_GREEN`, `DANDELION_YELLOW`, `CLOWNFISH`는 현대 ID와의 동등성을 확인한다. 블록 `MUSHROOM0`, `MUSHROOM14`, `MUSHROOM15`는 표면 상태, `TALLGRASS`, `STONECUTTER`는 종류·레거시 ID를 확인한다. `BANNER`는 10절의 근거로 구현 및 확장 경유 검증 단계에서 확인한다.
 2. **침대 고유 동작만 필요시 확인** — `BED`는 이미 매핑돼 있으므로 위 10개에 포함하지 않는다. 기존 `CBX QA` 월드에서 기본 배치 시 남는 부분 수, 기본 색상·방향, `direction`과 `head_piece_bit` 지정 시 두 부분의 연결·유지를 확인한다. 명령의 성공 응답과 실제 설치 결과를 구분한다. 색상 16종과 공통 상태 전달은 반복하지 않는다.
 3. **구현 후 확장 QA** — 사용자가 지정한 기존 `UsedThis` 프로젝트를 사용한다. 1,211개 기존 매핑의 자동 회귀 검사와 대표 인게임 결과를 분리한다. 침대 0·11·14·15, 빈 위치 표시 지도 2, 일반 아이템을 대조한다. 자동 data와 사용자 입력이 충돌할 때의 처리 규칙을 정하고 생략·명시적 0·수량·컴포넌트 보존을 검사한다. JavaScript ↔ Blocks, Preview 명령문, 실제 실행, 한국어·영어 도움말과 진단을 각각 확인한다. 침대 SETBLOCK은 입력 한 건당 같은 명령 한 건이 출력되는지 검사한다.
 4. **버전 비교** — Bedrock 26.71에서 지도 6과 15~26을 별도 시험하고 Education 업데이트 시 재검증한다. 실게임 QA 시작 전 사용자에게 알리고 시험 후 변경한 구역과 시험용 아이템만 정리한다.
+
+## 10. 현수막 QA 및 맵핑 근거 (2026-12-26)
+
+사용자가 제공한 `CBX-현수막-QA-Education.md`를 근거로 한다. 보고서에는 기존 Minecraft Education 월드와 `UseThis` 프로젝트로 시험했다고 기록되어 있다(프로젝트 지침의 표기는 `UsedThis`). 게임 버전 번호는 보고서에 기록되지 않았다. 앞서 사용자가 확인한 Education 26.34를 참고하되 이번 시험의 버전 재검증으로 간주하지 않는다. 이번 문서 갱신 중 실게임을 재실행하지 않았다.
+
+### 10.1. 기본 MakeCode 및 SETBLOCK
+
+| 경로 | 조건·입력 | 관찰 결과 | 판정 |
+|---|---|---|---|
+| 기본 MakeCode | `blocks.place(BANNER, pos(2, 0, 0))`, 아래 돌 받침, 인접 벽 없음 | `-387 105 305`: `minecraft:standing_banner`, `ground_sign_direction=0` 조회 일치. 벽면형 조회 불일치. 무늬 없는 검은색이 유지됨 | PASS |
+| 기본 MakeCode | 같은 좌표, 아래 공기, −Z 돌 지지대 | 파괴 입자와 떨어지는 현수막 관찰. 조회 시 공기, 탈락 직전 ID·방향 미확인 | FAIL |
+| 바닐라 SETBLOCK | `/setblock ~3 ~-1 ~1 minecraft:standing_banner ["ground_sign_direction"=0] keep`, 아래 돌 받침 | `-386 104 306`: 설치 응답, ID·상태 조회 일치 및 유지, 무늬 없는 검은색 | PASS |
+| 바닐라 SETBLOCK | `/setblock ~3 ~-1 ~1 minecraft:wall_banner ["facing_direction"=3] keep`, 아래 공기, −Z 돌 지지대 | 같은 시험 칸에서 설치 응답, ID·상태 조회 일치 및 벽에 걸린 검은색 유지 | PASS |
+
+기본 MakeCode는 Blocks에서 검은 현수막 아이콘을 표시하고 JavaScript 왕복에서 `BANNER`와 `pos(2, 0, 0)`을 유지했다. 컴파일 오류가 없었다. 게임의 상태 자동완성에는 색상이나 무늬 키가 없었다. A 1 PASS/1 FAIL, B 2 PASS/0 FAIL이다. 임시 이벤트와 시험 칸·지지대를 원복하고 사용자가 인벤토리 정리를 완료했다.
+
+`Block.Banner`(`BANNER`, 897)의 **바닥 설치 ID 매핑 후보는 `minecraft:standing_banner`로 확인됐다.** 설치 상태 0의 명시적 명령까지 기존 기본 설치 결과와 일치했다. 벽면 조건 실패는 기본 선택기가 벽면 현수막을 자동으로 설치하는 증거가 없음을 보여 준다. 탈락 전 ID까지 확정하지 않는다. 벽면형은 별도 Registry 블록 `minecraft:wall_banner`로 선택한다.
+
+구현 때 상태 없는 `SETBLOCK ... minecraft:standing_banner`의 기본 방향이 0인지 확인하고 필요하면 명시적 상태를 기존 AST 경로로 전달하는 방식을 검토한다. 사용자가 명시한 유효한 상태를 덮어쓰지 않는다. SETBLOCK은 입력 한 건당 바닐라 SETBLOCK 한 건을 출력하고 CLONE·STRUCTURE로 대체하지 않는다. 색상 및 무늬 지정 제한은 도움말과 INFO로 안내한다. 실제 선택 정보 손실이 있을 때만 WARNING을 고려한다.
+
+공식 근거: [Bedrock 26.30 블록 정의](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/metadata/vanilladata_modules/mojang-blocks.json), [SETBLOCK](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/setblock?view=minecraft-bedrock-stable).
+
+### 10.2. GIVE 현수막 색상
+
+`/give @s minecraft:banner 1 <data>`의 0~15 전체 지급 16 PASS/0 FAIL. 실제 색상과 한국어 표시명이 예상과 일치한다. 침대와 색상 순서가 반대이므로 동일한 색상 인덱스를 공통 적용하지 않는다.
+
+| data | 게임 표시명 |
+|---:|---|
+| 0 | 검은색 현수막 |
+| 1 | 빨간색 현수막 |
+| 2 | 초록색 현수막 |
+| 3 | 갈색 현수막 |
+| 4 | 파란색 현수막 |
+| 5 | 보라색 현수막 |
+| 6 | 청록색 현수막 |
+| 7 | 회백색 현수막 |
+| 8 | 회색 현수막 |
+| 9 | 분홍색 현수막 |
+| 10 | 연두색 현수막 |
+| 11 | 노란색 현수막 |
+| 12 | 하늘색 현수막 |
+| 13 | 자홍색 현수막 |
+| 14 | 주황색 현수막 |
+| 15 | 하얀색 현수막 |
+
+공식 제작 레시피: [검은색(data 0)](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/behavior_pack/recipes/black_banner.json), [하얀색(data 15)](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/behavior_pack/recipes/white_banner.json). 이 현수막 16값은 기존 `minecraft:banner` 아이템의 변형으로 기록한다. 새로운 MakeCode 기본 아이템 상수 16개로 집계하지 않는다.
+
+### 10.3. 진행 상태
+
+- 현행 소스는 1,241개 중 1,211개 매핑, 30개 보류 그대로다.
+- 보류 30개 중 변환 근거 확보 18개(지도 1, 침대 16, 현수막 블록 1), SETBLOCK 대상 제외 3개(교육용 칠판), 추가 조사 9개다.
+- 현수막 QA 집계는 A·B·C 합계 19 PASS/1 FAIL이다. 기본 MakeCode/바닐라 시험이며 변경된 확장 Adapter 또는 Compiler를 통한 시험은 아직 진행하지 않았다. 상태 생략 시 설치 결과나 예외 조건의 추가 확인도 남아 있다.
+- 이번 기록에는 TypeScript, Registry 소스, PXT 버전 또는 행동팩 변경이 없다.
