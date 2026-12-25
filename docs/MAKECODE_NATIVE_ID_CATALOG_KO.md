@@ -44,7 +44,7 @@
 | 종류 | 대상 | 이유 |
 |---|---|---|
 | 블록 | TALLGRASS, MUSHROOM0/14/15, STONECUTTER | 레거시 표현/상태/다른 ID와의 충돌 |
-| 블록 | SLATE, POSTER, BOARD | Education 전용 칠판 변형, Bedrock Registry만으로 검증 불가 |
+| 블록 | SLATE, POSTER, BOARD | Education 사용자 확인에 따라 SETBLOCK 매핑 대상에서 제외. 원본 보류 행은 유지(9.4절) |
 | 블록 | BANNER | 색상 및 설치 방향 의미 보존 필요 |
 | 아이템 | 16개 침대 색상(BED_ITEM 포함) | 단일 문자열 bed만으로 기존 색상 정보 보존 불가 |
 | 아이템 | ROSE_RED, CACTUS_GREEN, DANDELION_YELLOW, CLOWNFISH | 신규 상수와 동일 ID 충돌 가능성, 역사적 별칭 검토 |
@@ -108,7 +108,7 @@
 
 - 기준 소스는 `703ded3`, Extension `0.0.40`, MakeCode target `2.2.14`다. 사용자가 알려 준 게임 버전은 Education **26.34**, Bedrock **26.71**이다. 제공된 보고서 자체에는 클라이언트 버전 확인 기록이 없다.
 - 근거는 사용자 직접 관찰과 제공된 `CBX-지도-QA-Education-Bedrock.md`, `CBX-침대-색상-QA-Education.md`다. Education 채팅 명령의 지급 결과를 정리했다. 이번 문서 갱신 중 게임을 재실행하지 않았다. Bedrock 26.71 실게임, 확장 경유 실행 및 침대 SETBLOCK은 미검증이다.
-- 현재 [상수 원본](../registry/source/makecode/native_ids_2.2.14.json)은 **1,241개 중 1,211개 정적 매핑, 30개 보류**다. 보류 중 17개는 GIVE 변환 근거를 확보했다. 이 17개를 실제 구현하고 검증하면 남는 후보는 아이템 4개와 블록 9개다. 이번 기록으로 상태를 변경하지 않았다.
+- 현재 [상수 원본](../registry/source/makecode/native_ids_2.2.14.json)은 **1,241개 중 1,211개 정적 매핑, 30개 보류**다. 보류 중 17개는 GIVE 변환 근거를 확보했다. 나머지 13개 중 칠판 3개는 SETBLOCK 대상에서 제외하고 아이템 4개와 블록 6개를 추가 조사한다. 이번 기록으로 원본 매핑 상태를 변경하지 않았다.
 
 ### 9.1. Education GIVE 지도
 
@@ -163,9 +163,22 @@ MakeCode **블록** 상수 `BED`(26)는 이미 `minecraft:bed`로 매핑돼 있�
 - 일반 `BED` 선택에는 색상 손실 WARNING을 띄우지 않는다. 향후 실제 색상 선택 정보가 있는 경로에서만 “선택한 침대 색상은 SETBLOCK에 반영되지 않습니다.”라고 경고한다. 유효한 명령은 그대로 실행한다.
 - 무효한 상태를 직접 입력하면 기존 상태 검증을 적용한다. 임의로 상태를 삭제하거나 아이템 data를 방향 값으로 해석하지 않는다. 커스텀 네임스페이스에 바닐라 침대 규칙을 일괄 적용하지 않는다.
 
-### 9.4. 다음 검증 순서
+### 9.4. 기존 QA 재사용 및 교육용 칠판 처리 (2026-12-25 보완)
 
-1. **Education 26.34 바닐라 침대** — 기존 `CBX QA` 월드의 빈 시험 구역에서 받침과 두 칸 여유를 확인한다. `/setblock ~2 ~ ~ minecraft:bed`를 기준으로 명령 응답, 실제로 남는 부분 수, 색상과 방향을 따로 기록한다. `direction` 0~3과 `head_piece_bit` false/true 조합을 시험하고, 두 부분을 설치할 때 순서에 따른 유지·파손 여부를 확인한다. 기본 상태와 `occupied_bit` 명시 결과도 구분한다. `color`는 자동완성 및 잘못된 상태 입력 시 진단만 확인한다.
-2. **남은 13개** — 아이템 `ROSE_RED`, `CACTUS_GREEN`, `DANDELION_YELLOW`, `CLOWNFISH`는 현대 ID와의 동등성을 확인한다. 블록 `SLATE`, `POSTER`, `BOARD`는 Education 칠판 크기, `MUSHROOM0/14/15`는 표면 상태, `TALLGRASS`, `STONECUTTER`, `BANNER`는 각각 종류·레거시 ID·설치 방향과 색상 보존을 확인한다.
+[2026-12-10 실게임 결과](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L126-L138)와 [QA 원장](EDUCATION_COMMAND_RUNTIME_QA_CHECKLIST_KO.csv#L39-L43)에서 MakeCode 블록으로 실행한 SETBLOCK 5건의 통과를 확인했다. 기존 시험 환경은 안정판 QA 월드와 `UsedThis Integration QA 030`이다. 이번 조사에서 공통 동작을 일괄 재시험하지 않는다.
+
+| 기존 케이스 | 확인한 동작 | 판정 |
+|---|---|---|
+| QA-03-001~004 | 기본 배치, replace, destroy, keep. keep은 기존 블록 유지와 빈칸 배치 모두 확인 | PASS |
+| QA-03-005 | `qa3set`으로 오버월드 `14 202 31`에 참나무 원목을 배치하고 게임 `testforblock`으로 `pillar_axis="x"` 일치 확인. 시험 칸 원복 | PASS |
+
+이 결과는 문자열 상태를 전달해 실제로 배치한 사례다. 원장과 해당 실행 기록에서 침대의 방향·머리 부분, 두 칸 유지 여부를 확인한 사례는 찾지 못했다. 26.34 또는 최신 확장판에서 이 사례를 재실행한 것으로 집계하지 않는다.
+
+**교육용 칠판** — 사용자가 Education의 SETBLOCK 대상 목록에서 칠판을 찾을 수 없다고 확인했다. MakeCode의 `SLATE`(823), `POSTER`(66360), `BOARD`(131897)는 이번 SETBLOCK 매핑 및 크기별 설치 시험에서 제외한다. [현재 Registry](../src/registry/registry_lookup.generated.ts)의 `minecraft:chalkboard`는 엔티티 목록에만 있다. 이 ID를 블록으로 대입하거나 SUMMON 등으로 대체하지 않는다. 다른 명령의 지원 여부는 별도 판단한다. 선택 시 안내 문구 제안은 “교육용 칠판은 이 버전의 SETBLOCK 대상 목록에 없습니다.”이다. 이 문구는 아직 구현하지 않았다.
+
+### 9.5. 다음 검증 순서
+
+1. **매핑 추가 조사 10개** — 아이템 `ROSE_RED`, `CACTUS_GREEN`, `DANDELION_YELLOW`, `CLOWNFISH`는 현대 ID와의 동등성을 확인한다. 블록 `MUSHROOM0`, `MUSHROOM14`, `MUSHROOM15`는 표면 상태, `TALLGRASS`, `STONECUTTER`, `BANNER`는 각각 종류·레거시 ID·설치 방향과 색상 보존을 확인한다.
+2. **침대 고유 동작만 필요시 확인** — `BED`는 이미 매핑돼 있으므로 위 10개에 포함하지 않는다. 기존 `CBX QA` 월드에서 기본 배치 시 남는 부분 수, 기본 색상·방향, `direction`과 `head_piece_bit` 지정 시 두 부분의 연결·유지를 확인한다. 명령의 성공 응답과 실제 설치 결과를 구분한다. 색상 16종과 공통 상태 전달은 반복하지 않는다.
 3. **구현 후 확장 QA** — 사용자가 지정한 기존 `UsedThis` 프로젝트를 사용한다. 1,211개 기존 매핑의 자동 회귀 검사와 대표 인게임 결과를 분리한다. 침대 0·11·14·15, 빈 위치 표시 지도 2, 일반 아이템을 대조한다. 자동 data와 사용자 입력이 충돌할 때의 처리 규칙을 정하고 생략·명시적 0·수량·컴포넌트 보존을 검사한다. JavaScript ↔ Blocks, Preview 명령문, 실제 실행, 한국어·영어 도움말과 진단을 각각 확인한다. 침대 SETBLOCK은 입력 한 건당 같은 명령 한 건이 출력되는지 검사한다.
 4. **버전 비교** — Bedrock 26.71에서 지도 6과 15~26을 별도 시험하고 Education 업데이트 시 재검증한다. 실게임 QA 시작 전 사용자에게 알리고 시험 후 변경한 구역과 시험용 아이템만 정리한다.
