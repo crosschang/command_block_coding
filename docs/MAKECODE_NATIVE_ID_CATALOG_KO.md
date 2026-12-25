@@ -6,6 +6,8 @@
 - 상태: 전체 선언 분석, 1,211개 ID 정적 매핑/모의 커맨드 경로 PASS, 30개 보류
 - 기존 시험판 사용자 제공 UI QA PASS. 확장된 전체 매핑의 실제 MakeCode 컴파일/게임 실행은 미검증.
 
+> **2026-12-25 1차 QA 갱신** · [지도·침대 실게임 결과와 다음 검증](#qa-20261225)을 우선 참고한다. 7~8절은 초기 관찰 기록이다. 아래 매핑 수치는 현재 소스 기준이다.
+
 ## 1. 전체 분석 결과
 
 | 종류 | 공식 선언 수 | ID 매핑 | 보류 |
@@ -97,3 +99,73 @@
 현행 `custom.ts`의 `Command.give`는 선택적 `count` 및 `data`를 받으며 `Command.giveData` reporter를 통해 정수값을 기존 GIVE AST/Compiler 경로에 전달한다. 따라서 ID는 기존 `MAP → minecraft:filled_map`으로 유지하고, 지도 데이터값은 기존 GIVE data 블록으로 지정하는 방식을 사용한다. 예: `give @s minecraft:filled_map 1 2` (입력 형식 예시, 사용자 실제 실행 문자열로 기록하지 않음).
 
 `EMPTY_LOCATOR_MAP`은 별도의 데이터 확인 전까지 기존 보류를 유지한다. 이 세션에서 실게임 재실행을 하지 않았으며, 상수 매핑·PXT 버전·행동팩 변경은 없다.
+
+<a id="qa-20261225"></a>
+
+## 9. 지도·침대 1차 QA 및 바닐라 명령 유지 결정 (2026-12-25)
+
+**결정** — `GIVE`는 아이템 ID와 data를 구분해 보존한다. `SETBLOCK`은 입력한 좌표·블록 ID·상태·처리 모드를 유지하고 바닐라 `setblock` 한 명령으로 출력한다. 색상을 맞추기 위해 다른 명령을 추가하거나 `CLONE`, `STRUCTURE`, 행동팩 전용 동작으로 바꾸지 않는다.
+
+- 기준 소스는 `703ded3`, Extension `0.0.40`, MakeCode target `2.2.14`다. 사용자가 알려 준 게임 버전은 Education **26.34**, Bedrock **26.71**이다. 제공된 보고서 자체에는 클라이언트 버전 확인 기록이 없다.
+- 근거는 사용자 직접 관찰과 제공된 `CBX-지도-QA-Education-Bedrock.md`, `CBX-침대-색상-QA-Education.md`다. Education 채팅 명령의 지급 결과를 정리했다. 이번 문서 갱신 중 게임을 재실행하지 않았다. Bedrock 26.71 실게임, 확장 경유 실행 및 침대 SETBLOCK은 미검증이다.
+- 현재 [상수 원본](../registry/source/makecode/native_ids_2.2.14.json)은 **1,241개 중 1,211개 정적 매핑, 30개 보류**다. 보류 중 17개는 GIVE 변환 근거를 확보했다. 이 17개를 실제 구현하고 검증하면 남는 후보는 아이템 4개와 블록 9개다. 이번 기록으로 상태를 변경하지 않았다.
+
+### 9.1. Education GIVE 지도
+
+`EMPTY_MAP`(395)과 `MAP`(358)의 기존 ID 매핑은 유지한다. `EMPTY_LOCATOR_MAP`(131467)은 `minecraft:empty_map`과 명시적 data `2`를 함께 전달해야 한다. `filled_map`의 data `2`는 이미 채워진 위치 표시 지도다.
+
+| 아이템 ID | data | 결과 | 관찰 |
+|---|---|---|---|
+| `minecraft:empty_map` | 2 | PASS | 빈 위치 표시 지도 |
+| `minecraft:filled_map` | 0, 1 | PASS | 지급 위치 기준 일반 지도, 플레이어 위치 표시 없음. 두 값의 내부 차이는 미확인 |
+| `minecraft:filled_map` | 2 | PASS | 지급 위치 기준, 플레이어 위치 표시 있음 |
+| `minecraft:filled_map` | 3, 4, 5 | PASS | 순서대로 해양 탐험가 지도, 삼림 대저택 지도, 보물 지도 |
+| `minecraft:filled_map` | 6 | FAIL | 지도 데이터 오류. 아이콘 이름은 `map_locked`이나 실패 원인 및 잠금 동작은 미확인 |
+| `minecraft:filled_map` | 7~11 | PASS | 순서대로 눈 덮인 마을, 타이가 마을, 평원 마을, 대초원 마을, 사막 마을 지도 |
+| `minecraft:filled_map` | 12~14 | PASS | 정글 탐험가 지도, 늪 탐험가 지도, 체험판 탐험가 지도(게임 표기). 세 지도에서 표식 확인 |
+| `minecraft:filled_map` | 15~22 | FAIL | 버려진 야영지 아이콘에 해당하는 8개 후보 모두 미지급 |
+| `minecraft:filled_map` | 23~26 | FAIL | 고대 도시·폐광·사막 피라미드·따뜻한 바다 유적 후보 모두 미지급 |
+
+`filled_map`만 집계하면 27개 값 중 14개 성공, 13개 실패다. 7~26은 값별 1회 실행했다. 15~26은 모두 “제공된 지도 데이터가 유효하지 않습니다”로 실패했고 빈 지도도 지급되지 않았다. [Bedrock 26.50 변경 기록](https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-50-changelog)과 [26.30](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/resource_pack/textures/item_texture.json)·[26.70](https://github.com/Mojang/bedrock-samples/blob/v1.26.70.3/resource_pack/textures/item_texture.json) 샘플에 비추어 버전 차이가 유력하다. 아이콘 순서만으로 Bedrock 명령의 성공이나 실패 원인을 확정하지 않는다.
+
+### 9.2. Education GIVE 침대
+
+`/give @s minecraft:bed 1 <data>`로 0~15를 각각 시험했다. **16개 모두 1개씩 지급됐으며 인벤토리 색상도 일치했다.** 표의 이름은 실제 한국어 표기다. MakeCode 값은 상수 원본과 대조했다.
+
+| data | MakeCode 아이템 상수 | MakeCode 값 | 게임 표시명 |
+|---:|---|---:|---|
+| 0 | `BED_ITEM` | 355 | 하얀색 침대 |
+| 1 | `ORANGE_BED` | 65891 | 주황색 침대 |
+| 2 | `MAGENTA_BED` | 131427 | 자홍색 침대 |
+| 3 | `LIGHT_BLUE_BED` | 196963 | 하늘색 침대 |
+| 4 | `YELLOW_BED` | 262499 | 노란색 침대 |
+| 5 | `LIME_BED` | 328035 | 연두색 침대 |
+| 6 | `PINK_BED` | 393571 | 분홍색 침대 |
+| 7 | `GRAY_BED` | 459107 | 회색 침대 |
+| 8 | `LIGHT_GRAY_BED` | 524643 | 회백색 침대 |
+| 9 | `CYAN_BED` | 590179 | 청록색 침대 |
+| 10 | `PURPLE_BED` | 655715 | 보라색 침대 |
+| 11 | `BLUE_BED` | 721251 | 파란색 침대 |
+| 12 | `BROWN_BED` | 786787 | 갈색 침대 |
+| 13 | `GREEN_BED` | 852323 | 초록색 침대 |
+| 14 | `RED_BED` | 917859 | 빨간색 침대 |
+| 15 | `BLACK_BED` | 983395 | 검은색 침대 |
+
+이 16개에 한해 숫자값이 `355 + 65536 × data`와 일치한다. 다른 종류에 이 계산을 일괄 적용하지 않는다. 전체 상수값으로 조회하고 변환 결과를 [ItemStack](../src/ast/item.ts)의 `id`와 `data`에 분리한다. 특히 하얀색의 명시적 `0`과 입력 생략을 구분한다. ID만 받는 기존 선택기에서 색상 정보를 안내 없이 제거하지 않는다. CLEAR·REPLACEITEM·hasitem의 데이터 의미와 지원 여부는 별도 검증한다.
+
+### 9.3. SETBLOCK과 안내 원칙
+
+MakeCode **블록** 상수 `BED`(26)는 이미 `minecraft:bed`로 매핑돼 있다. [현재 Registry](../src/registry/block_state_registry.generated.ts)와 [공식 블록 목록](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/vanillalistingsreference/blocks?view=minecraft-bedrock-stable)의 상태는 `direction`(0~3), `head_piece_bit`(머리 부분 여부), `occupied_bit`(사용 중 여부)다. [SETBLOCK 문법](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/setblock?view=minecraft-bedrock-stable)에 GIVE의 아이템 data 입력은 없으며 침대 상태에 `color`가 없다. 기본 색상, 한 번에 생성되는 부분, 방향별 설치 결과는 실게임에서 확인해야 한다.
+
+다음은 **구현 예정**인 안내 기준이다.
+
+- 도움말과 INFO에는 “침대는 SETBLOCK에서 색상을 지정할 수 없습니다. 방향과 머리 부분 여부 등을 블록 상태로 지정할 수 있습니다.”라고 안내한다.
+- 일반 `BED` 선택에는 색상 손실 WARNING을 띄우지 않는다. 향후 실제 색상 선택 정보가 있는 경로에서만 “선택한 침대 색상은 SETBLOCK에 반영되지 않습니다.”라고 경고한다. 유효한 명령은 그대로 실행한다.
+- 무효한 상태를 직접 입력하면 기존 상태 검증을 적용한다. 임의로 상태를 삭제하거나 아이템 data를 방향 값으로 해석하지 않는다. 커스텀 네임스페이스에 바닐라 침대 규칙을 일괄 적용하지 않는다.
+
+### 9.4. 다음 검증 순서
+
+1. **Education 26.34 바닐라 침대** — 기존 `CBX QA` 월드의 빈 시험 구역에서 받침과 두 칸 여유를 확인한다. `/setblock ~2 ~ ~ minecraft:bed`를 기준으로 명령 응답, 실제로 남는 부분 수, 색상과 방향을 따로 기록한다. `direction` 0~3과 `head_piece_bit` false/true 조합을 시험하고, 두 부분을 설치할 때 순서에 따른 유지·파손 여부를 확인한다. 기본 상태와 `occupied_bit` 명시 결과도 구분한다. `color`는 자동완성 및 잘못된 상태 입력 시 진단만 확인한다.
+2. **남은 13개** — 아이템 `ROSE_RED`, `CACTUS_GREEN`, `DANDELION_YELLOW`, `CLOWNFISH`는 현대 ID와의 동등성을 확인한다. 블록 `SLATE`, `POSTER`, `BOARD`는 Education 칠판 크기, `MUSHROOM0/14/15`는 표면 상태, `TALLGRASS`, `STONECUTTER`, `BANNER`는 각각 종류·레거시 ID·설치 방향과 색상 보존을 확인한다.
+3. **구현 후 확장 QA** — 사용자가 지정한 기존 `UsedThis` 프로젝트를 사용한다. 1,211개 기존 매핑의 자동 회귀 검사와 대표 인게임 결과를 분리한다. 침대 0·11·14·15, 빈 위치 표시 지도 2, 일반 아이템을 대조한다. 자동 data와 사용자 입력이 충돌할 때의 처리 규칙을 정하고 생략·명시적 0·수량·컴포넌트 보존을 검사한다. JavaScript ↔ Blocks, Preview 명령문, 실제 실행, 한국어·영어 도움말과 진단을 각각 확인한다. 침대 SETBLOCK은 입력 한 건당 같은 명령 한 건이 출력되는지 검사한다.
+4. **버전 비교** — Bedrock 26.71에서 지도 6과 15~26을 별도 시험하고 Education 업데이트 시 재검증한다. 실게임 QA 시작 전 사용자에게 알리고 시험 후 변경한 구역과 시험용 아이템만 정리한다.
