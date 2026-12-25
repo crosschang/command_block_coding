@@ -79,3 +79,21 @@
 공식 참고: [Minecraft 지도 제작대 설명](https://www.minecraft.net/sv-se/article/block-week--cartography-table), [Bedrock GIVE 명령](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/give?view=minecraft-bedrock-stable), [Bedrock Block Enum](https://learn.microsoft.com/en-us/minecraft/creator/commands/enums/block?view=minecraft-bedrock-stable). 이 공식 Bedrock 자료와 별개로 Education에서의 사용자 관찰 범위를 유지한다.
 
 이번 기록으로 1,211개 매핑/30개 보류 수치와 소스, 기존 QA 판정, Extension 버전은 변경하지 않는다.
+
+## 8. 사용자 실게임 GIVE 지도 데이터값 확인 (2026-12-25)
+
+사용자가 이전의 보류 이후 추가 테스트하여 `minecraft:filled_map`을 GIVE할 때의 데이터값별 결과를 직접 보고했다. 이 기록은 7절의 빈 위치 지도 관련 초기 관찰을 구체화·정정한다. 이번 테스트 대상은 `filled_map`이며 `EMPTY_LOCATOR_MAP` 상수나 `empty_map`의 데이터값까지 검증한 것은 아니다. 사용한 세부 게임 버전, 대상/수량 등 전체 명령 문자열은 미제공이다.
+
+| GIVE data | 사용자 확인 결과 | 플레이어 위치 표시 |
+|---:|---|---|
+| 0 | GIVE로 받은 위치를 기준으로 지도 생성 | 없음 |
+| 1 | GIVE로 받은 위치를 기준으로 지도 생성 | 없음 |
+| 2 | GIVE로 받은 위치를 기준으로 지도 생성 | 있음 |
+| 3 | 해양 탐험가 지도 확인(특정 위치가 표시되는 지도) | 미확인 |
+| 4 이상 | 3부터 특정 위치 지도가 나온다는 사용자 설명은 있으나 값별 지도 종류/동작 결과는 미제공 | 미검증 |
+
+0과 1의 다른 내부 의미까지 동일하다는 결론은 내리지 않는다. 해양 탐험가 지도의 목표 지역 또는 구조물 위치를 임의로 확정하지 않는다.
+
+현행 `custom.ts`의 `Command.give`는 선택적 `count` 및 `data`를 받으며 `Command.giveData` reporter를 통해 정수값을 기존 GIVE AST/Compiler 경로에 전달한다. 따라서 ID는 기존 `MAP → minecraft:filled_map`으로 유지하고, 지도 데이터값은 기존 GIVE data 블록으로 지정하는 방식을 사용한다. 예: `give @s minecraft:filled_map 1 2` (입력 형식 예시, 사용자 실제 실행 문자열로 기록하지 않음).
+
+`EMPTY_LOCATOR_MAP`은 별도의 데이터 확인 전까지 기존 보류를 유지한다. 이 세션에서 실게임 재실행을 하지 않았으며, 상수 매핑·PXT 버전·행동팩 변경은 없다.
