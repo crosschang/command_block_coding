@@ -5,11 +5,11 @@ const rel='registry/derived/bedrock/registry_navigation.json';
 const namespace={
     entity:'Entity',family:'Family',entity_event:'EntityEvent',spawn_event:'SpawnEvent',
     sound:'Sound',particle:'Particle',music:'Music',effect:'Effect',enchantment:'Enchantment',
-    gamerule:'Gamerule',animation:'Animation',controller:'AnimationController'
+    gamerule:'Gamerule',animation:'Animation',controller:'AnimationController',fog:'Fog',camera_preset:'CameraPreset'
 };
 const nsFor=k=>'MCFunction'+namespace[k]+'Library';
 const kindFor=ns=>Object.keys(namespace).find(k=>nsFor(k)===ns);
-const b4Kinds=['animation','controller'];
+const b4Kinds=['animation','controller','fog','camera_preset'];
 const coreKinds=Object.keys(namespace).filter(k=>!b4Kinds.includes(k));
 const local=id=>id.startsWith('minecraft:')?id.slice('minecraft:'.length):id;
 function index(groups) {
@@ -28,6 +28,8 @@ function loadNavigation(root) {
     const soundPrefixes=index(config.sound.prefixes), musicPrefixes=index(config.music.prefixes);
     const flat=Object.fromEntries(Object.entries(config.flat).map(([k,v])=>[k,index(v.groups)]));
     const entityOrder=[...Object.keys(config.entities.groups),config.entities.fallback];
+    const fixed=config.fixedRegistry;
+    assert.equal(fixed.namespace,'MCFunctionFixedIdLibrary');
     const orders={
         entity:entityOrder, entity_event:entityOrder,spawn_event:entityOrder,
         family:[...entityOrder,config.shared],
@@ -36,13 +38,14 @@ function loadNavigation(root) {
         sound:[...entityOrder.filter(g=>g!==config.entities.fallback),
             ...Object.keys(config.sound.blockTokens),config.sound.blockFallback,...Object.keys(config.sound.prefixes),config.sound.fallback],
         music:[...Object.keys(config.music.prefixes),config.music.fallback],
-        ...Object.fromEntries(Object.entries(config.flat).map(([k,v])=>[k,[...Object.keys(v.groups),v.fallback]]))
+        ...Object.fromEntries(Object.entries(config.flat).map(([k,v])=>[k,[...Object.keys(v.groups),v.fallback]])),
+        ...fixed.existingGroups
     };
     for(const [kind,order] of Object.entries(orders)) {
         assert.equal(new Set(order).size,order.length,kind+' duplicate categories');
         for(const name of order) {
-            assert(/^[A-Za-z0-9 /-]+$/.test(name),name);
-            for(const lang of ['ko','ja'])assert(config.categories[name]?.[lang]?.trim(),lang+' '+name);
+            assert(/^[A-Za-z0-9 /+-]+$/.test(name),name);
+            for(const lang of ['ko','ja'])if(!fixed.existingGroups[kind])assert(config.categories[name]?.[lang]?.trim(),lang+' '+name);
         }
     }
     for(const [alias,target] of Object.entries(config.entityTokenAliases)) {
@@ -51,7 +54,15 @@ function loadNavigation(root) {
     }
     const entity=id=>entities.get(local(id))||config.entities.fallback;
     const token=id=>entities.get(id)||entities.get(config.entityTokenAliases[id]);
-    return {config,orders,entity,token,blocks,soundPrefixes,musicPrefixes,flat};
+    const fixedGroups=['Direct Input','Numeric ID'];
+    for(const kind of Object.keys(fixed.children)){
+        assert(orders[kind]&&Number.isInteger(fixed.children[kind].directCount),kind);
+        if(kind==='gamerule')fixedGroups.push(...orders[kind].flatMap(g=>Object.keys(fixed.ruleTypes).map(t=>g+' - '+t)));
+        else fixedGroups.push(...orders[kind]);
+    }
+    fixedGroups.push('Custom');
+    assert.equal(new Set(fixedGroups).size,fixedGroups.length,'duplicate fixed-ID group name');
+    return {config,orders,entity,token,blocks,soundPrefixes,musicPrefixes,flat,fixed,fixedGroups};
 }
 function metadata(root,scope) {
     const read=(file,optional=false)=>{
@@ -59,7 +70,8 @@ function metadata(root,scope) {
         return optional&&!fs.existsSync(src)?null:JSON.parse(fs.readFileSync(src,'utf8'));
     };
     return scope==='b4'?{owners:read('animation_owner_links',true)}:{
-        families:new Map(read('families').entries.map(x=>[x.id,x.entities]))
+        families:new Map(read('families').entries.map(x=>[x.id,x.entities])),
+        rules:new Map(JSON.parse(fs.readFileSync(path.join(root,'registry/source/bedrock/gamerules.json'),'utf8')).entries.map(x=>[x.id,x.valueKind]))
     };
 }
 function choose(nav,data,row) {
@@ -90,13 +102,14 @@ function choose(nav,data,row) {
     assert(nav.flat[kind],'Unexpected navigation kind '+kind);
     return nav.flat[kind].get(local(id))||config.flat[kind].fallback;
 }
-const selectedFile=file=>coreKinds.concat('animation').some(k=>path.basename(file)===k+'_library.generated.ts');
+const selectedFile=file=>coreKinds.concat('animation','fog','camera_preset').some(k=>path.basename(file)===k+'_library.generated.ts');
 function stripNavigation(text) {
     return text.replace(/^    \/\/% subcategory="[^"\r\n]+"\r?\n/gm,'')
-        .replace(/^\/\/% subcategories='[^'\r\n]+'\r?\n/gm,'');
+        .replace(/^\/\/% subcategories='[^'\r\n]+'\r?\n/gm,'')
+        .replace(/^    \/\/% blockNamespace=MCFunctionFixedIdLibrary\r?\n/gm,'');
 }
 function decorateNavigation(file,text,nav,data) {
-    if(!selectedFile(file))return {text,rows:[]}; // Item, Block, Fog, Camera and block states unchanged.
+    if(!selectedFile(file))return {text,rows:[]}; // Item, Block and block states unchanged.
     const base=stripNavigation(text), rows=[], usedNs=new Set();
     const namespaces=[...base.matchAll(/^namespace (\w+)\s*\{/gm)];
     const expected=[...base.matchAll(/^    export function [\w$]+\(/gm)].length;
@@ -124,12 +137,21 @@ function decorateNavigation(file,text,nav,data) {
             const token=label.slice(0,-suffix.length);
             owner=token.includes(':')?token:'minecraft:'+token;
         }
-        const subcategory=choose(nav,data,{kind,id,owner});
-        assert(nav.orders[kind].includes(subcategory),kind+' invalid subcategory '+subcategory);
+        const child=nav.fixed.children[kind];
+        const oldGroup=annotations.match(/\bgroup="([^"]+)"/)?.[1];
+        const semantic=nav.fixed.existingGroups[kind]?oldGroup:choose(nav,data,{kind,id,owner});
+        assert(nav.orders[kind].includes(semantic),kind+' invalid semantic group '+semantic);
+        const subcategory=child?child.name:semantic;
+        const group=child?(kind==='gamerule'?semantic+' - '+data.rules.get(id):semantic):oldGroup;
+        if(child)assert(nav.fixedGroups.includes(group),kind+' invalid fixed-ID group '+group);
         const blockId=annotations.match(/\bblockId=([\w$-]+)/)[1];
-        rows.push({kind,ns,name,id,owner,subcategory,blockId});
-        usedNs.add(ns);
-        return '    //% subcategory='+JSON.stringify(subcategory)+(annotations.includes('\r\n')?'\r\n':'\n')+fragment;
+        rows.push({kind,ns,name,id,owner,subcategory,semantic,group,blockId});
+        if(!child)usedNs.add(ns);
+        const nl=annotations.includes('\r\n')?'\r\n':'\n';
+        const body=child?fragment.replace(/\bgroup="[^"]+"/,'group='+JSON.stringify(group)):fragment;
+        assert(!child||oldGroup,kind+' missing original group');
+        return '    //% subcategory='+JSON.stringify(subcategory)+nl+
+            (child?'    //% blockNamespace='+nav.fixed.namespace+nl:'')+body;
     });
     assert.equal(count,expected,file+': unexpected generated structure');
     assert(rows.length>0,file+': empty generated Registry');
@@ -137,7 +159,8 @@ function decorateNavigation(file,text,nav,data) {
     const counts=new Map();
     for(const row of rows){
         const key=row.ns+'/'+row.subcategory,n=(counts.get(key)||0)+1;
-        assert(n<=nav.config.maxFlyoutBlocks,'Registry navigation budget exceeded: '+key+' ('+n+')');
+        const direct=nav.fixed.children[row.kind]?.directCount||0;
+        assert(n+direct<=nav.config.maxFlyoutBlocks,'Registry navigation budget exceeded: '+key+' ('+(n+direct)+')');
         counts.set(key,n);
     }
     // Animation contains a second, legacy hidden namespace declaration.
@@ -152,6 +175,31 @@ function decorateNavigation(file,text,nav,data) {
 }
 function navigationLabels(nav,scope) {
     const kinds=scope==='core'?coreKinds:scope==='b4'?b4Kinds:[...coreKinds,...b4Kinds];
-    return [...new Set(kinds.flatMap(k=>nav.orders[k]))].map(name=>({name,...nav.config.categories[name]}));
+    const labels=new Map();
+    const add=(name,label,type)=>{
+        const key='{id:'+type+'}'+name;
+        labels.set(key,{name,key,ko:label.ko,ja:label.ja});
+    };
+    for(const kind of kinds){
+        const child=nav.fixed.children[kind];
+        if(!child){
+            for(const g of nav.orders[kind])add(g,nav.config.categories[g],'subcategory');
+            continue;
+        }
+        add(child.name,child,'subcategory');
+        if(nav.fixed.existingGroups[kind]){
+            if(kind==='fog')add('Other / Unknown',{ko:'기타·미확인',ja:'その他・未確認'},'group');
+            continue; // Existing Fog/Camera group translations stay intact.
+        }
+        for(const g of nav.orders[kind]){
+            const cat=nav.config.categories[g];
+            if(kind==='gamerule'){
+                for(const [type,tr] of Object.entries(nav.fixed.ruleTypes)){
+                    add(g+' - '+type,{ko:cat.ko+' · '+tr.ko,ja:cat.ja+'・'+tr.ja},'group');
+                }
+            }else add(g,cat,'group');
+        }
+    }
+    return [...labels.values()];
 }
 module.exports={rel,loadNavigation,metadata,choose,decorateNavigation,stripNavigation,navigationLabels,coreKinds,b4Kinds,nsFor};

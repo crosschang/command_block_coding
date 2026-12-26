@@ -51,6 +51,7 @@
         "src/libraries/block_state_library.generated.ts",
         "src/libraries/entity_library.ts",
         "src/libraries/entity_library.generated.ts",
+        "src/libraries/fixed_id_library.ts",
         "src/libraries/effect_library.ts",
         "src/libraries/effect_library.generated.ts",
         "src/libraries/music_library.ts",

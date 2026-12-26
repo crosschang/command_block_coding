@@ -148,7 +148,7 @@ function planRegistryLabels({root, scope = 'all', generatedRoot = root}) {
             table['{id:subcategory}' + category.name] = category[lang];
         }
         for (const category of navigationCategories) {
-            const key='{id:subcategory}'+category.name;
+            const key=category.key;
             assert(table[key]===undefined || table[key]===category[lang], 'Conflicting Registry subcategory translation: '+lang+' '+key);
             table[key]=category[lang];
         }

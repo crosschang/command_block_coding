@@ -1,11 +1,11 @@
 /** AUTO-GENERATED FILE. DO NOT EDIT BY HAND.
  * Source: registry/source/bedrock/enchantments.json
  * Generator: tools/generate_registry.ps1 */
-//% subcategories='["Melee Weapon Enchantments","Ranged and Trident Enchantments","Armor Enchantments","Tool and Fishing Enchantments","General Enchantments and Curses","Other Enchantments"]'
 namespace MCFunctionEnchantmentLibrary {
     /** Registry: Enchantment aqua_affinity. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_aqua_affinity
     //% block="enchantment aqua_affinity"
     export function aquaAffinity(): EnchantmentRef {
@@ -13,8 +13,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment bane_of_arthropods. Enchantment ID for ENCHANT. Registry level: 1..5. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_bane_of_arthropods
     //% block="enchantment bane_of_arthropods"
     export function baneOfArthropods(): EnchantmentRef {
@@ -22,8 +23,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment blast_protection. Enchantment ID for ENCHANT. Registry level: 1..4. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_blast_protection
     //% block="enchantment blast_protection"
     export function blastProtection(): EnchantmentRef {
@@ -31,8 +33,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment breach. Enchantment ID for ENCHANT. Registry level: 1..4. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_breach
     //% block="enchantment breach"
     export function breach(): EnchantmentRef {
@@ -40,8 +43,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment channeling. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_channeling
     //% block="enchantment channeling"
     export function channeling(): EnchantmentRef {
@@ -49,8 +53,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment curse_of_binding. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="General Enchantments and Curses"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="General Enchantments and Curses"
     //% blockId=mcfunction_enchantment_registry_curse_of_binding
     //% block="enchantment curse_of_binding"
     export function curseOfBinding(): EnchantmentRef {
@@ -58,8 +63,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment curse_of_vanishing. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="General Enchantments and Curses"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="General Enchantments and Curses"
     //% blockId=mcfunction_enchantment_registry_curse_of_vanishing
     //% block="enchantment curse_of_vanishing"
     export function curseOfVanishing(): EnchantmentRef {
@@ -67,8 +73,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment density. Enchantment ID for ENCHANT. Registry level: 1..5. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_density
     //% block="enchantment density"
     export function density(): EnchantmentRef {
@@ -76,8 +83,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment depth_strider. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_depth_strider
     //% block="enchantment depth_strider"
     export function depthStrider(): EnchantmentRef {
@@ -85,8 +93,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment efficiency. Enchantment ID for ENCHANT. Registry level: 1..5. Check Education version support. */
-    //% subcategory="Tool and Fishing Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Tool and Fishing Enchantments"
     //% blockId=mcfunction_enchantment_registry_efficiency
     //% block="enchantment efficiency"
     export function efficiency(): EnchantmentRef {
@@ -94,8 +103,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment feather_falling. Enchantment ID for ENCHANT. Registry level: 1..4. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_feather_falling
     //% block="enchantment feather_falling"
     export function featherFalling(): EnchantmentRef {
@@ -103,8 +113,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment fire_aspect. Enchantment ID for ENCHANT. Registry level: 1..2. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_fire_aspect
     //% block="enchantment fire_aspect"
     export function fireAspect(): EnchantmentRef {
@@ -112,8 +123,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment fire_protection. Enchantment ID for ENCHANT. Registry level: 1..4. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_fire_protection
     //% block="enchantment fire_protection"
     export function fireProtection(): EnchantmentRef {
@@ -121,8 +133,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment flame. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_flame
     //% block="enchantment flame"
     export function flame(): EnchantmentRef {
@@ -130,8 +143,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment fortune. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Tool and Fishing Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Tool and Fishing Enchantments"
     //% blockId=mcfunction_enchantment_registry_fortune
     //% block="enchantment fortune"
     export function fortune(): EnchantmentRef {
@@ -139,8 +153,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment frost_walker. Enchantment ID for ENCHANT. Registry level: 1..2. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_frost_walker
     //% block="enchantment frost_walker"
     export function frostWalker(): EnchantmentRef {
@@ -148,8 +163,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment impaling. Enchantment ID for ENCHANT. Registry level: 1..5. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_impaling
     //% block="enchantment impaling"
     export function impaling(): EnchantmentRef {
@@ -157,8 +173,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment infinity. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_infinity
     //% block="enchantment infinity"
     export function infinity(): EnchantmentRef {
@@ -166,8 +183,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment knockback. Enchantment ID for ENCHANT. Registry level: 1..2. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_knockback
     //% block="enchantment knockback"
     export function knockback(): EnchantmentRef {
@@ -175,8 +193,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment looting. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_looting
     //% block="enchantment looting"
     export function looting(): EnchantmentRef {
@@ -184,8 +203,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment loyalty. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_loyalty
     //% block="enchantment loyalty"
     export function loyalty(): EnchantmentRef {
@@ -193,8 +213,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment luck_of_the_sea. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Tool and Fishing Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Tool and Fishing Enchantments"
     //% blockId=mcfunction_enchantment_registry_luck_of_the_sea
     //% block="enchantment luck_of_the_sea"
     export function luckOfTheSea(): EnchantmentRef {
@@ -202,8 +223,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment lure. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Tool and Fishing Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Tool and Fishing Enchantments"
     //% blockId=mcfunction_enchantment_registry_lure
     //% block="enchantment lure"
     export function lure(): EnchantmentRef {
@@ -211,8 +233,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment mending. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="General Enchantments and Curses"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="General Enchantments and Curses"
     //% blockId=mcfunction_enchantment_registry_mending
     //% block="enchantment mending"
     export function mending(): EnchantmentRef {
@@ -220,8 +243,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment multishot. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_multishot
     //% block="enchantment multishot"
     export function multishot(): EnchantmentRef {
@@ -229,8 +253,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment piercing. Enchantment ID for ENCHANT. Registry level: 1..4. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_piercing
     //% block="enchantment piercing"
     export function piercing(): EnchantmentRef {
@@ -238,8 +263,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment power. Enchantment ID for ENCHANT. Registry level: 1..5. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_power
     //% block="enchantment power"
     export function power(): EnchantmentRef {
@@ -247,8 +273,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment projectile_protection. Enchantment ID for ENCHANT. Registry level: 1..4. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_projectile_protection
     //% block="enchantment projectile_protection"
     export function projectileProtection(): EnchantmentRef {
@@ -256,8 +283,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment protection. Enchantment ID for ENCHANT. Registry level: 1..4. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_protection
     //% block="enchantment protection"
     export function protection(): EnchantmentRef {
@@ -265,8 +293,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment punch. Enchantment ID for ENCHANT. Registry level: 1..2. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_punch
     //% block="enchantment punch"
     export function punch(): EnchantmentRef {
@@ -274,8 +303,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment quick_charge. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_quick_charge
     //% block="enchantment quick_charge"
     export function quickCharge(): EnchantmentRef {
@@ -283,8 +313,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment respiration. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_respiration
     //% block="enchantment respiration"
     export function respiration(): EnchantmentRef {
@@ -292,8 +323,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment riptide. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Ranged and Trident Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Ranged and Trident Enchantments"
     //% blockId=mcfunction_enchantment_registry_riptide
     //% block="enchantment riptide"
     export function riptide(): EnchantmentRef {
@@ -301,8 +333,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment sharpness. Enchantment ID for ENCHANT. Registry level: 1..5. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_sharpness
     //% block="enchantment sharpness"
     export function sharpness(): EnchantmentRef {
@@ -310,8 +343,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment silk_touch. Enchantment ID for ENCHANT. Registry level: 1..1. Check Education version support. */
-    //% subcategory="Tool and Fishing Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Tool and Fishing Enchantments"
     //% blockId=mcfunction_enchantment_registry_silk_touch
     //% block="enchantment silk_touch"
     export function silkTouch(): EnchantmentRef {
@@ -319,8 +353,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment smite. Enchantment ID for ENCHANT. Registry level: 1..5. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_smite
     //% block="enchantment smite"
     export function smite(): EnchantmentRef {
@@ -328,8 +363,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment soul_speed. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_soul_speed
     //% block="enchantment soul_speed"
     export function soulSpeed(): EnchantmentRef {
@@ -337,8 +373,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment swift_sneak. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_swift_sneak
     //% block="enchantment swift_sneak"
     export function swiftSneak(): EnchantmentRef {
@@ -346,8 +383,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment thorns. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Armor Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Armor Enchantments"
     //% blockId=mcfunction_enchantment_registry_thorns
     //% block="enchantment thorns"
     export function thorns(): EnchantmentRef {
@@ -355,8 +393,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment unbreaking. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="General Enchantments and Curses"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="General Enchantments and Curses"
     //% blockId=mcfunction_enchantment_registry_unbreaking
     //% block="enchantment unbreaking"
     export function unbreaking(): EnchantmentRef {
@@ -364,8 +403,9 @@ namespace MCFunctionEnchantmentLibrary {
     }
 
     /** Registry: Enchantment wind_burst. Enchantment ID for ENCHANT. Registry level: 1..3. Check Education version support. */
-    //% subcategory="Melee Weapon Enchantments"
-    //% group="Registry"
+    //% subcategory="Enchantment IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Melee Weapon Enchantments"
     //% blockId=mcfunction_enchantment_registry_wind_burst
     //% block="enchantment wind_burst"
     export function windBurst(): EnchantmentRef {

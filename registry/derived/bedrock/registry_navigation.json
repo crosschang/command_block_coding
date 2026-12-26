@@ -1083,5 +1083,73 @@
       ]
     },
     "fallback": "Other Music Tracks"
+  },
+  "fixedRegistry": {
+    "namespace": "MCFunctionFixedIdLibrary",
+    "children": {
+      "effect": {
+        "name": "Effect IDs",
+        "ko": "효과",
+        "ja": "効果",
+        "directCount": 1
+      },
+      "enchantment": {
+        "name": "Enchantment IDs",
+        "ko": "마법 부여",
+        "ja": "エンチャント",
+        "directCount": 2
+      },
+      "gamerule": {
+        "name": "Game Rule IDs",
+        "ko": "게임 규칙",
+        "ja": "ゲームルール",
+        "directCount": 1
+      },
+      "music": {
+        "name": "Music Tracks",
+        "ko": "음악",
+        "ja": "音楽",
+        "directCount": 1
+      },
+      "fog": {
+        "name": "Fog IDs",
+        "ko": "안개",
+        "ja": "フォグ",
+        "directCount": 1
+      },
+      "camera_preset": {
+        "name": "Camera Presets",
+        "ko": "카메라 프리셋",
+        "ja": "カメラプリセット",
+        "directCount": 1
+      }
+    },
+    "ruleTypes": {
+      "Boolean": {
+        "ko": "참·거짓",
+        "ja": "真偽値"
+      },
+      "Integer": {
+        "ko": "정수",
+        "ja": "整数"
+      },
+      "Enum": {
+        "ko": "열거형",
+        "ja": "選択肢"
+      }
+    },
+    "existingGroups": {
+      "fog": [
+        "Air + Water",
+        "Water Only",
+        "Air + Water + Weather",
+        "Lava Included",
+        "Powder Snow",
+        "Other / Unknown"
+      ],
+      "camera_preset": [
+        "Built-in"
+      ]
+    }
   }
 }

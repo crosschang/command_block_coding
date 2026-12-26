@@ -3,6 +3,8 @@
 //% groups='["Direct Input", "Registry"]'
 namespace MCFunctionEffectLibrary {
     /** Supplies a effect identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_effect_custom_id

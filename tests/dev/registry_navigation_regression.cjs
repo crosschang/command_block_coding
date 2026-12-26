@@ -38,11 +38,11 @@ assert.equal(navTool.choose(nav,{owners:null},{kind:'animation',id:'animation.un
 const expectedParents={entity:3,family:1,entity_event:1,spawn_event:1,animation:1,controller:1,
     sound:1,particle:1,music:1,effect:1,enchantment:2,gamerule:1};
 const allRows=[];
-for(const kind of [...navTool.coreKinds,'animation']){
+for(const kind of [...navTool.coreKinds,'animation','fog','camera_preset']){
     const file='src/libraries/'+kind+'_library.generated.ts',actual=load(file);
-    const result=navTool.decorateNavigation(file,actual,nav,kind==='animation'?b4:core);
+    const result=navTool.decorateNavigation(file,actual,nav,['animation','fog','camera_preset'].includes(kind)?b4:core);
     assert.equal(result.text,actual,file+' stale navigation');
-    assert.equal(navTool.decorateNavigation(file,navTool.stripNavigation(actual),nav,kind==='animation'?b4:core).text,actual);
+    assert.equal(navTool.decorateNavigation(file,navTool.stripNavigation(actual),nav,['animation','fog','camera_preset'].includes(kind)?b4:core).text,actual);
     const ids=[...actual.matchAll(/\/\/% blockId=([\w$-]+)/g)].map(m=>m[1]);
     assert.equal(new Set(ids).size,ids.length,file+' duplicate block IDs');
     const publicCount=ids.length-(actual.match(/\/\/% blockHidden=true/g)||[]).length-
@@ -51,44 +51,69 @@ for(const kind of [...navTool.coreKinds,'animation']){
     allRows.push(...result.rows);
 }
 for(const kind of [...navTool.coreKinds,...navTool.b4Kinds]) {
-    const rows=allRows.filter(r=>r.kind===kind), counts=Object.fromEntries(nav.orders[kind].map(g=>[g,0]));
-    for(const r of rows)counts[r.subcategory]++;
-    const max=Math.max(...Object.values(counts));
+    const rows=allRows.filter(r=>r.kind===kind), child=nav.fixed.children[kind];
+    const counts=Object.fromEntries(nav.orders[kind].map(g=>[g,0]));
+    for(const r of rows)counts[r.semantic]++;
+    const max=child?rows.length+child.directCount:Math.max(...Object.values(counts));
     assert(max<=nav.config.maxFlyoutBlocks,kind+' over budget');
-    console.log(kind+': '+rows.length+' fixed IDs; '+Object.values(counts).filter(n=>n>0).length+' nonempty child categories; largest '+max);
+    console.log(kind+': '+rows.length+' fixed IDs; '+(child?'one fixed-ID child, '+max+' visible blocks':Object.values(counts).filter(n=>n>0).length+' nonempty child categories; largest '+max));
 }
 for(const lang of ['ko','ja']){
     const locale=JSON.parse(load('_locales/'+lang+'/command_block_coding-strings.json'));
-    for(const c of navTool.navigationLabels(nav,'all'))assert.equal(locale['{id:subcategory}'+c.name],c[lang]);
+    for(const c of navTool.navigationLabels(nav,'all'))assert.equal(locale[c.key],c[lang]);
 }
 // Tag budget is a fail-closed guard for future Registry growth, not deletion.
 const fixture=Array.from({length:201},(_,i)=>'    //% group="Registry"\n    //% blockId=fixture'+i+'\n    //% block="entity future_fixture_'+i+'"\n    export function fixture'+i+'(): string { return "minecraft:future_fixture_'+i+'"; }').join('\n');
 assert.throws(()=>navTool.decorateNavigation('entity_library.generated.ts','namespace MCFunctionEntityLibrary {\n'+fixture+'\n}\n',nav,core),/budget exceeded/);
+const fixedFixture=fixture.split('\n').slice(0,200*4).join('\n').replaceAll('entity future_fixture_','effect future_fixture_');
+assert.throws(()=>navTool.decorateNavigation('effect_library.generated.ts','namespace MCFunctionEffectLibrary {\n'+fixedFixture+'\n}\n',nav,core),/budget exceeded/);
+
 
 function verifyPxtApis(apis){
-    const by=apis.byQName;
+    const by=apis.byQName, umbrella=by[nav.fixed.namespace];
+    assert.deepEqual(umbrella.attributes.subcategories,Object.values(nav.fixed.children).map(c=>c.name));
+    assert.deepEqual(umbrella.attributes.groups,nav.fixedGroups);
+    assert.equal(umbrella.attributes.block,'FIXED ID');
+    const blocks=global.pxtc.getBlocksInfo(apis).blocks;
+    const routed=blocks.filter(s=>s.attributes.blockNamespace===nav.fixed.namespace);
+    assert.equal(routed.length,allRows.filter(r=>nav.fixed.children[r.kind]).length+Object.values(nav.fixed.children).reduce((sum,c)=>sum+c.directCount,0));
+    assert(routed.every(s=>s.attributes.subcategory),'No fixed IDs at umbrella root');
+
     for(const kind of [...navTool.coreKinds,...navTool.b4Kinds]){
         const ns=navTool.nsFor(kind),rows=allRows.filter(r=>r.kind===kind);
-        assert.deepEqual(by[ns].attributes.subcategories,nav.orders[kind],ns+' category order');
+        const child=nav.fixed.children[kind];
+        if(!child)assert.deepEqual(by[ns].attributes.subcategories,nav.orders[kind],ns+' category order');
         const publicSymbols=Object.values(by).filter(s=>s.namespace===ns&&s.attributes.blockId&&!s.attributes.blockHidden&&!s.attributes.advanced);
         const parent=publicSymbols.filter(s=>!s.attributes.subcategory);
-        assert.equal(parent.length,expectedParents[kind],ns+' direct/native parent reporters');
-        assert.equal(publicSymbols.length,rows.length+parent.length,ns+' visible reporter count');
+        if(child){
+            assert.equal(parent.length,0,ns+' no old drawer');
+            assert.equal(publicSymbols.length,rows.length+child.directCount,ns+' visible reporter count');
+            assert(publicSymbols.every(s=>s.attributes.blockNamespace===nav.fixed.namespace&&s.attributes.subcategory===child.name));
+            assert.equal(routed.filter(s=>s.attributes.subcategory===child.name).length,publicSymbols.length);
+            const direct=publicSymbols.filter(s=>!rows.some(r=>r.blockId===s.attributes.blockId));
+            assert.equal(direct.length,child.directCount);
+            assert(direct.every(s=>['Direct Input','Numeric ID','Custom'].includes(s.attributes.group)));
+
+        }else{
+            assert.equal(parent.length,expectedParents[kind],ns+' direct/native parent reporters');
+            assert.equal(publicSymbols.length,rows.length+parent.length,ns+' visible reporter count');
+        }
         for(const row of rows){
             const s=by[ns+'.'+row.name];
             assert(s,ns+'.'+row.name);
             assert.equal(s.attributes.blockId,row.blockId);
             assert.equal(s.attributes.subcategory,row.subcategory);
+            if(child)assert.equal(s.attributes.group,row.group);
             assert(s.attributes.jsDoc.includes(row.id),row.id+' JSDoc');
             assert(!s.attributes.blockHidden&&!s.attributes.advanced);
         }
-        for(const g of nav.orders[kind])assert.equal(publicSymbols.filter(s=>s.attributes.subcategory===g).length,rows.filter(r=>r.subcategory===g).length,ns+' '+g);
+        if(!child)for(const g of nav.orders[kind])assert.equal(publicSymbols.filter(s=>s.attributes.subcategory===g).length,rows.filter(r=>r.subcategory===g).length,ns+' '+g);
     }
     const util=global.pxt.Util;
     for(const lang of ['ko','ja']){
         util.setUserLanguage(lang);
         util.copySubcategoryStrings(JSON.parse(load('_locales/'+lang+'/command_block_coding-strings.json')));
-        for(const c of navTool.navigationLabels(nav,'all'))assert.equal(util.rlf('{id:subcategory}'+c.name),c[lang]);
+        for(const c of navTool.navigationLabels(nav,'all'))assert.equal(util.rlf(c.key),c[lang]);
     }
     util.setUserLanguage('en');
     console.log('PASS official PXT metadata: semantic Registry parent/child membership, localized labels, IDs and help intact');

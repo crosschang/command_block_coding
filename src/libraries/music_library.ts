@@ -3,6 +3,8 @@
 //% groups='["Direct Input", "Registry"]'
 namespace MCFunctionMusicLibrary {
     /** Supplies a music track identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
+    //% subcategory="Music Tracks"
+    //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_music_custom_id
     //% block="music direct track $trackId"

@@ -8,12 +8,12 @@
  * can find values without a second custom search UI.
  */
 
-//% subcategories='["Movement and Mining Effects","Combat and Protection Effects","Health and Food Effects","Vision and Water Effects","Omen and Special Effects","Other Effects"]'
 namespace MCFunctionEffectLibrary {
 
     /** Registry: Effect wither. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Health and Food Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Health and Food Effects"
     //% weight=90
     //% blockId=mcfunction_effect_registry_wither
     //% block="effect wither"
@@ -22,8 +22,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect speed. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Movement and Mining Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Movement and Mining Effects"
     //% weight=89
     //% blockId=mcfunction_effect_registry_speed
     //% block="effect speed"
@@ -32,8 +33,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect slowness. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Movement and Mining Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Movement and Mining Effects"
     //% weight=88
     //% blockId=mcfunction_effect_registry_slowness
     //% block="effect slowness"
@@ -42,8 +44,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect haste. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Movement and Mining Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Movement and Mining Effects"
     //% weight=87
     //% blockId=mcfunction_effect_registry_haste
     //% block="effect haste"
@@ -52,8 +55,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect mining_fatigue. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Movement and Mining Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Movement and Mining Effects"
     //% weight=86
     //% blockId=mcfunction_effect_registry_mining_fatigue
     //% block="effect mining_fatigue"
@@ -62,8 +66,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect strength. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Combat and Protection Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Combat and Protection Effects"
     //% weight=85
     //% blockId=mcfunction_effect_registry_strength
     //% block="effect strength"
@@ -72,8 +77,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect instant_health. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Health and Food Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Health and Food Effects"
     //% weight=84
     //% blockId=mcfunction_effect_registry_instant_health
     //% block="effect instant_health"
@@ -82,8 +88,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect instant_damage. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Combat and Protection Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Combat and Protection Effects"
     //% weight=83
     //% blockId=mcfunction_effect_registry_instant_damage
     //% block="effect instant_damage"
@@ -92,8 +99,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect jump_boost. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Movement and Mining Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Movement and Mining Effects"
     //% weight=82
     //% blockId=mcfunction_effect_registry_jump_boost
     //% block="effect jump_boost"
@@ -102,8 +110,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect nausea. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Vision and Water Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Vision and Water Effects"
     //% weight=81
     //% blockId=mcfunction_effect_registry_nausea
     //% block="effect nausea"
@@ -112,8 +121,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect regeneration. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Health and Food Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Health and Food Effects"
     //% weight=80
     //% blockId=mcfunction_effect_registry_regeneration
     //% block="effect regeneration"
@@ -122,8 +132,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect resistance. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Combat and Protection Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Combat and Protection Effects"
     //% weight=79
     //% blockId=mcfunction_effect_registry_resistance
     //% block="effect resistance"
@@ -132,8 +143,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect fire_resistance. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Combat and Protection Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Combat and Protection Effects"
     //% weight=78
     //% blockId=mcfunction_effect_registry_fire_resistance
     //% block="effect fire_resistance"
@@ -142,8 +154,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect water_breathing. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Vision and Water Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Vision and Water Effects"
     //% weight=77
     //% blockId=mcfunction_effect_registry_water_breathing
     //% block="effect water_breathing"
@@ -152,8 +165,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect invisibility. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Vision and Water Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Vision and Water Effects"
     //% weight=76
     //% blockId=mcfunction_effect_registry_invisibility
     //% block="effect invisibility"
@@ -162,8 +176,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect blindness. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Vision and Water Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Vision and Water Effects"
     //% weight=75
     //% blockId=mcfunction_effect_registry_blindness
     //% block="effect blindness"
@@ -172,8 +187,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect night_vision. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Vision and Water Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Vision and Water Effects"
     //% weight=74
     //% blockId=mcfunction_effect_registry_night_vision
     //% block="effect night_vision"
@@ -182,8 +198,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect hunger. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Health and Food Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Health and Food Effects"
     //% weight=73
     //% blockId=mcfunction_effect_registry_hunger
     //% block="effect hunger"
@@ -192,8 +209,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect weakness. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Combat and Protection Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Combat and Protection Effects"
     //% weight=72
     //% blockId=mcfunction_effect_registry_weakness
     //% block="effect weakness"
@@ -202,8 +220,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect poison. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Health and Food Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Health and Food Effects"
     //% weight=71
     //% blockId=mcfunction_effect_registry_poison
     //% block="effect poison"
@@ -212,8 +231,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect health_boost. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Health and Food Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Health and Food Effects"
     //% weight=70
     //% blockId=mcfunction_effect_registry_health_boost
     //% block="effect health_boost"
@@ -222,8 +242,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect absorption. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Combat and Protection Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Combat and Protection Effects"
     //% weight=69
     //% blockId=mcfunction_effect_registry_absorption
     //% block="effect absorption"
@@ -232,8 +253,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect saturation. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Health and Food Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Health and Food Effects"
     //% weight=68
     //% blockId=mcfunction_effect_registry_saturation
     //% block="effect saturation"
@@ -242,8 +264,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect levitation. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Movement and Mining Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Movement and Mining Effects"
     //% weight=67
     //% blockId=mcfunction_effect_registry_levitation
     //% block="effect levitation"
@@ -252,8 +275,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect fatal_poison. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Health and Food Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Health and Food Effects"
     //% weight=66
     //% blockId=mcfunction_effect_registry_fatal_poison
     //% block="effect fatal_poison"
@@ -262,8 +286,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect conduit_power. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Vision and Water Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Vision and Water Effects"
     //% weight=65
     //% blockId=mcfunction_effect_registry_conduit_power
     //% block="effect conduit_power"
@@ -272,8 +297,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect slow_falling. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Movement and Mining Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Movement and Mining Effects"
     //% weight=64
     //% blockId=mcfunction_effect_registry_slow_falling
     //% block="effect slow_falling"
@@ -282,8 +308,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect bad_omen. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Omen and Special Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Omen and Special Effects"
     //% weight=63
     //% blockId=mcfunction_effect_registry_bad_omen
     //% block="effect bad_omen"
@@ -292,8 +319,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect village_hero. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Omen and Special Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Omen and Special Effects"
     //% weight=62
     //% blockId=mcfunction_effect_registry_village_hero
     //% block="effect village_hero"
@@ -302,8 +330,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect darkness. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Vision and Water Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Vision and Water Effects"
     //% weight=61
     //% blockId=mcfunction_effect_registry_darkness
     //% block="effect darkness"
@@ -312,8 +341,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect trial_omen. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Omen and Special Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Omen and Special Effects"
     //% weight=60
     //% blockId=mcfunction_effect_registry_trial_omen
     //% block="effect trial_omen"
@@ -322,8 +352,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect wind_charged. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Omen and Special Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Omen and Special Effects"
     //% weight=59
     //% blockId=mcfunction_effect_registry_wind_charged
     //% block="effect wind_charged"
@@ -332,8 +363,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect weaving. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Omen and Special Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Omen and Special Effects"
     //% weight=58
     //% blockId=mcfunction_effect_registry_weaving
     //% block="effect weaving"
@@ -342,8 +374,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect oozing. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Omen and Special Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Omen and Special Effects"
     //% weight=57
     //% blockId=mcfunction_effect_registry_oozing
     //% block="effect oozing"
@@ -352,8 +385,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect infested. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Omen and Special Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Omen and Special Effects"
     //% weight=56
     //% blockId=mcfunction_effect_registry_infested
     //% block="effect infested"
@@ -362,8 +396,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect raid_omen. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Omen and Special Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Omen and Special Effects"
     //% weight=55
     //% blockId=mcfunction_effect_registry_raid_omen
     //% block="effect raid_omen"
@@ -372,8 +407,9 @@ namespace MCFunctionEffectLibrary {
     }
 
     /** Registry: Effect breath_of_the_nautilus. Effect ID for EFFECT. Check Education version support. */
-    //% subcategory="Vision and Water Effects"
-    //% group="Registry"
+    //% subcategory="Effect IDs"
+    //% blockNamespace=MCFunctionFixedIdLibrary
+    //% group="Vision and Water Effects"
     //% weight=54
     //% blockId=mcfunction_effect_registry_breath_of_the_nautilus
     //% block="effect breath_of_the_nautilus"

@@ -82,6 +82,9 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
                 const declaredSubcategories = /\bsubcategories='([^']+)'/.exec(annotation);
                 if (declaredSubcategories)
                     for (const value of JSON.parse(declaredSubcategories[1])) subcategoryNames.add(value);
+                const declaredGroups = /\bgroups='([^']+)'/.exec(annotation);
+                if (declaredGroups && ['MCFunctionFixedIdLibrary','MCFunctionGameruleLibrary'].includes(qualifiedName))
+                    for (const value of JSON.parse(declaredGroups[1])) groupNames.add(value);
                 const group = /\bgroup="([^"]+)"/.exec(annotation);
                 if (group) {
                     groupName = group[1];

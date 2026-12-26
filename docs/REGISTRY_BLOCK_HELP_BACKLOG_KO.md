@@ -507,3 +507,42 @@ JS→Blocks XML에서 9개 대표 Dialogue 블록 ID 보존 PASS.
 실제 게임 내 UI, JS↔Blocks 편집기 왕복, JSON 생성·NPC 실행 및 라이브
 미리보기는 이번 변경 이후 미검증. 기존 CBX QA/UsedThis에서 확인할 것.
 PXT 확장 버전 0.0.42와 행동팩 변경 없음.
+
+## 12. 소형 Registry 도구상자 통합 (2026-12-26)
+
+사용자 승인에 따라 소형 Registry 6종을 별도 상위 카테고리인
+`FIXED ID`(고정값 ID) 아래 하위 카테고리로 통합한다. 대형 Registry
+(Item/Block/Entity, Sound, Particle, Family, Entity/Spawn Event,
+Animation/Controller, Block State)는 기존 분류와 성능 보호 구조를 유지한다.
+COMMAND 및 DIALOGUE에도 포함하지 않는다.
+
+| 하위 카테고리 | 고정 ID | 직접·숫자 입력 | 총 표시 블록 |
+| --- | ---: | ---: | ---: |
+| 효과 | 37 | 1 | 38 |
+| 마법 부여 | 41 | 2 | 43 |
+| 게임 규칙 | 38 | 1 | 39 |
+| 음악 | 57 | 1 | 58 |
+| 안개 | 81 | 1 | 82 |
+| 카메라 프리셋 | 7 | 1 | 8 |
+| 합계 | 261 | 7 | 268 |
+
+- 새 UI 전용 `MCFunctionFixedIdLibrary` 네임스페이스를
+  `src/libraries/fixed_id_library.ts`에 정의하고 `pxt.json.files`에 등록.
+  기존 6개 함수 네임스페이스와 반환 타입, ID, 블록 이름, 본문과 도움말을
+  유지하며 `blockNamespace`로 표시 위치만 변경한다.
+- 각 하위 목록의 의미별 분류는 flyout 내부 그룹 제목으로 유지한다.
+  게임 규칙은 기능별 분류에 값 유형(참·거짓/정수/열거형)을 함께 표시한다.
+  기존 영어 고정 ID는 그대로 두고 KO/JA 카테고리·그룹 문자열을 제공한다.
+- 현재 하위 목록 최대 82개. 생성기에서 직접 입력까지 포함해 하위 목록
+  200개 한도를 검사한다. 초과 시 자동 삭제하지 않고 생성을 중단한다.
+- 기본 PXT 하위 카테고리는 공통 아이콘을 사용한다. 별도 하위 아이콘을
+  위해 에디터 자체를 수정하지 않는다. 고정값 ID 부모에 목록 아이콘을 사용.
+- Core PowerShell 재생성 검사와 B4 생성기 검사 PASS(변경 없음).
+  Registry 탐색/예산, 라벨 및 도움말 회귀, KO/JA 전체 현지화,
+  B4 안전 업데이트 16건, PXT 13.2.21/Minecraft target 2.2.14 실제 API
+  도구상자 분류·컴파일·대표 커맨드와 Dialogue의 JS→Blocks XML 변환 PASS.
+  기존 Registry 함수·블록 ID·JSDoc과 PXT 버전 0.0.42 보존 확인.
+- 실제 게임 편집기에서는 아직 미검증. CBX QA 월드의 UsedThis 프로젝트를
+  갱신한 후 고정값 ID 6개 하위 목록, 268개 기존 블록의 접근·대표 연결,
+  그룹/현지화, 툴팁 및 스크롤 성능, JS↔Blocks 왕복, 원본 코드 보존을 확인한다.
+  명령 실행 결과는 별도의 실게임 검증으로 판정한다. 행동팩 변경 없음.
