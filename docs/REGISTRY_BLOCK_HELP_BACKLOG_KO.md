@@ -140,7 +140,7 @@ Registry(명령어에 사용할 ID 및 고정값 목록)에서 선택한 블록�
 | 도움말 후보 추가/삭제/수동 값 충돌/범위 분리/반복 실행 | PASS |
 | 15개 생성 TS에서 관리 JSDoc만 제거한 결과 기존 소스와 바이트 비교 | PASS |
 | 기존 KO/JA 모든 도움말 값 및 `pxt.json` 바이트 보존 | PASS |
-| Core PowerShell 전체 생성기 `-Check` | 미수행: 현재 실행 환경 PowerShell 미설치; Node 도움말 검사와 PXT 검사는 수행 |
+| Core PowerShell 전체 생성기 `-Check` 및 재생성 | PASS: 최초/재생성 후 `-Check` 종료 코드 0; 생성 TS 18개·KO/JA 도움말 바이트 일치, 라벨 값 일치 (아래 추가 검증 참조) |
 | 실제 Education UI 툴팁/Toolbox, 로딩 속도/검색 및 JS↔Blocks 왕복 | 미검증 |
 | 실제 Education 명령 실행 | 미검증 |
 
@@ -157,6 +157,37 @@ KO JSDoc JSON 108,527 → 2,126,266 (+2,017,739),
 JA JSDoc JSON 116,991 → 2,365,671 (+2,248,680).
 합계 추가 **5,458,144 바이트**. PXT 공식 로더의 Node 실행은 성공했으나,
 온라인 캐시·패키지 갱신·교육용 앱 로딩 속도 및 메모리를 보장하지 않는다.
+
+### 7.1 Core PowerShell 전체 재생성 추가 검증 (2026-12-26)
+
+- 검증 대상 커밋: `97454f6737d35c2b6e8e0586e205222934c6c175`, PXT 0.0.42.
+- 환경: Linux x64 (Debian 13), PowerShell 7.6.11 (Microsoft 공식 Debian 패키지;
+  패키지 SHA-256 확인), Core 생성기 16.0.0. 프로젝트에 PowerShell 설치 파일을
+  추가하지 않고 격리된 검사 공간만 사용했다.
+- 최초 검증에서 필요한 Registry 입력/생성 파일 및 도구와 `pxt.json`의 Git blob을
+  해당 커밋과 대조했다. 최초에는 PowerShell 미설치로 유보했던 검사를 이번에 수행했다.
+
+| 시험 | 판정 |
+| --- | --- |
+| 기존 소스 전체 `-Check -ExpectedVersion 16.0.0` | PASS, 종료 코드 0, 검사 공간 전체 해시 불변 |
+| 격리 공간에서 Core TS 18개(라이브러리 13개, 조회용 5개) 분리 후 실제 재생성 | PASS, 18개 모두 원본과 바이트 일치 |
+| KO/JA에서 대표 `MCFunctionItemLibrary.bread` 도움말 및 `bread\|block` 라벨 각 1개를 제거한 뒤 생성 | PASS, 도움말 JSON 2개 바이트 일치, 라벨 JSON 2개 전체 키/값 일치 |
+| 재생성 이후 다시 `-Check -ExpectedVersion 16.0.0` | PASS, 종료 코드 0. 생성기의 추가 수정 없음 |
+| Core 현지화와 도움말 검사 | PASS, 고정 ID 7,316개 + 생성 직접 입력 2개, 도움말 7,318개; 변경할 locale 파일 0개 |
+
+대표 라벨 키 제거·복원 시험에서 라벨 JSON 내부의 해당 키 위치만 끝으로 이동했다.
+나머지 키와 값은 모두 동일하며, JSON 객체의 항목 순서 차이이므로 모든 파일이
+바이트 단위로 동일했다고 기록하지 않는다. 기존 라벨 동기화기를 변경하거나 전체
+파일을 재정렬하지 않았다. 실제 MakeCode UI/인게임 동작 검증은 별도 대기 상태다.
+
+재현 명령 (저장소 루트, PowerShell과 Node.js 설치 환경):
+
+```powershell
+pwsh -NoProfile -File tools/generate_registry.ps1 -Check -ExpectedVersion 16.0.0
+# 실제 생성은 격리된 복사본에서만:
+pwsh -NoProfile -File tools/generate_registry.ps1 -ExpectedVersion 16.0.0
+pwsh -NoProfile -File tools/generate_registry.ps1 -Check -ExpectedVersion 16.0.0
+```
 
 ## 8. 인게임 QA 대기 항목
 
