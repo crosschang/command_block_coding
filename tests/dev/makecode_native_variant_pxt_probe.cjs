@@ -67,6 +67,11 @@ add('main.ts', `player.onChat("qa", function () {
     Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.standingSign()))
     Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.fromMakeCodeBlock(MUSHROOM14)))
     Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.custom("lesson:custom")))
+    ExecuteC.execute(function () {
+        ExecuteC.runC(function () { Command.say("QA") })
+    })
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.say("QA"))
+    Command.worldBuilder()
 })`);
 const opts = {
     fileSystem, sourceFiles, target:{...target.compile,isNative:false,preferredEditor:'blocksprj'},
@@ -78,6 +83,7 @@ assert.equal(result.diagnostics.length, 0);
 assert(result.outfiles['binary.js']);
 require('./registry_id_flyout_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 require('./registry_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
+require('./command_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 const dc = pxtc.decompile(result.ast, opts, 'main.ts', true);
 assert(dc.success, JSON.stringify(dc.diagnostics));
 assert.equal(dc.diagnostics.length, 0);
@@ -93,7 +99,9 @@ assert(xml.includes('type="mcfunction_native_block_item_id"'));
 assert(xml.includes('type="mcfunction_item_from_block_id"'));
 assert(xml.includes('type="mcfunction_block_registry_minecraft_standing_sign"'));
 assert(xml.includes('lesson&#58;custom') || xml.includes('lesson:custom'));
+for (const id of ['mcfunction_execute_c_root','mcfunction_execute_one_execute','mcfunction_execute_run_group_say','command_worldbuilder'])
+    assert(xml.includes('type="'+id+'"'),id+' not preserved in block XML');
 assert(!xml.includes('type="typescript_statement"'));
 console.log('PASS: official PXT '+target.versions.pxt+' / Minecraft '+target.versions.target+
-    ' compiled all extension TS files with 12 representative calls; JS → block XML preserved native values, Registry connection and custom ID, no diagnostics.');
+    ' compiled all extension TS files with 15 representative calls; JS → block XML preserved native values, Registry connection and custom ID, no diagnostics.');
 console.log('Not a live editor round trip or Minecraft runtime test.');

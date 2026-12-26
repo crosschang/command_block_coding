@@ -8727,5 +8727,19 @@
     "{id:subcategory}Command Rules": "명령 실행",
     "{id:subcategory}Display and Notification Rules": "표시·알림",
     "{id:subcategory}Other Rules": "기타 게임 규칙",
-    "{id:subcategory}Unmapped References": "소유 정보 미확인"
+    "{id:subcategory}Unmapped References": "소유 정보 미확인",
+    "{id:subcategory}Messages and Dialogue Commands": "메시지·대화",
+    "{id:subcategory}Player and Movement Commands": "플레이어·이동",
+    "{id:subcategory}Inventory and Item Commands": "인벤토리·아이템",
+    "{id:subcategory}Entity and Combat Commands": "엔티티·전투",
+    "{id:subcategory}Building and Exploration Commands": "건축·탐험",
+    "{id:subcategory}World and Environment Commands": "월드·환경",
+    "{id:subcategory}Camera and Visual Commands": "카메라·시각 효과",
+    "{id:subcategory}Audio Commands": "음향·음악",
+    "{id:subcategory}Scoreboard Tags and Queries": "스코어보드·태그·조회",
+    "{id:subcategory}Functions and Automation Commands": "함수·자동화",
+    "{id:subcategory}Server and Administration Commands": "서버·관리",
+    "{id:subcategory}EXECUTE C-shaped": "EXECUTE C자형",
+    "{id:subcategory}EXECUTE Single Block": "EXECUTE 원블록",
+    "{id:subcategory}Education Commands": "교육용 명령"
 }

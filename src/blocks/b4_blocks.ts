@@ -23,6 +23,7 @@ namespace Command {
     }
 
     /** Specifies the time in seconds to blend out of the animation. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_playanimation_blend_seconds
     //% group="PLAYANIMATION" weight=97
     //% block="blend out $seconds seconds"
@@ -31,6 +32,7 @@ namespace Command {
         return new PlayAnimationBlendValue(seconds);
     }
     /** Specifies the stop-condition expression used by PLAYANIMATION. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_playanimation_stop_expression
     //% group="PLAYANIMATION" weight=96
     //% block="stop when $expression"
@@ -39,6 +41,7 @@ namespace Command {
         return new PlayAnimationStopValue(expression);
     }
     /** Bedrock optional argument order is fixed; later options require earlier ones. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_playanimation_options
     //% group="PLAYANIMATION" weight=98
     //% block="animation next state $nextState || blend $blend stop $stop controller $controller"
@@ -58,6 +61,7 @@ namespace Command {
     }
 
     /** Plays a registered animation on the selected entities with optional playback settings. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=command_playanimation
     //% group="PLAYANIMATION" weight=115
     //% block="PLAYANIMATION entity $target animation $animation || options $options"
@@ -90,6 +94,7 @@ namespace Command {
         }
     }
     /** Adds a fog definition to the player's fog stack using a user-defined identifier. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_fog_action_push
     //% group="FOG" weight=99
     //% block="push fog $fogId as $userId"
@@ -101,6 +106,7 @@ namespace Command {
             userId, fogId ? fogId.id : undefined);
     }
     /** Removes the most recent layer with the specified user-defined fog identifier. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_fog_action_pop
     //% group="FOG" weight=98
     //% block="pop fog ID $userId"
@@ -109,6 +115,7 @@ namespace Command {
         return new FogActionValue(MCFunctionAST.FogAction.Pop, userId);
     }
     /** Removes all fog layers matching the specified user-defined identifier. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_fog_action_remove
     //% group="FOG" weight=97
     //% block="remove all fog with ID $userId"
@@ -117,6 +124,7 @@ namespace Command {
         return new FogActionValue(MCFunctionAST.FogAction.Remove, userId);
     }
     /** Runs the selected fog-stack operation for target players. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=command_fog
     //% group="FOG" weight=114
     //% block="FOG player $target action $action"

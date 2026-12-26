@@ -5,6 +5,7 @@ namespace Command {
         constructor(value: number) { this.value = value; }
     }
     /** Specifies the enchantment level. The allowed maximum depends on the enchantment. */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=mcfunction_enchant_level
     //% group="ENCHANT" weight=90
     //% block="enchant level $value"
@@ -14,6 +15,7 @@ namespace Command {
     }
 
     /** Applies the chosen enchantment to the targeted player's held item at the specified level. */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=command_enchant
     //% group="ENCHANT" weight=100
     //% block="ENCHANT target $target enchantment $enchantment || $level"

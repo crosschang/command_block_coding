@@ -17,6 +17,7 @@ namespace Command {
         constructor(id: string) { this.id = id; }
     }
     /** Selects a known damage cause for a DAMAGE command. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_damage_cause_choice
     //% group="DAMAGE" weight=97
     //% block="damage cause $choice"
@@ -32,6 +33,7 @@ namespace Command {
         return new DamageCauseValue(values[<number>choice] || "");
     }
     /** Specifies a damage cause token directly. It must be accepted by the target game version. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_damage_cause_custom
     //% group="DAMAGE" weight=96
     //% block="damage cause ID $id"
@@ -40,6 +42,7 @@ namespace Command {
         return new DamageCauseValue(id);
     }
     /** Applies damage to the selected target. If an attacker is specified, a damage cause is required. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=command_damage_unified group="DAMAGE" weight=111
     //% block="DAMAGE target $target amount $amount || cause $cause | attacker $damager"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -85,6 +88,7 @@ namespace Command {
     }
 
     /** Triggers an event on selected entities. Use owner-specific or custom event IDs as appropriate. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=command_event_entity
     //% group="EVENT" weight=110
     //% block="EVENT entity $target trigger $eventId || owner type hint $ownerEntityId"
@@ -127,6 +131,7 @@ namespace Command {
     }
 
     /** Changes or clears the selected players' control scheme. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=command_controlscheme_unified group="CONTROLSCHEME" weight=111
     //% block="CONTROLSCHEME player $target control scheme $setting"
     //% target.shadow="mcfunction_target_selector" inlineInputMode=external
@@ -181,6 +186,7 @@ namespace Command {
         }
     }
     /** Specifies the aim-assist angles, distance, targeting mode and optional preset. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_aimassist_options
     //% group="AIMASSIST" weight=99
     //% block="aim options X $xAngle Y $yAngle distance $distance mode $mode || preset $presetId"
@@ -206,6 +212,7 @@ namespace Command {
     }
 
     /** Runs the selected aim-assist operation for the target players. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=command_aimassist_unified group="AIMASSIST" weight=111
     //% block="AIMASSIST player $target action $action"
     //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_aimassist_action_set"
@@ -220,6 +227,7 @@ namespace Command {
     }
 
     /** Creates an operation that applies the specified aim-assist settings. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_aimassist_action_set group="AIMASSIST" weight=105
     //% block="set || $options"
     //% expandableArgumentMode="enabled" options.shadow="mcfunction_aimassist_options"
@@ -228,6 +236,7 @@ namespace Command {
     }
 
     /** Creates an operation that selects an aim-assist preset by ID. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_aimassist_action_preset group="AIMASSIST" weight=104
     //% block="preset ID $presetId"
     //% presetId.shadow="text" presetId.defl="example:my_preset"
@@ -236,6 +245,7 @@ namespace Command {
     }
 
     /** Creates an operation that clears the active aim-assist settings. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_aimassist_action_clear group="AIMASSIST" weight=103
     //% block="clear"
     export function aimAssistActionClear(): AimAssistActionValue {

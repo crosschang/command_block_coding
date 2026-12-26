@@ -13,22 +13,26 @@ namespace Command {
         constructor(value: number) { this.value = value; }
     }
     /** Specifies the playback volume for PLAYSOUND. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_sound_volume
     //% group="SOUND" weight=87
     //% block="volume $value" value.defl=1
     export function soundVolume(value: number): SoundVolumeValue { return new SoundVolumeValue(value); }
     /** Specifies the pitch of a sound relative to its normal pitch. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_sound_pitch
     //% group="SOUND" weight=86
     //% block="pitch $value" value.defl=1
     export function soundPitch(value: number): SoundPitchValue { return new SoundPitchValue(value); }
     /** Specifies the minimum audible volume for players outside the normal sound range. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_sound_min_volume
     //% group="SOUND" weight=85
     //% block="minimum volume $value" value.defl=0
     export function soundMinimumVolume(value: number): SoundMinimumVolumeValue { return new SoundMinimumVolumeValue(value); }
 
     /** Plays a sound for selected players with optional position, volume, pitch and minimum volume. */
+    //% subcategory="Audio Commands"
     //% blockId=command_playsound
     //% group="SOUND" weight=100
     //% block="PLAYSOUND $sound || target $target position $position $volume $pitch $minimumVolume"
@@ -59,6 +63,7 @@ namespace Command {
     }
 
     /** Stops the specified sound, or all sounds when the sound is omitted. */
+    //% subcategory="Audio Commands"
     //% blockId=command_stopsound
     //% group="SOUND" weight=99
     //% block="STOPSOUND target $target || sound $sound"
@@ -89,11 +94,13 @@ namespace Command {
         constructor(value: MCFunctionAST.MusicRepeatMode) { this.value = value; }
     }
     /** Sets the music volume for a playback operation. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_music_volume_option
     //% group="MUSIC" weight=93
     //% block="music volume $value" value.defl=1
     export function musicVolumeOption(value: number): MusicVolumeValue { return new MusicVolumeValue(value); }
     /** Sets the time in seconds for a music fade. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_music_fade_option
     //% group="MUSIC" weight=92
     //% block="fade seconds $value" value.defl=0
@@ -105,6 +112,7 @@ namespace Command {
         Loop = 1
     }
     /** Specifies whether the music track repeats or plays once. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_music_repeat_option
     //% group="MUSIC" weight=91
     //% block="repeat $repeatMode"
@@ -198,6 +206,7 @@ namespace Command {
     }
 
     /** Creates a play or queue operation for a music track with optional volume, fade and repeat settings. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_music_playback_action
     //% group="MUSIC" weight=96
     //% block="action $mode track $track || $volume $fade $repeat"
@@ -224,6 +233,7 @@ namespace Command {
     }
 
     /** Creates a stop-music operation with an optional fade duration. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_music_stop_action
     //% group="MUSIC" weight=95
     //% block="stop music || $fade"
@@ -237,6 +247,7 @@ namespace Command {
     }
 
     /** Creates an operation to change the music volume. */
+    //% subcategory="Audio Commands"
     //% blockId=mcfunction_music_set_volume_action
     //% group="MUSIC" weight=94
     //% block="set music volume $value"
@@ -248,6 +259,7 @@ namespace Command {
     }
 
     /** Runs the selected music playback, stop or volume operation. */
+    //% subcategory="Audio Commands"
     //% blockId=command_music_unified
     //% group="MUSIC" weight=110
     //% block="MUSIC $operation"

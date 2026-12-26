@@ -1,6 +1,7 @@
 /** Structure blocks use the common command validation and execution path. */
 namespace Command {
     /** Saves the selected block region under a structure name with optional storage settings. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=command_structure_save
     //% group="STRUCTURE" weight=100
     //% block="STRUCTURE SAVE $name from $from to $to || options $options"
@@ -15,6 +16,7 @@ namespace Command {
     }
 
     /** Places a saved structure at the specified position with optional rotation and other loading settings. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=command_structure_load
     //% group="STRUCTURE" weight=99
     //% block="STRUCTURE LOAD $name at $to || options $options"
@@ -27,6 +29,7 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createStructureLoadCommand(name, to, options));
     }
     /** Removes a saved structure by name; it does not remove its already placed blocks. */
+    //% subcategory="Building and Exploration Commands"
     //% group="STRUCTURE" weight=98
     //% blockId=command_structure_delete
     //% block="STRUCTURE DELETE $name"
@@ -54,6 +57,7 @@ namespace Command {
     }
 
     /** Chooses the storage mode for saving a structure. */
+    //% subcategory="Building and Exploration Commands"
     //% group="STRUCTURE" weight=94
     //% blockId=mcfunction_structure_save_mode
     //% block="save mode $mode"
@@ -62,6 +66,7 @@ namespace Command {
     }
 
     /** Specifies whether entities and blocks are saved, and optionally the storage mode. */
+    //% subcategory="Building and Exploration Commands"
     //% group="STRUCTURE" weight=93
     //% blockId=mcfunction_structure_save_options
     //% block="save include entities $entities || mode $mode | include blocks $blocks"
@@ -77,6 +82,7 @@ namespace Command {
      * @param integrity percentage of blocks to place, eg: 100
      * @param seed seed for randomized block placement, eg: my_seed
      */
+    //% subcategory="Building and Exploration Commands"
     //% group="STRUCTURE" weight=92
     //% blockId=mcfunction_structure_load_options
     //% block="load rotation $rotation || mirror $mirror | include entities $entities | include blocks $blocks | waterlogged $waterlogged | integrity $integrity | seed $seed"
@@ -95,6 +101,7 @@ namespace Command {
      * @param integrity percentage of blocks to place, eg: 100
      * @param seed seed for randomized block placement, eg: my_seed
      */
+    //% subcategory="Building and Exploration Commands"
     //% group="STRUCTURE" weight=91
     //% blockId=mcfunction_structure_load_animated_options
     //% block="animated load rotation $rotation | mirror $mirror | animation $animation || seconds $seconds | include entities $entities | include blocks $blocks | waterlogged $waterlogged | integrity $integrity | seed $seed"

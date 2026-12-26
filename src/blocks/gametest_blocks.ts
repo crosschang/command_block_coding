@@ -26,6 +26,7 @@ namespace Command {
      * @param height height, eg: 3
      * @param depth depth, eg: 3
      */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_gametest_create group="GAMETEST" weight=110
     //% block="GAMETEST create $name || width $width | height $height | depth $depth"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -53,6 +54,7 @@ namespace Command {
      * Runs a registered GameTest once or repeatedly, with optional rotation.
      * @param rotationSteps rotation steps, eg: 0
      */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_gametest_run_unified group="GAMETEST" weight=109
     //% block="GAMETEST run $name mode $mode || rotation steps $rotationSteps"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -66,6 +68,7 @@ namespace Command {
     }
 
     /** Selects a single execution of the GameTest. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=mcfunction_gametest_run_once group="GAMETEST" weight=99
     //% block="run once"
     export function gameTestRunOnceMode(): GameTestRunModeValue {
@@ -73,6 +76,7 @@ namespace Command {
     }
 
     /** Selects repeated GameTest execution and whether to stop at the first failure. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=mcfunction_gametest_run_repeat group="GAMETEST" weight=98
     //% block="repeat $repeatCount times stop on failure $stopOnFailure"
     //% stopOnFailure.shadow="toggleOnOff" stopOnFailure.defl=true repeatCount.defl=2
@@ -118,6 +122,7 @@ namespace Command {
      * @param tag test tag, eg: suite:default
      * @param rotationSteps rotation steps, eg: 0
      */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_gametest_run_set group="GAMETEST" weight=107
     //% block="GAMETEST run test set $mode || tag $tag | rotation steps $rotationSteps"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -133,6 +138,7 @@ namespace Command {
     }
 
     /** Run this test or nearby placed tests. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_gametest_run_placed group="GAMETEST" weight=106
     //% block="GAMETEST run placed tests $target"
     export function gameTestRunPlaced(target: GameTestNearbyTarget): void {
@@ -145,6 +151,7 @@ namespace Command {
     }
 
     /** Show the position relative to the test origin. A player must run this command. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_gametest_pos group="GAMETEST" weight=105
     //% block="GAMETEST show position relative to test origin"
     export function gameTestPosition(): void {
@@ -155,6 +162,7 @@ namespace Command {
     }
 
     /** Stop active tests or clear placed tests. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_gametest_manage group="GAMETEST" weight=104
     //% block="GAMETEST manage tests $action"
     export function gameTestManage(action: GameTestManageAction): void {
@@ -174,6 +182,7 @@ namespace Command {
     }
 
     /** Start or stop script diagnostics capture or profiling. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_script_capture group="SCRIPT" weight=111
     //% block="SCRIPT $kind $action"
     export function scriptCapture(kind: ScriptCaptureKind, action: MCFunctionAST.ScriptCaptureAction): void {
@@ -199,6 +208,7 @@ namespace Command {
      * @param host debugger address, eg: 127.0.0.1
      * @param port port, eg: 19144
      */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_script_debugger_connect group="SCRIPT" weight=109
     //% block="SCRIPT debugger connect || host $host | port $port"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -212,6 +222,7 @@ namespace Command {
     }
 
     /** Wait for a debugger connection on the specified port. The game may stop accepting further commands while it waits. Run in game chat with administrator permissions. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_script_debugger_listen group="SCRIPT" weight=108
     //% block="SCRIPT debugger listen on port $port"
     //% port.defl=19144 port.min=1 port.max=65535
@@ -224,6 +235,7 @@ namespace Command {
     }
 
     /** Close the debugger. Run in game chat with administrator permissions. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_script_debugger_close group="SCRIPT" weight=107
     //% block="SCRIPT debugger close"
     export function scriptDebuggerClose(): void {

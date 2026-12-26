@@ -11,7 +11,8 @@
  * .mcfunction output keeps the real `=` syntax.
  */
 //% color=#4C97FF weight=100 icon="\uf1b2"
-//% groups='["AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "COMMENT", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GAMETEST", "GIVE", "HUD", "INPUTPERMISSION", "KICK", "KILL", "LIST", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "OP / DEOP", "PACKSTACK", "PARTICLE", "PERMISSION", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RELOAD", "REPLACEITEM", "RIDE", "SAY", "SCHEDULE", "SCOREBOARD", "SCRIPT", "SCRIPTEVENT", "SETBLOCK", "SETMAXPLAYERS", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TELLRAW", "TESTFOR", "TICKINGAREA", "TIME", "TITLE", "TITLERAW", "WEATHER", "WSSERVER", "XP"]'
+//% groups='["C-shaped","Execution conditions","Position and rotation","Single-block clauses","RUN","Run","Build","AGENT","AGENT SELECTORS","ABILITY","CODEBUILDER","IMMUTABLEWORLD","REMOVE","RESOURCEURI","TAKEPICTURE","WORLDBUILDER","AIMASSIST","CAMERA","CAMERASHAKE","CLEAR","CLONE","COMMENT","CONTROLSCHEME","DAMAGE","DIALOGUE","DIFFICULTY","EFFECT","ENCHANT","EVENT","EXECUTE","FILL","FOG","FUNCTION","GAMEMODE","GAMERULE","GAMETEST","GIVE","HUD","INPUTPERMISSION","KICK","KILL","LIST","LOCATE","LOOT","ME","MOBEVENT","MUSIC","OP / DEOP","PACKSTACK","PARTICLE","PERMISSION","PLACE","PLAYANIMATION","RAW COMMAND","RECIPE","RELOAD","REPLACEITEM","RIDE","SAY","SCHEDULE","SCOREBOARD","SCRIPT","SCRIPTEVENT","SETBLOCK","SETMAXPLAYERS","SETWORLDSPAWN","SOUND","SPAWNPOINT","SPREADPLAYERS","STRUCTURE","SUMMON","TAG","TELEPORT","TELL","TELLRAW","TESTFOR","TICKINGAREA","TIME","TITLE","TITLERAW","WEATHER","WSSERVER","XP"]'
+//% subcategories='["Messages and Dialogue Commands","Player and Movement Commands","Inventory and Item Commands","Entity and Combat Commands","Building and Exploration Commands","World and Environment Commands","Camera and Visual Commands","Audio Commands","Scoreboard Tags and Queries","Functions and Automation Commands","Server and Administration Commands","EXECUTE C-shaped","EXECUTE Single Block","Education Commands"]'
 namespace Command {
     function executeValidatedCommandNow(command: MCFunctionAST.CommandNode): void {
         if (command.kind == MCFunctionAST.CommandKind.Comment) return;
@@ -141,6 +142,7 @@ namespace Command {
     }
 
     /** Emit a Bedrock/Education particle at the executor or an optional Position. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=command_particle
     //% group="PARTICLE" weight=100
     //% block="PARTICLE $particle || position $position"
@@ -161,6 +163,7 @@ namespace Command {
     }
 
     /** Execute a Minecraft `say` command. */
+    //% subcategory="Messages and Dialogue Commands"
     //% blockId=command_say
     //% group="SAY" weight=80
     //% block="SAY %message"
@@ -172,6 +175,7 @@ namespace Command {
     }
 
     /** Execute another mcfunction by function ID. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_mcfunction
     //% group="FUNCTION" weight=70
     //% block="MCFUNCTION %functionId"
@@ -230,6 +234,7 @@ namespace Command {
     }
 
     /** Optional GIVE count reporter. */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=mcfunction_give_count
     //% group="GIVE" weight=89
     //% block="count $count"
@@ -239,6 +244,7 @@ namespace Command {
     }
 
     /** Optional GIVE data reporter. */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=mcfunction_give_data
     //% group="GIVE" weight=88
     //% block="data $data"
@@ -259,6 +265,7 @@ namespace Command {
      * defaults cannot distinguish "collapsed / absent" from 0 or 1 reliably.
      */
     /** Gives an item to selected players. Optional arguments are count, data and item components, in that order. Unconnected count or data inputs are omitted unless a verified MakeCode selection requires data. Explicit data wins with a warning on conflict. */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=command_give
     //% group="GIVE" weight=90
     //% block="GIVE target $target item $item || $count $data $components"
@@ -299,6 +306,7 @@ namespace Command {
     }
 
     /** No rotation/facing clause for SUMMON ADVANCED. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_summon_orientation_none
     //% group="SUMMON" weight=80
     //% block="no orientation"
@@ -309,6 +317,7 @@ namespace Command {
     }
 
     /** Use yaw/pitch rotation for SUMMON ADVANCED. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_summon_orientation_rotation
     //% group="SUMMON" weight=79
     //% block="rotation $rotation"
@@ -322,6 +331,7 @@ namespace Command {
     }
 
     /** Face a position for SUMMON ADVANCED. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_summon_orientation_facing_position
     //% group="SUMMON" weight=78
     //% block="facing position $facingPosition"
@@ -337,6 +347,7 @@ namespace Command {
     }
 
     /** Face an entity for SUMMON ADVANCED. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_summon_orientation_facing_entity
     //% group="SUMMON" weight=77
     //% block="facing entity $facingEntity"
@@ -355,6 +366,7 @@ namespace Command {
      * Summon an entity. If you specify an orientation and omit the position, the current position is used.
      * @param spawnEvent Specify a rotation or facing target when using a spawn event.
      */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_summon_unified
     //% group="SUMMON" weight=110
     //% block="SUMMON entity $entity || name $nameTag | position $spawnPosition | orientation $orientation | spawn event $spawnEvent"
@@ -492,6 +504,7 @@ namespace Command {
     }
 
     /** Apply one status effect. Minecraft uses 30 seconds when duration is omitted. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_effect_action_apply
     //% group="EFFECT" weight=99
     //% block="apply effect $effect"
@@ -509,6 +522,7 @@ namespace Command {
      * Clear status effects. With no optional effect this means clear all;
      * press + to add one effect and clear only that effect.
      */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_effect_action_clear
     //% group="EFFECT" weight=98
     //% block="clear || effect $effect"
@@ -528,6 +542,7 @@ namespace Command {
     }
 
     /** Numeric EFFECT duration reporter. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_effect_duration_seconds
     //% group="EFFECT" weight=97
     //% block="duration $seconds seconds"
@@ -540,6 +555,7 @@ namespace Command {
     }
 
     /** Infinite EFFECT duration reporter. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_effect_duration_infinite
     //% group="EFFECT" weight=96
     //% block="duration infinite"
@@ -551,6 +567,7 @@ namespace Command {
 
 
     /** Optional EFFECT amplifier reporter. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_effect_amplifier
     //% group="EFFECT" weight=95
     //% block="amplifier $amplifier"
@@ -560,6 +577,7 @@ namespace Command {
     }
 
     /** Optional EFFECT particle-visibility reporter. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_effect_particles
     //% group="EFFECT" weight=94
     //% block="hide particles $hideParticles"
@@ -587,6 +605,7 @@ namespace Command {
      * block itself remains one canonical EFFECT block.
      */
     /** Applies or clears a status effect. For applying an effect, optional inputs follow duration, amplifier and hide particles in that order. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=mcfunction_effect
     //% group="EFFECT" weight=100
     //% block="EFFECT target $target action $action || $duration $amplifier $particles"
@@ -655,6 +674,7 @@ namespace Command {
     }
 
     /** Position destination for TP. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_tp_destination_position
     //% group="TELEPORT" weight=99
     //% block="position $destination"
@@ -682,6 +702,7 @@ namespace Command {
     }
 
     /** TP entity destination can be a SELECTOR selector or a named player. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_tp_destination_target
     //% group="TELEPORT" weight=98
     //% block="entity $destination"
@@ -697,6 +718,7 @@ namespace Command {
     }
 
     /** Yaw/pitch orientation for a position TP destination. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_tp_orientation_rotation
     //% group="TELEPORT" weight=97
     //% block="rotation $rotation"
@@ -710,6 +732,7 @@ namespace Command {
     }
 
     /** Face a position after teleporting to a position destination. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_tp_orientation_facing_position
     //% group="TELEPORT" weight=96
     //% block="face position $facingPosition"
@@ -741,6 +764,7 @@ namespace Command {
     }
 
     /** Facing a named player or selector uses the same typed target reporter. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_tp_orientation_facing_target
     //% group="TELEPORT" weight=95
     //% block="face entity $facingEntity"
@@ -758,6 +782,7 @@ namespace Command {
 
 
     /** Teleports the executing entity or a selected target to a destination, with optional orientation and block collision checking. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_tp_unified group="TELEPORT" weight=101
     //% block="TP destination $destination check for blocks $checkForBlocks || target $victim | orientation $orientation"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -781,6 +806,7 @@ namespace Command {
     }
 
     /** Keeps the target's existing rotation when teleporting. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_tp_orientation_none group="TELEPORT" weight=93
     //% block="keep current orientation"
     export function teleportNoOrientation(): TeleportOrientationValue {
@@ -983,6 +1009,7 @@ namespace Command {
     }
 
     /** Add a user-defined tag. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% blockId=mcfunction_tag_action_add
     //% group="TAG" weight=99
     //% block="add tag $name"
@@ -993,6 +1020,7 @@ namespace Command {
     }
 
     /** Remove a user-defined tag. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% blockId=mcfunction_tag_action_remove
     //% group="TAG" weight=98
     //% block="remove tag $name"
@@ -1003,6 +1031,7 @@ namespace Command {
     }
 
     /** List the target entity's tags. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% blockId=mcfunction_tag_action_list
     //% group="TAG" weight=97
     //% block="list tags"
@@ -1011,6 +1040,7 @@ namespace Command {
     }
 
     /** Manage tags stored on entities. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% blockId=command_tag
     //% group="TAG" weight=100
     //% block="TAG target $target action $action"
@@ -1036,6 +1066,7 @@ namespace Command {
     // ---------------------------------------------------------------------
 
     /** Set game mode for the executor or an optional player target. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=command_gamemode
     //% group="GAMEMODE" weight=100
     //% block="GAMEMODE $gameMode || target $target"
@@ -1060,6 +1091,7 @@ namespace Command {
     // ---------------------------------------------------------------------
 
     /** Kill the executor or an optional entity target. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=command_kill
     //% group="KILL" weight=100
     //% block="KILL || target $target"
@@ -1109,6 +1141,7 @@ namespace Command {
     }
 
     /** Optional CLEAR item reporter. */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=mcfunction_clear_item
     //% group="CLEAR" weight=99
     //% block="item $item"
@@ -1118,6 +1151,7 @@ namespace Command {
     }
 
     /** Optional CLEAR data reporter. Presence is distinct from numeric zero. */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=mcfunction_clear_data
     //% group="CLEAR" weight=98
     //% block="data $data"
@@ -1127,6 +1161,7 @@ namespace Command {
     }
 
     /** Optional CLEAR maximum count reporter. Zero remains a real value. */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=mcfunction_clear_max_count
     //% group="CLEAR" weight=97
     //% block="max count $maxCount"
@@ -1139,6 +1174,7 @@ namespace Command {
      * Clear player inventory items.
      * Optional Bedrock argument order is target -> item -> data -> maxCount.
      */
+    //% subcategory="Inventory and Item Commands"
     //% blockId=command_clear
     //% group="CLEAR" weight=100
     //% block="CLEAR || target $target $item $data $maxCount"
@@ -1179,6 +1215,7 @@ namespace Command {
     }
 
     /** Specifies how SETBLOCK handles an existing block at the destination. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_setblock_mode
     //% group="SETBLOCK" weight=99
     //% block="mode $mode"
@@ -1189,6 +1226,7 @@ namespace Command {
     }
 
     /** Set one block using shared Position / Block / block-state values. Required native states are preserved; explicit states win with a warning on conflict. Bed colour cannot be specified by SETBLOCK. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=command_setblock
     //% group="SETBLOCK" weight=100
     //% block="SETBLOCK position $position block $block || $states $mode"
@@ -1237,6 +1275,7 @@ namespace Command {
     }
 
     /** Replaces blocks throughout the selected area. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_fill_replace
     //% group="FILL" weight=99
     //% block="replace all"
@@ -1245,6 +1284,7 @@ namespace Command {
     }
 
     /** Replaces only blocks matching the selected identifier and optional states. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_fill_replace_only
     //% group="FILL" weight=98
     //% block="replace only block $block || states $states"
@@ -1270,6 +1310,7 @@ namespace Command {
     }
 
     /** Destroys existing blocks before filling the area; destroyed blocks may drop items. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_fill_destroy
     //% group="FILL" weight=97
     //% block="destroy"
@@ -1278,6 +1319,7 @@ namespace Command {
     }
 
     /** Fills the outside of the area and clears its interior to air. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_fill_hollow
     //% group="FILL" weight=96
     //% block="hollow"
@@ -1286,6 +1328,7 @@ namespace Command {
     }
 
     /** Fills only air blocks, preserving existing blocks. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_fill_keep
     //% group="FILL" weight=95
     //% block="keep"
@@ -1294,6 +1337,7 @@ namespace Command {
     }
 
     /** Fills only the outer surface, preserving existing interior blocks. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_fill_outline
     //% group="FILL" weight=94
     //% block="outline"
@@ -1302,6 +1346,7 @@ namespace Command {
     }
 
     /** Fill a region with a block, optional block states, and fill handling. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=command_fill
     //% group="FILL" weight=100
     //% block="FILL from $from to $to block $block || $states $handling"
@@ -1364,6 +1409,7 @@ namespace Command {
     }
 
     /** Copies all source blocks, including air. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_clone_mask_replace
     //% group="CLONE" weight=99
     //% block="replace mask"
@@ -1372,6 +1418,7 @@ namespace Command {
     }
 
     /** Copies non-air source blocks only, leaving destination blocks underneath air unchanged. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_clone_mask_masked
     //% group="CLONE" weight=98
     //% block="masked"
@@ -1380,6 +1427,7 @@ namespace Command {
     }
 
     /** Copies only source blocks matching the selected ID and optional states. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_clone_mask_filtered
     //% group="CLONE" weight=97
     //% block="filtered block $block || states $states"
@@ -1405,6 +1453,7 @@ namespace Command {
     }
 
     /** Chooses how CLONE handles overlapping regions or moves the source blocks. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=mcfunction_clone_mode
     //% group="CLONE" weight=96
     //% block="mode $mode"
@@ -1415,6 +1464,7 @@ namespace Command {
     }
 
     /** Clone a region using optional mask/filter and clone mode reporters. */
+    //% subcategory="Building and Exploration Commands"
     //% blockId=command_clone
     //% group="CLONE" weight=100
     //% block="CLONE begin $begin end $end destination $destination || $mask $mode"

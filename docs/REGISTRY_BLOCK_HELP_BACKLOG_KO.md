@@ -402,3 +402,54 @@ pxt.json 원문, 행동팩, Registry 원본 스냅샷은 변경하지 않았다.
 
 실제 편집기 응답성·툴팁·왕복 변환은 아직 미검증이며 컴파일/정적 결과로
 PASS 판정하지 않는다. 명령 지원 여부가 변경된 것은 아니다.
+
+## 11. COMMAND 도구상자 통합 (2026-12-26)
+
+기존 COMMAND(266개), EXECUTE C자형(17개), EXECUTE 원블록(86개),
+교육용 명령(31개)의 총 400개 표시 블록을 COMMAND 상위 범주 하나에 배치.
+함수 네임스페이스를 합치지 않고 PXT의 `blockNamespace=Command`와
+`subcategory`를 이용했다. C자형/원블록의 기존 API, RUN/조항/조건의 그룹,
+교육용 명령 및 Agent 선택기를 보존한다. 기존 Registry, Preview, FunctionFile,
+RawText 및 Dialogue JSON 파일 제작 도구는 별도 카테고리 유지.
+
+PXT 13.2.21의 공식 [toolboxeditor.tsx](https://github.com/microsoft/pxt/blob/4ea55b9b1f958c838a3dfc9995df24fb900e68e7/webapp/src/toolboxeditor.tsx#L188-L214)
+는 상위 namespace에서 하위 이름별 flyout을 만들고 `subcategories` 속성을
+재귀 생성하지 않는다. [toolbox.tsx](https://github.com/microsoft/pxt/blob/4ea55b9b1f958c838a3dfc9995df24fb900e68e7/webapp/src/toolbox.tsx#L750-L779)
+도 상위 행의 하위 항목만 그린다. 따라서 현재 기본 확장의 접이식 계층은
+상위 → 하위까지이며, 하위 아래에 또 접을 수 있는 별도의 카테고리를 만들려면
+에디터 수준 개입의 가능성을 별도 검증해야 한다. 이번 작업은 하위 목록
+안에 기존 `group` 제목을 보존해 세 번째 논리적 구분을 제공한다.
+
+| COMMAND 하위 메뉴 | 블록 수 |
+| --- | ---: |
+| 메시지·대화 | 16 |
+| 플레이어·이동 | 18 |
+| 인벤토리·아이템 | 29 |
+| 엔티티·전투 | 31 |
+| 건축·탐험 | 38 |
+| 월드·환경 | 17 |
+| 카메라·시각 효과 | 54 |
+| 음향·음악 | 12 |
+| 스코어보드·태그·조회 | 20 |
+| 함수·자동화 | 22 |
+| 서버·관리 | 7 |
+| EXECUTE C자형 | 17 |
+| EXECUTE 원블록 | 86 |
+| 교육용 명령 | 31 |
+
+원시 명령과 주석은 상위에서 바로 사용할 수 있도록 남겼다. 하위 14개,
+398개 블록, 가장 큰 목록 86개. KO/JA 각 14개 하위 이름을 추가했다.
+소스 함수 본문/기존 도움말/문자열은 변경하지 않았다. 표시/숨김 API 568개
+비교 결과, 표시 블록의 blockNamespace/subcategory 이외 속성 및 식별자,
+매개변수와 반환 타입은 동일. PXT 확장 버전 0.0.42 및 행동팩 변경 없음.
+
+검증: 전체 현지화 및 실제 PXT 13.2.21/Minecraft target 2.2.14 API의
+getBlocksInfo 분류 결과 PASS, 이전 표시 블록 400개 전부 유지 및 새 상위/하위
+배치 확인. 기존 네이티브 선택기/Registry 검사와 컴파일 및 대표 15개 호출의
+JS→Blocks XML 변환(ExecuteC/ExecuteOne/Education 포함) PASS. 실게임 UI 및
+스크롤·툴팁·실제 실행 미검증.
+
+추가 QA: 기존 CBX QA/UsedThis 환경에서 COMMAND 하나만 보이는지, 상위
+원시 명령·주석, 14개 하위 범주 및 명령별 그룹 제목, 교육/EXECUTE 양 형태
+블록 연결/JS 왕복/기존 코드 보존, 카테고리 전환 및 스크롤/도움말 반응성을
+확인한다. 이전 Registry 성능 QA와 함께 수행할 수 있다.

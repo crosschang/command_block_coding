@@ -1,0 +1,73 @@
+'use strict';
+// The real PXT getBlocksInfo applies blockNamespace overrides. Only metadata
+// is grouped: namespaces, block IDs, signatures and command logic stay put.
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const root=path.resolve(__dirname,'../..');
+const plan=[
+    ['Messages and Dialogue Commands','메시지·대화','メッセージ・会話',16,'SAY TELL TELLRAW ME TITLE TITLERAW HUD DIALOGUE'],
+    ['Player and Movement Commands','플레이어·이동','プレイヤー・移動',18,'TELEPORT SPAWNPOINT SETWORLDSPAWN SPREADPLAYERS GAMEMODE INPUTPERMISSION CONTROLSCHEME'],
+    ['Inventory and Item Commands','인벤토리·아이템','インベントリ・アイテム',29,'GIVE CLEAR REPLACEITEM ENCHANT LOOT RECIPE XP'],
+    ['Entity and Combat Commands','엔티티·전투','エンティティ・戦闘',31,'SUMMON KILL EFFECT DAMAGE EVENT RIDE MOBEVENT PLAYANIMATION'],
+    ['Building and Exploration Commands','건축·탐험','建築・探索',38,'SETBLOCK FILL CLONE STRUCTURE PLACE LOCATE TICKINGAREA'],
+    ['World and Environment Commands','월드·환경','ワールド・環境',17,'GAMERULE DIFFICULTY TIME WEATHER'],
+    ['Camera and Visual Commands','카메라·시각 효과','カメラ・視覚効果',54,'CAMERA CAMERASHAKE AIMASSIST FOG PARTICLE'],
+    ['Audio Commands','음향·음악','サウンド・音楽',12,'SOUND MUSIC'],
+    ['Scoreboard Tags and Queries','스코어보드·태그·조회','スコアボード・タグ・照会',20,'SCOREBOARD TAG TESTFOR LIST'],
+    ['Functions and Automation Commands','함수·자동화','関数・自動化',22,'FUNCTION SCHEDULE SCRIPT SCRIPTEVENT GAMETEST'],
+    ['Server and Administration Commands','서버·관리','サーバー・管理',7,'KICK|OP / DEOP|PERMISSION|SETMAXPLAYERS|WSSERVER|PACKSTACK|RELOAD'],
+    ['EXECUTE C-shaped','EXECUTE C자형','EXECUTE C字型',17],
+    ['EXECUTE Single Block','EXECUTE 원블록','EXECUTE 単一ブロック',86],
+    ['Education Commands','교육용 명령','Education コマンド',31]
+];
+const ns=b=>(b.attributes.blockNamespace||b.namespace).split('.')[0];
+const previousCategories=new Set(['Command','ExecuteC','ExecuteOne','Education']);
+function verifyPxtApis(apis) {
+    const actual=global.pxtc.getBlocksInfo(apis).blocks;
+    const visible=actual.filter(b=>!b.attributes.blockHidden&&!b.attributes.hidden&&!b.attributes.advanced);
+    // PXT webapp determines categories from effective blockNamespace and
+    // includes a subcategory only when that flyout has visible blocks.
+    const commands=visible.filter(b=>previousCategories.has(ns(b)));
+    assert.equal(commands.length,400,'visible command membership');
+    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,400);
+    assert(commands.every(b=>ns(b)==='Command'),'old command drawer still visible');
+    assert.deepEqual(apis.byQName.Command.attributes.subcategories,plan.map(c=>c[0]));
+    const parent=commands.filter(b=>!b.attributes.subcategory);
+    assert.deepEqual(new Set(parent.map(b=>b.attributes.blockId)),new Set(['command_comment','command_raw']));
+    for(const [name,,,count,groupList] of plan){
+        const blocks=commands.filter(b=>b.attributes.subcategory===name);
+        assert.equal(blocks.length,count,name);
+        assert(blocks.length<=200,name+' exceeds flyout budget');
+        const allowed=groupList?.split(groupList.includes('|')?'|':' ');
+        if(allowed)assert.deepEqual(new Set(blocks.map(b=>b.attributes.group)),new Set(allowed),name);
+        for(const b of blocks)assert(apis.byQName.Command.attributes.groups.includes(b.attributes.group),b.qName+' missing group heading');
+    }
+    const by=new Map(commands.map(b=>[b.qName,b]));
+    for(const [qName,category] of [
+        ['Command.give','Inventory and Item Commands'],
+        ['Command.setblock','Building and Exploration Commands'],
+        ['ExecuteC.execute','EXECUTE C-shaped'],
+        ['ExecuteOne.execute','EXECUTE Single Block'],
+        ['ExecuteOne.command','EXECUTE Single Block'],
+        ['MCFunctionExecuteRun.say','EXECUTE Single Block'],
+        ['Command.worldBuilder','Education Commands'],
+        ['MCFunctionFields.ownAgent','Education Commands']
+    ]) {
+        const b=by.get(qName);
+        assert(b,qName);
+        assert.equal(b.attributes.subcategory,category);
+    }
+    for(const [i,lang] of [[1,'ko'],[2,'ja']]){
+        const locale=JSON.parse(fs.readFileSync(path.join(root,'_locales',lang,'command_block_coding-strings.json'),'utf8'));
+        global.pxt.Util.setUserLanguage(lang);
+        global.pxt.Util.copySubcategoryStrings(locale);
+        for(const c of plan){
+            assert.equal(locale['{id:subcategory}'+c[0]],c[i]);
+            assert.equal(global.pxt.Util.rlf('{id:subcategory}'+c[0]),c[i]);
+        }
+    }
+    global.pxt.Util.setUserLanguage('en');
+    console.log('PASS actual PXT toolbox: 400 command blocks, one parent, 14 children, 2 direct tools, max 86, KO/JA labels and group headings.');
+}
+module.exports={verifyPxtApis};

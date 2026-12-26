@@ -63,6 +63,7 @@ namespace Command {
         Swap = 8
     }
     /** Runs the selected scoreboard objective or player-score operation. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=120
     //% blockId=command_scoreboard_unified
     //% block="SCOREBOARD action $action"
@@ -74,6 +75,7 @@ namespace Command {
         executeAudioCommand(command);
     }
     /** Fake-player scoreboard holders reuse the shared literal PlayerTarget AST. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=111
     //% blockId=mcfunction_scoreboard_fake_player
     //% block="fake player $name"
@@ -82,6 +84,7 @@ namespace Command {
         return MCFunctionFields.namedPlayerTarget(name);
     }
     /** Unified objectives add/remove: command semantics stay in typed AST. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=116
     //% blockId=mcfunction_scoreboard_objective_manage_compact
     //% block="objective $mode name $objective || display name $displayName"
@@ -98,6 +101,7 @@ namespace Command {
         return new ScoreboardActionValue(cmd);
     }
     /** Unified display/setdisplay, sorted or unsorted, including clearing a slot. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=113
     //% blockId=mcfunction_scoreboard_objective_display_compact
     //% block="display $slot objective $objective sort $sort"
@@ -139,6 +143,7 @@ namespace Command {
         return new ScoreboardActionValue(cmd);
     }
     /** Creates a query listing the scoreboard objectives. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=108
     //% blockId=mcfunction_scoreboard_objective_list
     //% block="list objectives"
@@ -172,6 +177,7 @@ namespace Command {
         return new ScoreboardActionValue(cmd);
     }
     /** Creates an operation to set, add or remove the specified score amount. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=105
     //% blockId=mcfunction_scoreboard_players_score
     //% block="players $mode target $target objective $objective amount $count"
@@ -191,6 +197,7 @@ namespace Command {
         return new ScoreboardActionValue(cmd);
     }
     /** Creates an operation removing the target's score in one objective or all objectives. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=104
     //% blockId=mcfunction_scoreboard_players_reset
     //% block="reset score target $target || objective $objective"
@@ -205,6 +212,7 @@ namespace Command {
         return new ScoreboardActionValue(cmd);
     }
     /** Creates a query listing tracked score holders or the selected holder's scores. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=103
     //% blockId=mcfunction_scoreboard_players_list
     //% block="list players || target $target"
@@ -216,6 +224,7 @@ namespace Command {
         return new ScoreboardActionValue(cmd);
     }
     /** Creates an arithmetic or comparison operation using another scoreboard value. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=102
     //% blockId=mcfunction_scoreboard_players_operation
     //% block="score $target objective $objective $operator source $source source objective $sourceObjective"
@@ -236,6 +245,7 @@ namespace Command {
         return new ScoreboardActionValue(cmd);
     }
     /** Creates a test for a score between the specified minimum and optional maximum. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=101
     //% blockId=mcfunction_scoreboard_players_test
     //% block="test score target $target objective $objective min $minimum || max $maximum"
@@ -254,6 +264,7 @@ namespace Command {
         return new ScoreboardActionValue(cmd);
     }
     /** Creates an operation assigning a random score within the specified range. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% group="SCOREBOARD" weight=100
     //% blockId=mcfunction_scoreboard_players_random
     //% block="random score target $target objective $objective min $minimum max $maximum"

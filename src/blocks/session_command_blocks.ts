@@ -5,7 +5,8 @@ namespace Command {
      * @param url MakeCode tutorial URL
      * @param language display language for the MakeCode editor
      */
-    //% blockId=command_codebuilder_navigate blockNamespace=Education group="CODEBUILDER" weight=110
+    //% subcategory="Education Commands"
+    //% blockId=command_codebuilder_navigate blockNamespace=Command group="CODEBUILDER" weight=110
     //% block="CODEBUILDER assign tutorial to $target | open now $autoOpen | URL $url || lock tutorial $lock | starting editor $editor | editor language $language"
     //% target.shadow="mcfunction_target_selector" autoOpen.shadow="toggleOnOff" autoOpen.defl=true
     //% url.shadow="text" url.defl="" inlineInputMode=external expandableArgumentMode="toggle"
@@ -17,7 +18,8 @@ namespace Command {
     }
 
     /** Reset the specified player's Code Builder session. */
-    //% blockId=command_codebuilder_reset blockNamespace=Education group="CODEBUILDER" weight=109
+    //% subcategory="Education Commands"
+    //% blockId=command_codebuilder_reset blockNamespace=Command group="CODEBUILDER" weight=109
     //% block="CODEBUILDER reset for $target"
     //% target.shadow="mcfunction_target_selector"
     export function codeBuilderReset(target: MCFunctionFields.TargetValue): void {
@@ -25,6 +27,7 @@ namespace Command {
     }
 
     /** Connect to a server. Run this command in game chat with administrator permissions. */
+    //% subcategory="Server and Administration Commands"
     //% blockId=command_wsserver group="WSSERVER" weight=110
     //% block="CONNECT / WSSERVER server $serverUri"
     //% serverUri.shadow="text" serverUri.defl=""
@@ -49,7 +52,8 @@ namespace Command {
     }
 
     /** Runs the selected resource-link display or clear operation. */
-    //% blockId=command_resourceuri_manage blockNamespace=Education group="RESOURCEURI" weight=112
+    //% subcategory="Education Commands"
+    //% blockId=command_resourceuri_manage blockNamespace=Command group="RESOURCEURI" weight=112
     //% block="RESOURCEURI $action"
     export function resourceUriManage(action: ResourceUriManageAction): void {
         let manage = action === ResourceUriManageAction.Show || action === ResourceUriManageAction.Clear
@@ -58,7 +62,8 @@ namespace Command {
     }
 
     /** Set the default or named resource link to the specified URI. */
-    //% blockId=command_resourceuri_configure blockNamespace=Education group="RESOURCEURI" weight=111
+    //% subcategory="Education Commands"
+    //% blockId=command_resourceuri_configure blockNamespace=Command group="RESOURCEURI" weight=111
     //% block="RESOURCEURI set link for $target URI $uri"
     //% target.shadow="mcfunction_resourceuri_target_default"
     //% uri.shadow="text" uri.defl=""
@@ -68,7 +73,8 @@ namespace Command {
     }
 
     /** Clears the specified default or named resource link. */
-    //% blockId=command_resourceuri_clear_target blockNamespace=Education group="RESOURCEURI" weight=108
+    //% subcategory="Education Commands"
+    //% blockId=command_resourceuri_clear_target blockNamespace=Command group="RESOURCEURI" weight=108
     //% block="RESOURCEURI clear link $target"
     //% target.shadow="mcfunction_resourceuri_target_default"
     export function resourceUriClearTarget(target: ResourceUriTargetValue): void {
@@ -78,14 +84,16 @@ namespace Command {
     }
 
     /** Selects the default resource link for a resource URI operation. */
-    //% blockId=mcfunction_resourceuri_target_default blockNamespace=Education group="RESOURCEURI" weight=106
+    //% subcategory="Education Commands"
+    //% blockId=mcfunction_resourceuri_target_default blockNamespace=Command group="RESOURCEURI" weight=106
     //% block="default resource"
     export function resourceUriTargetDefault(): ResourceUriTargetValue {
         return new ResourceUriTargetValue(MCFunctionAST.ResourceUriAction.Default);
     }
 
     /** Selects a resource link by its assigned name. */
-    //% blockId=mcfunction_resourceuri_target_named blockNamespace=Education group="RESOURCEURI" weight=105
+    //% subcategory="Education Commands"
+    //% blockId=mcfunction_resourceuri_target_named blockNamespace=Command group="RESOURCEURI" weight=105
     //% block="name $name"
     //% name.shadow="text" name.defl="Lesson"
     export function resourceUriTargetNamed(name: string): ResourceUriTargetValue {
@@ -122,6 +130,7 @@ namespace Command {
     }
 
     /** Toggles precipitation in the world. */
+    //% subcategory="World and Environment Commands"
     //% blockId=command_toggledownfall group="WEATHER" weight=90
     //% block="TOGGLEDOWNFALL"
     export function toggleDownfall(): void {
@@ -129,6 +138,7 @@ namespace Command {
     }
 
     /** Queries or changes the specified mob event setting, according to the supplied option. */
+    //% subcategory="Entity and Combat Commands"
     //% blockId=command_mobevent group="MOBEVENT" weight=110
     //% block="MOBEVENT $event || value $value"
     //% expandableArgumentMode="enabled"
@@ -137,6 +147,7 @@ namespace Command {
     }
 
     /** Runs DAYLOCK, optionally providing the daylight-cycle lock value. */
+    //% subcategory="World and Environment Commands"
     //% blockId=command_daylock group="TIME" weight=90
     //% block="DAYLOCK || lock $lock"
     //% expandableArgumentMode="enabled"
@@ -145,6 +156,7 @@ namespace Command {
     }
 
     /** Sends a message with a namespaced event ID to a Script API receiver. A compatible active pack is required for handling. */
+    //% subcategory="Functions and Automation Commands"
     //% blockId=command_scriptevent group="SCRIPTEVENT" weight=110
     //% block="SCRIPTEVENT ID $messageId message $message"
     //% messageId.shadow="text" messageId.defl="lesson:start"
@@ -155,6 +167,7 @@ namespace Command {
     }
 
     /** Broadcasts an action-style chat message attributed to the executor. */
+    //% subcategory="Messages and Dialogue Commands"
     //% blockId=command_me group="ME" weight=110
     //% block="ME $message"
     //% message.shadow="text" message.defl="is ready"
@@ -163,6 +176,7 @@ namespace Command {
     }
 
     /** Generates a command to remove a player from the session. Preview execution is disabled; export only. */
+    //% subcategory="Server and Administration Commands"
     //% blockId=command_kick group="KICK" weight=110
     //% block="KICK player $target reason $reason (export only)"
     //% target.shadow="mcfunction_target_named_player"
@@ -180,6 +194,7 @@ namespace Command {
     }
 
     /** Generates a command granting or revoking operator permissions for the selected player. Export only; Preview execution is disabled. */
+    //% subcategory="Server and Administration Commands"
     //% blockId=command_operator_unified group="OP / DEOP" weight=111
     //% block="OP / DEOP player $target operator permission $action (export only)"
     //% target.shadow="mcfunction_target_named_player" action.defl=Command.OperatorAction.Grant
@@ -208,6 +223,7 @@ namespace Command {
     }
 
     /** Generates an Education command setting a player's permission level. Export only; Preview execution is disabled. */
+    //% subcategory="Server and Administration Commands"
     //% blockId=command_permission_set group="PERMISSION" weight=110
     //% block="PERMISSION SET player $target (export only) || permission $permission"
     //% target.shadow="mcfunction_target_named_player"
@@ -222,6 +238,7 @@ namespace Command {
     }
 
     /** List connected players. Preview uses the bridge behavior pack to fetch the list. */
+    //% subcategory="Scoreboard Tags and Queries"
     //% blockId=command_list_players group="LIST" weight=110
     //% block="LIST connected players"
     export function listPlayers(): void {
@@ -229,6 +246,7 @@ namespace Command {
     }
 
     /** Show the pack count in Preview. Use the verbose command in game chat for names, UUIDs and versions. */
+    //% subcategory="Server and Administration Commands"
     //% blockId=command_packstack group="PACKSTACK" weight=110
     //% block="PACKSTACK list $stackType packs || $details"
     //% expandableArgumentMode="enabled"
@@ -247,6 +265,7 @@ namespace Command {
     }
 
     /** This block is for display only. No option runs or exports the command. */
+    //% subcategory="Server and Administration Commands"
     //% blockId=command_reload_disabled group="RELOAD" weight=110
     //% block="RELOAD $scope (execution disabled)"
     //% scope.defl=Command.ReloadChoice.Default

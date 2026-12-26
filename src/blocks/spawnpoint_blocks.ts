@@ -57,6 +57,7 @@ namespace Command {
     }
 
     /** Set or clear a player's personal spawn point. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=command_spawnpoint_unified group="SPAWNPOINT" weight=111
     //% block="SPAWNPOINT $action || target $target"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -70,6 +71,7 @@ namespace Command {
     }
 
     /** Specify a target player when providing a position. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_spawnpoint_action_set group="SPAWNPOINT" weight=103
     //% block="set || position $position"
     //% expandableArgumentMode="enabled" position.shadow="mcfunction_position_absolute"
@@ -78,6 +80,7 @@ namespace Command {
     }
 
     /** Creates the operation that clears a player's personal spawn point. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=mcfunction_spawnpoint_action_clear group="SPAWNPOINT" weight=102
     //% block="reset"
     export function spawnPointActionClear(): SpawnPointActionValue {
@@ -114,6 +117,7 @@ namespace Command {
     }
 
     /** One expandable world-spawn block covers omitted and explicit positions. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=command_setworldspawn_compact
     //% group="SETWORLDSPAWN" weight=100
     //% block="SETWORLDSPAWN || position $position"

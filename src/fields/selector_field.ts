@@ -1249,7 +1249,8 @@ namespace MCFunctionFields {
     }
 
     /** Selects the executing player's Agent in Education (`@c`), subject to applicable conditions. */
-    //% blockId=mcfunction_selector_own_agent blockNamespace=Education group="AGENT SELECTORS"
+    //% subcategory="Education Commands"
+    //% blockId=mcfunction_selector_own_agent blockNamespace=Command group="AGENT SELECTORS"
     //% block="my agent @c $conditions"
     //% conditions.shadow="mcfunction_selector_no_condition"
     export function ownAgent(conditions: SelectorConditionValue): SelectorValue {
@@ -1259,7 +1260,8 @@ namespace MCFunctionFields {
     }
 
     /** World Builder permission is required to select other players' Agents. */
-    //% blockId=mcfunction_selector_all_agents blockNamespace=Education group="AGENT SELECTORS"
+    //% subcategory="Education Commands"
+    //% blockId=mcfunction_selector_all_agents blockNamespace=Command group="AGENT SELECTORS"
     //% block="all agents @v $conditions"
     //% conditions.shadow="mcfunction_selector_no_condition"
     export function allAgents(conditions: SelectorConditionValue): SelectorValue {

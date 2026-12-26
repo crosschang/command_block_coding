@@ -27,6 +27,7 @@ namespace Command {
     }
 
     /** Specifies a camera preset ID directly, including a preset supplied by an active pack. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_preset_custom
     //% group="CAMERA" weight=95
     //% block="custom camera preset ID $presetId"
@@ -103,6 +104,7 @@ namespace Command {
     }
 
     /** Specifies a camera transition duration in seconds and its easing type. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_ease
     //% group="CAMERA" weight=94
     //% block="camera ease seconds $seconds type $type"
@@ -112,6 +114,7 @@ namespace Command {
     }
 
     /** Provides a world position for the camera to face. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_facing_position
     //% group="CAMERA" weight=93
     //% block="camera facing position $position"
@@ -121,6 +124,7 @@ namespace Command {
     }
 
     /** Provides an entity for the camera to face. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_facing_entity
     //% group="CAMERA" weight=92
     //% block="camera facing entity $target"
@@ -210,6 +214,7 @@ namespace Command {
     }
 
     /** Defines the fade-in, hold and fade-out durations in seconds. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fade_time
     //% group="CAMERA" weight=86
     //% block="camera fade time in $fadeIn hold $hold out $fadeOut"
@@ -219,6 +224,7 @@ namespace Command {
     }
 
     /** Specifies red, green and blue color components for a camera fade. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fade_color
     //% group="CAMERA" weight=85
     //% block="camera fade RGB red $red green $green blue $blue"
@@ -267,6 +273,7 @@ namespace Command {
     }
 
     /** Specifies an explicit camera yaw and pitch orientation. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_orientation_rotation
     //% group="CAMERA" weight=83
     //% block="camera orientation rotation $rotation"
@@ -275,6 +282,7 @@ namespace Command {
         return new CameraOrientationValue(rotation ? rotation.rotation : undefined, undefined);
     }
     /** Specifies the camera orientation using a facing position or entity. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_orientation_facing
     //% group="CAMERA" weight=82
     //% block="camera orientation $facing"
@@ -283,12 +291,14 @@ namespace Command {
         return new CameraOrientationValue(undefined, facing ? facing.facing : undefined);
     }
     /** Specifies two-axis camera view offset for a compatible preset. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_view_offset
     //% group="CAMERA" weight=81
     //% block="camera view offset x $x y $y"
     //% x.defl=0 y.defl=0
     export function cameraViewOffset(x: number, y: number): CameraViewOffsetValue { return new CameraViewOffsetValue(x, y); }
     /** Specifies a three-axis camera offset relative to an entity for compatible settings. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_entity_offset
     //% group="CAMERA" weight=80
     //% block="camera entity offset x $x y $y z $z"
@@ -401,6 +411,7 @@ namespace Command {
     }
 
     /** Runs the selected camera action for the target players. Some actions require compatible presets or resources. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=command_camera_dispatch
     //% group="CAMERA" weight=120
     //% block="CAMERA target $target command $action"
@@ -841,6 +852,7 @@ namespace Command {
     }
 
     /** Ends the chain of optional CAMERA SET settings. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_end
     //% group="CAMERA" weight=102
     //% block="end SET options"
@@ -849,6 +861,7 @@ namespace Command {
     }
 
     /** Adds transition easing to CAMERA SET and connects the next option. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_ease
     //% group="CAMERA" weight=111
     //% block="ease $ease|next $next"
@@ -861,6 +874,7 @@ namespace Command {
     }
 
     /** Uses the selected preset's default camera settings. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_default
     //% group="CAMERA" weight=110
     //% block="default"
@@ -870,6 +884,7 @@ namespace Command {
     }
 
     /** Adds a camera position to the SET chain and connects the next option. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_pos
     //% group="CAMERA" weight=109
     //% block="pos $position|next $next"
@@ -883,6 +898,7 @@ namespace Command {
     }
 
     /** Adds a camera rotation to the SET chain and connects the next option. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_rot
     //% group="CAMERA" weight=108
     //% block="rot $rotation|next $next"
@@ -896,6 +912,7 @@ namespace Command {
     }
 
     /** Sets the camera to face the provided entity in a SET option chain. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_facing_entity
     //% group="CAMERA" weight=107
     //% block="facing entity $facing"
@@ -907,6 +924,7 @@ namespace Command {
     }
 
     /** Sets the camera to face the provided position in a SET option chain. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_facing_position
     //% group="CAMERA" weight=106
     //% block="facing position $facing"
@@ -918,6 +936,7 @@ namespace Command {
     }
 
     /** Adds a view offset to the camera SET chain and connects the next option. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_view
     //% group="CAMERA" weight=105
     //% block="view offset $offset|next $next"
@@ -932,6 +951,7 @@ namespace Command {
     }
 
     /** Adds an entity-relative offset to the CAMERA SET options. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_set_chain_entity
     //% group="CAMERA" weight=104
     //% block="entity offset $offset"
@@ -943,6 +963,7 @@ namespace Command {
     }
 
     /** Creates a camera SET action with the chosen preset and connected options. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_action_set_chain
     //% group="CAMERA" weight=119
     //% block="set $preset|options $options"
@@ -981,6 +1002,7 @@ namespace Command {
     }
 
     /** Creates a camera action playing a named spline defined by an active pack. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_action_spline
     //% group="CAMERA" weight=114
     //% block="play spline $splineName"
@@ -990,6 +1012,7 @@ namespace Command {
     }
 
     /** Creates an action to clear the custom camera and return to normal view. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_action_clear
     //% group="CAMERA" weight=118
     //% block="clear camera"
@@ -1099,6 +1122,7 @@ namespace Command {
      * existing workspaces.  No command strings are assembled in UI code.
      */
     /** Creates camera fade settings using only the specified color. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fade_color_only
     //% group="CAMERA" weight=113
     //% block="fade color $color"
@@ -1108,6 +1132,7 @@ namespace Command {
     }
 
     /** Creates camera fade settings using only the timing values. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fade_time_only
     //% group="CAMERA" weight=112
     //% block="fade time $time"
@@ -1117,6 +1142,7 @@ namespace Command {
     }
 
     /** Creates camera fade settings using both timing and color. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fade_time_color
     //% group="CAMERA" weight=111
     //% block="fade time $time color $color"
@@ -1130,6 +1156,7 @@ namespace Command {
     }
 
     /** Creates a screen fade action with optional timing or color settings. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_action_fade_compact
     //% group="CAMERA" weight=117
     //% block="fade || settings $settings"
@@ -1157,6 +1184,7 @@ namespace Command {
     }
 
     /** Creates an option to attach the camera to the chosen entity. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_entity_attach_option
     //% group="CAMERA" weight=109
     //% block="attach to entity $entity"
@@ -1167,6 +1195,7 @@ namespace Command {
     }
 
     /** Creates an option to detach the camera from its attached entity. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_entity_detach_option
     //% group="CAMERA" weight=108
     //% block="detach from entity"
@@ -1189,6 +1218,7 @@ namespace Command {
     }
 
     /** Creates an option to clear the camera's tracked target. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_entity_remove_option
     //% group="CAMERA" weight=106
     //% block="remove tracking target"
@@ -1200,6 +1230,7 @@ namespace Command {
      * reporter, these expose only arguments that belong to the chosen form.
      */
     /** Creates a tracking option for the specified entity without a target-center offset. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_entity_track_direct
     //% group="CAMERA" weight=107
     //% block="track entity $entity"
@@ -1212,6 +1243,7 @@ namespace Command {
     /** A tracking center offset is not the SET entity_offset option.
      * Both reuse the same 3-axis numeric value shape, not command strings.
      */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_target_center_offset
     //% group="CAMERA" weight=106
     //% block="target center offset x $x y $y z $z"
@@ -1221,6 +1253,7 @@ namespace Command {
     }
 
     /** Creates a tracking option with an entity and target-center offset. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_entity_track_offset
     //% group="CAMERA" weight=106
     //% block="track entity $entity target center offset $offset"
@@ -1234,6 +1267,7 @@ namespace Command {
     }
 
     /** Creates a camera entity-control action using the chosen attach, detach or tracking operation. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_action_entity_compact
     //% group="CAMERA" weight=116
     //% block="entity control $operation"
@@ -1285,6 +1319,7 @@ namespace Command {
      * Keep the older expandable reporters hidden for existing workspaces.
      */
     /** Sets the field-of-view value without a transition option. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fov_set_direct
     //% group="CAMERA" weight=105
     //% block="FOV set value $value"
@@ -1294,6 +1329,7 @@ namespace Command {
     }
 
     /** Sets a field-of-view value with a transition easing option. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fov_set_eased
     //% group="CAMERA" weight=104
     //% block="FOV set value $value transition $ease"
@@ -1307,6 +1343,7 @@ namespace Command {
     }
 
     /** Clears the custom field-of-view override. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fov_clear_direct
     //% group="CAMERA" weight=103
     //% block="FOV clear"
@@ -1315,6 +1352,7 @@ namespace Command {
     }
 
     /** Clears the custom field-of-view override using a transition. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_fov_clear_eased
     //% group="CAMERA" weight=102
     //% block="FOV clear transition $ease"
@@ -1325,6 +1363,7 @@ namespace Command {
     }
 
     /** Creates the selected field-of-view set or clear camera action. */
+    //% subcategory="Camera and Visual Commands"
     //% blockId=mcfunction_camera_action_fov_compact
     //% group="CAMERA" weight=115
     //% block="FOV $operation"

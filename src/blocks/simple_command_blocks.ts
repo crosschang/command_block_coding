@@ -115,6 +115,7 @@ namespace Command {
         constructor(element: MCFunctionAST.HudElement) { this.element = element; }
     }
     /** Chooses the HUD element to show, hide or reset. */
+    //% subcategory="Messages and Dialogue Commands"
     //% blockId=mcfunction_hud_element_choice
     //% group="HUD" weight=95
     //% block="HUD element $element"
@@ -122,6 +123,7 @@ namespace Command {
         return new HudElementValue(<MCFunctionAST.HudElement><number>element);
     }
     /** Specifies how long the weather lasts in game ticks. */
+    //% subcategory="World and Environment Commands"
     //% blockId=mcfunction_weather_duration_seconds
     //% group="WEATHER" weight=90
     //% block="duration ticks $duration" duration.defl=300
@@ -129,6 +131,7 @@ namespace Command {
         return new WeatherDurationValue(duration);
     }
     /** Sends a private message to selected players using the chosen command alias. */
+    //% subcategory="Messages and Dialogue Commands"
     //% blockId=command_tell
     //% group="TELL" weight=100
     //% block="TELL $target message $message || command alias $alias"
@@ -150,6 +153,7 @@ namespace Command {
     }
 
     /** Sets the world's time of day to a preset or tick value. */
+    //% subcategory="World and Environment Commands"
     //% blockId=command_time_set_unified group="TIME" weight=101
     //% block="TIME set $value"
     //% value.shadow="mcfunction_time_value_preset"
@@ -160,6 +164,7 @@ namespace Command {
     }
 
     /** Selects a named time-of-day preset for TIME SET. */
+    //% subcategory="World and Environment Commands"
     //% blockId=mcfunction_time_value_preset group="TIME" weight=96
     //% block="time of day $preset"
     export function timeValuePreset(preset: TimePresetChoice): TimeSetValue {
@@ -167,6 +172,7 @@ namespace Command {
     }
 
     /** Specifies a time-of-day value in game ticks. */
+    //% subcategory="World and Environment Commands"
     //% blockId=mcfunction_time_value_ticks group="TIME" weight=95
     //% block="ticks $ticks" ticks.defl=6000
     export function timeValueTicks(ticks: number): TimeSetValue {
@@ -186,6 +192,7 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createTimeCommand(MCFunctionAST.TimeAction.SetTicks, undefined, ticks));
     }
     /** Advances the world time by the specified number of ticks. */
+    //% subcategory="World and Environment Commands"
     //% blockId=command_time_add_ticks
     //% group="TIME" weight=98
     //% block="TIME add ticks $ticks" ticks.defl=1000
@@ -193,6 +200,7 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createTimeCommand(MCFunctionAST.TimeAction.AddTicks, undefined, ticks));
     }
     /** Queries the selected time value, such as daytime, gametime or day. */
+    //% subcategory="World and Environment Commands"
     //% blockId=command_time_query
     //% group="TIME" weight=97
     //% block="TIME query $query"
@@ -202,6 +210,7 @@ namespace Command {
             <MCFunctionAST.TimeQueryKind><number>query));
     }
     /** Sets the world's weather with an optional duration in ticks. */
+    //% subcategory="World and Environment Commands"
     //% blockId=command_weather_set
     //% group="WEATHER" weight=100
     //% block="WEATHER $weather || $duration"
@@ -213,12 +222,14 @@ namespace Command {
     }
 
     /** Queries current weather. Preview uses the bridge behavior pack for the result. */
+    //% subcategory="World and Environment Commands"
     //% blockId=command_weather_query group="WEATHER" weight=99
     //% block="WEATHER query current weather"
     export function weatherQuery(): void {
         executeAudioCommand({ kind: MCFunctionAST.CommandKind.WeatherQuery });
     }
     /** Changes the world's game difficulty. */
+    //% subcategory="World and Environment Commands"
     //% blockId=command_difficulty_set
     //% group="DIFFICULTY" weight=100
     //% block="DIFFICULTY $difficulty"
@@ -226,6 +237,7 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createDifficultyCommand(<MCFunctionAST.DifficultyType><number>difficulty));
     }
     /** Changes the visibility of a selected HUD element for the target players. */
+    //% subcategory="Messages and Dialogue Commands"
     //% blockId=command_hud_set
     //% group="HUD" weight=100
     //% block="HUD target $target $visibility || $element"
@@ -239,6 +251,7 @@ namespace Command {
             element ? element.element : undefined));
     }
     /** Enables or disables the specified input permission for the target players. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=command_inputpermission_set
     //% group="INPUTPERMISSION" weight=100
     //% block="INPUTPERMISSION target $target permission $permission state $state"
@@ -252,6 +265,7 @@ namespace Command {
     }
 
     /** Queries a player's input permission. Preview uses the bridge behavior pack for the result. */
+    //% subcategory="Player and Movement Commands"
     //% blockId=command_inputpermission_query group="INPUTPERMISSION" weight=99
     //% block="INPUTPERMISSION query target $target permission $permission || state filter $state"
     //% target.shadow="mcfunction_selector_self"

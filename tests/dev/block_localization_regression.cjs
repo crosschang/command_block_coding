@@ -63,6 +63,7 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
             let hidden = false;
             let groupName;
             let drawer = pathParts[0];
+            let subcategoryName;
             const shadowIds = [];
             for (const range of ts.getLeadingCommentRanges(source, node.getFullStart()) || []) {
                 const annotation = source.slice(range.pos, range.end);
@@ -77,7 +78,7 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
                 for (const [, parameter] of annotation.matchAll(/\b(\w+)\.defl="[^"]+"/g))
                     defaultKeys.add(qualifiedName + '|param|' + parameter + '|defl');
                 const subcategory = /\bsubcategory="([^"]+)"/.exec(annotation);
-                if (subcategory) subcategoryNames.add(subcategory[1]);
+                if (subcategory) { subcategoryNames.add(subcategory[1]); subcategoryName = subcategory[1]; }
                 const declaredSubcategories = /\bsubcategories='([^']+)'/.exec(annotation);
                 if (declaredSubcategories)
                     for (const value of JSON.parse(declaredSubcategories[1])) subcategoryNames.add(value);
@@ -108,7 +109,7 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
                     shadowsByKey.set(key, shadowIds);
                     if (!hidden && !file.endsWith('.generated.ts') && localizedGroups.has(groupName || pathParts[0]))
                         requiredLabels.add(key);
-                    if (!hidden && koreanToolboxes.has(drawer)) koreanToolboxLabels.add(key);
+                    if (!hidden && (koreanToolboxes.has(drawer) || subcategoryName === "EXECUTE Single Block")) koreanToolboxLabels.add(key);
                 }
             }
             if (!hidden && !file.endsWith('.generated.ts') && blockLabels.has(key) &&

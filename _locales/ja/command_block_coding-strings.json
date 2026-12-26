@@ -8647,5 +8647,19 @@
     "{id:subcategory}Command Rules": "コマンド実行",
     "{id:subcategory}Display and Notification Rules": "表示・通知",
     "{id:subcategory}Other Rules": "その他のルール",
-    "{id:subcategory}Unmapped References": "所有情報未確認"
+    "{id:subcategory}Unmapped References": "所有情報未確認",
+    "{id:subcategory}Messages and Dialogue Commands": "メッセージ・会話",
+    "{id:subcategory}Player and Movement Commands": "プレイヤー・移動",
+    "{id:subcategory}Inventory and Item Commands": "インベントリ・アイテム",
+    "{id:subcategory}Entity and Combat Commands": "エンティティ・戦闘",
+    "{id:subcategory}Building and Exploration Commands": "建築・探索",
+    "{id:subcategory}World and Environment Commands": "ワールド・環境",
+    "{id:subcategory}Camera and Visual Commands": "カメラ・視覚効果",
+    "{id:subcategory}Audio Commands": "サウンド・音楽",
+    "{id:subcategory}Scoreboard Tags and Queries": "スコアボード・タグ・照会",
+    "{id:subcategory}Functions and Automation Commands": "関数・自動化",
+    "{id:subcategory}Server and Administration Commands": "サーバー・管理",
+    "{id:subcategory}EXECUTE C-shaped": "EXECUTE C字型",
+    "{id:subcategory}EXECUTE Single Block": "EXECUTE 単一ブロック",
+    "{id:subcategory}Education Commands": "Education コマンド"
 }

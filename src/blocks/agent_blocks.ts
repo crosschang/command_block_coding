@@ -18,7 +18,8 @@ namespace Command {
     }
 
     /** Runs the chosen movement or action in the specified direction for the executor's Agent. */
-    //% blockId=command_agent_movement blockNamespace=Education group="AGENT" weight=130
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_movement blockNamespace=Command group="AGENT" weight=130
     //% block="AGENT action $action direction $direction"
     export function agentMoveOrAct(action: AgentMovementAction, direction: MCFunctionAST.AgentDirection): void {
         let actions = [
@@ -40,7 +41,8 @@ namespace Command {
     }
 
     /** Queries a block or redstone in the specified direction of the Agent. Some result paths need additional verification. */
-    //% blockId=command_agent_sense blockNamespace=Education group="AGENT" weight=99
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_sense blockNamespace=Command group="AGENT" weight=99
     //% block="AGENT $action direction $direction"
     export function agentSense(action: AgentSenseAction, direction: MCFunctionAST.AgentDirection): void {
         let actions = [
@@ -60,7 +62,8 @@ namespace Command {
     }
 
     /** Queries item count, free space or item details in an Agent inventory slot. */
-    //% blockId=command_agent_slot_query blockNamespace=Education group="AGENT" weight=95
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_slot_query blockNamespace=Command group="AGENT" weight=95
     //% block="AGENT $action slot $slot"
     //% slot.min=1 slot.max=27 slot.defl=1
     export function agentQuerySlot(action: AgentSlotQuery, slot: number): void {
@@ -78,14 +81,16 @@ namespace Command {
     }
 
     /** Turns the executor's Agent in the specified direction. */
-    //% blockId=command_agent_turn blockNamespace=Education group="AGENT" weight=129
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_turn blockNamespace=Command group="AGENT" weight=129
     //% block="AGENT turn $turn"
     export function agentTurn(turn: MCFunctionAST.AgentTurn): void {
         executeAgent(MCFunctionAST.AgentAction.Turn, { turn: turn });
     }
 
     /** Teleports the executor's Agent to the specified position. */
-    //% blockId=command_agent_tp blockNamespace=Education group="AGENT" weight=128
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_tp blockNamespace=Command group="AGENT" weight=128
     //% block="AGENT teleport to $position"
     //% position.shadow="mcfunction_position_relative"
     export function agentTeleport(position: MCFunctionPositionFields.PositionValue): void {
@@ -112,7 +117,8 @@ namespace Command {
     }
 
     /** Places an item from the selected Agent inventory slot in the specified direction. */
-    //% blockId=command_agent_place blockNamespace=Education group="AGENT" weight=117
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_place blockNamespace=Command group="AGENT" weight=117
     //% block="AGENT place from slot $slot direction $direction"
     //% slot.min=1 slot.max=27 slot.defl=1
     export function agentPlace(slot: number, direction: MCFunctionAST.AgentDirection): void {
@@ -127,7 +133,8 @@ namespace Command {
     }
 
     /** Expand the item input to collect only the specified item type. */
-    //% blockId=command_agent_collect blockNamespace=Education group="AGENT" weight=110
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_collect blockNamespace=Command group="AGENT" weight=110
     //% block="AGENT collect items || item $itemId"
     //% expandableArgumentMode="enabled" itemId.shadow="mcfunction_item_registry_minecraft_white_wool"
     export function agentCollect(itemId?: string): void {
@@ -135,7 +142,8 @@ namespace Command {
     }
 
     /** Moves the specified item count between two Agent inventory slots. */
-    //% blockId=command_agent_transfer blockNamespace=Education group="AGENT" weight=109
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_transfer blockNamespace=Command group="AGENT" weight=109
     //% block="AGENT transfer from slot $slot count $count to slot $destinationSlot"
     //% slot.min=1 slot.max=27 slot.defl=1 destinationSlot.min=1 destinationSlot.max=27 destinationSlot.defl=2
     //% count.min=1 count.defl=1 inlineInputMode=external
@@ -144,7 +152,8 @@ namespace Command {
     }
 
     /** Sets the item, count and data value in the selected Agent inventory slot. */
-    //% blockId=command_agent_setitem blockNamespace=Education group="AGENT" weight=108
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_setitem blockNamespace=Command group="AGENT" weight=108
     //% block="AGENT set item in slot $slot | item $itemId | count $count data value $data"
     //% slot.min=1 slot.max=27 slot.defl=1 count.min=1 count.defl=1 data.min=0 data.defl=0
     //% itemId.shadow="mcfunction_item_registry_minecraft_orange_wool" inlineInputMode=external
@@ -154,7 +163,8 @@ namespace Command {
     }
 
     /** Drops the specified item count from an Agent slot in the chosen direction. */
-    //% blockId=command_agent_drop blockNamespace=Education group="AGENT" weight=107
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_drop blockNamespace=Command group="AGENT" weight=107
     //% block="AGENT drop from slot $slot count $count direction $direction"
     //% slot.min=1 slot.max=27 slot.defl=1 count.min=1 count.defl=1
     export function agentDrop(slot: number, count: number, direction: MCFunctionAST.AgentDirection): void {
@@ -162,7 +172,8 @@ namespace Command {
     }
 
     /** Drops all items from the Agent inventory in the chosen direction. */
-    //% blockId=command_agent_dropall blockNamespace=Education group="AGENT" weight=106
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_dropall blockNamespace=Command group="AGENT" weight=106
     //% block="AGENT drop all items $direction"
     //% direction.defl=MCFunctionAST.AgentDirection.Down
     export function agentDropAll(direction: MCFunctionAST.AgentDirection): void {
@@ -170,7 +181,8 @@ namespace Command {
     }
 
     /** Query the Agent's position. */
-    //% blockId=command_agent_getposition blockNamespace=Education group="AGENT" weight=100
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_getposition blockNamespace=Command group="AGENT" weight=100
     //% block="AGENT get position"
     export function agentGetPosition(): void {
         executeAgent(MCFunctionAST.AgentAction.GetPosition);
@@ -222,14 +234,16 @@ namespace Command {
     }
 
     /** Create the Agent for the current executor. */
-    //% blockId=command_agent_create blockNamespace=Education group="AGENT" weight=90
+    //% subcategory="Education Commands"
+    //% blockId=command_agent_create blockNamespace=Command group="AGENT" weight=90
     //% block="AGENT create"
     export function agentCreate(): void {
         executeAgent(MCFunctionAST.AgentAction.Create);
     }
 
     /** Remove the selected entity. The default target is your Agent (@c). */
-    //% blockId=command_remove_entity blockNamespace=Education group="REMOVE" weight=110
+    //% subcategory="Education Commands"
+    //% blockId=command_remove_entity blockNamespace=Command group="REMOVE" weight=110
     //% block="REMOVE target $target"
     //% target.shadow="mcfunction_selector_own_agent"
     export function removeEntity(target: MCFunctionFields.SelectorValue): void {

@@ -25,7 +25,8 @@ namespace Command {
     }
 
     /** Take a picture for a player. You can specify a camera or a camera position. */
-    //% blockId=command_takepicture_unified blockNamespace=Education group="TAKEPICTURE" weight=113
+    //% subcategory="Education Commands"
+    //% blockId=command_takepicture_unified blockNamespace=Command group="TAKEPICTURE" weight=113
     //% block="TAKEPICTURE player $player || $source"
     //% player.shadow="mcfunction_target_selector" source.shadow="mcfunction_takepicture_source_position"
     //% expandableArgumentMode="enabled" inlineInputMode=external
@@ -38,7 +39,8 @@ namespace Command {
     }
 
     /** Specify the camera position. */
-    //% blockId=mcfunction_takepicture_source_position blockNamespace=Education group="TAKEPICTURE" weight=112
+    //% subcategory="Education Commands"
+    //% blockId=mcfunction_takepicture_source_position blockNamespace=Command group="TAKEPICTURE" weight=112
     //% block="camera position $position"
     //% position.shadow="mcfunction_position_relative"
     export function takePictureSourcePosition(position: MCFunctionPositionFields.PositionValue): TakePictureSourceValue {
@@ -46,7 +48,8 @@ namespace Command {
     }
 
     /** Choose the camera to use for the picture. */
-    //% blockId=mcfunction_takepicture_source_camera blockNamespace=Education group="TAKEPICTURE" weight=111
+    //% subcategory="Education Commands"
+    //% blockId=mcfunction_takepicture_source_camera blockNamespace=Command group="TAKEPICTURE" weight=111
     //% block="camera to use $camera"
     //% camera.shadow="mcfunction_takepicture_nearest_camera"
     export function takePictureSourceCamera(camera: MCFunctionFields.SelectorValue): TakePictureSourceValue {
