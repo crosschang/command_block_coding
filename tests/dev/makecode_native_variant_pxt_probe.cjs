@@ -76,6 +76,7 @@ const result = pxtc.compile(opts);
 assert(result.success, JSON.stringify(result.diagnostics));
 assert.equal(result.diagnostics.length, 0);
 assert(result.outfiles['binary.js']);
+require('./registry_id_flyout_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 const dc = pxtc.decompile(result.ast, opts, 'main.ts', true);
 assert(dc.success, JSON.stringify(dc.diagnostics));
 assert.equal(dc.diagnostics.length, 0);

@@ -1,6 +1,7 @@
 /** Searchable Block ID values. Full Registry reporters are generated separately. */
 //% color="#58708A" weight=87 icon="\uf1b2" block="BLOCK ID"
 //% groups='["Direct Input", "MakeCode", "Registry"]'
+//% subcategories='["A-B","C","D-F","G-K","L-M","N-O","P","Q-R","S","T-V","W-Z","0-9 / Other"]'
 namespace MCFunctionBlockLibrary {
     /** Supplies a block identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input"

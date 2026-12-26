@@ -1,6 +1,7 @@
 /** Searchable Item ID values. Full Registry reporters are generated separately. */
 //% color="#C98900" weight=88 icon="\uf06b" block="ITEM ID"
 //% groups='["Direct Input", "MakeCode", "Registry"]'
+//% subcategories='["A-B","C","D-F","G-K","L-M","N-O","P","Q-R","S","T-V","W-Z","0-9 / Other"]'
 namespace MCFunctionItemLibrary {
     /** Supplies a item identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input"

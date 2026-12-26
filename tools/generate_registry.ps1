@@ -179,6 +179,26 @@ function Quote-JsString([string]$Value) {
     return ($Value | ConvertTo-Json -Compress)
 }
 
+# Bound the initial flyout size in the two largest ID categories used in class.
+# The exact ID, blockId, function and return value remain unchanged.
+function Get-RegistryIdSubcategory([string]$Id) {
+    $LocalId = ($Id -split ':')[-1].ToUpperInvariant()
+    switch -Regex ($LocalId) {
+        '^[AB]' { return 'A-B' }
+        '^C' { return 'C' }
+        '^[DEF]' { return 'D-F' }
+        '^[GHIJK]' { return 'G-K' }
+        '^[LM]' { return 'L-M' }
+        '^[NO]' { return 'N-O' }
+        '^P' { return 'P' }
+        '^[QR]' { return 'Q-R' }
+        '^S' { return 'S' }
+        '^[TUV]' { return 'T-V' }
+        '^[WXYZ]' { return 'W-Z' }
+        default { return '0-9 / Other' }
+    }
+}
+
 function Generate-FlatLibrary($Spec) {
     $Entries = @(Read-FlatRegistryEntries $Spec)
     # PowerShell hashtables compare string keys case-insensitively.
@@ -240,6 +260,10 @@ function Generate-FlatLibrary($Spec) {
         $Expression = $Spec.WrapPrefix + $Value + $Spec.WrapSuffix
         $Weight = 90 - ($Index % 40)
 
+        if ($Spec.Kind -in @('items', 'blocks')) {
+            $Subcategory = Get-RegistryIdSubcategory $Id
+            [void]$Lines.Add(('    //% subcategory="' + $Subcategory + '"'))
+        }
         @(
             '    //% group="Registry"',
             "    //% weight=$Weight",
