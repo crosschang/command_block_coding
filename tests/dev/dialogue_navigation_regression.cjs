@@ -51,4 +51,23 @@ function verifyPxtApis(apis){
     util.setUserLanguage('en');
     console.log('PASS real PXT Dialogue toolbox: one category, C-shaped 6 / Single Block 19, both API namespaces and Preview retained, KO/JA group labels.');
 }
-module.exports={verifyPxtApis};
+// Check the actual localized namespace metadata, not only the group strings.
+async function verifyLocalizedPxtApis(apis){
+    const manifest=JSON.parse(fs.readFileSync(path.join(root,'pxt.json'),'utf8'));
+    const pkg={id:'this',config:manifest,readFile:f=>fs.readFileSync(path.join(root,f),'utf8'),
+        bundledStringsForFile:global.pxt.Package.prototype.bundledStringsForFile};
+    for(const lang of ['ko','ja']){
+        const subset={byQName:{DialogueC:JSON.parse(JSON.stringify(apis.byQName.DialogueC))}};
+        try {
+            global.pxt.Util.setUserLanguage(lang);
+            const loaded=await global.pxt.Package.prototype.packageLocalizationStringsAsync.call(pkg,lang);
+            await global.pxtc.localizeApisAsync(subset,{localizationStringsAsync:async()=>loaded});
+            // PXT toolboxeditor uses md.block for the category name.
+            assert.equal(subset.byQName.DialogueC.attributes.block,'DIALOGUE',lang+' localized toolbox name');
+        } finally {
+            global.pxt.Util.setUserLanguage('en');
+        }
+    }
+    console.log('PASS actual PXT package-localized DIALOGUE toolbox name (KO/JA).');
+}
+module.exports={verifyPxtApis,verifyLocalizedPxtApis};

@@ -138,3 +138,6 @@ assert(!xml.includes('type="typescript_statement"'));
 console.log('PASS: official PXT '+target.versions.pxt+' / Minecraft '+target.versions.target+
     ' compiled all extension TS files with 15 representative command calls plus C-shaped and single-block Dialogue fixtures; JS → block XML preserved native values, Registry connection, custom ID and Dialogue block IDs, no diagnostics.');
 console.log('Not a live editor round trip or Minecraft runtime test.');
+
+require('./dialogue_navigation_regression.cjs').verifyLocalizedPxtApis(pxtc.getApiInfo(result.ast, opts.jres))
+    .catch(e => { console.error(e); process.exitCode = 1; });

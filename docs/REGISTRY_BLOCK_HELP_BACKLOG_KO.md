@@ -573,3 +573,19 @@ MakeCode 블록 값으로 제공하도록 추가한 기능이며, QA 전용이�
   준비 안내/진단/알림 언어만 남는지, COMMAND 내 대표 조회 결과가 정상
   표시되는지 확인한다. 기존 프로젝트의 숨겨진 블록 표시와 실제 왕복도
   확인할 수 있다. PXT 확장 버전 0.0.42, pxt.json, 행동팩 변경 없음.
+
+### 13.1 DIALOGUE 통합 카테고리의 현지화 표시 보완 (2026-12-26)
+
+사용자가 DIALOGUE C자형이 분리된 것처럼 보인다고 보고했다. 실제 PXT
+API의 유효 도구상자 네임스페이스는 DialogueC로 통합되어(6+19개) 있었으나,
+KO/JA의 `DialogueC|block` 문자열에 이전 C자형 카테고리 명칭이 남아
+`{id:category}DIALOGUE`만 추가한 기존 변경으로는 표시가 해결되지 않았다.
+PXT 패키지 locale 로드 및 `localizeApisAsync`를 직접 사용한 검사에서
+KO 카테고리명이 `DIALOGUE C자형`인 것을 수정 전 재현했다.
+
+두 locale의 `DialogueC|block`을 `DIALOGUE`로 수정한다. 그룹명 C자형/
+원블록, DialogueOne의 기존 함수와 숨김 API, 별도 대화 미리보기 카테고리는
+변경하지 않는다. 실제 현지화 API의 namespace block 이름 검사도 추가한다.
+업데이트 후 실제 Education 편집기에서 카테고리 이름과 그룹을 확인해야
+하며, 화면에서 별도 카테고리가 실제로 두 개 나타나는지는 추가 확인 필요.
+PXT 버전, 등록 파일, 행동팩 변경 없음.

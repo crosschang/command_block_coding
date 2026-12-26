@@ -307,7 +307,7 @@
     "DialogueC.nextScene|block": "次のシーン $sceneTag",
     "DialogueC.openSection|block": "OPEN（C 字型）会話を開いたとき",
     "DialogueC.scene|block": "SCENE（C 字型）$sceneTag NPC 名 $npcName テキスト $message",
-    "DialogueC|block": "DIALOGUE C 字型ブロック",
+    "DialogueC|block": "DIALOGUE",
     "DialogueOne.buttonCommandRun|block": "ボタンのコマンドを実行 $action",
     "DialogueOne.buttonRun|block": "ボタン名 $name 実行 $action",
     "DialogueOne.choice|block": "ボタン名 $name 実行 $command || 次のコマンド $command2 | 次のコマンド $command3",

@@ -584,7 +584,7 @@
     "DialogueC.nextScene|block": "다음 장면 $sceneTag",
     "DialogueC.openSection|block": "OPEN (C자형) NPC 대화를 열 때",
     "DialogueC.scene|block": "SCENE (C자형) $sceneTag NPC 이름 $npcName 텍스트 $message",
-    "DialogueC|block": "DIALOGUE C자형",
+    "DialogueC|block": "DIALOGUE",
     "DialogueEvent.closeNone|block": "CLOSE 없음",
     "DialogueEvent.closeSection|block": "CLOSE (C자형) — when NPC dialogue closes",
     "DialogueEvent.openNone|block": "OPEN 없음",
