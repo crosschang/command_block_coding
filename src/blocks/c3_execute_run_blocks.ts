@@ -260,7 +260,7 @@ namespace MCFunctionExecuteRun {
         states: MCFunctionBlockStateFields.BlockStatesValue): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionAST.createSetBlockCommand(
             position ? position.position : undefined, block ? block.blockId : "",
-            states ? states.states : undefined));
+            MCFunctionFields.blockStatesFor(block, states ? states.states : undefined)));
     }
     //% group="SUMMON" weight=110
     //% blockHidden=true
@@ -309,9 +309,8 @@ namespace MCFunctionExecuteRun {
     //% inlineInputMode=external
     export function give(target: MCFunctionFields.SelectorValue,
         item: string, amount: number): Command.ExecuteRunValue {
-        return new Command.ExecuteRunValue(MCFunctionAST.createGiveCommand(
-            target ? target.selector : undefined,
-            MCFunctionAST.createItemStack(item, amount)));
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createGiveCommand(
+            target ? target.selector : undefined, item, amount));
     }
     //% group="FILL" weight=107
     //% blockHidden=true
@@ -327,7 +326,7 @@ namespace MCFunctionExecuteRun {
         states: MCFunctionBlockStateFields.BlockStatesValue): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionAST.createFillCommand(
             from ? from.position : undefined, to ? to.position : undefined,
-            block ? block.blockId : "", states ? states.states : undefined));
+            block ? block.blockId : "", MCFunctionFields.blockStatesFor(block, states ? states.states : undefined)));
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected game-rule query or setting operation. */
     //% group="GAMERULE" weight=103
@@ -1019,7 +1018,7 @@ namespace MCFunctionExecuteRun {
             action ? action.name : undefined));
     }
 
-    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Gives an item to selected players. Optional arguments are count, data and item components, in that order. Unconnected count or data inputs are omitted. */
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Gives an item to selected players. Optional arguments are count, data and item components, in that order. Unconnected count or data inputs are omitted unless a verified MakeCode selection requires data. Explicit data wins with a warning on conflict. */
     //% group="GIVE" weight=106
     //% blockId=mcfunction_execute_run_give_full
     //% blockNamespace=ExecuteOne
@@ -1044,7 +1043,7 @@ namespace MCFunctionExecuteRun {
             components ? components.components : undefined));
     }
 
-    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Set one block using shared Position / Block / block-state values. */
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Set one block using shared Position / Block / block-state values. Required native states are preserved; explicit states win with a warning on conflict. Bed colour cannot be specified by SETBLOCK. */
     //% group="SETBLOCK" weight=109
     //% blockId=mcfunction_execute_run_setblock_full
     //% blockNamespace=ExecuteOne
@@ -1062,7 +1061,7 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createSetBlockCommand(
             position ? position.position : undefined,
             block ? block.blockId : "",
-            states ? states.states : undefined,
+            MCFunctionFields.blockStatesFor(block, states ? states.states : undefined),
             mode ? mode.mode : undefined));
     }
 
@@ -1085,7 +1084,7 @@ namespace MCFunctionExecuteRun {
         handling?: Command.FillHandlingValue): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createFillCommand(
             from ? from.position : undefined, to ? to.position : undefined,
-            block ? block.blockId : "", states ? states.states : undefined,
+            block ? block.blockId : "", MCFunctionFields.blockStatesFor(block, states ? states.states : undefined),
             handling ? handling.mode : undefined,
             handling && handling.hasReplaceBlock ? handling.replaceBlockId : undefined,
             handling && handling.hasReplaceStates ? handling.replaceBlockStates : undefined));

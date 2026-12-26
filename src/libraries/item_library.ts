@@ -13,12 +13,12 @@ namespace MCFunctionItemLibrary {
         return itemId;
     }
 
-    /** Converts a supported native MakeCode item selection to a command ID. Pilot mappings only; other selections are rejected. */
+    /** Converts a native MakeCode item selection. GIVE preserves bed colours, locator-map data and verified block-as-item selections; for other commands use a direct or Registry ID with explicit data. Unmapped selections are rejected. */
     //% group="MakeCode" weight=100
     //% blockId=mcfunction_native_item_id
     //% block="MakeCode item ID $value"
     //% value.shadow="minecraftItem"
     export function fromMakeCodeItem(value: number): string {
-        return MCFunctionMakeCodeNativePilot.resolve("item", value);
+        return MCFunctionMakeCodeNativePilot.resolveItem(value);
     }
 }

@@ -3,22 +3,22 @@
 - 기록일: 2026-12-24
 - 대상: Minecraft Education MakeCode target **2.2.14** (PXT 13.2.21), Extension **0.0.40 유지**
 - 기준 저장소: `crosschang/command_block_coding`, 사용자 버전 변경 커밋 `c09c5c0`
-- 상태: 전체 선언 분석, 1,211개 ID 정적 매핑/모의 커맨드 경로 PASS, 30개 보류
-- 기존 시험판 사용자 제공 UI QA PASS. 확장된 전체 매핑의 실제 MakeCode 컴파일/게임 실행은 미검증.
+- 상태 (2026-12-26 갱신): 1,235개 명령별 정적 매핑/모의 커맨드 경로 PASS, 6개 보류
+- 기존 시험판 사용자 제공 UI QA 및 기본 API/바닐라 명령 추가 QA 기록 확보. 이 확장 업데이트의 인게임 실행은 미검증.
 
-> **2026-12-25 1차 QA 갱신** · [지도·침대 실게임 결과와 다음 검증](#qa-20261225)을 우선 참고한다. 7~8절은 초기 관찰 기록이다. 아래 매핑 수치는 현재 소스 기준이다.
+> **2026-12-26 통합 갱신** · [13절 추가 QA 결과](#qa-20261226), [14절 구현 규칙](#native-variant-implementation)을 우선 참고한다. 7~12절은 과거 조사·QA 원장으로 당시 수치와 보류 판정을 그대로 보존한다. 아래 매핑 수치는 현재 소스 기준이다.
 
 ## 1. 전체 분석 결과
 
 | 종류 | 공식 선언 수 | ID 매핑 | 보류 |
 |---|---:|---:|---:|
-| Block | 767 | 758 | 9 |
-| Item | 386 | 365 | 21 |
+| Block | 767 | 764 | 3 |
+| Item | 386 | 383 | 3 |
 | AnimalMob | 46 | 46 | 0 |
 | MonsterMob | 42 | 42 | 0 |
-| 합계 | 1,241 | 1,211 | 30 |
+| 합계 | 1,241 | 1,235 | 6 |
 
-위 수는 공개 이미지 선택기의 표시 개수가 아니라 공식 target에 선언된 숫자 상수 수이다. 숨김 상수도 분석에 포함한다. 같은 종류 내 숫자 중복은 없으나 종류 간 숫자는 구분하지 못할 수 있다. 문자열이 같아지는 서로 다른 숫자 값은 명시적으로 확인한 명칭 별칭(레거시/현재 좀비화 피글린 스폰 알)을 제외하고 보류한다.
+위 수는 공개 이미지 선택기의 표시 개수가 아니라 공식 target에 선언된 숫자 상수 수이다. 숨김 상수도 분석에 포함한다. 같은 종류 내 숫자 중복은 없으나 종류 간 숫자는 구분하지 못할 수 있다. 문자열이 같아지는 서로 다른 숫자 값은 검증된 별칭 또는 별도 data/state와 결합한 명령별 매핑만 허용한다. 매핑은 실제 모든 명령·상황에서의 실게임 성공 횟수가 아니다.
 
 ## 2. 데이터 및 근거
 
@@ -34,38 +34,35 @@
 
 ## 3. 적용 방식
 
-기존 공개 블록 4종의 blockId, API, 그룹 순서, AST 및 공통 타입은 변경하지 않는다. 기존 `MCFunctionMakeCodeNativePilot` 내부 이름을 유지하여 파일명이나 공개 블록을 바꾸지 않는다.
+기존 공개 블록 4종의 blockId, 공개 입력/출력 API, 그룹 순서를 유지한다. 기존 ItemStack.data 및 BlockStates.entries를 재사용하고 충돌 진단용 선택적 메타데이터만 추가한다. 기존 `MCFunctionMakeCodeNativePilot` 내부 이름을 유지하여 파일명이나 공개 블록을 바꾸지 않는다.
 `tools/generate_makecode_native_pilot.cjs`는 전체 자료에서 매핑된 행만 생성하고, 동일 종류의 Registry 포함 여부, 원본 완전성, 중복 숫자 및 원래 11개 매핑의 유지 여부를 검사한다. Runtime은 종류별 정렬 배열과 이진 탐색으로 조회한다(최대 767개 조회, 숫자를 분해/잘라내지 않음).
 
-보류 값은 이전처럼 `NATIVE_ID_UNMAPPED` 알림과 검증 실패를 발생시킨다. 빈 문자열로 대체하거나 기본 ID로 대체하지 않는다. 기존 직접 입력·Registry 블록, 버전과 행동팩은 그대로 유지한다.
+보류 값은 `NATIVE_ID_UNMAPPED` 계열의 안내와 검증 실패를 발생시킨다. 구형 염료와 칠판의 안내를 구분한다. 빈 문자열로 대체하거나 기본 ID로 대체하지 않는다. 기존 직접 입력·Registry 블록, 버전과 행동팩은 그대로 유지한다.
 
-## 4. 보류 처리 (30개)
+## 4. 현재 보류 처리 (6개)
 
-| 종류 | 대상 | 이유 |
+| 종류 | 대상 | 이유 / 안내 |
 |---|---|---|
-| 블록 | TALLGRASS, MUSHROOM0/14/15, STONECUTTER | 레거시 표현/상태/다른 ID와의 충돌 |
-| 블록 | SLATE, POSTER, BOARD | Education 사용자 확인에 따라 SETBLOCK 매핑 대상에서 제외. 원본 보류 행은 유지(9.4절) |
-| 블록 | BANNER | 바닥형 대응 근거 확보, 명시적 방향 0 대조 PASS. 확장 매핑은 아직 보류(10절) |
-| 아이템 | 16개 침대 색상(BED_ITEM 포함) | 단일 문자열 bed만으로 기존 색상 정보 보존 불가 |
-| 아이템 | ROSE_RED, CACTUS_GREEN, DANDELION_YELLOW, CLOWNFISH | 신규 상수와 동일 ID 충돌 가능성, 역사적 별칭 검토 |
-| 아이템 | EMPTY_LOCATOR_MAP | empty_map에서 지도 데이터 구분 필요 |
+| 블록 | SLATE, POSTER, BOARD | Education SETBLOCK 목록에 칠판 없음 사용자 확인. 엔티티 ID로 치환 금지; 다른 명령 미확인. |
+| 아이템 | ROSE_RED, CACTUS_GREEN, DANDELION_YELLOW | G01~G03 기본 구형 지급 재시험 FAIL. 신형 기본 상수와 바닐라 명령은 PASS. 신형 또는 직접/Registry ID 사용 안내. |
 
-정확한 상수명과 원래 숫자 및 판정 이유는 데이터의 pending 행을 확인한다. 변형을 처리하려고 기존 Command/AST/Selector에서 직접 입력한 ID를 막지 않는다. 침대·지도 등은 이후 기존 GIVE data/BlockStates 구조 재사용 가능성을 검토한다.
+원래 숫자와 판정 근거는 데이터의 pending 행을 보존한다. 지도·침대·현수막 및 나머지 6개 상수의 매핑 규칙은 14절을 참고한다.
 
 ## 5. 검증과 QA
 
-- `node tools/generate_makecode_native_pilot.cjs --check`: 1,241개 선언, 1,211개 매핑, 30개 보류; 전체 Registry membership, 기존 11개 보존 및 정렬된 데이터 생성 확인.
-- `node tests/dev/makecode_native_pilot_regression.cjs /path/to/target.js`: 공식 target 해시 및 전체 1,241개 enum 값/상수/선택기 ID 대조, 1,211개 GIVE·SETBLOCK·SUMMON 공개 API의 Validator/Compiler 모의 Preview 결과 PASS. 보류 30개 + 범위 밖 4개 거부, 선택적 CLEAR 전체 삭제 방지, 직접 입력 Custom ID 유지 PASS.
-- 과거 시험판의 [사용자 UI QA 결과](MAKECODE_NATIVE_ID_PILOT_KO.md#5-사용자-제공-qa-결과-2026-12-24) 4항목 PASS. BREAD, COOKIE, CREEPER, SAND는 당시 런타임 표에 없었으며 이번 확장 매핑에서 명령 ID 테스트가 통과했다. PIG 기존 매핑 유지.
-- 실제 PXT 컴파일, 전체 매핑 적용 이후의 이미지 선택 및 실게임 명령 실행은 **미검증**. 기존 CBX QA 월드/UsedThis에서 대표 값의 정적 및 UI 확인을 먼저 진행한다. 실제 명령 실행은 별도 승인 단계까지 미룬다.
-- 이전 GRANITE 미등록 테스트는 현재 더 이상 해당하지 않는다. 이번에는 보류 값 MUSHROOM14 또는 침대 색상, 완전 미등록 숫자 등을 사용하는 모의 검증으로 대체했다.
+- `node tools/generate_makecode_native_pilot.cjs --check`: 1,241개 선언, 1,235개 매핑, 6개 보류. Registry membership, 기존 11개 보존 및 generated 파일 확인.
+- `node tests/dev/makecode_native_pilot_regression.cjs /path/to/target.js`: 공식 target SHA-256, 1,241개 enum/상수/선택기 ID 대조; 1,235개 GIVE·SETBLOCK·SUMMON 모의 경로, 보류 6개 + 범위 밖 4개 거부, 기존 직접 입력·Custom ID 및 선택적 CLEAR 보호 PASS.
+- 추가 검증: 침대 16색 및 빈 위치 표시 지도, 블록-as-item 7개, MUSHROOM14의 data/state 분리, 명시적 0과 사용자 충돌 경고, RUN과 직접 명령, 모의 FILL/필터 상태 보존 PASS.
+- `node tests/dev/makecode_native_variant_pxt_probe.cjs /path/to/target.js`: 공식 PXT 13.2.21 + target 2.2.14 SHA 검증. pxt.json에 등록된 전체 Extension TypeScript 및 대표 호출 7개 컴파일, JS → Blocks XML 변환 진단 0. 침대·위치 표시 지도·MUSHROOM14의 아이템/블록 숫자 입력·잔디·현수막 원래 상수 확인. 실제 에디터 왕복 및 실게임은 아님.
+- 기존 `block_state_guidance_regression.cjs` (126 상태/716 값/1,833 관계·6 명령 경로), `block_localization_regression.cjs` (ko/ja 블록 및 도움말), `registry_label_regression.cjs` (14 카테고리 7,404 고정 ID) 통과.
+- 과거 사용자 UI QA: [4종 선택기 결과](MAKECODE_NATIVE_ID_PILOT_KO.md#5-사용자-제공-qa-결과-2026-12-24). 이번 업데이트의 UI 및 실게임 경로는 별도 확인 필요.
 
 ## 6. 다음 작업
 
-1. 사용자에게 QA 시작 전 안내, 같은 UsedThis로 확장 갱신 여부 확인.
-2. 기본 선택기 4종과 위 QA 대표 선택값을 확인. 원래 코드 유지.
-3. 30개 보류값의 Education 지원/레거시 변환, 상태/데이터 보존 방식을 개별 검토.
-4. Registry 도움말 누락 백로그 진행, 최종 통합 QA에서 대표 명령 실행 확인.
+1. 사용자에게 인게임 QA 시작 가능 시점을 알린 뒤 기존 CBX QA 월드/UsedThis에서 확장 반영 여부를 확인한다. 새 프로젝트·월드 생성 금지.
+2. 기본 네 선택기의 연결과 JavaScript ↔ Blocks 왕복, PREVIEW 결과 및 실제 대표 명령 결과를 각각 기록한다.
+3. 색상·data·상태의 의미 보존, 보류값의 사용자 안내, 기존 명령 회귀를 확인한다.
+4. Registry 도움말 누락 백로그와 기타 명령의 변형값 지원 여부는 별도 작업으로 유지한다.
 
 ## 7. 사용자 후속 실게임 관찰 (2026-12-24)
 
@@ -330,3 +327,44 @@ MUSHROOM0/14는 ID가 같아 상태를 버리면 구별할 수 없다. MUSHROOM1
 - 공식 문법: [GIVE API](https://minecraft.makecode.com/reference/mobs/give), [PLACE API](https://minecraft.makecode.com/reference/blocks/place), [SETBLOCK](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/setblock?view=minecraft-bedrock-stable), [TESTFORBLOCK](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/testforblock?view=minecraft-bedrock-stable).
 
 8개는 공식 대응 후보를 확보했고 석재 절단기는 동등성 확인이 필요하다. 9개 모두 Education 실게임 검증 전이므로 기존 18개 실게임 변환 근거 확보 수치와 구현 상태를 변경하지 않는다. PXT 버전 및 행동팩도 변경하지 않는다.
+
+<a id="qa-20261226"></a>
+
+## 13. 남은 9개 상수 실게임 QA 결과 (2026-12-26)
+
+근거: 사용자 제공 `CBX-남은9개-상수-GIVE-SETBLOCK-QA-Education.md` (원본 별도 보존). 기본 MakeCode API와 바닐라 채팅 명령을 비교했다. 이 개발 작업에서 Minecraft를 실행하지 않았다.
+
+- 요청서: Education 26.34/Extension 0.0.40. **실제 게임 및 확장 버전은 보고서에서 미확인**. MakeCode target 2.2.14, PXT 13.2.21은 화면 확인.
+- 실제 표시 월드명은 `내 세계`, 프로젝트명은 `UseThis`였다. 사용자 지정 열린 월드를 사용했다고 보고됐지만 명칭상 `CBX QA`/ `UsedThis`와 다르므로 다음 QA 시작 시 동일 대상인지 확인한다.
+- 기존 빈 run·시작 블록 복원, 시험 구역 15칸과 36칸 인벤토리 원복 확인. 시선·창 상태 복원 기록 있음.
+- 필수 그룹 판정: **GIVE 4 PASS/4 FAIL/1 MIXED, SETBLOCK 3 PASS/1 FAIL/1 MIXED**, 합계 14그룹, 7 PASS/5 FAIL/2 MIXED, 미검증 0. 이는 *최초 비교 후보* 결과다. 버전 불명 또는 다른 플랫폼을 PASS로 보지 않는다.
+
+| 상수 | GIVE 실제 관찰 | SETBLOCK 실제 관찰 | 반영 |
+|---|---|---|---|
+| ROSE_RED | G01 FAIL · 기본 구형 0개, RED_DYE/현대·구형 명령 성공 | — | pending, 신형 안내 |
+| CACTUS_GREEN | G02 FAIL · 기본 구형 0개, GREEN_DYE/현대·구형 명령 성공 | — | pending, 신형 안내 |
+| DANDELION_YELLOW | G03 FAIL · 기본 구형 0개, YELLOW_DYE/현대·구형 명령 성공 | — | pending, 신형 안내 |
+| CLOWNFISH | G04 PASS · tropical_fish와 같은 스택, 먹기 표시 | — | tropical_fish |
+| MUSHROOM0 | G05 PASS · brown_mushroom_block, data 생략과 0 같은 설치 상태 | S01 PASS · 기본값 bits 0 | ID만으로 배치; 필터 상태 0 |
+| MUSHROOM14 | G06 MIXED · 생략형은 0, data 14가 동일 스택/손 설치 상태 | S02 MIXED · 내장 14, 생략 0, 명시 14 | GIVE data 14 / SETBLOCK huge_mushroom_bits=14 |
+| MUSHROOM15 | G07 PASS · mushroom_stem, 생략과 15 같은 스택/손 설치 상태 | S03 PASS · 기본값 bits 15 | ID만으로 배치; 필터 상태 15 |
+| TALLGRASS | G08 FAIL · short_grass와 불일치; 추가 tall_grass 동일 스택·두 칸 | S04 FAIL · short_grass와 불일치; tall_grass 생략형 상하 상태 일치 | **tall_grass**; SHORT_GRASS 유지 |
+| STONECUTTER | G09 PASS · stonecutter_block과 신형 같은 스택·UI | S05 PASS · 기본과 신형/현대 ID north, UI; 구형 ID 구문 오류 | stonecutter_block, 방향 생략 |
+
+G08/S04의 대체 후보 성공, G06/S02의 명시값 성공은 최초 FAIL/MIXED 집계를 변경하지 않는다. `minecraft:tallgrass`는 이 시험에서 한 칸짜리 short_grass였다. 손 설치 석재 절단기의 west는 관찰 시선 조건의 결과로, SETBLOCK의 기본 north에 적용하지 않는다.
+
+추가 확인: GIVE `SHORT_GRASS` 및 `STONECUTTER_BLOCK`도 각각 동일 아이템/스택에 합류했다. 기존 BANNER 바닥형 방향 0과 OAK_SIGN 기본 방향은 §10~11 선행 QA 참조. 칠판 3종은 SETBLOCK 대상에서 제외하며 GIVE까지 실패했다고 주장하지 않는다.
+
+<a id="native-variant-implementation"></a>
+
+## 14. 명령별 매핑 구현 (2026-12-26)
+
+- 이전 1,211개 + 추가 24개(지도 1, 침대 16, 현수막 1, 이번 6개) = **1,235/1,241**. 6개 보류. 24개는 관찰 및 변환 근거가 있는 명령별 매핑 수이며, 모든 경로의 실게임 PASS 수가 아니다.
+- `giveData`: EMPTY_LOCATOR_MAP=2 / 침대 0~15. 명시적 data 0 보존. ID 문자열 소켓의 공개 타입과 네 선택기 blockId 그대로 유지.
+- `blockGiveId`와 `blockGiveData`: G05~G09의 검증된 블록 5종 + 신형 대조 SHORT_GRASS/STONECUTTER_BLOCK 2종만 별도 등록. 공식 기본 item/block 이미지 선택기는 같은 inventory catalog를 쓰며, 아이템 숫자값이 항상 우선한다. 블록 객체를 문자열에 강제로 넣거나 모든 블록 ID를 아이템으로 일괄 변환하지 않는다. `MUSHROOM14`의 GIVE는 data 14가 필요하다. 아직 새 확장 UI에서 블록 숫자 선택의 동작은 미확인이다.
+- 문자열 Item 입력의 변형값은 비공개 표식(유효하지 않은 명령 ID 형태)으로만 전달하고 GIVE Block Adapter에서 `ItemStack.id` / `data`로 분리한다. 표식을 명령문에 출력하지 않는다. CLEAR, REPLACEITEM, hasitem 등 data 의미가 검증되지 않은 경로는 해당 표식을 거부하며, 직접/Registry ID와 명시 data를 안내한다.
+- `blockVariant`: MUSHROOM0/14/15 상태는 각각 0/14/15. SETBLOCK/FILL 배치 생략형에는 14만 자동 추가한다. TESTFORBLOCK, EXECUTE if/unless block, FILL replace filter 및 CLONE filtered는 종류를 정확히 구분하도록 variant state를 보존한다. SETBLOCK 이외의 이들 상태 활용은 정적 모의 검사이지 실게임 결과가 아니다. ID-only 아이템 컴포넌트는 변형을 조용히 일반 ID로 확대하지 않고 거부한다.
+- **충돌 규칙:** 사용자 명시 data/state가 우선. 자동 후보값과 다르면 Validator에서 `NATIVE_ITEM_DATA_OVERRIDE` / `NATIVE_BLOCK_STATE_OVERRIDE` WARNING(한국어·영어·일본어)을 표시하며, 유효한 명령은 그대로 컴파일한다. 동일 명시값은 경고하지 않는다. 입력 상태 객체를 수정하거나 중복 상태를 자동 삭제하지 않는다. 유효하지 않은 사용자의 명시값은 기존 Validator로 처리한다.
+- 모든 SETBLOCK은 바닐라 setblock 한 명령, 기존 처리 모드 유지. 침대의 색상은 SETBLOCK 상태로 표현하지 않고 INFO/도움말로 제한을 안내한다. 벽면 표지판/현수막으로 자동 치환하지 않는다.
+- 기존 4개 공개 API, AST의 실제 의미 구조, 기존 직접 입력/Registry 및 Custom ID는 보존한다. PXT 버전 0.0.40, 행동팩, 파일 가져오기/내보내기 구현 상태는 변경하지 않는다.
+- 신규 확장 경유 UI/실게임 QA: **대기**. 사용자 승인/준비 전 게임 실행하지 않는다.

@@ -258,7 +258,7 @@ namespace Command {
      * Count/data use object reporters because MakeCode expandable primitive
      * defaults cannot distinguish "collapsed / absent" from 0 or 1 reliably.
      */
-    /** Gives an item to selected players. Optional arguments are count, data and item components, in that order. Unconnected count or data inputs are omitted. */
+    /** Gives an item to selected players. Optional arguments are count, data and item components, in that order. Unconnected count or data inputs are omitted unless a verified MakeCode selection requires data. Explicit data wins with a warning on conflict. */
     //% blockId=command_give
     //% group="GIVE" weight=90
     //% block="GIVE target $target item $item || $count $data $components"
@@ -1188,7 +1188,7 @@ namespace Command {
         return new SetBlockModeValue(mode);
     }
 
-    /** Set one block using shared Position / Block / block-state values. */
+    /** Set one block using shared Position / Block / block-state values. Required native states are preserved; explicit states win with a warning on conflict. Bed colour cannot be specified by SETBLOCK. */
     //% blockId=command_setblock
     //% group="SETBLOCK" weight=100
     //% block="SETBLOCK position $position block $block || $states $mode"
@@ -1208,7 +1208,7 @@ namespace Command {
             MCFunctionBlocks.createSetBlockCommand(
                 position.position,
                 block.blockId,
-                states ? states.states : undefined,
+                MCFunctionFields.blockStatesFor(block, states ? states.states : undefined),
                 mode ? mode.mode : undefined
             )
         );
@@ -1260,8 +1260,9 @@ namespace Command {
         value.replaceBlockId = block.blockId;
         value.hasReplaceBlock = true;
 
-        if (states) {
-            value.replaceBlockStates = states.states;
+        let merged = MCFunctionFields.blockStatesFor(block, states ? states.states : undefined, true);
+        if (merged) {
+            value.replaceBlockStates = merged;
             value.hasReplaceStates = true;
         }
 
@@ -1323,7 +1324,7 @@ namespace Command {
                 from.position,
                 to.position,
                 block.blockId,
-                states ? states.states : undefined,
+                MCFunctionFields.blockStatesFor(block, states ? states.states : undefined),
                 handling ? handling.mode : undefined,
                 handling && handling.hasReplaceBlock ? handling.replaceBlockId : undefined,
                 handling && handling.hasReplaceStates ? handling.replaceBlockStates : undefined
@@ -1394,8 +1395,9 @@ namespace Command {
         value.filterBlockId = block.blockId;
         value.hasFilterBlock = true;
 
-        if (states) {
-            value.filterBlockStates = states.states;
+        let merged = MCFunctionFields.blockStatesFor(block, states ? states.states : undefined, true);
+        if (merged) {
+            value.filterBlockStates = merged;
             value.hasFilterStates = true;
         }
 

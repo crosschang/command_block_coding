@@ -13,12 +13,15 @@ namespace MCFunctionBlockLibrary {
         return MCFunctionFields.block(blockId);
     }
 
-    /** Converts a supported native MakeCode block selection to a command ID. Pilot mappings only; other selections are rejected. */
+    /** Converts a native MakeCode block selection to a command ID and preserves verified mushroom states where needed. Unmapped selections are rejected. */
     //% group="MakeCode" weight=100
     //% blockId=mcfunction_native_block_id
     //% block="MakeCode block ID $value"
     //% value.shadow="minecraftBlock"
     export function fromMakeCodeBlock(value: number): MCFunctionFields.BlockValue {
-        return MCFunctionFields.block(MCFunctionMakeCodeNativePilot.resolve("block", value));
+        let result = MCFunctionFields.block(MCFunctionMakeCodeNativePilot.resolve("block", value));
+        result.nativeState = MCFunctionMakeCodeNativePilot.lookupBlockVariant(value);
+        result.nativePlacementState = MCFunctionMakeCodeNativePilot.needsPlacementState(value);
+        return result;
     }
 }

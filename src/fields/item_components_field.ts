@@ -34,7 +34,7 @@ namespace MCFunctionFields {
 
         MCFunctionAST.addCanDestroyBlock(
             components.components,
-            blockValue.blockId
+            blockIdOnly(blockValue)
         );
 
         return components;
@@ -47,7 +47,7 @@ namespace MCFunctionFields {
 
         MCFunctionAST.addCanPlaceOnBlock(
             components.components,
-            blockValue.blockId
+            blockIdOnly(blockValue)
         );
 
         return components;

@@ -149,6 +149,7 @@ namespace Command {
             MCFunctionAST.ExecuteClauseKind.UnlessBlock,next);
         v.clause.position=position ? position.position : undefined;
         v.clause.blockId=block ? block.blockId : "";
+        v.clause.blockStates = MCFunctionFields.blockStatesFor(block, undefined, true);
         return v;
     }
     /** Adds a condition comparing two block regions. The scan mode controls which blocks are compared. */
@@ -185,7 +186,7 @@ namespace Command {
         states: MCFunctionBlockStateFields.BlockStatesValue,
         next: ExecuteClauseValue): ExecuteClauseValue {
         let v = executeIfBlock(mode, position, block, next);
-        v.clause.blockStates = states ? states.states : undefined;
+        v.clause.blockStates = MCFunctionFields.blockStatesFor(block, states ? states.states : undefined, true);
         return v;
     }
     // The Selector-style compact clauses below reuse the same ordered ExecuteClause AST.

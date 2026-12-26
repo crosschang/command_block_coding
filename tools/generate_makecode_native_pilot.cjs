@@ -29,8 +29,27 @@ for (const e of data.entries) {
     if(e.status==='mapped'){
         assert.match(e.commandId,/^minecraft:[a-z0-9_]+$/);
         assert(registry[e.kind].has(e.commandId),e.enumMember+' absent from command Registry');
+        if (e.giveData !== undefined) {
+            assert.equal(e.kind, 'item');
+            assert(Number.isSafeInteger(e.giveData) && e.giveData >= 0);
+        }
+        if (e.blockVariant !== undefined) {
+            assert.equal(e.kind, 'block');
+            assert.match(e.blockVariant.key, /^[a-z0-9_:]+$/);
+            assert(Number.isSafeInteger(e.blockVariant.value));
+            assert.equal(typeof e.blockVariant.needsPlacementState, 'boolean');
+        }
+        if (e.blockGiveId !== undefined) {
+            assert.equal(e.kind, 'block');
+            assert(registry.item.has(e.blockGiveId), e.enumMember+' GIVE ID absent from item Registry');
+            if (e.blockGiveData !== undefined) assert(Number.isSafeInteger(e.blockGiveData) && e.blockGiveData >= 0);
+        } else assert.equal(e.blockGiveData, undefined);
+        assert.equal(e.pendingReason, undefined);
     }else{
         assert.equal(e.status,'pending');assert.equal(e.commandId,'');
+        assert.equal(e.giveData, undefined); assert.equal(e.blockVariant, undefined);
+        assert.equal(e.blockGiveId, undefined); assert.equal(e.blockGiveData, undefined);
+        if (e.pendingReason !== undefined) assert(['legacy_dye', 'chalkboard'].includes(e.pendingReason));
     }
 }
 for(const [kind,count] of Object.entries(expected))assert.equal(data.entries.filter(e=>e.kind===kind).length,count);
@@ -66,6 +85,46 @@ lines.push('    function find(value: number, values: number[], ids: string[]): s
     '    }',
     '    export function lookup(kind: string, value: number): string {');
 for(const kind of Object.keys(kinds))lines.push('        if (kind === "'+kind+'") return find(value, '+kind+'Values, '+kind+'Ids);');
+lines.push('        return "";','    }');
+// Variant metadata is explicit, not inferred by applying legacy numeric arithmetic to all IDs.
+const itemVariants = data.entries.filter(e=>e.status==='mapped' && e.giveData!==undefined);
+lines.push('    const itemVariantValues: number[] = ['+itemVariants.map(e=>e.value).join(', ')+'];',
+    '    const itemVariantData: number[] = ['+itemVariants.map(e=>e.giveData).join(', ')+'];',
+    '    export function lookupGiveData(value: number): number {',
+    '        for (let i = 0; i < itemVariantValues.length; i++) {',
+    '            if (itemVariantValues[i] === value) return itemVariantData[i];',
+    '        }',
+    '        return undefined;',
+    '    }',
+    '    export function lookupItemSelection(token: string): number {',
+    '        for (let i = 0; i < itemVariantValues.length; i++) {',
+    '            if (token === itemSelectionToken(itemVariantValues[i])) return itemVariantValues[i];',
+    '        }',
+    '        return undefined;',
+    '    }',
+    '    export function lookupBlockGiveId(value: number): string {');
+const blockGive = data.entries.filter(e=>e.blockGiveId);
+for (const e of blockGive)
+    lines.push('        if (value === '+e.value+') return '+JSON.stringify(e.blockGiveId)+';');
+lines.push('        return "";', '    }',
+    '    export function lookupBlockGiveData(value: number): number {');
+for (const e of blockGive.filter(e=>e.blockGiveData!==undefined))
+    lines.push('        if (value === '+e.value+') return '+e.blockGiveData+';');
+lines.push('        return undefined;', '    }',
+    '    export function lookupBlockItemSelection(token: string): number {');
+for (const e of blockGive.filter(e=>e.blockGiveData!==undefined))
+    lines.push('        if (token === blockItemSelectionToken('+e.value+')) return '+e.value+';');
+lines.push('        return undefined;', '    }',
+    '    export function lookupBlockVariant(value: number): MCFunctionAST.BlockStateEntry {');
+for (const e of data.entries.filter(e=>e.blockVariant))
+    lines.push('        if (value === '+e.value+') return MCFunctionAST.createNumberBlockState('+JSON.stringify(e.blockVariant.key)+', '+e.blockVariant.value+');');
+lines.push('        return undefined;', '    }',
+    '    export function needsPlacementState(value: number): boolean {');
+const required = data.entries.filter(e=>e.blockVariant?.needsPlacementState);
+lines.push('        return '+(required.map(e=>'value === '+e.value).join(' || ') || 'false')+';',
+    '    }', '    export function pendingReason(kind: string, value: number): string {');
+for (const e of data.entries.filter(e=>e.pendingReason))
+    lines.push('        if (kind === '+JSON.stringify(e.kind)+' && value === '+e.value+') return '+JSON.stringify(e.pendingReason)+';');
 lines.push('        return "";','    }','}','');
 const contents=lines.join('\n'),dest=path.join(root,output);
 if(process.argv.includes('--check'))assert.equal(fs.readFileSync(dest,'utf8'),contents,output+' out of date');

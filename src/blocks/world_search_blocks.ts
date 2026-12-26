@@ -136,7 +136,7 @@ namespace Command {
             kind: MCFunctionAST.TestForKind.Block,
             position: MCFunctionBlocks.areaPosition(position),
             blockId: block ? block.blockId : undefined,
-            blockStates: states ? states.states : undefined
+            blockStates: MCFunctionFields.blockStatesFor(block, states ? states.states : undefined, true)
         });
     }
 

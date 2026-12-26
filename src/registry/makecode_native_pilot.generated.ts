@@ -7,24 +7,25 @@ namespace MCFunctionMakeCodeNativePilot {
         288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303,
         304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319,
         320, 321, 322, 324, 325, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338,
-        339, 340, 341, 342, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 356,
-        357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372,
-        374, 375, 376, 377, 378, 379, 380, 381, 382, 384, 385, 386, 388, 389, 390, 391,
-        392, 393, 394, 395, 396, 398, 399, 400, 403, 404, 405, 406, 407, 408, 409, 410,
-        411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426,
-        427, 428, 429, 430, 431, 432, 433, 437, 444, 445, 450, 452, 455, 457, 458, 459,
-        460, 462, 463, 464, 466, 467, 477, 720, 736, 737, 790, 791, 792, 793, 794, 795,
-        796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811,
-        812, 813, 814, 815, 816, 817, 818, 819, 820, 860, 877, 878, 879, 880, 881, 882,
-        883, 884, 885, 904, 905, 941, 942, 943, 944, 963, 964, 965, 966, 967, 1014, 1015,
-        1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1111, 1112, 1113, 1114,
-        1115, 1116, 1117, 1118, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126, 1127, 1128, 1129, 1130,
-        1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 65799, 65861, 65869, 131397, 131405,
-        196933, 196941, 196959, 262469, 262477, 262495, 328013, 328031, 393567, 459103, 524613, 524639, 590175, 655685, 655711, 655743,
-        721279, 786783, 786815, 852319, 852351, 917855, 917887, 983391, 983423, 1048959, 1114495, 1180031, 1245567, 1442175, 1507711, 1573247,
-        1638783, 1704319, 1769855, 1835391, 1900927, 1966463, 2031960, 2097535, 2163071, 2228607, 2294143, 2359679, 2425215, 2490751, 2556287, 2621823,
-        2687359, 2752895, 2818431, 2883967, 2949503, 3015039, 3080575, 3146111, 3211647, 3277183, 3539327, 3604863, 3735935, 3801471, 3867007, 4850047,
-        4915583, 6816127, 6881663, 7078271, 7143768, 7209343, 7274840, 7340376, 7405951, 7471487, 7733631, 7930239, 7995775,
+        339, 340, 341, 342, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355,
+        356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371,
+        372, 374, 375, 376, 377, 378, 379, 380, 381, 382, 384, 385, 386, 388, 389, 390,
+        391, 392, 393, 394, 395, 396, 398, 399, 400, 403, 404, 405, 406, 407, 408, 409,
+        410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425,
+        426, 427, 428, 429, 430, 431, 432, 433, 437, 444, 445, 450, 452, 455, 457, 458,
+        459, 460, 461, 462, 463, 464, 466, 467, 477, 720, 736, 737, 790, 791, 792, 793,
+        794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809,
+        810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 860, 877, 878, 879, 880,
+        881, 882, 883, 884, 885, 904, 905, 941, 942, 943, 944, 963, 964, 965, 966, 967,
+        1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1111, 1112,
+        1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126, 1127, 1128,
+        1129, 1130, 1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 65799, 65861, 65869,
+        65891, 131397, 131405, 131427, 131467, 196933, 196941, 196959, 196963, 262469, 262477, 262495, 262499, 328013, 328031, 328035,
+        393567, 393571, 459103, 459107, 524613, 524639, 524643, 590175, 590179, 655685, 655711, 655715, 655743, 721251, 721279, 786783,
+        786787, 786815, 852319, 852323, 852351, 917855, 917859, 917887, 983391, 983395, 983423, 1048959, 1114495, 1180031, 1245567, 1442175,
+        1507711, 1573247, 1638783, 1704319, 1769855, 1835391, 1900927, 1966463, 2031960, 2097535, 2163071, 2228607, 2294143, 2359679, 2425215, 2490751,
+        2556287, 2621823, 2687359, 2752895, 2818431, 2883967, 2949503, 3015039, 3080575, 3146111, 3211647, 3277183, 3539327, 3604863, 3735935, 3801471,
+        3867007, 4850047, 4915583, 6816127, 6881663, 7078271, 7143768, 7209343, 7274840, 7340376, 7405951, 7471487, 7733631, 7930239, 7995775,
     ];
     const itemIds: string[] = [
         "minecraft:iron_shovel", // Item.IronShovel / IRON_SHOVEL = 256
@@ -122,6 +123,7 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:bone", // Item.Bone / BONE = 352
         "minecraft:sugar", // Item.Sugar / SUGAR = 353
         "minecraft:cake", // Item.Cake / CAKE_ITEM = 354
+        "minecraft:bed", // Item.Bed / BED_ITEM = 355
         "minecraft:repeater", // Item.Repeater / REPEATER = 356
         "minecraft:cookie", // Item.Cookie / COOKIE = 357
         "minecraft:filled_map", // Item.Map / MAP = 358
@@ -204,6 +206,7 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:beetroot_seeds", // Item.BeetrootSeeds / BEETROOT_SEEDS = 458
         "minecraft:beetroot_soup", // Item.BeetrootSoup / BEETROOT_SOUP = 459
         "minecraft:salmon", // Item.RawSalmon / RAW_SALMON = 460
+        "minecraft:tropical_fish", // Item.Clownfish / CLOWNFISH = 461
         "minecraft:pufferfish", // Item.Pufferfish / PUFFERFISH_ITEM = 462
         "minecraft:cooked_salmon", // Item.CookedSalmon / COOKED_SALMON = 463
         "minecraft:dried_kelp", // Item.DriedKelp / DRIED_KELP = 464
@@ -313,32 +316,48 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:charcoal", // Item.Charcoal / CHARCOAL = 65799
         "minecraft:milk_bucket", // Item.Milk / MILK = 65861
         "minecraft:spruce_boat", // Item.SpruceBoat / SPRUCE_BOAT = 65869
+        "minecraft:bed", // Item.OrangeBed / ORANGE_BED = 65891
         "minecraft:cod_bucket", // Item.BucketOfCod / BUCKET_OF_COD = 131397
         "minecraft:birch_boat", // Item.BirchBoat / BIRCH_BOAT = 131405
+        "minecraft:bed", // Item.MagentaBed / MAGENTA_BED = 131427
+        "minecraft:empty_map", // Item.EmptyLocatorMap / EMPTY_LOCATOR_MAP = 131467
         "minecraft:salmon_bucket", // Item.BucketOfSalmon / BUCKET_OF_SALMON = 196933
         "minecraft:jungle_boat", // Item.JungleBoat / JUNGLE_BOAT = 196941
         "minecraft:cocoa_beans", // Item.CocoaBeans / COCOA_BEANS = 196959
+        "minecraft:bed", // Item.LightBlueBed / LIGHT_BLUE_BED = 196963
         "minecraft:tropical_fish_bucket", // Item.BucketOfTropicalFish / BUCKET_OF_TROPICAL_FISH = 262469
         "minecraft:acacia_boat", // Item.AcaciaBoat / ACACIA_BOAT = 262477
         "minecraft:lapis_lazuli", // Item.LapisLazuli / LAPIS_LAZULI = 262495
+        "minecraft:bed", // Item.YellowBed / YELLOW_BED = 262499
         "minecraft:dark_oak_boat", // Item.DarkOakBoat / DARK_OAK_BOAT = 328013
         "minecraft:purple_dye", // Item.PurpleDye / PURPLE_DYE = 328031
+        "minecraft:bed", // Item.LimeBed / LIME_BED = 328035
         "minecraft:cyan_dye", // Item.CyanDye / CYAN_DYE = 393567
+        "minecraft:bed", // Item.PinkBed / PINK_BED = 393571
         "minecraft:light_gray_dye", // Item.LightGrayDye / LIGHT_GRAY_DYE = 459103
+        "minecraft:bed", // Item.GrayBed / GRAY_BED = 459107
         "minecraft:water_bucket", // Item.WaterBucket / WATER_BUCKET = 524613
         "minecraft:gray_dye", // Item.GrayDye / GRAY_DYE = 524639
+        "minecraft:bed", // Item.LightGrayBed / LIGHT_GRAY_BED = 524643
         "minecraft:pink_dye", // Item.PinkDye / PINK_DYE = 590175
+        "minecraft:bed", // Item.CyanBed / CYAN_BED = 590179
         "minecraft:lava_bucket", // Item.LavaBucket / LAVA_BUCKET = 655685
         "minecraft:lime_dye", // Item.LimeDye / LIME_DYE = 655711
+        "minecraft:bed", // Item.PurpleBed / PURPLE_BED = 655715
         "minecraft:chicken_spawn_egg", // Item.SpawnChicken / SPAWN_CHICKEN = 655743
+        "minecraft:bed", // Item.BlueBed / BLUE_BED = 721251
         "minecraft:cow_spawn_egg", // Item.SpawnCow / SPAWN_COW = 721279
         "minecraft:light_blue_dye", // Item.LightBlueDye / LIGHT_BLUE_DYE = 786783
+        "minecraft:bed", // Item.BrownBed / BROWN_BED = 786787
         "minecraft:pig_spawn_egg", // Item.SpawnPig / SPAWN_PIG = 786815
         "minecraft:magenta_dye", // Item.MagentaDye / MAGENTA_DYE = 852319
+        "minecraft:bed", // Item.GreenBed / GREEN_BED = 852323
         "minecraft:sheep_spawn_egg", // Item.SpawnSheep / SPAWN_SHEEP = 852351
         "minecraft:orange_dye", // Item.OrangeDye / ORANGE_DYE = 917855
+        "minecraft:bed", // Item.RedBed / RED_BED = 917859
         "minecraft:wolf_spawn_egg", // Item.SpawnWolf / SPAWN_WOLF = 917887
         "minecraft:bone_meal", // Item.BoneMeal / BONE_MEAL = 983391
+        "minecraft:bed", // Item.BlackBed / BLACK_BED = 983395
         "minecraft:villager_spawn_egg", // Item.SpawnVillager / SPAWN_VILLAGER = 983423
         "minecraft:mooshroom_spawn_egg", // Item.SpawnMooshroom / SPAWN_MOOSHROOM = 1048959
         "minecraft:squid_spawn_egg", // Item.SpawnSquid / SPAWN_SQUID = 1114495
@@ -399,49 +418,49 @@ namespace MCFunctionMakeCodeNativePilot {
         38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53,
         54, 55, 56, 57, 58, 59, 60, 61, 65, 66, 67, 69, 70, 72, 73, 76,
         78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 91, 92, 93, 96,
-        97, 98, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114,
-        115, 116, 117, 118, 120, 121, 122, 123, 126, 127, 128, 129, 130, 131, 132, 133,
-        134, 135, 136, 138, 139, 140, 141, 142, 144, 145, 146, 147, 148, 149, 151, 152,
-        153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 167, 168, 169,
-        170, 171, 172, 173, 174, 175, 179, 180, 181, 182, 183, 184, 185, 186, 187, 198,
-        199, 200, 201, 203, 206, 208, 213, 214, 215, 216, 218, 219, 220, 221, 222, 223,
-        224, 225, 226, 227, 228, 229, 231, 232, 233, 234, 235, 236, 237, 240, 241, 243,
-        244, 251, 252, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 641, 642, 643,
-        644, 645, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662,
-        663, 664, 665, 666, 667, 674, 676, 707, 708, 709, 711, 712, 713, 714, 715, 717,
-        720, 724, 729, 730, 731, 732, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747,
-        748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763,
-        764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779,
-        780, 782, 783, 784, 785, 786, 787, 788, 789, 821, 822, 826, 827, 828, 829, 830,
-        831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846,
-        847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 886, 887, 888,
-        889, 890, 893, 894, 895, 896, 899, 900, 907, 908, 909, 910, 911, 912, 913, 914,
-        915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930,
-        931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 945, 946, 947, 948, 949, 950,
-        951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 968, 969, 970, 971,
-        972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987,
-        988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003,
-        1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1029, 1030, 1031, 1032, 1033, 1034,
-        1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1046, 1047, 1048, 1049, 1050, 1051,
-        1052, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1063, 1064, 1065, 1066, 1067, 1068, 1069,
-        1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1083, 1084, 1085, 1086,
-        1087, 1089, 1090, 1091, 1092, 1094, 1095, 1096, 1097, 1099, 1100, 1101, 1102, 1104, 1105, 1106,
-        1107, 1109, 1110, 65537, 65539, 65541, 65542, 65548, 65553, 65554, 65555, 65560, 65571, 65574, 65580, 65621,
-        65633, 65634, 65675, 65681, 65691, 65694, 65695, 65696, 65697, 65698, 65704, 65707, 65711, 65715, 65718, 65754,
-        65772, 65773, 65777, 66178, 66179, 66180, 66181, 66434, 131073, 131077, 131078, 131089, 131090, 131096, 131103, 131107,
-        131110, 131157, 131169, 131170, 131217, 131227, 131230, 131231, 131232, 131240, 131243, 131247, 131251, 131254, 131273, 131290,
-        131308, 131309, 131313, 131714, 131715, 131716, 131717, 131973, 131978, 132117, 132125, 132134, 132160, 132165, 132170, 132175,
-        132180, 196609, 196613, 196614, 196625, 196626, 196631, 196643, 196646, 196652, 196693, 196705, 196706, 196733, 196766, 196767,
-        196768, 196779, 196783, 196790, 196826, 196844, 196845, 196849, 197250, 197251, 197252, 197253, 262145, 262149, 262150, 262179,
-        262182, 262188, 262229, 262241, 262302, 262303, 262304, 262315, 262319, 262326, 262362, 262380, 262381, 262385, 262786, 262787,
-        262788, 262789, 263046, 327681, 327685, 327686, 327715, 327718, 327724, 327757, 327765, 327777, 327823, 327838, 327839, 327840,
-        327851, 327855, 327898, 327916, 327917, 327921, 328323, 393217, 393251, 393254, 393260, 393375, 393376, 393387, 393434, 393452,
-        393453, 393457, 393859, 458787, 458790, 458796, 458911, 458912, 458923, 458970, 458988, 458989, 458993, 459395, 524323, 524326,
-        524447, 524448, 524459, 524506, 524524, 524525, 524529, 525370, 589859, 589862, 589983, 589984, 589995, 590042, 590060, 590061,
-        590065, 655395, 655398, 655519, 655520, 655531, 655578, 655596, 655597, 655601, 720931, 721055, 721056, 721067, 721114, 721132,
-        721133, 721137, 721539, 786467, 786591, 786592, 786603, 786650, 786668, 786669, 786673, 787075, 852003, 852127, 852128, 852139,
-        852186, 852204, 852205, 852209, 917539, 917604, 917663, 917664, 917675, 917722, 917740, 917741, 917745, 983075, 983199, 983200,
-        983211, 983258, 983276, 983277, 983281, 1048781,
+        97, 98, 99, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113,
+        114, 115, 116, 117, 118, 120, 121, 122, 123, 126, 127, 128, 129, 130, 131, 132,
+        133, 134, 135, 136, 138, 139, 140, 141, 142, 144, 145, 146, 147, 148, 149, 151,
+        152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 167, 168,
+        169, 170, 171, 172, 173, 174, 175, 179, 180, 181, 182, 183, 184, 185, 186, 187,
+        198, 199, 200, 201, 203, 206, 208, 213, 214, 215, 216, 218, 219, 220, 221, 222,
+        223, 224, 225, 226, 227, 228, 229, 231, 232, 233, 234, 235, 236, 237, 240, 241,
+        243, 244, 245, 251, 252, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 641,
+        642, 643, 644, 645, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660,
+        661, 662, 663, 664, 665, 666, 667, 674, 676, 707, 708, 709, 711, 712, 713, 714,
+        715, 717, 720, 724, 729, 730, 731, 732, 738, 739, 740, 741, 742, 743, 744, 745,
+        746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761,
+        762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777,
+        778, 779, 780, 782, 783, 784, 785, 786, 787, 788, 789, 821, 822, 826, 827, 828,
+        829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844,
+        845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 886,
+        887, 888, 889, 890, 893, 894, 895, 896, 897, 899, 900, 907, 908, 909, 910, 911,
+        912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927,
+        928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 945, 946, 947,
+        948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 968,
+        969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984,
+        985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000,
+        1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1029, 1030, 1031,
+        1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1046, 1047, 1048,
+        1049, 1050, 1051, 1052, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1063, 1064, 1065, 1066,
+        1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1083,
+        1084, 1085, 1086, 1087, 1089, 1090, 1091, 1092, 1094, 1095, 1096, 1097, 1099, 1100, 1101, 1102,
+        1104, 1105, 1106, 1107, 1109, 1110, 65537, 65539, 65541, 65542, 65548, 65553, 65554, 65555, 65560, 65567,
+        65571, 65574, 65580, 65621, 65633, 65634, 65675, 65681, 65691, 65694, 65695, 65696, 65697, 65698, 65704, 65707,
+        65711, 65715, 65718, 65754, 65772, 65773, 65777, 66178, 66179, 66180, 66181, 66434, 131073, 131077, 131078, 131089,
+        131090, 131096, 131103, 131107, 131110, 131157, 131169, 131170, 131217, 131227, 131230, 131231, 131232, 131240, 131243, 131247,
+        131251, 131254, 131273, 131290, 131308, 131309, 131313, 131714, 131715, 131716, 131717, 131973, 131978, 132117, 132125, 132134,
+        132160, 132165, 132170, 132175, 132180, 196609, 196613, 196614, 196625, 196626, 196631, 196643, 196646, 196652, 196693, 196705,
+        196706, 196733, 196766, 196767, 196768, 196779, 196783, 196790, 196826, 196844, 196845, 196849, 197250, 197251, 197252, 197253,
+        262145, 262149, 262150, 262179, 262182, 262188, 262229, 262241, 262302, 262303, 262304, 262315, 262319, 262326, 262362, 262380,
+        262381, 262385, 262786, 262787, 262788, 262789, 263046, 327681, 327685, 327686, 327715, 327718, 327724, 327757, 327765, 327777,
+        327823, 327838, 327839, 327840, 327851, 327855, 327898, 327916, 327917, 327921, 328323, 393217, 393251, 393254, 393260, 393375,
+        393376, 393387, 393434, 393452, 393453, 393457, 393859, 458787, 458790, 458796, 458911, 458912, 458923, 458970, 458988, 458989,
+        458993, 459395, 524323, 524326, 524447, 524448, 524459, 524506, 524524, 524525, 524529, 525370, 589859, 589862, 589983, 589984,
+        589995, 590042, 590060, 590061, 590065, 655395, 655398, 655519, 655520, 655531, 655578, 655596, 655597, 655601, 720931, 721055,
+        721056, 721067, 721114, 721132, 721133, 721137, 721539, 786467, 786591, 786592, 786603, 786650, 786668, 786669, 786673, 787075,
+        852003, 852127, 852128, 852139, 852186, 852204, 852205, 852209, 917539, 917603, 917604, 917663, 917664, 917675, 917722, 917740,
+        917741, 917745, 983075, 983139, 983199, 983200, 983211, 983258, 983276, 983277, 983281, 1048781,
     ];
     const blockIds: string[] = [
         "minecraft:air", // Block.Air / AIR = 0
@@ -526,6 +545,7 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:trapdoor", // Block.WoodenTrapdoor / WOODEN_TRAPDOOR = 96
         "minecraft:infested_stone", // Block.StoneMonsterEgg / STONE_MONSTER_EGG = 97
         "minecraft:stone_bricks", // Block.StoneBricks / STONE_BRICKS = 98
+        "minecraft:brown_mushroom_block", // Block.Mushroom0 / MUSHROOM0 = 99
         "minecraft:iron_bars", // Block.IronBars / IRON_BARS = 101
         "minecraft:glass_pane", // Block.GlassPane / GLASS_PANE = 102
         "minecraft:melon_block", // Block.MelonBlock / MELON_BLOCK = 103
@@ -637,6 +657,7 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:white_stained_glass", // Block.WhiteStainedGlass / WHITE_STAINED_GLASS = 241
         "minecraft:podzol", // Block.Podzol / PODZOL = 243
         "minecraft:beetroot", // Block.Beetroot / BEETROOT = 244
+        "minecraft:stonecutter_block", // Block.Stonecutter / STONECUTTER = 245
         "minecraft:observer", // Block.Observer / OBSERVER = 251
         "minecraft:structure_block", // Block.StructureBlock / STRUCTURE_BLOCK = 252
         "minecraft:prismarine_stairs", // Block.PrismarineStairs / PRISMARINE_STAIRS = 513
@@ -786,6 +807,7 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:wooden_door", // Block.OakDoor / OAK_DOOR = 894
         "minecraft:mossy_stone_brick_slab", // Block.MossyStoneBrickSlab / MOSSY_STONE_BRICK_SLAB = 895
         "minecraft:raw_iron_block", // Block.BlockOfRawIron / BLOCK_OF_RAW_IRON = 896
+        "minecraft:standing_banner", // Block.Banner / BANNER = 897
         "minecraft:standing_sign", // Block.OakSign / OAK_SIGN = 899
         "minecraft:warped_fungus", // Block.WarpedFungus / WARPED_FUNGUS = 900
         "minecraft:bamboo_block", // Block.BlockOfBamboo / BLOCK_OF_BAMBOO = 907
@@ -968,6 +990,7 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:spruce_leaves", // Block.LeavesSpruce / LEAVES_SPRUCE = 65554
         "minecraft:wet_sponge", // Block.WetSponge / WET_SPONGE = 65555
         "minecraft:chiseled_sandstone", // Block.ChiseledSandstone / CHISELED_SANDSTONE = 65560
+        "minecraft:tall_grass", // Block.Tallgrass / TALLGRASS = 65567
         "minecraft:orange_wool", // Block.OrangeWool / ORANGE_WOOL = 65571
         "minecraft:blue_orchid", // Block.BlueOrchid / BLUE_ORCHID = 65574
         "minecraft:sandstone_slab", // Block.SandstoneSlab / SANDSTONE_SLAB = 65580
@@ -1185,6 +1208,7 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:green_concrete_powder", // Block.GreenConcretePowder / GREEN_CONCRETE_POWDER = 852205
         "minecraft:green_stained_glass", // Block.GreenStainedGlass / GREEN_STAINED_GLASS = 852209
         "minecraft:red_wool", // Block.RedWool / RED_WOOL = 917539
+        "minecraft:brown_mushroom_block", // Block.Mushroom14 / MUSHROOM14 = 917603
         "minecraft:red_mushroom_block", // Block.RedMushroomBlock / RED_MUSHROOM_BLOCK = 917604
         "minecraft:red_terracotta", // Block.RedTerracotta / RED_TERRACOTTA = 917663
         "minecraft:red_stained_glass_pane", // Block.RedStainedGlassPane / RED_STAINED_GLASS_PANE = 917664
@@ -1194,6 +1218,7 @@ namespace MCFunctionMakeCodeNativePilot {
         "minecraft:red_concrete_powder", // Block.RedConcretePowder / RED_CONCRETE_POWDER = 917741
         "minecraft:red_stained_glass", // Block.RedStainedGlass / RED_STAINED_GLASS = 917745
         "minecraft:black_wool", // Block.BlackWool / BLACK_WOOL = 983075
+        "minecraft:mushroom_stem", // Block.Mushroom15 / MUSHROOM15 = 983139
         "minecraft:black_terracotta", // Block.BlackTerracotta / BLACK_TERRACOTTA = 983199
         "minecraft:black_stained_glass_pane", // Block.BlackStainedGlassPane / BLACK_STAINED_GLASS_PANE = 983200
         "minecraft:black_carpet", // Block.BlackCarpet / BLACK_CARPET = 983211
@@ -1321,6 +1346,56 @@ namespace MCFunctionMakeCodeNativePilot {
         if (kind === "block") return find(value, blockValues, blockIds);
         if (kind === "animal") return find(value, animalValues, animalIds);
         if (kind === "monster") return find(value, monsterValues, monsterIds);
+        return "";
+    }
+    const itemVariantValues: number[] = [355, 65891, 131427, 196963, 262499, 328035, 393571, 459107, 524643, 590179, 655715, 721251, 786787, 852323, 917859, 983395, 131467];
+    const itemVariantData: number[] = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 2];
+    export function lookupGiveData(value: number): number {
+        for (let i = 0; i < itemVariantValues.length; i++) {
+            if (itemVariantValues[i] === value) return itemVariantData[i];
+        }
+        return undefined;
+    }
+    export function lookupItemSelection(token: string): number {
+        for (let i = 0; i < itemVariantValues.length; i++) {
+            if (token === itemSelectionToken(itemVariantValues[i])) return itemVariantValues[i];
+        }
+        return undefined;
+    }
+    export function lookupBlockGiveId(value: number): string {
+        if (value === 65567) return "minecraft:tall_grass";
+        if (value === 99) return "minecraft:brown_mushroom_block";
+        if (value === 917603) return "minecraft:brown_mushroom_block";
+        if (value === 983139) return "minecraft:mushroom_stem";
+        if (value === 245) return "minecraft:stonecutter_block";
+        if (value === 708) return "minecraft:stonecutter_block";
+        if (value === 954) return "minecraft:short_grass";
+        return "";
+    }
+    export function lookupBlockGiveData(value: number): number {
+        if (value === 917603) return 14;
+        return undefined;
+    }
+    export function lookupBlockItemSelection(token: string): number {
+        if (token === blockItemSelectionToken(917603)) return 917603;
+        return undefined;
+    }
+    export function lookupBlockVariant(value: number): MCFunctionAST.BlockStateEntry {
+        if (value === 99) return MCFunctionAST.createNumberBlockState("huge_mushroom_bits", 0);
+        if (value === 917603) return MCFunctionAST.createNumberBlockState("huge_mushroom_bits", 14);
+        if (value === 983139) return MCFunctionAST.createNumberBlockState("huge_mushroom_bits", 15);
+        return undefined;
+    }
+    export function needsPlacementState(value: number): boolean {
+        return value === 917603;
+    }
+    export function pendingReason(kind: string, value: number): string {
+        if (kind === "block" && value === 823) return "chalkboard";
+        if (kind === "block" && value === 66360) return "chalkboard";
+        if (kind === "block" && value === 131897) return "chalkboard";
+        if (kind === "item" && value === 65887) return "legacy_dye";
+        if (kind === "item" && value === 131423) return "legacy_dye";
+        if (kind === "item" && value === 721247) return "legacy_dye";
         return "";
     }
 }

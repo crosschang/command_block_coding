@@ -449,9 +449,9 @@ namespace MCFunctionBlocks {
         data?: number,
         components?: MCFunctionAST.ItemCommandComponents
     ): MCFunctionAST.GiveCommand {
-        let item = MCFunctionAST.createItemStack(itemId, amount, data);
-        item.components = components;
-        return MCFunctionAST.createGiveCommand(target, item);
+        return MCFunctionAST.createGiveCommand(
+            target, MCFunctionMakeCodeNativePilot.makeGiveStack(itemId, amount, data, components)
+        );
     }
 
     // Compatibility helper for older call sites.
@@ -462,12 +462,7 @@ namespace MCFunctionBlocks {
         data: number,
         components: MCFunctionAST.ItemCommandComponents
     ): MCFunctionAST.GiveCommand {
-        return MCFunctionAST.createGiveCommand(
-            target,
-            MCFunctionAST.createItemStackWithComponents(
-                itemId, amount, data, components
-            )
-        );
+        return createGiveCommand(target, itemId, amount, data, components);
     }
 
 

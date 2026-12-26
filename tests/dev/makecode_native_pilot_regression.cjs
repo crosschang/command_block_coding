@@ -52,7 +52,10 @@ const files=manifest.files.filter(p=>
     ['src/validator/validator.ts','src/compiler/compiler.ts','src/preview/notice_language.ts',
      'src/preview/summon_preview.ts','src/blocks/command_adapter.ts','src/fields/value_input.ts',
      'src/fields/selector_field.ts','src/fields/position_field.ts',
-     'src/libraries/item_library.ts','src/libraries/block_library.ts','src/libraries/entity_library.ts','custom.ts'].includes(p));
+     'src/libraries/item_library.ts','src/libraries/block_library.ts','src/libraries/entity_library.ts',
+     'src/fields/block_state_field.ts','src/fields/item_components_field.ts',
+     'src/blocks/c3_execute_blocks.ts','src/blocks/c3_execute_run_blocks.ts','src/blocks/world_search_blocks.ts',
+     'src/parser/mcfunction_parser.ts','custom.ts'].includes(p));
 const compiled=ts.transpileModule(files.map(read).join('\n'),{compilerOptions:{target:ts.ScriptTarget.ES2017},reportDiagnostics:true});
 assert.equal(compiled.diagnostics.length,0);
 const executed=[], notices=[], captured=[];
@@ -86,17 +89,19 @@ for(const e of mapped){
     const result=get(e.kind,e.value);
     let expected;
     if(e.kind==='item'){
-        assert(IDs.isKnownItem(result));assert.equal(result,e.commandId);
-        C.give(selection,result);expected='give @s '+e.commandId;
+        assert(IDs.isKnownItem(e.commandId));
+        assert.equal(result,e.giveData===undefined?e.commandId:R.itemSelectionToken(e.value));
+        C.give(selection,result);expected='give @s '+e.commandId+(e.giveData===undefined?'':' 1 '+e.giveData);
     }else if(e.kind==='block'){
         assert(IDs.isKnownBlock(result.blockId));assert.equal(result.blockId,e.commandId);
         C.setblock(position,result);expected='setblock 1 64 2 '+e.commandId;
+        if (e.blockVariant?.needsPlacementState) expected+=' ["'+e.blockVariant.key+'"='+e.blockVariant.value+']';
     }else{
         assert(IDs.isKnownEntity(result.entityId));assert.equal(result.entityId,e.commandId);
         C.summon(result);expected='summon '+e.commandId;
     }
     assert.equal(executed.at(-1),expected);
-    assert.deepEqual(captured.at(-1),[]);
+    assert.deepEqual(captured.at(-1),e.kind==='block'&&e.commandId==='minecraft:bed'?['SETBLOCK_BED_COLOUR_UNAVAILABLE']:[]);
 }
 assert.equal(executed.length,mapped.length);
 // QA-selected values now map even though the first UI test intentionally did not execute them.
@@ -131,4 +136,99 @@ assert.equal(R.lookup('item',1),'');
 assert.equal(context.MCFunctionItemLibrary.custom('lesson:custom'),'lesson:custom');
 assert.equal(context.MCFunctionBlockLibrary.custom('lesson:custom').blockId,'lesson:custom');
 assert.equal(context.MCFunctionEntityLibrary.custom('lesson:custom').entityId,'lesson:custom');
+assert.equal(mapped.length,1235);
+assert.deepEqual(pending.map(e=>e.symbol).sort(), ['BOARD','CACTUS_GREEN','DANDELION_YELLOW','POSTER','ROSE_RED','SLATE']);
+const SYM = Object.fromEntries(data.entries.map(e=>[e.symbol,e]));
+const item = sym => get('item',SYM[sym].value);
+const block = sym => get('block',SYM[sym].value);
+const {MCFunctionCompiler:Compiler,MCFunctionValidator:V,MCFunctionExecuteRun:Run,MCFunctionBlockStateFields:BS,MCFunctionParser:Parser}=context;
+const cmd = node => Compiler.compileCommand(node);
+const noErrors = node => assert(!V.hasError(V.validateCommand(node)));
+const assertRun = (node,expected) => {noErrors(node);assert.equal(cmd(node),expected);};
+const numState = (n) => BS.number('huge_mushroom_bits',n,BS.none());
+
+// Independently verify all 16 colours, including explicit zero, and locator-map data.
+for (const [n,sym] of ['BED_ITEM','ORANGE_BED','MAGENTA_BED','LIGHT_BLUE_BED','YELLOW_BED','LIME_BED','PINK_BED','GRAY_BED','LIGHT_GRAY_BED','CYAN_BED','PURPLE_BED','BLUE_BED','BROWN_BED','GREEN_BED','RED_BED','BLACK_BED'].entries()){
+    const expected='give @s minecraft:bed 1 '+n;
+    C.give(selection,item(sym));assert.equal(executed.at(-1),expected);
+    assertRun(Run.giveFull(selection,item(sym)).command,expected);
+    assertRun(Run.give(selection,item(sym),3).command,'give @s minecraft:bed 3 '+n);
+}
+C.give(selection,item('EMPTY_LOCATOR_MAP'));assert.equal(executed.at(-1),'give @s minecraft:empty_map 1 2');
+C.give(selection,item('EMPTY_MAP'));assert.equal(executed.at(-1),'give @s minecraft:empty_map');
+C.give(selection,item('RED_BED'),C.giveCount(2),C.giveData(0));
+assert.equal(executed.at(-1),'give @s minecraft:bed 2 0');assert.deepEqual(captured.at(-1),['NATIVE_ITEM_DATA_OVERRIDE']);
+C.give(selection,item('RED_BED'),undefined,C.giveData(14));
+assert.equal(executed.at(-1),'give @s minecraft:bed 1 14');assert.deepEqual(captured.at(-1),[]);
+C.give(selection,item('BED_ITEM'),undefined,C.giveData(1));assert.deepEqual(captured.at(-1),['NATIVE_ITEM_DATA_OVERRIDE']);
+const comps=F.itemComponents();F.lockInInventory(comps);
+C.give(selection,item('BLACK_BED'),undefined,undefined,comps);
+assert.match(executed.at(-1),/^give @s minecraft:bed 1 15 .*minecraft:item_lock/);
+assertRun(Run.giveFull(selection,item('EMPTY_LOCATOR_MAP'),undefined,undefined,comps).command,
+    'give @s minecraft:empty_map 1 2 '+executed.at(-1).split(' 15 ')[1]);
+
+// Both native picker shadows use the inventory catalog; only evidence-backed
+// block-as-item mappings are accepted through the existing string item socket.
+for (const [sym,id,tail] of [
+    ['MUSHROOM0','brown_mushroom_block',''],['MUSHROOM14','brown_mushroom_block',' 1 14'],
+    ['MUSHROOM15','mushroom_stem',''],['TALLGRASS','tall_grass',''],['SHORT_GRASS','short_grass',''],
+    ['STONECUTTER','stonecutter_block',''],['STONECUTTER_BLOCK','stonecutter_block','']
+]){
+    const result=item(sym);C.give(selection,result);assert.equal(executed.at(-1),'give @s minecraft:'+id+tail);
+    assertRun(Run.giveFull(selection,result).command,'give @s minecraft:'+id+tail);
+}
+assert.equal(item('CAMPFIRE_ITEM'),'minecraft:campfire'); // domain takes precedence on overlapping number 720
+assert(item('BANNER').includes('CBX_NATIVE_ID_UNMAPPED')); // block GIVE not proven for this native value
+assert(item('GRANITE').includes('CBX_NATIVE_ID_UNMAPPED')); // no blanket block-as-item fallback
+
+for (const [sym,id,tail] of [
+    ['BANNER','standing_banner',''],['MUSHROOM0','brown_mushroom_block',''],
+    ['MUSHROOM14','brown_mushroom_block',' ["huge_mushroom_bits"=14]'],
+    ['MUSHROOM15','mushroom_stem',''],['TALLGRASS','tall_grass',''],['STONECUTTER','stonecutter_block','']
+]){
+    const expected='setblock 1 64 2 minecraft:'+id+tail;
+    const b=block(sym); C.setblock(position,b);assert.equal(executed.at(-1),expected);
+    assertRun(Run.setblockFull(position,b).command,expected);
+    assertRun(Run.setblock(position,b,BS.none()).command,expected);
+    if (sym==='MUSHROOM14'){
+        const user=BS.none(); C.setblock(position,b,user,C.setBlockMode(A.SetBlockMode.Keep));
+        assert.equal(executed.at(-1),expected+' keep'); assert.equal(user.states.entries.length,0);
+        const explicit=numState(0);
+        C.setblock(position,b,explicit,C.setBlockMode(A.SetBlockMode.Destroy));
+        assert.equal(executed.at(-1),'setblock 1 64 2 minecraft:brown_mushroom_block ["huge_mushroom_bits"=0] destroy');
+        assert.deepEqual(captured.at(-1),['NATIVE_BLOCK_STATE_OVERRIDE']);
+        assert.equal(explicit.states.nativeSelectionConflict,undefined);
+        C.setblock(position,b,numState(14));assert.equal(executed.at(-1),expected);assert.deepEqual(captured.at(-1),[]);
+    }
+}
+// Precise block predicates and filters use their variant even if placement has that default.
+for(const [sym,n] of [['MUSHROOM0',0],['MUSHROOM14',14],['MUSHROOM15',15]]){
+    const b=block(sym);
+    const check=C.executeIfBlock(C.ExecutePolarity.If,position,b,C.executeEnd()).clause;
+    assert.equal(check.blockStates.entries[0].numberValue,n);
+    assert.equal(C.fillReplaceOnly(b).replaceBlockStates.entries[0].numberValue,n);
+    assert.equal(C.cloneFiltered(b).filterBlockStates.entries[0].numberValue,n);
+}
+assertRun(Run.fillFull(position,P.absolute(2,64,2),block('MUSHROOM14')).command,
+    'fill 1 64 2 2 64 2 minecraft:brown_mushroom_block ["huge_mushroom_bits"=14]');
+const fillFilter=C.fillReplaceOnly(block('MUSHROOM0'));
+assertRun(Run.fillFull(position,P.absolute(2,64,2),block('MUSHROOM14'),undefined,fillFilter).command,
+    'fill 1 64 2 2 64 2 minecraft:brown_mushroom_block ["huge_mushroom_bits"=14] replace minecraft:brown_mushroom_block ["huge_mushroom_bits"=0]');
+const invalidComponent=F.itemComponents(); F.addCanDestroy(invalidComponent,block('MUSHROOM14'));
+let prior=executed.length;
+C.give(selection,item('CLOWNFISH'),undefined,undefined,invalidComponent);
+assert.equal(executed.length,prior);assert(captured.at(-1).includes('ITEM_CAN_DESTROY_ID_INVALID'));
+// Until each other command is verified, never silently drop a GIVE-only variant.
+for(const sym of ['RED_BED','EMPTY_LOCATOR_MAP','MUSHROOM14']){
+    prior=executed.length;C.clear(selection,C.clearItem(item(sym)));
+    assert.equal(executed.length,prior);assert(captured.at(-1).includes('CLEAR_ITEM_ID_INVALID'));
+}
+// Direct string ID and caller-specified data are unchanged; token metadata never appears in commands.
+C.give(selection,'minecraft:bed',C.giveCount(7),C.giveData(0));assert.equal(executed.at(-1),'give @s minecraft:bed 7 0');
+C.give(selection,'lesson:custom',C.giveCount(2),C.giveData(3));assert.equal(executed.at(-1),'give @s lesson:custom 2 3');
+assert(executed.every(s=>!s.includes('CBX_NATIVE')));
+const rawRoundtrip = 'give @s minecraft:bed 1 0\r\nsetblock 1 64 2 minecraft:brown_mushroom_block ["huge_mushroom_bits"=14] keep\n';
+assert.equal(Parser.serializeFile(Parser.parseFile(rawRoundtrip)),rawRoundtrip);
+
+console.log('PASS: 16 bed data values, locator map, 7 verified block-as-item values, native-state merge, explicit overrides, RUN parity and rejection guards.');
 console.log('PASS: '+mapped.length+' mapped IDs, GIVE/SETBLOCK/SUMMON mocked routes, '+invalidCases.length+' unmapped cases, optional CLEAR guard, custom IDs.');

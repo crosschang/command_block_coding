@@ -173,7 +173,7 @@ namespace MCFunctionValidator {
         for (let i = 0; i < selector.hasItems.length; i++) {
             let itemId = selector.hasItems[i].itemId;
             if (!isSafeIdToken(itemId)) {
-                addIssue(
+                if (!addNativeItemContextIssue(issues, itemId, "SELECTOR_HASITEM_ID_INVALID")) addIssue(
                     issues,
                     ValidationLevel.Error,
                     "SELECTOR_HASITEM_ID_INVALID",
@@ -590,6 +590,18 @@ namespace MCFunctionValidator {
         return issues;
     }
 
+    function addNativeItemContextIssue(
+        issues: ValidationIssue[], itemId: string, code: string
+    ): boolean {
+        if (!itemId || (itemId.indexOf("[CBX_NATIVE_ITEM ") !== 0 &&
+            itemId.indexOf("[CBX_NATIVE_BLOCK_ITEM ") !== 0)) return false;
+        addBlockStateIssue(issues, ValidationLevel.Error, code,
+            "This MakeCode item variant is supported by GIVE only. Use a Registry/direct item ID and explicit data where supported.",
+            "이 MakeCode 아이템 변형 선택은 GIVE에서만 지원합니다. Registry/직접 입력 아이템 ID와 해당 명령의 data를 사용하세요.",
+            "この MakeCode アイテムの種類指定は GIVE のみ対応します。レジストリ/直接入力の ID と対応する data を使ってください。");
+        return true;
+    }
+
     function validateItemRegistryId(
         itemId: string,
         issues: ValidationIssue[]
@@ -742,6 +754,13 @@ namespace MCFunctionValidator {
     ): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
         let contextBlockId = blockId || "";
+        if (states.nativeSelectionConflict) {
+            let expected = states.nativeSelectionConflict;
+            addBlockStateIssue(issues, ValidationLevel.Warning, "NATIVE_BLOCK_STATE_OVERRIDE",
+                "Explicit state overrides the MakeCode selection's " + expected.key + "=" + expected.numberValue + ". The explicit state is preserved.",
+                "명시한 블록 상태가 MakeCode 선택의 " + expected.key + "=" + expected.numberValue + " 값을 변경합니다. 직접 입력한 상태를 유지합니다.",
+                "明示した状態が MakeCode 選択の " + expected.key + "=" + expected.numberValue + " を上書きします。明示値を保持します。");
+        }
         let customBlock = MCFunctionRegistryLookup.isCustomNamespace(contextBlockId);
         let hasVanillaUsage = false;
         let canCheckVanillaBlock = false;
@@ -840,6 +859,13 @@ namespace MCFunctionValidator {
 
         if (command.blockStates) {
             appendIssues(issues, validateBlockStates(command.blockStates, command.blockId));
+        }
+
+        if (command.blockId === "minecraft:bed" || command.blockId === "bed") {
+            addBlockStateIssue(issues, ValidationLevel.Info, "SETBLOCK_BED_COLOUR_UNAVAILABLE",
+                "SETBLOCK cannot specify bed colour. Direction and head-piece states can be specified.",
+                "침대는 SETBLOCK에서 색상을 지정할 수 없습니다. 방향과 머리 부분 여부 등을 블록 상태로 지정할 수 있습니다.",
+                "SETBLOCK でベッドの色は指定できません。向きと頭側の状態などは指定できます。");
         }
 
         if (
@@ -950,11 +976,22 @@ namespace MCFunctionValidator {
         return issues;
     }
 
+    function addNativeBlockComponentIssue(
+        issues: ValidationIssue[], blockId: string, code: string
+    ): boolean {
+        if (!blockId || blockId.indexOf("[CBX_NATIVE_BLOCK_STATE_REQUIRED ") !== 0) return false;
+        addBlockStateIssue(issues, ValidationLevel.Error, code,
+            "This component accepts a block ID only and cannot preserve the selected block state. Use a Registry or direct block ID.",
+            "이 컴포넌트는 블록 ID만 받아 선택한 블록 상태를 보존할 수 없습니다. Registry 또는 직접 입력 블록 ID를 사용하세요.",
+            "このコンポーネントはブロック ID のみ対応し、選択した状態を保持できません。レジストリまたは直接入力 ID を使ってください。");
+        return true;
+    }
+
     export function validateItemStack(item: MCFunctionAST.ItemStack): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
 
         if (!isSafeIdToken(item.id)) {
-            addIssue(
+            if (!addNativeItemContextIssue(issues, item.id, "ITEM_ID_INVALID")) addIssue(
                 issues,
                 ValidationLevel.Error,
                 "ITEM_ID_INVALID",
@@ -976,6 +1013,13 @@ namespace MCFunctionValidator {
             addIssue(issues, ValidationLevel.Error, "ITEM_DATA_NOT_INTEGER", "Item data must be an integer.");
         }
 
+        if (item.nativeSelectionData != undefined && item.data != item.nativeSelectionData) {
+            addBlockStateIssue(issues, ValidationLevel.Warning, "NATIVE_ITEM_DATA_OVERRIDE",
+                "Explicit item data overrides MakeCode selection data " + item.nativeSelectionData + ". The explicit data is preserved.",
+                "명시한 data가 MakeCode 선택의 data " + item.nativeSelectionData + " 값을 변경합니다. 직접 입력한 값을 유지합니다.",
+                "明示した data が MakeCode 選択の data " + item.nativeSelectionData + " を上書きします。明示値を保持します。");
+        }
+
         if (!item.components) {
             return issues;
         }
@@ -983,7 +1027,8 @@ namespace MCFunctionValidator {
         for (let i = 0; i < item.components.canDestroy.length; i++) {
             let blockId = item.components.canDestroy[i];
             if (!isSafeIdToken(blockId)) {
-                addIssue(issues, ValidationLevel.Error, "ITEM_CAN_DESTROY_ID_INVALID", "Invalid can_destroy block ID: " + blockId);
+                if (!addNativeBlockComponentIssue(issues, blockId, "ITEM_CAN_DESTROY_ID_INVALID"))
+                    addIssue(issues, ValidationLevel.Error, "ITEM_CAN_DESTROY_ID_INVALID", "Invalid can_destroy block ID: " + blockId);
             } else {
                 validateBlockRegistryId(blockId, issues);
             }
@@ -995,7 +1040,8 @@ namespace MCFunctionValidator {
         for (let i = 0; i < item.components.canPlaceOn.length; i++) {
             let blockId = item.components.canPlaceOn[i];
             if (!isSafeIdToken(blockId)) {
-                addIssue(issues, ValidationLevel.Error, "ITEM_CAN_PLACE_ON_ID_INVALID", "Invalid can_place_on block ID: " + blockId);
+                if (!addNativeBlockComponentIssue(issues, blockId, "ITEM_CAN_PLACE_ON_ID_INVALID"))
+                    addIssue(issues, ValidationLevel.Error, "ITEM_CAN_PLACE_ON_ID_INVALID", "Invalid can_place_on block ID: " + blockId);
             } else {
                 validateBlockRegistryId(blockId, issues);
             }
@@ -1586,7 +1632,7 @@ namespace MCFunctionValidator {
 
         if (command.itemId != undefined) {
             if (!isSafeIdToken(command.itemId)) {
-                addIssue(
+                if (!addNativeItemContextIssue(issues, command.itemId, "CLEAR_ITEM_ID_INVALID")) addIssue(
                     issues,
                     ValidationLevel.Error,
                     "CLEAR_ITEM_ID_INVALID",
@@ -2685,7 +2731,8 @@ namespace MCFunctionValidator {
 
     function validateAgentItem(issues: ValidationIssue[], itemId: string): void {
         if (!isSafeIdToken(itemId)) {
-            addIssue(issues, ValidationLevel.Error, "AGENT_ITEM", "Choose a valid Agent item ID.");
+            if (!addNativeItemContextIssue(issues, itemId, "AGENT_ITEM"))
+                addIssue(issues, ValidationLevel.Error, "AGENT_ITEM", "Choose a valid Agent item ID.");
         } else {
             validateItemRegistryId(itemId, issues);
         }

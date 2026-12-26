@@ -79,6 +79,8 @@ namespace MCFunctionFields {
     /** Minimal direct Block ID wrapper; no Registry dependency. */
     export class BlockValue {
         blockId: string;
+        nativeState?: MCFunctionAST.BlockStateEntry;
+        nativePlacementState?: boolean;
 
         constructor(blockId: string) {
             this.blockId = blockId;
@@ -87,6 +89,45 @@ namespace MCFunctionFields {
 
     export function block(blockId: string): BlockValue {
         return new BlockValue(blockId);
+    }
+
+    /** Merge only the verified numeric variant. Explicit user state wins;
+     * record a conflict without modifying the shared input state chain.
+     * Matching (not placement) must distinguish all variant values.
+     */
+    export function blockStatesFor(
+        block: BlockValue, states?: MCFunctionAST.BlockStates, matching?: boolean
+    ): MCFunctionAST.BlockStates {
+        if (!block || !block.nativeState) return states;
+        let expected = block.nativeState;
+        let explicitState: MCFunctionAST.BlockStateEntry = undefined;
+        if (states) {
+            for (let i = 0; i < states.entries.length; i++) {
+                if (states.entries[i].key === expected.key) explicitState = states.entries[i];
+            }
+        }
+        if (explicitState && explicitState.kind === expected.kind &&
+            explicitState.numberValue === expected.numberValue) return states;
+        if (!explicitState && !matching && !block.nativePlacementState) return states;
+
+        let merged = MCFunctionAST.createBlockStates();
+        if (states) {
+            for (let i = 0; i < states.entries.length; i++) {
+                MCFunctionAST.addBlockState(merged, states.entries[i]);
+            }
+        }
+        if (explicitState) merged.nativeSelectionConflict = expected;
+        else MCFunctionAST.addBlockState(merged, expected);
+        return merged;
+    }
+
+    /** Components accept block IDs, not state predicates. Do not broaden a
+     * particular variant into all states of the same block silently. */
+    export function blockIdOnly(block: BlockValue): string {
+        if (block.nativeState) {
+            return "[CBX_NATIVE_BLOCK_STATE_REQUIRED " + block.blockId + "]";
+        }
+        return block.blockId;
     }
 }
 

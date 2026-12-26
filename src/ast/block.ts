@@ -16,6 +16,8 @@ namespace MCFunctionAST {
 
     export interface BlockStates {
         entries: BlockStateEntry[];
+        // Optional adapter diagnostic; never serialized as a command state.
+        nativeSelectionConflict?: BlockStateEntry;
     }
 
     export function createBlockStates(): BlockStates {

@@ -15,6 +15,8 @@ namespace MCFunctionAST {
         amount?: number;
         data?: number;
         components?: ItemCommandComponents;
+        // Adapter-only diagnostic metadata; the actual data field is authoritative.
+        nativeSelectionData?: number;
     }
 
     export function createItemStack(
