@@ -178,8 +178,8 @@ MakeCode **블록** 상수 `BED`(26)는 이미 `minecraft:bed`로 매핑돼 있�
 
 ### 9.5. 다음 검증 순서
 
-1. **매핑 추가 조사 9개** — 아이템 `ROSE_RED`, `CACTUS_GREEN`, `DANDELION_YELLOW`, `CLOWNFISH`는 현대 ID와의 동등성을 확인한다. 블록 `MUSHROOM0`, `MUSHROOM14`, `MUSHROOM15`는 표면 상태, `TALLGRASS`, `STONECUTTER`는 종류·레거시 ID를 확인한다. `BANNER`는 10절의 근거로 구현 및 확장 경유 검증 단계에서 확인한다.
-2. **침대 고유 동작만 필요시 확인** — `BED`는 이미 매핑돼 있으므로 위 10개에 포함하지 않는다. 기존 `CBX QA` 월드에서 기본 배치 시 남는 부분 수, 기본 색상·방향, `direction`과 `head_piece_bit` 지정 시 두 부분의 연결·유지를 확인한다. 명령의 성공 응답과 실제 설치 결과를 구분한다. 색상 16종과 공통 상태 전달은 반복하지 않는다.
+1. **매핑 추가 조사 9개** — 아이템 `ROSE_RED`, `CACTUS_GREEN`, `DANDELION_YELLOW`, `CLOWNFISH`는 현대 ID와의 동등성을 확인한다. 블록 `MUSHROOM0`, `MUSHROOM14`, `MUSHROOM15`는 표면 상태, `TALLGRASS`, `STONECUTTER`는 종류·레거시 ID를 확인한다. `BANNER`는 10~11절의 근거로 바닥형 ID 매핑 구현 및 확장 경유 검증 단계에서 확인한다.
+2. **침대 고유 동작만 필요시 확인** — `BED`는 이미 매핑돼 있으므로 위 9개에 포함하지 않는다. 기존 `CBX QA` 월드에서 기본 배치 시 남는 부분 수, 기본 색상·방향, `direction`과 `head_piece_bit` 지정 시 두 부분의 연결·유지를 확인한다. 명령의 성공 응답과 실제 설치 결과를 구분한다. 색상 16종과 공통 상태 전달은 반복하지 않는다.
 3. **구현 후 확장 QA** — 사용자가 지정한 기존 `UsedThis` 프로젝트를 사용한다. 1,211개 기존 매핑의 자동 회귀 검사와 대표 인게임 결과를 분리한다. 침대 0·11·14·15, 빈 위치 표시 지도 2, 일반 아이템을 대조한다. 자동 data와 사용자 입력이 충돌할 때의 처리 규칙을 정하고 생략·명시적 0·수량·컴포넌트 보존을 검사한다. JavaScript ↔ Blocks, Preview 명령문, 실제 실행, 한국어·영어 도움말과 진단을 각각 확인한다. 침대 SETBLOCK은 입력 한 건당 같은 명령 한 건이 출력되는지 검사한다.
 4. **버전 비교** — Bedrock 26.71에서 지도 6과 15~26을 별도 시험하고 Education 업데이트 시 재검증한다. 실게임 QA 시작 전 사용자에게 알리고 시험 후 변경한 구역과 시험용 아이템만 정리한다.
 
@@ -200,7 +200,7 @@ MakeCode **블록** 상수 `BED`(26)는 이미 `minecraft:bed`로 매핑돼 있�
 
 `Block.Banner`(`BANNER`, 897)의 **바닥 설치 ID 매핑 후보는 `minecraft:standing_banner`로 확인됐다.** 설치 상태 0의 명시적 명령까지 기존 기본 설치 결과와 일치했다. 벽면 조건 실패는 기본 선택기가 벽면 현수막을 자동으로 설치하는 증거가 없음을 보여 준다. 탈락 전 ID까지 확정하지 않는다. 벽면형은 별도 Registry 블록 `minecraft:wall_banner`로 선택한다.
 
-구현 때 상태 없는 `SETBLOCK ... minecraft:standing_banner`의 기본 방향이 0인지 확인하고 필요하면 명시적 상태를 기존 AST 경로로 전달하는 방식을 검토한다. 사용자가 명시한 유효한 상태를 덮어쓰지 않는다. SETBLOCK은 입력 한 건당 바닐라 SETBLOCK 한 건을 출력하고 CLONE·STRUCTURE로 대체하지 않는다. 색상 및 무늬 지정 제한은 도움말과 INFO로 안내한다. 실제 선택 정보 손실이 있을 때만 WARNING을 고려한다.
+상태 없는 `SETBLOCK ... minecraft:standing_banner`의 기본 방향까지 후속 QA에서 0으로 확인했다(11절). 검증된 바닥형 매핑에 기본 상태를 자동 삽입할 필요가 없다. 사용자가 명시한 유효한 상태를 덮어쓰지 않는다. SETBLOCK은 입력 한 건당 바닐라 SETBLOCK 한 건을 출력하고 CLONE·STRUCTURE로 대체하지 않는다. 색상 및 무늬 지정 제한은 도움말과 INFO로 안내한다. 실제 선택 정보 손실이 있을 때만 WARNING을 고려한다.
 
 공식 근거: [Bedrock 26.30 블록 정의](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/metadata/vanilladata_modules/mojang-blocks.json), [SETBLOCK](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/setblock?view=minecraft-bedrock-stable).
 
@@ -233,5 +233,40 @@ MakeCode **블록** 상수 `BED`(26)는 이미 `minecraft:bed`로 매핑돼 있�
 
 - 현행 소스는 1,241개 중 1,211개 매핑, 30개 보류 그대로다.
 - 보류 30개 중 변환 근거 확보 18개(지도 1, 침대 16, 현수막 블록 1), SETBLOCK 대상 제외 3개(교육용 칠판), 추가 조사 9개다.
-- 현수막 QA 집계는 A·B·C 합계 19 PASS/1 FAIL이다. 기본 MakeCode/바닐라 시험이며 변경된 확장 Adapter 또는 Compiler를 통한 시험은 아직 진행하지 않았다. 상태 생략 시 설치 결과나 예외 조건의 추가 확인도 남아 있다.
+- 현수막 QA 집계는 A·B·C 합계 19 PASS/1 FAIL이다. 기본 MakeCode/바닐라 시험이며 변경된 확장 Adapter 또는 Compiler를 통한 시험은 아직 진행하지 않았다. 상태 생략 결과는 후속 QA를 기록한 11절을 참조한다. 예외 조건과 확장 경유 확인 범위는 별도로 유지한다.
 - 이번 기록에는 TypeScript, Registry 소스, PXT 버전 또는 행동팩 변경이 없다.
+
+## 11. 현수막·표지판 상태 생략 및 설치 종류 QA (2026-12-26)
+
+사용자 제공 `CBX-현수막-표지판-기본방향-QA-Education.md`의 결과다. 기존 Education 월드 및 게임 내 표시명 `UseThis`에서 시험했다. 이 보고서에도 클라이언트 버전 번호는 명시되지 않았다. 이전 사용자 확인 버전인 26.34를 이번 실행에서 재확인한 것으로 기록하지 않는다. 이번 문서 작업에서는 게임을 실행하지 않았다.
+
+### 11.1. 바닐라 명령 및 기본 MakeCode 대조
+
+시험 칸은 P=(-386,85,306), Q=(-384,85,306)이다. 바닥형은 아래 돌 받침, 벽면형은 아래 공기와 −Z 돌 지지대를 사용했다. 바닐라 SETBLOCK은 모든 설치 시도에서 “블록 설치됨”을 반환했다. 유지 및 상태는 이후 조회로 별도 확인했다.
+
+| 케이스 | 배치 조건 | 실제 조회·관찰 | 판정 |
+|---|---|---|---|
+| A1 | `standing_banner`, 상태 생략 | ID 일치, `ground_sign_direction=0`, 유지 | PASS |
+| A2 | `standing_sign`, 상태 생략 | ID 일치, `ground_sign_direction=0`, 유지 | PASS |
+| A3-1 | `standing_banner`, 명시 0 | ID·방향 일치, 유지 | PASS |
+| A3-2 | `standing_sign`, 명시 0 | ID·방향 일치, 유지 | PASS |
+| B1-1 | `wall_banner`, `facing_direction=3`, keep | ID·방향 일치, 유지 | PASS |
+| B1-2 | `wall_sign`, `facing_direction=3`, keep | ID·방향 일치, 유지 | PASS |
+| B2-1 | `wall_banner`, 상태 생략, keep | 설치 응답 뒤 탈락, 검은 현수막 드롭. 조회 시 공기. 탈락 전 상태 미확인 | FAIL(유지) |
+| B2-2 | `wall_sign`, 상태 생략, keep | ID 및 유지 확인, 3 불일치, 0 일치 | MIXED(ID·유지 PASS, 명시 3 재현 FAIL) |
+| C1 | 기본 `blocks.place(OAK_SIGN, pos(2, 0, 0))`, 바닥 | 바닥형 ID·방향 0 일치, 벽면형 불일치, 유지 | PASS |
+| C2 | 같은 기본 OAK_SIGN, 아래 공기 및 −Z 벽 | 바닥형 ID·방향 0 일치, 벽면형 불일치, 유지. 같은 조건의 바닐라 바닥형 생략 설치도 동일 | PASS |
+
+10개 케이스는 **8 PASS, 1 FAIL, 1 MIXED**로 정리한다. B2-2의 기본 상태 발견은 성공이지만 명시형 3과 동일하다는 비교는 실패했다. C2의 PASS는 바닥형 ID 매핑과 같은 동작이 관찰됐다는 의미다. 벽면형 설치 성공으로 집계하지 않는다.
+
+추가 대조에서 벽면 현수막은 수평 네 면을 동시에 돌로 지지한 조건과 바로 위까지 돌로 지지한 조건 모두 상태 생략 설치 직후 사라졌다. 아래는 계속 공기였다. 탈락 전 방향이 0이었다거나 모든 벽 지지 조건에서 실패한다는 결론은 내리지 않는다. 벽면 표지판의 상태 0은 조회로 확인했으나 시각적인 면 방향과 장기 유지(재접속·이웃 갱신)는 미검증이다.
+
+기본 OAK_SIGN의 JavaScript ↔ Blocks 왕복은 PASS다. 상수와 좌표가 유지됐다. BANNER의 기본 MakeCode 결과는 10절 이전 시험을 재사용했다. GIVE 16색과 공통 SETBLOCK QA는 반복하지 않았다. 임시 이벤트만 삭제하고 원래 Code Builder 구성을 재실행했다. 변경 칸과 유리는 원복 응답과 화면으로 확인했으며 시험 아이템을 정리했다. 철거 이후 별도 일괄 조회는 새 응답이 없어 미검증이고 초기 시야 각도는 복원하지 못했다.
+
+### 11.2. 확장 설계 판정 및 후속 구현
+
+- `Block.Banner` / `BANNER`(897)는 `minecraft:standing_banner`의 단일 ID로 매핑할 근거를 확보했다. 관측된 바닥 기본 방향을 보존하기 위해 추가 상태를 강제로 삽입할 필요가 없다. 원본 매핑 데이터의 현재 상태는 pending이다.
+- `Block.OakSign` / `OAK_SIGN`(899)은 기존 `minecraft:standing_sign` 매핑을 그대로 유지한다. 아래가 공기인 벽 조건에서도 관측상 바닥형이므로 주변 벽을 이유로 `wall_sign`으로 바꾸지 않는다. 다른 목재 표지판의 기본 상태 전부를 검증한 것은 아니다.
+- 벽면형 `minecraft:wall_banner`, `minecraft:wall_sign`은 기존 별도 Registry 항목으로 유지한다. 상태 생략을 허용하는 바닐라 문법과 사용자가 입력한 유효한 상태를 보존한다. 자동으로 방향 3을 삽입하지 않는다. 상태 생략 시 벽에 맞지 않는 방향이나 설치 직후 탈락 가능성이 있음을 도움말로 설명하고, 적절한 수평 `facing_direction` 및 지지대를 지정하도록 안내한다. 경고 구현 여부와 표시 범위는 후속 작업에서 검토하며 명령 실행을 차단하지 않는다.
+- 상태 생략과 명시적 상태는 AST/Compiler에서 기존 의미대로 유지한다. 바닥·벽 설치의 자동 ID 변경, CLONE·STRUCTURE 변환, 행동팩 의존성 추가는 하지 않는다.
+- 이번 문서는 바닐라 게임 채팅과 기본 MakeCode API의 실게임 결과를 기록한다. CBX 확장 맵핑 구현·Preview·컴파일·실행은 별도 검증 대상이다. 기존 1,211/1,241 매핑 및 보류 30개에 변동은 없다. 근거 확보 18개, SETBLOCK 대상 제외 3개, 추가 조사 9개를 유지한다.
