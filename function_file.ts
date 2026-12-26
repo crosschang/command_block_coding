@@ -788,7 +788,7 @@ namespace Preview {
     }
 
     /** Request a server or client pack count. Use /packstack verbose in game chat for names, UUIDs and versions. */
-    //% blockId=cbx_preview_request_pack_count group="Queries"
+    //% blockId=cbx_preview_request_pack_count group="Queries" blockHidden=true hidden=true
     //% block="Request $stack pack count | $details"
     export function requestPackCount(stack: MCFunctionAST.PackStackType,
         details: MCFunctionAST.PackStackDetails = MCFunctionAST.PackStackDetails.Default): MCFunctionLiveQuery.Ticket {
@@ -796,14 +796,14 @@ namespace Preview {
     }
 
     /** Request the weather and the source of the reported result. */
-    //% blockId=cbx_preview_request_weather group="Queries"
+    //% blockId=cbx_preview_request_weather group="Queries" blockHidden=true hidden=true
     //% block="Request weather"
     export function requestWeather(): MCFunctionLiveQuery.Ticket {
         return MCFunctionLiveQuery.requestWeather();
     }
 
     /** Request the nearest biome from your position. Minecraft Education 26.32 requires Beta APIs for this request. */
-    //% blockId=cbx_preview_request_biome group="Queries"
+    //% blockId=cbx_preview_request_biome group="Queries" blockHidden=true hidden=true
     //% block="Request nearest $biome biome position"
     //% biome.defl="minecraft:plains"
     export function requestClosestBiome(biome: string): MCFunctionLiveQuery.Ticket {
@@ -811,7 +811,7 @@ namespace Preview {
     }
 
     /** Read the result in a later event. PENDING means the server has not replied yet. */
-    //% blockId=cbx_preview_read_query group="Queries"
+    //% blockId=cbx_preview_read_query group="Queries" blockHidden=true hidden=true
     //% block="Read result of request $ticket"
     export function readQuery(ticket: MCFunctionLiveQuery.Ticket): MCFunctionLiveQuery.Result {
         if (FunctionFile.allowBridgeConfiguration()) return MCFunctionLiveQuery.tryRead(ticket);
@@ -819,28 +819,28 @@ namespace Preview {
     }
 
     /** Returns a query result's status, such as waiting for a response or completed. */
-    //% blockId=cbx_preview_query_status group="Queries"
+    //% blockId=cbx_preview_query_status group="Queries" blockHidden=true hidden=true
     //% block="Status of query result $result"
     export function queryStatus(result: MCFunctionLiveQuery.Result): string {
         return MCFunctionLiveQuery.status(result);
     }
 
     /** Returns -1 when no result is available. Zero is a valid pack count. */
-    //% blockId=cbx_preview_pack_count group="Queries"
+    //% blockId=cbx_preview_pack_count group="Queries" blockHidden=true hidden=true
     //% block="Pack count from result $result"
     export function packCount(result: MCFunctionLiveQuery.Result): number {
         return result && result.ok && result.kind == MCFunctionLiveQuery.Kind.PackCount ? result.numberValue : -1;
     }
 
     /** Returns clear, rain or thunder. Returns an empty string when no result is available. */
-    //% blockId=cbx_preview_weather_text group="Queries"
+    //% blockId=cbx_preview_weather_text group="Queries" blockHidden=true hidden=true
     //% block="Weather from result $result"
     export function weatherText(result: MCFunctionLiveQuery.Result): string {
         return result && result.ok && result.kind == MCFunctionLiveQuery.Kind.Weather ? result.items[0] : "";
     }
 
     /** Use after confirming success. The position is in the requesting player’s dimension. */
-    //% blockId=cbx_preview_biome_position group="Queries"
+    //% blockId=cbx_preview_biome_position group="Queries" blockHidden=true hidden=true
     //% block="Biome position from result $result"
     export function biomePosition(result: MCFunctionLiveQuery.Result): MCFunctionPositionFields.PositionValue {
         if (!result || !result.ok || result.kind != MCFunctionLiveQuery.Kind.ClosestBiome) return undefined;

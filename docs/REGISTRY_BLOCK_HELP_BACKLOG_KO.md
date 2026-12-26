@@ -546,3 +546,30 @@ COMMAND 및 DIALOGUE에도 포함하지 않는다.
   갱신한 후 고정값 ID 6개 하위 목록, 268개 기존 블록의 접근·대표 연결,
   그룹/현지화, 툴팁 및 스크롤 성능, JS↔Blocks 왕복, 원본 코드 보존을 확인한다.
   명령 실행 결과는 별도의 실게임 검증으로 판정한다. 행동팩 변경 없음.
+
+## 13. 미리보기 전용 반환값 조회 블록 숨김 (2026-12-26)
+
+제작자용 .mcfunction Visual IDE의 도구상자를 바닐라 명령 중심으로 유지하기
+위해 사용자 승인에 따라 MakeCode 전용 반환값 조회 블록 8개를 숨긴다.
+2026-12-07 커밋 036a05862d에서 팩 개수, 날씨, 가까운 바이옴 좌표를
+MakeCode 블록 값으로 제공하도록 추가한 기능이며, QA 전용이라고 단정하지
+않는다. 일반 명령어의 결과 표시와는 다른 요청/응답 API다.
+
+- `function_file.ts`의 `Preview.requestPackCount`, `requestWeather`,
+  `requestClosestBiome`, `readQuery`, `queryStatus`, `packCount`,
+  `weatherText`, `biomePosition` 8개에만 `blockHidden=true hidden=true`
+  속성을 추가한다. 함수 본문, 블록 ID/서명, 기존 현지화·도움말을 보존한다.
+- 공개 PREVIEW는 준비 안내, 진단 표시, 알림 언어 3개를 유지한다.
+  COMMAND 400개와 조회 명령, AST/Compiler/Validator/Bridge, Dialogue,
+  FunctionFile, 대형·소형 Registry는 변경하지 않는다.
+- 숨긴 API는 향후 교육용 모드에서 공개 여부를 재검토할 수 있다.
+  기존 MakeCode 프로젝트의 블록 ID를 유지하며 일반 .mcfunction 명령으로
+  변환하지 않는다. 대응 행동팩과 조회 수신기 역시 변경하지 않는다.
+- 공식 PXT 13.2.21/Minecraft target 2.2.14 컴파일, PXT API 표시 검사
+  (PREVIEW 3개 공개/8개 숨김, 기존 COMMAND 400개), 숨긴 8개의 대표
+  JS→Blocks XML 변환 및 전체 KO/JA 현지화 회귀 PASS.
+  실제 편집기 왕복과 브릿지 결과의 실게임 실행은 미검증이다.
+- 다음 인게임 QA(CBX QA/UsedThis)에서 PREVIEW 조회 그룹이 없어지고
+  준비 안내/진단/알림 언어만 남는지, COMMAND 내 대표 조회 결과가 정상
+  표시되는지 확인한다. 기존 프로젝트의 숨겨진 블록 표시와 실제 왕복도
+  확인할 수 있다. PXT 확장 버전 0.0.42, pxt.json, 행동팩 변경 없음.

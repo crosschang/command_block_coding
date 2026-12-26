@@ -83,6 +83,20 @@ DialogueC.file("qa/dialogue", "1.20.80", function () {
     DialogueOne.typed("next", ResourceText.plain("NPC"), ResourceText.plain("Next scene"),
         DialogueOne.openRun(MCFunctionExecuteRun.say("Opened")), DialogueOne.closeNone(),
         DialogueOne.buttonRun(ResourceText.plain("OK"), MCFunctionExecuteRun.say("OK")))
+})
+// Compile/decompile-only compatibility fixture for the 8 hidden Preview blocks.
+// Do not run this fixture in-game: readbacks must be consumed in a later event.
+player.onChat("qa_hidden_preview", function () {
+    let packTicket = Preview.requestPackCount(MCFunctionAST.PackStackType.Server)
+    let weatherTicket = Preview.requestWeather()
+    let biomeTicket = Preview.requestClosestBiome("minecraft:plains")
+    let packResult = Preview.readQuery(packTicket)
+    let weatherResult = Preview.readQuery(weatherTicket)
+    let biomeResult = Preview.readQuery(biomeTicket)
+    player.say(Preview.queryStatus(packResult))
+    player.say(Preview.packCount(packResult))
+    player.say(Preview.weatherText(weatherResult))
+    Command.setblock(Preview.biomePosition(biomeResult), MCFunctionBlockLibrary.fromMakeCodeBlock(DIAMOND_BLOCK))
 })`);
 const opts = {
     fileSystem, sourceFiles, target:{...target.compile,isNative:false,preferredEditor:'blocksprj'},
@@ -96,6 +110,7 @@ require('./registry_id_flyout_regression.cjs').verifyPxtApis(pxtc.getApiInfo(res
 require('./registry_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 require('./command_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 require('./dialogue_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
+require('./preview_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 const dc = pxtc.decompile(result.ast, opts, 'main.ts', true);
 assert(dc.success, JSON.stringify(dc.diagnostics));
 assert.equal(dc.diagnostics.length, 0);
@@ -118,6 +133,7 @@ for (const id of [
     'mcresource_shape_one_scene_typed','mcresource_shape_one_open_execute_run','mcresource_shape_one_close_none',
     'mcresource_shape_one_button_execute_run','mcresource_shape_one_button_command_run'
 ]) assert(xml.includes('type="'+id+'"'),id+' not preserved in block XML');
+require('./preview_navigation_regression.cjs').verifyLegacyXml(xml);
 assert(!xml.includes('type="typescript_statement"'));
 console.log('PASS: official PXT '+target.versions.pxt+' / Minecraft '+target.versions.target+
     ' compiled all extension TS files with 15 representative command calls plus C-shaped and single-block Dialogue fixtures; JS → block XML preserved native values, Registry connection, custom ID and Dialogue block IDs, no diagnostics.');
