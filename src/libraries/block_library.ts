@@ -20,6 +20,7 @@ namespace MCFunctionBlockLibrary {
     //% value.shadow="minecraftBlock"
     export function fromMakeCodeBlock(value: number): MCFunctionFields.BlockValue {
         let result = MCFunctionFields.block(MCFunctionMakeCodeNativePilot.resolve("block", value));
+        result.nativeMakeCodeValue = value;
         result.nativeState = MCFunctionMakeCodeNativePilot.lookupBlockVariant(value);
         result.nativePlacementState = MCFunctionMakeCodeNativePilot.needsPlacementState(value);
         return result;

@@ -79,6 +79,8 @@ namespace MCFunctionFields {
     /** Minimal direct Block ID wrapper; no Registry dependency. */
     export class BlockValue {
         blockId: string;
+        // Preserve the original native block-domain constant for GIVE conversion.
+        nativeMakeCodeValue?: number;
         nativeState?: MCFunctionAST.BlockStateEntry;
         nativePlacementState?: boolean;
 

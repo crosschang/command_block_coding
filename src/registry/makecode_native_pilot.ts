@@ -69,6 +69,52 @@ namespace MCFunctionMakeCodeNativePilot {
         return resolve("item", value);
     }
 
+    function rejectBlockItem(id: string): string {
+        FunctionFile.reportStructureError(
+            "BLOCK_ITEM_UNMAPPED",
+            MCFunctionNotice.text(
+                "지급용 아이템 매핑을 확인할 수 없는 블록: " + id + ". 지급 가능한 아이템 Registry 또는 직접 입력 ID를 사용하세요.",
+                "No supported inventory item mapping for block: " + id + ". Use an item Registry or direct item ID that can be given.",
+                "アイテムへの変換が確認できないブロック: " + id + "。付与可能なアイテムのレジストリまたは直接入力 ID を使ってください。"
+            )
+        );
+        // A nonempty invalid ID prevents accidental omission by optional item sockets.
+        return "[CBX_BLOCK_ITEM_UNMAPPED " + id + "]";
+    }
+
+    // Both explicit block-to-item reporters use one command Registry policy.
+    // The Bedrock ID intersection is a candidate, not an Education runtime guarantee.
+    function resolvePlacedBlockIdAsItem(id: string): string {
+        if (!id) return rejectBlockItem("");
+        if (MCFunctionRegistryLookup.isCustomNamespace(id)) return id;
+        let canonical = id.indexOf(":") < 0 ? "minecraft:" + id : id;
+        if (isExcludedBlockItem(canonical)) return rejectBlockItem(canonical);
+        let alias = lookupPlacedBlockItemAlias(canonical);
+        if (alias) return alias;
+        if (MCFunctionRegistryLookup.isKnownBlock(canonical) && MCFunctionRegistryLookup.isKnownItem(canonical)) return canonical;
+        return rejectBlockItem(canonical);
+    }
+
+    // Resolve in the BLOCK domain, even if an item constant shares its number.
+    export function resolveBlockAsItem(value: number): string {
+        let id = lookup("block", value);
+        if (!id) return rejectBlockItem("MakeCode block " + value);
+        let verified = lookupBlockGiveId(value);
+        if (verified) {
+            if (lookupBlockGiveData(value) != undefined) return blockItemSelectionToken(value);
+            return verified;
+        }
+        return resolvePlacedBlockIdAsItem(id);
+    }
+
+    export function resolveBlockValueAsItem(block: MCFunctionFields.BlockValue): string {
+        if (!block) return rejectBlockItem("");
+        if (block.nativeMakeCodeValue != undefined) return resolveBlockAsItem(block.nativeMakeCodeValue);
+        // An origin-less block-state predicate cannot be converted to item data.
+        if (block.nativeState) return rejectBlockItem(block.blockId);
+        return resolvePlacedBlockIdAsItem(block.blockId);
+    }
+
     export function makeGiveStack(
         itemId: string, amount?: number, data?: number,
         components?: MCFunctionAST.ItemCommandComponents

@@ -1088,6 +1088,8 @@
     "MCFunctionItemLibrary|block": "아이템 ID",
     "MCFunctionItemLibrary.custom|block": "아이템 ID 직접 입력 $itemId",
     "MCFunctionItemLibrary.fromMakeCodeItem|block": "MakeCode 아이템 ID $value",
+    "MCFunctionItemLibrary.fromBlock|block": "블록 ID → 아이템 ID $block",
+    "MCFunctionItemLibrary.fromMakeCodeBlock|block": "MakeCode 블록 ID (지급용) $value",
     "MCFunctionPositionFields.absolute|block": "절대 좌표 X $x Y $y Z $z",
     "MCFunctionPositionFields.local|block": "로컬 좌표 X ^$x Y ^$y Z ^$z",
     "MCFunctionPositionFields.relative|block": "상대 좌표 X ~$x Y ~$y Z ~$z",

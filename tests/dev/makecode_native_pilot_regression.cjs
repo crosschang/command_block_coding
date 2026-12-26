@@ -53,6 +53,7 @@ const files=manifest.files.filter(p=>
      'src/preview/summon_preview.ts','src/blocks/command_adapter.ts','src/fields/value_input.ts',
      'src/fields/selector_field.ts','src/fields/position_field.ts',
      'src/libraries/item_library.ts','src/libraries/block_library.ts','src/libraries/entity_library.ts',
+     'src/libraries/block_library.generated.ts',
      'src/fields/block_state_field.ts','src/fields/item_components_field.ts',
      'src/blocks/c3_execute_blocks.ts','src/blocks/c3_execute_run_blocks.ts','src/blocks/world_search_blocks.ts',
      'src/parser/mcfunction_parser.ts','custom.ts'].includes(p));
@@ -180,6 +181,75 @@ for (const [sym,id,tail] of [
 assert.equal(item('CAMPFIRE_ITEM'),'minecraft:campfire'); // domain takes precedence on overlapping number 720
 assert(item('BANNER').includes('CBX_NATIVE_ID_UNMAPPED')); // block GIVE not proven for this native value
 assert(item('GRANITE').includes('CBX_NATIVE_ID_UNMAPPED')); // no blanket block-as-item fallback
+
+// The two explicit new conversions share the same Registry policy. Verify every
+// native block value AND every Registry block ID; do not confuse this with runtime QA.
+const itemLib=context.MCFunctionItemLibrary, blockLib=context.MCFunctionBlockLibrary;
+const policy=json('registry/source/bedrock/block_item_aliases.json');
+const aliases=new Map(policy.aliases.map(e=>[e.blockId,e.itemId]));
+const excluded=new Set(policy.excluded.map(e=>e.blockId));
+const itemIds=new Set(json('registry/source/bedrock/items.json').entries.map(e=>e.id));
+const blockIds=json('registry/source/bedrock/blocks.json').entries.map(e=>e.id);
+const blockItemId=id=>excluded.has(id)?undefined:aliases.get(id)||(itemIds.has(id)?id:undefined);
+let nativeAccepted=0, nativeRejected=0, registryAccepted=0, registryRejected=0;
+for(const e of data.entries.filter(e=>e.kind==='block')){
+    const selected=itemLib.fromMakeCodeBlock(e.value);
+    assert.equal(itemLib.fromBlock(blockLib.fromMakeCodeBlock(e.value)),selected);
+    const id=e.status==='mapped'?(e.blockGiveId||blockItemId(e.commandId)):undefined;
+    const before=executed.length;
+    C.give(selection,selected);
+    if(id){
+        nativeAccepted++;
+        const expected='give @s '+id+(e.blockGiveData===undefined?'':' 1 '+e.blockGiveData);
+        assert.equal(executed.length,before+1);
+        assert.equal(executed.at(-1),expected);
+        assertRun(Run.giveFull(selection,selected).command,expected);
+    }else{
+        nativeRejected++;
+        assert(selected.includes('CBX_BLOCK_ITEM_UNMAPPED'));
+        assert.equal(executed.length,before);
+        assert(captured.at(-1).includes('ITEM_ID_INVALID'));
+        C.clear(selection,C.clearItem(selected));
+        assert.equal(executed.length,before);
+    }
+}
+for(const id of blockIds){
+    const value=itemLib.fromBlock(blockLib.custom(id));
+    const expected=blockItemId(id);
+    const before=executed.length;
+    C.give(selection,value);
+    if(expected){
+        registryAccepted++;
+        assert.equal(value,expected);
+        assert.equal(executed.length,before+1);
+        assert.equal(executed.at(-1),'give @s '+expected);
+    }else{
+        registryRejected++;
+        assert(value.includes('CBX_BLOCK_ITEM_UNMAPPED'));
+        assert.equal(executed.length,before);
+    }
+}
+assert.deepEqual([nativeAccepted,nativeRejected,registryAccepted,registryRejected],[748,19,1079,156]);
+assert.equal(itemLib.fromBlock(blockLib.standingSign()),'minecraft:oak_sign');
+assert.equal(itemLib.fromBlock(blockLib.standingBanner()),'minecraft:banner');
+assert.equal(itemLib.fromBlock(blockLib.stone()),'minecraft:stone');
+assert.equal(itemLib.fromBlock(blockLib.custom('stone')),'minecraft:stone');
+assert.equal(itemLib.fromBlock(blockLib.custom('lesson:custom')),'lesson:custom');
+assert(itemLib.fromBlock(blockLib.custom('minecraft:bread')).includes('CBX_BLOCK_ITEM_UNMAPPED'));
+assert(itemLib.fromBlock(blockLib.custom('minecraft:water')).includes('CBX_BLOCK_ITEM_UNMAPPED'));
+assert(itemLib.fromBlock(blockLib.custom('minecraft:air')).includes('CBX_BLOCK_ITEM_UNMAPPED'));
+assert(itemLib.fromMakeCodeBlock(999999999).includes('CBX_BLOCK_ITEM_UNMAPPED'));
+assert.equal(itemLib.fromMakeCodeBlock(SYM.CAMPFIRE.value),'minecraft:campfire');
+C.give(selection,itemLib.fromMakeCodeBlock(SYM.BED.value),undefined,C.giveData(14));
+assert.equal(executed.at(-1),'give @s minecraft:bed 1 14');
+C.give(selection,itemLib.fromMakeCodeBlock(SYM.BANNER.value),undefined,C.giveData(15));
+assert.equal(executed.at(-1),'give @s minecraft:banner 1 15');
+const nativeMushroom=itemLib.fromBlock(block('MUSHROOM14'));
+C.give(selection,nativeMushroom,undefined,C.giveData(0));
+assert.equal(executed.at(-1),'give @s minecraft:brown_mushroom_block 1 0');
+assert.deepEqual(captured.at(-1),['NATIVE_ITEM_DATA_OVERRIDE']);
+console.log('PASS: native block to item '+nativeAccepted+' mapped / '+nativeRejected+
+    ' rejected; Registry block to item '+registryAccepted+' mapped / '+registryRejected+' rejected (mocked).');
 
 for (const [sym,id,tail] of [
     ['BANNER','standing_banner',''],['MUSHROOM0','brown_mushroom_block',''],

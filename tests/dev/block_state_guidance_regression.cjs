@@ -118,4 +118,19 @@ assert(chat.join(' ').includes('許容値'));
 assert.equal(D.countFunctionLevel('guidanceqa',V.ValidationLevel.Warning),1);
 assert.equal(D.countFunctionLevel('guidanceqa',V.ValidationLevel.Error),1);
 assert.equal(N.diagnosticText('fallback'),'fallback');
+// The standalone direct-command path previously filtered these native conflicts
+// out even though Validator and FunctionFile diagnostics retained them.
+const stack=A.createItemStack('minecraft:bed',2,0);
+stack.nativeSelectionData=14;
+const itemOverride=issue(V.validateItemStack(stack),'NATIVE_ITEM_DATA_OVERRIDE',V.ValidationLevel.Warning);
+const conflict=st(num('huge_mushroom_bits',0));
+conflict.nativeSelectionConflict=num('huge_mushroom_bits',14);
+const blockOverride=issue(V.validateBlockStates(conflict,'minecraft:brown_mushroom_block'),
+    'NATIVE_BLOCK_STATE_OVERRIDE',V.ValidationLevel.Warning);
+N.setLanguage(N.Language.Korean); D.refreshNoticeLanguage(); chat.length=0;
+D.showStandaloneBlockStateWarnings([itemOverride,blockOverride]);
+assert(chat.join(' ').includes('NATIVE_ITEM_DATA_OVERRIDE'));
+assert(chat.join(' ').includes('NATIVE_BLOCK_STATE_OVERRIDE'));
+n=chat.length; D.showStandaloneBlockStateWarnings([itemOverride,blockOverride]); assert.equal(chat.length,n);
+console.log('PASS: direct native item/state override warnings and repeat suppression.');
 console.log('PASS: '+catalog.length+' states / '+values+' values / '+relationships+' relationships; '+routes.length+' command routes; custom and localized diagnostic cases.');

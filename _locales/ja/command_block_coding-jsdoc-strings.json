@@ -512,6 +512,8 @@
     "MCFunctionItemComponents.lockInSlot": "アイテムを現在のインベントリスロットに固定する属性を追加します。",
     "MCFunctionItemLibrary.custom": "対応するコマンドの入力欄用にアイテム ID を直接指定します。ゲームまたは有効なパックが対応する ID を入力してください。",
     "MCFunctionItemLibrary.fromMakeCodeItem": "MakeCode 標準のアイテム選択値を変換します。GIVE ではベッドの色、空の位置表示地図の data、検証済みのブロックアイテムを保持します。他のコマンドではレジストリ/直接入力 ID と必要な data を使用してください。未登録値は拒否します。",
+    "MCFunctionItemLibrary.fromBlock": "ブロックのレジストリ・直接入力・標準 MakeCode ブロックをインベントリのアイテム ID に変換します。カスタム名前空間は保持し、未対応の設置専用ブロックは拒否します。ブロック状態を data に自動変換しません。",
+    "MCFunctionItemLibrary.fromMakeCodeBlock": "GIVE 用の標準 MakeCode ブロック選択です。検証済みの種類のアイテム data を保持します。同一の Bedrock アイテム ID と別名は Education の検証候補です。ベッド・旗の色は GIVE の data で指定してください。",
     "MCFunctionMusicLibrary.custom": "対応するコマンドの入力欄用に楽曲 ID を直接指定します。ゲームまたは有効なパックが対応する ID を入力してください。",
     "MCFunctionParticleLibrary.custom": "対応するコマンドの入力欄用にパーティクル ID を直接指定します。ゲームまたは有効なパックが対応する ID を入力してください。",
     "MCFunctionPositionFields.absolute": "ワールド内の固定 X・Y・Z 座標を使用します。",

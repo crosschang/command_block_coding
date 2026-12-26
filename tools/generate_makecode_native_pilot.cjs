@@ -15,6 +15,20 @@ const registry = {};
 for (const [kind,file] of Object.entries({item:'items',block:'blocks',animal:'entities',monster:'entities'})) {
     registry[kind] = new Set(read('registry/source/bedrock/'+file+'.json').entries.map(e=>e.id));
 }
+// Shared placed-block-to-inventory aliases; do not infer them from strings or state bits.
+const blockItems = read('registry/source/bedrock/block_item_aliases.json');
+assert.equal(blockItems.schemaVersion, 1);
+const aliasSources = new Set();
+for (const e of blockItems.aliases) {
+    assert(registry.block.has(e.blockId), 'Unknown block alias source: ' + e.blockId);
+    assert(registry.item.has(e.itemId), 'Unknown item alias target: ' + e.itemId);
+    assert(e.basis && !aliasSources.has(e.blockId));
+    aliasSources.add(e.blockId);
+}
+for (const e of blockItems.excluded) {
+    assert(registry.block.has(e.blockId) && e.basis && !aliasSources.has(e.blockId));
+    aliasSources.add(e.blockId);
+}
 const seen = new Set(), symbols = new Set();
 for (const e of data.entries) {
     assert(Object.hasOwn(kinds,e.kind));
@@ -125,7 +139,13 @@ lines.push('        return '+(required.map(e=>'value === '+e.value).join(' || ')
     '    }', '    export function pendingReason(kind: string, value: number): string {');
 for (const e of data.entries.filter(e=>e.pendingReason))
     lines.push('        if (kind === '+JSON.stringify(e.kind)+' && value === '+e.value+') return '+JSON.stringify(e.pendingReason)+';');
-lines.push('        return "";','    }','}','');
+lines.push('        return "";', '    }', '    export function lookupPlacedBlockItemAlias(id: string): string {');
+for (const e of blockItems.aliases)
+    lines.push('        if (id === '+JSON.stringify(e.blockId)+') return '+JSON.stringify(e.itemId)+';');
+lines.push('        return "";', '    }', '    export function isExcludedBlockItem(id: string): boolean {');
+for (const e of blockItems.excluded)
+    lines.push('        if (id === '+JSON.stringify(e.blockId)+') return true;');
+lines.push('        return false;', '    }','}','');
 const contents=lines.join('\n'),dest=path.join(root,output);
 if(process.argv.includes('--check'))assert.equal(fs.readFileSync(dest,'utf8'),contents,output+' out of date');
 else fs.writeFileSync(dest,contents);

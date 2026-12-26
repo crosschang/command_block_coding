@@ -522,6 +522,8 @@
     "MCFunctionItemComponents.lockInSlot": "아이템을 현재 인벤토리 슬롯에 고정하는 속성을 추가합니다.",
     "MCFunctionItemLibrary.custom": "해당 명령의 입력 칸에 사용할 아이템 ID를 직접 지정합니다. 게임이나 활성 팩이 지원하는 ID를 입력하세요.",
     "MCFunctionItemLibrary.fromMakeCodeItem": "MakeCode 기본 아이템 선택값을 변환합니다. GIVE에서는 침대 색상·빈 위치 표시 지도 data 및 검증된 블록 아이템 선택을 보존합니다. 다른 명령에서는 Registry/직접 입력 ID와 필요한 data를 사용하세요. 미등록 선택값은 거부합니다.",
+    "MCFunctionItemLibrary.fromBlock": "블록 Registry·직접 입력·기본 MakeCode 블록을 인벤토리 아이템 ID로 변환합니다. 커스텀 네임스페이스는 유지하고, 매핑되지 않은 설치 전용 블록은 거부합니다. 블록 상태를 data로 자동 변환하지 않습니다.",
+    "MCFunctionItemLibrary.fromMakeCodeBlock": "GIVE용 MakeCode 기본 블록 선택기입니다. 검증된 변형의 아이템 data는 보존합니다. 동일 Bedrock 아이템 ID와 별칭은 Education 검증 후보입니다. 침대·현수막 색상은 GIVE data로 지정하세요.",
     "MCFunctionMusicLibrary.custom": "해당 명령의 입력 칸에 사용할 음악 트랙 ID를 직접 지정합니다. 게임이나 활성 팩이 지원하는 ID를 입력하세요.",
     "MCFunctionParticleLibrary.custom": "해당 명령의 입력 칸에 사용할 입자 효과 ID를 직접 지정합니다. 게임이나 활성 팩이 지원하는 ID를 입력하세요.",
     "MCFunctionPositionFields.absolute": "월드의 고정 X, Y, Z 좌표를 사용합니다.",

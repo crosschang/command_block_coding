@@ -1398,4 +1398,43 @@ namespace MCFunctionMakeCodeNativePilot {
         if (kind === "item" && value === 721247) return "legacy_dye";
         return "";
     }
+    export function lookupPlacedBlockItemAlias(id: string): string {
+        if (id === "minecraft:acacia_standing_sign") return "minecraft:acacia_sign";
+        if (id === "minecraft:acacia_wall_sign") return "minecraft:acacia_sign";
+        if (id === "minecraft:bamboo_standing_sign") return "minecraft:bamboo_sign";
+        if (id === "minecraft:bamboo_wall_sign") return "minecraft:bamboo_sign";
+        if (id === "minecraft:birch_standing_sign") return "minecraft:birch_sign";
+        if (id === "minecraft:birch_wall_sign") return "minecraft:birch_sign";
+        if (id === "minecraft:cherry_standing_sign") return "minecraft:cherry_sign";
+        if (id === "minecraft:cherry_wall_sign") return "minecraft:cherry_sign";
+        if (id === "minecraft:crimson_standing_sign") return "minecraft:crimson_sign";
+        if (id === "minecraft:crimson_wall_sign") return "minecraft:crimson_sign";
+        if (id === "minecraft:darkoak_standing_sign") return "minecraft:dark_oak_sign";
+        if (id === "minecraft:darkoak_wall_sign") return "minecraft:dark_oak_sign";
+        if (id === "minecraft:jungle_standing_sign") return "minecraft:jungle_sign";
+        if (id === "minecraft:jungle_wall_sign") return "minecraft:jungle_sign";
+        if (id === "minecraft:mangrove_standing_sign") return "minecraft:mangrove_sign";
+        if (id === "minecraft:mangrove_wall_sign") return "minecraft:mangrove_sign";
+        if (id === "minecraft:pale_oak_standing_sign") return "minecraft:pale_oak_sign";
+        if (id === "minecraft:pale_oak_wall_sign") return "minecraft:pale_oak_sign";
+        if (id === "minecraft:powered_comparator") return "minecraft:comparator";
+        if (id === "minecraft:powered_repeater") return "minecraft:repeater";
+        if (id === "minecraft:redstone_wire") return "minecraft:redstone";
+        if (id === "minecraft:reeds") return "minecraft:sugar_cane";
+        if (id === "minecraft:spruce_standing_sign") return "minecraft:spruce_sign";
+        if (id === "minecraft:spruce_wall_sign") return "minecraft:spruce_sign";
+        if (id === "minecraft:standing_banner") return "minecraft:banner";
+        if (id === "minecraft:standing_sign") return "minecraft:oak_sign";
+        if (id === "minecraft:unpowered_comparator") return "minecraft:comparator";
+        if (id === "minecraft:unpowered_repeater") return "minecraft:repeater";
+        if (id === "minecraft:wall_banner") return "minecraft:banner";
+        if (id === "minecraft:wall_sign") return "minecraft:oak_sign";
+        if (id === "minecraft:warped_standing_sign") return "minecraft:warped_sign";
+        if (id === "minecraft:warped_wall_sign") return "minecraft:warped_sign";
+        return "";
+    }
+    export function isExcludedBlockItem(id: string): boolean {
+        if (id === "minecraft:air") return true;
+        return false;
+    }
 }

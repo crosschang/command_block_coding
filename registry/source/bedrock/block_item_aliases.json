@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "platform": "bedrock",
+  "basis": [
+    "registry/source/bedrock/blocks.json",
+    "registry/source/bedrock/items.json",
+    "registry/source/makecode/native_ids_2.2.14.json",
+    "docs/MAKECODE_NATIVE_ID_CATALOG_KO.md §10–11"
+  ],
+  "notes": [
+    "Explicit aliases are inventory forms, not a guarantee of Education GIVE success.",
+    "Other block IDs use exact membership in both Registries as candidates, never inferred state/data.",
+    "Custom namespaces remain pass-through; direct text/item Registry inputs are unchanged.",
+    "Air is not a grantable inventory stack; do not map it through this conversion."
+  ],
+  "aliases": [
+    {
+      "blockId": "minecraft:acacia_standing_sign",
+      "itemId": "minecraft:acacia_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:acacia_wall_sign",
+      "itemId": "minecraft:acacia_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:bamboo_standing_sign",
+      "itemId": "minecraft:bamboo_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:bamboo_wall_sign",
+      "itemId": "minecraft:bamboo_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:birch_standing_sign",
+      "itemId": "minecraft:birch_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:birch_wall_sign",
+      "itemId": "minecraft:birch_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:cherry_standing_sign",
+      "itemId": "minecraft:cherry_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:cherry_wall_sign",
+      "itemId": "minecraft:cherry_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:crimson_standing_sign",
+      "itemId": "minecraft:crimson_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:crimson_wall_sign",
+      "itemId": "minecraft:crimson_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:darkoak_standing_sign",
+      "itemId": "minecraft:dark_oak_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:darkoak_wall_sign",
+      "itemId": "minecraft:dark_oak_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:jungle_standing_sign",
+      "itemId": "minecraft:jungle_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:jungle_wall_sign",
+      "itemId": "minecraft:jungle_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:mangrove_standing_sign",
+      "itemId": "minecraft:mangrove_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:mangrove_wall_sign",
+      "itemId": "minecraft:mangrove_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:pale_oak_standing_sign",
+      "itemId": "minecraft:pale_oak_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:pale_oak_wall_sign",
+      "itemId": "minecraft:pale_oak_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:powered_comparator",
+      "itemId": "minecraft:comparator",
+      "basis": "Canonical Bedrock block/item Registry names for placed and inventory forms; Education extension route and exact version support require QA."
+    },
+    {
+      "blockId": "minecraft:powered_repeater",
+      "itemId": "minecraft:repeater",
+      "basis": "Canonical Bedrock block/item Registry names for placed and inventory forms; Education extension route and exact version support require QA."
+    },
+    {
+      "blockId": "minecraft:redstone_wire",
+      "itemId": "minecraft:redstone",
+      "basis": "Canonical Bedrock block/item Registry names for placed and inventory forms; Education extension route and exact version support require QA."
+    },
+    {
+      "blockId": "minecraft:reeds",
+      "itemId": "minecraft:sugar_cane",
+      "basis": "Canonical Bedrock block/item Registry names for placed and inventory forms; Education extension route and exact version support require QA."
+    },
+    {
+      "blockId": "minecraft:spruce_standing_sign",
+      "itemId": "minecraft:spruce_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:spruce_wall_sign",
+      "itemId": "minecraft:spruce_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:standing_banner",
+      "itemId": "minecraft:banner",
+      "basis": "Education banner GIVE data 0–15 and floor/wall SETBLOCK QA recorded in MAKECODE_NATIVE_ID_CATALOG_KO.md §10; extension route not yet tested."
+    },
+    {
+      "blockId": "minecraft:standing_sign",
+      "itemId": "minecraft:oak_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:unpowered_comparator",
+      "itemId": "minecraft:comparator",
+      "basis": "Canonical Bedrock block/item Registry names for placed and inventory forms; Education extension route and exact version support require QA."
+    },
+    {
+      "blockId": "minecraft:unpowered_repeater",
+      "itemId": "minecraft:repeater",
+      "basis": "Canonical Bedrock block/item Registry names for placed and inventory forms; Education extension route and exact version support require QA."
+    },
+    {
+      "blockId": "minecraft:wall_banner",
+      "itemId": "minecraft:banner",
+      "basis": "Education banner GIVE data 0–15 and floor/wall SETBLOCK QA recorded in MAKECODE_NATIVE_ID_CATALOG_KO.md §10; extension route not yet tested."
+    },
+    {
+      "blockId": "minecraft:wall_sign",
+      "itemId": "minecraft:oak_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:warped_standing_sign",
+      "itemId": "minecraft:warped_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    },
+    {
+      "blockId": "minecraft:warped_wall_sign",
+      "itemId": "minecraft:warped_sign",
+      "basis": "Canonical Bedrock block/item Registry names; sign item and placed floor/wall forms; Education cross-version and extension route verification required."
+    }
+  ],
+  "excluded": [
+    {
+      "blockId": "minecraft:air",
+      "basis": "Air denotes absence of a block, not an inventory item stack."
+    }
+  ]
+}

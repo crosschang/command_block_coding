@@ -461,7 +461,8 @@ namespace MCFunctionDiagnostics {
     /** Use the same bounded, literal-safe display path for direct block-state errors. */
     export function showStandaloneBlockStateIssue(issue: MCFunctionValidator.ValidationIssue): boolean {
         if (issue.code != "BLOCK_STATE_TYPE_MISMATCH" && issue.code != "BLOCK_STATE_VALUE_INVALID" &&
-            issue.code != "BLOCK_STATE_NOT_APPLICABLE" && issue.code != "BLOCK_STATE_UNKNOWN") return false;
+            issue.code != "BLOCK_STATE_NOT_APPLICABLE" && issue.code != "BLOCK_STATE_UNKNOWN" &&
+            issue.code != "NATIVE_ITEM_DATA_OVERRIDE" && issue.code != "NATIVE_BLOCK_STATE_OVERRIDE") return false;
 
         if (issue.level == MCFunctionValidator.ValidationLevel.Warning) {
             let identity = issue.code + ": " + issue.message;

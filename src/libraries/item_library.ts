@@ -13,6 +13,15 @@ namespace MCFunctionItemLibrary {
         return itemId;
     }
 
+    /** Converts a block Registry, direct block ID or native block reporter to its inventory item ID. Custom namespaces are preserved. Unmapped placed-only blocks are rejected; block states are not automatically converted to data. */
+    //% group="Direct Input" weight=90
+    //% blockId=mcfunction_item_from_block_id
+    //% block="block ID to item ID $block"
+    //% block.shadow="mcfunction_block_custom_id"
+    export function fromBlock(block: MCFunctionFields.BlockValue): string {
+        return MCFunctionMakeCodeNativePilot.resolveBlockValueAsItem(block);
+    }
+
     /** Converts a native MakeCode item selection. GIVE preserves bed colours, locator-map data and verified block-as-item selections; for other commands use a direct or Registry ID with explicit data. Unmapped selections are rejected. */
     //% group="MakeCode" weight=100
     //% blockId=mcfunction_native_item_id
@@ -20,5 +29,14 @@ namespace MCFunctionItemLibrary {
     //% value.shadow="minecraftItem"
     export function fromMakeCodeItem(value: number): string {
         return MCFunctionMakeCodeNativePilot.resolveItem(value);
+    }
+
+    /** Selects a native MakeCode block for GIVE using the original block picker. Verified variants retain their item data; matching Bedrock item IDs and explicit aliases are candidates requiring Education QA. Use GIVE data for bed/banner colour. */
+    //% group="MakeCode" weight=90
+    //% blockId=mcfunction_native_block_item_id
+    //% block="MakeCode block ID (item) $value"
+    //% value.shadow="minecraftBlock"
+    export function fromMakeCodeBlock(value: number): string {
+        return MCFunctionMakeCodeNativePilot.resolveBlockAsItem(value);
     }
 }

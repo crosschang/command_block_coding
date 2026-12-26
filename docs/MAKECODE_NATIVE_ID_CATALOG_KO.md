@@ -368,3 +368,48 @@ G08/S04의 대체 후보 성공, G06/S02의 명시값 성공은 최초 FAIL/MIXE
 - 모든 SETBLOCK은 바닐라 setblock 한 명령, 기존 처리 모드 유지. 침대의 색상은 SETBLOCK 상태로 표현하지 않고 INFO/도움말로 제한을 안내한다. 벽면 표지판/현수막으로 자동 치환하지 않는다.
 - 기존 4개 공개 API, AST의 실제 의미 구조, 기존 직접 입력/Registry 및 Custom ID는 보존한다. PXT 버전 0.0.40, 행동팩, 파일 가져오기/내보내기 구현 상태는 변경하지 않는다.
 - 신규 확장 경유 UI/실게임 QA: **대기**. 사용자 승인/준비 전 게임 실행하지 않는다.
+
+## 15. 이미지 선택기 실제 후보 및 블록 → 아이템 변환 (2026-12-26)
+
+기준: 공식 Minecraft MakeCode 2.2.14 target SHA 검증 + PXT 13.2.21. 저장소 기준은 사용자 버전 변경 0.0.41 (`29f53915f669f12fb5bd9617779b97218504836d`). PXT 버전과 행동팩은 변경하지 않는다.
+
+### 15.1 공식 선택기 표시 범위와 이전 QA
+
+`pxt.blocks.getGridPickerDropdownValues`를 공식 PXT에서 실행해 후보 목록을 직접 대조했다. 1,241개 공개/숨김 숫자 상수와 실제 선택 목록은 동일하지 않다.
+
+| 종류 | 전체 상수 | 선택 후보 | 숨김 |
+|---|---:|---:|---:|
+| Item | 386 | 353 | 33 |
+| Block | 767 | 767 | 0 |
+| AnimalMob | 46 | 45 | 1 |
+| MonsterMob | 42 | 42 | 0 |
+| 합계 | 1241 | 1207 | 34 |
+
+Item의 침대 16종은 `blockHidden=1`이며 실제 후보에서 제외된다. Item의 첫 후보는 `Item.IronShovel`이고 Block.Bed는 후보에 포함된다. 이는 사용자 제공 Skydive QA의 JS 변환 시 철 삽 이미지 관찰과 일치하는 정적 근거이나, 렌더링 자체를 여기서 재현한 것은 아니다. AnimalMob.ZombieHorse도 숨김이다. Item/Block은 같은 inventory catalog를 사용하더라도 서로 다른 enum으로 후보가 생성되고, Animal/Monster도 마찬가지다. 숨김 상수는 코드에서 지원할 수 있으므로 기존 매핑을 삭제하지 않는다.
+
+사용자 제공 Skydive 결과 요약: 확장 0.0.41 반영은 사용자 확인(SHA 독립 확인 없음); G01/G03/G05 지급 PASS, G07 갈색 버섯 블록 지급/data 14 미확인 MIXED, G10 data 0 흰 침대 2개/경고 미관찰 MIXED, S02 bits 14 PASS, JS↔Blocks 값 보존/침대 삽 아이콘 MIXED. 확정 FAIL 없음. 나머지 사례, 명시 상태 덮어쓰기 및 EXECUTE/RUN 미검증. 사용자 보고상 원복 완료. 이 기록은 스크린샷에 근거하며 상세 실행 기록이 없어 범위를 확대하지 않는다.
+
+### 15.2 두 변환 Reporter와 공통 정책
+
+- Item ID → MakeCode에 `MCFunctionItemLibrary.fromMakeCodeBlock(value: number): string` (`mcfunction_native_block_item_id`, 기존 `minecraftBlock` shadow 재사용).
+- Item ID → Direct Input에 `MCFunctionItemLibrary.fromBlock(block: MCFunctionFields.BlockValue): string` (`mcfunction_item_from_block_id`, 기존 `mcfunction_block_custom_id` shadow). 블록 Registry/직접 입력/기존 MakeCode 블록 ID를 연결할 수 있다.
+- 기존 네 선택기, 기존 아이템/블록 Registry Reporter, GIVE 문자열 소켓, BlockValue 기반 SETBLOCK, 직접 아이템 문자열, 그룹 순서를 보존한다. 기존 Item 선택기의 7개 검증된 블록 fallback도 유지한다. 새 MakeCode 블록 선택은 항상 Block enum 도메인으로 해석한다.
+- `BlockValue.nativeMakeCodeValue`는 편집 어댑터용 원본 숫자를 보존한다. 기존 AST/Compiler의 실제 명령 의미·상태는 바꾸지 않는다. MUSHROOM14는 기존 GIVE data 14 경로를 재사용하고 명시 data가 우선한다. 상태를 임의로 data로 변환하지 않는다. 침대/현수막은 일반 지급 ID + 명시 data 색상을 사용한다.
+- `registry/source/bedrock/block_item_aliases.json`: 동일 ID가 아니라 별도의 지급 ID가 필요한 32개의 명시적 별칭, 공기 1개 제외. 두 Bedrock Registry의 ID 일치와 별칭 검증을 generator에서 확인하고 기존 generated TS에 생성한다. 예: 바닥/벽 표지판 → 해당 목재 sign, 현수막 → banner, 레드스톤 배선 → redstone, 사탕수수 → sugar_cane, 중계기/비교기 → inventory ID. Education에서 실제로 지급 가능한지는 사례별 검증 필요. 성장 작물, 레거시 반 블록, 유체 등 미확인 ID는 추측하지 않는다.
+- 동일 ID가 두 Registry에 있는 경우 지급 후보로 처리한다. 공기 제외, 미매핑은 지역화된 `BLOCK_ITEM_UNMAPPED`와 nonempty invalid token으로 거부(선택적 CLEAR 전체 삭제 방지). Custom Namespace는 그대로 전달하고 기존 Validator의 문법 검사 및 Custom INFO를 따른다. 직접 아이템 문자열은 기존대로 허용.
+- 기존 Validator에는 충돌 WARNING이 있었으나 직접 명령의 출력 허용 목록에 두 코드가 없어 표시되지 않았다. `NATIVE_ITEM_DATA_OVERRIDE` 및 `NATIVE_BLOCK_STATE_OVERRIDE`를 기존 bounded/중복 억제 진단 출력 경로에 추가. FunctionFile의 기존 상세 진단 경로 및 컴파일 결과는 변경하지 않는다.
+
+| 범위 | 후보 명령 생성 (모의) | 미매핑/제외 (모의) |
+|---|---:|---:|
+| MakeCode 블록 767개 | 748 (동일 ID 731, 별칭 17; 7개의 검증 변형은 동일 ID에 포함) | 19 (기존 미매핑 3 + 지급 미확인 15 + 공기 1) |
+| 기존 블록 Registry 1235개 | 1079 (동일 ID 1047, 별칭 32) | 156 (지급 미확인 155 + 공기 1) |
+
+위 분류의 **후보는 Bedrock Registry/기존 근거 대조 및 모의 명령 생성 성공이지 Education 실게임 PASS가 아니다.** 전체 기존 상수 매핑 1,235개 및 6개 보류 집계도 그대로다.
+
+### 15.3 검증
+
+- 공식 target SHA-256 및 PXT 옵션 목록 함수: 1,207 후보, 숨김 상수 확인.
+- 기존 1,235개 및 기존 변형·RUN 경로 회귀 + 신규 MakeCode 블록 767개/Registry 1,235개 전수 모의 검증 PASS, 미매핑 차단/직접 입력·Custom Namespace/실제 생성 문자열 확인.
+- 공식 PXT 13.2.21 전체 등록 TS + 12개 예시 컴파일, JS→Blocks XML에서 원래 상수·새 두 Reporter·기존 Registry 연결·Custom ID 보존, 진단 0. 실제 에디터 왕복/게임 실행은 미검증.
+- 블록 상태/직접 WARNING 출력·중복 억제, 한국어/일본어 블록 및 도움말, Registry 레이블 회귀 PASS.
+- 인게임 QA 대기. 사용자 버전 변경·릴리즈·행동팩은 건드리지 않는다. 기존 `CBX QA` / `UsedThis`에서 최신 소스 반영을 확인하고 침대 Block.Bed + 명시 data, 표지판·현수막 두 경로, MUSHROOM14, 공기 미매핑, Custom ID(실행 제외 또는 존재 확인), 명시 data/state 경고, EXECUTE/RUN을 대표 케이스로 비교한다.

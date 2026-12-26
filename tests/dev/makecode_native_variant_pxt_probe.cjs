@@ -19,6 +19,30 @@ assert.equal(JSON.parse(fs.readFileSync(pxtPackage, 'utf8')).version, target.ver
 require(path.join(path.dirname(pxtPackage), 'built/pxt.js'));
 const {pxt, pxtc} = global;
 pxt.setAppTarget(target);
+// The official UI option generator excludes blockHidden enums, even when the
+// compiler/decompiler accepts their underlying constant. The target bundles
+// compact symbols without qName/namespace/name; restore those fields just as PXT does.
+const pickerApis = target.apiInfo['libs/core'].apis;
+for (const [qName, symbol] of Object.entries(pickerApis.byQName)) {
+    const i=qName.lastIndexOf('.');
+    symbol.qName=qName;
+    symbol.namespace=i<0?'':qName.slice(0,i);
+    symbol.name=qName.slice(i+1);
+}
+for (const [kind, qName, expected] of [
+    ['item','blocks.item',353], ['block','blocks.block',767],
+    ['animal','mobs.animal',45], ['monster','mobs.monster',42]
+]) {
+    const param=pxt.blocks.compileInfo(pickerApis.byQName[qName]).parameters[0];
+    const options=pxt.blocks.getGridPickerDropdownValues(pickerApis,param).map(s=>s.qName);
+    assert.equal(options.length,expected);
+    assert.deepEqual(new Set(options),new Set(catalog.entries.filter(e=>e.kind===kind&&!e.hidden).map(e=>e.enumMember)));
+    if(kind==='item'){
+        assert.equal(options[0],'Item.IronShovel');
+        assert(!options.includes('Item.Bed')&&!options.includes('Item.RedBed'));
+    } else if(kind==='block') assert(options.includes('Block.Bed'));
+}
+console.log('PASS: official visible picker counts 353 items / 767 blocks / 45 animals / 42 monsters; item bed variants hidden.');
 const fileSystem = {}, sourceFiles = [];
 const add = (f, text) => { assert.equal(typeof text, 'string', f); fileSystem[f] = text; sourceFiles.push(f); };
 // Match the target's core + builder dependencies (builder requires shapes).
@@ -38,6 +62,11 @@ add('main.ts', `player.onChat("qa", function () {
     Command.setblock(MCFunctionPositionFields.absolute(1, 64, 2), MCFunctionBlockLibrary.fromMakeCodeBlock(MUSHROOM14))
     Command.setblock(MCFunctionPositionFields.absolute(1, 64, 2), MCFunctionBlockLibrary.fromMakeCodeBlock(TALLGRASS))
     Command.setblock(MCFunctionPositionFields.absolute(1, 64, 2), MCFunctionBlockLibrary.fromMakeCodeBlock(BANNER))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromMakeCodeBlock(BED), Command.giveCount(1), Command.giveData(14))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromMakeCodeBlock(DIAMOND_BLOCK))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.standingSign()))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.fromMakeCodeBlock(MUSHROOM14)))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.custom("lesson:custom")))
 })`);
 const opts = {
     fileSystem, sourceFiles, target:{...target.compile,isNative:false,preferredEditor:'blocksprj'},
@@ -51,13 +80,18 @@ const dc = pxtc.decompile(result.ast, opts, 'main.ts', true);
 assert(dc.success, JSON.stringify(dc.diagnostics));
 assert.equal(dc.diagnostics.length, 0);
 const xml = dc.outfiles['main.blocks'];
-for (const value of ['Item.RedBed','Item.Bed','Item.EmptyLocatorMap','Block.Mushroom14','Block.Tallgrass','Block.Banner'])
+if (process.env.CBX_PROBE_XML) fs.writeFileSync(process.env.CBX_PROBE_XML, xml);
+for (const value of ['Item.RedBed','Item.Bed','Item.EmptyLocatorMap','Block.Mushroom14','Block.Tallgrass','Block.Banner','Block.Bed','Block.DiamondBlock'])
     assert(xml.includes('>'+value+'</field>'), value+' not preserved in block XML');
 assert(xml.includes('type="mcfunction_native_item_id"'));
 assert(xml.includes('type="mcfunction_native_block_id"'));
 assert(xml.includes('type="minecraftBlock"')); // block value nested in the unchanged item numeric socket
 assert(xml.includes('type="minecraftItem"'));
+assert(xml.includes('type="mcfunction_native_block_item_id"'));
+assert(xml.includes('type="mcfunction_item_from_block_id"'));
+assert(xml.includes('type="mcfunction_block_registry_minecraft_standing_sign"'));
+assert(xml.includes('lesson&#58;custom') || xml.includes('lesson:custom'));
 assert(!xml.includes('type="typescript_statement"'));
 console.log('PASS: official PXT '+target.versions.pxt+' / Minecraft '+target.versions.target+
-    ' compiled all extension TS files with 7 representative calls; JS → block XML preserved native values, no diagnostics.');
+    ' compiled all extension TS files with 12 representative calls; JS → block XML preserved native values, Registry connection and custom ID, no diagnostics.');
 console.log('Not a live editor round trip or Minecraft runtime test.');
