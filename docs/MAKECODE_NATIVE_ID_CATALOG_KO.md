@@ -270,3 +270,63 @@ MakeCode **블록** 상수 `BED`(26)는 이미 `minecraft:bed`로 매핑돼 있�
 - 벽면형 `minecraft:wall_banner`, `minecraft:wall_sign`은 기존 별도 Registry 항목으로 유지한다. 상태 생략을 허용하는 바닐라 문법과 사용자가 입력한 유효한 상태를 보존한다. 자동으로 방향 3을 삽입하지 않는다. 상태 생략 시 벽에 맞지 않는 방향이나 설치 직후 탈락 가능성이 있음을 도움말로 설명하고, 적절한 수평 `facing_direction` 및 지지대를 지정하도록 안내한다. 경고 구현 여부와 표시 범위는 후속 작업에서 검토하며 명령 실행을 차단하지 않는다.
 - 상태 생략과 명시적 상태는 AST/Compiler에서 기존 의미대로 유지한다. 바닥·벽 설치의 자동 ID 변경, CLONE·STRUCTURE 변환, 행동팩 의존성 추가는 하지 않는다.
 - 이번 문서는 바닐라 게임 채팅과 기본 MakeCode API의 실게임 결과를 기록한다. CBX 확장 맵핑 구현·Preview·컴파일·실행은 별도 검증 대상이다. 기존 1,211/1,241 매핑 및 보류 30개에 변동은 없다. 근거 확보 18개, SETBLOCK 대상 제외 3개, 추가 조사 9개를 유지한다.
+
+## 12. 나머지 9개 공식 자료 조사 (2026-12-26)
+
+현재 Extension 0.0.40 및 MakeCode target 2.2.14의 [상수 원본](../registry/source/makecode/native_ids_2.2.14.json)과 [블록 상태 Registry](../src/registry/block_state_registry.generated.ts)를 대조했다. 아래는 **공식 Bedrock 자료 기반 후보**이며 Education 26.34에서의 명령 및 기본 MakeCode 설치·지급은 아직 미검증이다. 기존 pending 9행과 매핑 1,211개는 유지한다. 모든 종류에 숫자 데이터 분해 또는 별칭 허용을 일괄 적용하지 않는다.
+
+| MakeCode 상수 | 값 | 현대 명령 ID 후보 | 필요한 상태 | 근거 |
+|---|---:|---|---|---|
+| `ROSE_RED` | 65887 | `minecraft:red_dye` | — | 레거시 dye data 1 → 현대 빨간색 염료 |
+| `CACTUS_GREEN` | 131423 | `minecraft:green_dye` | — | 레거시 dye data 2 → 현대 초록색 염료 |
+| `DANDELION_YELLOW` | 721247 | `minecraft:yellow_dye` | — | 레거시 dye data 11 → 현대 노란색 염료 |
+| `CLOWNFISH` | 461 | `minecraft:tropical_fish` | — | 공식 직렬화 이름 item.clownfish → 열대어 |
+| `MUSHROOM0` | 99 | `minecraft:brown_mushroom_block` | `huge_mushroom_bits=0` | 레거시 aux 대응 |
+| `MUSHROOM14` | 917603 | `minecraft:brown_mushroom_block` | `huge_mushroom_bits=14` | 레거시 aux 대응 |
+| `MUSHROOM15` | 983139 | `minecraft:mushroom_stem` | `huge_mushroom_bits=15` | 줄기 분리 후 현대 ID 대응 |
+| `TALLGRASS` | 65567 | `minecraft:short_grass` | — | 레거시 tallgrass:1과 현대 잔디 ID 대응 |
+| `STONECUTTER` | 245 | `minecraft:stonecutter_block (비교 후보)` | 미확인 | 구형 stonecutter와 별도 ID였으므로 동등성 미확인 |
+
+### 12.1. 레거시 아이템 4개
+
+[Mojang 1.20.80.5](https://github.com/Mojang/bedrock-samples/tree/v1.20.80.5)와 [26.30.5](https://github.com/Mojang/bedrock-samples/tree/v1.26.30.5)의 빨강·초록·노랑 콘크리트 가루 제작 레시피를 대조했다. 같은 색상 레시피에서 레거시 `minecraft:dye` data 1·2·11이 각각 `minecraft:red_dye`, `minecraft:green_dye`, `minecraft:yellow_dye`로 대응한다.
+
+- 빨강: [구형](https://github.com/Mojang/bedrock-samples/blob/v1.20.80.5/behavior_pack/recipes/red_concrete_powder.json) / [현대](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/behavior_pack/recipes/red_concrete_powder.json)
+- 초록: [구형](https://github.com/Mojang/bedrock-samples/blob/v1.20.80.5/behavior_pack/recipes/green_concrete_powder.json) / [현대](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/behavior_pack/recipes/green_concrete_powder.json)
+- 노랑: [구형](https://github.com/Mojang/bedrock-samples/blob/v1.20.80.5/behavior_pack/recipes/yellow_concrete_powder.json) / [현대](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/behavior_pack/recipes/yellow_concrete_powder.json)
+
+26.30.5의 [공식 아이템 목록](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/metadata/vanilladata_modules/mojang-items.json)에서 `minecraft:tropical_fish`의 serialization_id(게임 내부 저장·표기용 식별자)는 `item.clownfish`다. [영어](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/resource_pack/texts/en_US.lang)와 [한국어](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/resource_pack/texts/ko_KR.lang)에서 같은 키의 표시명은 Tropical Fish/열대어다. 먹는 아이템으로 비교하고 열대어 엔티티나 스폰 알로 바꾸지 않는다.
+
+이 4개는 기존 RED_DYE, GREEN_DYE, YELLOW_DYE, TROPICAL_FISH_ITEM과 동일한 문자열 ID로 합쳐지는 의도적 별칭 후보다. MakeCode의 기본 지급 결과와 바닐라 명령 결과가 동일한지 확인하고 해당 조합만 별칭 예외 처리한다. 신형 ID의 기존 매핑은 보존한다.
+
+### 12.2. 버섯 블록 3개
+
+[Microsoft 공식 Aux Value 대응표](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/blockreference/examples/auxvaluetoblockstatemap?view=minecraft-bedrock-stable)에서 brown_mushroom_block의 이전 data 0·14·15에 대응하는 ID와 상태를 확인했다. [Bedrock 1.21.40 정식 변경 기록](https://feedback.minecraft.net/hc/en-us/articles/31222183227149-Minecraft-Bedrock-Edition-1-21-40-Bundles-of-Bravery)은 버섯 자루가 독립 ID로 분리됐음을 명시한다. [26.30.5 공식 블록 목록](https://github.com/Mojang/bedrock-samples/blob/v1.26.30.5/metadata/vanilladata_modules/mojang-blocks.json)과 기존 Registry 모두 brown_mushroom_block 및 mushroom_stem의 huge_mushroom_bits를 제공한다.
+
+MUSHROOM0/14는 ID가 같아 상태를 버리면 구별할 수 없다. MUSHROOM15도 15 상태를 보존해야 하는 후보로 관리한다. 상태를 생략했을 때 실제 기본 값과 일치하는지 별도 검증하고 필요한 값만 보존한다. 기존 AST의 blockStates 경로를 우선 활용하고, 명시한 유효 상태를 안내 없이 덮어쓰지 않는다.
+
+### 12.3. 잔디 및 석재 절단기
+
+[Bedrock 1.21 변경 기록](https://www.minecraft.net/en-us/article/minecraft-1-21-bedrock-changelog)은 이전 tallgrass의 short_grass/fern 분리를 명시한다. Aux 대응표의 tallgrass:1(종류 tall), MakeCode 값 65567과 표시 이름 Grass, 최신 블록 목록의 short_grass를 근거로 TALLGRASS → short_grass를 검증한다. SHORT_GRASS(954)의 기존 매핑과 단일 ID가 될 수 있다. 두 칸 키 큰 잔디 tall_grass와 구분한다.
+
+[1.20.80.5 블록 목록](https://github.com/Mojang/bedrock-samples/blob/v1.20.80.5/metadata/vanilladata_modules/mojang-blocks.json)은 구형 stonecutter(상태 없음)와 stonecutter_block(방향 상태 보유)를 별도 항목으로 나열했다. 26.30.5 및 26.70.3의 블록 목록에는 stonecutter_block만 있다. MakeCode STONECUTTER(245)와 이미 매핑된 STONECUTTER_BLOCK(708)도 서로 다른 값이다. 구형 선택기가 현재 Education에서 신형 도구를 설치하는지, 별도 구형 블록을 설치하는지, 실제 배치에 실패하는지 검증한다. 동등성이 확인되기 전 자동 변환을 확정하지 않는다.
+
+### 12.4. 다음 QA 계획
+
+- 기존 CBX QA 월드와 UsedThis 프로젝트만 사용하고 버전·실제 입력·결과를 기록한다. 기존 프로젝트와 시험 칸·아이템을 보존한다. 네이티브 기본 API와 바닐라 채팅 명령의 결과를 먼저 비교한다. CBX 확장 수정 후의 QA는 별도다.
+- 아이템별 기본 `mobs.give`와 `/give @s <현대 ID> 1`을 비교한다. 혼자 있는 시험 환경에서 공식 기본 선택자 NEAREST_PLAYER가 자신인지 확인하고 사용한다. 아이템 이름·외형뿐 아니라 가능하면 동일 스택으로 합쳐지는지 확인한다. 기본 지급 실패를 현대 ID 성공으로 대체하여 PASS를 선언하지 않는다.
+- 버섯은 각각 기본 `blocks.place`와 아래 바닐라 SETBLOCK을 별도 빈칸에서 비교한다. ID·상태 조회 및 표면 외형 기록. 상태 생략형도 검증하여 자동 기본 상태 삽입 필요 여부를 판단한다.
+
+```mcfunction
+/setblock ~2 ~ ~ minecraft:brown_mushroom_block ["huge_mushroom_bits"=0]
+/setblock ~4 ~ ~ minecraft:brown_mushroom_block ["huge_mushroom_bits"=14]
+/setblock ~6 ~ ~ minecraft:mushroom_stem ["huge_mushroom_bits"=15]
+```
+
+각 위치를 실행 전 확인하고 실제 절대 좌표를 기록한다. 명령 응답과 유지·조회 결과를 구분한다. 관련 기존 매핑 RED_MUSHROOM_BLOCK(14가 인코딩된 값)의 기본 상태 의미도 회귀 QA에서 대표 사례로 확인한다.
+
+- 잔디는 적합한 흙/잔디 받침 위에 기본 TALLGRASS, 기본 SHORT_GRASS, 바닐라 short_grass를 각각 설치한다. ID 및 한 칸 높이와 유지 여부를 비교한다.
+- 석재 절단기는 구형/신형 MakeCode 상수, 바닐라 stonecutter_block, 가능하다면 바닐라 stonecutter ID의 자동완성 및 실행을 비교한다. 구형 명령이 게임에서 거절되면 오류를 그대로 기록한다. 두 블록이 설치되고 실제 ID·상태·기능이 일치할 경우에만 별칭을 제안한다.
+- 공식 문법: [GIVE API](https://minecraft.makecode.com/reference/mobs/give), [PLACE API](https://minecraft.makecode.com/reference/blocks/place), [SETBLOCK](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/setblock?view=minecraft-bedrock-stable), [TESTFORBLOCK](https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/testforblock?view=minecraft-bedrock-stable).
+
+8개는 공식 대응 후보를 확보했고 석재 절단기는 동등성 확인이 필요하다. 9개 모두 Education 실게임 검증 전이므로 기존 18개 실게임 변환 근거 확보 수치와 구현 상태를 변경하지 않는다. PXT 버전 및 행동팩도 변경하지 않는다.
