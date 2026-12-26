@@ -4,6 +4,43 @@
  * Do not serialize .mcfunction strings here.
  */
 namespace MCFunctionExecuteRun {
+    /** Creates an Agent interaction command value, without executing it. Education only; the NPC execute-as-initiator test verified forward interaction. The executor must own an Agent. Other directions and the MakeCode bridge path need separate verification. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_interact group="Single Block" weight=110
+    //% blockNamespace=Command
+    //% block="run AGENT interact $direction"
+    //% direction.defl=MCFunctionAST.AgentDirection.Forward
+    export function agentInteract(direction: MCFunctionAST.AgentDirection): Command.ExecuteRunValue {
+        let command: MCFunctionAST.AgentCommand = {
+            kind: MCFunctionAST.CommandKind.Agent,
+            action: MCFunctionAST.AgentAction.Interact,
+            args: { direction: direction }
+        };
+        return new Command.ExecuteRunValue(command);
+    }
+
+    /** Creates a Code Builder tutorial assignment command value, without executing it. Education only. EXECUTE RUN worked in a command block; NPC and function execution have reported failures. Verify the runtime and version. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_codebuilder_navigate group="Single Block" weight=110
+    //% blockNamespace=Command
+    //% block="run CODEBUILDER assign tutorial to $target | open now $autoOpen | URL $url"
+    //% target.shadow="mcfunction_target_selector" autoOpen.shadow="toggleOnOff" autoOpen.defl=true
+    //% url.shadow="text" url.defl="" inlineInputMode=external
+    export function codeBuilderNavigate(target: MCFunctionFields.TargetValue, autoOpen: boolean,
+        url: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createCodeBuilderNavigateCommand(target, autoOpen, url));
+    }
+
+    /** Creates a Code Builder reset command value, without executing it. Education only. Reset may erase the player's current work; save it first. EXECUTE RUN was confirmed in a command block, but execution depends on the runtime and version. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_codebuilder_reset group="Single Block" weight=109
+    //% blockNamespace=Command
+    //% block="run CODEBUILDER reset for $target"
+    //% target.shadow="mcfunction_target_selector"
+    export function codeBuilderReset(target: MCFunctionFields.TargetValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createCodeBuilderResetCommand(target));
+    }
+
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Toggles precipitation in the world. */
     //% subcategory="EXECUTE"
     //% blockId=mcfunction_execute_run_group_toggledownfall group="Single Block" weight=90
