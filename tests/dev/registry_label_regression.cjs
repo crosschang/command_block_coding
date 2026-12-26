@@ -112,7 +112,7 @@ const temp=fs.mkdtempSync(path.join(os.tmpdir(),'cbx-reg-label-test-'));
 try {
     const live=path.join(temp,'live'),stage=path.join(temp,'stage');
     const resources=['ko','ja'].map(l=>'_locales/'+l+'/'+manifest.name+'-strings.json');
-    const copies=['pxt.json',...resources,'src/libraries/camera_preset_library.ts','src/libraries/fog_library.ts'];
+    const copies=['pxt.json','registry/derived/bedrock/registry_navigation.json',...resources,'src/libraries/camera_preset_library.ts','src/libraries/fog_library.ts'];
     for(const rel of copies) {
         const dest=path.join(live,rel);
         fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,read(rel),'utf8');

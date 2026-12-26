@@ -1,8 +1,10 @@
 /** AUTO-GENERATED FILE. DO NOT EDIT BY HAND.
  * Source: registry/source/bedrock/gamerules.json
  * Generator: tools/generate_registry.ps1 */
+//% subcategories='["World and Environment Rules","Player and Damage Rules","Entity Spawn and Drop Rules","Crafting Rules","Command Rules","Display and Notification Rules","Other Rules"]'
 namespace MCFunctionGameruleLibrary {
     /** Registry: Game rule commandblockoutput. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Command Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_commandblockoutput
     //% block="gamerule commandblockoutput"
@@ -11,6 +13,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule commandblocksenabled. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Command Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_commandblocksenabled
     //% block="gamerule commandblocksenabled"
@@ -19,6 +22,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule dodaylightcycle. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_dodaylightcycle
     //% block="gamerule dodaylightcycle"
@@ -27,6 +31,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule doentitydrops. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Entity Spawn and Drop Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_doentitydrops
     //% block="gamerule doentitydrops"
@@ -35,6 +40,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule dofiretick. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_dofiretick
     //% block="gamerule dofiretick"
@@ -43,6 +49,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule doimmediaterespawn. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_doimmediaterespawn
     //% block="gamerule doimmediaterespawn"
@@ -51,6 +58,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule doinsomnia. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Entity Spawn and Drop Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_doinsomnia
     //% block="gamerule doinsomnia"
@@ -59,6 +67,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule dolimitedcrafting. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Crafting Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_dolimitedcrafting
     //% block="gamerule dolimitedcrafting"
@@ -67,6 +76,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule domobloot. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Entity Spawn and Drop Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_domobloot
     //% block="gamerule domobloot"
@@ -75,6 +85,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule domobspawning. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Entity Spawn and Drop Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_domobspawning
     //% block="gamerule domobspawning"
@@ -83,6 +94,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule dotiledrops. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Entity Spawn and Drop Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_dotiledrops
     //% block="gamerule dotiledrops"
@@ -91,6 +103,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule doweathercycle. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_doweathercycle
     //% block="gamerule doweathercycle"
@@ -99,6 +112,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule drowningdamage. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_drowningdamage
     //% block="gamerule drowningdamage"
@@ -107,6 +121,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule falldamage. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_falldamage
     //% block="gamerule falldamage"
@@ -115,6 +130,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule firedamage. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_firedamage
     //% block="gamerule firedamage"
@@ -123,6 +139,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule freezedamage. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_freezedamage
     //% block="gamerule freezedamage"
@@ -131,6 +148,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule functioncommandlimit. Rule ID for GAMERULE. Integer ≥ 0 ≤ 10000. Check Education version support. */
+    //% subcategory="Command Rules"
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_functioncommandlimit
     //% block="gamerule functioncommandlimit"
@@ -139,6 +157,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule keepinventory. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_keepinventory
     //% block="gamerule keepinventory"
@@ -147,6 +166,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule maxcommandchainlength. Rule ID for GAMERULE. Integer. Check Education version support. */
+    //% subcategory="Command Rules"
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_maxcommandchainlength
     //% block="gamerule maxcommandchainlength"
@@ -155,6 +175,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule mobgriefing. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_mobgriefing
     //% block="gamerule mobgriefing"
@@ -163,6 +184,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule naturalregeneration. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_naturalregeneration
     //% block="gamerule naturalregeneration"
@@ -171,6 +193,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule playerssleepingpercentage. Rule ID for GAMERULE. Integer. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_playerssleepingpercentage
     //% block="gamerule playerssleepingpercentage"
@@ -179,6 +202,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule playerwaypoints. Rule ID for GAMERULE. Allowed values: everyone, off. Check Education version support. */
+    //% subcategory="Display and Notification Rules"
     //% group="Enum"
     //% blockId=mcfunction_gamerule_registry_playerwaypoints
     //% block="gamerule playerwaypoints"
@@ -187,6 +211,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule projectilescanbreakblocks. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_projectilescanbreakblocks
     //% block="gamerule projectilescanbreakblocks"
@@ -195,6 +220,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule pvp. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_pvp
     //% block="gamerule pvp"
@@ -203,6 +229,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule randomtickspeed. Rule ID for GAMERULE. Integer ≥ 0 ≤ 4096. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_randomtickspeed
     //% block="gamerule randomtickspeed"
@@ -211,6 +238,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule recipesunlock. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Crafting Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_recipesunlock
     //% block="gamerule recipesunlock"
@@ -219,6 +247,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule respawnblocksexplode. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_respawnblocksexplode
     //% block="gamerule respawnblocksexplode"
@@ -227,6 +256,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule sendcommandfeedback. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Command Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_sendcommandfeedback
     //% block="gamerule sendcommandfeedback"
@@ -235,6 +265,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule showbordereffect. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Display and Notification Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showbordereffect
     //% block="gamerule showbordereffect"
@@ -243,6 +274,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule showcoordinates. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Display and Notification Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showcoordinates
     //% block="gamerule showcoordinates"
@@ -251,6 +283,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule showdaysplayed. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Display and Notification Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showdaysplayed
     //% block="gamerule showdaysplayed"
@@ -259,6 +292,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule showdeathmessages. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Display and Notification Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showdeathmessages
     //% block="gamerule showdeathmessages"
@@ -267,6 +301,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule showrecipemessages. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Display and Notification Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showrecipemessages
     //% block="gamerule showrecipemessages"
@@ -275,6 +310,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule showtags. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="Display and Notification Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showtags
     //% block="gamerule showtags"
@@ -283,6 +319,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule spawnradius. Rule ID for GAMERULE. Integer ≥ 0 ≤ 128. Check Education version support. */
+    //% subcategory="Player and Damage Rules"
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_spawnradius
     //% block="gamerule spawnradius"
@@ -291,6 +328,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule tntexplodes. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_tntexplodes
     //% block="gamerule tntexplodes"
@@ -299,6 +337,7 @@ namespace MCFunctionGameruleLibrary {
     }
 
     /** Registry: Game rule tntexplosiondropdecay. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
+    //% subcategory="World and Environment Rules"
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_tntexplosiondropdecay
     //% block="gamerule tntexplosiondropdecay"

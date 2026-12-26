@@ -223,9 +223,14 @@ const plans=[
 ];
 const {metadata,decorate,planRegistryHelp,applyRegistryHelp}=require('./sync_registry_help.cjs');
 const helpMetadata=metadata(root,'b4');
+const nav=require('./registry_navigation.cjs');
+// The editorial policy belongs to the generator; owner metadata belongs to the
+// staged candidate (never read live owner links during an isolated update).
+const navigation=nav.loadNavigation(path.resolve(__dirname,'..'));
+const navigationMetadata=nav.metadata(root,'b4');
 let changes=0;
 for(const [file,raw] of plans){
- const expected=decorate(file,raw,helpMetadata).text;
+ const expected=nav.decorateNavigation(file,decorate(file,raw,helpMetadata).text,navigation,navigationMetadata).text;
  const target=path.join(out,file),actual=fs.existsSync(target)?fs.readFileSync(target,'utf8'):null;
  if(actual!==expected){
    changes++; console.log(`${check?'OUTDATED':'GENERATED'} ${path.relative(root,target)}`);

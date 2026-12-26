@@ -8,9 +8,11 @@
  * can find values without a second custom search UI.
  */
 
+//% subcategories='["Farm Animals","Pets and Wildlife","Aquatic Creatures","Aquatic Monsters","Friendly and Utility Entities","Undead Monsters","Raid and Village Monsters","Nether and End Creatures","Other Monsters","Bosses and Warden","Players Villagers and NPCs","Vehicles and Transport","Projectiles and Effects","Education and Utility Objects","Other Entities"]'
 namespace MCFunctionEntityLibrary {
 
     /** Registry: Entity minecraft:slime. Entity ID for SUMMON and type filters. Families: mob, monster, slime. Listed events: 6 (minecraft:become_aggressive, minecraft:become_calm, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_entitie_registry_minecraft_slime
@@ -20,6 +22,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:tnt. Entity ID for SUMMON and type filters. Families: inanimate, tnt. Listed events: 1 (from_explosion). Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_entitie_registry_minecraft_tnt
@@ -29,6 +32,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:camel. Entity ID for SUMMON and type filters. Families: camel, mob. Listed events: 12 (minecraft:ageable_grow_up, minecraft:camel_saddled, minecraft:camel_unsaddled …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_entitie_registry_minecraft_camel
@@ -38,6 +42,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:turtle. Entity ID for SUMMON and type filters. Families: aquatic, baby_turtle, mob, turtle. Listed events: 6 (minecraft:ageable_grow_up, minecraft:become_pregnant, minecraft:entity_born …). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_entitie_registry_minecraft_turtle
@@ -47,6 +52,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:chicken. Entity ID for SUMMON and type filters. Families: chicken, mob. Listed events: 7 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_entitie_registry_minecraft_chicken
@@ -56,6 +62,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:bee. Entity ID for SUMMON and type filters. Families: arthropod, bee, mob, pacified. Listed events: 24 (abort_sheltering, attacked, calmed_down …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_entitie_registry_minecraft_bee
@@ -65,6 +72,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:axolotl. Entity ID for SUMMON and type filters. Families: aquatic, axolotl, mob. Listed events: 10 (attack_cooldown_complete_event, dried_out, enter_water …). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_entitie_registry_minecraft_axolotl
@@ -74,6 +82,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:pig. Entity ID for SUMMON and type filters. Families: mob, pig. Listed events: 8 (become_zombie, minecraft:ageable_grow_up, minecraft:entity_born …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_entitie_registry_minecraft_pig
@@ -83,6 +92,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:hoglin. Entity ID for SUMMON and type filters. Families: hoglin, hoglin_adult, hoglin_baby, hoglin_huntable, mob. Listed events: 13 (attack_cooldown_complete_event, become_angry_event, become_calm_event …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_entitie_registry_minecraft_hoglin
@@ -92,6 +102,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:sniffer. Entity ID for SUMMON and type filters. Families: mob, sniffer. Listed events: 14 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_entitie_registry_minecraft_sniffer
@@ -101,6 +112,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:cat. Entity ID for SUMMON and type filters. Families: cat, mob. Listed events: 13 (minecraft:ageable_grow_up, minecraft:cat_gifted_owner, minecraft:entity_born …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_entitie_registry_minecraft_cat
@@ -110,6 +122,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:cow. Entity ID for SUMMON and type filters. Families: cow, mob. Listed events: 6 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_entitie_registry_minecraft_cow
@@ -119,6 +132,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:sheep. Entity ID for SUMMON and type filters. Families: mob, sheep. Listed events: 11 (minecraft:ageable_grow_up, minecraft:cold_color, minecraft:entity_born …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_entitie_registry_minecraft_sheep
@@ -128,6 +142,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:armadillo. Entity ID for SUMMON and type filters. Families: armadillo, mob. Listed events: 12 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_entitie_registry_minecraft_armadillo
@@ -137,6 +152,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:wolf. Entity ID for SUMMON and type filters. Families: mob, wolf. Listed events: 25 (minecraft:ageable_grow_up, minecraft:ageable_set_baby, minecraft:become_angry …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_entitie_registry_minecraft_wolf
@@ -146,6 +162,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:villager. Entity ID for SUMMON and type filters. Families: armorer, artisan, blacksmith, butcher, cartographer, cleric, farmer, fisherman, fletcher, leatherworker, librarian, mob, peasant, priest, shepherd, toolsmith, villager, weaponsmith. Listed events: 14 (become_witch, become_zombie, minecraft:ageable_grow_up …). Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_entitie_registry_minecraft_villager
@@ -155,6 +172,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:wandering_trader. Entity ID for SUMMON and type filters. Families: mob, wandering_trader, wandering_trader_despawning. Listed events: 4 (minecraft:become_calm, minecraft:become_scared, minecraft:scheduled …). Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_entitie_registry_minecraft_wandering_trader
@@ -164,6 +182,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:mooshroom. Entity ID for SUMMON and type filters. Families: mob, mushroomcow. Listed events: 22 (become_cow, minecraft:ageable_grow_up, minecraft:ate_allium …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_entitie_registry_minecraft_mooshroom
@@ -173,6 +192,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:squid. Entity ID for SUMMON and type filters. Families: aquatic, mob, squid. Listed events: 3 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_entitie_registry_minecraft_squid
@@ -182,6 +202,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:glow_squid. Entity ID for SUMMON and type filters. Families: aquatic, mob, squid. Listed events: 3 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_entitie_registry_minecraft_glow_squid
@@ -191,6 +212,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:strider. Entity ID for SUMMON and type filters. Families: mob, strider, strider_adult, strider_baby. Listed events: 13 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_entitie_registry_minecraft_strider
@@ -200,6 +222,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:rabbit. Entity ID for SUMMON and type filters. Families: mob, rabbit. Listed events: 5 (grow_up, in_desert, in_snow …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_entitie_registry_minecraft_rabbit
@@ -209,6 +232,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:happy_ghast. Entity ID for SUMMON and type filters. Families: happy_ghast, mob. Listed events: 13 (minecraft:ageable_grow_up, minecraft:become_immobile, minecraft:become_mobile …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_entitie_registry_minecraft_happy_ghast
@@ -218,6 +242,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:bat. Entity ID for SUMMON and type filters. Families: bat, mob. Listed events: 0. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_entitie_registry_minecraft_bat
@@ -227,6 +252,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:iron_golem. Entity ID for SUMMON and type filters. Families: irongolem, mob. Listed events: 2 (minecraft:from_player, minecraft:from_village). Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_entitie_registry_minecraft_iron_golem
@@ -236,6 +262,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:nautilus. Entity ID for SUMMON and type filters. Families: aquatic, mob, nautilus. Listed events: 21 (minecraft:ageable_grow_up, minecraft:become_angry, minecraft:entity_born …). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_entitie_registry_minecraft_nautilus
@@ -245,6 +272,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:snow_golem. Entity ID for SUMMON and type filters. Families: mob, snowgolem. Listed events: 1 (minecraft:on_sheared). Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_entitie_registry_minecraft_snow_golem
@@ -254,6 +282,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:zombie_nautilus. Entity ID for SUMMON and type filters. Families: aquatic, mob, monster, undead, zombie_nautilus. Listed events: 19 (minecraft:become_angry, minecraft:entity_spawned, minecraft:on_armor_equip …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_entitie_registry_minecraft_zombie_nautilus
@@ -263,6 +292,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ocelot. Entity ID for SUMMON and type filters. Families: mob, ocelot. Listed events: 7 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_born_wild …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_entitie_registry_minecraft_ocelot
@@ -272,6 +302,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:horse. Entity ID for SUMMON and type filters. Families: horse, mob. Listed events: 15 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_entitie_registry_minecraft_horse
@@ -281,6 +312,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:trader_llama. Entity ID for SUMMON and type filters. Families: llama, mob, trader_llama. Listed events: 18 (minecraft:add_attributes, minecraft:ageable_grow_up, minecraft:become_angry …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_entitie_registry_minecraft_trader_llama
@@ -290,6 +322,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:llama. Entity ID for SUMMON and type filters. Families: llama, mob. Listed events: 16 (minecraft:add_attributes, minecraft:ageable_grow_up, minecraft:become_angry …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_entitie_registry_minecraft_llama
@@ -299,6 +332,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:polar_bear. Entity ID for SUMMON and type filters. Families: mob, polarbear. Listed events: 7 (minecraft:ageable_grow_up, minecraft:baby_on_calm, minecraft:entity_born …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_entitie_registry_minecraft_polar_bear
@@ -308,6 +342,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:parrot. Entity ID for SUMMON and type filters. Families: mob, parrot_tame, parrot_wild. Listed events: 4 (minecraft:entity_spawned, minecraft:on_not_riding_player, minecraft:on_riding_player …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_entitie_registry_minecraft_parrot
@@ -317,6 +352,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:dolphin. Entity ID for SUMMON and type filters. Families: aquatic, dolphin, mob. Listed events: 11 (ageable_grow_up, become_angry, dried_out …). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_entitie_registry_minecraft_dolphin
@@ -326,6 +362,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:panda. Entity ID for SUMMON and type filters. Families: mob, panda, panda_aggressive. Listed events: 13 (minecraft:ageable_grow_up, minecraft:baby_on_calm, minecraft:become_angry …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_entitie_registry_minecraft_panda
@@ -335,6 +372,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:fox. Entity ID for SUMMON and type filters. Families: fox, mob. Listed events: 12 (minecraft:ageable_grow_up, minecraft:ambient_night, minecraft:ambient_normal …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_entitie_registry_minecraft_fox
@@ -344,6 +382,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:goat. Entity ID for SUMMON and type filters. Families: animal, goat. Listed events: 7 (attack_cooldown_complete_event, minecraft:ageable_grow_up, minecraft:born_default …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_entitie_registry_minecraft_goat
@@ -353,6 +392,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:frog. Entity ID for SUMMON and type filters. Families: frog, mob. Listed events: 7 (become_pregnant, laid_egg, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_entitie_registry_minecraft_frog
@@ -362,6 +402,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:tadpole. Entity ID for SUMMON and type filters. Families: aquatic, mob, tadpole. Listed events: 1 (ageable_grow_up). Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_entitie_registry_minecraft_tadpole
@@ -371,6 +412,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:allay. Entity ID for SUMMON and type filters. Families: allay, mob. Listed events: 3 (minecraft:entity_spawned, pickup_item_delay, pickup_item_delay_complete). Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_entitie_registry_minecraft_allay
@@ -380,6 +422,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:tropicalfish. Entity ID for SUMMON and type filters. Families: aquatic, fish, tropicalfish. Listed events: 23 (minecraft:become_anenonme, minecraft:become_black_tang, minecraft:become_blue_dory …). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_entitie_registry_minecraft_tropicalfish
@@ -389,6 +432,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:cod. Entity ID for SUMMON and type filters. Families: aquatic, cod, fish. Listed events: 0. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_entitie_registry_minecraft_cod
@@ -398,6 +442,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:zombie_villager. Entity ID for SUMMON and type filters. Families: armorer, butcher, cartographer, cleric, farmer, fisherman, fletcher, leatherworker, librarian, mob, monster, shepherd, toolsmith, undead, weaponsmith, zombie, zombie_villager. Listed events: 5 (from_village, minecraft:become_cleric, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_entitie_registry_minecraft_zombie_villager
@@ -407,6 +452,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:pufferfish. Entity ID for SUMMON and type filters. Families: aquatic, fish, pufferfish. Listed events: 9 (minecraft:entity_spawned, minecraft:from_full_puff, minecraft:on_deflate …). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_entitie_registry_minecraft_pufferfish
@@ -416,6 +462,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:salmon. Entity ID for SUMMON and type filters. Families: aquatic, fish, salmon. Listed events: 1 (minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_entitie_registry_minecraft_salmon
@@ -425,6 +472,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:donkey. Entity ID for SUMMON and type filters. Families: donkey, mob. Listed events: 9 (minecraft:ageable_grow_up, minecraft:donkey_saddled, minecraft:donkey_unsaddled …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_entitie_registry_minecraft_donkey
@@ -434,6 +482,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:mule. Entity ID for SUMMON and type filters. Families: mob, mule. Listed events: 9 (minecraft:ageable_grow_up, minecraft:entity_born, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_entitie_registry_minecraft_mule
@@ -443,6 +492,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:skeleton_horse. Entity ID for SUMMON and type filters. Families: mob, skeletonhorse, undead. Listed events: 4 (minecraft:entity_born, minecraft:entity_spawned, minecraft:set_trap …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_entitie_registry_minecraft_skeleton_horse
@@ -452,6 +502,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:zombie_horse. Entity ID for SUMMON and type filters. Families: mob, undead, zombiehorse. Listed events: 11 (minecraft:entity_born, minecraft:entity_spawned, minecraft:horse_saddled …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_entitie_registry_minecraft_zombie_horse
@@ -461,6 +512,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:zombie. Entity ID for SUMMON and type filters. Families: baby_undead, mob, monster, undead, zombie, zombie_rider. Listed events: 13 (minecraft:as_adult, minecraft:as_baby, minecraft:as_baby_jockey …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_entitie_registry_minecraft_zombie
@@ -470,6 +522,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:drowned. Entity ID for SUMMON and type filters. Families: baby_undead, drowned, mob, monster, undead, zombie. Listed events: 16 (minecraft:as_adult, minecraft:as_baby, minecraft:as_baby_jockey …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_entitie_registry_minecraft_drowned
@@ -479,6 +532,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:creeper. Entity ID for SUMMON and type filters. Families: creeper, mob, monster. Listed events: 4 (minecraft:become_charged, minecraft:start_exploding, minecraft:start_exploding_forced …). Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_entitie_registry_minecraft_creeper
@@ -488,6 +542,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:skeleton. Entity ID for SUMMON and type filters. Families: mob, monster, skeleton, undead. Listed events: 9 (become_stray_event, got_in_powder_snow, got_out_of_powder_snow …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_entitie_registry_minecraft_skeleton
@@ -497,6 +552,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:spider. Entity ID for SUMMON and type filters. Families: arthropod, mob, monster, spider. Listed events: 7 (minecraft:become_angry, minecraft:become_calm, minecraft:become_hostile …). Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_entitie_registry_minecraft_spider
@@ -506,6 +562,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:zombie_pigman. Entity ID for SUMMON and type filters. Families: baby_undead, baby_zombie_pigman, mob, monster, undead, zombie_pigman. Listed events: 9 (minecraft:as_baby, minecraft:become_angry, minecraft:entity_born …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_entitie_registry_minecraft_zombie_pigman
@@ -515,6 +572,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:enderman. Entity ID for SUMMON and type filters. Families: enderman, mob, monster. Listed events: 5 (minecraft:become_angry, minecraft:entity_spawned, minecraft:on_calm …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_entitie_registry_minecraft_enderman
@@ -524,6 +582,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:silverfish. Entity ID for SUMMON and type filters. Families: arthropod, mob, monster, silverfish. Listed events: 3 (minecraft:become_angry, minecraft:entity_spawned, minecraft:on_calm). Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_entitie_registry_minecraft_silverfish
@@ -533,6 +592,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:cave_spider. Entity ID for SUMMON and type filters. Families: arthropod, cavespider, mob, monster. Listed events: 7 (minecraft:become_angry, minecraft:become_hostile, minecraft:become_neutral …). Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_entitie_registry_minecraft_cave_spider
@@ -542,6 +602,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ghast. Entity ID for SUMMON and type filters. Families: ghast, mob, monster. Listed events: 0. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_entitie_registry_minecraft_ghast
@@ -551,6 +612,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:magma_cube. Entity ID for SUMMON and type filters. Families: magmacube, mob, monster. Listed events: 6 (minecraft:become_aggressive, minecraft:become_calm, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_entitie_registry_minecraft_magma_cube
@@ -560,6 +622,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:blaze. Entity ID for SUMMON and type filters. Families: blaze, mob, monster. Listed events: 4 (minecraft:entity_spawned, minecraft:on_hurt_event, switch_to_melee …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_entitie_registry_minecraft_blaze
@@ -569,6 +632,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:warden. Entity ID for SUMMON and type filters. Families: mob, monster, warden. Listed events: 4 (minecraft:emerged, minecraft:entity_spawned, minecraft:spawn_emerging …). Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_entitie_registry_minecraft_warden
@@ -578,6 +642,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:witch. Entity ID for SUMMON and type filters. Families: mob, monster, witch. Listed events: 4 (minecraft:raid_expired, minecraft:spawn_for_raid, minecraft:start_celebrating …). Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_entitie_registry_minecraft_witch
@@ -587,6 +652,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:stray. Entity ID for SUMMON and type filters. Families: mob, monster, skeleton, stray, undead. Listed events: 6 (change_to_skeleton, minecraft:entity_spawned, minecraft:melee_mode …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_entitie_registry_minecraft_stray
@@ -596,6 +662,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:husk. Entity ID for SUMMON and type filters. Families: baby_undead, husk, husk_rider, mob, monster, undead, zombie. Listed events: 13 (minecraft:as_adult, minecraft:as_baby, minecraft:as_baby_jockey …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_entitie_registry_minecraft_husk
@@ -605,6 +672,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:wither_skeleton. Entity ID for SUMMON and type filters. Families: mob, monster, skeleton, undead, wither. Listed events: 1 (minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_entitie_registry_minecraft_wither_skeleton
@@ -614,6 +682,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:guardian. Entity ID for SUMMON and type filters. Families: aquatic, guardian, mob, monster. Listed events: 2 (minecraft:target_far_enough, minecraft:target_too_close). Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_entitie_registry_minecraft_guardian
@@ -623,6 +692,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:elder_guardian. Entity ID for SUMMON and type filters. Families: aquatic, guardian_elder, mob, monster. Listed events: 0. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_entitie_registry_minecraft_elder_guardian
@@ -632,6 +702,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:elder_guardian_ghost. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_entitie_registry_minecraft_elder_guardian_ghost
@@ -641,6 +712,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:wither. Entity ID for SUMMON and type filters. Families: mob, monster, skeleton, undead, wither. Listed events: 1 (minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_entitie_registry_minecraft_wither
@@ -650,6 +722,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ender_dragon. Entity ID for SUMMON and type filters. Families: dragon, mob. Listed events: 4 (minecraft:entity_spawned, minecraft:start_death, minecraft:start_fly …). Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_entitie_registry_minecraft_ender_dragon
@@ -659,6 +732,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:shulker. Entity ID for SUMMON and type filters. Families: mob, monster, shulker. Listed events: 17 (minecraft:entity_spawned, minecraft:turn_black, minecraft:turn_blue …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_entitie_registry_minecraft_shulker
@@ -668,6 +742,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:endermite. Entity ID for SUMMON and type filters. Families: arthropod, endermite, mob, monster. Listed events: 0. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_entitie_registry_minecraft_endermite
@@ -677,6 +752,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:vindicator. Entity ID for SUMMON and type filters. Families: illager, mob, monster, vindicator. Listed events: 13 (minecraft:become_aggro, minecraft:entity_spawned, minecraft:promote_to_illager_captain …). Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_entitie_registry_minecraft_vindicator
@@ -686,6 +762,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:evocation_illager. Entity ID for SUMMON and type filters. Families: evocation_illager, illager, mob, monster. Listed events: 4 (minecraft:raid_expired, minecraft:spawn_for_raid, minecraft:start_celebrating …). Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_entitie_registry_minecraft_evocation_illager
@@ -695,6 +772,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:vex. Entity ID for SUMMON and type filters. Families: mob, monster, vex. Listed events: 2 (minecraft:add_damage_timer, minecraft:add_periodic_damage). Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_entitie_registry_minecraft_vex
@@ -704,6 +782,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:phantom. Entity ID for SUMMON and type filters. Families: mob, monster, phantom, undead. Listed events: 0. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_entitie_registry_minecraft_phantom
@@ -713,6 +792,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:pillager. Entity ID for SUMMON and type filters. Families: illager, mob, monster, pillager. Listed events: 12 (minecraft:calm, minecraft:entity_spawned, minecraft:melee_mode …). Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_entitie_registry_minecraft_pillager
@@ -722,6 +802,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ravager. Entity ID for SUMMON and type filters. Families: mob, monster, ravager. Listed events: 14 (minecraft:become_stunned, minecraft:end_roar, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_entitie_registry_minecraft_ravager
@@ -731,6 +812,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:piglin_brute. Entity ID for SUMMON and type filters. Families: adult_piglin, monster, piglin, piglin_brute. Listed events: 8 (become_angry_event, become_calm_event, become_zombie_event …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_entitie_registry_minecraft_piglin_brute
@@ -740,6 +822,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:piglin. Entity ID for SUMMON and type filters. Families: baby_piglin, mob, monster, piglin, piglin_hunter. Listed events: 18 (admire_item_started_event, admire_item_stopped_event, attack_cooldown_complete_event …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_entitie_registry_minecraft_piglin
@@ -749,6 +832,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:zoglin. Entity ID for SUMMON and type filters. Families: mob, monster, undead, zoglin, zoglin_adult, zoglin_baby. Listed events: 7 (become_angry_event, become_calm_event, minecraft:as_adult …). Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_entitie_registry_minecraft_zoglin
@@ -758,6 +842,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:breeze. Entity ID for SUMMON and type filters. Families: breeze, mob, monster. Listed events: 2 (minecraft:start_playing_idle_ground_sound, minecraft:stop_playing_idle_ground_sound). Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_entitie_registry_minecraft_breeze
@@ -767,6 +852,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:bogged. Entity ID for SUMMON and type filters. Families: bogged, mob, monster, skeleton, undead. Listed events: 6 (be_sheared, minecraft:entity_spawned, minecraft:melee_mode …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_entitie_registry_minecraft_bogged
@@ -776,6 +862,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:creaking. Entity ID for SUMMON and type filters. Families: creaking, mob, monster. Listed events: 13 (minecraft:become_hostile, minecraft:become_neutral, minecraft:crumble …). Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_entitie_registry_minecraft_creaking
@@ -785,6 +872,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:copper_golem. Entity ID for SUMMON and type filters. Families: copper_golem, mob. Listed events: 23 (minecraft:become_statue, minecraft:begin_oxidizing, minecraft:entity_spawned …). Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_entitie_registry_minecraft_copper_golem
@@ -794,6 +882,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:parched. Entity ID for SUMMON and type filters. Families: mob, monster, parched, skeleton, undead. Listed events: 5 (minecraft:entity_spawned, minecraft:melee_mode, minecraft:ranged_mode …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_entitie_registry_minecraft_parched
@@ -803,6 +892,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:camel_husk. Entity ID for SUMMON and type filters. Families: camel_husk, mob, undead. Listed events: 8 (minecraft:all_riders_dismounted, minecraft:camel_husk_saddled, minecraft:camel_husk_unsaddled …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_entitie_registry_minecraft_camel_husk
@@ -812,6 +902,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:sulfur_cube. Entity ID for SUMMON and type filters. Families: animal, mob, sulfur_cube. Listed events: 26 (minecraft:ageable_grow_up, minecraft:become_bouncy, minecraft:become_cold …). Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_entitie_registry_minecraft_sulfur_cube
@@ -821,6 +912,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:minecart. Entity ID for SUMMON and type filters. Families: inanimate, minecart. Listed events: 0. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_entitie_registry_minecraft_minecart
@@ -830,6 +922,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:hopper_minecart. Entity ID for SUMMON and type filters. Families: inanimate, minecart. Listed events: 3 (minecraft:entity_spawned, minecraft:hopper_activate, minecraft:hopper_deactivate). Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_entitie_registry_minecraft_hopper_minecart
@@ -839,6 +932,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:tnt_minecart. Entity ID for SUMMON and type filters. Families: inanimate, minecart. Listed events: 3 (minecraft:entity_spawned, minecraft:on_instant_prime, minecraft:on_prime). Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_entitie_registry_minecraft_tnt_minecart
@@ -848,6 +942,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:chest_minecart. Entity ID for SUMMON and type filters. Families: inanimate, minecart. Listed events: 0. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_entitie_registry_minecraft_chest_minecart
@@ -857,6 +952,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:command_block_minecart. Entity ID for SUMMON and type filters. Families: inanimate, minecart. Listed events: 3 (minecraft:command_block_activate, minecraft:command_block_deactivate, minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_entitie_registry_minecraft_command_block_minecart
@@ -866,6 +962,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:xp_bottle. Entity ID for SUMMON and type filters. Families: projectile, xp_bottle. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_entitie_registry_minecraft_xp_bottle
@@ -875,6 +972,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:xp_orb. Entity ID for SUMMON and type filters. Families: inanimate. Listed events: 0. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_entitie_registry_minecraft_xp_orb
@@ -884,6 +982,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ender_crystal. Entity ID for SUMMON and type filters. Family metadata not listed. Listed events: 1 (minecraft:crystal_explode). Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_entitie_registry_minecraft_ender_crystal
@@ -893,6 +992,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:arrow. Entity ID for SUMMON and type filters. Families: arrow, projectile. Listed events: 1 (minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_entitie_registry_minecraft_arrow
@@ -902,6 +1002,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:snowball. Entity ID for SUMMON and type filters. Families: projectile, snowball. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_entitie_registry_minecraft_snowball
@@ -911,6 +1012,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:egg. Entity ID for SUMMON and type filters. Families: egg, projectile. Listed events: 3 (minecraft:spawn_cold, minecraft:spawn_temperate, minecraft:spawn_warm). Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_entitie_registry_minecraft_egg
@@ -920,6 +1022,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:splash_potion. Entity ID for SUMMON and type filters. Families: projectile, splash_potion. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_entitie_registry_minecraft_splash_potion
@@ -929,6 +1032,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:leash_knot. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_entitie_registry_minecraft_leash_knot
@@ -938,6 +1042,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:wind_charge_projectile. Entity ID for SUMMON and type filters. Families: projectile, wind_charge, wind_charge_projectile. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_entitie_registry_minecraft_wind_charge_projectile
@@ -947,6 +1052,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:boat. Entity ID for SUMMON and type filters. Families: boat, inanimate. Listed events: 6 (minecraft:add_can_ride, minecraft:entered_bubble_column_down, minecraft:entered_bubble_column_up …). Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_entitie_registry_minecraft_boat
@@ -956,6 +1062,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:chest_boat. Entity ID for SUMMON and type filters. Families: boat, inanimate. Listed events: 6 (minecraft:add_can_ride, minecraft:entered_bubble_column_down, minecraft:entered_bubble_column_up …). Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_entitie_registry_minecraft_chest_boat
@@ -965,6 +1072,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:lightning_bolt. Entity ID for SUMMON and type filters. Families: lightning. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_entitie_registry_minecraft_lightning_bolt
@@ -974,6 +1082,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:evocation_fang. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_entitie_registry_minecraft_evocation_fang
@@ -983,6 +1092,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:armor_stand. Entity ID for SUMMON and type filters. Families: armor_stand, inanimate, mob. Listed events: 0. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_entitie_registry_minecraft_armor_stand
@@ -992,6 +1102,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:fireworks_rocket. Entity ID for SUMMON and type filters. Families: fireworks_rocket, projectile. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_entitie_registry_minecraft_fireworks_rocket
@@ -1001,6 +1112,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:npc. Entity ID for SUMMON and type filters. Families: mob, npc. Listed events: 0. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_entitie_registry_minecraft_npc
@@ -1010,6 +1122,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:agent. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_entitie_registry_minecraft_agent
@@ -1019,6 +1132,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:area_effect_cloud. Entity ID for SUMMON and type filters. Family metadata not listed. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_entitie_registry_minecraft_area_effect_cloud
@@ -1028,6 +1142,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:balloon. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_entitie_registry_minecraft_balloon
@@ -1037,6 +1152,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:breeze_wind_charge_projectile. Entity ID for SUMMON and type filters. Families: breeze_wind_charge_projectile, projectile, wind_charge, wind_charge_projectile. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_entitie_registry_minecraft_breeze_wind_charge_projectile
@@ -1046,6 +1162,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:chalkboard. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_entitie_registry_minecraft_chalkboard
@@ -1055,6 +1172,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:cushion. Entity ID for SUMMON and type filters. Families: actor, cushion, inanimate. Listed events: 0. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_entitie_registry_minecraft_cushion
@@ -1064,6 +1182,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:dragon_fireball. Entity ID for SUMMON and type filters. Families: dragon_fireball, projectile. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_entitie_registry_minecraft_dragon_fireball
@@ -1073,6 +1192,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ender_pearl. Entity ID for SUMMON and type filters. Families: ender_pearl, projectile. Listed events: 1 (minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_entitie_registry_minecraft_ender_pearl
@@ -1082,6 +1202,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:eye_of_ender_signal. Entity ID for SUMMON and type filters. Family metadata not listed. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_entitie_registry_minecraft_eye_of_ender_signal
@@ -1091,6 +1212,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:falling_block. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_entitie_registry_minecraft_falling_block
@@ -1100,6 +1222,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:fireball. Entity ID for SUMMON and type filters. Families: fireball, projectile. Listed events: 1 (minecraft:explode). Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_entitie_registry_minecraft_fireball
@@ -1109,6 +1232,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:fishing_hook. Entity ID for SUMMON and type filters. Families: fishing_hook, projectile. Listed events: 1 (minecraft:entity_spawned). Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_entitie_registry_minecraft_fishing_hook
@@ -1118,6 +1242,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:frostbite. Entity ID for SUMMON and type filters. Families: baby_undead, frostbite, mob, monster, undead, zombie. Listed events: 15 (minecraft:as_adult, minecraft:as_baby, minecraft:as_baby_jockey …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_entitie_registry_minecraft_frostbite
@@ -1127,6 +1252,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ice_ball. Entity ID for SUMMON and type filters. Families: ice_ball, projectile. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_entitie_registry_minecraft_ice_ball
@@ -1136,6 +1262,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ice_bomb. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_entitie_registry_minecraft_ice_bomb
@@ -1145,6 +1272,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:item. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_entitie_registry_minecraft_item
@@ -1154,6 +1282,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:lingering_potion. Entity ID for SUMMON and type filters. Families: lingering_potion, projectile. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_entitie_registry_minecraft_lingering_potion
@@ -1163,6 +1292,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:llama_spit. Entity ID for SUMMON and type filters. Families: llama_spit, projectile. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_entitie_registry_minecraft_llama_spit
@@ -1172,6 +1302,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:moving_block. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_entitie_registry_minecraft_moving_block
@@ -1181,6 +1312,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:ominous_item_spawner. Entity ID for SUMMON and type filters. Family metadata not listed. Listed events: 0. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_entitie_registry_minecraft_ominous_item_spawner
@@ -1190,6 +1322,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:painting. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_entitie_registry_minecraft_painting
@@ -1199,6 +1332,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:player. Entity ID for SUMMON and type filters. Families: player. Listed events: 4 (minecraft:clear_add_raid_omen, minecraft:gain_raid_omen, minecraft:remove_raid_trigger …). Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_entitie_registry_minecraft_player
@@ -1208,6 +1342,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:shield. Entity ID for SUMMON and type filters. Family metadata not listed. Event metadata not listed. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_entitie_registry_minecraft_shield
@@ -1217,6 +1352,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:shulker_bullet. Entity ID for SUMMON and type filters. Families: projectile, shulker_bullet. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_entitie_registry_minecraft_shulker_bullet
@@ -1226,6 +1362,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:small_fireball. Entity ID for SUMMON and type filters. Families: projectile, small_fireball. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_entitie_registry_minecraft_small_fireball
@@ -1235,6 +1372,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:thrown_trident. Entity ID for SUMMON and type filters. Families: projectile, thrown_trident. Listed events: 0. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_entitie_registry_minecraft_thrown_trident
@@ -1244,6 +1382,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:tripod_camera. Entity ID for SUMMON and type filters. Families: inanimate, mob, tripodcamera. Listed events: 0. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_entitie_registry_minecraft_tripod_camera
@@ -1253,6 +1392,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:villager_v2. Entity ID for SUMMON and type filters. Families: armorer, artisan, blacksmith, butcher, cartographer, cleric, farmer, fisherman, fletcher, leatherworker, librarian, mob, nitwit, peasant, priest, shepherd, stone_mason, toolsmith, unskilled, villager, weaponsmith. Listed events: 38 (become_witch, become_zombie, minecraft:ageable_grow_up …). Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_entitie_registry_minecraft_villager_v2
@@ -1262,6 +1402,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:wither_skull. Entity ID for SUMMON and type filters. Families: projectile, wither_skull. Listed events: 1 (minecraft:explode). Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_entitie_registry_minecraft_wither_skull
@@ -1271,6 +1412,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:wither_skull_dangerous. Entity ID for SUMMON and type filters. Families: projectile, wither_skull_dangerous. Listed events: 1 (minecraft:explode). Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_entitie_registry_minecraft_wither_skull_dangerous
@@ -1280,6 +1422,7 @@ namespace MCFunctionEntityLibrary {
     }
 
     /** Registry: Entity minecraft:zombie_villager_v2. Entity ID for SUMMON and type filters. Families: armorer, baby_undead, butcher, cartographer, cleric, farmer, fisherman, fletcher, leatherworker, librarian, mob, monster, nitwit, shepherd, stone_mason, toolsmith, undead, unskilled, weaponsmith, zombie, zombie_villager. Listed events: 9 (from_village, minecraft:add_biome_and_skin, minecraft:as_baby …). Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_entitie_registry_minecraft_zombie_villager_v2

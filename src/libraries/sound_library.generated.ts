@@ -8,9 +8,11 @@
  * can find values without a second custom search UI.
  */
 
+//% subcategories='["Farm Animals","Pets and Wildlife","Aquatic Creatures","Aquatic Monsters","Friendly and Utility Entities","Undead Monsters","Raid and Village Monsters","Nether and End Creatures","Other Monsters","Bosses and Warden","Players Villagers and NPCs","Vehicles and Transport","Projectiles and Effects","Education and Utility Objects","Block Material Sounds","Plant and Terrain Sounds","Building and Decoration Sounds","Device and Storage Sounds","Special Block Sounds","Other Block Sounds","Walking and Jumping Sounds","Landing and Falling Sounds","Placement and Breaking Sounds","Impact and Combat Sounds","Item and Equipment Sounds","Ambient and Weather Sounds","Music and Notes","Interaction and Mechanism Sounds","Interface and Game Sounds","Other Entity Sounds","Other Sounds"]'
 namespace MCFunctionSoundLibrary {
 
     /** Registry: Sound ambient.basalt_deltas.additions. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_ambient_basalt_deltas_additions
@@ -20,6 +22,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.basalt_deltas.loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_ambient_basalt_deltas_loop
@@ -29,6 +32,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.basalt_deltas.mood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_ambient_basalt_deltas_mood
@@ -38,6 +42,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_ambient_candle
@@ -47,6 +52,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.cave. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_ambient_cave
@@ -56,6 +62,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.crimson_forest.additions. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_ambient_crimson_forest_additions
@@ -65,6 +72,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.crimson_forest.loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_ambient_crimson_forest_loop
@@ -74,6 +82,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.crimson_forest.mood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_ambient_crimson_forest_mood
@@ -83,6 +92,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.nether_wastes.additions. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_ambient_nether_wastes_additions
@@ -92,6 +102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.nether_wastes.loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_ambient_nether_wastes_loop
@@ -101,6 +112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.nether_wastes.mood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_ambient_nether_wastes_mood
@@ -110,6 +122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.soulsand_valley.additions. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_ambient_soulsand_valley_additions
@@ -119,6 +132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.soulsand_valley.loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_ambient_soulsand_valley_loop
@@ -128,6 +142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.soulsand_valley.mood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_ambient_soulsand_valley_mood
@@ -137,6 +152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.underwater.additions. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_ambient_underwater_additions
@@ -146,6 +162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.underwater.enter. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_ambient_underwater_enter
@@ -155,6 +172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.underwater.exit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_ambient_underwater_exit
@@ -164,6 +182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.underwater.loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_ambient_underwater_loop
@@ -173,6 +192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.warped_forest.additions. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_ambient_warped_forest_additions
@@ -182,6 +202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.warped_forest.loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_ambient_warped_forest_loop
@@ -191,6 +212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.warped_forest.mood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_ambient_warped_forest_mood
@@ -200,6 +222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.weather.lightning.impact. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_ambient_weather_lightning_impact
@@ -209,6 +232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.weather.rain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_ambient_weather_rain
@@ -218,6 +242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.weather.the_end_light_flash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_ambient_weather_the_end_light_flash
@@ -227,6 +252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ambient.weather.thunder. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_ambient_weather_thunder
@@ -236,6 +262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound apply_effect.bad_omen. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_apply_effect_bad_omen
@@ -245,6 +272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound apply_effect.raid_omen. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_apply_effect_raid_omen
@@ -254,6 +282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound apply_effect.trial_omen. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_apply_effect_trial_omen
@@ -263,6 +292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.break_wolf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_armor_break_wolf
@@ -272,6 +302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.crack_wolf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_armor_crack_wolf
@@ -281,6 +312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.damage_wolf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_armor_damage_wolf
@@ -290,6 +322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_armor_equip_chain
@@ -299,6 +332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_armor_equip_copper
@@ -308,6 +342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_diamond. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_armor_equip_diamond
@@ -317,6 +352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_elytra. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_armor_equip_elytra
@@ -326,6 +362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_generic. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_armor_equip_generic
@@ -335,6 +372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_gold. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_armor_equip_gold
@@ -344,6 +382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_iron. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_armor_equip_iron
@@ -353,6 +392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_leather. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_armor_equip_leather
@@ -362,6 +402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_armor_equip_netherite
@@ -371,6 +412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.equip_wolf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_armor_equip_wolf
@@ -380,6 +422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.repair_wolf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_armor_repair_wolf
@@ -389,6 +432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound armor.unequip_wolf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_armor_unequip_wolf
@@ -398,6 +442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound beacon.activate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_beacon_activate
@@ -407,6 +452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound beacon.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_beacon_ambient
@@ -416,6 +462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound beacon.deactivate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_beacon_deactivate
@@ -425,6 +472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound beacon.power. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_beacon_power
@@ -434,6 +482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo_sapling.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Block Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_block_bamboo_sapling_break
@@ -443,6 +492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo_sapling.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Block Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_block_bamboo_sapling_place
@@ -452,6 +502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo_wood_hanging_sign.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_block_bamboo_wood_hanging_sign_hit
@@ -461,6 +512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_block_bamboo_break
@@ -470,6 +522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_block_bamboo_fall
@@ -479,6 +532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_block_bamboo_hit
@@ -488,6 +542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_block_bamboo_land
@@ -497,6 +552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_block_bamboo_place
@@ -506,6 +562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bamboo.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_block_bamboo_step
@@ -515,6 +572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.barrel.close. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_block_barrel_close
@@ -524,6 +582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.barrel.open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_block_barrel_open
@@ -533,6 +592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.beehive.drip. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_block_beehive_drip
@@ -542,6 +602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.beehive.enter. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_block_beehive_enter
@@ -551,6 +612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.beehive.exit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_block_beehive_exit
@@ -560,6 +622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.beehive.shear. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_block_beehive_shear
@@ -569,6 +632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.beehive.work. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_block_beehive_work
@@ -578,6 +642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bell.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_block_bell_hit
@@ -587,6 +652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.blastfurnace.fire_crackle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_block_blastfurnace_fire_crackle
@@ -596,6 +662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.blue_ice.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_block_blue_ice_break
@@ -605,6 +672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.blue_ice.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_block_blue_ice_fall
@@ -614,6 +682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.blue_ice.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_block_blue_ice_hit
@@ -623,6 +692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.blue_ice.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_block_blue_ice_jump
@@ -632,6 +702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.blue_ice.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_block_blue_ice_land
@@ -641,6 +712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.blue_ice.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_block_blue_ice_place
@@ -650,6 +722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.blue_ice.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_block_blue_ice_step
@@ -659,6 +732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.bowhit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_block_bowhit
@@ -668,6 +742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.brittle_ice.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_block_brittle_ice_break
@@ -677,6 +752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.brittle_ice.crack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_block_brittle_ice_crack
@@ -686,6 +762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.brittle_ice.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_block_brittle_ice_fall
@@ -695,6 +772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.brittle_ice.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_block_brittle_ice_hit
@@ -704,6 +782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.brittle_ice.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_block_brittle_ice_jump
@@ -713,6 +792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.brittle_ice.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_block_brittle_ice_land
@@ -722,6 +802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.brittle_ice.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_block_brittle_ice_place
@@ -731,6 +812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.brittle_ice.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_block_brittle_ice_step
@@ -740,6 +822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cactus_flower.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_block_cactus_flower_break
@@ -749,6 +832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cactus_flower.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_block_cactus_flower_place
@@ -758,6 +842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.campfire.crackle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_block_campfire_crackle
@@ -767,6 +852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cartography_table.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_block_cartography_table_use
@@ -776,6 +862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cave_vines.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_block_cave_vines_place
@@ -785,6 +872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cherry_wood_hanging_sign.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_block_cherry_wood_hanging_sign_hit
@@ -794,6 +882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chiseled_soulshale.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_break
@@ -803,6 +892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chiseled_soulshale.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_fall
@@ -812,6 +902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chiseled_soulshale.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_hit
@@ -821,6 +912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chiseled_soulshale.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_jump
@@ -830,6 +922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chiseled_soulshale.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_land
@@ -839,6 +932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chiseled_soulshale.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_place
@@ -848,6 +942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chiseled_soulshale.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_block_chiseled_soulshale_step
@@ -857,6 +952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chorusflower.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_block_chorusflower_death
@@ -866,6 +962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.chorusflower.grow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_block_chorusflower_grow
@@ -875,6 +972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cinnabar.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_block_cinnabar_break
@@ -884,6 +982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cinnabar.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_block_cinnabar_fall
@@ -893,6 +992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cinnabar.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_block_cinnabar_hit
@@ -902,6 +1002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cinnabar.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_block_cinnabar_jump
@@ -911,6 +1012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cinnabar.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_block_cinnabar_land
@@ -920,6 +1022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cinnabar.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_block_cinnabar_place
@@ -929,6 +1032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.cinnabar.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_block_cinnabar_step
@@ -938,6 +1042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.click. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_block_click
@@ -947,6 +1052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.comparator.click. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_block_comparator_click
@@ -956,6 +1062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.composter.empty. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_block_composter_empty
@@ -965,6 +1072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.composter.fill. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_block_composter_fill
@@ -974,6 +1082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.composter.fill_success. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_block_composter_fill_success
@@ -983,6 +1092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.composter.ready. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_block_composter_ready
@@ -992,6 +1102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_bulb.turn_off. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_block_copper_bulb_turn_off
@@ -1001,6 +1112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_bulb.turn_on. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_block_copper_bulb_turn_on
@@ -1010,6 +1122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_chest.closed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_block_copper_chest_closed
@@ -1019,6 +1132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_chest.open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_block_copper_chest_open
@@ -1028,6 +1142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_chest.oxidized.closed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_block_copper_chest_oxidized_closed
@@ -1037,6 +1152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_chest.oxidized.open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_block_copper_chest_oxidized_open
@@ -1046,6 +1162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_chest.weathered.closed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_block_copper_chest_weathered_closed
@@ -1055,6 +1172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_chest.weathered.open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_block_copper_chest_weathered_open
@@ -1064,6 +1182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_golem_statue.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_break
@@ -1073,6 +1192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_golem_statue.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_fall
@@ -1082,6 +1202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_golem_statue.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_hit
@@ -1091,6 +1212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_golem_statue.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_place
@@ -1100,6 +1222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.copper_golem_statue.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_block_copper_golem_statue_step
@@ -1109,6 +1232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_block_creaking_heart_ambient
@@ -1118,6 +1242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_block_creaking_heart_break
@@ -1127,6 +1252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_block_creaking_heart_fall
@@ -1136,6 +1262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_block_creaking_heart_hit
@@ -1145,6 +1272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_block_creaking_heart_jump
@@ -1154,6 +1282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_block_creaking_heart_land
@@ -1163,6 +1292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_block_creaking_heart_place
@@ -1172,6 +1302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.spawn_mob. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_block_creaking_heart_spawn_mob
@@ -1181,6 +1312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_block_creaking_heart_step
@@ -1190,6 +1322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.creaking_heart.trail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_block_creaking_heart_trail
@@ -1199,6 +1332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.deadbush.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_block_deadbush_ambient
@@ -1208,6 +1342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.decorated_pot.insert. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_block_decorated_pot_insert
@@ -1217,6 +1352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.decorated_pot.insert_fail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_block_decorated_pot_insert_fail
@@ -1226,6 +1362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dispenser.click. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_block_dispenser_click
@@ -1235,6 +1372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dispenser.fail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_block_dispenser_fail
@@ -1244,6 +1382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_block_dried_ghast_ambient
@@ -1253,6 +1392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.ambient_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_block_dried_ghast_ambient_water
@@ -1262,6 +1402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_block_dried_ghast_break
@@ -1271,6 +1412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_block_dried_ghast_fall
@@ -1280,6 +1422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_block_dried_ghast_jump
@@ -1289,6 +1432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_block_dried_ghast_land
@@ -1298,6 +1442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_block_dried_ghast_place
@@ -1307,6 +1452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.place_in_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_block_dried_ghast_place_in_water
@@ -1316,6 +1462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.state_change. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_block_dried_ghast_state_change
@@ -1325,6 +1472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dried_ghast.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_block_dried_ghast_step
@@ -1334,6 +1482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.dry_grass.ambient.attached. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_block_dry_grass_ambient_attached
@@ -1343,6 +1492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.enchanting_table.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_block_enchanting_table_use
@@ -1352,6 +1502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.end_portal_frame.fill. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_block_end_portal_frame_fill
@@ -1361,6 +1512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.end_portal.spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_block_end_portal_spawn
@@ -1370,6 +1522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.eyeblossom.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_block_eyeblossom_ambient
@@ -1379,6 +1532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.eyeblossom.close. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_block_eyeblossom_close
@@ -1388,6 +1542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.eyeblossom.close_long. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_block_eyeblossom_close_long
@@ -1397,6 +1552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.eyeblossom.open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_block_eyeblossom_open
@@ -1406,6 +1562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.eyeblossom.open_long. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_block_eyeblossom_open_long
@@ -1415,6 +1572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.false_permissions. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_block_false_permissions
@@ -1424,6 +1582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.firefly_bush.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_block_firefly_bush_ambient
@@ -1433,6 +1592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.frosted_ice.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_block_frosted_ice_break
@@ -1442,6 +1602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.frosted_ice.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_block_frosted_ice_fall
@@ -1451,6 +1612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.frosted_ice.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_block_frosted_ice_hit
@@ -1460,6 +1622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.frosted_ice.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_block_frosted_ice_jump
@@ -1469,6 +1632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.frosted_ice.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_block_frosted_ice_land
@@ -1478,6 +1642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.frosted_ice.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_block_frosted_ice_place
@@ -1487,6 +1652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.frosted_ice.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_block_frosted_ice_step
@@ -1496,6 +1662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.furnace.lit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_block_furnace_lit
@@ -1505,6 +1672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.grindstone.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_block_grindstone_use
@@ -1514,6 +1682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.hanging_sign.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_block_hanging_sign_hit
@@ -1523,6 +1692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice_crystal.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_block_ice_crystal_ambient
@@ -1532,6 +1702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice_crystal.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_block_ice_crystal_break
@@ -1541,6 +1712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice_crystal.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_block_ice_crystal_fall
@@ -1550,6 +1722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice_crystal.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_block_ice_crystal_hit
@@ -1559,6 +1732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice_crystal.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_block_ice_crystal_jump
@@ -1568,6 +1742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice_crystal.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_block_ice_crystal_land
@@ -1577,6 +1752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice_crystal.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_block_ice_crystal_place
@@ -1586,6 +1762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice_crystal.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_block_ice_crystal_step
@@ -1595,6 +1772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_block_ice_ambient
@@ -1604,6 +1782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_block_ice_break
@@ -1613,6 +1792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_block_ice_fall
@@ -1622,6 +1802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_block_ice_hit
@@ -1631,6 +1812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_block_ice_jump
@@ -1640,6 +1822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_block_ice_land
@@ -1649,6 +1832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_block_ice_place
@@ -1658,6 +1842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.ice.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_block_ice_step
@@ -1667,6 +1852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.icicle.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_block_icicle_break
@@ -1676,6 +1862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.icicle.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_block_icicle_fall
@@ -1685,6 +1872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.icicle.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_block_icicle_hit
@@ -1694,6 +1882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.icicle.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_block_icicle_jump
@@ -1703,6 +1892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.icicle.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_block_icicle_land
@@ -1712,6 +1902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.icicle.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_block_icicle_place
@@ -1721,6 +1912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.icicle.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_block_icicle_step
@@ -1730,6 +1922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.itemframe.add_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_block_itemframe_add_item
@@ -1739,6 +1932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.itemframe.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_block_itemframe_break
@@ -1748,6 +1942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.itemframe.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_block_itemframe_place
@@ -1757,6 +1952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.itemframe.remove_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_block_itemframe_remove_item
@@ -1766,6 +1962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.itemframe.rotate_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_block_itemframe_rotate_item
@@ -1775,6 +1972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.lantern.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_block_lantern_break
@@ -1784,6 +1982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.lantern.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_block_lantern_fall
@@ -1793,6 +1992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.lantern.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_block_lantern_hit
@@ -1802,6 +2002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.lantern.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_block_lantern_land
@@ -1811,6 +2012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.lantern.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_block_lantern_place
@@ -1820,6 +2022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.lantern.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_block_lantern_step
@@ -1829,6 +2032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.leaf_litter.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_block_leaf_litter_break
@@ -1838,6 +2042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.leaf_litter.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_block_leaf_litter_jump
@@ -1847,6 +2052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.leaf_litter.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_block_leaf_litter_land
@@ -1856,6 +2062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.leaf_litter.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_block_leaf_litter_place
@@ -1865,6 +2072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.leaf_litter.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_block_leaf_litter_step
@@ -1874,6 +2082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.loom.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_block_loom_use
@@ -1883,6 +2092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mangrove_roots.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_break
@@ -1892,6 +2102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mangrove_roots.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_fall
@@ -1901,6 +2112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mangrove_roots.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_hit
@@ -1910,6 +2122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mangrove_roots.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_jump
@@ -1919,6 +2132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mangrove_roots.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_land
@@ -1928,6 +2142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mangrove_roots.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_place
@@ -1937,6 +2152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mangrove_roots.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_block_mangrove_roots_step
@@ -1946,6 +2162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mob_spawner.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_block_mob_spawner_break
@@ -1955,6 +2172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mob_spawner.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_block_mob_spawner_jump
@@ -1964,6 +2182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mob_spawner.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_block_mob_spawner_land
@@ -1973,6 +2192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mob_spawner.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_block_mob_spawner_place
@@ -1982,6 +2202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mob_spawner.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_block_mob_spawner_step
@@ -1991,6 +2212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud_bricks.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_block_mud_bricks_break
@@ -2000,6 +2222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud_bricks.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_block_mud_bricks_fall
@@ -2009,6 +2232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud_bricks.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_block_mud_bricks_hit
@@ -2018,6 +2242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud_bricks.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_block_mud_bricks_jump
@@ -2027,6 +2252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud_bricks.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_block_mud_bricks_land
@@ -2036,6 +2262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud_bricks.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_block_mud_bricks_place
@@ -2045,6 +2272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud_bricks.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_block_mud_bricks_step
@@ -2054,6 +2282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_block_mud_break
@@ -2063,6 +2292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_block_mud_fall
@@ -2072,6 +2302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_block_mud_hit
@@ -2081,6 +2312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_block_mud_jump
@@ -2090,6 +2322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_block_mud_land
@@ -2099,6 +2332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_block_mud_place
@@ -2108,6 +2342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.mud.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_block_mud_step
@@ -2117,6 +2352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.muddy_mangrove_roots.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_break
@@ -2126,6 +2362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.muddy_mangrove_roots.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_fall
@@ -2135,6 +2372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.muddy_mangrove_roots.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_hit
@@ -2144,6 +2382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.muddy_mangrove_roots.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_jump
@@ -2153,6 +2392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.muddy_mangrove_roots.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_land
@@ -2162,6 +2402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.muddy_mangrove_roots.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_place
@@ -2171,6 +2412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.muddy_mangrove_roots.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_block_muddy_mangrove_roots_step
@@ -2180,6 +2422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.nether_wood_hanging_sign.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_block_nether_wood_hanging_sign_hit
@@ -2189,6 +2432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_ice.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_block_packed_ice_break
@@ -2198,6 +2442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_ice.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_block_packed_ice_fall
@@ -2207,6 +2452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_ice.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_block_packed_ice_hit
@@ -2216,6 +2462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_ice.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_block_packed_ice_jump
@@ -2225,6 +2472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_ice.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_block_packed_ice_land
@@ -2234,6 +2482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_ice.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_block_packed_ice_place
@@ -2243,6 +2492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_ice.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_block_packed_ice_step
@@ -2252,6 +2502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_mud.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_block_packed_mud_break
@@ -2261,6 +2512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_mud.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_block_packed_mud_fall
@@ -2270,6 +2522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_mud.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_block_packed_mud_hit
@@ -2279,6 +2532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_mud.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_block_packed_mud_jump
@@ -2288,6 +2542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_mud.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_block_packed_mud_land
@@ -2297,6 +2552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_mud.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_block_packed_mud_place
@@ -2306,6 +2562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.packed_mud.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_block_packed_mud_step
@@ -2315,6 +2572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.painting.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_block_painting_break
@@ -2324,6 +2582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.painting.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_block_painting_place
@@ -2333,6 +2592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.pale_hanging_moss.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_block_pale_hanging_moss_ambient
@@ -2342,6 +2602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.polished_tuff.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_block_polished_tuff_break
@@ -2351,6 +2612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.polished_tuff.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_block_polished_tuff_hit
@@ -2360,6 +2622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.polished_tuff.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_block_polished_tuff_jump
@@ -2369,6 +2632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.polished_tuff.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_block_polished_tuff_land
@@ -2378,6 +2642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.poplar_leaves.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_ambient
@@ -2387,6 +2652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.poplar_leaves.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_break
@@ -2396,6 +2662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.poplar_leaves.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_fall
@@ -2405,6 +2672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.poplar_leaves.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_hit
@@ -2414,6 +2682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.poplar_leaves.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_jump
@@ -2423,6 +2692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.poplar_leaves.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_land
@@ -2432,6 +2702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.poplar_leaves.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_place
@@ -2441,6 +2712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.poplar_leaves.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_block_poplar_leaves_step
@@ -2450,6 +2722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_ambient
@@ -2459,6 +2732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_break
@@ -2468,6 +2742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_fall
@@ -2477,6 +2752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.geyser_continuous_eruption_active. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_geyser_continuous_eruption_active
@@ -2486,6 +2762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.geyser_continuous_eruption_start. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_geyser_continuous_eruption_start
@@ -2495,6 +2772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.geyser_eruption_active. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_geyser_eruption_active
@@ -2504,6 +2782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.geyser_eruption_start. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_geyser_eruption_start
@@ -2513,6 +2792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_hit
@@ -2522,6 +2802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_jump
@@ -2531,6 +2812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_land
@@ -2540,6 +2822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_place
@@ -2549,6 +2832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.potent_sulfur.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_block_potent_sulfur_step
@@ -2558,6 +2842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.red_shrub.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_block_red_shrub_break
@@ -2567,6 +2852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.red_shrub.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_block_red_shrub_place
@@ -2576,6 +2862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin_brick.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_block_resin_brick_break
@@ -2585,6 +2872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin_brick.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_block_resin_brick_fall
@@ -2594,6 +2882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin_brick.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_block_resin_brick_hit
@@ -2603,6 +2892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin_brick.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_block_resin_brick_jump
@@ -2612,6 +2902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin_brick.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_block_resin_brick_land
@@ -2621,6 +2912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin_brick.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_block_resin_brick_place
@@ -2630,6 +2922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin_brick.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_block_resin_brick_step
@@ -2639,6 +2932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_block_resin_break
@@ -2648,6 +2942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_block_resin_fall
@@ -2657,6 +2952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_block_resin_hit
@@ -2666,6 +2962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_block_resin_jump
@@ -2675,6 +2972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_block_resin_land
@@ -2684,6 +2982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_block_resin_place
@@ -2693,6 +2992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.resin.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_block_resin_step
@@ -2702,6 +3002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sand.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_block_sand_ambient
@@ -2711,6 +3012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.scaffolding.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_block_scaffolding_break
@@ -2720,6 +3022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.scaffolding.climb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_block_scaffolding_climb
@@ -2729,6 +3032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.scaffolding.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_block_scaffolding_fall
@@ -2738,6 +3042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.scaffolding.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_block_scaffolding_hit
@@ -2747,6 +3052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.scaffolding.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_block_scaffolding_land
@@ -2756,6 +3062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.scaffolding.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_block_scaffolding_place
@@ -2765,6 +3072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.scaffolding.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_block_scaffolding_step
@@ -2774,6 +3082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf_mushroom.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_break
@@ -2783,6 +3092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf_mushroom.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_fall
@@ -2792,6 +3102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf_mushroom.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_jump
@@ -2801,6 +3112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf_mushroom.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_land
@@ -2810,6 +3122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf_mushroom.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_place
@@ -2819,6 +3132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf_mushroom.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_block_shelf_mushroom_step
@@ -2828,6 +3142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf.activate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_block_shelf_activate
@@ -2837,6 +3152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_block_shelf_break
@@ -2846,6 +3162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf.deactivate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_block_shelf_deactivate
@@ -2855,6 +3172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf.multi_swap. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_block_shelf_multi_swap
@@ -2864,6 +3182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf.open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_block_shelf_open
@@ -2873,6 +3192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf.place_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_block_shelf_place_item
@@ -2882,6 +3202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.shelf.single_swap. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_block_shelf_single_swap
@@ -2891,6 +3212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sign.waxed_interact_fail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_block_sign_waxed_interact_fail
@@ -2900,6 +3222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.smoker.smoke. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_block_smoker_smoke
@@ -2909,6 +3232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sniffer_egg.crack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_block_sniffer_egg_crack
@@ -2918,6 +3242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sniffer_egg.hatch. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_block_sniffer_egg_hatch
@@ -2927,6 +3252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.stonecutter.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_block_stonecutter_use
@@ -2936,6 +3262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.straw_bed.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_block_straw_bed_break
@@ -2945,6 +3272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.straw_bed.break_leave. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_block_straw_bed_break_leave
@@ -2954,6 +3282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.straw_bed.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_block_straw_bed_fall
@@ -2963,6 +3292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.straw_bed.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_block_straw_bed_hit
@@ -2972,6 +3302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.straw_bed.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_block_straw_bed_jump
@@ -2981,6 +3312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.straw_bed.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_block_straw_bed_land
@@ -2990,6 +3322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.straw_bed.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_block_straw_bed_place
@@ -2999,6 +3332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.straw_bed.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Building and Decoration Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_block_straw_bed_step
@@ -3008,6 +3342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur_spike.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_break
@@ -3017,6 +3352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur_spike.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_fall
@@ -3026,6 +3362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur_spike.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_hit
@@ -3035,6 +3372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur_spike.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_jump
@@ -3044,6 +3382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur_spike.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_land
@@ -3053,6 +3392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur_spike.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_place
@@ -3062,6 +3402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur_spike.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_block_sulfur_spike_step
@@ -3071,6 +3412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_block_sulfur_break
@@ -3080,6 +3422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_block_sulfur_fall
@@ -3089,6 +3432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_block_sulfur_hit
@@ -3098,6 +3442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_block_sulfur_jump
@@ -3107,6 +3452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_block_sulfur_land
@@ -3116,6 +3462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_block_sulfur_place
@@ -3125,6 +3472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sulfur.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_block_sulfur_step
@@ -3134,6 +3482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sweet_berry_bush.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_block_sweet_berry_bush_break
@@ -3143,6 +3492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sweet_berry_bush.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_block_sweet_berry_bush_hurt
@@ -3152,6 +3502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sweet_berry_bush.pick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_block_sweet_berry_bush_pick
@@ -3161,6 +3512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.sweet_berry_bush.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_block_sweet_berry_bush_place
@@ -3170,6 +3522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.tripwire.click. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Device and Storage Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_block_tripwire_click
@@ -3179,6 +3532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.tuff_bricks.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_block_tuff_bricks_break
@@ -3188,6 +3542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.tuff_bricks.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_block_tuff_bricks_hit
@@ -3197,6 +3552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.tuff.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_block_tuff_break
@@ -3206,6 +3562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.tuff.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Block Material Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_block_tuff_hit
@@ -3215,6 +3572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.turtle_egg.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_block_turtle_egg_break
@@ -3224,6 +3582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.turtle_egg.crack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_block_turtle_egg_crack
@@ -3233,6 +3592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.turtle_egg.drop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Special Block Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_block_turtle_egg_drop
@@ -3242,6 +3602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.weeping_vines.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_block_weeping_vines_break
@@ -3251,6 +3612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.weeping_vines.fall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_block_weeping_vines_fall
@@ -3260,6 +3622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.weeping_vines.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_block_weeping_vines_hit
@@ -3269,6 +3632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.weeping_vines.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_block_weeping_vines_jump
@@ -3278,6 +3642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.weeping_vines.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_block_weeping_vines_land
@@ -3287,6 +3652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.weeping_vines.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_block_weeping_vines_place
@@ -3296,6 +3662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.weeping_vines.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_block_weeping_vines_step
@@ -3305,6 +3672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound block.weeping_vines.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Plant and Terrain Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_block_weeping_vines_use
@@ -3314,6 +3682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bloom.sculk_catalyst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_bloom_sculk_catalyst
@@ -3323,6 +3692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bottle.dragonbreath. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_bottle_dragonbreath
@@ -3332,6 +3702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bottle.empty. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_bottle_empty
@@ -3341,6 +3712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bottle.fill. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_bottle_fill
@@ -3350,6 +3722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_break_amethyst_block
@@ -3359,6 +3732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.amethyst_cluster. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_break_amethyst_cluster
@@ -3368,6 +3742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.azalea. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_break_azalea
@@ -3377,6 +3752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.bamboo_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_break_bamboo_wood
@@ -3386,6 +3762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.bamboo_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_break_bamboo_wood_hanging_sign
@@ -3395,6 +3772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_break_big_dripleaf
@@ -3404,6 +3782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.calcite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_break_calcite
@@ -3413,6 +3792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.cherry_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_break_cherry_leaves
@@ -3422,6 +3802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.cherry_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_break_cherry_wood
@@ -3431,6 +3812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.cherry_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_break_cherry_wood_hanging_sign
@@ -3440,6 +3822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_break_chiseled_bookshelf
@@ -3449,6 +3832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.copper_bulb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_break_copper_bulb
@@ -3458,6 +3842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.copper_grate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_break_copper_grate
@@ -3467,6 +3852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.decorated_pot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_break_decorated_pot
@@ -3476,6 +3862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.dirt_with_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_break_dirt_with_roots
@@ -3485,6 +3872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.dripstone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_break_dripstone_block
@@ -3494,6 +3882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.frog_spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_break_frog_spawn
@@ -3503,6 +3892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.froglight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_break_froglight
@@ -3512,6 +3902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.hanging_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_break_hanging_roots
@@ -3521,6 +3912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_break_hanging_sign
@@ -3530,6 +3922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.heavy_core. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_break_heavy_core
@@ -3539,6 +3932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.iron. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_break_iron
@@ -3548,6 +3942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.large_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_break_large_amethyst_bud
@@ -3557,6 +3952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.medium_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_break_medium_amethyst_bud
@@ -3566,6 +3962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.nether_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_break_nether_wood
@@ -3575,6 +3972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.nether_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_break_nether_wood_hanging_sign
@@ -3584,6 +3982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.pink_petals. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_break_pink_petals
@@ -3593,6 +3992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_break_pointed_dripstone
@@ -3602,6 +4002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.sculk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_break_sculk
@@ -3611,6 +4012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.sculk_catalyst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_break_sculk_catalyst
@@ -3620,6 +4022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_break_sculk_sensor
@@ -3629,6 +4032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.sculk_shrieker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_break_sculk_shrieker
@@ -3638,6 +4042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.sculk_vein. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_break_sculk_vein
@@ -3647,6 +4052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_break_slime
@@ -3656,6 +4062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.small_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_break_small_amethyst_bud
@@ -3665,6 +4072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_break_sponge
@@ -3674,6 +4082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.spore_blossom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_break_spore_blossom
@@ -3683,6 +4092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.suspicious_gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_break_suspicious_gravel
@@ -3692,6 +4102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.suspicious_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_break_suspicious_sand
@@ -3701,6 +4112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.tuff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_break_tuff
@@ -3710,6 +4122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.web. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_break_web
@@ -3719,6 +4132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound break.wet_sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_break_wet_sponge
@@ -3728,6 +4142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound breeze_wind_charge.burst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_breeze_wind_charge_burst
@@ -3737,6 +4152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound brush_completed.suspicious_gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_brush_completed_suspicious_gravel
@@ -3746,6 +4162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound brush_completed.suspicious_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_brush_completed_suspicious_sand
@@ -3755,6 +4172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound brush.generic. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_brush_generic
@@ -3764,6 +4182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound brush.suspicious_gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_brush_suspicious_gravel
@@ -3773,6 +4192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound brush.suspicious_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_brush_suspicious_sand
@@ -3782,6 +4202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bubble.down. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_bubble_down
@@ -3791,6 +4212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bubble.downinside. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_bubble_downinside
@@ -3800,6 +4222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bubble.pop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_bubble_pop
@@ -3809,6 +4232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bubble.up. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_bubble_up
@@ -3818,6 +4242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bubble.upinside. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_bubble_upinside
@@ -3827,6 +4252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bucket.empty_fish. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_bucket_empty_fish
@@ -3836,6 +4262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bucket.empty_lava. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_bucket_empty_lava
@@ -3845,6 +4272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bucket.empty_powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_bucket_empty_powder_snow
@@ -3854,6 +4282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bucket.empty_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_bucket_empty_water
@@ -3863,6 +4292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bucket.fill_fish. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_bucket_fill_fish
@@ -3872,6 +4302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bucket.fill_lava. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_bucket_fill_lava
@@ -3881,6 +4312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bucket.fill_powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_bucket_fill_powder_snow
@@ -3890,6 +4322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bucket.fill_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_bucket_fill_water
@@ -3899,6 +4332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bundle.drop_contents. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_bundle_drop_contents
@@ -3908,6 +4342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bundle.insert. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_bundle_insert
@@ -3917,6 +4352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bundle.insert_fail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_bundle_insert_fail
@@ -3926,6 +4362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound bundle.remove_one. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_bundle_remove_one
@@ -3935,6 +4372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cake.add_candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_cake_add_candle
@@ -3944,6 +4382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound camera.take_picture. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_camera_take_picture
@@ -3953,6 +4392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron_drip.lava.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_cauldron_drip_lava_pointed_dripstone
@@ -3962,6 +4402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron_drip.water.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_cauldron_drip_water_pointed_dripstone
@@ -3971,6 +4412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.adddye. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_cauldron_adddye
@@ -3980,6 +4422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.cleanarmor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_cauldron_cleanarmor
@@ -3989,6 +4432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.cleanbanner. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_cauldron_cleanbanner
@@ -3998,6 +4442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.cleanshulkerbox. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_cauldron_cleanshulkerbox
@@ -4007,6 +4452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.dyearmor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_cauldron_dyearmor
@@ -4016,6 +4462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.dyeshulkerbox. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_cauldron_dyeshulkerbox
@@ -4025,6 +4472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.explode. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_cauldron_explode
@@ -4034,6 +4482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.fillpotion. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_cauldron_fillpotion
@@ -4043,6 +4492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.fillwater. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_cauldron_fillwater
@@ -4052,6 +4502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.takepotion. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_cauldron_takepotion
@@ -4061,6 +4512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound cauldron.takewater. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_cauldron_takewater
@@ -4070,6 +4522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound charge.sculk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_charge_sculk
@@ -4079,6 +4532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound chime.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_chime_amethyst_block
@@ -4088,6 +4542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.bamboo_wood_button. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_click_off_bamboo_wood_button
@@ -4097,6 +4552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.bamboo_wood_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_click_off_bamboo_wood_pressure_plate
@@ -4106,6 +4562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.cherry_wood_button. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_click_off_cherry_wood_button
@@ -4115,6 +4572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.cherry_wood_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_click_off_cherry_wood_pressure_plate
@@ -4124,6 +4582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.metal_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_click_off_metal_pressure_plate
@@ -4133,6 +4592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.nether_wood_button. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_click_off_nether_wood_button
@@ -4142,6 +4602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.nether_wood_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_click_off_nether_wood_pressure_plate
@@ -4151,6 +4612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.stone_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_click_off_stone_pressure_plate
@@ -4160,6 +4622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_off.wooden_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_click_off_wooden_pressure_plate
@@ -4169,6 +4632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.bamboo_wood_button. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_click_on_bamboo_wood_button
@@ -4178,6 +4642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.bamboo_wood_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_click_on_bamboo_wood_pressure_plate
@@ -4187,6 +4652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.cherry_wood_button. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_click_on_cherry_wood_button
@@ -4196,6 +4662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.cherry_wood_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_click_on_cherry_wood_pressure_plate
@@ -4205,6 +4672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.metal_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_click_on_metal_pressure_plate
@@ -4214,6 +4682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.nether_wood_button. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_click_on_nether_wood_button
@@ -4223,6 +4692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.nether_wood_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_click_on_nether_wood_pressure_plate
@@ -4232,6 +4702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.stone_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_click_on_stone_pressure_plate
@@ -4241,6 +4712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound click_on.wooden_pressure_plate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_click_on_wooden_pressure_plate
@@ -4250,6 +4722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close_door.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_close_door_copper
@@ -4259,6 +4732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.bamboo_wood_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_close_bamboo_wood_door
@@ -4268,6 +4742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.bamboo_wood_fence_gate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_close_bamboo_wood_fence_gate
@@ -4277,6 +4752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.bamboo_wood_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_close_bamboo_wood_trapdoor
@@ -4286,6 +4762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.cherry_wood_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_close_cherry_wood_door
@@ -4295,6 +4772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.cherry_wood_fence_gate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_close_cherry_wood_fence_gate
@@ -4304,6 +4782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.cherry_wood_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_close_cherry_wood_trapdoor
@@ -4313,6 +4792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.fence_gate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_close_fence_gate
@@ -4322,6 +4802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.iron_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_close_iron_door
@@ -4331,6 +4812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.iron_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_close_iron_trapdoor
@@ -4340,6 +4822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.nether_wood_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_close_nether_wood_door
@@ -4349,6 +4832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.nether_wood_fence_gate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_close_nether_wood_fence_gate
@@ -4358,6 +4842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.nether_wood_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_close_nether_wood_trapdoor
@@ -4367,6 +4852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.wooden_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_close_wooden_door
@@ -4376,6 +4862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound close.wooden_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_close_wooden_trapdoor
@@ -4385,6 +4872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound component.jump_to_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_component_jump_to_block
@@ -4394,6 +4882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound conduit.activate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_conduit_activate
@@ -4403,6 +4892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound conduit.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_conduit_ambient
@@ -4412,6 +4902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound conduit.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_conduit_attack
@@ -4421,6 +4912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound conduit.deactivate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_conduit_deactivate
@@ -4430,6 +4922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound conduit.short. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_conduit_short
@@ -4439,6 +4932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound copper.wax.off. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_copper_wax_off
@@ -4448,6 +4942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound copper.wax.on. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_copper_wax_on
@@ -4457,6 +4952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crafter.craft. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_crafter_craft
@@ -4466,6 +4962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crafter.disable_slot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_crafter_disable_slot
@@ -4475,6 +4972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crafter.fail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_crafter_fail
@@ -4484,6 +4982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crossbow.loading.end. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_crossbow_loading_end
@@ -4493,6 +4992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crossbow.loading.middle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_crossbow_loading_middle
@@ -4502,6 +5002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crossbow.loading.start. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_crossbow_loading_start
@@ -4511,6 +5012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crossbow.quick_charge.end. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_crossbow_quick_charge_end
@@ -4520,6 +5022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crossbow.quick_charge.middle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_crossbow_quick_charge_middle
@@ -4529,6 +5032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crossbow.quick_charge.start. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_crossbow_quick_charge_start
@@ -4538,6 +5042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound crossbow.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_crossbow_shoot
@@ -4547,6 +5052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound damage.fallbig. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_damage_fallbig
@@ -4556,6 +5062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound damage.fallsmall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_damage_fallsmall
@@ -4565,6 +5072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound damage.thorns. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_damage_thorns
@@ -4574,6 +5082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.ancient_debris. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_dig_ancient_debris
@@ -4583,6 +5092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.azalea_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_dig_azalea_leaves
@@ -4592,6 +5102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.basalt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_dig_basalt
@@ -4601,6 +5112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.bone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_dig_bone_block
@@ -4610,6 +5122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_dig_candle
@@ -4619,6 +5132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_dig_cave_vines
@@ -4628,6 +5142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_dig_chain
@@ -4637,6 +5152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.cloth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_dig_cloth
@@ -4646,6 +5162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_dig_copper
@@ -4655,6 +5172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.coral. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_dig_coral
@@ -4664,6 +5182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.deepslate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_dig_deepslate
@@ -4673,6 +5192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.deepslate_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_dig_deepslate_bricks
@@ -4682,6 +5202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.fungus. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_dig_fungus
@@ -4691,6 +5212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.grass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_dig_grass
@@ -4700,6 +5222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_dig_gravel
@@ -4709,6 +5232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.honey_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_dig_honey_block
@@ -4718,6 +5242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.lodestone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_dig_lodestone
@@ -4727,6 +5252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.moss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_dig_moss
@@ -4736,6 +5262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.nether_brick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_dig_nether_brick
@@ -4745,6 +5272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.nether_gold_ore. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_dig_nether_gold_ore
@@ -4754,6 +5282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.nether_sprouts. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_dig_nether_sprouts
@@ -4763,6 +5292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.nether_wart. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_dig_nether_wart
@@ -4772,6 +5302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_dig_netherite
@@ -4781,6 +5312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.netherrack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_dig_netherrack
@@ -4790,6 +5322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.nylium. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_dig_nylium
@@ -4799,6 +5332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_dig_powder_snow
@@ -4808,6 +5342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_dig_roots
@@ -4817,6 +5352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_dig_sand
@@ -4826,6 +5362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.shroomlight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_dig_shroomlight
@@ -4835,6 +5372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_dig_snow
@@ -4844,6 +5382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.soul_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_dig_soul_sand
@@ -4853,6 +5392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.soul_soil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_dig_soul_soil
@@ -4862,6 +5402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.stem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_dig_stem
@@ -4871,6 +5412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.stone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_dig_stone
@@ -4880,6 +5422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_dig_vines
@@ -4889,6 +5432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound dig.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_dig_wood
@@ -4898,6 +5442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound drip.lava.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_drip_lava_pointed_dripstone
@@ -4907,6 +5452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound drip.water.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_drip_water_pointed_dripstone
@@ -4916,6 +5462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound elytra.loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_elytra_loop
@@ -4925,6 +5472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.cushion.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_entity_cushion_break
@@ -4934,6 +5482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.cushion.get_up. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_entity_cushion_get_up
@@ -4943,6 +5492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.cushion.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_entity_cushion_place
@@ -4952,6 +5502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.cushion.sit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_entity_cushion_sit
@@ -4961,6 +5512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.egg.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_entity_egg_throw
@@ -4970,6 +5522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.ender_eye.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_entity_ender_eye_death
@@ -4979,6 +5532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.ender_eye.launch. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_entity_ender_eye_launch
@@ -4988,6 +5542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.ender_pearl.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_entity_ender_pearl_throw
@@ -4997,6 +5552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.fishing_bobber.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_entity_fishing_bobber_throw
@@ -5006,6 +5562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.fox.teleport. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_entity_fox_teleport
@@ -5015,6 +5572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.generic.splash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_entity_generic_splash
@@ -5024,6 +5582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.generic.teleport. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_entity_generic_teleport
@@ -5033,6 +5592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.ice_ball.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_entity_ice_ball_break
@@ -5042,6 +5602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.ice_ball.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_entity_ice_ball_throw
@@ -5051,6 +5612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.player.teleport. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_entity_player_teleport
@@ -5060,6 +5622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.potion.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_entity_potion_throw
@@ -5069,6 +5632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.snowball.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_entity_snowball_throw
@@ -5078,6 +5642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.splash_potion.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_entity_splash_potion_break
@@ -5087,6 +5652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.splash_potion.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_entity_splash_potion_throw
@@ -5096,6 +5662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.wind_charge.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_entity_wind_charge_throw
@@ -5105,6 +5672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.wither_skeleton.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_entity_wither_skeleton_ambient
@@ -5114,6 +5682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.wither_skeleton.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_entity_wither_skeleton_death
@@ -5123,6 +5692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.wither_skeleton.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_entity_wither_skeleton_hurt
@@ -5132,6 +5702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.wither_skeleton.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_entity_wither_skeleton_step
@@ -5141,6 +5712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound entity.zombie.converted_to_drowned. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_entity_zombie_converted_to_drowned
@@ -5150,6 +5722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound extinguish.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_extinguish_candle
@@ -5159,6 +5732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_fall_amethyst_block
@@ -5168,6 +5742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.amethyst_cluster. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_fall_amethyst_cluster
@@ -5177,6 +5752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.ancient_debris. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_fall_ancient_debris
@@ -5186,6 +5762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.azalea. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_fall_azalea
@@ -5195,6 +5772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.azalea_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_fall_azalea_leaves
@@ -5204,6 +5782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.bamboo_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_fall_bamboo_wood
@@ -5213,6 +5792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.basalt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_fall_basalt
@@ -5222,6 +5802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_fall_big_dripleaf
@@ -5231,6 +5812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.bone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_fall_bone_block
@@ -5240,6 +5822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.calcite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_fall_calcite
@@ -5249,6 +5832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_fall_cave_vines
@@ -5258,6 +5842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_fall_chain
@@ -5267,6 +5852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.cherry_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_fall_cherry_leaves
@@ -5276,6 +5862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.cherry_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_fall_cherry_wood
@@ -5285,6 +5872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.cloth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_fall_cloth
@@ -5294,6 +5882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_fall_copper
@@ -5303,6 +5892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.copper_bulb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_fall_copper_bulb
@@ -5312,6 +5902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.coral. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_fall_coral
@@ -5321,6 +5912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.deepslate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_fall_deepslate
@@ -5330,6 +5922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.deepslate_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_fall_deepslate_bricks
@@ -5339,6 +5932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.dirt_with_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_fall_dirt_with_roots
@@ -5348,6 +5942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.dripstone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_fall_dripstone_block
@@ -5357,6 +5952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.egg. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_fall_egg
@@ -5366,6 +5962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.grass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_fall_grass
@@ -5375,6 +5972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_fall_gravel
@@ -5384,6 +5982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.hanging_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_fall_hanging_roots
@@ -5393,6 +5992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.honey_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_fall_honey_block
@@ -5402,6 +6002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.ladder. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_fall_ladder
@@ -5411,6 +6012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.moss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_fall_moss
@@ -5420,6 +6022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.nether_brick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_fall_nether_brick
@@ -5429,6 +6032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.nether_gold_ore. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_fall_nether_gold_ore
@@ -5438,6 +6042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.nether_sprouts. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_fall_nether_sprouts
@@ -5447,6 +6052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.nether_wart. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_fall_nether_wart
@@ -5456,6 +6062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.nether_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_fall_nether_wood
@@ -5465,6 +6072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_fall_netherite
@@ -5474,6 +6082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.netherrack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_fall_netherrack
@@ -5483,6 +6092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.nylium. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_fall_nylium
@@ -5492,6 +6102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.pink_petals. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_fall_pink_petals
@@ -5501,6 +6112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_fall_pointed_dripstone
@@ -5510,6 +6122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_fall_powder_snow
@@ -5519,6 +6132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_fall_roots
@@ -5528,6 +6142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_fall_sand
@@ -5537,6 +6152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_fall_sculk_sensor
@@ -5546,6 +6162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.sculk_shrieker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_fall_sculk_shrieker
@@ -5555,6 +6172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.shroomlight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_fall_shroomlight
@@ -5564,6 +6182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_fall_slime
@@ -5573,6 +6192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_fall_snow
@@ -5582,6 +6202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.soul_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_fall_soul_sand
@@ -5591,6 +6212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.soul_soil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_fall_soul_soil
@@ -5600,6 +6222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.spore_blossom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_fall_spore_blossom
@@ -5609,6 +6232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.stem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_fall_stem
@@ -5618,6 +6242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.stone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_fall_stone
@@ -5627,6 +6252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.tuff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_fall_tuff
@@ -5636,6 +6262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_fall_vines
@@ -5645,6 +6272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fall.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_fall_wood
@@ -5654,6 +6282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fire.fire. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_fire_fire
@@ -5663,6 +6292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound fire.ignite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_fire_ignite
@@ -5672,6 +6302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound firework.blast. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_firework_blast
@@ -5681,6 +6312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound firework.large_blast. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_firework_large_blast
@@ -5690,6 +6322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound firework.launch. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_firework_launch
@@ -5699,6 +6332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound firework.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_firework_shoot
@@ -5708,6 +6342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound firework.twinkle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_firework_twinkle
@@ -5717,6 +6352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound game.player.attack.critical. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_game_player_attack_critical
@@ -5726,6 +6362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound game.player.attack.nodamage. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_game_player_attack_nodamage
@@ -5735,6 +6372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound game.player.attack.strong. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_game_player_attack_strong
@@ -5744,6 +6382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound game.player.die. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_game_player_die
@@ -5753,6 +6392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound game.player.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_game_player_hurt
@@ -5762,6 +6402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hatch.frog_spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_hatch_frog_spawn
@@ -5771,6 +6412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_hit_amethyst_block
@@ -5780,6 +6422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.amethyst_cluster. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_hit_amethyst_cluster
@@ -5789,6 +6432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.ancient_debris. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_hit_ancient_debris
@@ -5798,6 +6442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.anvil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_hit_anvil
@@ -5807,6 +6452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.azalea. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_hit_azalea
@@ -5816,6 +6462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.azalea_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_hit_azalea_leaves
@@ -5825,6 +6472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.bamboo_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_hit_bamboo_wood
@@ -5834,6 +6482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.basalt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_hit_basalt
@@ -5843,6 +6492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_hit_big_dripleaf
@@ -5852,6 +6502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.bone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_hit_bone_block
@@ -5861,6 +6512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.calcite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_hit_calcite
@@ -5870,6 +6522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_hit_candle
@@ -5879,6 +6532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_hit_cave_vines
@@ -5888,6 +6542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_hit_chain
@@ -5897,6 +6552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.cherry_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_hit_cherry_leaves
@@ -5906,6 +6562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.cherry_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_hit_cherry_wood
@@ -5915,6 +6572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_hit_chiseled_bookshelf
@@ -5924,6 +6582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.cloth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_hit_cloth
@@ -5933,6 +6592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_hit_copper
@@ -5942,6 +6602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.copper_bulb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_hit_copper_bulb
@@ -5951,6 +6612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.coral. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_hit_coral
@@ -5960,6 +6622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.deepslate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_hit_deepslate
@@ -5969,6 +6632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.deepslate_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_hit_deepslate_bricks
@@ -5978,6 +6642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.dirt_with_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_hit_dirt_with_roots
@@ -5987,6 +6652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.dripstone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_hit_dripstone_block
@@ -5996,6 +6662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.grass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_hit_grass
@@ -6005,6 +6672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_hit_gravel
@@ -6014,6 +6682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.hanging_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_hit_hanging_roots
@@ -6023,6 +6692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.honey_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_hit_honey_block
@@ -6032,6 +6702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.iron. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_hit_iron
@@ -6041,6 +6712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.ladder. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_hit_ladder
@@ -6050,6 +6722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.moss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_hit_moss
@@ -6059,6 +6732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.nether_brick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_hit_nether_brick
@@ -6068,6 +6742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.nether_gold_ore. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_hit_nether_gold_ore
@@ -6077,6 +6752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.nether_sprouts. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_hit_nether_sprouts
@@ -6086,6 +6762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.nether_wart. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_hit_nether_wart
@@ -6095,6 +6772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.nether_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_hit_nether_wood
@@ -6104,6 +6782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_hit_netherite
@@ -6113,6 +6792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.netherrack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_hit_netherrack
@@ -6122,6 +6802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.nylium. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_hit_nylium
@@ -6131,6 +6812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.pink_petals. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_hit_pink_petals
@@ -6140,6 +6822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_hit_pointed_dripstone
@@ -6149,6 +6832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_hit_powder_snow
@@ -6158,6 +6842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_hit_roots
@@ -6167,6 +6852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_hit_sand
@@ -6176,6 +6862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.sculk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_hit_sculk
@@ -6185,6 +6872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.sculk_catalyst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_hit_sculk_catalyst
@@ -6194,6 +6882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_hit_sculk_sensor
@@ -6203,6 +6892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.sculk_shrieker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_hit_sculk_shrieker
@@ -6212,6 +6902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.shroomlight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_hit_shroomlight
@@ -6221,6 +6912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_hit_slime
@@ -6230,6 +6922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_hit_snow
@@ -6239,6 +6932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.soul_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_hit_soul_sand
@@ -6248,6 +6942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.soul_soil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_hit_soul_soil
@@ -6257,6 +6952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_hit_sponge
@@ -6266,6 +6962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.spore_blossom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_hit_spore_blossom
@@ -6275,6 +6972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.stem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_hit_stem
@@ -6284,6 +6982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.stone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_hit_stone
@@ -6293,6 +6992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.suspicious_gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_hit_suspicious_gravel
@@ -6302,6 +7002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.suspicious_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_hit_suspicious_sand
@@ -6311,6 +7012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.tuff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_hit_tuff
@@ -6320,6 +7022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_hit_vines
@@ -6329,6 +7032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.wet_sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_hit_wet_sponge
@@ -6338,6 +7042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hit.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_hit_wood
@@ -6347,6 +7052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound horn.call.0. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_horn_call_0
@@ -6356,6 +7062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound horn.call.1. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_horn_call_1
@@ -6365,6 +7072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound horn.call.2. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_horn_call_2
@@ -6374,6 +7082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound horn.call.3. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_horn_call_3
@@ -6383,6 +7092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound horn.call.4. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_horn_call_4
@@ -6392,6 +7102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound horn.call.5. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_horn_call_5
@@ -6401,6 +7112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound horn.call.6. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_horn_call_6
@@ -6410,6 +7122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound horn.call.7. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_horn_call_7
@@ -6419,6 +7132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound hud.bubble.pop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_hud_bubble_pop
@@ -6428,6 +7142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound imitate.fuse. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_imitate_fuse
@@ -6437,6 +7152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound insert_enchanted.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_insert_enchanted_chiseled_bookshelf
@@ -6446,6 +7162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound insert.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_insert_chiseled_bookshelf
@@ -6455,6 +7172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.bone_meal.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_item_bone_meal_use
@@ -6464,6 +7182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.book.page_turn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_item_book_page_turn
@@ -6473,6 +7192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.book.put. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_item_book_put
@@ -6482,6 +7202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.enchant.lunge1. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_item_enchant_lunge1
@@ -6491,6 +7212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.enchant.lunge2. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_item_enchant_lunge2
@@ -6500,6 +7222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.enchant.lunge3. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_item_enchant_lunge3
@@ -6509,6 +7232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.firecharge.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_item_firecharge_use
@@ -6518,6 +7242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.shield.block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_item_shield_block
@@ -6527,6 +7252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.spear.attack_hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_item_spear_attack_hit
@@ -6536,6 +7262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.spear.attack_miss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_item_spear_attack_miss
@@ -6545,6 +7272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.spear.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_item_spear_hit
@@ -6554,6 +7282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.spear.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_item_spear_use
@@ -6563,6 +7292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.spyglass.stop_using. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_item_spyglass_stop_using
@@ -6572,6 +7302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.spyglass.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_item_spyglass_use
@@ -6581,6 +7312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.sulfur_cube.empty. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_item_sulfur_cube_empty
@@ -6590,6 +7322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.sulfur_cube.fill. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_item_sulfur_cube_fill
@@ -6599,6 +7332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.trident.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_item_trident_hit
@@ -6608,6 +7342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.trident.hit_ground. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_item_trident_hit_ground
@@ -6617,6 +7352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.trident.return. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_item_trident_return
@@ -6626,6 +7362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.trident.riptide_1. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_item_trident_riptide_1
@@ -6635,6 +7372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.trident.riptide_2. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_item_trident_riptide_2
@@ -6644,6 +7382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.trident.riptide_3. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_item_trident_riptide_3
@@ -6653,6 +7392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.trident.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_item_trident_throw
@@ -6662,6 +7402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.trident.thunder. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_item_trident_thunder
@@ -6671,6 +7412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.wooden_spear.attack_hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_item_wooden_spear_attack_hit
@@ -6680,6 +7422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.wooden_spear.attack_miss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_item_wooden_spear_attack_miss
@@ -6689,6 +7432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.wooden_spear.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_item_wooden_spear_hit
@@ -6698,6 +7442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound item.wooden_spear.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_item_wooden_spear_use
@@ -6707,6 +7452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_jump_amethyst_block
@@ -6716,6 +7462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.amethyst_cluster. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_jump_amethyst_cluster
@@ -6725,6 +7472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.ancient_debris. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_jump_ancient_debris
@@ -6734,6 +7482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.anvil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_jump_anvil
@@ -6743,6 +7492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.azalea. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_jump_azalea
@@ -6752,6 +7502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.azalea_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_jump_azalea_leaves
@@ -6761,6 +7512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.bamboo_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_jump_bamboo_wood
@@ -6770,6 +7522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.basalt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_jump_basalt
@@ -6779,6 +7532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_jump_big_dripleaf
@@ -6788,6 +7542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.bone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_jump_bone_block
@@ -6797,6 +7552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.calcite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_jump_calcite
@@ -6806,6 +7562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_jump_candle
@@ -6815,6 +7572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_jump_cave_vines
@@ -6824,6 +7582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_jump_chain
@@ -6833,6 +7592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.cherry_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_jump_cherry_leaves
@@ -6842,6 +7602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.cherry_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_jump_cherry_wood
@@ -6851,6 +7612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_jump_chiseled_bookshelf
@@ -6860,6 +7622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.cloth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_jump_cloth
@@ -6869,6 +7632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_jump_copper
@@ -6878,6 +7642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.copper_bulb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_jump_copper_bulb
@@ -6887,6 +7652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.copper_grate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_jump_copper_grate
@@ -6896,6 +7662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.coral. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_jump_coral
@@ -6905,6 +7672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.decorated_pot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_jump_decorated_pot
@@ -6914,6 +7682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.deepslate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_jump_deepslate
@@ -6923,6 +7692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.deepslate_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_jump_deepslate_bricks
@@ -6932,6 +7702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.dirt_with_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_jump_dirt_with_roots
@@ -6941,6 +7712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.dripstone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_jump_dripstone_block
@@ -6950,6 +7722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.frog_spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_jump_frog_spawn
@@ -6959,6 +7732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.froglight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_jump_froglight
@@ -6968,6 +7742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.grass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_jump_grass
@@ -6977,6 +7752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_jump_gravel
@@ -6986,6 +7762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.hanging_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_jump_hanging_roots
@@ -6995,6 +7772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.heavy_core. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_jump_heavy_core
@@ -7004,6 +7782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.honey_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_jump_honey_block
@@ -7013,6 +7792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.iron. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_jump_iron
@@ -7022,6 +7802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.large_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_jump_large_amethyst_bud
@@ -7031,6 +7812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.medium_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_jump_medium_amethyst_bud
@@ -7040,6 +7822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.moss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_jump_moss
@@ -7049,6 +7832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.nether_brick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_jump_nether_brick
@@ -7058,6 +7842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.nether_gold_ore. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_jump_nether_gold_ore
@@ -7067,6 +7852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.nether_sprouts. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_jump_nether_sprouts
@@ -7076,6 +7862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.nether_wart. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_jump_nether_wart
@@ -7085,6 +7872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.nether_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_jump_nether_wood
@@ -7094,6 +7882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_jump_netherite
@@ -7103,6 +7892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.netherrack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_jump_netherrack
@@ -7112,6 +7902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.nylium. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_jump_nylium
@@ -7121,6 +7912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.pink_petals. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_jump_pink_petals
@@ -7130,6 +7922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_jump_pointed_dripstone
@@ -7139,6 +7932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_jump_powder_snow
@@ -7148,6 +7942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_jump_roots
@@ -7157,6 +7952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_jump_sand
@@ -7166,6 +7962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.sculk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_jump_sculk
@@ -7175,6 +7972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.sculk_catalyst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_jump_sculk_catalyst
@@ -7184,6 +7982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_jump_sculk_sensor
@@ -7193,6 +7992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.sculk_shrieker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_jump_sculk_shrieker
@@ -7202,6 +8002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.sculk_vein. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_jump_sculk_vein
@@ -7211,6 +8012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.shroomlight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_jump_shroomlight
@@ -7220,6 +8022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_jump_slime
@@ -7229,6 +8032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.small_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_jump_small_amethyst_bud
@@ -7238,6 +8042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_jump_snow
@@ -7247,6 +8052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.soul_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_jump_soul_sand
@@ -7256,6 +8062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.soul_soil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_jump_soul_soil
@@ -7265,6 +8072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_jump_sponge
@@ -7274,6 +8082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.spore_blossom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_jump_spore_blossom
@@ -7283,6 +8092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.stem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_jump_stem
@@ -7292,6 +8102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.stone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_jump_stone
@@ -7301,6 +8112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.suspicious_gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_jump_suspicious_gravel
@@ -7310,6 +8122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.suspicious_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_jump_suspicious_sand
@@ -7319,6 +8132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_jump_vines
@@ -7328,6 +8142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.web. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_jump_web
@@ -7337,6 +8152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.wet_sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_jump_wet_sponge
@@ -7346,6 +8162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound jump.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_jump_wood
@@ -7355,6 +8172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_land_amethyst_block
@@ -7364,6 +8182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.amethyst_cluster. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_land_amethyst_cluster
@@ -7373,6 +8192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.ancient_debris. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_land_ancient_debris
@@ -7382,6 +8202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.azalea. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_land_azalea
@@ -7391,6 +8212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.azalea_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_land_azalea_leaves
@@ -7400,6 +8222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.bamboo_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_land_bamboo_wood
@@ -7409,6 +8232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.basalt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_land_basalt
@@ -7418,6 +8242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_land_big_dripleaf
@@ -7427,6 +8252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.bone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_land_bone_block
@@ -7436,6 +8262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.calcite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_land_calcite
@@ -7445,6 +8272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_land_candle
@@ -7454,6 +8282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_land_cave_vines
@@ -7463,6 +8292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_land_chain
@@ -7472,6 +8302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.cherry_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_land_cherry_leaves
@@ -7481,6 +8312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.cherry_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_land_cherry_wood
@@ -7490,6 +8322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_land_chiseled_bookshelf
@@ -7499,6 +8332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.cloth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_land_cloth
@@ -7508,6 +8342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_land_copper
@@ -7517,6 +8352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.copper_bulb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_land_copper_bulb
@@ -7526,6 +8362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.copper_grate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_land_copper_grate
@@ -7535,6 +8372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.coral. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_land_coral
@@ -7544,6 +8382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.decorated_pot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_land_decorated_pot
@@ -7553,6 +8392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.deepslate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_land_deepslate
@@ -7562,6 +8402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.deepslate_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_land_deepslate_bricks
@@ -7571,6 +8412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.dirt_with_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_land_dirt_with_roots
@@ -7580,6 +8422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.dripstone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_land_dripstone_block
@@ -7589,6 +8432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.frog_spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_land_frog_spawn
@@ -7598,6 +8442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.froglight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_land_froglight
@@ -7607,6 +8452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.grass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_land_grass
@@ -7616,6 +8462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_land_gravel
@@ -7625,6 +8472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.hanging_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_land_hanging_roots
@@ -7634,6 +8482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.heavy_core. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_land_heavy_core
@@ -7643,6 +8492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.honey_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_land_honey_block
@@ -7652,6 +8502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.iron. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_land_iron
@@ -7661,6 +8512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.large_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_land_large_amethyst_bud
@@ -7670,6 +8522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.medium_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_land_medium_amethyst_bud
@@ -7679,6 +8532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.moss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_land_moss
@@ -7688,6 +8542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.nether_brick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_land_nether_brick
@@ -7697,6 +8552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.nether_gold_ore. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_land_nether_gold_ore
@@ -7706,6 +8562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.nether_sprouts. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_land_nether_sprouts
@@ -7715,6 +8572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.nether_wart. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_land_nether_wart
@@ -7724,6 +8582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.nether_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_land_nether_wood
@@ -7733,6 +8592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_land_netherite
@@ -7742,6 +8602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.netherrack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_land_netherrack
@@ -7751,6 +8612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.nylium. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_land_nylium
@@ -7760,6 +8622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.pink_petals. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_land_pink_petals
@@ -7769,6 +8632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_land_pointed_dripstone
@@ -7778,6 +8642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_land_powder_snow
@@ -7787,6 +8652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_land_roots
@@ -7796,6 +8662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_land_sand
@@ -7805,6 +8672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.sculk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_land_sculk
@@ -7814,6 +8682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.sculk_catalyst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_land_sculk_catalyst
@@ -7823,6 +8692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_land_sculk_sensor
@@ -7832,6 +8702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.sculk_shrieker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_land_sculk_shrieker
@@ -7841,6 +8712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.sculk_vein. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_land_sculk_vein
@@ -7850,6 +8722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.shroomlight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_land_shroomlight
@@ -7859,6 +8732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_land_slime
@@ -7868,6 +8742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.small_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_land_small_amethyst_bud
@@ -7877,6 +8752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_land_snow
@@ -7886,6 +8762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.soul_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_land_soul_sand
@@ -7895,6 +8772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.soul_soil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_land_soul_soil
@@ -7904,6 +8782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_land_sponge
@@ -7913,6 +8792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.spore_blossom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_land_spore_blossom
@@ -7922,6 +8802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.stem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_land_stem
@@ -7931,6 +8812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.stone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_land_stone
@@ -7940,6 +8822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.suspicious_gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_land_suspicious_gravel
@@ -7949,6 +8832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.suspicious_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_land_suspicious_sand
@@ -7958,6 +8842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_land_vines
@@ -7967,6 +8852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.web. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_land_web
@@ -7976,6 +8862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.wet_sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_land_wet_sponge
@@ -7985,6 +8872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound land.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Landing and Falling Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_land_wood
@@ -7994,6 +8882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound lead.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_lead_break
@@ -8003,6 +8892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound leashknot.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_leashknot_break
@@ -8012,6 +8902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound leashknot.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_leashknot_place
@@ -8021,6 +8912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound leashknot.tied. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_leashknot_tied
@@ -8030,6 +8922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound leashknot.untied. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_leashknot_untied
@@ -8039,6 +8932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound liquid.lava. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_liquid_lava
@@ -8048,6 +8942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound liquid.lavapop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_liquid_lavapop
@@ -8057,6 +8952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound liquid.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_liquid_water
@@ -8066,6 +8962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound lodestone_compass.link_compass_to_lodestone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_lodestone_compass_link_compass_to_lodestone
@@ -8075,6 +8972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mace.heavy_smash_ground. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mace_heavy_smash_ground
@@ -8084,6 +8982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mace.smash_air. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mace_smash_air
@@ -8093,6 +8992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mace.smash_ground. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mace_smash_ground
@@ -8102,6 +9002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound minecart.base. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_minecart_base
@@ -8111,6 +9012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound minecart.inside. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_minecart_inside
@@ -8120,6 +9022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.agent.spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_agent_spawn
@@ -8129,6 +9032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.allay.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_allay_death
@@ -8138,6 +9042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.allay.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_allay_hurt
@@ -8147,6 +9052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.allay.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_allay_idle
@@ -8156,6 +9062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.allay.idle_holding. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_allay_idle_holding
@@ -8165,6 +9072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.allay.item_given. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_allay_item_given
@@ -8174,6 +9082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.allay.item_taken. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_allay_item_taken
@@ -8183,6 +9092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.allay.item_thrown. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_allay_item_thrown
@@ -8192,6 +9102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_armadillo_ambient
@@ -8201,6 +9112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.brush. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_armadillo_brush
@@ -8210,6 +9122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_armadillo_death
@@ -8219,6 +9132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_armadillo_eat
@@ -8228,6 +9142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_armadillo_hurt
@@ -8237,6 +9152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.hurt_reduced. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_armadillo_hurt_reduced
@@ -8246,6 +9162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_armadillo_land
@@ -8255,6 +9172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.peek. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_armadillo_peek
@@ -8264,6 +9182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.roll. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_armadillo_roll
@@ -8273,6 +9192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.scute_drop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_armadillo_scute_drop
@@ -8282,6 +9202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_armadillo_step
@@ -8291,6 +9212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.unroll_finish. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_armadillo_unroll_finish
@@ -8300,6 +9222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armadillo.unroll_start. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_armadillo_unroll_start
@@ -8309,6 +9232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armor_stand.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_armor_stand_break
@@ -8318,6 +9242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armor_stand.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_armor_stand_hit
@@ -8327,6 +9252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armor_stand.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_armor_stand_land
@@ -8336,6 +9262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.armor_stand.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_armor_stand_place
@@ -8345,6 +9272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.axolotl.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_axolotl_attack
@@ -8354,6 +9282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.axolotl.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_axolotl_death
@@ -8363,6 +9292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.axolotl.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_axolotl_hurt
@@ -8372,6 +9302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.axolotl.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_axolotl_idle
@@ -8381,6 +9312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.axolotl.idle_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_axolotl_idle_water
@@ -8390,6 +9322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.axolotl.splash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_axolotl_splash
@@ -8399,6 +9332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.axolotl.swim. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_axolotl_swim
@@ -8408,6 +9342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_cat.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_baby_cat_ambient
@@ -8417,6 +9352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_cat.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_baby_cat_death
@@ -8426,6 +9362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_cat.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_baby_cat_eat
@@ -8435,6 +9372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_cat.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_baby_cat_hurt
@@ -8444,6 +9382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_chicken.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_baby_chicken_ambient
@@ -8453,6 +9392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_chicken.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_baby_chicken_death
@@ -8462,6 +9402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_chicken.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_baby_chicken_hurt
@@ -8471,6 +9412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_chicken.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_baby_chicken_step
@@ -8480,6 +9422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_horse.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_baby_horse_ambient
@@ -8489,6 +9432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_horse.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_baby_horse_angry
@@ -8498,6 +9442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_horse.breathe. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_baby_horse_breathe
@@ -8507,6 +9452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_horse.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_baby_horse_death
@@ -8516,6 +9462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_horse.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_baby_horse_eat
@@ -8525,6 +9472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_horse.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_baby_horse_hurt
@@ -8534,6 +9482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_horse.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_baby_horse_land
@@ -8543,6 +9492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_nautilus.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_ambient
@@ -8552,6 +9502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_nautilus.ambient.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_ambient_in_water
@@ -8561,6 +9512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_nautilus.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_death
@@ -8570,6 +9522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_nautilus.death.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_death_in_water
@@ -8579,6 +9532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_nautilus.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_eat
@@ -8588,6 +9542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_nautilus.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_hurt
@@ -8597,6 +9552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_nautilus.hurt.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_hurt_in_water
@@ -8606,6 +9562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_nautilus.swim. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_baby_nautilus_swim
@@ -8615,6 +9572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_pig.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_baby_pig_ambient
@@ -8624,6 +9582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_pig.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_baby_pig_death
@@ -8633,6 +9592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_pig.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_baby_pig_eat
@@ -8642,6 +9602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_pig.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_baby_pig_hurt
@@ -8651,6 +9612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_pig.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_baby_pig_step
@@ -8660,6 +9622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_wolf.bark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_bark
@@ -8669,6 +9632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_wolf.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_death
@@ -8678,6 +9642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_wolf.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_growl
@@ -8687,6 +9652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_wolf.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_hurt
@@ -8696,6 +9662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_wolf.panting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_panting
@@ -8705,6 +9672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_wolf.shake. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_shake
@@ -8714,6 +9682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_wolf.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_step
@@ -8723,6 +9692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.baby_wolf.whine. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_baby_wolf_whine
@@ -8732,6 +9702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bat.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_bat_death
@@ -8741,6 +9712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bat.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_bat_hurt
@@ -8750,6 +9722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bat.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_bat_idle
@@ -8759,6 +9732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bat.takeoff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_bat_takeoff
@@ -8768,6 +9742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bee.aggressive. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_bee_aggressive
@@ -8777,6 +9752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bee.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_bee_death
@@ -8786,6 +9762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bee.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_bee_hurt
@@ -8795,6 +9772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bee.loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_bee_loop
@@ -8804,6 +9782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bee.pollinate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_bee_pollinate
@@ -8813,6 +9792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bee.sting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_bee_sting
@@ -8822,6 +9802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.big_pig.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_big_pig_death
@@ -8831,6 +9812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.big_pig.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_big_pig_eat
@@ -8840,6 +9822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.big_pig.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_big_pig_hurt
@@ -8849,6 +9832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.big_pig.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_big_pig_say
@@ -8858,6 +9842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.blaze.breathe. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_blaze_breathe
@@ -8867,6 +9852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.blaze.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_blaze_death
@@ -8876,6 +9862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.blaze.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_blaze_hit
@@ -8885,6 +9872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.blaze.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_blaze_shoot
@@ -8894,6 +9882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bogged.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_bogged_ambient
@@ -8903,6 +9892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bogged.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_bogged_death
@@ -8912,6 +9902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bogged.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_bogged_hurt
@@ -8921,6 +9912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.bogged.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_bogged_step
@@ -8930,6 +9922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.charge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_breeze_charge
@@ -8939,6 +9932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_breeze_death
@@ -8948,6 +9942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.deflect. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_breeze_deflect
@@ -8957,6 +9952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_breeze_hurt
@@ -8966,6 +9962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.idle_air. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_breeze_idle_air
@@ -8975,6 +9972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.idle_ground. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_breeze_idle_ground
@@ -8984,6 +9982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.inhale. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_breeze_inhale
@@ -8993,6 +9992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_breeze_jump
@@ -9002,6 +10002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_breeze_land
@@ -9011,6 +10012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_breeze_shoot
@@ -9020,6 +10022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.slide. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_breeze_slide
@@ -9029,6 +10032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.breeze.whirl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_breeze_whirl
@@ -9038,6 +10042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_camel_husk_ambient
@@ -9047,6 +10052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.dash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_camel_husk_dash
@@ -9056,6 +10062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.dash_ready. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_camel_husk_dash_ready
@@ -9065,6 +10072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_camel_husk_death
@@ -9074,6 +10082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_camel_husk_eat
@@ -9083,6 +10092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_camel_husk_hurt
@@ -9092,6 +10102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.sit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_camel_husk_sit
@@ -9101,6 +10112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.stand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_camel_husk_stand
@@ -9110,6 +10122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_camel_husk_step
@@ -9119,6 +10132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel_husk.step_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_camel_husk_step_sand
@@ -9128,6 +10142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_camel_ambient
@@ -9137,6 +10152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.dash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_camel_dash
@@ -9146,6 +10162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.dash_ready. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_camel_dash_ready
@@ -9155,6 +10172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_camel_death
@@ -9164,6 +10182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_camel_eat
@@ -9173,6 +10192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_camel_hurt
@@ -9182,6 +10202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.sit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_camel_sit
@@ -9191,6 +10212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.stand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_camel_stand
@@ -9200,6 +10222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_camel_step
@@ -9209,6 +10232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.camel.step_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_camel_step_sand
@@ -9218,6 +10242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.beg. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_cat_beg
@@ -9227,6 +10252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.beg_for_food. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_cat_beg_for_food
@@ -9236,6 +10262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_cat_eat
@@ -9245,6 +10272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.hiss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_cat_hiss
@@ -9254,6 +10282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_cat_hit
@@ -9263,6 +10292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.meow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_cat_meow
@@ -9272,6 +10302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.purr. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_cat_purr
@@ -9281,6 +10312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.purreow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_cat_purreow
@@ -9290,6 +10322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cat.straymeow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_cat_straymeow
@@ -9299,6 +10332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.chicken.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_chicken_death
@@ -9308,6 +10342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.chicken.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_chicken_hurt
@@ -9317,6 +10352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.chicken.plop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_chicken_plop
@@ -9326,6 +10362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.chicken.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_chicken_say
@@ -9335,6 +10372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.chicken.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_chicken_step
@@ -9344,6 +10382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cod.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_cod_death
@@ -9353,6 +10392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cod.flop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_cod_flop
@@ -9362,6 +10402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cod.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_cod_hurt
@@ -9371,6 +10412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.becoming_statue. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_copper_golem_becoming_statue
@@ -9380,6 +10422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.chest_interaction.put_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_copper_golem_chest_interaction_put_item
@@ -9389,6 +10432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.chest_interaction.put_item_fail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_copper_golem_chest_interaction_put_item_fail
@@ -9398,6 +10442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.chest_interaction.take_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_copper_golem_chest_interaction_take_item
@@ -9407,6 +10452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.chest_interaction.take_item_fail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_copper_golem_chest_interaction_take_item_fail
@@ -9416,6 +10462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_copper_golem_death
@@ -9425,6 +10472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_copper_golem_hurt
@@ -9434,6 +10482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.oxidized.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_copper_golem_oxidized_death
@@ -9443,6 +10492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.oxidized.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_copper_golem_oxidized_hurt
@@ -9452,6 +10502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.oxidized.spin. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_copper_golem_oxidized_spin
@@ -9461,6 +10512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.oxidized.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_copper_golem_oxidized_step
@@ -9470,6 +10522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_copper_golem_spawn
@@ -9479,6 +10532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.spin. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_copper_golem_spin
@@ -9488,6 +10542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_copper_golem_step
@@ -9497,6 +10552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.weathered.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_copper_golem_weathered_death
@@ -9506,6 +10562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.weathered.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_copper_golem_weathered_hurt
@@ -9515,6 +10572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.weathered.spin. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_copper_golem_weathered_spin
@@ -9524,6 +10582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.copper_golem.weathered.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_copper_golem_weathered_step
@@ -9533,6 +10592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cow.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_cow_death
@@ -9542,6 +10602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cow.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_cow_hurt
@@ -9551,6 +10612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cow.milk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_cow_milk
@@ -9560,6 +10622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cow.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_cow_say
@@ -9569,6 +10632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.cow.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_cow_step
@@ -9578,6 +10642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.activate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_creaking_activate
@@ -9587,6 +10652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_creaking_ambient
@@ -9596,6 +10662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_creaking_attack
@@ -9605,6 +10672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.deactivate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_creaking_deactivate
@@ -9614,6 +10682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_creaking_death
@@ -9623,6 +10692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.freeze. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_creaking_freeze
@@ -9632,6 +10702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_creaking_spawn
@@ -9641,6 +10712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_creaking_step
@@ -9650,6 +10722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.sway. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_creaking_sway
@@ -9659,6 +10732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.twitch. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_creaking_twitch
@@ -9668,6 +10742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creaking.unfreeze. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_creaking_unfreeze
@@ -9677,6 +10752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creeper.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_creeper_death
@@ -9686,6 +10762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creeper.fuse. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_creeper_fuse
@@ -9695,6 +10772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.creeper.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_creeper_say
@@ -9704,6 +10782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_dolphin_attack
@@ -9713,6 +10792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.blowhole. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_dolphin_blowhole
@@ -9722,6 +10802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_dolphin_death
@@ -9731,6 +10812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_dolphin_eat
@@ -9740,6 +10822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_dolphin_hurt
@@ -9749,6 +10832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_dolphin_idle
@@ -9758,6 +10842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.idle_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_dolphin_idle_water
@@ -9767,6 +10852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_dolphin_jump
@@ -9776,6 +10862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.play. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_dolphin_play
@@ -9785,6 +10872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.splash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_dolphin_splash
@@ -9794,6 +10882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.dolphin.swim. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_dolphin_swim
@@ -9803,6 +10892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.converted_to_zombie. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_drowned_converted_to_zombie
@@ -9812,6 +10902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_drowned_death
@@ -9821,6 +10912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.death_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_drowned_death_water
@@ -9830,6 +10922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_drowned_hurt
@@ -9839,6 +10932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.hurt_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_drowned_hurt_water
@@ -9848,6 +10942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_drowned_say
@@ -9857,6 +10952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.say_water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_drowned_say_water
@@ -9866,6 +10962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_drowned_shoot
@@ -9875,6 +10972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_drowned_step
@@ -9884,6 +10982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.drowned.swim. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_drowned_swim
@@ -9893,6 +10992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.elderguardian.curse. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_elderguardian_curse
@@ -9902,6 +11002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.elderguardian.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_elderguardian_death
@@ -9911,6 +11012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.elderguardian.flop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_elderguardian_flop
@@ -9920,6 +11022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.elderguardian.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_elderguardian_hit
@@ -9929,6 +11032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.elderguardian.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_elderguardian_idle
@@ -9938,6 +11042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.enderdragon.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_enderdragon_death
@@ -9947,6 +11052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.enderdragon.flap. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_enderdragon_flap
@@ -9956,6 +11062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.enderdragon.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_enderdragon_growl
@@ -9965,6 +11072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.enderdragon.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_enderdragon_hit
@@ -9974,6 +11082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.enderman.portal. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_enderman_portal
@@ -9983,6 +11092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermen.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_endermen_death
@@ -9992,6 +11102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermen.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_endermen_hit
@@ -10001,6 +11112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermen.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_endermen_idle
@@ -10010,6 +11122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermen.portal. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_endermen_portal
@@ -10019,6 +11132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermen.scream. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_endermen_scream
@@ -10028,6 +11142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermen.stare. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_endermen_stare
@@ -10037,6 +11152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermite.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_endermite_hit
@@ -10046,6 +11162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermite.kill. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_endermite_kill
@@ -10055,6 +11172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermite.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_endermite_say
@@ -10064,6 +11182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.endermite.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_endermite_step
@@ -10073,6 +11192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_fangs.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_evocation_fangs_attack
@@ -10082,6 +11202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_illager.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_ambient
@@ -10091,6 +11212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_illager.cast_spell. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_cast_spell
@@ -10100,6 +11222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_illager.celebrate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_celebrate
@@ -10109,6 +11232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_illager.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_death
@@ -10118,6 +11242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_illager.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_hurt
@@ -10127,6 +11252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_illager.prepare_attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_prepare_attack
@@ -10136,6 +11262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_illager.prepare_summon. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_prepare_summon
@@ -10145,6 +11272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.evocation_illager.prepare_wololo. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_evocation_illager_prepare_wololo
@@ -10154,6 +11282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fish.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_fish_death
@@ -10163,6 +11292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fish.flop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_fish_flop
@@ -10172,6 +11302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fish.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_fish_hurt
@@ -10181,6 +11312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fish.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_fish_step
@@ -10190,6 +11322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fishing_bobber.splash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_fishing_bobber_splash
@@ -10199,6 +11332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.aggro. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_fox_aggro
@@ -10208,6 +11342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_fox_ambient
@@ -10217,6 +11352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.bite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_fox_bite
@@ -10226,6 +11362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_fox_death
@@ -10235,6 +11372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_fox_eat
@@ -10244,6 +11382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_fox_hurt
@@ -10253,6 +11392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.screech. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_fox_screech
@@ -10262,6 +11402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.sleep. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_fox_sleep
@@ -10271,6 +11412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.sniff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_fox_sniff
@@ -10280,6 +11422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.fox.spit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_fox_spit
@@ -10289,6 +11432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frog.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_frog_ambient
@@ -10298,6 +11442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frog.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_frog_death
@@ -10307,6 +11452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frog.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_frog_eat
@@ -10316,6 +11462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frog.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_frog_hurt
@@ -10325,6 +11472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frog.jump_to_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_frog_jump_to_block
@@ -10334,6 +11482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frog.lay_spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_frog_lay_spawn
@@ -10343,6 +11492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frog.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_frog_step
@@ -10352,6 +11502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frog.tongue. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_frog_tongue
@@ -10361,6 +11512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frostbite.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_frostbite_ambient
@@ -10370,6 +11522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frostbite.converted_to_zombie. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_frostbite_converted_to_zombie
@@ -10379,6 +11532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frostbite.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_frostbite_death
@@ -10388,6 +11542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frostbite.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_frostbite_hurt
@@ -10397,6 +11552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frostbite.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_frostbite_shoot
@@ -10406,6 +11562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.frostbite.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_frostbite_step
@@ -10415,6 +11572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghast.affectionate_scream. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_ghast_affectionate_scream
@@ -10424,6 +11582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghast.charge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_ghast_charge
@@ -10433,6 +11592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghast.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_ghast_death
@@ -10442,6 +11602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghast.fireball. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_ghast_fireball
@@ -10451,6 +11612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghast.moan. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_ghast_moan
@@ -10460,6 +11622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghast.scream. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_ghast_scream
@@ -10469,6 +11632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghastling.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_ghastling_ambient
@@ -10478,6 +11642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghastling.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_ghastling_death
@@ -10487,6 +11652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghastling.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_ghastling_hurt
@@ -10496,6 +11662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ghastling.spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_ghastling_spawn
@@ -10505,6 +11672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.glow_squid.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_glow_squid_ambient
@@ -10514,6 +11682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.glow_squid.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_glow_squid_death
@@ -10523,6 +11692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.glow_squid.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_glow_squid_hurt
@@ -10532,6 +11702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.glow_squid.ink_squirt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_glow_squid_ink_squirt
@@ -10541,6 +11712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_goat_ambient
@@ -10550,6 +11722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.ambient.screamer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_goat_ambient_screamer
@@ -10559,6 +11732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_goat_death
@@ -10568,6 +11742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.death.screamer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_goat_death_screamer
@@ -10577,6 +11752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_goat_eat
@@ -10586,6 +11762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.horn_break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_goat_horn_break
@@ -10595,6 +11772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_goat_hurt
@@ -10604,6 +11782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.hurt.screamer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_goat_hurt_screamer
@@ -10613,6 +11792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.milk.screamer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_goat_milk_screamer
@@ -10622,6 +11802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.prepare_ram. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_goat_prepare_ram
@@ -10631,6 +11812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.prepare_ram.screamer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_goat_prepare_ram_screamer
@@ -10640,6 +11822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.ram_impact. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_goat_ram_impact
@@ -10649,6 +11832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.ram_impact.screamer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_goat_ram_impact_screamer
@@ -10658,6 +11842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.goat.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_goat_step
@@ -10667,6 +11852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.guardian.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_guardian_ambient
@@ -10676,6 +11862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.guardian.attack_loop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_guardian_attack_loop
@@ -10685,6 +11872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.guardian.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_guardian_death
@@ -10694,6 +11882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.guardian.flop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_guardian_flop
@@ -10703,6 +11892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.guardian.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_guardian_hit
@@ -10712,6 +11902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.guardian.land_death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_guardian_land_death
@@ -10721,6 +11912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.guardian.land_hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_guardian_land_hit
@@ -10730,6 +11922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.guardian.land_idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_guardian_land_idle
@@ -10739,6 +11932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.happy_ghast.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_ambient
@@ -10748,6 +11942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.happy_ghast.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_death
@@ -10757,6 +11952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.happy_ghast.goggles_down. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_goggles_down
@@ -10766,6 +11962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.happy_ghast.goggles_up. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_goggles_up
@@ -10775,6 +11972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.happy_ghast.harness_equip. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_harness_equip
@@ -10784,6 +11982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.happy_ghast.harness_unequip. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_harness_unequip
@@ -10793,6 +11992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.happy_ghast.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_hurt
@@ -10802,6 +12002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.happy_ghast.ride. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_happy_ghast_ride
@@ -10811,6 +12012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_hoglin_ambient
@@ -10820,6 +12022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_hoglin_angry
@@ -10829,6 +12032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_hoglin_attack
@@ -10838,6 +12042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.converted_to_zombified. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_hoglin_converted_to_zombified
@@ -10847,6 +12052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_hoglin_death
@@ -10856,6 +12062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.howl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_hoglin_howl
@@ -10865,6 +12072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_hoglin_hurt
@@ -10874,6 +12082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.retreat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_hoglin_retreat
@@ -10883,6 +12092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.hoglin.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_hoglin_step
@@ -10892,6 +12102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_horse_angry
@@ -10901,6 +12112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.armor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_horse_armor
@@ -10910,6 +12122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.breathe. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_horse_breathe
@@ -10919,6 +12132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_horse_death
@@ -10928,6 +12142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.donkey.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_angry
@@ -10937,6 +12152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.donkey.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_death
@@ -10946,6 +12162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.donkey.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_hit
@@ -10955,6 +12172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.donkey.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_idle
@@ -10964,6 +12182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.donkey.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_horse_donkey_jump
@@ -10973,6 +12192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_horse_eat
@@ -10982,6 +12202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.gallop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_horse_gallop
@@ -10991,6 +12212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_horse_hit
@@ -11000,6 +12222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.horse_armor_unequip. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_horse_horse_armor_unequip
@@ -11009,6 +12232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_horse_idle
@@ -11018,6 +12242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_horse_jump
@@ -11027,6 +12252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_horse_land
@@ -11036,6 +12262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.leather. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_horse_leather
@@ -11045,6 +12272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.mule.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_horse_mule_angry
@@ -11054,6 +12282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.mule.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_horse_mule_death
@@ -11063,6 +12292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.mule.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_horse_mule_hurt
@@ -11072,6 +12302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.mule.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_horse_mule_idle
@@ -11081,6 +12312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.mule.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_horse_mule_jump
@@ -11090,6 +12322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.skeleton.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_horse_skeleton_death
@@ -11099,6 +12332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.skeleton.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_horse_skeleton_hit
@@ -11108,6 +12342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.skeleton.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_horse_skeleton_idle
@@ -11117,6 +12352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.soft. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_horse_soft
@@ -11126,6 +12362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_horse_wood
@@ -11135,6 +12372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.zombie.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_horse_zombie_angry
@@ -11144,6 +12382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.zombie.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_horse_zombie_death
@@ -11153,6 +12392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.zombie.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_horse_zombie_hit
@@ -11162,6 +12402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.horse.zombie.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_horse_zombie_idle
@@ -11171,6 +12412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.husk.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_husk_ambient
@@ -11180,6 +12422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.husk.convert_to_zombie. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_husk_convert_to_zombie
@@ -11189,6 +12432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.husk.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_husk_death
@@ -11198,6 +12442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.husk.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_husk_hurt
@@ -11207,6 +12452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.husk.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_husk_step
@@ -11216,6 +12462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.blaze. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_imitate_blaze
@@ -11225,6 +12472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.bogged. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_imitate_bogged
@@ -11234,6 +12482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.breeze. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_imitate_breeze
@@ -11243,6 +12492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.camel_husk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_imitate_camel_husk
@@ -11252,6 +12502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.creaking. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_imitate_creaking
@@ -11261,6 +12512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.drowned. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_imitate_drowned
@@ -11270,6 +12522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.elder_guardian. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_imitate_elder_guardian
@@ -11279,6 +12532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.enderdragon. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_imitate_enderdragon
@@ -11288,6 +12542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.endermen. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_imitate_endermen
@@ -11297,6 +12552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.endermite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_imitate_endermite
@@ -11306,6 +12562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.evocation_illager. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_imitate_evocation_illager
@@ -11315,6 +12572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.frostbite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_imitate_frostbite
@@ -11324,6 +12582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.ghast. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_imitate_ghast
@@ -11333,6 +12592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.guardian. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_imitate_guardian
@@ -11342,6 +12602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.happy_ghast. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_imitate_happy_ghast
@@ -11351,6 +12612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.husk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_imitate_husk
@@ -11360,6 +12622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.magmacube. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_imitate_magmacube
@@ -11369,6 +12632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.parched. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_imitate_parched
@@ -11378,6 +12642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.phantom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_imitate_phantom
@@ -11387,6 +12652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.pillager. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_imitate_pillager
@@ -11396,6 +12662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.polarbear. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_imitate_polarbear
@@ -11405,6 +12672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.ravager. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_imitate_ravager
@@ -11414,6 +12682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.shulker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_imitate_shulker
@@ -11423,6 +12692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.silverfish. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_imitate_silverfish
@@ -11432,6 +12702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.skeleton. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_imitate_skeleton
@@ -11441,6 +12712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_imitate_slime
@@ -11450,6 +12722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.spider. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_imitate_spider
@@ -11459,6 +12732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.stray. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_imitate_stray
@@ -11468,6 +12742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.vex. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_imitate_vex
@@ -11477,6 +12752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.vindicator. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_imitate_vindicator
@@ -11486,6 +12762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.warden. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_imitate_warden
@@ -11495,6 +12772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.witch. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_imitate_witch
@@ -11504,6 +12782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.wither. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_imitate_wither
@@ -11513,6 +12792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.wither_skeleton. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_imitate_wither_skeleton
@@ -11522,6 +12802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.wolf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_imitate_wolf
@@ -11531,6 +12812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.zoglin. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_imitate_zoglin
@@ -11540,6 +12822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.zombie. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_imitate_zombie
@@ -11549,6 +12832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.zombie_villager. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_imitate_zombie_villager
@@ -11558,6 +12842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.imitate.zombiepig. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_imitate_zombiepig
@@ -11567,6 +12852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.irongolem.crack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_irongolem_crack
@@ -11576,6 +12862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.irongolem.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_irongolem_death
@@ -11585,6 +12872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.irongolem.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_irongolem_hit
@@ -11594,6 +12882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.irongolem.repair. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_irongolem_repair
@@ -11603,6 +12892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.irongolem.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_irongolem_throw
@@ -11612,6 +12902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.irongolem.walk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_irongolem_walk
@@ -11621,6 +12912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_llama_angry
@@ -11630,6 +12922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.carpet_unequip. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_llama_carpet_unequip
@@ -11639,6 +12932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_llama_death
@@ -11648,6 +12942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_llama_eat
@@ -11657,6 +12952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_llama_hurt
@@ -11666,6 +12962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_llama_idle
@@ -11675,6 +12972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.spit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_llama_spit
@@ -11684,6 +12982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_llama_step
@@ -11693,6 +12992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.llama.swag. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_llama_swag
@@ -11702,6 +13002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.magmacube.big. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_magmacube_big
@@ -11711,6 +13012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.magmacube.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_magmacube_jump
@@ -11720,6 +13022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.magmacube.small. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_magmacube_small
@@ -11729,6 +13032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.mini_pig.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_mini_pig_death
@@ -11738,6 +13042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.mini_pig.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_mini_pig_eat
@@ -11747,6 +13052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.mini_pig.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_mini_pig_hurt
@@ -11756,6 +13062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.mini_pig.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_mini_pig_say
@@ -11765,6 +13072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.moody_cow.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_moody_cow_death
@@ -11774,6 +13082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.moody_cow.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_moody_cow_hurt
@@ -11783,6 +13092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.moody_cow.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_moody_cow_say
@@ -11792,6 +13102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.mooshroom.convert. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_mooshroom_convert
@@ -11801,6 +13112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.mooshroom.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_mooshroom_eat
@@ -11810,6 +13122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.mooshroom.suspicious_milk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_mooshroom_suspicious_milk
@@ -11819,6 +13132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_nautilus_ambient
@@ -11828,6 +13142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.ambient.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_nautilus_ambient_in_water
@@ -11837,6 +13152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.armor_unequip. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_nautilus_armor_unequip
@@ -11846,6 +13162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.dash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_nautilus_dash
@@ -11855,6 +13172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.dash_ready. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_nautilus_dash_ready
@@ -11864,6 +13182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_nautilus_death
@@ -11873,6 +13192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.death.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_nautilus_death_in_water
@@ -11882,6 +13202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_nautilus_eat
@@ -11891,6 +13212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_nautilus_hurt
@@ -11900,6 +13222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.hurt.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_nautilus_hurt_in_water
@@ -11909,6 +13232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.nautilus_saddle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_nautilus_nautilus_saddle
@@ -11918,6 +13242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.ride. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_nautilus_ride
@@ -11927,6 +13252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.saddle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_nautilus_saddle
@@ -11936,6 +13262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.saddle_underwater. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_nautilus_saddle_underwater
@@ -11945,6 +13272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.nautilus.swim. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_nautilus_swim
@@ -11954,6 +13282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ocelot.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_ocelot_death
@@ -11963,6 +13292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ocelot.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_ocelot_idle
@@ -11972,6 +13302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda_baby.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_panda_baby_idle
@@ -11981,6 +13312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.bite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_panda_bite
@@ -11990,6 +13322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.cant_breed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_panda_cant_breed
@@ -11999,6 +13332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_panda_death
@@ -12008,6 +13342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_panda_eat
@@ -12017,6 +13352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_panda_hurt
@@ -12026,6 +13362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_panda_idle
@@ -12035,6 +13372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.idle.aggressive. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_panda_idle_aggressive
@@ -12044,6 +13382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.idle.worried. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_panda_idle_worried
@@ -12053,6 +13392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.presneeze. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_panda_presneeze
@@ -12062,6 +13402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.sneeze. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_panda_sneeze
@@ -12071,6 +13412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.panda.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_panda_step
@@ -12080,6 +13422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parched.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_parched_ambient
@@ -12089,6 +13432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parched.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_parched_death
@@ -12098,6 +13442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parched.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_parched_hurt
@@ -12107,6 +13452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parched.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_parched_step
@@ -12116,6 +13462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parrot.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_parrot_death
@@ -12125,6 +13472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parrot.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_parrot_eat
@@ -12134,6 +13482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parrot.fly. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_parrot_fly
@@ -12143,6 +13492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parrot.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_parrot_hurt
@@ -12152,6 +13502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parrot.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_parrot_idle
@@ -12161,6 +13512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parrot.imitate_creaking. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_parrot_imitate_creaking
@@ -12170,6 +13522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.parrot.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_parrot_step
@@ -12179,6 +13532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pause_growth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_pause_growth
@@ -12188,6 +13542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.phantom.bite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_phantom_bite
@@ -12197,6 +13552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.phantom.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_phantom_death
@@ -12206,6 +13562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.phantom.flap. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_phantom_flap
@@ -12215,6 +13572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.phantom.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_phantom_hurt
@@ -12224,6 +13582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.phantom.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_phantom_idle
@@ -12233,6 +13592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.phantom.swoop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_phantom_swoop
@@ -12242,6 +13602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.picky_chicken.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_picky_chicken_death
@@ -12251,6 +13612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.picky_chicken.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_picky_chicken_hurt
@@ -12260,6 +13622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.picky_chicken.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_picky_chicken_say
@@ -12269,6 +13632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pig.boost. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_pig_boost
@@ -12278,6 +13642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pig.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_pig_death
@@ -12287,6 +13652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pig.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_pig_eat
@@ -12296,6 +13662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pig.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_pig_hurt
@@ -12305,6 +13672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pig.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_pig_say
@@ -12314,6 +13682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pig.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_pig_step
@@ -12323,6 +13692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin_brute.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_ambient
@@ -12332,6 +13702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin_brute.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_angry
@@ -12341,6 +13712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin_brute.converted_to_zombified. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_converted_to_zombified
@@ -12350,6 +13722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin_brute.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_death
@@ -12359,6 +13732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin_brute.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_hurt
@@ -12368,6 +13742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin_brute.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_piglin_brute_step
@@ -12377,6 +13752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.admiring_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_piglin_admiring_item
@@ -12386,6 +13762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_piglin_ambient
@@ -12395,6 +13772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_piglin_angry
@@ -12404,6 +13782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.celebrate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_piglin_celebrate
@@ -12413,6 +13792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.converted_to_zombified. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_piglin_converted_to_zombified
@@ -12422,6 +13802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_piglin_death
@@ -12431,6 +13812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_piglin_hurt
@@ -12440,6 +13822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.jealous. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_piglin_jealous
@@ -12449,6 +13832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.retreat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_piglin_retreat
@@ -12458,6 +13842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.piglin.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_piglin_step
@@ -12467,6 +13852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pillager.celebrate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_pillager_celebrate
@@ -12476,6 +13862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pillager.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_pillager_death
@@ -12485,6 +13872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pillager.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_pillager_hurt
@@ -12494,6 +13882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.pillager.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_pillager_idle
@@ -12503,6 +13892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.player.hurt_drown. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_player_hurt_drown
@@ -12512,6 +13902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.player.hurt_freeze. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_player_hurt_freeze
@@ -12521,6 +13912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.player.hurt_on_fire. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_player_hurt_on_fire
@@ -12530,6 +13922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.polarbear_baby.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_polarbear_baby_idle
@@ -12539,6 +13932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.polarbear.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_polarbear_death
@@ -12548,6 +13942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.polarbear.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_polarbear_hurt
@@ -12557,6 +13952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.polarbear.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_polarbear_idle
@@ -12566,6 +13962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.polarbear.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_polarbear_step
@@ -12575,6 +13972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.polarbear.warning. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_polarbear_warning
@@ -12584,6 +13982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.puffer_fish.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_puffer_fish_death
@@ -12593,6 +13992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.puffer_fish.flop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_puffer_fish_flop
@@ -12602,6 +14002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.puffer_fish.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_puffer_fish_hurt
@@ -12611,6 +14012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.rabbit.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_rabbit_death
@@ -12620,6 +14022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.rabbit.hop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_rabbit_hop
@@ -12629,6 +14032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.rabbit.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_rabbit_hurt
@@ -12638,6 +14042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.rabbit.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_rabbit_idle
@@ -12647,6 +14052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ravager.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_ravager_ambient
@@ -12656,6 +14062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ravager.bite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_ravager_bite
@@ -12665,6 +14072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ravager.celebrate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_ravager_celebrate
@@ -12674,6 +14082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ravager.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_ravager_death
@@ -12683,6 +14092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ravager.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_ravager_hurt
@@ -12692,6 +14102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ravager.roar. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_ravager_roar
@@ -12701,6 +14112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ravager.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_ravager_step
@@ -12710,6 +14122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.ravager.stun. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_ravager_stun
@@ -12719,6 +14132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.reset_growth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_reset_growth
@@ -12728,6 +14142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.royal_cat.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_royal_cat_ambient
@@ -12737,6 +14152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.royal_cat.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_royal_cat_death
@@ -12746,6 +14162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.royal_cat.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_royal_cat_hurt
@@ -12755,6 +14172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.royal_cat.purreow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_royal_cat_purreow
@@ -12764,6 +14182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.salmon.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_salmon_death
@@ -12773,6 +14192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.salmon.flop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_salmon_flop
@@ -12782,6 +14202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.salmon.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_salmon_hurt
@@ -12791,6 +14212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sheep.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_sheep_death
@@ -12800,6 +14222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sheep.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_sheep_hurt
@@ -12809,6 +14232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sheep.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_sheep_say
@@ -12818,6 +14242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sheep.shear. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_sheep_shear
@@ -12827,6 +14252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sheep.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_sheep_step
@@ -12836,6 +14262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_shulker_ambient
@@ -12845,6 +14272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.bullet.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_shulker_bullet_hit
@@ -12854,6 +14282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.close. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_shulker_close
@@ -12863,6 +14292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.close.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_shulker_close_hurt
@@ -12872,6 +14302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_shulker_death
@@ -12881,6 +14312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_shulker_hurt
@@ -12890,6 +14322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_shulker_open
@@ -12899,6 +14332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_shulker_shoot
@@ -12908,6 +14342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.shulker.teleport. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_shulker_teleport
@@ -12917,6 +14352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.silverfish.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_silverfish_hit
@@ -12926,6 +14362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.silverfish.kill. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_silverfish_kill
@@ -12935,6 +14372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.silverfish.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_silverfish_say
@@ -12944,6 +14382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.silverfish.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_silverfish_step
@@ -12953,6 +14392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.skeleton.convert_to_stray. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_skeleton_convert_to_stray
@@ -12962,6 +14402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.skeleton.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_skeleton_death
@@ -12971,6 +14412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.skeleton.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_skeleton_hurt
@@ -12980,6 +14422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.skeleton.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_skeleton_say
@@ -12989,6 +14432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.skeleton.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_skeleton_step
@@ -12998,6 +14442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.slime.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_slime_attack
@@ -13007,6 +14452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.slime.big. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_slime_big
@@ -13016,6 +14462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.slime.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_slime_death
@@ -13025,6 +14472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.slime.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_slime_hurt
@@ -13034,6 +14482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.slime.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_slime_jump
@@ -13043,6 +14492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.slime.small. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_slime_small
@@ -13052,6 +14502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.slime.squish. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_slime_squish
@@ -13061,6 +14512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_sniffer_death
@@ -13070,6 +14522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.digging. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_sniffer_digging
@@ -13079,6 +14532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.drop_seed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_sniffer_drop_seed
@@ -13088,6 +14542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_sniffer_eat
@@ -13097,6 +14552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.happy. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_sniffer_happy
@@ -13106,6 +14562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_sniffer_hurt
@@ -13115,6 +14572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_sniffer_idle
@@ -13124,6 +14582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.long_sniff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_sniffer_long_sniff
@@ -13133,6 +14592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.plop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_sniffer_plop
@@ -13142,6 +14602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.searching. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_sniffer_searching
@@ -13151,6 +14612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.sniffsniff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_sniffer_sniffsniff
@@ -13160,6 +14622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.stand_up. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_sniffer_stand_up
@@ -13169,6 +14632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sniffer.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_sniffer_step
@@ -13178,6 +14642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.snowgolem.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_snowgolem_death
@@ -13187,6 +14652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.snowgolem.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_snowgolem_hurt
@@ -13196,6 +14662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.snowgolem.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_snowgolem_shoot
@@ -13205,6 +14672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.spider.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_spider_death
@@ -13214,6 +14682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.spider.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_spider_say
@@ -13223,6 +14692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.spider.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_spider_step
@@ -13232,6 +14702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.squid.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_squid_ambient
@@ -13241,6 +14712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.squid.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_squid_death
@@ -13250,6 +14722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.squid.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_squid_hurt
@@ -13259,6 +14732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.squid.ink_squirt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_squid_ink_squirt
@@ -13268,6 +14742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.stray.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_stray_ambient
@@ -13277,6 +14752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.stray.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_stray_death
@@ -13286,6 +14762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.stray.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_stray_hurt
@@ -13295,6 +14772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.stray.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_stray_step
@@ -13304,6 +14782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.strider.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_strider_death
@@ -13313,6 +14792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.strider.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_strider_eat
@@ -13322,6 +14802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.strider.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_strider_hurt
@@ -13331,6 +14812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.strider.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_strider_idle
@@ -13340,6 +14822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.strider.panic. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_strider_panic
@@ -13349,6 +14832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.strider.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_strider_step
@@ -13358,6 +14842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.strider.step_lava. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_strider_step_lava
@@ -13367,6 +14852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.strider.tempt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_strider_tempt
@@ -13376,6 +14862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.absorb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_absorb
@@ -13385,6 +14872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.bounce. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_bounce
@@ -13394,6 +14882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.bouncy.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_bouncy_hit
@@ -13403,6 +14892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.bouncy.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_bouncy_push
@@ -13412,6 +14902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_death
@@ -13421,6 +14912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.eject. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_eject
@@ -13430,6 +14922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.explosive.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_explosive_hit
@@ -13439,6 +14932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.explosive.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_explosive_push
@@ -13448,6 +14942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.fast_flat.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_fast_flat_hit
@@ -13457,6 +14952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.fast_flat.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_fast_flat_push
@@ -13466,6 +14962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.fast_sliding.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_fast_sliding_hit
@@ -13475,6 +14972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.fast_sliding.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_fast_sliding_push
@@ -13484,6 +14982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.high_resistance.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_high_resistance_hit
@@ -13493,6 +14992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.high_resistance.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_high_resistance_push
@@ -13502,6 +15002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.hot.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_hot_hit
@@ -13511,6 +15012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.hot.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_hot_push
@@ -13520,6 +15022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_hurt
@@ -13529,6 +15032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_jump
@@ -13538,6 +15042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.landing. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_landing
@@ -13547,6 +15052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.light.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_light_hit
@@ -13556,6 +15062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.light.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_light_push
@@ -13565,6 +15072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.regular.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_regular_hit
@@ -13574,6 +15082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.regular.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_regular_push
@@ -13583,6 +15092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.slow_bouncy.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_bouncy_hit
@@ -13592,6 +15102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.slow_bouncy.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_bouncy_push
@@ -13601,6 +15112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.slow_flat.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_flat_hit
@@ -13610,6 +15122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.slow_flat.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_flat_push
@@ -13619,6 +15132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.slow_sliding.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_sliding_hit
@@ -13628,6 +15142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.slow_sliding.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_slow_sliding_push
@@ -13637,6 +15152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.small.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_small_death
@@ -13646,6 +15162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.small.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_small_hurt
@@ -13655,6 +15172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.small.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_small_jump
@@ -13664,6 +15182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.small.landing. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_small_landing
@@ -13673,6 +15192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.sticky.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_sticky_hit
@@ -13682,6 +15202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.sulfur_cube.sticky.push. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_sulfur_cube_sticky_push
@@ -13691,6 +15212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.tadpole.convert_to_frog. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_tadpole_convert_to_frog
@@ -13700,6 +15222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.tadpole.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_tadpole_death
@@ -13709,6 +15232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.tadpole.flop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_tadpole_flop
@@ -13718,6 +15242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.tadpole.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_tadpole_hurt
@@ -13727,6 +15252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.tropical_fish.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_tropical_fish_death
@@ -13736,6 +15262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.tropical_fish.flop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_tropical_fish_flop
@@ -13745,6 +15272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.tropical_fish.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_tropical_fish_hurt
@@ -13754,6 +15282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle_baby.born. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_turtle_baby_born
@@ -13763,6 +15292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle_baby.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_turtle_baby_death
@@ -13772,6 +15302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle_baby.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_turtle_baby_hurt
@@ -13781,6 +15312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle_baby.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_turtle_baby_step
@@ -13790,6 +15322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_turtle_ambient
@@ -13799,6 +15332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_turtle_death
@@ -13808,6 +15342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_turtle_hurt
@@ -13817,6 +15352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_turtle_step
@@ -13826,6 +15362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.turtle.swim. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_turtle_swim
@@ -13835,6 +15372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.unsaddle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_unsaddle
@@ -13844,6 +15382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.vex.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_vex_ambient
@@ -13853,6 +15392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.vex.charge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_vex_charge
@@ -13862,6 +15402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.vex.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_vex_death
@@ -13871,6 +15412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.vex.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_vex_hurt
@@ -13880,6 +15422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_villager_death
@@ -13889,6 +15432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.haggle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_villager_haggle
@@ -13898,6 +15442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_villager_hit
@@ -13907,6 +15452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_villager_idle
@@ -13916,6 +15462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.no. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_villager_no
@@ -13925,6 +15472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_armorer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_villager_work_armorer
@@ -13934,6 +15482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_butcher. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_villager_work_butcher
@@ -13943,6 +15492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_cartographer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_villager_work_cartographer
@@ -13952,6 +15502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_cleric. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_villager_work_cleric
@@ -13961,6 +15512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_farmer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_villager_work_farmer
@@ -13970,6 +15522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_fisherman. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_villager_work_fisherman
@@ -13979,6 +15532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_fletcher. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_villager_work_fletcher
@@ -13988,6 +15542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_leatherworker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_villager_work_leatherworker
@@ -13997,6 +15552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_librarian. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_villager_work_librarian
@@ -14006,6 +15562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_mason. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_villager_work_mason
@@ -14015,6 +15572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_shepherd. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_villager_work_shepherd
@@ -14024,6 +15582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_toolsmith. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_villager_work_toolsmith
@@ -14033,6 +15592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.work_weaponsmith. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_villager_work_weaponsmith
@@ -14042,6 +15602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.villager.yes. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_villager_yes
@@ -14051,6 +15612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.vindicator.celebrate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_vindicator_celebrate
@@ -14060,6 +15622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.vindicator.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_vindicator_death
@@ -14069,6 +15632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.vindicator.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_vindicator_hurt
@@ -14078,6 +15642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.vindicator.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_vindicator_idle
@@ -14087,6 +15652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_death
@@ -14096,6 +15662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.disappeared. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_disappeared
@@ -14105,6 +15672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.drink_milk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_drink_milk
@@ -14114,6 +15682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.drink_potion. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_drink_potion
@@ -14123,6 +15692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.haggle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_haggle
@@ -14132,6 +15702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_hurt
@@ -14141,6 +15712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_idle
@@ -14150,6 +15722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.no. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_no
@@ -14159,6 +15732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.reappeared. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_reappeared
@@ -14168,6 +15742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wanderingtrader.yes. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_wanderingtrader_yes
@@ -14177,6 +15752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.agitated. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_warden_agitated
@@ -14186,6 +15762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_warden_angry
@@ -14195,6 +15772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_warden_attack
@@ -14204,6 +15782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.clicking. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_warden_clicking
@@ -14213,6 +15792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_warden_death
@@ -14222,6 +15802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.dig. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_warden_dig
@@ -14231,6 +15812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.emerge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_warden_emerge
@@ -14240,6 +15822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.heartbeat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_warden_heartbeat
@@ -14249,6 +15832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_warden_hurt
@@ -14258,6 +15842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_warden_idle
@@ -14267,6 +15852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.listening. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_warden_listening
@@ -14276,6 +15862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.listening_angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_warden_listening_angry
@@ -14285,6 +15872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.nearby_close. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_warden_nearby_close
@@ -14294,6 +15882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.nearby_closer. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_warden_nearby_closer
@@ -14303,6 +15892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.nearby_closest. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_warden_nearby_closest
@@ -14312,6 +15902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.roar. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_warden_roar
@@ -14321,6 +15912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.sniff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_warden_sniff
@@ -14330,6 +15922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.sonic_boom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_warden_sonic_boom
@@ -14339,6 +15932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.sonic_charge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_warden_sonic_charge
@@ -14348,6 +15942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.warden.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_warden_step
@@ -14357,6 +15952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.witch.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_witch_ambient
@@ -14366,6 +15962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.witch.celebrate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_witch_celebrate
@@ -14375,6 +15972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.witch.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_witch_death
@@ -14384,6 +15982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.witch.drink. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_witch_drink
@@ -14393,6 +15992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.witch.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_witch_hurt
@@ -14402,6 +16002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.witch.throw. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_witch_throw
@@ -14411,6 +16012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wither.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_wither_ambient
@@ -14420,6 +16022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wither.break_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_wither_break_block
@@ -14429,6 +16032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wither.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_wither_death
@@ -14438,6 +16042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wither.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_wither_hurt
@@ -14447,6 +16052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wither.shoot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_wither_shoot
@@ -14456,6 +16062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wither.spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_wither_spawn
@@ -14465,6 +16072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.bark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_wolf_bark
@@ -14474,6 +16082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.big.bark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_wolf_big_bark
@@ -14483,6 +16092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.big.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_wolf_big_death
@@ -14492,6 +16102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.big.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_wolf_big_growl
@@ -14501,6 +16112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.big.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_wolf_big_hurt
@@ -14510,6 +16122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.big.panting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_wolf_big_panting
@@ -14519,6 +16132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.big.whine. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_wolf_big_whine
@@ -14528,6 +16142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.cute.bark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_bark
@@ -14537,6 +16152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.cute.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_death
@@ -14546,6 +16162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.cute.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_growl
@@ -14555,6 +16172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.cute.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_hurt
@@ -14564,6 +16182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.cute.panting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_panting
@@ -14573,6 +16192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.cute.whine. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_wolf_cute_whine
@@ -14582,6 +16202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_wolf_death
@@ -14591,6 +16212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_wolf_growl
@@ -14600,6 +16222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.grumpy.bark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_bark
@@ -14609,6 +16232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.grumpy.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_death
@@ -14618,6 +16242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.grumpy.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_growl
@@ -14627,6 +16252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.grumpy.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_hurt
@@ -14636,6 +16262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.grumpy.panting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_panting
@@ -14645,6 +16272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.grumpy.whine. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_wolf_grumpy_whine
@@ -14654,6 +16282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_wolf_hurt
@@ -14663,6 +16292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.mad.bark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_bark
@@ -14672,6 +16302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.mad.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_death
@@ -14681,6 +16312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.mad.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_growl
@@ -14690,6 +16322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.mad.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_hurt
@@ -14699,6 +16332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.mad.panting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_panting
@@ -14708,6 +16342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.mad.whine. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_wolf_mad_whine
@@ -14717,6 +16352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.panting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_wolf_panting
@@ -14726,6 +16362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.puglin.bark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_bark
@@ -14735,6 +16372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.puglin.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_death
@@ -14744,6 +16382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.puglin.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_growl
@@ -14753,6 +16392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.puglin.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_hurt
@@ -14762,6 +16402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.puglin.panting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_panting
@@ -14771,6 +16412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.puglin.whine. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_wolf_puglin_whine
@@ -14780,6 +16422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.sad.bark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_bark
@@ -14789,6 +16432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.sad.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_death
@@ -14798,6 +16442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.sad.growl. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_growl
@@ -14807,6 +16452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.sad.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_hurt
@@ -14816,6 +16462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.sad.panting. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_panting
@@ -14825,6 +16472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.sad.whine. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_mob_wolf_sad_whine
@@ -14834,6 +16482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.shake. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_mob_wolf_shake
@@ -14843,6 +16492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_mob_wolf_step
@@ -14852,6 +16502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.wolf.whine. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_mob_wolf_whine
@@ -14861,6 +16512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zoglin.angry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_mob_zoglin_angry
@@ -14870,6 +16522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zoglin.attack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_mob_zoglin_attack
@@ -14879,6 +16532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zoglin.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_mob_zoglin_death
@@ -14888,6 +16542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zoglin.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_mob_zoglin_hurt
@@ -14897,6 +16552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zoglin.idle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_mob_zoglin_idle
@@ -14906,6 +16562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zoglin.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_mob_zoglin_step
@@ -14915,6 +16572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_ambient
@@ -14924,6 +16582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.ambient.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_ambient_in_water
@@ -14933,6 +16592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.dash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_dash
@@ -14942,6 +16602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.dash_ready. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_dash_ready
@@ -14951,6 +16612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_death
@@ -14960,6 +16622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.death.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_death_in_water
@@ -14969,6 +16632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_eat
@@ -14978,6 +16642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_hurt
@@ -14987,6 +16652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.hurt.in.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_hurt_in_water
@@ -14996,6 +16662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_nautilus.swim. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_mob_zombie_nautilus_swim
@@ -15005,6 +16672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_villager.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_mob_zombie_villager_death
@@ -15014,6 +16682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_villager.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_mob_zombie_villager_hurt
@@ -15023,6 +16692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie_villager.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_mob_zombie_villager_say
@@ -15032,6 +16702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.converted_to_frostbite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_mob_zombie_converted_to_frostbite
@@ -15041,6 +16712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.death. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_mob_zombie_death
@@ -15050,6 +16722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.destroy_egg. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_mob_zombie_destroy_egg
@@ -15059,6 +16732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_mob_zombie_hurt
@@ -15068,6 +16742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.remedy. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_mob_zombie_remedy
@@ -15077,6 +16752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.say. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_mob_zombie_say
@@ -15086,6 +16762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_mob_zombie_step
@@ -15095,6 +16772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.unfect. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_mob_zombie_unfect
@@ -15104,6 +16782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_mob_zombie_wood
@@ -15113,6 +16792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombie.woodbreak. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_mob_zombie_woodbreak
@@ -15122,6 +16802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombiepig.zpig. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_mob_zombiepig_zpig
@@ -15131,6 +16812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombiepig.zpigangry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_mob_zombiepig_zpigangry
@@ -15140,6 +16822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombiepig.zpigdeath. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_mob_zombiepig_zpigdeath
@@ -15149,6 +16832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound mob.zombiepig.zpighurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_mob_zombiepig_zpighurt
@@ -15158,6 +16842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_music_game
@@ -15167,6 +16852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game_and_wild_equal_chance. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_music_game_and_wild_equal_chance
@@ -15176,6 +16862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game_and_wild_favor_game. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_music_game_and_wild_favor_game
@@ -15185,6 +16872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.basalt_deltas. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_music_game_basalt_deltas
@@ -15194,6 +16882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.creative. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_music_game_creative
@@ -15203,6 +16892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.credits. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_music_game_credits
@@ -15212,6 +16902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.crimson_forest. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_music_game_crimson_forest
@@ -15221,6 +16912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.deep_dark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_music_game_deep_dark
@@ -15230,6 +16922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.dripstone_caves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_music_game_dripstone_caves
@@ -15239,6 +16932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.end. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_music_game_end
@@ -15248,6 +16942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.endboss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_music_game_endboss
@@ -15257,6 +16952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.frozen_peaks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_music_game_frozen_peaks
@@ -15266,6 +16962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.grove. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_music_game_grove
@@ -15275,6 +16972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.jagged_peaks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_music_game_jagged_peaks
@@ -15284,6 +16982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.lush_caves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_music_game_lush_caves
@@ -15293,6 +16992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.meadow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_music_game_meadow
@@ -15302,6 +17002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.nether. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_music_game_nether
@@ -15311,6 +17012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.nether_wastes. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_music_game_nether_wastes
@@ -15320,6 +17022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.snowy_slopes. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_music_game_snowy_slopes
@@ -15329,6 +17032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.soulsand_valley. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_music_game_soulsand_valley
@@ -15338,6 +17042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.stony_peaks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_music_game_stony_peaks
@@ -15347,6 +17052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.swamp_music. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_music_game_swamp_music
@@ -15356,6 +17062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.warped_forest. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_music_game_warped_forest
@@ -15365,6 +17072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.game.water. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_music_game_water
@@ -15374,6 +17082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.menu. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_music_menu
@@ -15383,6 +17092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.bamboo_jungle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_music_overworld_bamboo_jungle
@@ -15392,6 +17102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.cherry_grove. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_music_overworld_cherry_grove
@@ -15401,6 +17112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.deep_dark. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_music_overworld_deep_dark
@@ -15410,6 +17122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.desert. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_music_overworld_desert
@@ -15419,6 +17132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.dripstone_caves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_music_overworld_dripstone_caves
@@ -15428,6 +17142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.flower_forest. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_music_overworld_flower_forest
@@ -15437,6 +17152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.forest. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_music_overworld_forest
@@ -15446,6 +17162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.frozen_peaks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_music_overworld_frozen_peaks
@@ -15455,6 +17172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.grove. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_music_overworld_grove
@@ -15464,6 +17182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.jagged_peaks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_music_overworld_jagged_peaks
@@ -15473,6 +17192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.jungle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_music_overworld_jungle
@@ -15482,6 +17202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.jungle_edge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_music_overworld_jungle_edge
@@ -15491,6 +17212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.lush_caves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_music_overworld_lush_caves
@@ -15500,6 +17222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.meadow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_music_overworld_meadow
@@ -15509,6 +17232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.mesa. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_music_overworld_mesa
@@ -15518,6 +17242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.old_growth_taiga. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_music_overworld_old_growth_taiga
@@ -15527,6 +17252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.snowy_slopes. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_music_overworld_snowy_slopes
@@ -15536,6 +17262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.stony_peaks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_music_overworld_stony_peaks
@@ -15545,6 +17272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.sulfur_caves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_music_overworld_sulfur_caves
@@ -15554,6 +17282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound music.overworld.swamp_music. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_music_overworld_swamp_music
@@ -15563,6 +17292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.banjo. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_note_banjo
@@ -15572,6 +17302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.bass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_note_bass
@@ -15581,6 +17312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.bassattack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_note_bassattack
@@ -15590,6 +17322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.bd. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_note_bd
@@ -15599,6 +17332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.bell. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_note_bell
@@ -15608,6 +17342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.bit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_note_bit
@@ -15617,6 +17352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.chime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_note_chime
@@ -15626,6 +17362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.cow_bell. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_note_cow_bell
@@ -15635,6 +17372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.creeper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_note_creeper
@@ -15644,6 +17382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.didgeridoo. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_note_didgeridoo
@@ -15653,6 +17392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.enderdragon. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_note_enderdragon
@@ -15662,6 +17402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.flute. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_note_flute
@@ -15671,6 +17412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.guitar. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_note_guitar
@@ -15680,6 +17422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.harp. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_note_harp
@@ -15689,6 +17432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.hat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_note_hat
@@ -15698,6 +17442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.iron_xylophone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_note_iron_xylophone
@@ -15707,6 +17452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.piglin. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_note_piglin
@@ -15716,6 +17462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.pling. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_note_pling
@@ -15725,6 +17472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.skeleton. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_note_skeleton
@@ -15734,6 +17482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.snare. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_note_snare
@@ -15743,6 +17492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.trumpet. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_note_trumpet
@@ -15752,6 +17502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.trumpet_exposed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_note_trumpet_exposed
@@ -15761,6 +17512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.trumpet_oxidized. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_note_trumpet_oxidized
@@ -15770,6 +17522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.trumpet_weathered. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_note_trumpet_weathered
@@ -15779,6 +17532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.witherskeleton. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_note_witherskeleton
@@ -15788,6 +17542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.xylophone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_note_xylophone
@@ -15797,6 +17552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound note.zombie. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_note_zombie
@@ -15806,6 +17562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ominous_bottle.end_use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_ominous_bottle_end_use
@@ -15815,6 +17572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ominous_item_spawner.about_to_spawn_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_ominous_item_spawner_about_to_spawn_item
@@ -15824,6 +17582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ominous_item_spawner.spawn_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_ominous_item_spawner_spawn_item
@@ -15833,6 +17592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ominous_item_spawner.spawn_item_begin. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_ominous_item_spawner_spawn_item_begin
@@ -15842,6 +17602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open_door.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_open_door_copper
@@ -15851,6 +17612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open_trapdoor.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_open_trapdoor_copper
@@ -15860,6 +17622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.bamboo_wood_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_open_bamboo_wood_door
@@ -15869,6 +17632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.bamboo_wood_fence_gate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_open_bamboo_wood_fence_gate
@@ -15878,6 +17642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.bamboo_wood_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_open_bamboo_wood_trapdoor
@@ -15887,6 +17652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.cherry_wood_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_open_cherry_wood_door
@@ -15896,6 +17662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.cherry_wood_fence_gate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_open_cherry_wood_fence_gate
@@ -15905,6 +17672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.cherry_wood_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_open_cherry_wood_trapdoor
@@ -15914,6 +17682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.fence_gate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_open_fence_gate
@@ -15923,6 +17692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.iron_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_open_iron_door
@@ -15932,6 +17702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.iron_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_open_iron_trapdoor
@@ -15941,6 +17712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.nether_wood_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_open_nether_wood_door
@@ -15950,6 +17722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.nether_wood_fence_gate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_open_nether_wood_fence_gate
@@ -15959,6 +17732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.nether_wood_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_open_nether_wood_trapdoor
@@ -15968,6 +17742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.wooden_door. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_open_wooden_door
@@ -15977,6 +17752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound open.wooden_trapdoor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_open_wooden_trapdoor
@@ -15986,6 +17762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound particle.soul_escape. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_particle_soul_escape
@@ -15995,6 +17772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound pick_berries.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_pick_berries_cave_vines
@@ -16004,6 +17782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound pickup_enchanted.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_pickup_enchanted_chiseled_bookshelf
@@ -16013,6 +17792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound pickup.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_pickup_chiseled_bookshelf
@@ -16022,6 +17802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_place_amethyst_block
@@ -16031,6 +17812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.amethyst_cluster. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_place_amethyst_cluster
@@ -16040,6 +17822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.ancient_debris. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_place_ancient_debris
@@ -16049,6 +17832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.azalea. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_place_azalea
@@ -16058,6 +17842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.azalea_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_place_azalea_leaves
@@ -16067,6 +17852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.bamboo_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_place_bamboo_wood
@@ -16076,6 +17862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.bamboo_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_place_bamboo_wood_hanging_sign
@@ -16085,6 +17872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.basalt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_place_basalt
@@ -16094,6 +17882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_place_big_dripleaf
@@ -16103,6 +17892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.bone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_place_bone_block
@@ -16112,6 +17902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.calcite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_place_calcite
@@ -16121,6 +17912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_place_candle
@@ -16130,6 +17922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_place_cave_vines
@@ -16139,6 +17932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_place_chain
@@ -16148,6 +17942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.cherry_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_place_cherry_leaves
@@ -16157,6 +17952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.cherry_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_place_cherry_wood
@@ -16166,6 +17962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.cherry_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_place_cherry_wood_hanging_sign
@@ -16175,6 +17972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_place_chiseled_bookshelf
@@ -16184,6 +17982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.cloth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_place_cloth
@@ -16193,6 +17992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_place_copper
@@ -16202,6 +18002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.copper_bulb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_place_copper_bulb
@@ -16211,6 +18012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.copper_grate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_place_copper_grate
@@ -16220,6 +18022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.coral. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_place_coral
@@ -16229,6 +18032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.decorated_pot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_place_decorated_pot
@@ -16238,6 +18042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.deepslate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_place_deepslate
@@ -16247,6 +18052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.deepslate_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_place_deepslate_bricks
@@ -16256,6 +18062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.dirt_with_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_place_dirt_with_roots
@@ -16265,6 +18072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.dripstone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_place_dripstone_block
@@ -16274,6 +18082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.frog_spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_place_frog_spawn
@@ -16283,6 +18092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.froglight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_place_froglight
@@ -16292,6 +18102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.fungus. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_place_fungus
@@ -16301,6 +18112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.grass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_place_grass
@@ -16310,6 +18122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_place_gravel
@@ -16319,6 +18132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.hanging_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_place_hanging_roots
@@ -16328,6 +18142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_place_hanging_sign
@@ -16337,6 +18152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.heavy_core. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_place_heavy_core
@@ -16346,6 +18162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.honey_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_place_honey_block
@@ -16355,6 +18172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.iron. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_place_iron
@@ -16364,6 +18182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.large_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_place_large_amethyst_bud
@@ -16373,6 +18192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.lodestone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_place_lodestone
@@ -16382,6 +18202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.medium_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_place_medium_amethyst_bud
@@ -16391,6 +18212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.moss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_place_moss
@@ -16400,6 +18222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.nether_brick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_place_nether_brick
@@ -16409,6 +18232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.nether_gold_ore. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_place_nether_gold_ore
@@ -16418,6 +18242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.nether_sprouts. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_place_nether_sprouts
@@ -16427,6 +18252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.nether_wart. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_place_nether_wart
@@ -16436,6 +18262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.nether_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_place_nether_wood
@@ -16445,6 +18272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.nether_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_place_nether_wood_hanging_sign
@@ -16454,6 +18282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_place_netherite
@@ -16463,6 +18292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.netherrack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_place_netherrack
@@ -16472,6 +18302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.nylium. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_place_nylium
@@ -16481,6 +18312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.pink_petals. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_place_pink_petals
@@ -16490,6 +18322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_place_pointed_dripstone
@@ -16499,6 +18332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_place_powder_snow
@@ -16508,6 +18342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_place_roots
@@ -16517,6 +18352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_place_sand
@@ -16526,6 +18362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.sculk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_place_sculk
@@ -16535,6 +18372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.sculk_catalyst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_place_sculk_catalyst
@@ -16544,6 +18382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_place_sculk_sensor
@@ -16553,6 +18392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.sculk_shrieker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_place_sculk_shrieker
@@ -16562,6 +18402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.sculk_vein. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_place_sculk_vein
@@ -16571,6 +18412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.shroomlight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_place_shroomlight
@@ -16580,6 +18422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_place_slime
@@ -16589,6 +18432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.slime.big. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_place_slime_big
@@ -16598,6 +18442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.small_amethyst_bud. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_place_small_amethyst_bud
@@ -16607,6 +18452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_place_snow
@@ -16616,6 +18462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.soul_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_place_soul_sand
@@ -16625,6 +18472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.soul_soil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_place_soul_soil
@@ -16634,6 +18482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_place_sponge
@@ -16643,6 +18492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.spore_blossom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_place_spore_blossom
@@ -16652,6 +18502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.stem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_place_stem
@@ -16661,6 +18512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.stone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_place_stone
@@ -16670,6 +18522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.suspicious_gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_place_suspicious_gravel
@@ -16679,6 +18532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.suspicious_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_place_suspicious_sand
@@ -16688,6 +18542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.tuff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_place_tuff
@@ -16697,6 +18552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.tuff_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_place_tuff_bricks
@@ -16706,6 +18562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_place_vines
@@ -16715,6 +18572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.web. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_place_web
@@ -16724,6 +18582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.wet_sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_place_wet_sponge
@@ -16733,6 +18592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound place.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Placement and Breaking Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_place_wood
@@ -16742,6 +18602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound portal.portal. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_portal_portal
@@ -16751,6 +18612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound portal.travel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_portal_travel
@@ -16760,6 +18622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound portal.trigger. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_portal_trigger
@@ -16769,6 +18632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound power.off.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_power_off_sculk_sensor
@@ -16778,6 +18642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound power.on.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_power_on_sculk_sensor
@@ -16787,6 +18652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound pumpkin.carve. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_pumpkin_carve
@@ -16796,6 +18662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound raid.horn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_raid_horn
@@ -16805,6 +18672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.anvil_break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_random_anvil_break
@@ -16814,6 +18682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.anvil_land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_random_anvil_land
@@ -16823,6 +18692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.anvil_use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_random_anvil_use
@@ -16832,6 +18702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.bow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_random_bow
@@ -16841,6 +18712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.bowhit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_random_bowhit
@@ -16850,6 +18722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_random_break
@@ -16859,6 +18732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.burp. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_random_burp
@@ -16868,6 +18742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.chestclosed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_random_chestclosed
@@ -16877,6 +18752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.chestopen. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_random_chestopen
@@ -16886,6 +18762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.click. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_random_click
@@ -16895,6 +18772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.door_close. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_random_door_close
@@ -16904,6 +18782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.door_open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_random_door_open
@@ -16913,6 +18792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.drink. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_random_drink
@@ -16922,6 +18802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.drink_honey. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_random_drink_honey
@@ -16931,6 +18812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.eat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_random_eat
@@ -16940,6 +18822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.enderchestclosed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_random_enderchestclosed
@@ -16949,6 +18832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.enderchestopen. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_random_enderchestopen
@@ -16958,6 +18842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.explode. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_random_explode
@@ -16967,6 +18852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.fizz. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_random_fizz
@@ -16976,6 +18862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.fuse. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_random_fuse
@@ -16985,6 +18872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.glass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_random_glass
@@ -16994,6 +18882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.hurt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_random_hurt
@@ -17003,6 +18892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.levelup. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_random_levelup
@@ -17012,6 +18902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.lever_click. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_random_lever_click
@@ -17021,6 +18912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.orb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_random_orb
@@ -17030,6 +18922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.pop. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_random_pop
@@ -17039,6 +18932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.pop2. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_random_pop2
@@ -17048,6 +18942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.potion.brewed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_random_potion_brewed
@@ -17057,6 +18952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.screenshot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_random_screenshot
@@ -17066,6 +18962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.shulkerboxclosed. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_random_shulkerboxclosed
@@ -17075,6 +18972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.shulkerboxopen. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_random_shulkerboxopen
@@ -17084,6 +18982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.splash. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_random_splash
@@ -17093,6 +18992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.stone_click. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_random_stone_click
@@ -17102,6 +19002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.swim. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_random_swim
@@ -17111,6 +19012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.toast. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_random_toast
@@ -17120,6 +19022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.toast_recipe_unlocking_in. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_random_toast_recipe_unlocking_in
@@ -17129,6 +19032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.toast_recipe_unlocking_out. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_random_toast_recipe_unlocking_out
@@ -17138,6 +19042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.totem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_random_totem
@@ -17147,6 +19052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound random.wood_click. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_random_wood_click
@@ -17156,6 +19062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.11. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_record_11
@@ -17165,6 +19072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.13. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_record_13
@@ -17174,6 +19082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.5. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_record_5
@@ -17183,6 +19092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.blocks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_record_blocks
@@ -17192,6 +19102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.bounce. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_record_bounce
@@ -17201,6 +19112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.cat. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_record_cat
@@ -17210,6 +19122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.chirp. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_record_chirp
@@ -17219,6 +19132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.creator. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_record_creator
@@ -17228,6 +19142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.creator_music_box. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_record_creator_music_box
@@ -17237,6 +19152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.far. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_record_far
@@ -17246,6 +19162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.flurry. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_record_flurry
@@ -17255,6 +19172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.lava_chicken. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_record_lava_chicken
@@ -17264,6 +19182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.mall. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_record_mall
@@ -17273,6 +19192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.mellohi. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_record_mellohi
@@ -17282,6 +19202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.otherside. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_record_otherside
@@ -17291,6 +19212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.pigstep. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_record_pigstep
@@ -17300,6 +19222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.precipice. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_record_precipice
@@ -17309,6 +19232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.relic. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_record_relic
@@ -17318,6 +19242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.stal. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_record_stal
@@ -17327,6 +19252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.strad. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_record_strad
@@ -17336,6 +19262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.tears. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_record_tears
@@ -17345,6 +19272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.wait. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_record_wait
@@ -17354,6 +19282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound record.ward. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Music and Notes"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_record_ward
@@ -17363,6 +19292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound resonate.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_resonate_amethyst_block
@@ -17372,6 +19302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound respawn_anchor.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_respawn_anchor_ambient
@@ -17381,6 +19312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound respawn_anchor.charge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_respawn_anchor_charge
@@ -17390,6 +19322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound respawn_anchor.deplete. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_respawn_anchor_deplete
@@ -17399,6 +19332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound respawn_anchor.set_spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_respawn_anchor_set_spawn
@@ -17408,6 +19342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound scrape. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_scrape
@@ -17417,6 +19352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound shatter.decorated_pot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_shatter_decorated_pot
@@ -17426,6 +19362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound shriek.sculk_shrieker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Other Entity Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_shriek_sculk_shrieker
@@ -17435,6 +19372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound sign.dye.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_sign_dye_use
@@ -17444,6 +19382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound sign.ink_sac.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_sign_ink_sac_use
@@ -17453,6 +19392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound smithing_table.use. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_smithing_table_use
@@ -17462,6 +19402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound sponge.absorb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_sponge_absorb
@@ -17471,6 +19412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound spread.sculk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Ambient and Weather Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_spread_sculk
@@ -17480,6 +19422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.amethyst_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_step_amethyst_block
@@ -17489,6 +19432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.amethyst_cluster. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_step_amethyst_cluster
@@ -17498,6 +19442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.ancient_debris. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_step_ancient_debris
@@ -17507,6 +19452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.azalea. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_step_azalea
@@ -17516,6 +19462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.azalea_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_step_azalea_leaves
@@ -17525,6 +19472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.bamboo_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_step_bamboo_wood
@@ -17534,6 +19482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.bamboo_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_step_bamboo_wood_hanging_sign
@@ -17543,6 +19492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.basalt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_step_basalt
@@ -17552,6 +19502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_step_big_dripleaf
@@ -17561,6 +19512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.bone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_step_bone_block
@@ -17570,6 +19522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.calcite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_step_calcite
@@ -17579,6 +19532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_step_candle
@@ -17588,6 +19542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_step_cave_vines
@@ -17597,6 +19552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_step_chain
@@ -17606,6 +19562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.cherry_leaves. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_step_cherry_leaves
@@ -17615,6 +19572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.cherry_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_step_cherry_wood
@@ -17624,6 +19582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.cherry_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_step_cherry_wood_hanging_sign
@@ -17633,6 +19592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.chiseled_bookshelf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_step_chiseled_bookshelf
@@ -17642,6 +19602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.cloth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_step_cloth
@@ -17651,6 +19612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_step_copper
@@ -17660,6 +19622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.copper_bulb. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_step_copper_bulb
@@ -17669,6 +19632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.copper_grate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_step_copper_grate
@@ -17678,6 +19642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.coral. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_step_coral
@@ -17687,6 +19652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.decorated_pot. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_step_decorated_pot
@@ -17696,6 +19662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.deepslate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_step_deepslate
@@ -17705,6 +19672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.deepslate_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_step_deepslate_bricks
@@ -17714,6 +19682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.dirt_with_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_step_dirt_with_roots
@@ -17723,6 +19692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.dripstone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_step_dripstone_block
@@ -17732,6 +19702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.frog_spawn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_step_frog_spawn
@@ -17741,6 +19712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.froglight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_step_froglight
@@ -17750,6 +19722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.grass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_step_grass
@@ -17759,6 +19732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_step_gravel
@@ -17768,6 +19742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.hanging_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_step_hanging_roots
@@ -17777,6 +19752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_step_hanging_sign
@@ -17786,6 +19762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.heavy_core. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_step_heavy_core
@@ -17795,6 +19772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.honey_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_step_honey_block
@@ -17804,6 +19782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.iron. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_step_iron
@@ -17813,6 +19792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.ladder. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_step_ladder
@@ -17822,6 +19802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.moss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_step_moss
@@ -17831,6 +19812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.nether_brick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_step_nether_brick
@@ -17840,6 +19822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.nether_gold_ore. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_step_nether_gold_ore
@@ -17849,6 +19832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.nether_sprouts. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_step_nether_sprouts
@@ -17858,6 +19842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.nether_wart. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_step_nether_wart
@@ -17867,6 +19852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.nether_wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_step_nether_wood
@@ -17876,6 +19862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.nether_wood_hanging_sign. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_step_nether_wood_hanging_sign
@@ -17885,6 +19872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_step_netherite
@@ -17894,6 +19882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.netherrack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_step_netherrack
@@ -17903,6 +19892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.nylium. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_step_nylium
@@ -17912,6 +19902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.pink_petals. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_step_pink_petals
@@ -17921,6 +19912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_step_pointed_dripstone
@@ -17930,6 +19922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.powder_snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_step_powder_snow
@@ -17939,6 +19932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_step_roots
@@ -17948,6 +19942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_step_sand
@@ -17957,6 +19952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.sculk. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_step_sculk
@@ -17966,6 +19962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.sculk_catalyst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_step_sculk_catalyst
@@ -17975,6 +19972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_step_sculk_sensor
@@ -17984,6 +19982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.sculk_shrieker. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_step_sculk_shrieker
@@ -17993,6 +19992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.sculk_vein. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_step_sculk_vein
@@ -18002,6 +20002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.shroomlight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_step_shroomlight
@@ -18011,6 +20012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_step_slime
@@ -18020,6 +20022,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_step_snow
@@ -18029,6 +20032,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.soul_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_step_soul_sand
@@ -18038,6 +20042,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.soul_soil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_step_soul_soil
@@ -18047,6 +20052,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_step_sponge
@@ -18056,6 +20062,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.spore_blossom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_step_spore_blossom
@@ -18065,6 +20072,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.stem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_step_stem
@@ -18074,6 +20082,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.stone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_step_stone
@@ -18083,6 +20092,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.suspicious_gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_step_suspicious_gravel
@@ -18092,6 +20102,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.suspicious_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_step_suspicious_sand
@@ -18101,6 +20112,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.tuff. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_step_tuff
@@ -18110,6 +20122,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.tuff_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_step_tuff_bricks
@@ -18119,6 +20132,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_step_vines
@@ -18128,6 +20142,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.web. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_step_web
@@ -18137,6 +20152,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.wet_sponge. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_step_wet_sponge
@@ -18146,6 +20162,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound step.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Walking and Jumping Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_step_wood
@@ -18155,6 +20172,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound tile.piston.in. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_tile_piston_in
@@ -18164,6 +20182,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound tile.piston.out. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_tile_piston_out
@@ -18173,6 +20192,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound tilt_down.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_tilt_down_big_dripleaf
@@ -18182,6 +20202,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound tilt_up.big_dripleaf. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_tilt_up_big_dripleaf
@@ -18191,6 +20212,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_trial_spawner_ambient
@@ -18200,6 +20222,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.ambient_ominous. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_trial_spawner_ambient_ominous
@@ -18209,6 +20232,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_trial_spawner_break
@@ -18218,6 +20242,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.charge_activate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_trial_spawner_charge_activate
@@ -18227,6 +20252,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.close_shutter. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_trial_spawner_close_shutter
@@ -18236,6 +20262,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.detect_player. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_trial_spawner_detect_player
@@ -18245,6 +20272,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.eject_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_trial_spawner_eject_item
@@ -18254,6 +20282,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_trial_spawner_hit
@@ -18263,6 +20292,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_trial_spawner_jump
@@ -18272,6 +20302,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_trial_spawner_land
@@ -18281,6 +20312,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.open_shutter. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_trial_spawner_open_shutter
@@ -18290,6 +20322,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_trial_spawner_place
@@ -18299,6 +20332,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.spawn_mob. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_trial_spawner_spawn_mob
@@ -18308,6 +20342,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound trial_spawner.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_trial_spawner_step
@@ -18317,6 +20352,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.cartography_table.take_result. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_ui_cartography_table_take_result
@@ -18326,6 +20362,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.drawer_close. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_ui_drawer_close
@@ -18335,6 +20372,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.drawer_open. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_ui_drawer_open
@@ -18344,6 +20382,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.hardcore_disable. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_ui_hardcore_disable
@@ -18353,6 +20392,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.hardcore_enable. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_ui_hardcore_enable
@@ -18362,6 +20402,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.hardcore_toggle_press. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_ui_hardcore_toggle_press
@@ -18371,6 +20412,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.loom.select_pattern. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_ui_loom_select_pattern
@@ -18380,6 +20422,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.loom.take_result. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_ui_loom_take_result
@@ -18389,6 +20432,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.reject. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_ui_reject
@@ -18398,6 +20442,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound ui.stonecutter.take_result. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_ui_stonecutter_take_result
@@ -18407,6 +20452,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.ancient_debris. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_use_ancient_debris
@@ -18416,6 +20462,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.basalt. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_use_basalt
@@ -18425,6 +20472,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.bone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_use_bone_block
@@ -18434,6 +20482,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.candle. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_use_candle
@@ -18443,6 +20492,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.cave_vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_use_cave_vines
@@ -18452,6 +20502,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.chain. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_use_chain
@@ -18461,6 +20512,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.cloth. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_use_cloth
@@ -18470,6 +20522,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.copper. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_use_copper
@@ -18479,6 +20532,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.coral. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_use_coral
@@ -18488,6 +20542,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.deepslate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_use_deepslate
@@ -18497,6 +20552,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.deepslate_bricks. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_use_deepslate_bricks
@@ -18506,6 +20562,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.dirt_with_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_use_dirt_with_roots
@@ -18515,6 +20572,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.dripstone_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_use_dripstone_block
@@ -18524,6 +20582,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.grass. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_use_grass
@@ -18533,6 +20592,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.gravel. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_use_gravel
@@ -18542,6 +20602,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.hanging_roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_use_hanging_roots
@@ -18551,6 +20612,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.honey_block. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_use_honey_block
@@ -18560,6 +20622,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.ladder. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_sound_registry_use_ladder
@@ -18569,6 +20632,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.moss. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_sound_registry_use_moss
@@ -18578,6 +20642,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.nether_brick. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_sound_registry_use_nether_brick
@@ -18587,6 +20652,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.nether_gold_ore. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_sound_registry_use_nether_gold_ore
@@ -18596,6 +20662,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.nether_sprouts. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_sound_registry_use_nether_sprouts
@@ -18605,6 +20672,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.nether_wart. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_sound_registry_use_nether_wart
@@ -18614,6 +20682,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.netherite. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_sound_registry_use_netherite
@@ -18623,6 +20692,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.netherrack. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_sound_registry_use_netherrack
@@ -18632,6 +20702,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.nylium. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_sound_registry_use_nylium
@@ -18641,6 +20712,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.pointed_dripstone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_sound_registry_use_pointed_dripstone
@@ -18650,6 +20722,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.roots. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_sound_registry_use_roots
@@ -18659,6 +20732,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_sound_registry_use_sand
@@ -18668,6 +20742,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.sculk_sensor. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_sound_registry_use_sculk_sensor
@@ -18677,6 +20752,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.shroomlight. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_sound_registry_use_shroomlight
@@ -18686,6 +20762,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.slime. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_sound_registry_use_slime
@@ -18695,6 +20772,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.snow. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_sound_registry_use_snow
@@ -18704,6 +20782,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.soul_sand. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_sound_registry_use_soul_sand
@@ -18713,6 +20792,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.soul_soil. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_sound_registry_use_soul_soil
@@ -18722,6 +20802,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.spore_blossom. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_sound_registry_use_spore_blossom
@@ -18731,6 +20812,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.stem. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_sound_registry_use_stem
@@ -18740,6 +20822,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.stone. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_sound_registry_use_stone
@@ -18749,6 +20832,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.vines. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_sound_registry_use_vines
@@ -18758,6 +20842,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound use.wood. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Item and Equipment Sounds"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_sound_registry_use_wood
@@ -18767,6 +20852,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.activate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_sound_registry_vault_activate
@@ -18776,6 +20862,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.ambient. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_sound_registry_vault_ambient
@@ -18785,6 +20872,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.break. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_sound_registry_vault_break
@@ -18794,6 +20882,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.close_shutter. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_sound_registry_vault_close_shutter
@@ -18803,6 +20892,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.deactivate. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_sound_registry_vault_deactivate
@@ -18812,6 +20902,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.eject_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_sound_registry_vault_eject_item
@@ -18821,6 +20912,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.hit. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_sound_registry_vault_hit
@@ -18830,6 +20922,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.insert_item. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_sound_registry_vault_insert_item
@@ -18839,6 +20932,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.insert_item_fail. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_sound_registry_vault_insert_item_fail
@@ -18848,6 +20942,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.jump. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_sound_registry_vault_jump
@@ -18857,6 +20952,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.land. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_sound_registry_vault_land
@@ -18866,6 +20962,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.open_shutter. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_sound_registry_vault_open_shutter
@@ -18875,6 +20972,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.place. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_sound_registry_vault_place
@@ -18884,6 +20982,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.reject_rewarded_player. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_sound_registry_vault_reject_rewarded_player
@@ -18893,6 +20992,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vault.step. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interaction and Mechanism Sounds"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_sound_registry_vault_step
@@ -18902,6 +21002,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound vr.stutterturn. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Interface and Game Sounds"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_sound_registry_vr_stutterturn
@@ -18911,6 +21012,7 @@ namespace MCFunctionSoundLibrary {
     }
 
     /** Registry: Sound wind_charge.burst. Sound ID for PLAYSOUND/STOPSOUND. Check Education version support. */
+    //% subcategory="Impact and Combat Sounds"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_sound_registry_wind_charge_burst

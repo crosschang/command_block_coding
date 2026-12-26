@@ -239,7 +239,10 @@ if(require.main===module) {
         assert.equal(args.length,3,'--decorate <generated filename> <temp file>');
         const file=args[1],target=args[2];
         assert(core.some(k=>file===k+'_library.generated.ts'),'Unexpected core file '+file);
-        fs.writeFileSync(target,decorate(file,fs.readFileSync(target,'utf8'),metadata(root,'core')).text,'utf8');
+        const help=decorate(file,fs.readFileSync(target,'utf8'),metadata(root,'core')).text;
+        const nav=require('./registry_navigation.cjs');
+        const result=nav.decorateNavigation(file,help,nav.loadNavigation(root),nav.metadata(root,'core'));
+        fs.writeFileSync(target,result.text,'utf8');
     } else {
         assert(args.length===1||args.length===3,'Usage: --write|--check [--scope all|core|b4]');
         const check=args[0]==='--check';assert(check||args[0]==='--write');

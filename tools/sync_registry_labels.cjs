@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /**
- * Synchronize generated fixed-ID reporter labels and semantic ID subcategories in PXT's existing
+ * Synchronize generated fixed-ID reporter labels and semantic Registry subcategories in PXT's existing
  * language files. IDs, reporter names, block IDs, groups, and JS code stay
  * in the original generated TypeScript. No dependency on TypeScript or PXT.
  *
@@ -127,6 +127,8 @@ function planRegistryLabels({root, scope = 'all', generatedRoot = root}) {
         assert(taxonomy.categories.some(c => c.name === taxonomy.fallback));
         assert.equal(new Set(taxonomy.categories.map(c => c.name)).size, taxonomy.categories.length);
     }
+    const navigation = require('./registry_navigation.cjs');
+    const navigationCategories = navigation.navigationLabels(navigation.loadNavigation(root),scope);
     const plans = [];
     for (const lang of ['ko', 'ja']) {
         const rel = '_locales/' + lang + '/' + manifest.name + '-strings.json';
@@ -144,6 +146,11 @@ function planRegistryLabels({root, scope = 'all', generatedRoot = root}) {
         if (taxonomy) for (const category of taxonomy.categories) {
             assert(typeof category[lang] === 'string' && category[lang].trim(), category.name);
             table['{id:subcategory}' + category.name] = category[lang];
+        }
+        for (const category of navigationCategories) {
+            const key='{id:subcategory}'+category.name;
+            assert(table[key]===undefined || table[key]===category[lang], 'Conflicting Registry subcategory translation: '+lang+' '+key);
+            table[key]=category[lang];
         }
         const after = JSON.stringify(table, null, 4) + '\n';
         plans.push({rel, file, before, after});

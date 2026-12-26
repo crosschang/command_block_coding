@@ -12,9 +12,9 @@ function hash(file){return crypto.createHash('sha256').update(fs.readFileSync(fi
 function fresh({copyOwnerLinks=false,copyFogMedia=false}={}){
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'b4-reg-'));
  for(const part of ['tools','src/libraries','registry/source/bedrock'])fs.mkdirSync(path.join(dir,part),{recursive:true});
- for(const name of ['generate_b4_registry.cjs','update_b4_registry.cjs','sync_registry_labels.cjs','sync_registry_help.cjs'])fs.copyFileSync(path.join(sourceRoot,'tools',name),path.join(dir,'tools',name));
+ for(const name of ['generate_b4_registry.cjs','update_b4_registry.cjs','sync_registry_labels.cjs','sync_registry_help.cjs','registry_navigation.cjs'])fs.copyFileSync(path.join(sourceRoot,'tools',name),path.join(dir,'tools',name));
  // The live B4 generator/updater now also synchronizes its own PXT labels.
- for(const rel of ['pxt.json',...localeFiles,...helpFiles,'src/libraries/camera_preset_library.ts','src/libraries/fog_library.ts']){
+ for(const rel of ['pxt.json','registry/derived/bedrock/registry_navigation.json',...localeFiles,...helpFiles,'src/libraries/camera_preset_library.ts','src/libraries/fog_library.ts']){
    const to=path.join(dir,rel);fs.mkdirSync(path.dirname(to),{recursive:true});fs.copyFileSync(path.join(sourceRoot,rel),to);
  }
  for(const name of jsons)fs.copyFileSync(path.join(sourceRoot,'registry/source/bedrock',name+'.json'),path.join(dir,'registry/source/bedrock',name+'.json'));

@@ -10,6 +10,7 @@
 
 //% color="#D35400" weight=82 icon="\uf1d8" block="SPAWN EVENT"
 //% groups='["Direct Input","Allay","Armadillo","Arrow","Axolotl","Bee","Blaze","Boat","Bogged","Breeze","Camel","Camel Husk","Cat","Cave Spider","Chest Boat","Chicken","Command Block Minecart","Copper Golem","Cow","Creaking","Creeper","Dolphin","Donkey","Drowned","Egg","Ender Crystal","Ender Dragon","Ender Pearl","Enderman","Evocation Illager","Fireball","Fishing Hook","Fox","Frog","Frostbite","Glow Squid","Goat","Guardian","Happy Ghast","Hoglin","Hopper Minecart","Horse","Husk","Iron Golem","Llama","Magma Cube","Mooshroom","Mule","Nautilus","Ocelot","Panda","Parched","Parrot","Pig","Piglin","Piglin Brute","Pillager","Player","Polar Bear","Pufferfish","Rabbit","Ravager","Salmon","Sheep","Shulker","Silverfish","Skeleton","Skeleton Horse","Slime","Sniffer","Snow Golem","Spider","Squid","Stray","Strider","Sulfur Cube","Tadpole","Tnt","Tnt Minecart","Trader Llama","Tropicalfish","Turtle","Vex","Villager","Villager V2","Vindicator","Wandering Trader","Warden","Witch","Wither","Wither Skeleton","Wither Skull","Wither Skull Dangerous","Wolf","Zoglin","Zombie","Zombie Horse","Zombie Nautilus","Zombie Pigman","Zombie Villager","Zombie Villager V2"]'
+//% subcategories='["Farm Animals","Pets and Wildlife","Aquatic Creatures","Aquatic Monsters","Friendly and Utility Entities","Undead Monsters","Raid and Village Monsters","Nether and End Creatures","Other Monsters","Bosses and Warden","Players Villagers and NPCs","Vehicles and Transport","Projectiles and Effects","Education and Utility Objects","Other Entities"]'
 namespace MCFunctionSpawnEventLibrary {
 
     /** Registry: Enter a custom optional SUMMON spawn event ID. Custom namespaces are allowed. Verify that the target entity defines it. Check Education version support. */
@@ -24,6 +25,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_allay_minecraft_entity_spawned
@@ -33,6 +35,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event pickup_item_delay. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_allay_pickup_item_delay
@@ -42,6 +45,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event pickup_item_delay_complete. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_allay_pickup_item_delay_complete
@@ -51,6 +55,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_entity_born
@@ -60,6 +65,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_entity_spawned
@@ -69,6 +75,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_ageable_grow_up
@@ -78,6 +85,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:no_threat_detected. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_no_threat_detected
@@ -87,6 +95,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:roll_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_roll_up
@@ -96,6 +105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_spawn_adult
@@ -105,6 +115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_spawn_baby
@@ -114,6 +125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_peeking. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_start_peeking
@@ -123,6 +135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_unrolling. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_start_unrolling
@@ -132,6 +145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_peeking. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_stop_peeking
@@ -141,6 +155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:threat_detected. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_threat_detected
@@ -150,6 +165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:unroll. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_armadillo_minecraft_unroll
@@ -159,6 +175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:arrow. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Arrow"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_arrow_minecraft_entity_spawned
@@ -168,6 +185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_minecraft_entity_born
@@ -177,6 +195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_minecraft_entity_spawned
@@ -186,6 +205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event attack_cooldown_complete_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_attack_cooldown_complete_event
@@ -195,6 +215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event dried_out. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_dried_out
@@ -204,6 +225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event enter_water. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_enter_water
@@ -213,6 +235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event killed_enemy_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_killed_enemy_event
@@ -222,6 +245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_minecraft_ageable_grow_up
@@ -231,6 +255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event recover_after_dried_out. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_recover_after_dried_out
@@ -240,6 +265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event start_drying_out. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_start_drying_out
@@ -249,6 +275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event stop_drying_out. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_axolotl_stop_drying_out
@@ -258,6 +285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_bee_minecraft_entity_born
@@ -267,6 +295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_bee_minecraft_entity_spawned
@@ -276,6 +305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event abort_sheltering. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_bee_abort_sheltering
@@ -285,6 +315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event attacked. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_bee_attacked
@@ -294,6 +325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event calmed_down. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_bee_calmed_down
@@ -303,6 +335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event collected_nectar. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_bee_collected_nectar
@@ -312,6 +345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event countdown_to_perish_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_bee_countdown_to_perish_event
@@ -321,6 +355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event fed_open_eyeblossom. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_bee_fed_open_eyeblossom
@@ -330,6 +365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event fed_wither_rose. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_bee_fed_wither_rose
@@ -339,6 +375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event find_flower_timeout. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_bee_find_flower_timeout
@@ -348,6 +385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event find_hive_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_bee_find_hive_event
@@ -357,6 +395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event find_hive_timeout. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_bee_find_hive_timeout
@@ -366,6 +405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event hive_destroyed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_bee_hive_destroyed
@@ -375,6 +415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_bee_minecraft_ageable_grow_up
@@ -384,6 +425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:exited_disturbed_hive. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_bee_minecraft_exited_disturbed_hive
@@ -393,6 +435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:exited_hive. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_bee_minecraft_exited_hive
@@ -402,6 +445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:exited_hive_on_fire. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_bee_minecraft_exited_hive_on_fire
@@ -411,6 +455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:hive_full. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_bee_minecraft_hive_full
@@ -420,6 +465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_bee_minecraft_spawn_adult
@@ -429,6 +475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_poison_effect_added. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=71
     //% blockId=mcfunction_spawn_event_minecraft_bee_on_poison_effect_added
@@ -438,6 +485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_wither_effect_added. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=70
     //% blockId=mcfunction_spawn_event_minecraft_bee_on_wither_effect_added
@@ -447,6 +495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event perish_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=69
     //% blockId=mcfunction_spawn_event_minecraft_bee_perish_event
@@ -456,6 +505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event seek_shelter. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=68
     //% blockId=mcfunction_spawn_event_minecraft_bee_seek_shelter
@@ -465,6 +515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event stop_panicking_after_fire. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee"
     //% weight=67
     //% blockId=mcfunction_spawn_event_minecraft_bee_stop_panicking_after_fire
@@ -474,6 +525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:blaze. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Blaze"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_blaze_minecraft_entity_spawned
@@ -483,6 +535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_hurt_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:blaze. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Blaze"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_blaze_minecraft_on_hurt_event
@@ -492,6 +545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event switch_to_melee. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:blaze. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Blaze"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_blaze_switch_to_melee
@@ -501,6 +555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event switch_to_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:blaze. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Blaze"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_blaze_switch_to_ranged
@@ -510,6 +565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Boat"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_boat_minecraft_entity_spawned
@@ -519,6 +575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:add_can_ride. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Boat"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_boat_minecraft_add_can_ride
@@ -528,6 +585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entered_bubble_column_down. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Boat"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_boat_minecraft_entered_bubble_column_down
@@ -537,6 +595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entered_bubble_column_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Boat"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_boat_minecraft_entered_bubble_column_up
@@ -546,6 +605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:exited_bubble_column. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Boat"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_boat_minecraft_exited_bubble_column
@@ -555,6 +615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:sink. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Boat"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_boat_minecraft_sink
@@ -564,6 +625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Bogged"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_bogged_minecraft_entity_spawned
@@ -573,6 +635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ranged_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Bogged"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_bogged_minecraft_ranged_mode
@@ -582,6 +645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event be_sheared. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Bogged"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_bogged_be_sheared
@@ -591,6 +655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:melee_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Bogged"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_bogged_minecraft_melee_mode
@@ -600,6 +665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_hard_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Bogged"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_bogged_minecraft_switch_to_hard_ranged
@@ -609,6 +675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_normal_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Bogged"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_bogged_minecraft_switch_to_normal_ranged
@@ -618,6 +685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_playing_idle_ground_sound. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_breeze_minecraft_start_playing_idle_ground_sound
@@ -627,6 +695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_playing_idle_ground_sound. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_breeze_minecraft_stop_playing_idle_ground_sound
@@ -636,6 +705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_entity_born
@@ -645,6 +715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_entity_spawned
@@ -654,6 +725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_ageable_grow_up
@@ -663,6 +735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:camel_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_camel_saddled
@@ -672,6 +745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:camel_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_camel_unsaddled
@@ -681,6 +755,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_spawn_adult
@@ -690,6 +765,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_sitting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_start_sitting
@@ -699,6 +775,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_sitting_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_start_sitting_adult
@@ -708,6 +785,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_sitting_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_start_sitting_baby
@@ -717,6 +795,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_sitting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_stop_sitting
@@ -726,6 +805,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_sitting_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_stop_sitting_adult
@@ -735,6 +815,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_sitting_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_camel_minecraft_stop_sitting_baby
@@ -744,6 +825,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_camel_husk_minecraft_entity_spawned
@@ -753,6 +835,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:all_riders_dismounted. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_camel_husk_minecraft_all_riders_dismounted
@@ -762,6 +845,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:camel_husk_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_camel_husk_minecraft_camel_husk_saddled
@@ -771,6 +855,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:camel_husk_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_camel_husk_minecraft_camel_husk_unsaddled
@@ -780,6 +865,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:rider_mounted. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_camel_husk_minecraft_rider_mounted
@@ -789,6 +875,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_with_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_camel_husk_minecraft_spawn_with_rider
@@ -798,6 +885,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_sitting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_camel_husk_minecraft_start_sitting
@@ -807,6 +895,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_sitting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_camel_husk_minecraft_stop_sitting
@@ -816,6 +905,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_entity_born
@@ -825,6 +915,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_entity_spawned
@@ -834,6 +925,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_ageable_grow_up
@@ -843,6 +935,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:cat_gifted_owner. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_cat_gifted_owner
@@ -852,6 +945,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_on_tame
@@ -861,6 +955,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:pet_slept_with_owner. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_pet_slept_with_owner
@@ -870,6 +965,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:randomize_sound_variant. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_randomize_sound_variant
@@ -879,6 +975,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_from_village. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_spawn_from_village
@@ -888,6 +985,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_midnight_cat. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_spawn_midnight_cat
@@ -897,6 +995,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_spawn_tame_adult
@@ -906,6 +1005,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_spawn_tame_baby
@@ -915,6 +1015,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_spawn_wild_adult
@@ -924,6 +1025,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_cat_minecraft_spawn_wild_baby
@@ -933,6 +1035,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Cave Spider"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_cave_spider_minecraft_entity_spawned
@@ -942,6 +1045,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Cave Spider"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_cave_spider_minecraft_become_angry
@@ -951,6 +1055,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_hostile. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Cave Spider"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_cave_spider_minecraft_become_hostile
@@ -960,6 +1065,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_neutral. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Cave Spider"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_cave_spider_minecraft_become_neutral
@@ -969,6 +1075,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned_with_biome_specific_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Cave Spider"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_cave_spider_minecraft_entity_spawned_with_biome_specific_jockey
@@ -978,6 +1085,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned_with_default_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Cave Spider"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_cave_spider_minecraft_entity_spawned_with_default_jockey
@@ -987,6 +1095,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Cave Spider"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_cave_spider_minecraft_on_calm
@@ -996,6 +1105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Chest Boat"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_chest_boat_minecraft_entity_spawned
@@ -1005,6 +1115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:add_can_ride. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Chest Boat"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_chest_boat_minecraft_add_can_ride
@@ -1014,6 +1125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entered_bubble_column_down. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Chest Boat"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_chest_boat_minecraft_entered_bubble_column_down
@@ -1023,6 +1135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entered_bubble_column_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Chest Boat"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_chest_boat_minecraft_entered_bubble_column_up
@@ -1032,6 +1145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:exited_bubble_column. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Chest Boat"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_chest_boat_minecraft_exited_bubble_column
@@ -1041,6 +1155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:sink. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Chest Boat"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_chest_boat_minecraft_sink
@@ -1050,6 +1165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_chicken_minecraft_entity_born
@@ -1059,6 +1175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_chicken_minecraft_entity_spawned
@@ -1068,6 +1185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_chicken_minecraft_ageable_grow_up
@@ -1077,6 +1195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:hatch_cold. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_chicken_minecraft_hatch_cold
@@ -1086,6 +1205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:hatch_warm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_chicken_minecraft_hatch_warm
@@ -1095,6 +1215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:randomize_sound_variant. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_chicken_minecraft_randomize_sound_variant
@@ -1104,6 +1225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_chicken_minecraft_spawn_adult
@@ -1113,6 +1235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:command_block_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Command Block Minecart"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_command_block_minecart_minecraft_entity_spawned
@@ -1122,6 +1245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:command_block_activate. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:command_block_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Command Block Minecart"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_command_block_minecart_minecraft_command_block_activate
@@ -1131,6 +1255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:command_block_deactivate. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:command_block_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Command Block Minecart"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_command_block_minecart_minecraft_command_block_deactivate
@@ -1140,6 +1265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_entity_spawned
@@ -1149,6 +1275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_statue. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_become_statue
@@ -1158,6 +1285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:begin_oxidizing. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_begin_oxidizing
@@ -1167,6 +1295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_player_default. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_from_player_default
@@ -1176,6 +1305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_player_exposed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_from_player_exposed
@@ -1185,6 +1315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_player_oxidized. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_from_player_oxidized
@@ -1194,6 +1325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_player_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_from_player_spawned
@@ -1203,6 +1335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_player_weathered. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_from_player_weathered
@@ -1212,6 +1345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_serialized_entity. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_from_serialized_entity
@@ -1221,6 +1355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:maximum_oxidation. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_maximum_oxidation
@@ -1230,6 +1365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_sheared. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_on_sheared
@@ -1239,6 +1375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_take_flower. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_on_take_flower
@@ -1248,6 +1385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:oxidize_copper. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_oxidize_copper
@@ -1257,6 +1395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:remove_oxidation_layer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_remove_oxidation_layer
@@ -1266,6 +1405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:restart_oxidation_timer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_restart_oxidation_timer
@@ -1275,6 +1415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:serialize_entity_succeeded. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_serialize_entity_succeeded
@@ -1284,6 +1425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:transport_items.start_place_fail. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_transport_items_start_place_fail
@@ -1293,6 +1435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:transport_items.start_place_succeed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_transport_items_start_place_succeed
@@ -1302,6 +1445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:transport_items.start_take_fail. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_transport_items_start_take_fail
@@ -1311,6 +1455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:transport_items.start_take_succeed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=71
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_transport_items_start_take_succeed
@@ -1320,6 +1465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:transport_items.stop_interaction. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=70
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_transport_items_stop_interaction
@@ -1329,6 +1475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:wax_off. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=69
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_wax_off
@@ -1338,6 +1485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:wax_on. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem"
     //% weight=68
     //% blockId=mcfunction_spawn_event_minecraft_copper_golem_minecraft_wax_on
@@ -1347,6 +1495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_cow_minecraft_entity_born
@@ -1356,6 +1505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_cow_minecraft_entity_spawned
@@ -1365,6 +1515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_transformed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_cow_minecraft_entity_transformed
@@ -1374,6 +1525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_cow_minecraft_ageable_grow_up
@@ -1383,6 +1535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:randomize_sound_variant. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_cow_minecraft_randomize_sound_variant
@@ -1392,6 +1545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_cow_minecraft_spawn_adult
@@ -1401,6 +1555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_entity_spawned
@@ -1410,6 +1565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_hostile. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_become_hostile
@@ -1419,6 +1575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_neutral. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_become_neutral
@@ -1428,6 +1585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:crumble. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_crumble
@@ -1437,6 +1595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:crumble_and_notify_creaking_heart. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_crumble_and_notify_creaking_heart
@@ -1446,6 +1605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:damaged_by_entity. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_damaged_by_entity
@@ -1455,6 +1615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:damaged_by_player. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_damaged_by_player
@@ -1464,6 +1625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned_by_creaking_heart. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_entity_spawned_by_creaking_heart
@@ -1473,6 +1635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:increment_swaying_ticks. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_increment_swaying_ticks
@@ -1482,6 +1645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_target_start_looking. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_on_target_start_looking
@@ -1491,6 +1655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_target_stop_looking. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_on_target_stop_looking
@@ -1500,6 +1665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:reset_swaying_ticks. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_reset_swaying_ticks
@@ -1509,6 +1675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_twitching. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_creaking_minecraft_start_twitching
@@ -1518,6 +1685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_charged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_creeper_minecraft_become_charged
@@ -1527,6 +1695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_exploding. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_creeper_minecraft_start_exploding
@@ -1536,6 +1705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_exploding_forced. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_creeper_minecraft_start_exploding_forced
@@ -1545,6 +1715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_exploding. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_creeper_minecraft_stop_exploding
@@ -1554,6 +1725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_minecraft_entity_born
@@ -1563,6 +1735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_minecraft_entity_spawned
@@ -1572,6 +1745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_ageable_grow_up
@@ -1581,6 +1755,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_become_angry
@@ -1590,6 +1765,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event dried_out. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_dried_out
@@ -1599,6 +1775,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event navigation_off_land. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_navigation_off_land
@@ -1608,6 +1785,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event navigation_on_land. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_navigation_on_land
@@ -1617,6 +1795,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_on_calm
@@ -1626,6 +1805,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event recover_after_dried_out. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_recover_after_dried_out
@@ -1635,6 +1815,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event start_dryingout. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_start_dryingout
@@ -1644,6 +1825,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event stop_dryingout. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_dolphin_stop_dryingout
@@ -1653,6 +1835,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_entity_born
@@ -1662,6 +1845,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_entity_spawned
@@ -1671,6 +1855,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_ageable_grow_up
@@ -1680,6 +1865,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:donkey_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_donkey_saddled
@@ -1689,6 +1875,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:donkey_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_donkey_unsaddled
@@ -1698,6 +1885,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_chest. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_on_chest
@@ -1707,6 +1895,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_on_tame
@@ -1716,6 +1905,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_spawn_adult
@@ -1725,6 +1915,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Donkey"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_donkey_minecraft_spawn_tame_adult
@@ -1734,6 +1925,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_entity_born
@@ -1743,6 +1935,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_entity_spawned
@@ -1752,6 +1945,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_as_adult
@@ -1761,6 +1955,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_as_baby
@@ -1770,6 +1965,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_as_baby_jockey
@@ -1779,6 +1975,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_ranged_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_as_ranged_adult
@@ -1788,6 +1985,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_ranged_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_as_ranged_baby
@@ -1797,6 +1995,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_ranged_baby_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_as_ranged_baby_jockey
@@ -1806,6 +2005,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_as_rider
@@ -1815,6 +2015,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:convert_to_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_convert_to_zombie
@@ -1824,6 +2025,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:has_target. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_has_target
@@ -1833,6 +2035,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:lost_target. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_lost_target
@@ -1842,6 +2045,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_transforming_into_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_start_transforming_into_zombie
@@ -1851,6 +2055,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_transforming. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_stop_transforming
@@ -1860,6 +2065,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_melee. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_switch_to_melee
@@ -1869,6 +2075,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_drowned_minecraft_switch_to_ranged
@@ -1878,6 +2085,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_cold. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:egg. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Egg"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_egg_minecraft_spawn_cold
@@ -1887,6 +2095,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_temperate. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:egg. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Egg"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_egg_minecraft_spawn_temperate
@@ -1896,6 +2105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_warm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:egg. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Egg"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_egg_minecraft_spawn_warm
@@ -1905,6 +2115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:crystal_explode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ender_crystal. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Ender Crystal"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_ender_crystal_minecraft_crystal_explode
@@ -1914,6 +2125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_ender_dragon_minecraft_entity_spawned
@@ -1923,6 +2135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_death. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_ender_dragon_minecraft_start_death
@@ -1932,6 +2145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_fly. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_ender_dragon_minecraft_start_fly
@@ -1941,6 +2155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_land. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_ender_dragon_minecraft_start_land
@@ -1950,6 +2165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ender_pearl. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Ender Pearl"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_ender_pearl_minecraft_entity_spawned
@@ -1959,6 +2175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_enderman_minecraft_entity_spawned
@@ -1968,6 +2185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_enderman_minecraft_become_angry
@@ -1977,6 +2195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_enderman_minecraft_on_calm
@@ -1986,6 +2205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:started_riding. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_enderman_minecraft_started_riding
@@ -1995,6 +2215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stopped_riding. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_enderman_minecraft_stopped_riding
@@ -2004,6 +2225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_for_raid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_evocation_illager_minecraft_spawn_for_raid
@@ -2013,6 +2235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:raid_expired. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_evocation_illager_minecraft_raid_expired
@@ -2022,6 +2245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_evocation_illager_minecraft_start_celebrating
@@ -2031,6 +2255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_evocation_illager_minecraft_stop_celebrating
@@ -2040,6 +2265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:explode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fireball. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Fireball"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_fireball_minecraft_explode
@@ -2049,6 +2275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fishing_hook. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Fishing Hook"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_fishing_hook_minecraft_entity_spawned
@@ -2058,6 +2285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_entity_born
@@ -2067,6 +2295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_entity_spawned
@@ -2076,6 +2305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_ageable_grow_up
@@ -2085,6 +2315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ambient_night. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_ambient_night
@@ -2094,6 +2325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ambient_normal. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_ambient_normal
@@ -2103,6 +2335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ambient_sleep. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_ambient_sleep
@@ -2112,6 +2345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:fox_configure_day. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_fox_configure_day
@@ -2121,6 +2355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:fox_configure_defending. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_fox_configure_defending
@@ -2130,6 +2365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:fox_configure_docile_day. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_fox_configure_docile_day
@@ -2139,6 +2375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:fox_configure_docile_night. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_fox_configure_docile_night
@@ -2148,6 +2385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:fox_configure_night. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_fox_configure_night
@@ -2157,6 +2395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:fox_configure_thunderstorm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_fox_minecraft_fox_configure_thunderstorm
@@ -2166,6 +2405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_frog_minecraft_entity_spawned
@@ -2175,6 +2415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_transformed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_frog_minecraft_entity_transformed
@@ -2184,6 +2425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_pregnant. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_frog_become_pregnant
@@ -2193,6 +2435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event laid_egg. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_frog_laid_egg
@@ -2202,6 +2445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_cold. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_frog_spawn_cold
@@ -2211,6 +2455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_temperate. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_frog_spawn_temperate
@@ -2220,6 +2465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_warm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_frog_spawn_warm
@@ -2229,6 +2475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_entity_born
@@ -2238,6 +2485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_entity_spawned
@@ -2247,6 +2495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_as_adult
@@ -2256,6 +2505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_as_baby
@@ -2265,6 +2515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_as_baby_jockey
@@ -2274,6 +2525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_ranged_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_as_ranged_adult
@@ -2283,6 +2535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_ranged_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_as_ranged_baby
@@ -2292,6 +2545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_ranged_baby_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_as_ranged_baby_jockey
@@ -2301,6 +2555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:convert_to_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_convert_to_zombie
@@ -2310,6 +2565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:disable_mode_switcher. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_disable_mode_switcher
@@ -2319,6 +2575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:enable_mode_switcher. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_enable_mode_switcher
@@ -2328,6 +2585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_transforming_into_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_start_transforming_into_zombie
@@ -2337,6 +2595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_transforming. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_stop_transforming
@@ -2346,6 +2605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_melee. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_switch_to_melee
@@ -2355,6 +2615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_frostbite_minecraft_switch_to_ranged
@@ -2364,6 +2625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:glow_squid. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Glow Squid"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_glow_squid_minecraft_entity_born
@@ -2373,6 +2635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:glow_squid. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Glow Squid"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_glow_squid_minecraft_entity_spawned
@@ -2382,6 +2645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:glow_squid. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Glow Squid"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_glow_squid_minecraft_ageable_grow_up
@@ -2391,6 +2655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_goat_minecraft_entity_born
@@ -2400,6 +2665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_goat_minecraft_entity_spawned
@@ -2409,6 +2675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event attack_cooldown_complete_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_goat_attack_cooldown_complete_event
@@ -2418,6 +2685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_goat_minecraft_ageable_grow_up
@@ -2427,6 +2695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:born_default. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_goat_minecraft_born_default
@@ -2436,6 +2705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:born_screamer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_goat_minecraft_born_screamer
@@ -2445,6 +2715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event start_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_goat_start_event
@@ -2454,6 +2725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:target_far_enough. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:guardian. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Guardian"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_guardian_minecraft_target_far_enough
@@ -2463,6 +2735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:target_too_close. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:guardian. Check Education version support. */
+    //% subcategory="Aquatic Monsters"
     //% group="Guardian"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_guardian_minecraft_target_too_close
@@ -2472,6 +2745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_entity_born
@@ -2481,6 +2755,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_entity_spawned
@@ -2490,6 +2765,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_ageable_grow_up
@@ -2499,6 +2775,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_immobile. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_become_immobile
@@ -2508,6 +2785,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_mobile. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_become_mobile
@@ -2517,6 +2795,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_harnessed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_on_harnessed
@@ -2526,6 +2805,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_passenger_dismount. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_on_passenger_dismount
@@ -2535,6 +2815,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_passenger_mount. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_on_passenger_mount
@@ -2544,6 +2825,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_stop_tempting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_on_stop_tempting
@@ -2553,6 +2835,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unharnessed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_on_unharnessed
@@ -2562,6 +2845,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unleashed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_on_unleashed
@@ -2571,6 +2855,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_spawn_adult
@@ -2580,6 +2865,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_happy_ghast_minecraft_spawn_baby
@@ -2589,6 +2875,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_minecraft_entity_born
@@ -2598,6 +2885,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_minecraft_entity_spawned
@@ -2607,6 +2895,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event attack_cooldown_complete_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_attack_cooldown_complete_event
@@ -2616,6 +2905,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_angry_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_become_angry_event
@@ -2625,6 +2915,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_calm_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_become_calm_event
@@ -2634,6 +2925,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_zombie_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_become_zombie_event
@@ -2643,6 +2935,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event escaped_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_escaped_event
@@ -2652,6 +2945,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_minecraft_ageable_grow_up
@@ -2661,6 +2955,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_spawn_adult
@@ -2670,6 +2965,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult_unhuntable. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_spawn_adult_unhuntable
@@ -2679,6 +2975,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_spawn_baby
@@ -2688,6 +2985,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event start_zombification_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_start_zombification_event
@@ -2697,6 +2995,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event stop_zombification_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_hoglin_stop_zombification_event
@@ -2706,6 +3005,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hopper_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Hopper Minecart"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_hopper_minecart_minecraft_entity_spawned
@@ -2715,6 +3015,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:hopper_activate. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hopper_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Hopper Minecart"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_hopper_minecart_minecraft_hopper_activate
@@ -2724,6 +3025,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:hopper_deactivate. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:hopper_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Hopper Minecart"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_hopper_minecart_minecraft_hopper_deactivate
@@ -2733,6 +3035,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_entity_born
@@ -2742,6 +3045,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_entity_spawned
@@ -2751,6 +3055,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_ageable_grow_up
@@ -2760,6 +3065,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:horse_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_horse_saddled
@@ -2769,6 +3075,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:horse_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_horse_unsaddled
@@ -2778,6 +3085,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:make_black. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_make_black
@@ -2787,6 +3095,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:make_brown. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_make_brown
@@ -2796,6 +3105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:make_chestnut. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_make_chestnut
@@ -2805,6 +3115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:make_creamy. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_make_creamy
@@ -2814,6 +3125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:make_darkbrown. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_make_darkbrown
@@ -2823,6 +3135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:make_gray. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_make_gray
@@ -2832,6 +3145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:make_white. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_make_white
@@ -2841,6 +3155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_on_tame
@@ -2850,6 +3165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_spawn_adult
@@ -2859,6 +3175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:horse. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Horse"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_horse_minecraft_spawn_tame_adult
@@ -2868,6 +3185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_entity_born
@@ -2877,6 +3195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_entity_spawned
@@ -2886,6 +3205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_as_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_spawn_as_rider
@@ -2895,6 +3215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_as_adult
@@ -2904,6 +3225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_as_baby
@@ -2913,6 +3235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_as_baby_jockey
@@ -2922,6 +3245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:convert_to_frostbite. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_convert_to_frostbite
@@ -2931,6 +3255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:convert_to_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_convert_to_zombie
@@ -2940,6 +3265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_start_riding_camel_husk. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_on_start_riding_camel_husk
@@ -2949,6 +3275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_stop_riding_camel_husk. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_on_stop_riding_camel_husk
@@ -2958,6 +3285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_transforming_into_frostbite. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_start_transforming_into_frostbite
@@ -2967,6 +3295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_transforming_into_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_start_transforming_into_zombie
@@ -2976,6 +3305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_transforming. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Husk"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_husk_minecraft_stop_transforming
@@ -2985,6 +3315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_player. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_iron_golem_minecraft_from_player
@@ -2994,6 +3325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_village. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_iron_golem_minecraft_from_village
@@ -3003,6 +3335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_entity_born
@@ -3012,6 +3345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_entity_spawned
@@ -3021,6 +3355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:add_attributes. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_add_attributes
@@ -3030,6 +3365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_ageable_grow_up
@@ -3039,6 +3375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_become_angry
@@ -3048,6 +3385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:join_caravan. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_join_caravan
@@ -3057,6 +3395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:leave_caravan. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_leave_caravan
@@ -3066,6 +3405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:mad_at_wolf. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_mad_at_wolf
@@ -3075,6 +3415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_on_calm
@@ -3084,6 +3425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_chest. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_on_chest
@@ -3093,6 +3435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_leash. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_on_leash
@@ -3102,6 +3445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_on_tame
@@ -3111,6 +3455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unleash. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_on_unleash
@@ -3120,6 +3465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_spawn_adult
@@ -3129,6 +3475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_spawn_baby
@@ -3138,6 +3485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_llama_minecraft_spawn_tame_adult
@@ -3147,6 +3495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Magma Cube"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_magma_cube_minecraft_entity_spawned
@@ -3156,6 +3505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_aggressive. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Magma Cube"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_magma_cube_minecraft_become_aggressive
@@ -3165,6 +3515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Magma Cube"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_magma_cube_minecraft_become_calm
@@ -3174,6 +3525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_large. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Magma Cube"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_magma_cube_spawn_large
@@ -3183,6 +3535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_medium. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Magma Cube"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_magma_cube_spawn_medium
@@ -3192,6 +3545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_small. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Magma Cube"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_magma_cube_spawn_small
@@ -3201,6 +3555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_entity_born
@@ -3210,6 +3565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_entity_spawned
@@ -3219,6 +3575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_cow. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_become_cow
@@ -3228,6 +3585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ageable_grow_up
@@ -3237,6 +3595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_allium. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_allium
@@ -3246,6 +3605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_bluet. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_bluet
@@ -3255,6 +3615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_closed_eyeblossom. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_closed_eyeblossom
@@ -3264,6 +3625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_cornflower. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_cornflower
@@ -3273,6 +3635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_daisy. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_daisy
@@ -3282,6 +3645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_dandelion. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_dandelion
@@ -3291,6 +3655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_lily. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_lily
@@ -3300,6 +3665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_open_eyeblossom. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_open_eyeblossom
@@ -3309,6 +3675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_orchid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_orchid
@@ -3318,6 +3685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_poppy. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_poppy
@@ -3327,6 +3695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_rose. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_rose
@@ -3336,6 +3705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_torchflower. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_torchflower
@@ -3345,6 +3715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ate_tulip. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_ate_tulip
@@ -3354,6 +3725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_brown. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_become_brown
@@ -3363,6 +3735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_brown_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_become_brown_adult
@@ -3372,6 +3745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_red. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=71
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_become_red
@@ -3381,6 +3755,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_red_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=70
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_become_red_adult
@@ -3390,6 +3765,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:flowerless. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom"
     //% weight=69
     //% blockId=mcfunction_spawn_event_minecraft_mooshroom_minecraft_flowerless
@@ -3399,6 +3775,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_entity_born
@@ -3408,6 +3785,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_entity_spawned
@@ -3417,6 +3795,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_ageable_grow_up
@@ -3426,6 +3805,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:mule_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_mule_saddled
@@ -3435,6 +3815,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:mule_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_mule_unsaddled
@@ -3444,6 +3825,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_chest. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_on_chest
@@ -3453,6 +3835,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_on_tame
@@ -3462,6 +3845,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_spawn_adult
@@ -3471,6 +3855,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:mule. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mule"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_mule_minecraft_spawn_tame_adult
@@ -3480,6 +3865,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_entity_born
@@ -3489,6 +3875,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_entity_spawned
@@ -3498,6 +3885,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_ageable_grow_up
@@ -3507,6 +3895,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_become_angry
@@ -3516,6 +3905,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_armor_equip. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_armor_equip
@@ -3525,6 +3915,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_calm
@@ -3534,6 +3925,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_dismount. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_dismount
@@ -3543,6 +3935,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_mount. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_mount
@@ -3552,6 +3945,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_saddled
@@ -3561,6 +3955,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_saddled_in_water. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_saddled_in_water
@@ -3570,6 +3965,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_saddled_out_of_water. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_saddled_out_of_water
@@ -3579,6 +3975,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_stop_tempting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_stop_tempting
@@ -3588,6 +3985,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_tame
@@ -3597,6 +3995,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unleashed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_unleashed
@@ -3606,6 +4005,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_on_unsaddled
@@ -3615,6 +4015,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_spawn_tame_adult
@@ -3624,6 +4025,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_spawn_tame_baby
@@ -3633,6 +4035,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_spawn_wild_adult
@@ -3642,6 +4045,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_spawn_wild_baby
@@ -3651,6 +4055,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_ai_controlled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=71
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_switch_to_ai_controlled
@@ -3660,6 +4065,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_player_controlled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Nautilus"
     //% weight=70
     //% blockId=mcfunction_spawn_event_minecraft_nautilus_minecraft_switch_to_player_controlled
@@ -3669,6 +4075,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_ocelot_minecraft_entity_born
@@ -3678,6 +4085,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_ocelot_minecraft_entity_spawned
@@ -3687,6 +4095,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_ocelot_minecraft_ageable_grow_up
@@ -3696,6 +4105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born_wild. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_ocelot_minecraft_entity_born_wild
@@ -3705,6 +4115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_leash. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_ocelot_minecraft_on_leash
@@ -3714,6 +4125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_trust. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_ocelot_minecraft_on_trust
@@ -3723,6 +4135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unleash. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_ocelot_minecraft_on_unleash
@@ -3732,6 +4145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_entity_born
@@ -3741,6 +4155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_entity_spawned
@@ -3750,6 +4165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_ageable_grow_up
@@ -3759,6 +4175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:baby_on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_baby_on_calm
@@ -3768,6 +4185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_become_angry
@@ -3777,6 +4195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_on_calm
@@ -3786,6 +4205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_scared. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_on_scared
@@ -3795,6 +4215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:panda_aggressive. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_panda_aggressive
@@ -3804,6 +4225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:panda_brown. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_panda_brown
@@ -3813,6 +4235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:panda_lazy. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_panda_lazy
@@ -3822,6 +4245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:panda_playful. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_panda_playful
@@ -3831,6 +4255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:panda_weak. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_panda_weak
@@ -3840,6 +4265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:panda_worried. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_panda_minecraft_panda_worried
@@ -3849,6 +4275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parched. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Parched"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_parched_minecraft_entity_spawned
@@ -3858,6 +4285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ranged_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parched. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Parched"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_parched_minecraft_ranged_mode
@@ -3867,6 +4295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:melee_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parched. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Parched"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_parched_minecraft_melee_mode
@@ -3876,6 +4305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_hard_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parched. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Parched"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_parched_minecraft_switch_to_hard_ranged
@@ -3885,6 +4315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_normal_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parched. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Parched"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_parched_minecraft_switch_to_normal_ranged
@@ -3894,6 +4325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_parrot_minecraft_entity_spawned
@@ -3903,6 +4335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_not_riding_player. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_parrot_minecraft_on_not_riding_player
@@ -3912,6 +4345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_riding_player. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_parrot_minecraft_on_riding_player
@@ -3921,6 +4355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_parrot_minecraft_on_tame
@@ -3930,6 +4365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_pig_minecraft_entity_born
@@ -3939,6 +4375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_pig_minecraft_entity_spawned
@@ -3948,6 +4385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_pig_become_zombie
@@ -3957,6 +4395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_pig_minecraft_ageable_grow_up
@@ -3966,6 +4405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_pig_minecraft_on_saddled
@@ -3975,6 +4415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_pig_minecraft_on_unsaddled
@@ -3984,6 +4425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:randomize_sound_variant. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_pig_minecraft_randomize_sound_variant
@@ -3993,6 +4435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_pig_minecraft_spawn_adult
@@ -4002,6 +4445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_piglin_minecraft_entity_born
@@ -4011,6 +4455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_piglin_minecraft_entity_spawned
@@ -4020,6 +4465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event admire_item_started_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_piglin_admire_item_started_event
@@ -4029,6 +4475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event admire_item_stopped_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_piglin_admire_item_stopped_event
@@ -4038,6 +4485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event attack_cooldown_complete_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_piglin_attack_cooldown_complete_event
@@ -4047,6 +4495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_angry_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_piglin_become_angry_event
@@ -4056,6 +4505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_calm_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_piglin_become_calm_event
@@ -4065,6 +4515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_zombie_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_piglin_become_zombie_event
@@ -4074,6 +4525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event important_block_destroyed_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_piglin_important_block_destroyed_event
@@ -4083,6 +4535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_piglin_spawn_adult
@@ -4092,6 +4545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult_melee. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_piglin_spawn_adult_melee
@@ -4101,6 +4555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult_melee_no_hunting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_piglin_spawn_adult_melee_no_hunting
@@ -4110,6 +4565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult_no_hunting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_piglin_spawn_adult_no_hunting
@@ -4119,6 +4575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_piglin_spawn_adult_ranged
@@ -4128,6 +4585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult_ranged_no_hunting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_piglin_spawn_adult_ranged_no_hunting
@@ -4137,6 +4595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_piglin_spawn_baby
@@ -4146,6 +4605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event start_zombification_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_piglin_start_zombification_event
@@ -4155,6 +4615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event stop_zombification_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_piglin_stop_zombification_event
@@ -4164,6 +4625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin Brute"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_piglin_brute_minecraft_entity_spawned
@@ -4173,6 +4635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_angry_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin Brute"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_piglin_brute_become_angry_event
@@ -4182,6 +4645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_calm_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin Brute"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_piglin_brute_become_calm_event
@@ -4191,6 +4655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_zombie_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin Brute"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_piglin_brute_become_zombie_event
@@ -4200,6 +4665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event go_back_to_spawn_failed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin Brute"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_piglin_brute_go_back_to_spawn_failed
@@ -4209,6 +4675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event important_block_destroyed_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin Brute"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_piglin_brute_important_block_destroyed_event
@@ -4218,6 +4685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event start_zombification_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin Brute"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_piglin_brute_start_zombification_event
@@ -4227,6 +4695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event stop_zombification_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin Brute"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_piglin_brute_stop_zombification_event
@@ -4236,6 +4705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_entity_spawned
@@ -4245,6 +4715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ranged_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_ranged_mode
@@ -4254,6 +4725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_as_illager_captain. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_spawn_as_illager_captain
@@ -4263,6 +4735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_for_raid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_spawn_for_raid
@@ -4272,6 +4745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_calm
@@ -4281,6 +4755,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:melee_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_melee_mode
@@ -4290,6 +4765,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:promote_to_illager_captain. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_promote_to_illager_captain
@@ -4299,6 +4775,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:promote_to_patrol_captain. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_promote_to_patrol_captain
@@ -4308,6 +4785,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:raid_expired. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_raid_expired
@@ -4317,6 +4795,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_as_patrol_follower. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_spawn_as_patrol_follower
@@ -4326,6 +4805,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_start_celebrating
@@ -4335,6 +4815,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_pillager_minecraft_stop_celebrating
@@ -4344,6 +4825,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:clear_add_raid_omen. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_player_minecraft_clear_add_raid_omen
@@ -4353,6 +4835,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:gain_raid_omen. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_player_minecraft_gain_raid_omen
@@ -4362,6 +4845,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:remove_raid_trigger. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_player_minecraft_remove_raid_trigger
@@ -4371,6 +4855,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:trigger_raid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_player_minecraft_trigger_raid
@@ -4380,6 +4865,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_polar_bear_minecraft_entity_born
@@ -4389,6 +4875,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_polar_bear_minecraft_entity_spawned
@@ -4398,6 +4885,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_polar_bear_minecraft_ageable_grow_up
@@ -4407,6 +4895,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:baby_on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_polar_bear_minecraft_baby_on_calm
@@ -4416,6 +4905,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_anger. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_polar_bear_minecraft_on_anger
@@ -4425,6 +4915,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_polar_bear_minecraft_on_calm
@@ -4434,6 +4925,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_scared. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_polar_bear_minecraft_on_scared
@@ -4443,6 +4935,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_entity_spawned
@@ -4452,6 +4945,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_full_puff. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_from_full_puff
@@ -4461,6 +4955,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_deflate. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_on_deflate
@@ -4470,6 +4965,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_full_puff. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_on_full_puff
@@ -4479,6 +4975,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_half_puff. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_on_half_puff
@@ -4488,6 +4985,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_normal_puff. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_on_normal_puff
@@ -4497,6 +4995,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_full_puff. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_start_full_puff
@@ -4506,6 +5005,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_half_puff. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_start_half_puff
@@ -4515,6 +5015,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:to_full_puff. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_pufferfish_minecraft_to_full_puff
@@ -4524,6 +5025,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_rabbit_minecraft_entity_born
@@ -4533,6 +5035,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_rabbit_minecraft_entity_spawned
@@ -4542,6 +5045,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_rabbit_grow_up
@@ -4551,6 +5055,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event in_desert. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_rabbit_in_desert
@@ -4560,6 +5065,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event in_snow. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_rabbit_in_snow
@@ -4569,6 +5075,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_entity_spawned
@@ -4578,6 +5085,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_for_raid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_spawn_for_raid
@@ -4587,6 +5095,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_stunned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_become_stunned
@@ -4596,6 +5105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:end_roar. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_end_roar
@@ -4605,6 +5115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:raid_expired. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_raid_expired
@@ -4614,6 +5125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_for_raid_with_evoker_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_spawn_for_raid_with_evoker_rider
@@ -4623,6 +5135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_for_raid_with_pillager_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_spawn_for_raid_with_pillager_rider
@@ -4632,6 +5145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_with_pillager_captain_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_spawn_with_pillager_captain_rider
@@ -4641,6 +5155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_with_pillager_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_spawn_with_pillager_rider
@@ -4650,6 +5165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_with_vindicator_captain_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_spawn_with_vindicator_captain_rider
@@ -4659,6 +5175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_with_vindicator_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_spawn_with_vindicator_rider
@@ -4668,6 +5185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_start_celebrating
@@ -4677,6 +5195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_roar. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_start_roar
@@ -4686,6 +5205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_ravager_minecraft_stop_celebrating
@@ -4695,6 +5215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:salmon. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Salmon"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_salmon_minecraft_entity_spawned
@@ -4704,6 +5225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_sheep_minecraft_entity_born
@@ -4713,6 +5235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_sheep_minecraft_entity_spawned
@@ -4722,6 +5245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_sheep_minecraft_ageable_grow_up
@@ -4731,6 +5255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:cold_color. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_sheep_minecraft_cold_color
@@ -4740,6 +5265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_eat_block. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_sheep_minecraft_on_eat_block
@@ -4749,6 +5275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_sheared. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_sheep_minecraft_on_sheared
@@ -4758,6 +5285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:temperate_color. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_sheep_minecraft_temperate_color
@@ -4767,6 +5295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:warm_color. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_sheep_minecraft_warm_color
@@ -4776,6 +5305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_sheep_spawn_adult
@@ -4785,6 +5315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_sheep_spawn_baby
@@ -4794,6 +5325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event wololo. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_sheep_wololo
@@ -4803,6 +5335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_entity_spawned
@@ -4812,6 +5345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_black. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_black
@@ -4821,6 +5355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_blue. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_blue
@@ -4830,6 +5365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_brown. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_brown
@@ -4839,6 +5375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_cyan. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_cyan
@@ -4848,6 +5385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_gray. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_gray
@@ -4857,6 +5395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_green. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_green
@@ -4866,6 +5405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_light_blue. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_light_blue
@@ -4875,6 +5415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_lime. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_lime
@@ -4884,6 +5425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_magenta. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_magenta
@@ -4893,6 +5435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_orange. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_orange
@@ -4902,6 +5445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_pink. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_pink
@@ -4911,6 +5455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_purple. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_purple
@@ -4920,6 +5465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_red. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_red
@@ -4929,6 +5475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_silver. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_silver
@@ -4938,6 +5485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_white. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_white
@@ -4947,6 +5495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:turn_yellow. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_shulker_minecraft_turn_yellow
@@ -4956,6 +5505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:silverfish. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Silverfish"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_silverfish_minecraft_entity_spawned
@@ -4965,6 +5515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:silverfish. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Silverfish"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_silverfish_minecraft_become_angry
@@ -4974,6 +5525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:silverfish. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Silverfish"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_silverfish_minecraft_on_calm
@@ -4983,6 +5535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_minecraft_entity_spawned
@@ -4992,6 +5545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ranged_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_minecraft_ranged_mode
@@ -5001,6 +5555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_stray_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_become_stray_event
@@ -5010,6 +5565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event got_in_powder_snow. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_got_in_powder_snow
@@ -5019,6 +5575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event got_out_of_powder_snow. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_got_out_of_powder_snow
@@ -5028,6 +5585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:melee_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_minecraft_melee_mode
@@ -5037,6 +5595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spring_trap. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_minecraft_spring_trap
@@ -5046,6 +5605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_hard_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_minecraft_switch_to_hard_ranged
@@ -5055,6 +5615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_normal_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_minecraft_switch_to_normal_ranged
@@ -5064,6 +5625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton Horse"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_horse_minecraft_entity_born
@@ -5073,6 +5635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton Horse"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_horse_minecraft_entity_spawned
@@ -5082,6 +5645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:set_trap. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton Horse"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_horse_minecraft_set_trap
@@ -5091,6 +5655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spring_trap. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:skeleton_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton Horse"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_skeleton_horse_minecraft_spring_trap
@@ -5100,6 +5665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:slime. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Slime"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_slime_minecraft_entity_spawned
@@ -5109,6 +5675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_aggressive. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:slime. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Slime"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_slime_minecraft_become_aggressive
@@ -5118,6 +5685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:slime. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Slime"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_slime_minecraft_become_calm
@@ -5127,6 +5695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_large. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:slime. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Slime"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_slime_spawn_large
@@ -5136,6 +5705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_medium. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:slime. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Slime"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_slime_spawn_medium
@@ -5145,6 +5715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_small. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:slime. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Slime"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_slime_spawn_small
@@ -5154,6 +5725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_minecraft_entity_born
@@ -5163,6 +5735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_minecraft_entity_spawned
@@ -5172,6 +5745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_minecraft_ageable_grow_up
@@ -5181,6 +5755,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_minecraft_spawn_adult
@@ -5190,6 +5765,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_digging_start. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_digging_start
@@ -5199,6 +5775,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_egg_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_egg_spawned
@@ -5208,6 +5785,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_fail_during_digging. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_fail_during_digging
@@ -5217,6 +5795,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_fail_during_searching. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_fail_during_searching
@@ -5226,6 +5805,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_feeling_happy_end. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_feeling_happy_end
@@ -5235,6 +5815,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_item_found. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_item_found
@@ -5244,6 +5825,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_pregnant. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_pregnant
@@ -5253,6 +5835,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_rising_end. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_rising_end
@@ -5262,6 +5845,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_scenting_success. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_scenting_success
@@ -5271,6 +5855,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_search_and_digging_success. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_sniffer_on_search_and_digging_success
@@ -5280,6 +5865,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_sheared. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:snow_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Snow Golem"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_snow_golem_minecraft_on_sheared
@@ -5289,6 +5875,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Spider"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_spider_minecraft_entity_spawned
@@ -5298,6 +5885,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Spider"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_spider_minecraft_become_angry
@@ -5307,6 +5895,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Spider"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_spider_minecraft_become_calm
@@ -5316,6 +5905,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_hostile. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Spider"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_spider_minecraft_become_hostile
@@ -5325,6 +5915,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_neutral. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Spider"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_spider_minecraft_become_neutral
@@ -5334,6 +5925,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned_with_biome_specific_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Spider"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_spider_minecraft_entity_spawned_with_biome_specific_jockey
@@ -5343,6 +5935,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned_with_default_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:spider. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Spider"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_spider_minecraft_entity_spawned_with_default_jockey
@@ -5352,6 +5945,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:squid. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Squid"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_squid_minecraft_entity_born
@@ -5361,6 +5955,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:squid. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Squid"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_squid_minecraft_entity_spawned
@@ -5370,6 +5965,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:squid. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Squid"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_squid_minecraft_ageable_grow_up
@@ -5379,6 +5975,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:stray. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Stray"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_stray_minecraft_entity_spawned
@@ -5388,6 +5985,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ranged_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:stray. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Stray"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_stray_minecraft_ranged_mode
@@ -5397,6 +5995,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event change_to_skeleton. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:stray. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Stray"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_stray_change_to_skeleton
@@ -5406,6 +6005,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:melee_mode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:stray. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Stray"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_stray_minecraft_melee_mode
@@ -5415,6 +6015,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_hard_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:stray. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Stray"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_stray_minecraft_switch_to_hard_ranged
@@ -5424,6 +6025,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_normal_ranged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:stray. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Stray"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_stray_minecraft_switch_to_normal_ranged
@@ -5433,6 +6035,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_strider_minecraft_entity_born
@@ -5442,6 +6045,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_strider_minecraft_entity_spawned
@@ -5451,6 +6055,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_baby_strider_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_strider_minecraft_spawn_baby_strider_jockey
@@ -5460,6 +6065,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_strider_minecraft_ageable_grow_up
@@ -5469,6 +6075,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_strider_minecraft_on_saddled
@@ -5478,6 +6085,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_strider_minecraft_on_unsaddled
@@ -5487,6 +6095,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_not_riding_parent. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_strider_on_not_riding_parent
@@ -5496,6 +6105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_strider_spawn_adult
@@ -5505,6 +6115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult_parent_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_strider_spawn_adult_parent_jockey
@@ -5514,6 +6125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult_piglin_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_strider_spawn_adult_piglin_jockey
@@ -5523,6 +6135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_strider_spawn_baby
@@ -5532,6 +6145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event start_suffocating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_strider_start_suffocating
@@ -5541,6 +6155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event stop_suffocating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_strider_stop_suffocating
@@ -5550,6 +6165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_entity_born
@@ -5559,6 +6175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_entity_spawned
@@ -5568,6 +6185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_ageable_grow_up
@@ -5577,6 +6195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_bouncy. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_bouncy
@@ -5586,6 +6205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_cold. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_cold
@@ -5595,6 +6215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_explosive. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_explosive
@@ -5604,6 +6225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_fast_flat. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_fast_flat
@@ -5613,6 +6235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_fast_sliding. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_fast_sliding
@@ -5622,6 +6245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_high_resistance. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_high_resistance
@@ -5631,6 +6255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_hot. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_hot
@@ -5640,6 +6265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_light. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_light
@@ -5649,6 +6275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_regular. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_regular
@@ -5658,6 +6285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_slow_bouncy. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_slow_bouncy
@@ -5667,6 +6295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_slow_flat. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_slow_flat
@@ -5676,6 +6305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_slow_sliding. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_slow_sliding
@@ -5685,6 +6315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_sticky. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_become_sticky
@@ -5694,6 +6325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_block_absorbed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_on_block_absorbed
@@ -5703,6 +6335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_block_ejected. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_on_block_ejected
@@ -5712,6 +6345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_gain_target. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_on_gain_target
@@ -5721,6 +6355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_lose_target. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=71
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_on_lose_target
@@ -5730,6 +6365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_pickup_timeout. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=70
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_on_pickup_timeout
@@ -5739,6 +6375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_sheared. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=69
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_on_sheared
@@ -5748,6 +6385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_medium. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=68
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_spawn_medium
@@ -5757,6 +6395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_small. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=67
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_spawn_small
@@ -5766,6 +6405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:try_priming. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=66
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_try_priming
@@ -5775,6 +6415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:try_priming_on_explosion. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube"
     //% weight=65
     //% blockId=mcfunction_spawn_event_minecraft_sulfur_cube_minecraft_try_priming_on_explosion
@@ -5784,6 +6425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tadpole. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Tadpole"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_tadpole_ageable_grow_up
@@ -5793,6 +6435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event from_explosion. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tnt. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Tnt"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_tnt_from_explosion
@@ -5802,6 +6445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tnt_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Tnt Minecart"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_tnt_minecart_minecraft_entity_spawned
@@ -5811,6 +6455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_instant_prime. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tnt_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Tnt Minecart"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_tnt_minecart_minecraft_on_instant_prime
@@ -5820,6 +6465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_prime. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tnt_minecart. Check Education version support. */
+    //% subcategory="Vehicles and Transport"
     //% group="Tnt Minecart"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_tnt_minecart_minecraft_on_prime
@@ -5829,6 +6475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_entity_born
@@ -5838,6 +6485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_entity_spawned
@@ -5847,6 +6495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:from_wandering_trader. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_from_wandering_trader
@@ -5856,6 +6505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:add_attributes. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_add_attributes
@@ -5865,6 +6515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_ageable_grow_up
@@ -5874,6 +6525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_become_angry
@@ -5883,6 +6535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:defend_wandering_trader. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_defend_wandering_trader
@@ -5892,6 +6545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:join_caravan. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_join_caravan
@@ -5901,6 +6555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:leave_caravan. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_leave_caravan
@@ -5910,6 +6565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:mad_at_wolf. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_mad_at_wolf
@@ -5919,6 +6575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_on_calm
@@ -5928,6 +6585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_chest. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_on_chest
@@ -5937,6 +6595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_leash. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_on_leash
@@ -5946,6 +6605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_on_tame
@@ -5955,6 +6615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unleash. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_on_unleash
@@ -5964,6 +6625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:remove_persistence. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_remove_persistence
@@ -5973,6 +6635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_spawn_adult
@@ -5982,6 +6645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Trader Llama"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_trader_llama_minecraft_spawn_baby
@@ -5991,6 +6655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_entity_spawned
@@ -6000,6 +6665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_anenonme. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_anenonme
@@ -6009,6 +6675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_black_tang. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_black_tang
@@ -6018,6 +6685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_blue_dory. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_blue_dory
@@ -6027,6 +6695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_butterfly_fish. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_butterfly_fish
@@ -6036,6 +6705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_cc_betta. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_cc_betta
@@ -6045,6 +6715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_cichlid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_cichlid
@@ -6054,6 +6725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_clownfish. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_clownfish
@@ -6063,6 +6735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_dog_fish. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_dog_fish
@@ -6072,6 +6745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_e_red_snapper. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_e_red_snapper
@@ -6081,6 +6755,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_goat_fish. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_goat_fish
@@ -6090,6 +6765,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_moorish_idol. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_moorish_idol
@@ -6099,6 +6775,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_ornate_butterfly. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_ornate_butterfly
@@ -6108,6 +6785,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_parrot_fish. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_parrot_fish
@@ -6117,6 +6795,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_queen_angel_fish. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_queen_angel_fish
@@ -6126,6 +6805,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_red_cichlid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_red_cichlid
@@ -6135,6 +6815,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_red_lipped_benny. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_red_lipped_benny
@@ -6144,6 +6825,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_red_snapper. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_red_snapper
@@ -6153,6 +6835,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_threadfin. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_threadfin
@@ -6162,6 +6845,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_tomato_clown. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=71
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_tomato_clown
@@ -6171,6 +6855,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_triggerfish. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=70
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_triggerfish
@@ -6180,6 +6865,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_yellow_tail_parrot. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=69
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_yellow_tail_parrot
@@ -6189,6 +6875,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_yellow_tang. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish"
     //% weight=68
     //% blockId=mcfunction_spawn_event_minecraft_tropicalfish_minecraft_become_yellow_tang
@@ -6198,6 +6885,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_turtle_minecraft_entity_born
@@ -6207,6 +6895,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_turtle_minecraft_entity_spawned
@@ -6216,6 +6905,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_turtle_minecraft_ageable_grow_up
@@ -6225,6 +6915,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_pregnant. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_turtle_minecraft_become_pregnant
@@ -6234,6 +6925,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:go_lay_egg. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_turtle_minecraft_go_lay_egg
@@ -6243,6 +6935,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:laid_egg. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_turtle_minecraft_laid_egg
@@ -6252,6 +6945,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:add_damage_timer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vex. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vex"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_vex_minecraft_add_damage_timer
@@ -6261,6 +6955,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:add_periodic_damage. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vex. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vex"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_vex_minecraft_add_periodic_damage
@@ -6270,6 +6965,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_entity_born
@@ -6279,6 +6975,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_entity_spawned
@@ -6288,6 +6985,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_transformed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_entity_transformed
@@ -6297,6 +6995,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_witch. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_villager_become_witch
@@ -6306,6 +7005,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_villager_become_zombie
@@ -6315,6 +7015,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_ageable_grow_up
@@ -6324,6 +7025,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_cleric. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_become_cleric
@@ -6333,6 +7035,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_armorer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_spawn_armorer
@@ -6342,6 +7045,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_butcher. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_spawn_butcher
@@ -6351,6 +7055,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_cleric. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_spawn_cleric
@@ -6360,6 +7065,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_farmer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_spawn_farmer
@@ -6369,6 +7075,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_librarian. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_spawn_librarian
@@ -6378,6 +7085,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_start_celebrating
@@ -6387,6 +7095,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_villager_minecraft_stop_celebrating
@@ -6396,6 +7105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_entity_born
@@ -6405,6 +7115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_entity_spawned
@@ -6414,6 +7125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_transformed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_entity_transformed
@@ -6423,6 +7135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_witch. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_become_witch
@@ -6432,6 +7145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_zombie. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_become_zombie
@@ -6441,6 +7155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_ageable_grow_up
@@ -6450,6 +7165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_armorer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_armorer
@@ -6459,6 +7175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_butcher. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_butcher
@@ -6468,6 +7185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_cartographer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_cartographer
@@ -6477,6 +7195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_cleric. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_cleric
@@ -6486,6 +7205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_farmer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_farmer
@@ -6495,6 +7215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_fisherman. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_fisherman
@@ -6504,6 +7225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_fletcher. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_fletcher
@@ -6513,6 +7235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_leatherworker. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_leatherworker
@@ -6522,6 +7245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_librarian. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_librarian
@@ -6531,6 +7255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_mason. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_mason
@@ -6540,6 +7265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_sheperd. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_sheperd
@@ -6549,6 +7275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_toolsmith. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_toolsmith
@@ -6558,6 +7285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_unskilled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_unskilled
@@ -6567,6 +7295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_weaponsmith. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=71
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_become_weaponsmith
@@ -6576,6 +7305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:resupply_trades. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=70
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_resupply_trades
@@ -6585,6 +7315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_bed_villager. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=69
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_bed_villager
@@ -6594,6 +7325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_gather_villager. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=68
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_gather_villager
@@ -6603,6 +7335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_home_villager. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=67
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_home_villager
@@ -6612,6 +7345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_play_villager. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=66
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_play_villager
@@ -6621,6 +7355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_wander_villager. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=65
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_wander_villager
@@ -6630,6 +7365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_work_farmer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=64
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_work_farmer
@@ -6639,6 +7375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_work_fisher. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=63
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_work_fisher
@@ -6648,6 +7385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_work_librarian. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=62
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_work_librarian
@@ -6657,6 +7395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:schedule_work_pro_villager. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=61
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_schedule_work_pro_villager
@@ -6666,6 +7405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_armorer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=60
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_spawn_armorer
@@ -6675,6 +7415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_butcher. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=59
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_spawn_butcher
@@ -6684,6 +7425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_cleric. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=58
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_spawn_cleric
@@ -6693,6 +7435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_farmer. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=57
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_spawn_farmer
@@ -6702,6 +7445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_from_village. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=56
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_spawn_from_village
@@ -6711,6 +7455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_librarian. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=55
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_spawn_librarian
@@ -6720,6 +7465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=54
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_start_celebrating
@@ -6729,6 +7475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2"
     //% weight=53
     //% blockId=mcfunction_spawn_event_minecraft_villager_v2_minecraft_stop_celebrating
@@ -6738,6 +7485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_entity_spawned
@@ -6747,6 +7495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_as_illager_captain. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_spawn_as_illager_captain
@@ -6756,6 +7505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_for_raid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_spawn_for_raid
@@ -6765,6 +7515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_aggro. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_become_aggro
@@ -6774,6 +7525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:promote_to_illager_captain. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_promote_to_illager_captain
@@ -6783,6 +7535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:promote_to_patrol_captain. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_promote_to_patrol_captain
@@ -6792,6 +7545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:raid_expired. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_raid_expired
@@ -6801,6 +7555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_as_patrol_follower. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_spawn_as_patrol_follower
@@ -6810,6 +7565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_start_celebrating
@@ -6819,6 +7575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_johnny. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_start_johnny
@@ -6828,6 +7585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_aggro. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_stop_aggro
@@ -6837,6 +7595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_stop_celebrating
@@ -6846,6 +7605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_johnny. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_vindicator_minecraft_stop_johnny
@@ -6855,6 +7615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wandering_trader. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Wandering Trader"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_wandering_trader_minecraft_become_calm
@@ -6864,6 +7625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_scared. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wandering_trader. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Wandering Trader"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_wandering_trader_minecraft_become_scared
@@ -6873,6 +7635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:scheduled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wandering_trader. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Wandering Trader"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_wandering_trader_minecraft_scheduled
@@ -6882,6 +7645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_despawn. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wandering_trader. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Wandering Trader"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_wandering_trader_minecraft_start_despawn
@@ -6891,6 +7655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_warden_minecraft_entity_spawned
@@ -6900,6 +7665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:emerged. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_warden_minecraft_emerged
@@ -6909,6 +7675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_emerging. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_warden_minecraft_spawn_emerging
@@ -6918,6 +7685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event on_digging_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_warden_on_digging_event
@@ -6927,6 +7695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_for_raid. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:witch. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Witch"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_witch_minecraft_spawn_for_raid
@@ -6936,6 +7705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:raid_expired. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:witch. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Witch"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_witch_minecraft_raid_expired
@@ -6945,6 +7715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:witch. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Witch"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_witch_minecraft_start_celebrating
@@ -6954,6 +7725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_celebrating. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:witch. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Witch"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_witch_minecraft_stop_celebrating
@@ -6963,6 +7735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wither. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Wither"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_wither_minecraft_entity_spawned
@@ -6972,6 +7745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wither_skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Wither Skeleton"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_wither_skeleton_minecraft_entity_spawned
@@ -6981,6 +7755,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:explode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wither_skull. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Wither Skull"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_wither_skull_minecraft_explode
@@ -6990,6 +7765,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:explode. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wither_skull_dangerous. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Wither Skull Dangerous"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_wither_skull_dangerous_minecraft_explode
@@ -6999,6 +7775,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_entity_born
@@ -7008,6 +7785,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_entity_spawned
@@ -7017,6 +7795,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_grow_up. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_ageable_grow_up
@@ -7026,6 +7805,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:ageable_set_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_ageable_set_baby
@@ -7035,6 +7815,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_become_angry
@@ -7044,6 +7825,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_armorable. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_become_armorable
@@ -7053,6 +7835,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:increase_max_health. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_increase_max_health
@@ -7062,6 +7845,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_on_calm
@@ -7071,6 +7855,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_on_tame
@@ -7080,6 +7865,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:randomize_sound_variant. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_randomize_sound_variant
@@ -7089,6 +7875,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_tame_adult
@@ -7098,6 +7885,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_tame_baby
@@ -7107,6 +7895,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_adult
@@ -7116,6 +7905,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_ashen. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_ashen
@@ -7125,6 +7915,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_baby
@@ -7134,6 +7925,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_baby_or_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_baby_or_adult
@@ -7143,6 +7935,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_black. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_black
@@ -7152,6 +7945,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_chestnut. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_chestnut
@@ -7161,6 +7955,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_pale. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_pale
@@ -7170,6 +7965,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_rusty. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=71
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_rusty
@@ -7179,6 +7975,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_snowy. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=70
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_snowy
@@ -7188,6 +7985,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_spotted. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=69
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_spotted
@@ -7197,6 +7995,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_striped. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=68
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_striped
@@ -7206,6 +8005,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild_woods. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=67
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_spawn_wild_woods
@@ -7215,6 +8015,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:upgrade_to_1_21_100. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf"
     //% weight=66
     //% blockId=mcfunction_spawn_event_minecraft_wolf_minecraft_upgrade_to_1_21_100
@@ -7224,6 +8025,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Zoglin"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_zoglin_minecraft_entity_born
@@ -7233,6 +8035,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Zoglin"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_zoglin_minecraft_entity_spawned
@@ -7242,6 +8045,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_transformed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Zoglin"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_zoglin_minecraft_entity_transformed
@@ -7251,6 +8055,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_angry_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Zoglin"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_zoglin_become_angry_event
@@ -7260,6 +8065,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event become_calm_event. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Zoglin"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_zoglin_become_calm_event
@@ -7269,6 +8075,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Zoglin"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_zoglin_minecraft_as_adult
@@ -7278,6 +8085,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Zoglin"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_zoglin_minecraft_as_baby
@@ -7287,6 +8095,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_entity_born
@@ -7296,6 +8105,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_entity_spawned
@@ -7305,6 +8115,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_as_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_spawn_as_rider
@@ -7314,6 +8125,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_as_adult
@@ -7323,6 +8135,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_as_baby
@@ -7332,6 +8145,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_as_baby_jockey
@@ -7341,6 +8155,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:convert_to_drowned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_convert_to_drowned
@@ -7350,6 +8165,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:convert_to_frostbite. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_convert_to_frostbite
@@ -7359,6 +8175,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_start_riding_zombie_horse. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_on_start_riding_zombie_horse
@@ -7368,6 +8185,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_stop_riding_zombie_horse. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_on_stop_riding_zombie_horse
@@ -7377,6 +8195,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_transforming_into_drowned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_start_transforming_into_drowned
@@ -7386,6 +8205,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:start_transforming_into_frostbite. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_start_transforming_into_frostbite
@@ -7395,6 +8215,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:stop_transforming. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_zombie_minecraft_stop_transforming
@@ -7404,6 +8225,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_entity_born
@@ -7413,6 +8235,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_entity_spawned
@@ -7422,6 +8245,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:horse_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_horse_saddled
@@ -7431,6 +8255,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:horse_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_horse_unsaddled
@@ -7440,6 +8265,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:hostile_dismounted. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_hostile_dismounted
@@ -7449,6 +8275,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:hostile_mounted. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_hostile_mounted
@@ -7458,6 +8285,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_on_tame
@@ -7467,6 +8295,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_spawn_adult
@@ -7476,6 +8305,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_adult_with_rider. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_spawn_adult_with_rider
@@ -7485,6 +8315,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_spawn_tame_adult
@@ -7494,6 +8325,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:upgrade_to_1_21_130. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Horse"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_zombie_horse_minecraft_upgrade_to_1_21_130
@@ -7503,6 +8335,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_entity_spawned
@@ -7512,6 +8345,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_become_angry
@@ -7521,6 +8355,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_armor_equip. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_armor_equip
@@ -7530,6 +8365,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_calm
@@ -7539,6 +8375,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_drowned_dismount. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_drowned_dismount
@@ -7548,6 +8385,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_drowned_mount. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_drowned_mount
@@ -7557,6 +8395,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_player_dismount. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_player_dismount
@@ -7566,6 +8405,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_player_mount. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_player_mount
@@ -7575,6 +8415,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_saddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_saddled
@@ -7584,6 +8425,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_saddled_in_water. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=81
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_saddled_in_water
@@ -7593,6 +8435,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_saddled_out_of_water. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=80
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_saddled_out_of_water
@@ -7602,6 +8445,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_stop_tempting. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=79
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_stop_tempting
@@ -7611,6 +8455,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=78
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_tame
@@ -7620,6 +8465,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unleashed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=77
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_unleashed
@@ -7629,6 +8475,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_unsaddled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=76
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_on_unsaddled
@@ -7638,6 +8485,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_tame. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=75
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_spawn_tame
@@ -7647,6 +8495,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_wild. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=74
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_spawn_wild
@@ -7656,6 +8505,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_ai_controlled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=73
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_switch_to_ai_controlled
@@ -7665,6 +8515,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:switch_to_player_controlled. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Nautilus"
     //% weight=72
     //% blockId=mcfunction_spawn_event_minecraft_zombie_nautilus_minecraft_switch_to_player_controlled
@@ -7674,6 +8525,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_minecraft_entity_born
@@ -7683,6 +8535,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_minecraft_entity_spawned
@@ -7692,6 +8545,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_transformed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_minecraft_entity_transformed
@@ -7701,6 +8555,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_as_strider_jockey. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_minecraft_spawn_as_strider_jockey
@@ -7710,6 +8565,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_minecraft_as_baby
@@ -7719,6 +8575,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_angry. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_minecraft_become_angry
@@ -7728,6 +8585,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:on_calm. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_minecraft_on_calm
@@ -7737,6 +8595,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_spawn_adult
@@ -7746,6 +8605,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event spawn_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Pigman"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_zombie_pigman_spawn_baby
@@ -7755,6 +8615,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_minecraft_entity_spawned
@@ -7764,6 +8625,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_transformed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_minecraft_entity_transformed
@@ -7773,6 +8635,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event from_village. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_from_village
@@ -7782,6 +8645,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_cleric. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_minecraft_become_cleric
@@ -7791,6 +8655,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event villager_converted. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_villager_converted
@@ -7800,6 +8665,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_born. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=90
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_minecraft_entity_born
@@ -7809,6 +8675,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_spawned. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=89
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_minecraft_entity_spawned
@@ -7818,6 +8685,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:entity_transformed. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=88
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_minecraft_entity_transformed
@@ -7827,6 +8695,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event from_village. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=87
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_from_village
@@ -7836,6 +8705,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:add_biome_and_skin. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=86
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_minecraft_add_biome_and_skin
@@ -7845,6 +8715,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:as_baby. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=85
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_minecraft_as_baby
@@ -7854,6 +8725,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:become_cleric. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=84
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_minecraft_become_cleric
@@ -7863,6 +8735,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event minecraft:spawn_skilled_adult. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=83
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_minecraft_spawn_skilled_adult
@@ -7872,6 +8745,7 @@ namespace MCFunctionSpawnEventLibrary {
     }
 
     /** Registry: Spawn event villager_converted. Optional event ID for SUMMON. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Zombie Villager V2"
     //% weight=82
     //% blockId=mcfunction_spawn_event_minecraft_zombie_villager_v2_villager_converted

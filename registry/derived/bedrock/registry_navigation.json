@@ -1,0 +1,1087 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Editorial toolbox navigation only. IDs, command support and behavior are not inferred from these groups. Owner links are official snapshot metadata when present. Aliases match sound/reference names solely for browsing.",
+  "maxFlyoutBlocks": 200,
+  "categories": {
+    "Farm Animals": {
+      "ko": "가축·농장 동물",
+      "ja": "家畜・農場の動物"
+    },
+    "Pets and Wildlife": {
+      "ko": "반려동물·야생 동물",
+      "ja": "ペット・野生動物"
+    },
+    "Aquatic Creatures": {
+      "ko": "수중 생물",
+      "ja": "水生生物"
+    },
+    "Friendly and Utility Entities": {
+      "ko": "우호적·도움 엔티티",
+      "ja": "友好・補助エンティティ"
+    },
+    "Undead Monsters": {
+      "ko": "언데드 몬스터",
+      "ja": "アンデッド モンスター"
+    },
+    "Raid and Village Monsters": {
+      "ko": "습격·마을 몬스터",
+      "ja": "襲撃・村のモンスター"
+    },
+    "Nether and End Creatures": {
+      "ko": "네더·엔드 생물",
+      "ja": "ネザー・エンドの生物"
+    },
+    "Other Monsters": {
+      "ko": "기타 몬스터",
+      "ja": "その他のモンスター"
+    },
+    "Bosses and Warden": {
+      "ko": "보스·워든",
+      "ja": "ボス・ウォーデン"
+    },
+    "Players Villagers and NPCs": {
+      "ko": "플레이어·주민·NPC",
+      "ja": "プレイヤー・村人・NPC"
+    },
+    "Vehicles and Transport": {
+      "ko": "탈것·운송",
+      "ja": "乗り物・輸送"
+    },
+    "Projectiles and Effects": {
+      "ko": "발사체·효과 엔티티",
+      "ja": "飛び道具・効果エンティティ"
+    },
+    "Education and Utility Objects": {
+      "ko": "교육·기능 오브젝트",
+      "ja": "教育・機能オブジェクト"
+    },
+    "Other Entities": {
+      "ko": "기타 엔티티",
+      "ja": "その他のエンティティ"
+    },
+    "Shared Entities": {
+      "ko": "공통·여러 엔티티",
+      "ja": "共通・複数エンティティ"
+    },
+    "Unmapped References": {
+      "ko": "소유 정보 미확인",
+      "ja": "所有情報未確認"
+    },
+    "Block Material Sounds": {
+      "ko": "블록 재질·광물",
+      "ja": "ブロックの素材・鉱物"
+    },
+    "Plant and Terrain Sounds": {
+      "ko": "식물·지형 소리",
+      "ja": "植物・地形の音"
+    },
+    "Building and Decoration Sounds": {
+      "ko": "건축·장식 소리",
+      "ja": "建築・装飾の音"
+    },
+    "Device and Storage Sounds": {
+      "ko": "장치·보관 소리",
+      "ja": "装置・収納の音"
+    },
+    "Special Block Sounds": {
+      "ko": "특수·생물 관련 블록 소리",
+      "ja": "特殊・生物関連ブロックの音"
+    },
+    "Walking and Jumping Sounds": {
+      "ko": "걷기·점프 소리",
+      "ja": "歩行・ジャンプ音"
+    },
+    "Landing and Falling Sounds": {
+      "ko": "착지·낙하 소리",
+      "ja": "着地・落下音"
+    },
+    "Placement and Breaking Sounds": {
+      "ko": "설치·파괴 소리",
+      "ja": "設置・破壊音"
+    },
+    "Impact and Combat Sounds": {
+      "ko": "충돌·전투 소리",
+      "ja": "衝突・戦闘音"
+    },
+    "Item and Equipment Sounds": {
+      "ko": "아이템·장비 소리",
+      "ja": "アイテム・装備音"
+    },
+    "Ambient and Weather Sounds": {
+      "ko": "환경·날씨 소리",
+      "ja": "環境・天候音"
+    },
+    "Music and Notes": {
+      "ko": "음악·악기 소리",
+      "ja": "音楽・楽器音"
+    },
+    "Interaction and Mechanism Sounds": {
+      "ko": "상호작용·장치 소리",
+      "ja": "操作・装置音"
+    },
+    "Interface and Game Sounds": {
+      "ko": "인터페이스·게임 소리",
+      "ja": "UI・ゲーム音"
+    },
+    "Other Entity Sounds": {
+      "ko": "기타 엔티티 소리",
+      "ja": "その他のエンティティ音"
+    },
+    "Other Sounds": {
+      "ko": "기타 소리",
+      "ja": "その他のサウンド"
+    },
+    "Combat and Explosions": {
+      "ko": "전투·폭발",
+      "ja": "戦闘・爆発"
+    },
+    "Fire Smoke and Heat": {
+      "ko": "불·연기·열",
+      "ja": "火・煙・熱"
+    },
+    "Water Bubbles and Ice": {
+      "ko": "물·거품·얼음",
+      "ja": "水・泡・氷"
+    },
+    "Nature and Growth": {
+      "ko": "자연·성장",
+      "ja": "自然・成長"
+    },
+    "Block Dust and Debris": {
+      "ko": "블록 가루·파편",
+      "ja": "ブロックの粉塵・破片"
+    },
+    "Magic and Status Effects": {
+      "ko": "마법·상태 효과",
+      "ja": "魔法・ステータス効果"
+    },
+    "Portal and Devices": {
+      "ko": "포털·장치",
+      "ja": "ポータル・装置"
+    },
+    "Creature Particles": {
+      "ko": "생물·몬스터 연출",
+      "ja": "生物・モンスター演出"
+    },
+    "Education and Special Particles": {
+      "ko": "교육·특수 파티클",
+      "ja": "教育・特殊パーティクル"
+    },
+    "Movement and Mining Effects": {
+      "ko": "이동·채굴",
+      "ja": "移動・採掘"
+    },
+    "Combat and Protection Effects": {
+      "ko": "전투·보호",
+      "ja": "戦闘・防御"
+    },
+    "Health and Food Effects": {
+      "ko": "체력·회복·음식",
+      "ja": "体力・回復・食料"
+    },
+    "Vision and Water Effects": {
+      "ko": "시야·수중",
+      "ja": "視界・水中"
+    },
+    "Omen and Special Effects": {
+      "ko": "징조·특수 효과",
+      "ja": "予兆・特殊効果"
+    },
+    "Melee Weapon Enchantments": {
+      "ko": "근접 무기",
+      "ja": "近接武器"
+    },
+    "Ranged and Trident Enchantments": {
+      "ko": "원거리·삼지창",
+      "ja": "遠距離・トライデント"
+    },
+    "Armor Enchantments": {
+      "ko": "방어구",
+      "ja": "防具"
+    },
+    "Tool and Fishing Enchantments": {
+      "ko": "도구·낚시",
+      "ja": "道具・釣り"
+    },
+    "General Enchantments and Curses": {
+      "ko": "공통·저주",
+      "ja": "共通・呪い"
+    },
+    "World and Environment Rules": {
+      "ko": "월드·환경",
+      "ja": "ワールド・環境"
+    },
+    "Player and Damage Rules": {
+      "ko": "플레이어·피해",
+      "ja": "プレイヤー・ダメージ"
+    },
+    "Entity Spawn and Drop Rules": {
+      "ko": "엔티티·스폰·드롭",
+      "ja": "エンティティ・スポーン・ドロップ"
+    },
+    "Crafting Rules": {
+      "ko": "제작·레시피",
+      "ja": "クラフト・レシピ"
+    },
+    "Command Rules": {
+      "ko": "명령 실행",
+      "ja": "コマンド実行"
+    },
+    "Display and Notification Rules": {
+      "ko": "표시·알림",
+      "ja": "表示・通知"
+    },
+    "Background Music": {
+      "ko": "배경 음악",
+      "ja": "BGM"
+    },
+    "Music Discs": {
+      "ko": "음반",
+      "ja": "レコード"
+    },
+    "Other Particles": {
+      "ko": "기타 파티클",
+      "ja": "その他のパーティクル"
+    },
+    "Other Effects": {
+      "ko": "기타 효과",
+      "ja": "その他の効果"
+    },
+    "Other Enchantments": {
+      "ko": "기타 마법 부여",
+      "ja": "その他のエンチャント"
+    },
+    "Other Rules": {
+      "ko": "기타 게임 규칙",
+      "ja": "その他のルール"
+    },
+    "Other Music Tracks": {
+      "ko": "기타 음악 트랙",
+      "ja": "その他の音楽トラック"
+    },
+    "Aquatic Monsters": {
+      "ko": "수중 몬스터",
+      "ja": "水中モンスター"
+    },
+    "Other Block Sounds": {
+      "ko": "기타 블록 소리",
+      "ja": "その他のブロック音"
+    }
+  },
+  "entities": {
+    "groups": {
+      "Farm Animals": [
+        "chicken",
+        "cow",
+        "pig",
+        "sheep",
+        "mooshroom",
+        "rabbit",
+        "horse",
+        "donkey",
+        "mule",
+        "camel",
+        "llama",
+        "trader_llama",
+        "goat"
+      ],
+      "Pets and Wildlife": [
+        "cat",
+        "wolf",
+        "ocelot",
+        "fox",
+        "panda",
+        "polar_bear",
+        "armadillo",
+        "sniffer",
+        "frog",
+        "tadpole",
+        "bee",
+        "bat",
+        "parrot"
+      ],
+      "Aquatic Creatures": [
+        "axolotl",
+        "cod",
+        "dolphin",
+        "glow_squid",
+        "nautilus",
+        "pufferfish",
+        "salmon",
+        "squid",
+        "tropicalfish",
+        "turtle"
+      ],
+      "Aquatic Monsters": [
+        "guardian",
+        "elder_guardian",
+        "elder_guardian_ghost"
+      ],
+      "Friendly and Utility Entities": [
+        "allay",
+        "copper_golem",
+        "iron_golem",
+        "snow_golem"
+      ],
+      "Undead Monsters": [
+        "zombie",
+        "zombie_horse",
+        "zombie_nautilus",
+        "zombie_pigman",
+        "zombie_villager",
+        "zombie_villager_v2",
+        "drowned",
+        "husk",
+        "camel_husk",
+        "skeleton",
+        "skeleton_horse",
+        "stray",
+        "bogged",
+        "phantom",
+        "wither_skeleton",
+        "parched",
+        "frostbite"
+      ],
+      "Raid and Village Monsters": [
+        "evocation_illager",
+        "pillager",
+        "ravager",
+        "vex",
+        "vindicator",
+        "witch"
+      ],
+      "Nether and End Creatures": [
+        "blaze",
+        "enderman",
+        "endermite",
+        "ghast",
+        "happy_ghast",
+        "hoglin",
+        "magma_cube",
+        "piglin",
+        "piglin_brute",
+        "shulker",
+        "strider",
+        "zoglin"
+      ],
+      "Other Monsters": [
+        "creaking",
+        "creeper",
+        "breeze",
+        "silverfish",
+        "slime",
+        "spider",
+        "cave_spider",
+        "sulfur_cube"
+      ],
+      "Bosses and Warden": [
+        "ender_dragon",
+        "wither",
+        "warden"
+      ],
+      "Players Villagers and NPCs": [
+        "player",
+        "villager",
+        "villager_v2",
+        "wandering_trader",
+        "npc"
+      ],
+      "Vehicles and Transport": [
+        "boat",
+        "chest_boat",
+        "minecart",
+        "chest_minecart",
+        "command_block_minecart",
+        "hopper_minecart",
+        "tnt_minecart",
+        "balloon"
+      ],
+      "Projectiles and Effects": [
+        "arrow",
+        "breeze_wind_charge_projectile",
+        "dragon_fireball",
+        "egg",
+        "ender_pearl",
+        "evocation_fang",
+        "eye_of_ender_signal",
+        "fireball",
+        "fireworks_rocket",
+        "fishing_hook",
+        "ice_ball",
+        "ice_bomb",
+        "lightning_bolt",
+        "lingering_potion",
+        "llama_spit",
+        "shulker_bullet",
+        "small_fireball",
+        "snowball",
+        "splash_potion",
+        "thrown_trident",
+        "wind_charge_projectile",
+        "wither_skull",
+        "wither_skull_dangerous",
+        "xp_bottle",
+        "area_effect_cloud"
+      ],
+      "Education and Utility Objects": [
+        "agent",
+        "armor_stand",
+        "chalkboard",
+        "cushion",
+        "ender_crystal",
+        "falling_block",
+        "item",
+        "leash_knot",
+        "moving_block",
+        "ominous_item_spawner",
+        "painting",
+        "shield",
+        "tnt",
+        "tripod_camera",
+        "xp_orb"
+      ]
+    },
+    "fallback": "Other Entities"
+  },
+  "shared": "Shared Entities",
+  "unmapped": "Unmapped References",
+  "entityTokenAliases": {
+    "baby_cat": "cat",
+    "royal_cat": "cat",
+    "baby_chicken": "chicken",
+    "picky_chicken": "chicken",
+    "baby_horse": "horse",
+    "baby_nautilus": "nautilus",
+    "baby_pig": "pig",
+    "big_pig": "pig",
+    "mini_pig": "pig",
+    "baby_wolf": "wolf",
+    "moody_cow": "cow",
+    "panda_baby": "panda",
+    "polarbear": "polar_bear",
+    "polarbear_baby": "polar_bear",
+    "turtle_baby": "turtle",
+    "puffer_fish": "pufferfish",
+    "tropical_fish": "tropicalfish",
+    "fish": "cod",
+    "ocelot_v1": "ocelot",
+    "elderguardian": "elder_guardian",
+    "enderdragon": "ender_dragon",
+    "endermen": "enderman",
+    "evocation_fangs": "evocation_fang",
+    "evoker": "evocation_illager",
+    "ghastling": "happy_ghast",
+    "irongolem": "iron_golem",
+    "magmacube": "magma_cube",
+    "snowgolem": "snow_golem",
+    "wanderingtrader": "wandering_trader",
+    "zombiepig": "zombie_pigman",
+    "wither_boss": "wither",
+    "fishing_bobber": "fishing_hook",
+    "wind_charge": "wind_charge_projectile"
+  },
+  "sound": {
+    "blockTokens": {
+      "Block Material Sounds": [
+        "amethyst_block",
+        "ancient_debris",
+        "basalt",
+        "blue_ice",
+        "brittle_ice",
+        "chiseled_soulshale",
+        "cinnabar",
+        "frosted_ice",
+        "ice_crystal",
+        "ice",
+        "icicle",
+        "mud_bricks",
+        "mud",
+        "packed_ice",
+        "packed_mud",
+        "polished_tuff",
+        "potent_sulfur",
+        "resin_brick",
+        "resin",
+        "sand",
+        "sulfur_spike",
+        "sulfur",
+        "tuff_bricks",
+        "tuff"
+      ],
+      "Plant and Terrain Sounds": [
+        "bamboo",
+        "cactus_flower",
+        "cave_vines",
+        "chorusflower",
+        "deadbush",
+        "dry_grass",
+        "eyeblossom",
+        "firefly_bush",
+        "leaf_litter",
+        "mangrove_roots",
+        "muddy_mangrove_roots",
+        "pale_hanging_moss",
+        "poplar_leaves",
+        "red_shrub",
+        "shelf_mushroom",
+        "sweet_berry_bush",
+        "weeping_vines"
+      ],
+      "Building and Decoration Sounds": [
+        "bamboo_wood_hanging_sign",
+        "cherry_wood_hanging_sign",
+        "decorated_pot",
+        "hanging_sign",
+        "itemframe",
+        "lantern",
+        "nether_wood_hanging_sign",
+        "painting",
+        "scaffolding",
+        "shelf",
+        "sign",
+        "straw_bed"
+      ],
+      "Device and Storage Sounds": [
+        "barrel",
+        "bell",
+        "blastfurnace",
+        "cartography_table",
+        "click",
+        "comparator",
+        "composter",
+        "copper_bulb",
+        "copper_chest",
+        "dispenser",
+        "enchanting_table",
+        "furnace",
+        "grindstone",
+        "loom",
+        "smoker",
+        "stonecutter",
+        "tripwire"
+      ],
+      "Special Block Sounds": [
+        "beehive",
+        "campfire",
+        "copper_golem_statue",
+        "creaking_heart",
+        "dried_ghast",
+        "end_portal_frame",
+        "end_portal",
+        "false_permissions",
+        "mob_spawner",
+        "sniffer_egg",
+        "turtle_egg",
+        "bowhit"
+      ]
+    },
+    "prefixes": {
+      "Walking and Jumping Sounds": [
+        "step",
+        "jump"
+      ],
+      "Landing and Falling Sounds": [
+        "land",
+        "fall"
+      ],
+      "Placement and Breaking Sounds": [
+        "place",
+        "break",
+        "dig"
+      ],
+      "Impact and Combat Sounds": [
+        "hit",
+        "damage",
+        "crossbow",
+        "mace",
+        "firework",
+        "breeze_wind_charge",
+        "wind_charge",
+        "charge"
+      ],
+      "Item and Equipment Sounds": [
+        "item",
+        "armor",
+        "bucket",
+        "bottle",
+        "brush",
+        "brush_completed",
+        "bundle",
+        "apply_effect",
+        "elytra",
+        "horn",
+        "ominous_bottle",
+        "pickup",
+        "pickup_enchanted",
+        "insert_enchanted",
+        "insert",
+        "lead",
+        "lodestone_compass",
+        "use"
+      ],
+      "Ambient and Weather Sounds": [
+        "ambient",
+        "liquid",
+        "fire",
+        "extinguish",
+        "bubble",
+        "drip",
+        "cauldron_drip",
+        "particle",
+        "bloom",
+        "spread"
+      ],
+      "Music and Notes": [
+        "music",
+        "record",
+        "note"
+      ],
+      "Interaction and Mechanism Sounds": [
+        "close",
+        "open",
+        "close_door",
+        "open_door",
+        "open_trapdoor",
+        "click_off",
+        "click_on",
+        "cauldron",
+        "conduit",
+        "beacon",
+        "crafter",
+        "vault",
+        "trial_spawner",
+        "respawn_anchor",
+        "portal",
+        "copper",
+        "power",
+        "sign",
+        "cake",
+        "smithing_table",
+        "sponge",
+        "ominous_item_spawner",
+        "chime",
+        "scrape",
+        "shatter",
+        "tilt_down",
+        "tilt_up",
+        "pick_berries"
+      ],
+      "Interface and Game Sounds": [
+        "ui",
+        "hud",
+        "game",
+        "camera",
+        "vr",
+        "random",
+        "component",
+        "tile"
+      ],
+      "Other Entity Sounds": [
+        "entity",
+        "leashknot",
+        "minecart",
+        "hatch",
+        "imitate",
+        "raid",
+        "resonate",
+        "shriek",
+        "pumpkin"
+      ]
+    },
+    "fallback": "Other Sounds",
+    "blockFallback": "Other Block Sounds"
+  },
+  "flat": {
+    "particle": {
+      "groups": {
+        "Combat and Explosions": [
+          "arrow_spell_emitter",
+          "basic_crit_particle",
+          "breeze_ground_particle",
+          "breeze_wind_explosion_emitter",
+          "critical_hit_emitter",
+          "cauldron_explosion_emitter",
+          "death_explosion_emitter",
+          "egg_destroy_emitter",
+          "eyeofender_death_explode_particle",
+          "explosion_particle",
+          "explosion_manual",
+          "huge_explosion_emitter",
+          "knockback_roar_particle",
+          "large_explosion",
+          "magic_critical_hit_emitter",
+          "smash_ground_particle",
+          "smash_ground_particle_center",
+          "sonic_explosion",
+          "wind_explosion_emitter",
+          "shulker_bullet"
+        ],
+        "Fire Smoke and Heat": [
+          "basic_flame_particle",
+          "basic_smoke_particle",
+          "blue_flame_particle",
+          "campfire_smoke_particle",
+          "campfire_tall_smoke_particle",
+          "candle_flame_particle",
+          "colored_flame_particle",
+          "green_flame_particle",
+          "misc_fire_vapor_particle",
+          "mobflame_emitter",
+          "mobflame_single",
+          "small_flame_particle",
+          "small_soul_fire_flame",
+          "soul_particle",
+          "underwater_torch_particle",
+          "white_smoke_particle",
+          "lava_drip_particle",
+          "lava_particle",
+          "stalactite_lava_drip_particle"
+        ],
+        "Water Bubbles and Ice": [
+          "basic_bubble_particle",
+          "basic_bubble_particle_manual",
+          "bubble_column_bubble",
+          "bubble_column_down_particle",
+          "bubble_column_up_particle",
+          "cauldron_bubble_particle",
+          "cauldron_splash_particle",
+          "freezing_ambient",
+          "freezing_emitter",
+          "ice_evaporation_emitter",
+          "rain_splash_particle",
+          "snowflake_particle",
+          "sponge_absorb_water_particle",
+          "stalactite_water_drip_particle",
+          "water_drip_particle",
+          "water_evaporation_actor_emitter",
+          "water_evaporation_bucket_emitter",
+          "water_evaporation_manual",
+          "water_splash_particle",
+          "water_splash_particle_manual",
+          "water_wake_particle",
+          "sulfur_bubble_particle"
+        ],
+        "Nature and Growth": [
+          "biome_tinted_leaves_particle",
+          "cherry_leaves_particle",
+          "crop_growth_emitter",
+          "crop_growth_area_emitter",
+          "eyeblossom_close",
+          "eyeblossom_open",
+          "firefly_particle",
+          "honey_drip_particle",
+          "mycelium_dust_particle",
+          "nectar_drip_particle",
+          "orange_poplar_leaves_particle",
+          "pale_oak_leaves_particle",
+          "red_poplar_leaves_particle",
+          "yellow_poplar_leaves_particle",
+          "spore_blossom_ambient_particle",
+          "spore_blossom_shower_particle"
+        ],
+        "Block Dust and Debris": [
+          "block_destruct",
+          "block_slide",
+          "breaking_item_icon",
+          "breaking_item_terrain",
+          "dust_plume",
+          "falling_border_dust_particle",
+          "falling_dust",
+          "falling_dust_concrete_powder_particle",
+          "falling_dust_dragon_egg_particle",
+          "falling_dust_gravel_particle",
+          "falling_dust_red_sand_particle",
+          "falling_dust_sand_particle",
+          "falling_dust_scaffolding_particle",
+          "falling_dust_top_snow_particle",
+          "rising_border_dust_particle",
+          "wax_particle"
+        ],
+        "Magic and Status Effects": [
+          "cauldron_spell_emitter",
+          "enchanting_table_particle",
+          "evoker_spell",
+          "glow_particle",
+          "heart_particle",
+          "infested_ambient",
+          "infested_emitter",
+          "mobspell_emitter",
+          "mobspell_ambient",
+          "mobspell_lingering",
+          "note_particle",
+          "oozing_ambient",
+          "oozing_emitter",
+          "raid_omen_ambient",
+          "raid_omen_emitter",
+          "splash_spell_emitter",
+          "stunned_emitter",
+          "totem_particle",
+          "totem_manual",
+          "trial_omen_ambient",
+          "trial_omen_emitter",
+          "trial_omen_single",
+          "weaving_ambient",
+          "weaving_emitter",
+          "wind_charged_ambient",
+          "wind_charged_emitter",
+          "witchspell_emitter"
+        ],
+        "Portal and Devices": [
+          "basic_portal_particle",
+          "conduit_particle",
+          "conduit_absorb_particle",
+          "conduit_attack_emitter",
+          "electric_spark_particle",
+          "end_chest",
+          "endrod",
+          "eye_of_ender_bubble_particle",
+          "mob_portal",
+          "obsidian_glow_dust_particle",
+          "obsidian_tear_particle",
+          "portal_directional",
+          "portal_east_west",
+          "portal_north_south",
+          "portal_reverse_particle",
+          "redstone_ore_dust_particle",
+          "redstone_repeater_dust_particle",
+          "redstone_torch_dust_particle",
+          "redstone_wire_dust_particle",
+          "sculk_charge_particle",
+          "sculk_charge_pop_particle",
+          "sculk_sensor_redstone_particle",
+          "sculk_soul_particle",
+          "shriek_particle",
+          "trial_spawner_detection",
+          "trial_spawner_detection_ominous",
+          "vault_connection_particle",
+          "vibration_signal"
+        ],
+        "Creature Particles": [
+          "creaking_crumble_body",
+          "creaking_crumble_head",
+          "creaking_heart_trail",
+          "dolphin_move_particle",
+          "dragon_breath_fire",
+          "dragon_breath_lingering",
+          "dragon_breath_trail",
+          "dragon_death_explosion_emitter",
+          "dragon_destroy_block",
+          "dragon_dying_explosion",
+          "evocation_fang_particle",
+          "fish_hook_particle",
+          "fish_pos_particle",
+          "guardian_attack_particle",
+          "guardian_water_move_particle",
+          "ink_emitter",
+          "llama_spit_smoke",
+          "mob_block_spawn_emitter",
+          "nautilus_bubbles_particle",
+          "ominous_spawning_particle",
+          "pause_mob_growth",
+          "phantom_trail_particle",
+          "reset_mob_growth",
+          "silverfish_grief_emitter",
+          "sneeze",
+          "squid_flee_particle",
+          "squid_ink_bubble",
+          "squid_move_particle",
+          "sulfur_cube_goo",
+          "villager_angry",
+          "villager_happy",
+          "warden_dig",
+          "wither_boss_invulnerable"
+        ],
+        "Education and Special Particles": [
+          "balloon_gas_particle",
+          "bleach",
+          "camera_shoot_explosion",
+          "elephant_tooth_paste_vapor_particle",
+          "huge_explosion_lab_misc_emitter",
+          "lab_table_heatblock_dust_particle",
+          "lab_table_misc_mystical_particle",
+          "magnesium_salts_emitter",
+          "noxious_gas_particle",
+          "sparkler_emitter",
+          "geyser_base",
+          "geyser_plume",
+          "geyser_poof"
+        ]
+      },
+      "fallback": "Other Particles"
+    },
+    "effect": {
+      "groups": {
+        "Movement and Mining Effects": [
+          "speed",
+          "slowness",
+          "haste",
+          "mining_fatigue",
+          "jump_boost",
+          "levitation",
+          "slow_falling"
+        ],
+        "Combat and Protection Effects": [
+          "strength",
+          "weakness",
+          "resistance",
+          "fire_resistance",
+          "absorption",
+          "instant_damage"
+        ],
+        "Health and Food Effects": [
+          "instant_health",
+          "regeneration",
+          "health_boost",
+          "saturation",
+          "hunger",
+          "poison",
+          "fatal_poison",
+          "wither"
+        ],
+        "Vision and Water Effects": [
+          "nausea",
+          "invisibility",
+          "blindness",
+          "night_vision",
+          "darkness",
+          "water_breathing",
+          "conduit_power",
+          "breath_of_the_nautilus"
+        ],
+        "Omen and Special Effects": [
+          "bad_omen",
+          "village_hero",
+          "trial_omen",
+          "raid_omen",
+          "wind_charged",
+          "weaving",
+          "oozing",
+          "infested"
+        ]
+      },
+      "fallback": "Other Effects"
+    },
+    "enchantment": {
+      "groups": {
+        "Melee Weapon Enchantments": [
+          "bane_of_arthropods",
+          "breach",
+          "density",
+          "fire_aspect",
+          "knockback",
+          "looting",
+          "sharpness",
+          "smite",
+          "wind_burst"
+        ],
+        "Ranged and Trident Enchantments": [
+          "channeling",
+          "flame",
+          "impaling",
+          "infinity",
+          "loyalty",
+          "multishot",
+          "piercing",
+          "power",
+          "punch",
+          "quick_charge",
+          "riptide"
+        ],
+        "Armor Enchantments": [
+          "aqua_affinity",
+          "blast_protection",
+          "depth_strider",
+          "feather_falling",
+          "fire_protection",
+          "frost_walker",
+          "projectile_protection",
+          "protection",
+          "respiration",
+          "soul_speed",
+          "swift_sneak",
+          "thorns"
+        ],
+        "Tool and Fishing Enchantments": [
+          "efficiency",
+          "fortune",
+          "luck_of_the_sea",
+          "lure",
+          "silk_touch"
+        ],
+        "General Enchantments and Curses": [
+          "curse_of_binding",
+          "curse_of_vanishing",
+          "mending",
+          "unbreaking"
+        ]
+      },
+      "fallback": "Other Enchantments"
+    },
+    "gamerule": {
+      "groups": {
+        "World and Environment Rules": [
+          "dodaylightcycle",
+          "dofiretick",
+          "doweathercycle",
+          "mobgriefing",
+          "projectilescanbreakblocks",
+          "randomtickspeed",
+          "respawnblocksexplode",
+          "tntexplodes",
+          "tntexplosiondropdecay"
+        ],
+        "Player and Damage Rules": [
+          "doimmediaterespawn",
+          "drowningdamage",
+          "falldamage",
+          "firedamage",
+          "freezedamage",
+          "keepinventory",
+          "naturalregeneration",
+          "playerssleepingpercentage",
+          "pvp",
+          "spawnradius"
+        ],
+        "Entity Spawn and Drop Rules": [
+          "doentitydrops",
+          "doinsomnia",
+          "domobloot",
+          "domobspawning",
+          "dotiledrops"
+        ],
+        "Crafting Rules": [
+          "dolimitedcrafting",
+          "recipesunlock"
+        ],
+        "Command Rules": [
+          "commandblockoutput",
+          "commandblocksenabled",
+          "functioncommandlimit",
+          "maxcommandchainlength",
+          "sendcommandfeedback"
+        ],
+        "Display and Notification Rules": [
+          "playerwaypoints",
+          "showbordereffect",
+          "showcoordinates",
+          "showdaysplayed",
+          "showdeathmessages",
+          "showrecipemessages",
+          "showtags"
+        ]
+      },
+      "fallback": "Other Rules"
+    }
+  },
+  "music": {
+    "prefixes": {
+      "Background Music": [
+        "music"
+      ],
+      "Music Discs": [
+        "record"
+      ]
+    },
+    "fallback": "Other Music Tracks"
+  }
+}

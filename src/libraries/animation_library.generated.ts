@@ -1,7 +1,9 @@
 /** AUTO-GENERATED: original block IDs preserved; grouping derived from Mojang vanilla client_entity references. */
 //% groups='["Direct Input","Creeper","Agent","Allay","Armadillo","Armor Stand","Arrow","Axolotl","Bat","Bee","Blaze","Breeze","Camel","Cat","Chicken","Cod","Copper Golem","Cow","Creaking","Dolphin","Drowned","Ender Crystal","Ender Dragon","Enderman","Endermite","Evocation Fang","Evocation Illager","Fireworks Rocket","Fox","Frog","Ghast","Goat","Happy Ghast","Player","Iron Golem","Llama Spit","Llama","Magma Cube","Mooshroom","Npc","Ocelot","Panda","Parrot","Phantom","Pig","Piglin","Pillager","Polar Bear","Pufferfish","Rabbit","Ravager","Salmon","Sheep","Shulker Bullet","Shulker","Silverfish","Skeleton","Sniffer","Snow Golem","Strider","Sulfur Cube","Tadpole","Tripod Camera","Tropicalfish","Turtle","Vex","Villager V2","Vindicator","Warden","Witch","Wither","Wither Skeleton","Wolf","Frostbite","Shared / Common","Unmapped"]'
+//% subcategories='["Farm Animals","Pets and Wildlife","Aquatic Creatures","Aquatic Monsters","Friendly and Utility Entities","Undead Monsters","Raid and Village Monsters","Nether and End Creatures","Other Monsters","Bosses and Warden","Players Villagers and NPCs","Vehicles and Transport","Projectiles and Effects","Education and Utility Objects","Other Entities","Shared Entities","Unmapped References"]'
 namespace MCFunctionAnimationLibrary {
     /** Registry: Animation animation.creeper.swelling. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper" weight=90
     //% blockId=mcfunction_animation_reference_creeper_swelling
     //% block="animation.creeper.swelling (creeper)"
@@ -9,6 +11,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.creeper.swelling");
     }
     /** Registry: Animation animation.actor.billboard. Animation reference for PLAYANIMATION. Client entity references (12): minecraft:dragon_fireball, minecraft:egg, minecraft:ender_pearl …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=89
     //% blockId=mcfunction_animation_reference_actor_billboard
     //% block="animation.actor.billboard"
@@ -16,6 +19,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.actor.billboard");
     }
     /** Registry: Animation animation.agent.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:agent. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Agent" weight=88
     //% blockId=mcfunction_animation_reference_agent_move
     //% block="animation.agent.move"
@@ -23,6 +27,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.agent.move");
     }
     /** Registry: Animation animation.agent.swing_arms. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:agent. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Agent" weight=87
     //% blockId=mcfunction_animation_reference_agent_swing_arms
     //% block="animation.agent.swing_arms"
@@ -30,6 +35,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.agent.swing_arms");
     }
     /** Registry: Animation animation.agent.shrug. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:agent. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Agent" weight=86
     //% blockId=mcfunction_animation_reference_agent_shrug
     //% block="animation.agent.shrug"
@@ -37,6 +43,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.agent.shrug");
     }
     /** Registry: Animation animation.allay.look_at_target.default. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=85
     //% blockId=mcfunction_animation_reference_allay_look_at_target_default
     //% block="animation.allay.look_at_target.default"
@@ -44,6 +51,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.allay.look_at_target.default");
     }
     /** Registry: Animation animation.allay.idle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=84
     //% blockId=mcfunction_animation_reference_allay_idle
     //% block="animation.allay.idle"
@@ -51,6 +59,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.allay.idle");
     }
     /** Registry: Animation animation.allay.fly. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=83
     //% blockId=mcfunction_animation_reference_allay_fly
     //% block="animation.allay.fly"
@@ -58,6 +67,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.allay.fly");
     }
     /** Registry: Animation animation.allay.hold_item. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=82
     //% blockId=mcfunction_animation_reference_allay_hold_item
     //% block="animation.allay.hold_item"
@@ -65,6 +75,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.allay.hold_item");
     }
     /** Registry: Animation animation.allay.hold_item_fly. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=81
     //% blockId=mcfunction_animation_reference_allay_hold_item_fly
     //% block="animation.allay.hold_item_fly"
@@ -72,6 +83,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.allay.hold_item_fly");
     }
     /** Registry: Animation animation.allay.dance. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=80
     //% blockId=mcfunction_animation_reference_allay_dance
     //% block="animation.allay.dance"
@@ -79,6 +91,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.allay.dance");
     }
     /** Registry: Animation animation.armadillo.look_at_target. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=79
     //% blockId=mcfunction_animation_reference_armadillo_look_at_target
     //% block="animation.armadillo.look_at_target"
@@ -86,6 +99,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.look_at_target");
     }
     /** Registry: Animation animation.armadillo.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=78
     //% blockId=mcfunction_animation_reference_armadillo_walk
     //% block="animation.armadillo.walk"
@@ -93,6 +107,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.walk");
     }
     /** Registry: Animation animation.armadillo.roll_up. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=77
     //% blockId=mcfunction_animation_reference_armadillo_roll_up
     //% block="animation.armadillo.roll_up"
@@ -100,6 +115,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.roll_up");
     }
     /** Registry: Animation animation.armadillo.rolled_up. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=76
     //% blockId=mcfunction_animation_reference_armadillo_rolled_up
     //% block="animation.armadillo.rolled_up"
@@ -107,6 +123,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.rolled_up");
     }
     /** Registry: Animation animation.armadillo.peek. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=75
     //% blockId=mcfunction_animation_reference_armadillo_peek
     //% block="animation.armadillo.peek"
@@ -114,6 +131,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.peek");
     }
     /** Registry: Animation animation.armadillo.unroll. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=74
     //% blockId=mcfunction_animation_reference_armadillo_unroll
     //% block="animation.armadillo.unroll"
@@ -121,6 +139,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.unroll");
     }
     /** Registry: Animation animation.armadillo.unroll_fast. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=73
     //% blockId=mcfunction_animation_reference_armadillo_unroll_fast
     //% block="animation.armadillo.unroll_fast"
@@ -128,6 +147,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.unroll_fast");
     }
     /** Registry: Animation animation.armadillo.baby_roll_up. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=72
     //% blockId=mcfunction_animation_reference_armadillo_baby_roll_up
     //% block="animation.armadillo.baby_roll_up"
@@ -135,6 +155,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.baby_roll_up");
     }
     /** Registry: Animation animation.armadillo.baby_walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=71
     //% blockId=mcfunction_animation_reference_armadillo_baby_walk
     //% block="animation.armadillo.baby_walk"
@@ -142,6 +163,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.baby_walk");
     }
     /** Registry: Animation animation.armadillo.baby_unroll. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=70
     //% blockId=mcfunction_animation_reference_armadillo_baby_unroll
     //% block="animation.armadillo.baby_unroll"
@@ -149,6 +171,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.baby_unroll");
     }
     /** Registry: Animation animation.armadillo.baby_peek. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=69
     //% blockId=mcfunction_animation_reference_armadillo_baby_peek
     //% block="animation.armadillo.baby_peek"
@@ -156,6 +179,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.baby_peek");
     }
     /** Registry: Animation animation.armadillo.baby_unroll_fast. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=68
     //% blockId=mcfunction_animation_reference_armadillo_baby_unroll_fast
     //% block="animation.armadillo.baby_unroll_fast"
@@ -163,6 +187,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.baby_unroll_fast");
     }
     /** Registry: Animation animation.armadillo.baby_rolled_up. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=67
     //% blockId=mcfunction_animation_reference_armadillo_baby_rolled_up
     //% block="animation.armadillo.baby_rolled_up"
@@ -170,6 +195,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armadillo.baby_rolled_up");
     }
     /** Registry: Animation animation.armor_stand.athena_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=66
     //% blockId=mcfunction_animation_reference_armor_stand_athena_pose
     //% block="animation.armor_stand.athena_pose"
@@ -177,6 +203,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.athena_pose");
     }
     /** Registry: Animation animation.armor_stand.brandish_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=65
     //% blockId=mcfunction_animation_reference_armor_stand_brandish_pose
     //% block="animation.armor_stand.brandish_pose"
@@ -184,6 +211,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.brandish_pose");
     }
     /** Registry: Animation animation.armor_stand.cancan_a_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=64
     //% blockId=mcfunction_animation_reference_armor_stand_cancan_a_pose
     //% block="animation.armor_stand.cancan_a_pose"
@@ -191,6 +219,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.cancan_a_pose");
     }
     /** Registry: Animation animation.armor_stand.cancan_b_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=63
     //% blockId=mcfunction_animation_reference_armor_stand_cancan_b_pose
     //% block="animation.armor_stand.cancan_b_pose"
@@ -198,6 +227,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.cancan_b_pose");
     }
     /** Registry: Animation animation.armor_stand.default_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=62
     //% blockId=mcfunction_animation_reference_armor_stand_default_pose
     //% block="animation.armor_stand.default_pose"
@@ -205,6 +235,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.default_pose");
     }
     /** Registry: Animation animation.armor_stand.entertain_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=61
     //% blockId=mcfunction_animation_reference_armor_stand_entertain_pose
     //% block="animation.armor_stand.entertain_pose"
@@ -212,6 +243,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.entertain_pose");
     }
     /** Registry: Animation animation.armor_stand.hero_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=60
     //% blockId=mcfunction_animation_reference_armor_stand_hero_pose
     //% block="animation.armor_stand.hero_pose"
@@ -219,6 +251,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.hero_pose");
     }
     /** Registry: Animation animation.armor_stand.honor_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=59
     //% blockId=mcfunction_animation_reference_armor_stand_honor_pose
     //% block="animation.armor_stand.honor_pose"
@@ -226,6 +259,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.honor_pose");
     }
     /** Registry: Animation animation.armor_stand.no_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=58
     //% blockId=mcfunction_animation_reference_armor_stand_no_pose
     //% block="animation.armor_stand.no_pose"
@@ -233,6 +267,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.no_pose");
     }
     /** Registry: Animation animation.armor_stand.riposte_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=57
     //% blockId=mcfunction_animation_reference_armor_stand_riposte_pose
     //% block="animation.armor_stand.riposte_pose"
@@ -240,6 +275,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.riposte_pose");
     }
     /** Registry: Animation animation.armor_stand.salute_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=56
     //% blockId=mcfunction_animation_reference_armor_stand_salute_pose
     //% block="animation.armor_stand.salute_pose"
@@ -247,6 +283,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.salute_pose");
     }
     /** Registry: Animation animation.armor_stand.solemn_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=55
     //% blockId=mcfunction_animation_reference_armor_stand_solemn_pose
     //% block="animation.armor_stand.solemn_pose"
@@ -254,6 +291,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.solemn_pose");
     }
     /** Registry: Animation animation.armor_stand.wiggle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=54
     //% blockId=mcfunction_animation_reference_armor_stand_wiggle
     //% block="animation.armor_stand.wiggle"
@@ -261,6 +299,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.wiggle");
     }
     /** Registry: Animation animation.armor_stand.zombie_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=53
     //% blockId=mcfunction_animation_reference_armor_stand_zombie_pose
     //% block="animation.armor_stand.zombie_pose"
@@ -268,6 +307,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.zombie_pose");
     }
     /** Registry: Animation animation.armor_stand.holding_heavy_core. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=52
     //% blockId=mcfunction_animation_reference_armor_stand_holding_heavy_core
     //% block="animation.armor_stand.holding_heavy_core"
@@ -275,6 +315,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor_stand.holding_heavy_core");
     }
     /** Registry: Animation animation.armor.helmet.offset. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=51
     //% blockId=mcfunction_animation_reference_armor_helmet_offset
     //% block="animation.armor.helmet.offset"
@@ -282,6 +323,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor.helmet.offset");
     }
     /** Registry: Animation animation.armor.chestplate.offset. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_armor_chestplate_offset
     //% block="animation.armor.chestplate.offset"
@@ -289,6 +331,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor.chestplate.offset");
     }
     /** Registry: Animation animation.armor.leggings.offset. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_armor_leggings_offset
     //% block="animation.armor.leggings.offset"
@@ -296,6 +339,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor.leggings.offset");
     }
     /** Registry: Animation animation.armor.boots.offset. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_armor_boots_offset
     //% block="animation.armor.boots.offset"
@@ -303,6 +347,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.armor.boots.offset");
     }
     /** Registry: Animation animation.arrow.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:arrow. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Arrow" weight=50
     //% blockId=mcfunction_animation_reference_arrow_move
     //% block="animation.arrow.move"
@@ -310,6 +355,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.arrow.move");
     }
     /** Registry: Animation animation.axolotl.idle_underwater. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_idle_underwater
     //% block="animation.axolotl.idle_underwater"
@@ -317,6 +363,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.idle_underwater");
     }
     /** Registry: Animation animation.axolotl.idle_floor. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_idle_floor
     //% block="animation.axolotl.idle_floor"
@@ -324,6 +371,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.idle_floor");
     }
     /** Registry: Animation animation.axolotl.idle_floor_underwater. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_idle_floor_underwater
     //% block="animation.axolotl.idle_floor_underwater"
@@ -331,6 +379,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.idle_floor_underwater");
     }
     /** Registry: Animation animation.axolotl.swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_swim
     //% block="animation.axolotl.swim"
@@ -338,6 +387,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.swim");
     }
     /** Registry: Animation animation.axolotl.walk_floor. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_walk_floor
     //% block="animation.axolotl.walk_floor"
@@ -345,6 +395,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.walk_floor");
     }
     /** Registry: Animation animation.axolotl.walk_floor_underwater. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_walk_floor_underwater
     //% block="animation.axolotl.walk_floor_underwater"
@@ -352,6 +403,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.walk_floor_underwater");
     }
     /** Registry: Animation animation.axolotl.play_dead. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_play_dead
     //% block="animation.axolotl.play_dead"
@@ -359,6 +411,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.play_dead");
     }
     /** Registry: Animation animation.axolotl.swim_angle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_swim_angle
     //% block="animation.axolotl.swim_angle"
@@ -366,6 +419,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.swim_angle");
     }
     /** Registry: Animation animation.axolotl.baby_idle_floor. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_baby_idle_floor
     //% block="animation.axolotl.baby_idle_floor"
@@ -373,6 +427,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.baby_idle_floor");
     }
     /** Registry: Animation animation.axolotl.baby_idle_floor_underwater. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_baby_idle_floor_underwater
     //% block="animation.axolotl.baby_idle_floor_underwater"
@@ -380,6 +435,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.baby_idle_floor_underwater");
     }
     /** Registry: Animation animation.axolotl.baby_idle_underwater. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_baby_idle_underwater
     //% block="animation.axolotl.baby_idle_underwater"
@@ -387,6 +443,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.baby_idle_underwater");
     }
     /** Registry: Animation animation.axolotl.baby_swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_baby_swim
     //% block="animation.axolotl.baby_swim"
@@ -394,6 +451,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.baby_swim");
     }
     /** Registry: Animation animation.axolotl.baby_walk_floor. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_baby_walk_floor
     //% block="animation.axolotl.baby_walk_floor"
@@ -401,6 +459,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.baby_walk_floor");
     }
     /** Registry: Animation animation.axolotl.baby_walk_floor_underwater. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=50
     //% blockId=mcfunction_animation_reference_axolotl_baby_walk_floor_underwater
     //% block="animation.axolotl.baby_walk_floor_underwater"
@@ -408,6 +467,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.axolotl.baby_walk_floor_underwater");
     }
     /** Registry: Animation animation.bat.resting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:bat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bat" weight=50
     //% blockId=mcfunction_animation_reference_bat_resting
     //% block="animation.bat.resting"
@@ -415,6 +475,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.bat.resting");
     }
     /** Registry: Animation animation.bat.flying. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:bat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bat" weight=50
     //% blockId=mcfunction_animation_reference_bat_flying
     //% block="animation.bat.flying"
@@ -422,6 +483,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.bat.flying");
     }
     /** Registry: Animation animation.bee.flying. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee" weight=50
     //% blockId=mcfunction_animation_reference_bee_flying
     //% block="animation.bee.flying"
@@ -429,6 +491,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.bee.flying");
     }
     /** Registry: Animation animation.bee.sting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee" weight=50
     //% blockId=mcfunction_animation_reference_bee_sting
     //% block="animation.bee.sting"
@@ -436,6 +499,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.bee.sting");
     }
     /** Registry: Animation animation.bee.no_stinger. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee" weight=50
     //% blockId=mcfunction_animation_reference_bee_no_stinger
     //% block="animation.bee.no_stinger"
@@ -443,6 +507,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.bee.no_stinger");
     }
     /** Registry: Animation animation.bee.fly.bobbing. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee" weight=50
     //% blockId=mcfunction_animation_reference_bee_fly_bobbing
     //% block="animation.bee.fly.bobbing"
@@ -450,6 +515,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.bee.fly.bobbing");
     }
     /** Registry: Animation animation.blaze.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:blaze. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Blaze" weight=50
     //% blockId=mcfunction_animation_reference_blaze_move
     //% block="animation.blaze.move"
@@ -457,6 +523,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.blaze.move");
     }
     /** Registry: Animation animation.bow.wield. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_bow_wield
     //% block="animation.bow.wield"
@@ -464,6 +531,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.bow.wield");
     }
     /** Registry: Animation animation.bow.wield_first_person_pull. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_bow_wield_first_person_pull
     //% block="animation.bow.wield_first_person_pull"
@@ -471,6 +539,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.bow.wield_first_person_pull");
     }
     /** Registry: Animation animation.breeze.idle_ground_particles. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=50
     //% blockId=mcfunction_animation_reference_breeze_idle_ground_particles
     //% block="animation.breeze.idle_ground_particles"
@@ -478,6 +547,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.breeze.idle_ground_particles");
     }
     /** Registry: Animation animation.breeze.slide_ground_particles. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=50
     //% blockId=mcfunction_animation_reference_breeze_slide_ground_particles
     //% block="animation.breeze.slide_ground_particles"
@@ -485,6 +555,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.breeze.slide_ground_particles");
     }
     /** Registry: Animation animation.breeze.whirl_sound. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=50
     //% blockId=mcfunction_animation_reference_breeze_whirl_sound
     //% block="animation.breeze.whirl_sound"
@@ -492,6 +563,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.breeze.whirl_sound");
     }
     /** Registry: Animation animation.breeze.idle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=50
     //% blockId=mcfunction_animation_reference_breeze_idle
     //% block="animation.breeze.idle"
@@ -499,6 +571,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.breeze.idle");
     }
     /** Registry: Animation animation.breeze.shoot. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=50
     //% blockId=mcfunction_animation_reference_breeze_shoot
     //% block="animation.breeze.shoot"
@@ -506,6 +579,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.breeze.shoot");
     }
     /** Registry: Animation animation.breeze.jump. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=50
     //% blockId=mcfunction_animation_reference_breeze_jump
     //% block="animation.breeze.jump"
@@ -513,6 +587,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.breeze.jump");
     }
     /** Registry: Animation animation.breeze.slide. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=50
     //% blockId=mcfunction_animation_reference_breeze_slide
     //% block="animation.breeze.slide"
@@ -520,6 +595,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.breeze.slide");
     }
     /** Registry: Animation animation.camel.walk. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:camel, minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_camel_walk
     //% block="animation.camel.walk"
@@ -527,6 +603,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.walk");
     }
     /** Registry: Animation animation.camel.stand_up. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:camel, minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_camel_stand_up
     //% block="animation.camel.stand_up"
@@ -534,6 +611,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.stand_up");
     }
     /** Registry: Animation animation.camel.dash. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:camel, minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_camel_dash
     //% block="animation.camel.dash"
@@ -541,6 +619,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.dash");
     }
     /** Registry: Animation animation.camel.dash_sound. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:camel, minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_camel_dash_sound
     //% block="animation.camel.dash_sound"
@@ -548,6 +627,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.dash_sound");
     }
     /** Registry: Animation animation.camel.idle. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:camel, minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_camel_idle
     //% block="animation.camel.idle"
@@ -555,6 +635,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.idle");
     }
     /** Registry: Animation animation.camel.sit_down. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:camel, minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_camel_sit_down
     //% block="animation.camel.sit_down"
@@ -562,6 +643,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.sit_down");
     }
     /** Registry: Animation animation.camel.sit. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:camel, minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_camel_sit
     //% block="animation.camel.sit"
@@ -569,6 +651,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.sit");
     }
     /** Registry: Animation animation.camel.baby_walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel" weight=50
     //% blockId=mcfunction_animation_reference_camel_baby_walk
     //% block="animation.camel.baby_walk"
@@ -576,6 +659,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.baby_walk");
     }
     /** Registry: Animation animation.camel.baby_stand_up. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel" weight=50
     //% blockId=mcfunction_animation_reference_camel_baby_stand_up
     //% block="animation.camel.baby_stand_up"
@@ -583,6 +667,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.baby_stand_up");
     }
     /** Registry: Animation animation.camel.baby_dash. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel" weight=50
     //% blockId=mcfunction_animation_reference_camel_baby_dash
     //% block="animation.camel.baby_dash"
@@ -590,6 +675,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.baby_dash");
     }
     /** Registry: Animation animation.camel.baby_idle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel" weight=50
     //% blockId=mcfunction_animation_reference_camel_baby_idle
     //% block="animation.camel.baby_idle"
@@ -597,6 +683,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.baby_idle");
     }
     /** Registry: Animation animation.camel.baby_sit_down. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel" weight=50
     //% blockId=mcfunction_animation_reference_camel_baby_sit_down
     //% block="animation.camel.baby_sit_down"
@@ -604,6 +691,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.baby_sit_down");
     }
     /** Registry: Animation animation.camel.baby_sit. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel" weight=50
     //% blockId=mcfunction_animation_reference_camel_baby_sit
     //% block="animation.camel.baby_sit"
@@ -611,6 +699,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.camel.baby_sit");
     }
     /** Registry: Animation animation.cat.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_baby_transform
     //% block="animation.cat.baby_transform"
@@ -618,6 +707,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.baby_transform");
     }
     /** Registry: Animation animation.cat.lie_down. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_lie_down
     //% block="animation.cat.lie_down"
@@ -625,6 +715,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.lie_down");
     }
     /** Registry: Animation animation.cat.sit. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_sit
     //% block="animation.cat.sit"
@@ -632,6 +723,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.sit");
     }
     /** Registry: Animation animation.cat.sneak. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_sneak
     //% block="animation.cat.sneak"
@@ -639,6 +731,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.sneak");
     }
     /** Registry: Animation animation.cat.sprint. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_sprint
     //% block="animation.cat.sprint"
@@ -646,6 +739,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.sprint");
     }
     /** Registry: Animation animation.cat.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_walk
     //% block="animation.cat.walk"
@@ -653,6 +747,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.walk");
     }
     /** Registry: Animation animation.cat.baby_lie_down. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_baby_lie_down
     //% block="animation.cat.baby_lie_down"
@@ -660,6 +755,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.baby_lie_down");
     }
     /** Registry: Animation animation.cat.baby_sit. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:cat, minecraft:ocelot. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_cat_baby_sit
     //% block="animation.cat.baby_sit"
@@ -667,6 +763,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.baby_sit");
     }
     /** Registry: Animation animation.chicken.general.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken" weight=50
     //% blockId=mcfunction_animation_reference_chicken_general_v1_0
     //% block="animation.chicken.general.v1.0"
@@ -674,6 +771,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.chicken.general.v1.0");
     }
     /** Registry: Animation animation.chicken.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken" weight=50
     //% blockId=mcfunction_animation_reference_chicken_baby_transform
     //% block="animation.chicken.baby_transform"
@@ -681,6 +779,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.chicken.baby_transform");
     }
     /** Registry: Animation animation.chicken.general. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken" weight=50
     //% blockId=mcfunction_animation_reference_chicken_general
     //% block="animation.chicken.general"
@@ -688,6 +787,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.chicken.general");
     }
     /** Registry: Animation animation.chicken.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:chicken. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Chicken" weight=50
     //% blockId=mcfunction_animation_reference_chicken_move
     //% block="animation.chicken.move"
@@ -695,6 +795,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.chicken.move");
     }
     /** Registry: Animation animation.cod.flop. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cod. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Cod" weight=50
     //% blockId=mcfunction_animation_reference_cod_flop
     //% block="animation.cod.flop"
@@ -702,6 +803,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cod.flop");
     }
     /** Registry: Animation animation.cod.swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cod. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Cod" weight=50
     //% blockId=mcfunction_animation_reference_cod_swim
     //% block="animation.cod.swim"
@@ -709,6 +811,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cod.swim");
     }
     /** Registry: Animation animation.copper_golem.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_walk
     //% block="animation.copper_golem.walk"
@@ -716,6 +819,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.walk");
     }
     /** Registry: Animation animation.copper_golem.spin. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_spin
     //% block="animation.copper_golem.spin"
@@ -723,6 +827,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.spin");
     }
     /** Registry: Animation animation.copper_golem.spin.weathered. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_spin_weathered
     //% block="animation.copper_golem.spin.weathered"
@@ -730,6 +835,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.spin.weathered");
     }
     /** Registry: Animation animation.copper_golem.spin.oxidized. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_spin_oxidized
     //% block="animation.copper_golem.spin.oxidized"
@@ -737,6 +843,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.spin.oxidized");
     }
     /** Registry: Animation animation.copper_golem.walk_holding_item. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_walk_holding_item
     //% block="animation.copper_golem.walk_holding_item"
@@ -744,6 +851,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.walk_holding_item");
     }
     /** Registry: Animation animation.copper_golem.hold_item. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_hold_item
     //% block="animation.copper_golem.hold_item"
@@ -751,6 +859,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.hold_item");
     }
     /** Registry: Animation animation.copper_golem.chest_interaction.put_item. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_chest_interaction_put_item
     //% block="animation.copper_golem.chest_interaction.put_item"
@@ -758,6 +867,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.chest_interaction.put_item");
     }
     /** Registry: Animation animation.copper_golem.chest_interaction.put_item_fail. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_chest_interaction_put_item_fail
     //% block="animation.copper_golem.chest_interaction.put_item_fail"
@@ -765,6 +875,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.chest_interaction.put_item_fail");
     }
     /** Registry: Animation animation.copper_golem.chest_interaction.take_item. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_chest_interaction_take_item
     //% block="animation.copper_golem.chest_interaction.take_item"
@@ -772,6 +883,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.chest_interaction.take_item");
     }
     /** Registry: Animation animation.copper_golem.chest_interaction.take_item_fail. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=50
     //% blockId=mcfunction_animation_reference_copper_golem_chest_interaction_take_item_fail
     //% block="animation.copper_golem.chest_interaction.take_item_fail"
@@ -779,6 +891,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.copper_golem.chest_interaction.take_item_fail");
     }
     /** Registry: Animation animation.cow.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow" weight=50
     //% blockId=mcfunction_animation_reference_cow_baby_transform
     //% block="animation.cow.baby_transform"
@@ -786,6 +899,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cow.baby_transform");
     }
     /** Registry: Animation animation.cow.setup. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow" weight=50
     //% blockId=mcfunction_animation_reference_cow_setup
     //% block="animation.cow.setup"
@@ -793,6 +907,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cow.setup");
     }
     /** Registry: Animation animation.cow.setup.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cow. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Cow" weight=50
     //% blockId=mcfunction_animation_reference_cow_setup_v1_0
     //% block="animation.cow.setup.v1.0"
@@ -800,6 +915,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cow.setup.v1.0");
     }
     /** Registry: Animation animation.creaking.look_at_target. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=50
     //% blockId=mcfunction_animation_reference_creaking_look_at_target
     //% block="animation.creaking.look_at_target"
@@ -807,6 +923,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.creaking.look_at_target");
     }
     /** Registry: Animation animation.creaking.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=50
     //% blockId=mcfunction_animation_reference_creaking_walk
     //% block="animation.creaking.walk"
@@ -814,6 +931,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.creaking.walk");
     }
     /** Registry: Animation animation.creaking.attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=50
     //% blockId=mcfunction_animation_reference_creaking_attack
     //% block="animation.creaking.attack"
@@ -821,6 +939,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.creaking.attack");
     }
     /** Registry: Animation animation.creaking.sway. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=50
     //% blockId=mcfunction_animation_reference_creaking_sway
     //% block="animation.creaking.sway"
@@ -828,6 +947,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.creaking.sway");
     }
     /** Registry: Animation animation.creaking.twitch. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=50
     //% blockId=mcfunction_animation_reference_creaking_twitch
     //% block="animation.creaking.twitch"
@@ -835,6 +955,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.creaking.twitch");
     }
     /** Registry: Animation animation.creeper.legs. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper" weight=50
     //% blockId=mcfunction_animation_reference_creeper_legs
     //% block="animation.creeper.legs"
@@ -842,6 +963,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.creeper.legs");
     }
     /** Registry: Animation animation.crossbow.wield. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_crossbow_wield
     //% block="animation.crossbow.wield"
@@ -849,6 +971,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.crossbow.wield");
     }
     /** Registry: Animation animation.crossbow.wield_first_person_pull. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_crossbow_wield_first_person_pull
     //% block="animation.crossbow.wield_first_person_pull"
@@ -856,6 +979,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.crossbow.wield_first_person_pull");
     }
     /** Registry: Animation animation.dolphin.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin" weight=50
     //% blockId=mcfunction_animation_reference_dolphin_move
     //% block="animation.dolphin.move"
@@ -863,6 +987,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.dolphin.move");
     }
     /** Registry: Animation animation.idle_arm_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_idle_arm_1
     //% block="animation.idle_arm_1"
@@ -870,6 +995,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.idle_arm_1");
     }
     /** Registry: Animation animation.idle_back_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_idle_back_1
     //% block="animation.idle_back_1"
@@ -877,6 +1003,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.idle_back_1");
     }
     /** Registry: Animation animation.idle_bottom_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_idle_bottom_1
     //% block="animation.idle_bottom_1"
@@ -884,6 +1011,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.idle_bottom_1");
     }
     /** Registry: Animation animation.idle_torso_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_idle_torso_1
     //% block="animation.idle_torso_1"
@@ -891,6 +1019,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.idle_torso_1");
     }
     /** Registry: Animation animation.react_arm_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_arm_1
     //% block="animation.react_arm_1"
@@ -898,6 +1027,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_arm_1");
     }
     /** Registry: Animation animation.react_arm_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_arm_2
     //% block="animation.react_arm_2"
@@ -905,6 +1035,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_arm_2");
     }
     /** Registry: Animation animation.react_back_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_back_1
     //% block="animation.react_back_1"
@@ -912,6 +1043,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_back_1");
     }
     /** Registry: Animation animation.react_back_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_back_2
     //% block="animation.react_back_2"
@@ -919,6 +1051,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_back_2");
     }
     /** Registry: Animation animation.react_bored_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bored_1
     //% block="animation.react_bored_1"
@@ -926,6 +1059,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bored_1");
     }
     /** Registry: Animation animation.react_bored_arm_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bored_arm_1
     //% block="animation.react_bored_arm_1"
@@ -933,6 +1067,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bored_arm_1");
     }
     /** Registry: Animation animation.react_bored_back_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bored_back_1
     //% block="animation.react_bored_back_1"
@@ -940,6 +1075,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bored_back_1");
     }
     /** Registry: Animation animation.react_bored_bottom_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bored_bottom_1
     //% block="animation.react_bored_bottom_1"
@@ -947,6 +1083,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bored_bottom_1");
     }
     /** Registry: Animation animation.react_bored_head_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bored_head_1
     //% block="animation.react_bored_head_1"
@@ -954,6 +1091,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bored_head_1");
     }
     /** Registry: Animation animation.react_bored_torso_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bored_torso_1
     //% block="animation.react_bored_torso_1"
@@ -961,6 +1099,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bored_torso_1");
     }
     /** Registry: Animation animation.react_bottom_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bottom_1
     //% block="animation.react_bottom_1"
@@ -968,6 +1107,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bottom_1");
     }
     /** Registry: Animation animation.react_bottom_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bottom_2
     //% block="animation.react_bottom_2"
@@ -975,6 +1115,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bottom_2");
     }
     /** Registry: Animation animation.react_bottom_3. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_bottom_3
     //% block="animation.react_bottom_3"
@@ -982,6 +1123,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_bottom_3");
     }
     /** Registry: Animation animation.react_confirm_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_confirm_1
     //% block="animation.react_confirm_1"
@@ -989,6 +1131,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_confirm_1");
     }
     /** Registry: Animation animation.react_confirm_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_confirm_2
     //% block="animation.react_confirm_2"
@@ -996,6 +1139,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_confirm_2");
     }
     /** Registry: Animation animation.react_head_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_head_1
     //% block="animation.react_head_1"
@@ -1003,6 +1147,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_head_1");
     }
     /** Registry: Animation animation.react_head_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_head_2
     //% block="animation.react_head_2"
@@ -1010,6 +1155,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_head_2");
     }
     /** Registry: Animation animation.react_idle. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_idle
     //% block="animation.react_idle"
@@ -1017,6 +1163,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_idle");
     }
     /** Registry: Animation animation.react_offer_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_1
     //% block="animation.react_offer_1"
@@ -1024,6 +1171,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_1");
     }
     /** Registry: Animation animation.react_offer_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_2
     //% block="animation.react_offer_2"
@@ -1031,6 +1179,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_2");
     }
     /** Registry: Animation animation.react_offer_arm_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_arm_1
     //% block="animation.react_offer_arm_1"
@@ -1038,6 +1187,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_arm_1");
     }
     /** Registry: Animation animation.react_offer_arm_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_arm_2
     //% block="animation.react_offer_arm_2"
@@ -1045,6 +1195,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_arm_2");
     }
     /** Registry: Animation animation.react_offer_back_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_back_1
     //% block="animation.react_offer_back_1"
@@ -1052,6 +1203,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_back_1");
     }
     /** Registry: Animation animation.react_offer_back_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_back_2
     //% block="animation.react_offer_back_2"
@@ -1059,6 +1211,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_back_2");
     }
     /** Registry: Animation animation.react_offer_bottom_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_bottom_1
     //% block="animation.react_offer_bottom_1"
@@ -1066,6 +1219,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_bottom_1");
     }
     /** Registry: Animation animation.react_offer_bottom_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_bottom_2
     //% block="animation.react_offer_bottom_2"
@@ -1073,6 +1227,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_bottom_2");
     }
     /** Registry: Animation animation.react_offer_head_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_head_1
     //% block="animation.react_offer_head_1"
@@ -1080,6 +1235,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_head_1");
     }
     /** Registry: Animation animation.react_offer_head_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_head_2
     //% block="animation.react_offer_head_2"
@@ -1087,6 +1243,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_head_2");
     }
     /** Registry: Animation animation.react_offer_torso_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_torso_1
     //% block="animation.react_offer_torso_1"
@@ -1094,6 +1251,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_torso_1");
     }
     /** Registry: Animation animation.react_offer_torso_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_offer_torso_2
     //% block="animation.react_offer_torso_2"
@@ -1101,6 +1259,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_offer_torso_2");
     }
     /** Registry: Animation animation.react_torso_1. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_torso_1
     //% block="animation.react_torso_1"
@@ -1108,6 +1267,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_torso_1");
     }
     /** Registry: Animation animation.react_torso_2. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_react_torso_2
     //% block="animation.react_torso_2"
@@ -1115,6 +1275,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.react_torso_2");
     }
     /** Registry: Animation animation.drowned.attack.rotations. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:drowned, minecraft:frostbite. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_drowned_attack_rotations
     //% block="animation.drowned.attack.rotations"
@@ -1122,6 +1283,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.drowned.attack.rotations");
     }
     /** Registry: Animation animation.drowned.attack.rotations.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned" weight=50
     //% blockId=mcfunction_animation_reference_drowned_attack_rotations_v1_0
     //% block="animation.drowned.attack.rotations.v1.0"
@@ -1129,6 +1291,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.drowned.attack.rotations.v1.0");
     }
     /** Registry: Animation animation.drowned.swimming.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned" weight=50
     //% blockId=mcfunction_animation_reference_drowned_swimming_v1_0
     //% block="animation.drowned.swimming.v1.0"
@@ -1136,6 +1299,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.drowned.swimming.v1.0");
     }
     /** Registry: Animation animation.drowned.attack.baby_rotations. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned" weight=50
     //% blockId=mcfunction_animation_reference_drowned_attack_baby_rotations
     //% block="animation.drowned.attack.baby_rotations"
@@ -1143,6 +1307,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.drowned.attack.baby_rotations");
     }
     /** Registry: Animation animation.elytra.default. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_elytra_default
     //% block="animation.elytra.default"
@@ -1150,6 +1315,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.elytra.default");
     }
     /** Registry: Animation animation.elytra.gliding. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_elytra_gliding
     //% block="animation.elytra.gliding"
@@ -1157,6 +1323,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.elytra.gliding");
     }
     /** Registry: Animation animation.elytra.sneaking. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_elytra_sneaking
     //% block="animation.elytra.sneaking"
@@ -1164,6 +1331,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.elytra.sneaking");
     }
     /** Registry: Animation animation.elytra.sleeping. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_elytra_sleeping
     //% block="animation.elytra.sleeping"
@@ -1171,6 +1339,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.elytra.sleeping");
     }
     /** Registry: Animation animation.elytra.swimming. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_elytra_swimming
     //% block="animation.elytra.swimming"
@@ -1178,6 +1347,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.elytra.swimming");
     }
     /** Registry: Animation animation.ender_crystal.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ender_crystal. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Ender Crystal" weight=50
     //% blockId=mcfunction_animation_reference_ender_crystal_move
     //% block="animation.ender_crystal.move"
@@ -1185,6 +1355,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ender_crystal.move");
     }
     /** Registry: Animation animation.ender_dragon.setup. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon" weight=50
     //% blockId=mcfunction_animation_reference_ender_dragon_setup
     //% block="animation.ender_dragon.setup"
@@ -1192,6 +1363,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ender_dragon.setup");
     }
     /** Registry: Animation animation.ender_dragon.jaw_movement. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon" weight=50
     //% blockId=mcfunction_animation_reference_ender_dragon_jaw_movement
     //% block="animation.ender_dragon.jaw_movement"
@@ -1199,6 +1371,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ender_dragon.jaw_movement");
     }
     /** Registry: Animation animation.ender_dragon.neck_head_movement. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon" weight=50
     //% blockId=mcfunction_animation_reference_ender_dragon_neck_head_movement
     //% block="animation.ender_dragon.neck_head_movement"
@@ -1206,6 +1379,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ender_dragon.neck_head_movement");
     }
     /** Registry: Animation animation.ender_dragon.wings_limbs_movement. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon" weight=50
     //% blockId=mcfunction_animation_reference_ender_dragon_wings_limbs_movement
     //% block="animation.ender_dragon.wings_limbs_movement"
@@ -1213,6 +1387,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ender_dragon.wings_limbs_movement");
     }
     /** Registry: Animation animation.ender_dragon.tail_movement. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ender_dragon. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Ender Dragon" weight=50
     //% blockId=mcfunction_animation_reference_ender_dragon_tail_movement
     //% block="animation.ender_dragon.tail_movement"
@@ -1220,6 +1395,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ender_dragon.tail_movement");
     }
     /** Registry: Animation animation.enderman.arms_legs. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_reference_enderman_arms_legs
     //% block="animation.enderman.arms_legs"
@@ -1227,6 +1403,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.enderman.arms_legs");
     }
     /** Registry: Animation animation.enderman.base_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_reference_enderman_base_pose
     //% block="animation.enderman.base_pose"
@@ -1234,6 +1411,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.enderman.base_pose");
     }
     /** Registry: Animation animation.enderman.carrying. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_reference_enderman_carrying
     //% block="animation.enderman.carrying"
@@ -1241,6 +1419,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.enderman.carrying");
     }
     /** Registry: Animation animation.enderman.scary_face. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_reference_enderman_scary_face
     //% block="animation.enderman.scary_face"
@@ -1248,6 +1427,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.enderman.scary_face");
     }
     /** Registry: Animation animation.enderman.base_pose_v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_reference_enderman_base_pose_v1_0
     //% block="animation.enderman.base_pose_v1.0"
@@ -1255,6 +1435,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.enderman.base_pose_v1.0");
     }
     /** Registry: Animation animation.enderman.scary_face_v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_reference_enderman_scary_face_v1_0
     //% block="animation.enderman.scary_face_v1.0"
@@ -1262,6 +1443,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.enderman.scary_face_v1.0");
     }
     /** Registry: Animation animation.endermite.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:endermite. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Endermite" weight=50
     //% blockId=mcfunction_animation_reference_endermite_move
     //% block="animation.endermite.move"
@@ -1269,6 +1451,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.endermite.move");
     }
     /** Registry: Animation animation.evocation_fang.bite. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:evocation_fang. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Evocation Fang" weight=50
     //% blockId=mcfunction_animation_reference_evocation_fang_bite
     //% block="animation.evocation_fang.bite"
@@ -1276,6 +1459,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.evocation_fang.bite");
     }
     /** Registry: Animation animation.evoker.casting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager" weight=50
     //% blockId=mcfunction_animation_reference_evoker_casting
     //% block="animation.evoker.casting"
@@ -1283,6 +1467,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.evoker.casting");
     }
     /** Registry: Animation animation.evoker.casting.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager" weight=50
     //% blockId=mcfunction_animation_reference_evoker_casting_v1_0
     //% block="animation.evoker.casting.v1.0"
@@ -1290,6 +1475,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.evoker.casting.v1.0");
     }
     /** Registry: Animation animation.evoker.general. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager" weight=50
     //% blockId=mcfunction_animation_reference_evoker_general
     //% block="animation.evoker.general"
@@ -1297,6 +1483,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.evoker.general");
     }
     /** Registry: Animation animation.evoker.general.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager" weight=50
     //% blockId=mcfunction_animation_reference_evoker_general_v1_0
     //% block="animation.evoker.general.v1.0"
@@ -1304,6 +1491,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.evoker.general.v1.0");
     }
     /** Registry: Animation animation.evoker.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager" weight=50
     //% blockId=mcfunction_animation_reference_evoker_move
     //% block="animation.evoker.move"
@@ -1311,6 +1499,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.evoker.move");
     }
     /** Registry: Animation animation.fireworks_rocket.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fireworks_rocket. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Fireworks Rocket" weight=50
     //% blockId=mcfunction_animation_reference_fireworks_rocket_move
     //% block="animation.fireworks_rocket.move"
@@ -1318,6 +1507,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fireworks_rocket.move");
     }
     /** Registry: Animation animation.fox.crouch. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_crouch
     //% block="animation.fox.crouch"
@@ -1325,6 +1515,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.crouch");
     }
     /** Registry: Animation animation.fox.pounce. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_pounce
     //% block="animation.fox.pounce"
@@ -1332,6 +1523,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.pounce");
     }
     /** Registry: Animation animation.fox.setup. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_setup
     //% block="animation.fox.setup"
@@ -1339,6 +1531,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.setup");
     }
     /** Registry: Animation animation.fox.sit. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_sit
     //% block="animation.fox.sit"
@@ -1346,6 +1539,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.sit");
     }
     /** Registry: Animation animation.fox.sleep. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_sleep
     //% block="animation.fox.sleep"
@@ -1353,6 +1547,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.sleep");
     }
     /** Registry: Animation animation.fox.stuck. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_stuck
     //% block="animation.fox.stuck"
@@ -1360,6 +1555,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.stuck");
     }
     /** Registry: Animation animation.fox.wiggle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_wiggle
     //% block="animation.fox.wiggle"
@@ -1367,6 +1563,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.wiggle");
     }
     /** Registry: Animation animation.fox.baby_walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_baby_walk
     //% block="animation.fox.baby_walk"
@@ -1374,6 +1571,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.baby_walk");
     }
     /** Registry: Animation animation.fox.baby_pounce. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_baby_pounce
     //% block="animation.fox.baby_pounce"
@@ -1381,6 +1579,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.baby_pounce");
     }
     /** Registry: Animation animation.fox.baby_sit. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_baby_sit
     //% block="animation.fox.baby_sit"
@@ -1388,6 +1587,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.baby_sit");
     }
     /** Registry: Animation animation.fox.baby_sleep. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_baby_sleep
     //% block="animation.fox.baby_sleep"
@@ -1395,6 +1595,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.baby_sleep");
     }
     /** Registry: Animation animation.fox.baby_wiggle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_reference_fox_baby_wiggle
     //% block="animation.fox.baby_wiggle"
@@ -1402,6 +1603,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.fox.baby_wiggle");
     }
     /** Registry: Animation animation.frog.croak. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_reference_frog_croak
     //% block="animation.frog.croak"
@@ -1409,6 +1611,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.frog.croak");
     }
     /** Registry: Animation animation.frog.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_reference_frog_walk
     //% block="animation.frog.walk"
@@ -1416,6 +1619,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.frog.walk");
     }
     /** Registry: Animation animation.frog.jump. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_reference_frog_jump
     //% block="animation.frog.jump"
@@ -1423,6 +1627,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.frog.jump");
     }
     /** Registry: Animation animation.frog.tongue. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_reference_frog_tongue
     //% block="animation.frog.tongue"
@@ -1430,6 +1635,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.frog.tongue");
     }
     /** Registry: Animation animation.frog.swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_reference_frog_swim
     //% block="animation.frog.swim"
@@ -1437,6 +1643,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.frog.swim");
     }
     /** Registry: Animation animation.frog.idle.water. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_reference_frog_idle_water
     //% block="animation.frog.idle.water"
@@ -1444,6 +1651,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.frog.idle.water");
     }
     /** Registry: Animation animation.ghast.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Ghast" weight=50
     //% blockId=mcfunction_animation_reference_ghast_move
     //% block="animation.ghast.move"
@@ -1451,6 +1659,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ghast.move");
     }
     /** Registry: Animation animation.goat.baby_scaling. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_goat_baby_scaling
     //% block="animation.goat.baby_scaling"
@@ -1458,6 +1667,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.goat.baby_scaling");
     }
     /** Registry: Animation animation.goat.look_at_target. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat" weight=50
     //% blockId=mcfunction_animation_reference_goat_look_at_target
     //% block="animation.goat.look_at_target"
@@ -1465,6 +1675,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.goat.look_at_target");
     }
     /** Registry: Animation animation.goat.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat" weight=50
     //% blockId=mcfunction_animation_reference_goat_walk
     //% block="animation.goat.walk"
@@ -1472,6 +1683,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.goat.walk");
     }
     /** Registry: Animation animation.goat.attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat" weight=50
     //% blockId=mcfunction_animation_reference_goat_attack
     //% block="animation.goat.attack"
@@ -1479,6 +1691,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.goat.attack");
     }
     /** Registry: Animation animation.goat.ram_attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:goat. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Goat" weight=50
     //% blockId=mcfunction_animation_reference_goat_ram_attack
     //% block="animation.goat.ram_attack"
@@ -1486,6 +1699,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.goat.ram_attack");
     }
     /** Registry: Animation animation.guardian.move_eye. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:elder_guardian, minecraft:guardian. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_guardian_move_eye
     //% block="animation.guardian.move_eye"
@@ -1493,6 +1707,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.guardian.move_eye");
     }
     /** Registry: Animation animation.guardian.setup. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:elder_guardian, minecraft:guardian. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_guardian_setup
     //% block="animation.guardian.setup"
@@ -1500,6 +1715,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.guardian.setup");
     }
     /** Registry: Animation animation.guardian.spikes. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:elder_guardian, minecraft:guardian. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_guardian_spikes
     //% block="animation.guardian.spikes"
@@ -1507,6 +1723,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.guardian.spikes");
     }
     /** Registry: Animation animation.guardian.swim. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:elder_guardian, minecraft:guardian. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_guardian_swim
     //% block="animation.guardian.swim"
@@ -1514,6 +1731,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.guardian.swim");
     }
     /** Registry: Animation animation.guardian.move_eye.v1.0. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:elder_guardian, minecraft:guardian. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_guardian_move_eye_v1_0
     //% block="animation.guardian.move_eye.v1.0"
@@ -1521,6 +1739,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.guardian.move_eye.v1.0");
     }
     /** Registry: Animation animation.guardian.spikes.v1.0. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:elder_guardian, minecraft:guardian. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_guardian_spikes_v1_0
     //% block="animation.guardian.spikes.v1.0"
@@ -1528,6 +1747,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.guardian.spikes.v1.0");
     }
     /** Registry: Animation animation.happy_ghast.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast" weight=50
     //% blockId=mcfunction_animation_reference_happy_ghast_move
     //% block="animation.happy_ghast.move"
@@ -1535,6 +1755,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.happy_ghast.move");
     }
     /** Registry: Animation animation.happy_ghast.scale. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast" weight=50
     //% blockId=mcfunction_animation_reference_happy_ghast_scale
     //% block="animation.happy_ghast.scale"
@@ -1542,6 +1763,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.happy_ghast.scale");
     }
     /** Registry: Animation animation.hoglin.baby_scaling. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:hoglin, minecraft:zoglin. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_hoglin_baby_scaling
     //% block="animation.hoglin.baby_scaling"
@@ -1549,6 +1771,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.hoglin.baby_scaling");
     }
     /** Registry: Animation animation.hoglin.look_at_target. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:hoglin, minecraft:zoglin. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_hoglin_look_at_target
     //% block="animation.hoglin.look_at_target"
@@ -1556,6 +1779,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.hoglin.look_at_target");
     }
     /** Registry: Animation animation.hoglin.walk. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:hoglin, minecraft:zoglin. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_hoglin_walk
     //% block="animation.hoglin.walk"
@@ -1563,6 +1787,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.hoglin.walk");
     }
     /** Registry: Animation animation.hoglin.attack. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:hoglin, minecraft:zoglin. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_hoglin_attack
     //% block="animation.hoglin.attack"
@@ -1570,6 +1795,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.hoglin.attack");
     }
     /** Registry: Animation animation.horse.baby_transform. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_baby_transform
     //% block="animation.horse.baby_transform"
@@ -1577,6 +1803,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.baby_transform");
     }
     /** Registry: Animation animation.horse.eat. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_eat
     //% block="animation.horse.eat"
@@ -1584,6 +1811,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.eat");
     }
     /** Registry: Animation animation.horse.look_at_player. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_look_at_player
     //% block="animation.horse.look_at_player"
@@ -1591,6 +1819,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.look_at_player");
     }
     /** Registry: Animation animation.horse.mouth. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_mouth
     //% block="animation.horse.mouth"
@@ -1598,6 +1827,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.mouth");
     }
     /** Registry: Animation animation.horse.setup. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_setup
     //% block="animation.horse.setup"
@@ -1605,6 +1835,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.setup");
     }
     /** Registry: Animation animation.horse.shake_tail. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_shake_tail
     //% block="animation.horse.shake_tail"
@@ -1612,6 +1843,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.shake_tail");
     }
     /** Registry: Animation animation.horse.stand. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_stand
     //% block="animation.horse.stand"
@@ -1619,6 +1851,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.stand");
     }
     /** Registry: Animation animation.horse.walk. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_walk
     //% block="animation.horse.walk"
@@ -1626,6 +1859,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.walk");
     }
     /** Registry: Animation animation.horse.v2.baby_transform. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v2_baby_transform
     //% block="animation.horse.v2.baby_transform"
@@ -1633,6 +1867,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v2.baby_transform");
     }
     /** Registry: Animation animation.horse.v2.eat. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v2_eat
     //% block="animation.horse.v2.eat"
@@ -1640,6 +1875,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v2.eat");
     }
     /** Registry: Animation animation.horse.v2.setup. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v2_setup
     //% block="animation.horse.v2.setup"
@@ -1647,6 +1883,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v2.setup");
     }
     /** Registry: Animation animation.horse.v2.stand. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v2_stand
     //% block="animation.horse.v2.stand"
@@ -1654,6 +1891,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v2.stand");
     }
     /** Registry: Animation animation.horse.v2.tail. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v2_tail
     //% block="animation.horse.v2.tail"
@@ -1661,6 +1899,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v2.tail");
     }
     /** Registry: Animation animation.horse.v2.walk. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v2_walk
     //% block="animation.horse.v2.walk"
@@ -1668,6 +1907,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v2.walk");
     }
     /** Registry: Animation animation.horse.v3.baby_transform. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v3_baby_transform
     //% block="animation.horse.v3.baby_transform"
@@ -1675,6 +1915,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v3.baby_transform");
     }
     /** Registry: Animation animation.horse.v3.eat. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v3_eat
     //% block="animation.horse.v3.eat"
@@ -1682,6 +1923,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v3.eat");
     }
     /** Registry: Animation animation.horse.v3.look_at_player. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v3_look_at_player
     //% block="animation.horse.v3.look_at_player"
@@ -1689,6 +1931,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v3.look_at_player");
     }
     /** Registry: Animation animation.horse.v3.rear. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v3_rear
     //% block="animation.horse.v3.rear"
@@ -1696,6 +1939,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v3.rear");
     }
     /** Registry: Animation animation.horse.v3.tail. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v3_tail
     //% block="animation.horse.v3.tail"
@@ -1703,6 +1947,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v3.tail");
     }
     /** Registry: Animation animation.horse.v3.walk. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:donkey, minecraft:horse, minecraft:mule …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_horse_v3_walk
     //% block="animation.horse.v3.walk"
@@ -1710,6 +1955,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.horse.v3.walk");
     }
     /** Registry: Animation animation.humanoid.attack.rotations. Animation reference for PLAYANIMATION. Client entity references (14): minecraft:bogged, minecraft:enderman, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_attack_rotations
     //% block="animation.humanoid.attack.rotations"
@@ -1717,6 +1963,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.attack.rotations");
     }
     /** Registry: Animation animation.humanoid.base_pose. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:pillager, minecraft:player, minecraft:zombie_pigman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_base_pose
     //% block="animation.humanoid.base_pose"
@@ -1724,6 +1971,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.base_pose");
     }
     /** Registry: Animation animation.humanoid.big_head. Animation reference for PLAYANIMATION. Client entity references (8): minecraft:drowned, minecraft:husk, minecraft:piglin …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_big_head
     //% block="animation.humanoid.big_head"
@@ -1731,6 +1979,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.big_head");
     }
     /** Registry: Animation animation.humanoid.bob. Animation reference for PLAYANIMATION. Client entity references (17): minecraft:bogged, minecraft:drowned, minecraft:enderman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_bob
     //% block="animation.humanoid.bob"
@@ -1738,6 +1987,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.bob");
     }
     /** Registry: Animation animation.humanoid.bow_and_arrow. Animation reference for PLAYANIMATION. Client entity references (12): minecraft:bogged, minecraft:husk, minecraft:parched …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_bow_and_arrow
     //% block="animation.humanoid.bow_and_arrow"
@@ -1745,6 +1995,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.bow_and_arrow");
     }
     /** Registry: Animation animation.humanoid.brandish_spear. Animation reference for PLAYANIMATION. Client entity references (14): minecraft:bogged, minecraft:drowned, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_brandish_spear
     //% block="animation.humanoid.brandish_spear"
@@ -1752,6 +2003,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.brandish_spear");
     }
     /** Registry: Animation animation.humanoid.holding_spyglass. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_holding_spyglass
     //% block="animation.humanoid.holding_spyglass"
@@ -1759,6 +2011,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.holding_spyglass");
     }
     /** Registry: Animation animation.humanoid.tooting_goat_horn. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_tooting_goat_horn
     //% block="animation.humanoid.tooting_goat_horn"
@@ -1766,6 +2019,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.tooting_goat_horn");
     }
     /** Registry: Animation animation.humanoid.holding_brush. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_holding_brush
     //% block="animation.humanoid.holding_brush"
@@ -1773,6 +2027,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.holding_brush");
     }
     /** Registry: Animation animation.humanoid.brushing. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_brushing
     //% block="animation.humanoid.brushing"
@@ -1780,6 +2035,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.brushing");
     }
     /** Registry: Animation animation.humanoid.celebrating. Animation reference for PLAYANIMATION. Client entity references (3): minecraft:evocation_illager, minecraft:pillager, minecraft:vindicator. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_celebrating
     //% block="animation.humanoid.celebrating"
@@ -1787,6 +2043,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.celebrating");
     }
     /** Registry: Animation animation.humanoid.charging. Animation reference for PLAYANIMATION. Client entity references (14): minecraft:bogged, minecraft:drowned, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_charging
     //% block="animation.humanoid.charging"
@@ -1794,6 +2051,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.charging");
     }
     /** Registry: Animation animation.humanoid.damage_nearby_mobs. Animation reference for PLAYANIMATION. Client entity references (14): minecraft:bogged, minecraft:drowned, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_damage_nearby_mobs
     //% block="animation.humanoid.damage_nearby_mobs"
@@ -1801,6 +2059,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.damage_nearby_mobs");
     }
     /** Registry: Animation animation.humanoid.holding. Animation reference for PLAYANIMATION. Client entity references (14): minecraft:bogged, minecraft:drowned, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_holding
     //% block="animation.humanoid.holding"
@@ -1808,6 +2067,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.holding");
     }
     /** Registry: Animation animation.humanoid.look_at_target.default. Animation reference for PLAYANIMATION. Client entity references (19): minecraft:bogged, minecraft:drowned, minecraft:enderman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_look_at_target_default
     //% block="animation.humanoid.look_at_target.default"
@@ -1815,6 +2075,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.look_at_target.default");
     }
     /** Registry: Animation animation.humanoid.look_at_target.gliding. Animation reference for PLAYANIMATION. Client entity references (19): minecraft:bogged, minecraft:drowned, minecraft:enderman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_look_at_target_gliding
     //% block="animation.humanoid.look_at_target.gliding"
@@ -1822,6 +2083,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.look_at_target.gliding");
     }
     /** Registry: Animation animation.humanoid.look_at_target.swimming. Animation reference for PLAYANIMATION. Client entity references (19): minecraft:bogged, minecraft:drowned, minecraft:enderman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_look_at_target_swimming
     //% block="animation.humanoid.look_at_target.swimming"
@@ -1829,6 +2091,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.look_at_target.swimming");
     }
     /** Registry: Animation animation.humanoid.move. Animation reference for PLAYANIMATION. Client entity references (15): minecraft:bogged, minecraft:drowned, minecraft:enderman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_move
     //% block="animation.humanoid.move"
@@ -1836,6 +2099,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.move");
     }
     /** Registry: Animation animation.humanoid.riding.body. Animation reference for PLAYANIMATION. Client entity references (17): minecraft:bogged, minecraft:drowned, minecraft:evocation_illager …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_riding_body
     //% block="animation.humanoid.riding.body"
@@ -1843,6 +2107,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.riding.body");
     }
     /** Registry: Animation animation.humanoid.riding.arms. Animation reference for PLAYANIMATION. Client entity references (16): minecraft:bogged, minecraft:drowned, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_riding_arms
     //% block="animation.humanoid.riding.arms"
@@ -1850,6 +2115,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.riding.arms");
     }
     /** Registry: Animation animation.humanoid.riding.legs. Animation reference for PLAYANIMATION. Client entity references (17): minecraft:bogged, minecraft:drowned, minecraft:evocation_illager …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_riding_legs
     //% block="animation.humanoid.riding.legs"
@@ -1857,6 +2123,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.riding.legs");
     }
     /** Registry: Animation animation.humanoid.sneaking. Animation reference for PLAYANIMATION. Client entity references (12): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_sneaking
     //% block="animation.humanoid.sneaking"
@@ -1864,6 +2131,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.sneaking");
     }
     /** Registry: Animation animation.humanoid.swimming. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:vex, minecraft:zombie_pigman. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_swimming
     //% block="animation.humanoid.swimming"
@@ -1871,6 +2139,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.swimming");
     }
     /** Registry: Animation animation.humanoid.use_item_progress. Animation reference for PLAYANIMATION. Client entity references (14): minecraft:bogged, minecraft:drowned, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_use_item_progress
     //% block="animation.humanoid.use_item_progress"
@@ -1878,6 +2147,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.use_item_progress");
     }
     /** Registry: Animation animation.humanoid.melee_spear_hold. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:piglin, minecraft:player. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_melee_spear_hold
     //% block="animation.humanoid.melee_spear_hold"
@@ -1885,6 +2155,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.melee_spear_hold");
     }
     /** Registry: Animation animation.zombie.melee_spear_hold. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:frostbite, minecraft:husk, minecraft:zombie …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_zombie_melee_spear_hold
     //% block="animation.zombie.melee_spear_hold"
@@ -1892,6 +2163,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.zombie.melee_spear_hold");
     }
     /** Registry: Animation animation.humanoid.melee_spear_use. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:piglin, minecraft:player. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_melee_spear_use
     //% block="animation.humanoid.melee_spear_use"
@@ -1899,6 +2171,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.melee_spear_use");
     }
     /** Registry: Animation animation.zombie.melee_spear_use. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:frostbite, minecraft:husk, minecraft:zombie …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_zombie_melee_spear_use
     //% block="animation.zombie.melee_spear_use"
@@ -1906,6 +2179,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.zombie.melee_spear_use");
     }
     /** Registry: Animation animation.iron_golem.attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem" weight=50
     //% blockId=mcfunction_animation_reference_iron_golem_attack
     //% block="animation.iron_golem.attack"
@@ -1913,6 +2187,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.iron_golem.attack");
     }
     /** Registry: Animation animation.iron_golem.flower. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem" weight=50
     //% blockId=mcfunction_animation_reference_iron_golem_flower
     //% block="animation.iron_golem.flower"
@@ -1920,6 +2195,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.iron_golem.flower");
     }
     /** Registry: Animation animation.iron_golem.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem" weight=50
     //% blockId=mcfunction_animation_reference_iron_golem_move
     //% block="animation.iron_golem.move"
@@ -1927,6 +2203,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.iron_golem.move");
     }
     /** Registry: Animation animation.iron_golem.move_to_target. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem" weight=50
     //% blockId=mcfunction_animation_reference_iron_golem_move_to_target
     //% block="animation.iron_golem.move_to_target"
@@ -1934,6 +2211,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.iron_golem.move_to_target");
     }
     /** Registry: Animation animation.iron_golem.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem" weight=50
     //% blockId=mcfunction_animation_reference_iron_golem_walk
     //% block="animation.iron_golem.walk"
@@ -1941,6 +2219,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.iron_golem.walk");
     }
     /** Registry: Animation animation.iron_golem.walk_to_target. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem" weight=50
     //% blockId=mcfunction_animation_reference_iron_golem_walk_to_target
     //% block="animation.iron_golem.walk_to_target"
@@ -1948,6 +2227,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.iron_golem.walk_to_target");
     }
     /** Registry: Animation animation.llama_spit.setup. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:llama_spit. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Llama Spit" weight=50
     //% blockId=mcfunction_animation_reference_llama_spit_setup
     //% block="animation.llama_spit.setup"
@@ -1955,6 +2235,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.llama_spit.setup");
     }
     /** Registry: Animation animation.llama.baby_transform. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:llama, minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_llama_baby_transform
     //% block="animation.llama.baby_transform"
@@ -1962,6 +2243,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.llama.baby_transform");
     }
     /** Registry: Animation animation.llama.baby_transform.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama" weight=50
     //% blockId=mcfunction_animation_reference_llama_baby_transform_v1_0
     //% block="animation.llama.baby_transform.v1.0"
@@ -1969,6 +2251,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.llama.baby_transform.v1.0");
     }
     /** Registry: Animation animation.llama.setup. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:llama, minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_llama_setup
     //% block="animation.llama.setup"
@@ -1976,6 +2259,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.llama.setup");
     }
     /** Registry: Animation animation.llama.setup.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama" weight=50
     //% blockId=mcfunction_animation_reference_llama_setup_v1_0
     //% block="animation.llama.setup.v1.0"
@@ -1983,6 +2267,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.llama.setup.v1.0");
     }
     /** Registry: Animation animation.common.look_at_target. Animation reference for PLAYANIMATION. Client entity references (36): minecraft:agent, minecraft:axolotl, minecraft:blaze …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_common_look_at_target
     //% block="animation.common.look_at_target"
@@ -1990,6 +2275,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.common.look_at_target");
     }
     /** Registry: Animation animation.magma_cube.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:magma_cube. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Magma Cube" weight=50
     //% blockId=mcfunction_animation_reference_magma_cube_move
     //% block="animation.magma_cube.move"
@@ -1997,6 +2283,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.magma_cube.move");
     }
     /** Registry: Animation animation.minecart.move. Animation reference for PLAYANIMATION. Client entity references (4): minecraft:chest_minecart, minecraft:command_block_minecart, minecraft:hopper_minecart …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_minecart_move
     //% block="animation.minecart.move"
@@ -2004,6 +2291,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.minecart.move");
     }
     /** Registry: Animation animation.minecart.move.v1.0. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:chest_minecart, minecraft:command_block_minecart, minecraft:hopper_minecart …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_minecart_move_v1_0
     //% block="animation.minecart.move.v1.0"
@@ -2011,6 +2299,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.minecart.move.v1.0");
     }
     /** Registry: Animation animation.mooshroom.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom" weight=50
     //% blockId=mcfunction_animation_reference_mooshroom_baby_transform
     //% block="animation.mooshroom.baby_transform"
@@ -2018,6 +2307,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.mooshroom.baby_transform");
     }
     /** Registry: Animation animation.mooshroom.setup. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom" weight=50
     //% blockId=mcfunction_animation_reference_mooshroom_setup
     //% block="animation.mooshroom.setup"
@@ -2025,6 +2315,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.mooshroom.setup");
     }
     /** Registry: Animation animation.mooshroom.setup.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom" weight=50
     //% blockId=mcfunction_animation_reference_mooshroom_setup_v1_0
     //% block="animation.mooshroom.setup.v1.0"
@@ -2032,6 +2323,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.mooshroom.setup.v1.0");
     }
     /** Registry: Animation animation.nautilus.breathe. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:nautilus, minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_nautilus_breathe
     //% block="animation.nautilus.breathe"
@@ -2039,6 +2331,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.nautilus.breathe");
     }
     /** Registry: Animation animation.nautilus.swim. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:nautilus, minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_nautilus_swim
     //% block="animation.nautilus.swim"
@@ -2046,6 +2339,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.nautilus.swim");
     }
     /** Registry: Animation animation.nautilus.dashing. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:nautilus, minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_nautilus_dashing
     //% block="animation.nautilus.dashing"
@@ -2053,6 +2347,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.nautilus.dashing");
     }
     /** Registry: Animation animation.nautilus.look_at_target. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:nautilus, minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_nautilus_look_at_target
     //% block="animation.nautilus.look_at_target"
@@ -2060,6 +2355,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.nautilus.look_at_target");
     }
     /** Registry: Animation animation.npc.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:npc. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Npc" weight=50
     //% blockId=mcfunction_animation_reference_npc_baby_transform
     //% block="animation.npc.baby_transform"
@@ -2067,6 +2363,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.npc.baby_transform");
     }
     /** Registry: Animation animation.npc.general. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:npc. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Npc" weight=50
     //% blockId=mcfunction_animation_reference_npc_general
     //% block="animation.npc.general"
@@ -2074,6 +2371,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.npc.general");
     }
     /** Registry: Animation animation.npc.get_in_bed. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_npc_get_in_bed
     //% block="animation.npc.get_in_bed"
@@ -2081,6 +2379,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.npc.get_in_bed");
     }
     /** Registry: Animation animation.npc.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:npc. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Npc" weight=50
     //% blockId=mcfunction_animation_reference_npc_move
     //% block="animation.npc.move"
@@ -2088,6 +2387,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.npc.move");
     }
     /** Registry: Animation animation.npc.raise_arms. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_npc_raise_arms
     //% block="animation.npc.raise_arms"
@@ -2095,6 +2395,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.npc.raise_arms");
     }
     /** Registry: Animation animation.ocelot.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_baby_transform
     //% block="animation.ocelot.baby_transform"
@@ -2102,6 +2403,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot.baby_transform");
     }
     /** Registry: Animation animation.ocelot.sit. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_sit
     //% block="animation.ocelot.sit"
@@ -2109,6 +2411,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot.sit");
     }
     /** Registry: Animation animation.ocelot.sneak. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_sneak
     //% block="animation.ocelot.sneak"
@@ -2116,6 +2419,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot.sneak");
     }
     /** Registry: Animation animation.ocelot.sprint. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_sprint
     //% block="animation.ocelot.sprint"
@@ -2123,6 +2427,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot.sprint");
     }
     /** Registry: Animation animation.ocelot.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_walk
     //% block="animation.ocelot.walk"
@@ -2130,6 +2435,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot.walk");
     }
     /** Registry: Animation animation.ocelot_v1.0.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_v1_0_baby_transform
     //% block="animation.ocelot_v1.0.baby_transform"
@@ -2137,6 +2443,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot_v1.0.baby_transform");
     }
     /** Registry: Animation animation.ocelot_v1.0.setup. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_v1_0_setup
     //% block="animation.ocelot_v1.0.setup"
@@ -2144,6 +2451,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot_v1.0.setup");
     }
     /** Registry: Animation animation.ocelot_v1.0.sit. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_v1_0_sit
     //% block="animation.ocelot_v1.0.sit"
@@ -2151,6 +2459,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot_v1.0.sit");
     }
     /** Registry: Animation animation.ocelot_v1.0.sneak. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_v1_0_sneak
     //% block="animation.ocelot_v1.0.sneak"
@@ -2158,6 +2467,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot_v1.0.sneak");
     }
     /** Registry: Animation animation.ocelot_v1.0.sprint. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_v1_0_sprint
     //% block="animation.ocelot_v1.0.sprint"
@@ -2165,6 +2475,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot_v1.0.sprint");
     }
     /** Registry: Animation animation.ocelot_v1.0.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_reference_ocelot_v1_0_walk
     //% block="animation.ocelot_v1.0.walk"
@@ -2172,6 +2483,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ocelot_v1.0.walk");
     }
     /** Registry: Animation animation.panda.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_baby_transform
     //% block="animation.panda.baby_transform"
@@ -2179,6 +2491,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.baby_transform");
     }
     /** Registry: Animation animation.panda.lying. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_lying
     //% block="animation.panda.lying"
@@ -2186,6 +2499,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.lying");
     }
     /** Registry: Animation animation.panda.baby_lying. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_baby_lying
     //% block="animation.panda.baby_lying"
@@ -2193,6 +2507,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.baby_lying");
     }
     /** Registry: Animation animation.panda.rolling. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_rolling
     //% block="animation.panda.rolling"
@@ -2200,6 +2515,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.rolling");
     }
     /** Registry: Animation animation.panda.baby_rolling. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_baby_rolling
     //% block="animation.panda.baby_rolling"
@@ -2207,6 +2523,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.baby_rolling");
     }
     /** Registry: Animation animation.panda.sitting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_sitting
     //% block="animation.panda.sitting"
@@ -2214,6 +2531,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.sitting");
     }
     /** Registry: Animation animation.panda.baby_sitting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_baby_sitting
     //% block="animation.panda.baby_sitting"
@@ -2221,6 +2539,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.baby_sitting");
     }
     /** Registry: Animation animation.panda.sneezing. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_sneezing
     //% block="animation.panda.sneezing"
@@ -2228,6 +2547,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.sneezing");
     }
     /** Registry: Animation animation.panda.unhappy. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_reference_panda_unhappy
     //% block="animation.panda.unhappy"
@@ -2235,6 +2555,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.panda.unhappy");
     }
     /** Registry: Animation animation.parrot.base. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot" weight=50
     //% blockId=mcfunction_animation_reference_parrot_base
     //% block="animation.parrot.base"
@@ -2242,6 +2563,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.parrot.base");
     }
     /** Registry: Animation animation.parrot.dance. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot" weight=50
     //% blockId=mcfunction_animation_reference_parrot_dance
     //% block="animation.parrot.dance"
@@ -2249,6 +2571,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.parrot.dance");
     }
     /** Registry: Animation animation.parrot.flying. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot" weight=50
     //% blockId=mcfunction_animation_reference_parrot_flying
     //% block="animation.parrot.flying"
@@ -2256,6 +2579,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.parrot.flying");
     }
     /** Registry: Animation animation.parrot.moving. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot" weight=50
     //% blockId=mcfunction_animation_reference_parrot_moving
     //% block="animation.parrot.moving"
@@ -2263,6 +2587,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.parrot.moving");
     }
     /** Registry: Animation animation.parrot.sitting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot" weight=50
     //% blockId=mcfunction_animation_reference_parrot_sitting
     //% block="animation.parrot.sitting"
@@ -2270,6 +2595,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.parrot.sitting");
     }
     /** Registry: Animation animation.parrot.standing. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot" weight=50
     //% blockId=mcfunction_animation_reference_parrot_standing
     //% block="animation.parrot.standing"
@@ -2277,6 +2603,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.parrot.standing");
     }
     /** Registry: Animation animation.phantom.base_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:phantom. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Phantom" weight=50
     //% blockId=mcfunction_animation_reference_phantom_base_pose
     //% block="animation.phantom.base_pose"
@@ -2284,6 +2611,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.phantom.base_pose");
     }
     /** Registry: Animation animation.phantom.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:phantom. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Phantom" weight=50
     //% blockId=mcfunction_animation_reference_phantom_move
     //% block="animation.phantom.move"
@@ -2291,6 +2619,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.phantom.move");
     }
     /** Registry: Animation animation.pig.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig" weight=50
     //% blockId=mcfunction_animation_reference_pig_baby_transform
     //% block="animation.pig.baby_transform"
@@ -2298,6 +2627,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.pig.baby_transform");
     }
     /** Registry: Animation animation.pig.setup. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig" weight=50
     //% blockId=mcfunction_animation_reference_pig_setup
     //% block="animation.pig.setup"
@@ -2305,6 +2635,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.pig.setup");
     }
     /** Registry: Animation animation.pig.setup.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:pig. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Pig" weight=50
     //% blockId=mcfunction_animation_reference_pig_setup_v1_0
     //% block="animation.pig.setup.v1.0"
@@ -2312,6 +2643,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.pig.setup.v1.0");
     }
     /** Registry: Animation animation.piglin.crossbow.charge. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:piglin, minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_piglin_crossbow_charge
     //% block="animation.piglin.crossbow.charge"
@@ -2319,6 +2651,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.piglin.crossbow.charge");
     }
     /** Registry: Animation animation.piglin.crossbow.hold. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:piglin, minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_piglin_crossbow_hold
     //% block="animation.piglin.crossbow.hold"
@@ -2326,6 +2659,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.piglin.crossbow.hold");
     }
     /** Registry: Animation animation.piglin.sword.attack. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:piglin, minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_piglin_sword_attack
     //% block="animation.piglin.sword.attack"
@@ -2333,6 +2667,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.piglin.sword.attack");
     }
     /** Registry: Animation animation.piglin.hand.attack. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:piglin, minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_piglin_hand_attack
     //% block="animation.piglin.hand.attack"
@@ -2340,6 +2675,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.piglin.hand.attack");
     }
     /** Registry: Animation animation.piglin.move. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:piglin, minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_piglin_move
     //% block="animation.piglin.move"
@@ -2347,6 +2683,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.piglin.move");
     }
     /** Registry: Animation animation.piglin.admire. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin" weight=50
     //% blockId=mcfunction_animation_reference_piglin_admire
     //% block="animation.piglin.admire"
@@ -2354,6 +2691,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.piglin.admire");
     }
     /** Registry: Animation animation.piglin.celebrate_hunt. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin" weight=50
     //% blockId=mcfunction_animation_reference_piglin_celebrate_hunt
     //% block="animation.piglin.celebrate_hunt"
@@ -2361,6 +2699,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.piglin.celebrate_hunt");
     }
     /** Registry: Animation animation.piglin.celebrate_hunt_special. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:piglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Piglin" weight=50
     //% blockId=mcfunction_animation_reference_piglin_celebrate_hunt_special
     //% block="animation.piglin.celebrate_hunt_special"
@@ -2368,6 +2707,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.piglin.celebrate_hunt_special");
     }
     /** Registry: Animation animation.pillager.crossbow.charge. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager" weight=50
     //% blockId=mcfunction_animation_reference_pillager_crossbow_charge
     //% block="animation.pillager.crossbow.charge"
@@ -2375,6 +2715,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.pillager.crossbow.charge");
     }
     /** Registry: Animation animation.pillager.crossbow.hold. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager" weight=50
     //% blockId=mcfunction_animation_reference_pillager_crossbow_hold
     //% block="animation.pillager.crossbow.hold"
@@ -2382,6 +2723,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.pillager.crossbow.hold");
     }
     /** Registry: Animation animation.player.first_person.attack_rotation. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_attack_rotation
     //% block="animation.player.first_person.attack_rotation"
@@ -2389,6 +2731,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.attack_rotation");
     }
     /** Registry: Animation animation.player.first_person.attack_rotation_item. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_attack_rotation_item
     //% block="animation.player.first_person.attack_rotation_item"
@@ -2396,6 +2739,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.attack_rotation_item");
     }
     /** Registry: Animation animation.player.first_person.base_pose. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_base_pose
     //% block="animation.player.first_person.base_pose"
@@ -2403,6 +2747,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.base_pose");
     }
     /** Registry: Animation animation.player.first_person.crossbow_equipped. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_crossbow_equipped
     //% block="animation.player.first_person.crossbow_equipped"
@@ -2410,6 +2755,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.crossbow_equipped");
     }
     /** Registry: Animation animation.player.first_person.crossbow_hold. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_crossbow_hold
     //% block="animation.player.first_person.crossbow_hold"
@@ -2417,6 +2763,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.crossbow_hold");
     }
     /** Registry: Animation animation.player.first_person.melee_spear_hold. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_melee_spear_hold
     //% block="animation.player.first_person.melee_spear_hold"
@@ -2424,6 +2771,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.melee_spear_hold");
     }
     /** Registry: Animation animation.player.first_person.melee_spear_use. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_melee_spear_use
     //% block="animation.player.first_person.melee_spear_use"
@@ -2431,6 +2779,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.melee_spear_use");
     }
     /** Registry: Animation animation.player.first_person.melee_spear_attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_melee_spear_attack
     //% block="animation.player.first_person.melee_spear_attack"
@@ -2438,6 +2787,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.melee_spear_attack");
     }
     /** Registry: Animation animation.player.first_person.breathing_bob. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_breathing_bob
     //% block="animation.player.first_person.breathing_bob"
@@ -2445,6 +2795,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.breathing_bob");
     }
     /** Registry: Animation animation.player.first_person.empty_hand. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_empty_hand
     //% block="animation.player.first_person.empty_hand"
@@ -2452,6 +2803,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.empty_hand");
     }
     /** Registry: Animation animation.player.first_person.map_hold. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_map_hold
     //% block="animation.player.first_person.map_hold"
@@ -2459,6 +2811,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.map_hold");
     }
     /** Registry: Animation animation.player.first_person.map_hold_attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_map_hold_attack
     //% block="animation.player.first_person.map_hold_attack"
@@ -2466,6 +2819,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.map_hold_attack");
     }
     /** Registry: Animation animation.player.first_person.map_hold_main_hand. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_map_hold_main_hand
     //% block="animation.player.first_person.map_hold_main_hand"
@@ -2473,6 +2827,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.map_hold_main_hand");
     }
     /** Registry: Animation animation.player.first_person.map_hold_off_hand. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_map_hold_off_hand
     //% block="animation.player.first_person.map_hold_off_hand"
@@ -2480,6 +2835,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.map_hold_off_hand");
     }
     /** Registry: Animation animation.player.first_person.swap_item. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_swap_item
     //% block="animation.player.first_person.swap_item"
@@ -2487,6 +2843,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.swap_item");
     }
     /** Registry: Animation animation.player.first_person.shield_block. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_shield_block
     //% block="animation.player.first_person.shield_block"
@@ -2494,6 +2851,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.shield_block");
     }
     /** Registry: Animation animation.player.first_person.vr_attack_rotation. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_vr_attack_rotation
     //% block="animation.player.first_person.vr_attack_rotation"
@@ -2501,6 +2859,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.vr_attack_rotation");
     }
     /** Registry: Animation animation.player.first_person.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_first_person_walk
     //% block="animation.player.first_person.walk"
@@ -2508,6 +2867,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.first_person.walk");
     }
     /** Registry: Animation animation.player.attack.positions. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_attack_positions
     //% block="animation.player.attack.positions"
@@ -2515,6 +2875,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.attack.positions");
     }
     /** Registry: Animation animation.player.attack.rotations. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_attack_rotations
     //% block="animation.player.attack.rotations"
@@ -2522,6 +2883,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.attack.rotations");
     }
     /** Registry: Animation animation.player.base_pose.upside_down. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_base_pose_upside_down
     //% block="animation.player.base_pose.upside_down"
@@ -2529,6 +2891,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.base_pose.upside_down");
     }
     /** Registry: Animation animation.player.bob. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_bob
     //% block="animation.player.bob"
@@ -2536,6 +2899,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.bob");
     }
     /** Registry: Animation animation.player.bob.stationary. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_bob_stationary
     //% block="animation.player.bob.stationary"
@@ -2543,6 +2907,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.bob.stationary");
     }
     /** Registry: Animation animation.player.bow_equipped. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_bow_equipped
     //% block="animation.player.bow_equipped"
@@ -2550,6 +2915,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.bow_equipped");
     }
     /** Registry: Animation animation.player.cape. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_cape
     //% block="animation.player.cape"
@@ -2557,6 +2923,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.cape");
     }
     /** Registry: Animation animation.player.crossbow_equipped. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_crossbow_equipped
     //% block="animation.player.crossbow_equipped"
@@ -2564,6 +2931,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.crossbow_equipped");
     }
     /** Registry: Animation animation.player.crossbow_hold. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_crossbow_hold
     //% block="animation.player.crossbow_hold"
@@ -2571,6 +2939,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.crossbow_hold");
     }
     /** Registry: Animation animation.player.melee_spear_attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_melee_spear_attack
     //% block="animation.player.melee_spear_attack"
@@ -2578,6 +2947,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.melee_spear_attack");
     }
     /** Registry: Animation animation.player.glide. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_glide
     //% block="animation.player.glide"
@@ -2585,6 +2955,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.glide");
     }
     /** Registry: Animation animation.player.holding. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_holding
     //% block="animation.player.holding"
@@ -2592,6 +2963,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.holding");
     }
     /** Registry: Animation animation.player.holding_heavy_core. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_holding_heavy_core
     //% block="animation.player.holding_heavy_core"
@@ -2599,6 +2971,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.holding_heavy_core");
     }
     /** Registry: Animation animation.player.holding.zombie. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_holding_zombie
     //% block="animation.player.holding.zombie"
@@ -2606,6 +2979,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.holding.zombie");
     }
     /** Registry: Animation animation.player.look_at_target.inverted. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_look_at_target_inverted
     //% block="animation.player.look_at_target.inverted"
@@ -2613,6 +2987,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.look_at_target.inverted");
     }
     /** Registry: Animation animation.player.look_at_target.ui. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_look_at_target_ui
     //% block="animation.player.look_at_target.ui"
@@ -2620,6 +2995,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.look_at_target.ui");
     }
     /** Registry: Animation animation.player.move.arms. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_move_arms
     //% block="animation.player.move.arms"
@@ -2627,6 +3003,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.arms");
     }
     /** Registry: Animation animation.player.move.arms.single. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_move_arms_single
     //% block="animation.player.move.arms.single"
@@ -2634,6 +3011,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.arms.single");
     }
     /** Registry: Animation animation.player.move.arms.stationary. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_move_arms_stationary
     //% block="animation.player.move.arms.stationary"
@@ -2641,6 +3019,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.arms.stationary");
     }
     /** Registry: Animation animation.player.move.arms.statue_of_liberty. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_move_arms_statue_of_liberty
     //% block="animation.player.move.arms.statue_of_liberty"
@@ -2648,6 +3027,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.arms.statue_of_liberty");
     }
     /** Registry: Animation animation.player.move.arms.zombie. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_move_arms_zombie
     //% block="animation.player.move.arms.zombie"
@@ -2655,6 +3035,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.arms.zombie");
     }
     /** Registry: Animation animation.player.move.legs. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_move_legs
     //% block="animation.player.move.legs"
@@ -2662,6 +3043,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.legs");
     }
     /** Registry: Animation animation.player.move.legs.inverted. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_move_legs_inverted
     //% block="animation.player.move.legs.inverted"
@@ -2669,6 +3051,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.legs.inverted");
     }
     /** Registry: Animation animation.player.move.legs.single. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_move_legs_single
     //% block="animation.player.move.legs.single"
@@ -2676,6 +3059,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.legs.single");
     }
     /** Registry: Animation animation.player.move.legs.stationary. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_move_legs_stationary
     //% block="animation.player.move.legs.stationary"
@@ -2683,6 +3067,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.move.legs.stationary");
     }
     /** Registry: Animation animation.player.riding.root. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_riding_root
     //% block="animation.player.riding.root"
@@ -2690,6 +3075,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.riding.root");
     }
     /** Registry: Animation animation.player.riding.arms. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_riding_arms
     //% block="animation.player.riding.arms"
@@ -2697,6 +3083,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.riding.arms");
     }
     /** Registry: Animation animation.player.riding.arms.zombie. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_riding_arms_zombie
     //% block="animation.player.riding.arms.zombie"
@@ -2704,6 +3091,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.riding.arms.zombie");
     }
     /** Registry: Animation animation.player.riding.legs. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_riding_legs
     //% block="animation.player.riding.legs"
@@ -2711,6 +3099,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.riding.legs");
     }
     /** Registry: Animation animation.player.shield_block_main_hand. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_shield_block_main_hand
     //% block="animation.player.shield_block_main_hand"
@@ -2718,6 +3107,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.shield_block_main_hand");
     }
     /** Registry: Animation animation.player.shield_block_off_hand. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_shield_block_off_hand
     //% block="animation.player.shield_block_off_hand"
@@ -2725,6 +3115,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.shield_block_off_hand");
     }
     /** Registry: Animation animation.player.sleeping. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_sleeping
     //% block="animation.player.sleeping"
@@ -2732,6 +3123,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.sleeping");
     }
     /** Registry: Animation animation.player.sneaking. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_sneaking
     //% block="animation.player.sneaking"
@@ -2739,6 +3131,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.sneaking");
     }
     /** Registry: Animation animation.player.sneaking.inverted. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_sneaking_inverted
     //% block="animation.player.sneaking.inverted"
@@ -2746,6 +3139,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.sneaking.inverted");
     }
     /** Registry: Animation animation.player.swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_swim
     //% block="animation.player.swim"
@@ -2753,6 +3147,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.swim");
     }
     /** Registry: Animation animation.player.swim.no_right_arm. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_swim_no_right_arm
     //% block="animation.player.swim.no_right_arm"
@@ -2760,6 +3155,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.swim.no_right_arm");
     }
     /** Registry: Animation animation.player.swim.legs. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_swim_legs
     //% block="animation.player.swim.legs"
@@ -2767,6 +3163,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.swim.legs");
     }
     /** Registry: Animation animation.player.swim.legs.single. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_swim_legs_single
     //% block="animation.player.swim.legs.single"
@@ -2774,6 +3171,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.swim.legs.single");
     }
     /** Registry: Animation animation.player.swim.legs.stationary. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_player_swim_legs_stationary
     //% block="animation.player.swim.legs.stationary"
@@ -2781,6 +3179,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.swim.legs.stationary");
     }
     /** Registry: Animation animation.player.crawl. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_crawl
     //% block="animation.player.crawl"
@@ -2788,6 +3187,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.crawl");
     }
     /** Registry: Animation animation.player.crawl.no_right_arm. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_crawl_no_right_arm
     //% block="animation.player.crawl.no_right_arm"
@@ -2795,6 +3195,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.crawl.no_right_arm");
     }
     /** Registry: Animation animation.player.crawl.legs. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_reference_player_crawl_legs
     //% block="animation.player.crawl.legs"
@@ -2802,6 +3203,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.player.crawl.legs");
     }
     /** Registry: Animation animation.polarbear.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear" weight=50
     //% blockId=mcfunction_animation_reference_polarbear_baby_transform
     //% block="animation.polarbear.baby_transform"
@@ -2809,6 +3211,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.polarbear.baby_transform");
     }
     /** Registry: Animation animation.polarbear.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear" weight=50
     //% blockId=mcfunction_animation_reference_polarbear_move
     //% block="animation.polarbear.move"
@@ -2816,6 +3219,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.polarbear.move");
     }
     /** Registry: Animation animation.pufferfish.flop. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish" weight=50
     //% blockId=mcfunction_animation_reference_pufferfish_flop
     //% block="animation.pufferfish.flop"
@@ -2823,6 +3227,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.pufferfish.flop");
     }
     /** Registry: Animation animation.pufferfish.swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:pufferfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Pufferfish" weight=50
     //% blockId=mcfunction_animation_reference_pufferfish_swim
     //% block="animation.pufferfish.swim"
@@ -2830,6 +3235,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.pufferfish.swim");
     }
     /** Registry: Animation animation.quadruped.walk. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:cow, minecraft:fox, minecraft:llama …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_quadruped_walk
     //% block="animation.quadruped.walk"
@@ -2837,6 +3243,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.quadruped.walk");
     }
     /** Registry: Animation animation.rabbit.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit" weight=50
     //% blockId=mcfunction_animation_reference_rabbit_baby_transform
     //% block="animation.rabbit.baby_transform"
@@ -2844,6 +3251,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.rabbit.baby_transform");
     }
     /** Registry: Animation animation.rabbit.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit" weight=50
     //% blockId=mcfunction_animation_reference_rabbit_move
     //% block="animation.rabbit.move"
@@ -2851,6 +3259,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.rabbit.move");
     }
     /** Registry: Animation animation.rabbit.move.v2. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit" weight=50
     //% blockId=mcfunction_animation_reference_rabbit_move_v2
     //% block="animation.rabbit.move.v2"
@@ -2858,6 +3267,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.rabbit.move.v2");
     }
     /** Registry: Animation animation.rabbit.move.baby. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit" weight=50
     //% blockId=mcfunction_animation_reference_rabbit_move_baby
     //% block="animation.rabbit.move.baby"
@@ -2865,6 +3275,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.rabbit.move.baby");
     }
     /** Registry: Animation animation.rabbit.idle_head_tilt. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit" weight=50
     //% blockId=mcfunction_animation_reference_rabbit_idle_head_tilt
     //% block="animation.rabbit.idle_head_tilt"
@@ -2872,6 +3283,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.rabbit.idle_head_tilt");
     }
     /** Registry: Animation animation.ravager.biting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager" weight=50
     //% blockId=mcfunction_animation_reference_ravager_biting
     //% block="animation.ravager.biting"
@@ -2879,6 +3291,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ravager.biting");
     }
     /** Registry: Animation animation.ravager.idle_mouth. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager" weight=50
     //% blockId=mcfunction_animation_reference_ravager_idle_mouth
     //% block="animation.ravager.idle_mouth"
@@ -2886,6 +3299,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ravager.idle_mouth");
     }
     /** Registry: Animation animation.ravager.roaring. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager" weight=50
     //% blockId=mcfunction_animation_reference_ravager_roaring
     //% block="animation.ravager.roaring"
@@ -2893,6 +3307,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ravager.roaring");
     }
     /** Registry: Animation animation.ravager.stunned. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager" weight=50
     //% blockId=mcfunction_animation_reference_ravager_stunned
     //% block="animation.ravager.stunned"
@@ -2900,6 +3315,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ravager.stunned");
     }
     /** Registry: Animation animation.ravager.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager" weight=50
     //% blockId=mcfunction_animation_reference_ravager_walk
     //% block="animation.ravager.walk"
@@ -2907,6 +3323,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.ravager.walk");
     }
     /** Registry: Animation animation.salmon.flop. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:salmon. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Salmon" weight=50
     //% blockId=mcfunction_animation_reference_salmon_flop
     //% block="animation.salmon.flop"
@@ -2914,6 +3331,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.salmon.flop");
     }
     /** Registry: Animation animation.salmon.swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:salmon. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Salmon" weight=50
     //% blockId=mcfunction_animation_reference_salmon_swim
     //% block="animation.salmon.swim"
@@ -2921,6 +3339,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.salmon.swim");
     }
     /** Registry: Animation animation.sheep.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep" weight=50
     //% blockId=mcfunction_animation_reference_sheep_baby_transform
     //% block="animation.sheep.baby_transform"
@@ -2928,6 +3347,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sheep.baby_transform");
     }
     /** Registry: Animation animation.sheep.grazing.v2. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep" weight=50
     //% blockId=mcfunction_animation_reference_sheep_grazing_v2
     //% block="animation.sheep.grazing.v2"
@@ -2935,6 +3355,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sheep.grazing.v2");
     }
     /** Registry: Animation animation.sheep.setup.v2. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep" weight=50
     //% blockId=mcfunction_animation_reference_sheep_setup_v2
     //% block="animation.sheep.setup.v2"
@@ -2942,6 +3363,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sheep.setup.v2");
     }
     /** Registry: Animation animation.shield.wield_main_hand_first_person. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_shield_wield_main_hand_first_person
     //% block="animation.shield.wield_main_hand_first_person"
@@ -2949,6 +3371,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shield.wield_main_hand_first_person");
     }
     /** Registry: Animation animation.shield.wield_off_hand_first_person. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_shield_wield_off_hand_first_person
     //% block="animation.shield.wield_off_hand_first_person"
@@ -2956,6 +3379,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shield.wield_off_hand_first_person");
     }
     /** Registry: Animation animation.shield.wield_main_hand_first_person_blocking. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_shield_wield_main_hand_first_person_blocking
     //% block="animation.shield.wield_main_hand_first_person_blocking"
@@ -2963,6 +3387,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shield.wield_main_hand_first_person_blocking");
     }
     /** Registry: Animation animation.shield.wield_off_hand_first_person_blocking. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_shield_wield_off_hand_first_person_blocking
     //% block="animation.shield.wield_off_hand_first_person_blocking"
@@ -2970,6 +3395,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shield.wield_off_hand_first_person_blocking");
     }
     /** Registry: Animation animation.shield.wield_third_person. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_shield_wield_third_person
     //% block="animation.shield.wield_third_person"
@@ -2977,6 +3403,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shield.wield_third_person");
     }
     /** Registry: Animation animation.shulker_bullet.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:shulker_bullet. Check Education version support. */
+    //% subcategory="Projectiles and Effects"
     //% group="Shulker Bullet" weight=50
     //% blockId=mcfunction_animation_reference_shulker_bullet_move
     //% block="animation.shulker_bullet.move"
@@ -2984,6 +3411,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shulker_bullet.move");
     }
     /** Registry: Animation animation.shulker.facing. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker" weight=50
     //% blockId=mcfunction_animation_reference_shulker_facing
     //% block="animation.shulker.facing"
@@ -2991,6 +3419,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shulker.facing");
     }
     /** Registry: Animation animation.shulker.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker" weight=50
     //% blockId=mcfunction_animation_reference_shulker_move
     //% block="animation.shulker.move"
@@ -2998,6 +3427,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shulker.move");
     }
     /** Registry: Animation animation.shulker.facing.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker" weight=50
     //% blockId=mcfunction_animation_reference_shulker_facing_v1_0
     //% block="animation.shulker.facing.v1.0"
@@ -3005,6 +3435,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shulker.facing.v1.0");
     }
     /** Registry: Animation animation.shulker.move.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker" weight=50
     //% blockId=mcfunction_animation_reference_shulker_move_v1_0
     //% block="animation.shulker.move.v1.0"
@@ -3012,6 +3443,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.shulker.move.v1.0");
     }
     /** Registry: Animation animation.silverfish.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:silverfish. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Silverfish" weight=50
     //% blockId=mcfunction_animation_reference_silverfish_move
     //% block="animation.silverfish.move"
@@ -3019,6 +3451,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.silverfish.move");
     }
     /** Registry: Animation animation.skeleton.attack. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:bogged, minecraft:parched, minecraft:player …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_skeleton_attack
     //% block="animation.skeleton.attack"
@@ -3026,6 +3459,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.skeleton.attack");
     }
     /** Registry: Animation animation.humanoid.attack.rotations.v1.0. Animation reference for PLAYANIMATION. Client entity references (8): minecraft:husk, minecraft:skeleton, minecraft:stray …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_attack_rotations_v1_0
     //% block="animation.humanoid.attack.rotations.v1.0"
@@ -3033,6 +3467,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.attack.rotations.v1.0");
     }
     /** Registry: Animation animation.humanoid.base_pose.v1.0. Animation reference for PLAYANIMATION. Client entity references (10): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_base_pose_v1_0
     //% block="animation.humanoid.base_pose.v1.0"
@@ -3040,6 +3475,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.base_pose.v1.0");
     }
     /** Registry: Animation animation.humanoid.big_head.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_big_head_v1_0
     //% block="animation.humanoid.big_head.v1.0"
@@ -3047,6 +3483,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.big_head.v1.0");
     }
     /** Registry: Animation animation.humanoid.bob.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_bob_v1_0
     //% block="animation.humanoid.bob.v1.0"
@@ -3054,6 +3491,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.bob.v1.0");
     }
     /** Registry: Animation animation.humanoid.bow_and_arrow.v1.0. Animation reference for PLAYANIMATION. Client entity references (8): minecraft:husk, minecraft:skeleton, minecraft:stray …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_bow_and_arrow_v1_0
     //% block="animation.humanoid.bow_and_arrow.v1.0"
@@ -3061,6 +3499,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.bow_and_arrow.v1.0");
     }
     /** Registry: Animation animation.humanoid.brandish_spear.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_brandish_spear_v1_0
     //% block="animation.humanoid.brandish_spear.v1.0"
@@ -3068,6 +3507,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.brandish_spear.v1.0");
     }
     /** Registry: Animation animation.humanoid.charging.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_charging_v1_0
     //% block="animation.humanoid.charging.v1.0"
@@ -3075,6 +3515,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.charging.v1.0");
     }
     /** Registry: Animation animation.humanoid.damage_nearby_mobs.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_damage_nearby_mobs_v1_0
     //% block="animation.humanoid.damage_nearby_mobs.v1.0"
@@ -3082,6 +3523,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.damage_nearby_mobs.v1.0");
     }
     /** Registry: Animation animation.humanoid.holding.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_holding_v1_0
     //% block="animation.humanoid.holding.v1.0"
@@ -3089,6 +3531,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.holding.v1.0");
     }
     /** Registry: Animation animation.humanoid.look_at_target.default.v1.0. Animation reference for PLAYANIMATION. Client entity references (11): minecraft:drowned, minecraft:evocation_illager, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_look_at_target_default_v1_0
     //% block="animation.humanoid.look_at_target.default.v1.0"
@@ -3096,6 +3539,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.look_at_target.default.v1.0");
     }
     /** Registry: Animation animation.humanoid.look_at_target.gliding.v1.0. Animation reference for PLAYANIMATION. Client entity references (10): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_look_at_target_gliding_v1_0
     //% block="animation.humanoid.look_at_target.gliding.v1.0"
@@ -3103,6 +3547,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.look_at_target.gliding.v1.0");
     }
     /** Registry: Animation animation.humanoid.look_at_target.swimming.v1.0. Animation reference for PLAYANIMATION. Client entity references (10): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_look_at_target_swimming_v1_0
     //% block="animation.humanoid.look_at_target.swimming.v1.0"
@@ -3110,6 +3555,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.look_at_target.swimming.v1.0");
     }
     /** Registry: Animation animation.humanoid.move.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_move_v1_0
     //% block="animation.humanoid.move.v1.0"
@@ -3117,6 +3563,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.move.v1.0");
     }
     /** Registry: Animation animation.humanoid.riding.arms.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_riding_arms_v1_0
     //% block="animation.humanoid.riding.arms.v1.0"
@@ -3124,6 +3571,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.riding.arms.v1.0");
     }
     /** Registry: Animation animation.humanoid.riding.legs.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_riding_legs_v1_0
     //% block="animation.humanoid.riding.legs.v1.0"
@@ -3131,6 +3579,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.riding.legs.v1.0");
     }
     /** Registry: Animation animation.humanoid.sneaking.v1.0. Animation reference for PLAYANIMATION. Client entity references (8): minecraft:husk, minecraft:skeleton, minecraft:stray …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_sneaking_v1_0
     //% block="animation.humanoid.sneaking.v1.0"
@@ -3138,6 +3587,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.sneaking.v1.0");
     }
     /** Registry: Animation animation.humanoid.swimming.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:husk, minecraft:skeleton, minecraft:stray …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_swimming_v1_0
     //% block="animation.humanoid.swimming.v1.0"
@@ -3145,6 +3595,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.swimming.v1.0");
     }
     /** Registry: Animation animation.humanoid.use_item_progress.v1.0. Animation reference for PLAYANIMATION. Client entity references (9): minecraft:drowned, minecraft:husk, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_humanoid_use_item_progress_v1_0
     //% block="animation.humanoid.use_item_progress.v1.0"
@@ -3152,6 +3603,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.humanoid.use_item_progress.v1.0");
     }
     /** Registry: Animation animation.skeleton.attack.v1.0. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Skeleton" weight=50
     //% blockId=mcfunction_animation_reference_skeleton_attack_v1_0
     //% block="animation.skeleton.attack.v1.0"
@@ -3159,6 +3611,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.skeleton.attack.v1.0");
     }
     /** Registry: Animation animation.sniffer.baby_transform. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_reference_sniffer_baby_transform
     //% block="animation.sniffer.baby_transform"
@@ -3166,6 +3619,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sniffer.baby_transform");
     }
     /** Registry: Animation animation.sniffer.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_reference_sniffer_walk
     //% block="animation.sniffer.walk"
@@ -3173,6 +3627,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sniffer.walk");
     }
     /** Registry: Animation animation.sniffer.sniffsniff. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_reference_sniffer_sniffsniff
     //% block="animation.sniffer.sniffsniff"
@@ -3180,6 +3635,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sniffer.sniffsniff");
     }
     /** Registry: Animation animation.sniffer.longsniff. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_reference_sniffer_longsniff
     //% block="animation.sniffer.longsniff"
@@ -3187,6 +3643,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sniffer.longsniff");
     }
     /** Registry: Animation animation.sniffer.search. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_reference_sniffer_search
     //% block="animation.sniffer.search"
@@ -3194,6 +3651,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sniffer.search");
     }
     /** Registry: Animation animation.sniffer.dig. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_reference_sniffer_dig
     //% block="animation.sniffer.dig"
@@ -3201,6 +3659,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sniffer.dig");
     }
     /** Registry: Animation animation.sniffer.stand_up. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_reference_sniffer_stand_up
     //% block="animation.sniffer.stand_up"
@@ -3208,6 +3667,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sniffer.stand_up");
     }
     /** Registry: Animation animation.sniffer.feeling_happy. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_reference_sniffer_feeling_happy
     //% block="animation.sniffer.feeling_happy"
@@ -3215,6 +3675,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sniffer.feeling_happy");
     }
     /** Registry: Animation animation.snowgolem.move.v1.8. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:snow_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Snow Golem" weight=50
     //% blockId=mcfunction_animation_reference_snowgolem_move_v1_8
     //% block="animation.snowgolem.move.v1.8"
@@ -3222,6 +3683,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.snowgolem.move.v1.8");
     }
     /** Registry: Animation animation.snowgolem.arms. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:snow_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Snow Golem" weight=50
     //% blockId=mcfunction_animation_reference_snowgolem_arms
     //% block="animation.snowgolem.arms"
@@ -3229,6 +3691,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.snowgolem.arms");
     }
     /** Registry: Animation animation.snowgolem.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:snow_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Snow Golem" weight=50
     //% blockId=mcfunction_animation_reference_snowgolem_move
     //% block="animation.snowgolem.move"
@@ -3236,6 +3699,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.snowgolem.move");
     }
     /** Registry: Animation animation.spear.held_first_person. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_spear_held_first_person
     //% block="animation.spear.held_first_person"
@@ -3243,6 +3707,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.spear.held_first_person");
     }
     /** Registry: Animation animation.spear.held_third_person. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_spear_held_third_person
     //% block="animation.spear.held_third_person"
@@ -3250,6 +3715,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.spear.held_third_person");
     }
     /** Registry: Animation animation.spear.hit. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_spear_hit
     //% block="animation.spear.hit"
@@ -3257,6 +3723,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.spear.hit");
     }
     /** Registry: Animation animation.spider.default_leg_pose. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:cave_spider, minecraft:spider. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_spider_default_leg_pose
     //% block="animation.spider.default_leg_pose"
@@ -3264,6 +3731,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.spider.default_leg_pose");
     }
     /** Registry: Animation animation.spider.look_at_target. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:cave_spider, minecraft:spider. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_spider_look_at_target
     //% block="animation.spider.look_at_target"
@@ -3271,6 +3739,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.spider.look_at_target");
     }
     /** Registry: Animation animation.spider.walk. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:cave_spider, minecraft:spider. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_spider_walk
     //% block="animation.spider.walk"
@@ -3278,6 +3747,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.spider.walk");
     }
     /** Registry: Animation animation.spyglass.holding. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_spyglass_holding
     //% block="animation.spyglass.holding"
@@ -3285,6 +3755,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.spyglass.holding");
     }
     /** Registry: Animation animation.spyglass.scoping. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_spyglass_scoping
     //% block="animation.spyglass.scoping"
@@ -3292,6 +3763,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.spyglass.scoping");
     }
     /** Registry: Animation animation.squid.move. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:glow_squid, minecraft:squid. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_squid_move
     //% block="animation.squid.move"
@@ -3299,6 +3771,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.squid.move");
     }
     /** Registry: Animation animation.squid.rotate. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:glow_squid, minecraft:squid. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_squid_rotate
     //% block="animation.squid.rotate"
@@ -3306,6 +3779,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.squid.rotate");
     }
     /** Registry: Animation animation.strider.look_at_target.default. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider" weight=50
     //% blockId=mcfunction_animation_reference_strider_look_at_target_default
     //% block="animation.strider.look_at_target.default"
@@ -3313,6 +3787,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.strider.look_at_target.default");
     }
     /** Registry: Animation animation.strider.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider" weight=50
     //% blockId=mcfunction_animation_reference_strider_walk
     //% block="animation.strider.walk"
@@ -3320,6 +3795,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.strider.walk");
     }
     /** Registry: Animation animation.strider.bristle_flow. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider" weight=50
     //% blockId=mcfunction_animation_reference_strider_bristle_flow
     //% block="animation.strider.bristle_flow"
@@ -3327,6 +3803,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.strider.bristle_flow");
     }
     /** Registry: Animation animation.strider.baby.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider" weight=50
     //% blockId=mcfunction_animation_reference_strider_baby_walk
     //% block="animation.strider.baby.walk"
@@ -3334,6 +3811,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.strider.baby.walk");
     }
     /** Registry: Animation animation.strider.baby.bristle_flow. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:strider. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Strider" weight=50
     //% blockId=mcfunction_animation_reference_strider_baby_bristle_flow
     //% block="animation.strider.baby.bristle_flow"
@@ -3341,6 +3819,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.strider.baby.bristle_flow");
     }
     /** Registry: Animation animation.sulfur_cube.swelling. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube" weight=50
     //% blockId=mcfunction_animation_reference_sulfur_cube_swelling
     //% block="animation.sulfur_cube.swelling"
@@ -3348,6 +3827,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sulfur_cube.swelling");
     }
     /** Registry: Animation animation.sulfur_cube.offset. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube" weight=50
     //% blockId=mcfunction_animation_reference_sulfur_cube_offset
     //% block="animation.sulfur_cube.offset"
@@ -3355,6 +3835,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.sulfur_cube.offset");
     }
     /** Registry: Animation animation.tadpole.swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:tadpole. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Tadpole" weight=50
     //% blockId=mcfunction_animation_reference_tadpole_swim
     //% block="animation.tadpole.swim"
@@ -3362,6 +3843,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.tadpole.swim");
     }
     /** Registry: Animation animation.trident.wield_first_person. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_trident_wield_first_person
     //% block="animation.trident.wield_first_person"
@@ -3369,6 +3851,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.trident.wield_first_person");
     }
     /** Registry: Animation animation.trident.wield_first_person_raise. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_trident_wield_first_person_raise
     //% block="animation.trident.wield_first_person_raise"
@@ -3376,6 +3859,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.trident.wield_first_person_raise");
     }
     /** Registry: Animation animation.trident.wield_first_person_raise_shake. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_trident_wield_first_person_raise_shake
     //% block="animation.trident.wield_first_person_raise_shake"
@@ -3383,6 +3867,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.trident.wield_first_person_raise_shake");
     }
     /** Registry: Animation animation.trident.wield_first_person_riptide. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_trident_wield_first_person_riptide
     //% block="animation.trident.wield_first_person_riptide"
@@ -3390,6 +3875,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.trident.wield_first_person_riptide");
     }
     /** Registry: Animation animation.trident.wield_third_person. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_trident_wield_third_person
     //% block="animation.trident.wield_third_person"
@@ -3397,6 +3883,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.trident.wield_third_person");
     }
     /** Registry: Animation animation.trident.wield_third_person_raise. Animation reference for PLAYANIMATION. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_reference_trident_wield_third_person_raise
     //% block="animation.trident.wield_third_person_raise"
@@ -3404,6 +3891,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.trident.wield_third_person_raise");
     }
     /** Registry: Animation animation.tripod_camera.neutral. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:tripod_camera. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Tripod Camera" weight=50
     //% blockId=mcfunction_animation_reference_tripod_camera_neutral
     //% block="animation.tripod_camera.neutral"
@@ -3411,6 +3899,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.tripod_camera.neutral");
     }
     /** Registry: Animation animation.tropicalfish.flop. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish" weight=50
     //% blockId=mcfunction_animation_reference_tropicalfish_flop
     //% block="animation.tropicalfish.flop"
@@ -3418,6 +3907,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.tropicalfish.flop");
     }
     /** Registry: Animation animation.tropicalfish.swim. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:tropicalfish. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Tropicalfish" weight=50
     //% blockId=mcfunction_animation_reference_tropicalfish_swim
     //% block="animation.tropicalfish.swim"
@@ -3425,6 +3915,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.tropicalfish.swim");
     }
     /** Registry: Animation animation.turtle.general. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle" weight=50
     //% blockId=mcfunction_animation_reference_turtle_general
     //% block="animation.turtle.general"
@@ -3432,6 +3923,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.turtle.general");
     }
     /** Registry: Animation animation.turtle.ground_move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle" weight=50
     //% blockId=mcfunction_animation_reference_turtle_ground_move
     //% block="animation.turtle.ground_move"
@@ -3439,6 +3931,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.turtle.ground_move");
     }
     /** Registry: Animation animation.turtle.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle" weight=50
     //% blockId=mcfunction_animation_reference_turtle_move
     //% block="animation.turtle.move"
@@ -3446,6 +3939,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.turtle.move");
     }
     /** Registry: Animation animation.turtle.baby_move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle" weight=50
     //% blockId=mcfunction_animation_reference_turtle_baby_move
     //% block="animation.turtle.baby_move"
@@ -3453,6 +3947,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.turtle.baby_move");
     }
     /** Registry: Animation animation.vex.idle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:vex. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vex" weight=50
     //% blockId=mcfunction_animation_reference_vex_idle
     //% block="animation.vex.idle"
@@ -3460,6 +3955,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.vex.idle");
     }
     /** Registry: Animation animation.vex.charge. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:vex. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vex" weight=50
     //% blockId=mcfunction_animation_reference_vex_charge
     //% block="animation.vex.charge"
@@ -3467,6 +3963,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.vex.charge");
     }
     /** Registry: Animation animation.villager.baby_transform. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:villager, minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_villager_baby_transform
     //% block="animation.villager.baby_transform"
@@ -3474,6 +3971,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.villager.baby_transform");
     }
     /** Registry: Animation animation.villager.general. Animation reference for PLAYANIMATION. Client entity references (4): minecraft:villager, minecraft:villager_v2, minecraft:wandering_trader …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_villager_general
     //% block="animation.villager.general"
@@ -3481,6 +3979,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.villager.general");
     }
     /** Registry: Animation animation.villager.general.v1.0. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:villager, minecraft:witch. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_villager_general_v1_0
     //% block="animation.villager.general.v1.0"
@@ -3488,6 +3987,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.villager.general.v1.0");
     }
     /** Registry: Animation animation.villager.get_in_bed. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2" weight=50
     //% blockId=mcfunction_animation_reference_villager_get_in_bed
     //% block="animation.villager.get_in_bed"
@@ -3495,6 +3995,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.villager.get_in_bed");
     }
     /** Registry: Animation animation.villager.move. Animation reference for PLAYANIMATION. Client entity references (5): minecraft:evocation_illager, minecraft:villager, minecraft:villager_v2 …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_villager_move
     //% block="animation.villager.move"
@@ -3502,6 +4003,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.villager.move");
     }
     /** Registry: Animation animation.villager.raise_arms. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:villager_v2, minecraft:wandering_trader. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_villager_raise_arms
     //% block="animation.villager.raise_arms"
@@ -3509,6 +4011,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.villager.raise_arms");
     }
     /** Registry: Animation animation.vindicator.attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator" weight=50
     //% blockId=mcfunction_animation_reference_vindicator_attack
     //% block="animation.vindicator.attack"
@@ -3516,6 +4019,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.vindicator.attack");
     }
     /** Registry: Animation animation.vindicator.hand_attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator" weight=50
     //% blockId=mcfunction_animation_reference_vindicator_hand_attack
     //% block="animation.vindicator.hand_attack"
@@ -3523,6 +4027,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.vindicator.hand_attack");
     }
     /** Registry: Animation animation.vindicator.base. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator" weight=50
     //% blockId=mcfunction_animation_reference_vindicator_base
     //% block="animation.vindicator.base"
@@ -3530,6 +4035,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.vindicator.base");
     }
     /** Registry: Animation animation.vindicator.riding.arms. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator" weight=50
     //% blockId=mcfunction_animation_reference_vindicator_riding_arms
     //% block="animation.vindicator.riding.arms"
@@ -3537,6 +4043,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.vindicator.riding.arms");
     }
     /** Registry: Animation animation.vindicator.riding.legs. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator" weight=50
     //% blockId=mcfunction_animation_reference_vindicator_riding_legs
     //% block="animation.vindicator.riding.legs"
@@ -3544,6 +4051,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.vindicator.riding.legs");
     }
     /** Registry: Animation animation.vindicator.walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator" weight=50
     //% blockId=mcfunction_animation_reference_vindicator_walk
     //% block="animation.vindicator.walk"
@@ -3551,6 +4059,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.vindicator.walk");
     }
     /** Registry: Animation animation.warden.look_at_target.default. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_look_at_target_default
     //% block="animation.warden.look_at_target.default"
@@ -3558,6 +4067,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.look_at_target.default");
     }
     /** Registry: Animation animation.warden.shiver. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_shiver
     //% block="animation.warden.shiver"
@@ -3565,6 +4075,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.shiver");
     }
     /** Registry: Animation animation.warden.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_move
     //% block="animation.warden.move"
@@ -3572,6 +4083,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.move");
     }
     /** Registry: Animation animation.warden.emerge. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_emerge
     //% block="animation.warden.emerge"
@@ -3579,6 +4091,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.emerge");
     }
     /** Registry: Animation animation.warden.dig. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_dig
     //% block="animation.warden.dig"
@@ -3586,6 +4099,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.dig");
     }
     /** Registry: Animation animation.warden.roar. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_roar
     //% block="animation.warden.roar"
@@ -3593,6 +4107,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.roar");
     }
     /** Registry: Animation animation.warden.sniff. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_sniff
     //% block="animation.warden.sniff"
@@ -3600,6 +4115,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.sniff");
     }
     /** Registry: Animation animation.warden.bob. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_bob
     //% block="animation.warden.bob"
@@ -3607,6 +4123,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.bob");
     }
     /** Registry: Animation animation.warden.attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_attack
     //% block="animation.warden.attack"
@@ -3614,6 +4131,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.attack");
     }
     /** Registry: Animation animation.warden.sonic_boom. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_reference_warden_sonic_boom
     //% block="animation.warden.sonic_boom"
@@ -3621,6 +4139,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.warden.sonic_boom");
     }
     /** Registry: Animation animation.wind_charge.rotate. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:breeze_wind_charge_projectile, minecraft:wind_charge_projectile. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_wind_charge_rotate
     //% block="animation.wind_charge.rotate"
@@ -3628,6 +4147,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wind_charge.rotate");
     }
     /** Registry: Animation animation.witch.general. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:witch. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Witch" weight=50
     //% blockId=mcfunction_animation_reference_witch_general
     //% block="animation.witch.general"
@@ -3635,6 +4155,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.witch.general");
     }
     /** Registry: Animation animation.wither_boss.look_at_target. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wither. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Wither" weight=50
     //% blockId=mcfunction_animation_reference_wither_boss_look_at_target
     //% block="animation.wither_boss.look_at_target"
@@ -3642,6 +4163,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wither_boss.look_at_target");
     }
     /** Registry: Animation animation.wither_boss.move. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wither. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Wither" weight=50
     //% blockId=mcfunction_animation_reference_wither_boss_move
     //% block="animation.wither_boss.move"
@@ -3649,6 +4171,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wither_boss.move");
     }
     /** Registry: Animation animation.wither_boss.scale. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wither. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Wither" weight=50
     //% blockId=mcfunction_animation_reference_wither_boss_scale
     //% block="animation.wither_boss.scale"
@@ -3656,6 +4179,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wither_boss.scale");
     }
     /** Registry: Animation animation.wither_skeleton.attack. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wither_skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Wither Skeleton" weight=50
     //% blockId=mcfunction_animation_reference_wither_skeleton_attack
     //% block="animation.wither_skeleton.attack"
@@ -3663,6 +4187,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wither_skeleton.attack");
     }
     /** Registry: Animation animation.wither_skull.move. Animation reference for PLAYANIMATION. Client entity references (2): minecraft:wither_skull, minecraft:wither_skull_dangerous. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_wither_skull_move
     //% block="animation.wither_skull.move"
@@ -3670,6 +4195,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wither_skull.move");
     }
     /** Registry: Animation animation.wolf.angry. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_angry
     //% block="animation.wolf.angry"
@@ -3677,6 +4203,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.angry");
     }
     /** Registry: Animation animation.wolf.baby_scaling. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_baby_scaling
     //% block="animation.wolf.baby_scaling"
@@ -3684,6 +4211,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.baby_scaling");
     }
     /** Registry: Animation animation.wolf.head_rot_z. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_head_rot_z
     //% block="animation.wolf.head_rot_z"
@@ -3691,6 +4219,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.head_rot_z");
     }
     /** Registry: Animation animation.wolf.leg_default. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_leg_default
     //% block="animation.wolf.leg_default"
@@ -3698,6 +4227,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.leg_default");
     }
     /** Registry: Animation animation.wolf.setup. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_setup
     //% block="animation.wolf.setup"
@@ -3705,6 +4235,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.setup");
     }
     /** Registry: Animation animation.wolf.shaking. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_shaking
     //% block="animation.wolf.shaking"
@@ -3712,6 +4243,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.shaking");
     }
     /** Registry: Animation animation.wolf.sitting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_sitting
     //% block="animation.wolf.sitting"
@@ -3719,6 +4251,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.sitting");
     }
     /** Registry: Animation animation.wolf.baby_sitting. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_baby_sitting
     //% block="animation.wolf.baby_sitting"
@@ -3726,6 +4259,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.baby_sitting");
     }
     /** Registry: Animation animation.wolf.tail_default. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_reference_wolf_tail_default
     //% block="animation.wolf.tail_default"
@@ -3733,6 +4267,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.wolf.tail_default");
     }
     /** Registry: Animation animation.zombie.attack_bare_hand. Animation reference for PLAYANIMATION. Client entity references (7): minecraft:drowned, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_zombie_attack_bare_hand
     //% block="animation.zombie.attack_bare_hand"
@@ -3740,6 +4275,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.zombie.attack_bare_hand");
     }
     /** Registry: Animation animation.zombie.swimming. Animation reference for PLAYANIMATION. Client entity references (11): minecraft:bogged, minecraft:drowned, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_zombie_swimming
     //% block="animation.zombie.swimming"
@@ -3747,6 +4283,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.zombie.swimming");
     }
     /** Registry: Animation animation.zombie.baby_attack_bare_hand. Animation reference for PLAYANIMATION. Client entity references (7): minecraft:drowned, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_reference_zombie_baby_attack_bare_hand
     //% block="animation.zombie.baby_attack_bare_hand"
@@ -3754,6 +4291,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.zombie.baby_attack_bare_hand");
     }
     /** Registry: Animation animation.cat.baby_sneak. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_baby_sneak
     //% block="animation.cat.baby_sneak"
@@ -3761,6 +4299,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.baby_sneak");
     }
     /** Registry: Animation animation.cat.baby_sprint. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_baby_sprint
     //% block="animation.cat.baby_sprint"
@@ -3768,6 +4307,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.baby_sprint");
     }
     /** Registry: Animation animation.cat.baby_walk. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=50
     //% blockId=mcfunction_animation_reference_cat_baby_walk
     //% block="animation.cat.baby_walk"
@@ -3775,6 +4315,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.cat.baby_walk");
     }
     /** Registry: Animation animation.frostbite.arms_idle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite" weight=50
     //% blockId=mcfunction_animation_reference_frostbite_arms_idle
     //% block="animation.frostbite.arms_idle"
@@ -3782,6 +4323,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.frostbite.arms_idle");
     }
     /** Registry: Animation animation.frostbite.baby_arms_idle. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite" weight=50
     //% blockId=mcfunction_animation_reference_frostbite_baby_arms_idle
     //% block="animation.frostbite.baby_arms_idle"
@@ -3789,6 +4331,7 @@ namespace MCFunctionAnimationLibrary {
         return new AnimationValue("animation.frostbite.baby_arms_idle");
     }
     /** Registry: Animation animation.sheep.baby_grazing. Animation reference for PLAYANIMATION. Client entity references (1): minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep" weight=50
     //% blockId=mcfunction_animation_reference_sheep_baby_grazing
     //% block="animation.sheep.baby_grazing"
@@ -4882,8 +5425,10 @@ namespace MCFunctionAnimationLibrary {
 
 /** Separate MakeCode category for official animation controllers. */
 //% groups='["Direct Input","Creeper","Agent","Allay","Armadillo","Armor Stand","Axolotl","Bat","Bee","Blaze","Breeze","Camel Husk","Camel","Cat","Copper Golem","Creaking","Dolphin","Drowned","Enderman","Endermite","Evocation Illager","Fox","Frog","Ghast","Happy Ghast","Hoglin","Iron Golem","Llama","Magma Cube","Mooshroom","Ocelot","Panda","Parrot","Player","Phantom","Pillager","Polar Bear","Rabbit","Ravager","Sheep","Shulker","Silverfish","Sniffer","Snow Golem","Sulfur Cube","Tadpole","Tripod Camera","Turtle","Vex","Villager V2","Villager","Vindicator","Warden","Witch","Wither","Wither Skeleton","Wolf","Frostbite","Shared / Common","Unmapped"]'
+//% subcategories='["Farm Animals","Pets and Wildlife","Aquatic Creatures","Aquatic Monsters","Friendly and Utility Entities","Undead Monsters","Raid and Village Monsters","Nether and End Creatures","Other Monsters","Bosses and Warden","Players Villagers and NPCs","Vehicles and Transport","Projectiles and Effects","Education and Utility Objects","Other Entities","Shared Entities","Unmapped References"]'
 namespace MCFunctionAnimationControllerLibrary {
     /** Registry: Animation controller controller.animation.creeper.swelling. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper" weight=90
     //% blockId=mcfunction_animation_controller_library_creeper_swelling
     //% block="controller.animation.creeper.swelling"
@@ -4891,6 +5436,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.creeper.swelling");
     }
     /** Registry: Animation controller controller.animation.agent.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:agent. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Agent" weight=89
     //% blockId=mcfunction_animation_controller_library_agent_move
     //% block="controller.animation.agent.move"
@@ -4898,6 +5444,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.agent.move");
     }
     /** Registry: Animation controller controller.animation.allay.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=88
     //% blockId=mcfunction_animation_controller_library_allay_general
     //% block="controller.animation.allay.general"
@@ -4905,6 +5452,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.allay.general");
     }
     /** Registry: Animation controller controller.animation.allay.look_at_target. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=87
     //% blockId=mcfunction_animation_controller_library_allay_look_at_target
     //% block="controller.animation.allay.look_at_target"
@@ -4912,6 +5460,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.allay.look_at_target");
     }
     /** Registry: Animation controller controller.animation.allay.holding. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=86
     //% blockId=mcfunction_animation_controller_library_allay_holding
     //% block="controller.animation.allay.holding"
@@ -4919,6 +5468,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.allay.holding");
     }
     /** Registry: Animation controller controller.animation.allay.dancing. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:allay. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Allay" weight=85
     //% blockId=mcfunction_animation_controller_library_allay_dancing
     //% block="controller.animation.allay.dancing"
@@ -4926,6 +5476,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.allay.dancing");
     }
     /** Registry: Animation controller controller.animation.armadillo.look_at_target. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=84
     //% blockId=mcfunction_animation_controller_library_armadillo_look_at_target
     //% block="controller.animation.armadillo.look_at_target"
@@ -4933,6 +5484,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.armadillo.look_at_target");
     }
     /** Registry: Animation controller controller.animation.armadillo.walk. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=83
     //% blockId=mcfunction_animation_controller_library_armadillo_walk
     //% block="controller.animation.armadillo.walk"
@@ -4940,6 +5492,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.armadillo.walk");
     }
     /** Registry: Animation controller controller.animation.armadillo.roll_up. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:armadillo. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Armadillo" weight=82
     //% blockId=mcfunction_animation_controller_library_armadillo_roll_up
     //% block="controller.animation.armadillo.roll_up"
@@ -4947,6 +5500,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.armadillo.roll_up");
     }
     /** Registry: Animation controller controller.animation.armor_stand.pose. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=81
     //% blockId=mcfunction_animation_controller_library_armor_stand_pose
     //% block="controller.animation.armor_stand.pose"
@@ -4954,6 +5508,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.armor_stand.pose");
     }
     /** Registry: Animation controller controller.animation.armor_stand.wiggle. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=80
     //% blockId=mcfunction_animation_controller_library_armor_stand_wiggle
     //% block="controller.animation.armor_stand.wiggle"
@@ -4961,6 +5516,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.armor_stand.wiggle");
     }
     /** Registry: Animation controller controller.animation.armor_stand.holding_heavy_core. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:armor_stand. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Armor Stand" weight=79
     //% blockId=mcfunction_animation_controller_library_armor_stand_holding_heavy_core
     //% block="controller.animation.armor_stand.holding_heavy_core"
@@ -4968,6 +5524,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.armor_stand.holding_heavy_core");
     }
     /** Registry: Animation controller controller.animation.axolotl.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=78
     //% blockId=mcfunction_animation_controller_library_axolotl_general
     //% block="controller.animation.axolotl.general"
@@ -4975,6 +5532,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.axolotl.general");
     }
     /** Registry: Animation controller controller.animation.axolotl.move.v2. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:axolotl. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Axolotl" weight=77
     //% blockId=mcfunction_animation_controller_library_axolotl_move_v2
     //% block="controller.animation.axolotl.move.v2"
@@ -4982,6 +5540,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.axolotl.move.v2");
     }
     /** Registry: Animation controller controller.animation.bat.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:bat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bat" weight=76
     //% blockId=mcfunction_animation_controller_library_bat_move
     //% block="controller.animation.bat.move"
@@ -4989,6 +5548,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.bat.move");
     }
     /** Registry: Animation controller controller.animation.bee.drip. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee" weight=75
     //% blockId=mcfunction_animation_controller_library_bee_drip
     //% block="controller.animation.bee.drip"
@@ -4996,6 +5556,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.bee.drip");
     }
     /** Registry: Animation controller controller.animation.bee.sting. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee" weight=74
     //% blockId=mcfunction_animation_controller_library_bee_sting
     //% block="controller.animation.bee.sting"
@@ -5003,6 +5564,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.bee.sting");
     }
     /** Registry: Animation controller controller.animation.bee.root. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:bee. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Bee" weight=73
     //% blockId=mcfunction_animation_controller_library_bee_root
     //% block="controller.animation.bee.root"
@@ -5010,6 +5572,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.bee.root");
     }
     /** Registry: Animation controller controller.animation.blaze.flame. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:blaze. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Blaze" weight=72
     //% blockId=mcfunction_animation_controller_library_blaze_flame
     //% block="controller.animation.blaze.flame"
@@ -5017,6 +5580,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.blaze.flame");
     }
     /** Registry: Animation controller controller.animation.blaze.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:blaze. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Blaze" weight=71
     //% blockId=mcfunction_animation_controller_library_blaze_move
     //% block="controller.animation.blaze.move"
@@ -5024,6 +5588,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.blaze.move");
     }
     /** Registry: Animation controller controller.animation.breeze.look_at. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=70
     //% blockId=mcfunction_animation_controller_library_breeze_look_at
     //% block="controller.animation.breeze.look_at"
@@ -5031,6 +5596,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.breeze.look_at");
     }
     /** Registry: Animation controller controller.animation.breeze.idle. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=69
     //% blockId=mcfunction_animation_controller_library_breeze_idle
     //% block="controller.animation.breeze.idle"
@@ -5038,6 +5604,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.breeze.idle");
     }
     /** Registry: Animation controller controller.animation.breeze.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=68
     //% blockId=mcfunction_animation_controller_library_breeze_move
     //% block="controller.animation.breeze.move"
@@ -5045,6 +5612,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.breeze.move");
     }
     /** Registry: Animation controller controller.animation.breeze.ground_particles. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=67
     //% blockId=mcfunction_animation_controller_library_breeze_ground_particles
     //% block="controller.animation.breeze.ground_particles"
@@ -5052,6 +5620,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.breeze.ground_particles");
     }
     /** Registry: Animation controller controller.animation.breeze.shoot. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=66
     //% blockId=mcfunction_animation_controller_library_breeze_shoot
     //% block="controller.animation.breeze.shoot"
@@ -5059,6 +5628,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.breeze.shoot");
     }
     /** Registry: Animation controller controller.animation.breeze.jump. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:breeze. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Breeze" weight=65
     //% blockId=mcfunction_animation_controller_library_breeze_jump
     //% block="controller.animation.breeze.jump"
@@ -5066,6 +5636,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.breeze.jump");
     }
     /** Registry: Animation controller controller.animation.camel_husk.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk" weight=64
     //% blockId=mcfunction_animation_controller_library_camel_husk_general
     //% block="controller.animation.camel_husk.general"
@@ -5073,6 +5644,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.camel_husk.general");
     }
     /** Registry: Animation controller controller.animation.camel_husk.idle. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:camel_husk. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Camel Husk" weight=63
     //% blockId=mcfunction_animation_controller_library_camel_husk_idle
     //% block="controller.animation.camel_husk.idle"
@@ -5080,6 +5652,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.camel_husk.idle");
     }
     /** Registry: Animation controller controller.animation.camel.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel" weight=62
     //% blockId=mcfunction_animation_controller_library_camel_general
     //% block="controller.animation.camel.general"
@@ -5087,6 +5660,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.camel.general");
     }
     /** Registry: Animation controller controller.animation.camel.idle. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:camel. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Camel" weight=61
     //% blockId=mcfunction_animation_controller_library_camel_idle
     //% block="controller.animation.camel.idle"
@@ -5094,6 +5668,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.camel.idle");
     }
     /** Registry: Animation controller controller.animation.cat.baby. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Unmapped" weight=60
     //% blockId=mcfunction_animation_controller_library_cat_baby
     //% block="controller.animation.cat.baby"
@@ -5101,6 +5676,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.cat.baby");
     }
     /** Registry: Animation controller controller.animation.cat.look_at_target. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=59
     //% blockId=mcfunction_animation_controller_library_cat_look_at_target
     //% block="controller.animation.cat.look_at_target"
@@ -5108,6 +5684,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.cat.look_at_target");
     }
     /** Registry: Animation controller controller.animation.cat.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:cat. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Cat" weight=58
     //% blockId=mcfunction_animation_controller_library_cat_move
     //% block="controller.animation.cat.move"
@@ -5115,6 +5692,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.cat.move");
     }
     /** Registry: Animation controller controller.animation.copper_golem.idle. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=57
     //% blockId=mcfunction_animation_controller_library_copper_golem_idle
     //% block="controller.animation.copper_golem.idle"
@@ -5122,6 +5700,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.copper_golem.idle");
     }
     /** Registry: Animation controller controller.animation.copper_golem.walk. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=56
     //% blockId=mcfunction_animation_controller_library_copper_golem_walk
     //% block="controller.animation.copper_golem.walk"
@@ -5129,6 +5708,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.copper_golem.walk");
     }
     /** Registry: Animation controller controller.animation.copper_golem.chest_interaction. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:copper_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Copper Golem" weight=55
     //% blockId=mcfunction_animation_controller_library_copper_golem_chest_interaction
     //% block="controller.animation.copper_golem.chest_interaction"
@@ -5136,6 +5716,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.copper_golem.chest_interaction");
     }
     /** Registry: Animation controller controller.animation.creaking.look_at_target. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=54
     //% blockId=mcfunction_animation_controller_library_creaking_look_at_target
     //% block="controller.animation.creaking.look_at_target"
@@ -5143,6 +5724,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.creaking.look_at_target");
     }
     /** Registry: Animation controller controller.animation.creaking.walk. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=53
     //% blockId=mcfunction_animation_controller_library_creaking_walk
     //% block="controller.animation.creaking.walk"
@@ -5150,6 +5732,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.creaking.walk");
     }
     /** Registry: Animation controller controller.animation.creaking.attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=52
     //% blockId=mcfunction_animation_controller_library_creaking_attack
     //% block="controller.animation.creaking.attack"
@@ -5157,6 +5740,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.creaking.attack");
     }
     /** Registry: Animation controller controller.animation.creaking.sway. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=51
     //% blockId=mcfunction_animation_controller_library_creaking_sway
     //% block="controller.animation.creaking.sway"
@@ -5164,6 +5748,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.creaking.sway");
     }
     /** Registry: Animation controller controller.animation.creaking.twitch. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:creaking. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creaking" weight=50
     //% blockId=mcfunction_animation_controller_library_creaking_twitch
     //% block="controller.animation.creaking.twitch"
@@ -5171,6 +5756,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.creaking.twitch");
     }
     /** Registry: Animation controller controller.animation.creeper.head. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper" weight=50
     //% blockId=mcfunction_animation_controller_library_creeper_head
     //% block="controller.animation.creeper.head"
@@ -5178,6 +5764,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.creeper.head");
     }
     /** Registry: Animation controller controller.animation.creeper.legs. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:creeper. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Creeper" weight=50
     //% blockId=mcfunction_animation_controller_library_creeper_legs
     //% block="controller.animation.creeper.legs"
@@ -5185,6 +5772,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.creeper.legs");
     }
     /** Registry: Animation controller controller.animation.dolphin.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:dolphin. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Dolphin" weight=50
     //% blockId=mcfunction_animation_controller_library_dolphin_general
     //% block="controller.animation.dolphin.general"
@@ -5192,6 +5780,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.dolphin.general");
     }
     /** Registry: Animation controller controller.animation.drowned.attack.rotations. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:drowned. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Drowned" weight=50
     //% blockId=mcfunction_animation_controller_library_drowned_attack_rotations
     //% block="controller.animation.drowned.attack.rotations"
@@ -5199,6 +5788,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.drowned.attack.rotations");
     }
     /** Registry: Animation controller controller.animation.elytra.default. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_elytra_default
     //% block="controller.animation.elytra.default"
@@ -5206,6 +5796,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.elytra.default");
     }
     /** Registry: Animation controller controller.animation.enderman.base_pose. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_controller_library_enderman_base_pose
     //% block="controller.animation.enderman.base_pose"
@@ -5213,6 +5804,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.enderman.base_pose");
     }
     /** Registry: Animation controller controller.animation.enderman.carrying. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_controller_library_enderman_carrying
     //% block="controller.animation.enderman.carrying"
@@ -5220,6 +5812,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.enderman.carrying");
     }
     /** Registry: Animation controller controller.animation.enderman.scary_face. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:enderman. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Enderman" weight=50
     //% blockId=mcfunction_animation_controller_library_enderman_scary_face
     //% block="controller.animation.enderman.scary_face"
@@ -5227,6 +5820,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.enderman.scary_face");
     }
     /** Registry: Animation controller controller.animation.endermite.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:endermite. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Endermite" weight=50
     //% blockId=mcfunction_animation_controller_library_endermite_move
     //% block="controller.animation.endermite.move"
@@ -5234,6 +5828,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.endermite.move");
     }
     /** Registry: Animation controller controller.animation.evoker.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager" weight=50
     //% blockId=mcfunction_animation_controller_library_evoker_general
     //% block="controller.animation.evoker.general"
@@ -5241,6 +5836,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.evoker.general");
     }
     /** Registry: Animation controller controller.animation.evoker.general.v1.0. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager" weight=50
     //% blockId=mcfunction_animation_controller_library_evoker_general_v1_0
     //% block="controller.animation.evoker.general.v1.0"
@@ -5248,6 +5844,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.evoker.general.v1.0");
     }
     /** Registry: Animation controller controller.animation.fish.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (4): minecraft:cod, minecraft:pufferfish, minecraft:salmon …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_fish_general
     //% block="controller.animation.fish.general"
@@ -5255,6 +5852,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.fish.general");
     }
     /** Registry: Animation controller controller.animation.fox.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:fox. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Fox" weight=50
     //% blockId=mcfunction_animation_controller_library_fox_move
     //% block="controller.animation.fox.move"
@@ -5262,6 +5860,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.fox.move");
     }
     /** Registry: Animation controller controller.animation.frog.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_controller_library_frog_general
     //% block="controller.animation.frog.general"
@@ -5269,6 +5868,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.frog.general");
     }
     /** Registry: Animation controller controller.animation.frog.eat_mob. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_controller_library_frog_eat_mob
     //% block="controller.animation.frog.eat_mob"
@@ -5276,6 +5876,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.frog.eat_mob");
     }
     /** Registry: Animation controller controller.animation.frog.croaking. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:frog. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Frog" weight=50
     //% blockId=mcfunction_animation_controller_library_frog_croaking
     //% block="controller.animation.frog.croaking"
@@ -5283,6 +5884,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.frog.croaking");
     }
     /** Registry: Animation controller controller.animation.ghast.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Ghast" weight=50
     //% blockId=mcfunction_animation_controller_library_ghast_move
     //% block="controller.animation.ghast.move"
@@ -5290,6 +5892,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ghast.move");
     }
     /** Registry: Animation controller controller.animation.goat.move. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_goat_move
     //% block="controller.animation.goat.move"
@@ -5297,6 +5900,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.goat.move");
     }
     /** Registry: Animation controller controller.animation.happy_ghast.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast" weight=50
     //% blockId=mcfunction_animation_controller_library_happy_ghast_move
     //% block="controller.animation.happy_ghast.move"
@@ -5304,6 +5908,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.happy_ghast.move");
     }
     /** Registry: Animation controller controller.animation.happy_ghast.scale. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:happy_ghast. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Happy Ghast" weight=50
     //% blockId=mcfunction_animation_controller_library_happy_ghast_scale
     //% block="controller.animation.happy_ghast.scale"
@@ -5311,6 +5916,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.happy_ghast.scale");
     }
     /** Registry: Animation controller controller.animation.hoglin.baby_scaling. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_hoglin_baby_scaling
     //% block="controller.animation.hoglin.baby_scaling"
@@ -5318,6 +5924,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.hoglin.baby_scaling");
     }
     /** Registry: Animation controller controller.animation.hoglin.look_at_target. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin" weight=50
     //% blockId=mcfunction_animation_controller_library_hoglin_look_at_target
     //% block="controller.animation.hoglin.look_at_target"
@@ -5325,6 +5932,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.hoglin.look_at_target");
     }
     /** Registry: Animation controller controller.animation.hoglin.walk. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin" weight=50
     //% blockId=mcfunction_animation_controller_library_hoglin_walk
     //% block="controller.animation.hoglin.walk"
@@ -5332,6 +5940,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.hoglin.walk");
     }
     /** Registry: Animation controller controller.animation.hoglin.attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:hoglin. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Hoglin" weight=50
     //% blockId=mcfunction_animation_controller_library_hoglin_attack
     //% block="controller.animation.hoglin.attack"
@@ -5339,6 +5948,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.hoglin.attack");
     }
     /** Registry: Animation controller controller.animation.humanoid.attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (14): minecraft:bogged, minecraft:enderman, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_attack
     //% block="controller.animation.humanoid.attack"
@@ -5346,6 +5956,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.attack");
     }
     /** Registry: Animation controller controller.animation.humanoid.baby_big_head. Resource-pack controller reference, not a guarantee of command support. Client entity references (5): minecraft:husk, minecraft:zombie, minecraft:zombie_pigman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_baby_big_head
     //% block="controller.animation.humanoid.baby_big_head"
@@ -5353,6 +5964,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.baby_big_head");
     }
     /** Registry: Animation controller controller.animation.humanoid.base_pose. Resource-pack controller reference, not a guarantee of command support. Client entity references (10): minecraft:husk, minecraft:pillager, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_base_pose
     //% block="controller.animation.humanoid.base_pose"
@@ -5360,6 +5972,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.base_pose");
     }
     /** Registry: Animation controller controller.animation.humanoid.bob. Resource-pack controller reference, not a guarantee of command support. Client entity references (13): minecraft:bogged, minecraft:enderman, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_bob
     //% block="controller.animation.humanoid.bob"
@@ -5367,6 +5980,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.bob");
     }
     /** Registry: Animation controller controller.animation.humanoid.bow_and_arrow. Resource-pack controller reference, not a guarantee of command support. Client entity references (11): minecraft:bogged, minecraft:husk, minecraft:parched …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_bow_and_arrow
     //% block="controller.animation.humanoid.bow_and_arrow"
@@ -5374,6 +5988,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.bow_and_arrow");
     }
     /** Registry: Animation controller controller.animation.humanoid.brandish_spear. Resource-pack controller reference, not a guarantee of command support. Client entity references (12): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_brandish_spear
     //% block="controller.animation.humanoid.brandish_spear"
@@ -5381,6 +5996,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.brandish_spear");
     }
     /** Registry: Animation controller controller.animation.humanoid.charging. Resource-pack controller reference, not a guarantee of command support. Client entity references (12): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_charging
     //% block="controller.animation.humanoid.charging"
@@ -5388,6 +6004,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.charging");
     }
     /** Registry: Animation controller controller.animation.humanoid.damage_nearby_mobs. Resource-pack controller reference, not a guarantee of command support. Client entity references (12): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_damage_nearby_mobs
     //% block="controller.animation.humanoid.damage_nearby_mobs"
@@ -5395,6 +6012,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.damage_nearby_mobs");
     }
     /** Registry: Animation controller controller.animation.humanoid.holding. Resource-pack controller reference, not a guarantee of command support. Client entity references (12): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_holding
     //% block="controller.animation.humanoid.holding"
@@ -5402,6 +6020,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.holding");
     }
     /** Registry: Animation controller controller.animation.humanoid.look_at_target. Resource-pack controller reference, not a guarantee of command support. Client entity references (19): minecraft:bogged, minecraft:drowned, minecraft:enderman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_look_at_target
     //% block="controller.animation.humanoid.look_at_target"
@@ -5409,6 +6028,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.look_at_target");
     }
     /** Registry: Animation controller controller.animation.humanoid.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (14): minecraft:bogged, minecraft:enderman, minecraft:frostbite …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_move
     //% block="controller.animation.humanoid.move"
@@ -5416,6 +6036,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.move");
     }
     /** Registry: Animation controller controller.animation.humanoid.riding. Resource-pack controller reference, not a guarantee of command support. Client entity references (16): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_riding
     //% block="controller.animation.humanoid.riding"
@@ -5423,6 +6044,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.riding");
     }
     /** Registry: Animation controller controller.animation.humanoid.riding_legs_only. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:evocation_illager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Evocation Illager" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_riding_legs_only
     //% block="controller.animation.humanoid.riding_legs_only"
@@ -5430,6 +6052,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.riding_legs_only");
     }
     /** Registry: Animation controller controller.animation.humanoid.sneaking. Resource-pack controller reference, not a guarantee of command support. Client entity references (12): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_sneaking
     //% block="controller.animation.humanoid.sneaking"
@@ -5437,6 +6060,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.sneaking");
     }
     /** Registry: Animation controller controller.animation.humanoid.swimming. Resource-pack controller reference, not a guarantee of command support. Client entity references (7): minecraft:husk, minecraft:skeleton, minecraft:stray …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_swimming
     //% block="controller.animation.humanoid.swimming"
@@ -5444,6 +6068,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.swimming");
     }
     /** Registry: Animation controller controller.animation.humanoid.use_item_progress. Resource-pack controller reference, not a guarantee of command support. Client entity references (12): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_use_item_progress
     //% block="controller.animation.humanoid.use_item_progress"
@@ -5451,6 +6076,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.use_item_progress");
     }
     /** Registry: Animation controller controller.animation.humanoid.melee_spear. Resource-pack controller reference, not a guarantee of command support. Client entity references (6): minecraft:frostbite, minecraft:husk, minecraft:piglin …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_humanoid_melee_spear
     //% block="controller.animation.humanoid.melee_spear"
@@ -5458,6 +6084,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.humanoid.melee_spear");
     }
     /** Registry: Animation controller controller.animation.iron_golem.arm_movement. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem" weight=50
     //% blockId=mcfunction_animation_controller_library_iron_golem_arm_movement
     //% block="controller.animation.iron_golem.arm_movement"
@@ -5465,6 +6092,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.iron_golem.arm_movement");
     }
     /** Registry: Animation controller controller.animation.iron_golem.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:iron_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Iron Golem" weight=50
     //% blockId=mcfunction_animation_controller_library_iron_golem_move
     //% block="controller.animation.iron_golem.move"
@@ -5472,6 +6100,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.iron_golem.move");
     }
     /** Registry: Animation controller controller.animation.llama.baby. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:llama. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Llama" weight=50
     //% blockId=mcfunction_animation_controller_library_llama_baby
     //% block="controller.animation.llama.baby"
@@ -5479,6 +6108,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.llama.baby");
     }
     /** Registry: Animation controller controller.animation.llama.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (2): minecraft:llama, minecraft:trader_llama. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_llama_move
     //% block="controller.animation.llama.move"
@@ -5486,6 +6116,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.llama.move");
     }
     /** Registry: Animation controller controller.animation.magma_cube.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:magma_cube. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Magma Cube" weight=50
     //% blockId=mcfunction_animation_controller_library_magma_cube_general
     //% block="controller.animation.magma_cube.general"
@@ -5493,6 +6124,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.magma_cube.general");
     }
     /** Registry: Animation controller controller.animation.mooshroom.baby. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom" weight=50
     //% blockId=mcfunction_animation_controller_library_mooshroom_baby
     //% block="controller.animation.mooshroom.baby"
@@ -5500,6 +6132,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.mooshroom.baby");
     }
     /** Registry: Animation controller controller.animation.mooshroom.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom" weight=50
     //% blockId=mcfunction_animation_controller_library_mooshroom_move
     //% block="controller.animation.mooshroom.move"
@@ -5507,6 +6140,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.mooshroom.move");
     }
     /** Registry: Animation controller controller.animation.mooshroom.setup. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:mooshroom. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Mooshroom" weight=50
     //% blockId=mcfunction_animation_controller_library_mooshroom_setup
     //% block="controller.animation.mooshroom.setup"
@@ -5514,6 +6148,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.mooshroom.setup");
     }
     /** Registry: Animation controller controller.animation.nautilus.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (2): minecraft:nautilus, minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_nautilus_general
     //% block="controller.animation.nautilus.general"
@@ -5521,6 +6156,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.nautilus.general");
     }
     /** Registry: Animation controller controller.animation.nautilus.sound. Resource-pack controller reference, not a guarantee of command support. Client entity references (2): minecraft:nautilus, minecraft:zombie_nautilus. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_nautilus_sound
     //% block="controller.animation.nautilus.sound"
@@ -5528,6 +6164,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.nautilus.sound");
     }
     /** Registry: Animation controller controller.animation.ocelot.baby. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_ocelot_baby
     //% block="controller.animation.ocelot.baby"
@@ -5535,6 +6172,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ocelot.baby");
     }
     /** Registry: Animation controller controller.animation.ocelot.look_at_target. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_controller_library_ocelot_look_at_target
     //% block="controller.animation.ocelot.look_at_target"
@@ -5542,6 +6180,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ocelot.look_at_target");
     }
     /** Registry: Animation controller controller.animation.ocelot.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_controller_library_ocelot_move
     //% block="controller.animation.ocelot.move"
@@ -5549,6 +6188,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ocelot.move");
     }
     /** Registry: Animation controller controller.animation.ocelot_v1.0.baby. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_controller_library_ocelot_v1_0_baby
     //% block="controller.animation.ocelot_v1.0.baby"
@@ -5556,6 +6196,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ocelot_v1.0.baby");
     }
     /** Registry: Animation controller controller.animation.ocelot_v1.0.look_at_target. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_controller_library_ocelot_v1_0_look_at_target
     //% block="controller.animation.ocelot_v1.0.look_at_target"
@@ -5563,6 +6204,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ocelot_v1.0.look_at_target");
     }
     /** Registry: Animation controller controller.animation.ocelot_v1.0.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_controller_library_ocelot_v1_0_move
     //% block="controller.animation.ocelot_v1.0.move"
@@ -5570,6 +6212,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ocelot_v1.0.move");
     }
     /** Registry: Animation controller controller.animation.ocelot_v1.0.setup. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ocelot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Ocelot" weight=50
     //% blockId=mcfunction_animation_controller_library_ocelot_v1_0_setup
     //% block="controller.animation.ocelot_v1.0.setup"
@@ -5577,6 +6220,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ocelot_v1.0.setup");
     }
     /** Registry: Animation controller controller.animation.panda.baby. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_panda_baby
     //% block="controller.animation.panda.baby"
@@ -5584,6 +6228,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.panda.baby");
     }
     /** Registry: Animation controller controller.animation.panda.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_controller_library_panda_move
     //% block="controller.animation.panda.move"
@@ -5591,6 +6236,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.panda.move");
     }
     /** Registry: Animation controller controller.animation.panda.sneezing. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_controller_library_panda_sneezing
     //% block="controller.animation.panda.sneezing"
@@ -5598,6 +6244,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.panda.sneezing");
     }
     /** Registry: Animation controller controller.animation.panda.unhappy. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:panda. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Panda" weight=50
     //% blockId=mcfunction_animation_controller_library_panda_unhappy
     //% block="controller.animation.panda.unhappy"
@@ -5605,6 +6252,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.panda.unhappy");
     }
     /** Registry: Animation controller controller.animation.parrot.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot" weight=50
     //% blockId=mcfunction_animation_controller_library_parrot_move
     //% block="controller.animation.parrot.move"
@@ -5612,6 +6260,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.parrot.move");
     }
     /** Registry: Animation controller controller.animation.parrot.setup. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:parrot. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Parrot" weight=50
     //% blockId=mcfunction_animation_controller_library_parrot_setup
     //% block="controller.animation.parrot.setup"
@@ -5619,6 +6268,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.parrot.setup");
     }
     /** Registry: Animation controller controller.animation.persona.blink. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_controller_library_persona_blink
     //% block="controller.animation.persona.blink"
@@ -5626,6 +6276,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.persona.blink");
     }
     /** Registry: Animation controller controller.animation.phantom.base_pose. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:phantom. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Phantom" weight=50
     //% blockId=mcfunction_animation_controller_library_phantom_base_pose
     //% block="controller.animation.phantom.base_pose"
@@ -5633,6 +6284,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.phantom.base_pose");
     }
     /** Registry: Animation controller controller.animation.phantom.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:phantom. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Phantom" weight=50
     //% blockId=mcfunction_animation_controller_library_phantom_move
     //% block="controller.animation.phantom.move"
@@ -5640,6 +6292,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.phantom.move");
     }
     /** Registry: Animation controller controller.animation.piglin.attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (2): minecraft:piglin, minecraft:piglin_brute. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_piglin_attack
     //% block="controller.animation.piglin.attack"
@@ -5647,6 +6300,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.piglin.attack");
     }
     /** Registry: Animation controller controller.animation.pillager.attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager" weight=50
     //% blockId=mcfunction_animation_controller_library_pillager_attack
     //% block="controller.animation.pillager.attack"
@@ -5654,6 +6308,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.pillager.attack");
     }
     /** Registry: Animation controller controller.animation.pillager.root. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:pillager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Pillager" weight=50
     //% blockId=mcfunction_animation_controller_library_pillager_root
     //% block="controller.animation.pillager.root"
@@ -5661,6 +6316,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.pillager.root");
     }
     /** Registry: Animation controller controller.animation.player.crossbow. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_controller_library_player_crossbow
     //% block="controller.animation.player.crossbow"
@@ -5668,6 +6324,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.player.crossbow");
     }
     /** Registry: Animation controller controller.animation.player.melee_spear. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_controller_library_player_melee_spear
     //% block="controller.animation.player.melee_spear"
@@ -5675,6 +6332,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.player.melee_spear");
     }
     /** Registry: Animation controller controller.animation.player.first_person_attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_controller_library_player_first_person_attack
     //% block="controller.animation.player.first_person_attack"
@@ -5682,6 +6340,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.player.first_person_attack");
     }
     /** Registry: Animation controller controller.animation.player.first_person_map. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_controller_library_player_first_person_map
     //% block="controller.animation.player.first_person_map"
@@ -5689,6 +6348,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.player.first_person_map");
     }
     /** Registry: Animation controller controller.animation.player.first_person_melee_spear. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_controller_library_player_first_person_melee_spear
     //% block="controller.animation.player.first_person_melee_spear"
@@ -5696,6 +6356,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.player.first_person_melee_spear");
     }
     /** Registry: Animation controller controller.animation.player.root. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:player. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Player" weight=50
     //% blockId=mcfunction_animation_controller_library_player_root
     //% block="controller.animation.player.root"
@@ -5703,6 +6364,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.player.root");
     }
     /** Registry: Animation controller controller.animation.polar_bear.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:polar_bear. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Polar Bear" weight=50
     //% blockId=mcfunction_animation_controller_library_polar_bear_move
     //% block="controller.animation.polar_bear.move"
@@ -5710,6 +6372,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.polar_bear.move");
     }
     /** Registry: Animation controller controller.animation.rabbit.baby. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit" weight=50
     //% blockId=mcfunction_animation_controller_library_rabbit_baby
     //% block="controller.animation.rabbit.baby"
@@ -5717,6 +6380,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.rabbit.baby");
     }
     /** Registry: Animation controller controller.animation.rabbit.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit" weight=50
     //% blockId=mcfunction_animation_controller_library_rabbit_general
     //% block="controller.animation.rabbit.general"
@@ -5724,6 +6388,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.rabbit.general");
     }
     /** Registry: Animation controller controller.animation.rabbit.general.v2. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:rabbit. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Rabbit" weight=50
     //% blockId=mcfunction_animation_controller_library_rabbit_general_v2
     //% block="controller.animation.rabbit.general.v2"
@@ -5731,6 +6396,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.rabbit.general.v2");
     }
     /** Registry: Animation controller controller.animation.ravager.head_movement. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager" weight=50
     //% blockId=mcfunction_animation_controller_library_ravager_head_movement
     //% block="controller.animation.ravager.head_movement"
@@ -5738,6 +6404,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ravager.head_movement");
     }
     /** Registry: Animation controller controller.animation.ravager.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:ravager. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Ravager" weight=50
     //% blockId=mcfunction_animation_controller_library_ravager_move
     //% block="controller.animation.ravager.move"
@@ -5745,6 +6412,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.ravager.move");
     }
     /** Registry: Animation controller controller.animation.sheep.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sheep. Check Education version support. */
+    //% subcategory="Farm Animals"
     //% group="Sheep" weight=50
     //% blockId=mcfunction_animation_controller_library_sheep_move
     //% block="controller.animation.sheep.move"
@@ -5752,6 +6420,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sheep.move");
     }
     /** Registry: Animation controller controller.animation.shield.wield. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_shield_wield
     //% block="controller.animation.shield.wield"
@@ -5759,6 +6428,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.shield.wield");
     }
     /** Registry: Animation controller controller.animation.shulker.facing. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker" weight=50
     //% blockId=mcfunction_animation_controller_library_shulker_facing
     //% block="controller.animation.shulker.facing"
@@ -5766,6 +6436,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.shulker.facing");
     }
     /** Registry: Animation controller controller.animation.shulker.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:shulker. Check Education version support. */
+    //% subcategory="Nether and End Creatures"
     //% group="Shulker" weight=50
     //% blockId=mcfunction_animation_controller_library_shulker_move
     //% block="controller.animation.shulker.move"
@@ -5773,6 +6444,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.shulker.move");
     }
     /** Registry: Animation controller controller.animation.silverfish.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:silverfish. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Silverfish" weight=50
     //% blockId=mcfunction_animation_controller_library_silverfish_move
     //% block="controller.animation.silverfish.move"
@@ -5780,6 +6452,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.silverfish.move");
     }
     /** Registry: Animation controller controller.animation.skeleton.attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (4): minecraft:bogged, minecraft:parched, minecraft:skeleton …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_skeleton_attack
     //% block="controller.animation.skeleton.attack"
@@ -5787,6 +6460,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.skeleton.attack");
     }
     /** Registry: Animation controller controller.animation.sniffer.baby. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_baby
     //% block="controller.animation.sniffer.baby"
@@ -5794,6 +6468,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.baby");
     }
     /** Registry: Animation controller controller.animation.sniffer.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_general
     //% block="controller.animation.sniffer.general"
@@ -5801,6 +6476,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.general");
     }
     /** Registry: Animation controller controller.animation.sniffer.walk. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_walk
     //% block="controller.animation.sniffer.walk"
@@ -5808,6 +6484,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.walk");
     }
     /** Registry: Animation controller controller.animation.sniffer.sniffsniff. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_sniffsniff
     //% block="controller.animation.sniffer.sniffsniff"
@@ -5815,6 +6492,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.sniffsniff");
     }
     /** Registry: Animation controller controller.animation.sniffer.long_sniff. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_long_sniff
     //% block="controller.animation.sniffer.long_sniff"
@@ -5822,6 +6500,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.long_sniff");
     }
     /** Registry: Animation controller controller.animation.sniffer.search. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_search
     //% block="controller.animation.sniffer.search"
@@ -5829,6 +6508,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.search");
     }
     /** Registry: Animation controller controller.animation.sniffer.dig. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_dig
     //% block="controller.animation.sniffer.dig"
@@ -5836,6 +6516,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.dig");
     }
     /** Registry: Animation controller controller.animation.sniffer.stand_up. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_stand_up
     //% block="controller.animation.sniffer.stand_up"
@@ -5843,6 +6524,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.stand_up");
     }
     /** Registry: Animation controller controller.animation.sniffer.feeling_happy. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sniffer. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Sniffer" weight=50
     //% blockId=mcfunction_animation_controller_library_sniffer_feeling_happy
     //% block="controller.animation.sniffer.feeling_happy"
@@ -5850,6 +6532,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sniffer.feeling_happy");
     }
     /** Registry: Animation controller controller.animation.snowgolem.move.v1.8. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:snow_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Snow Golem" weight=50
     //% blockId=mcfunction_animation_controller_library_snowgolem_move_v1_8
     //% block="controller.animation.snowgolem.move.v1.8"
@@ -5857,6 +6540,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.snowgolem.move.v1.8");
     }
     /** Registry: Animation controller controller.animation.snowgolem.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:snow_golem. Check Education version support. */
+    //% subcategory="Friendly and Utility Entities"
     //% group="Snow Golem" weight=50
     //% blockId=mcfunction_animation_controller_library_snowgolem_move
     //% block="controller.animation.snowgolem.move"
@@ -5864,6 +6548,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.snowgolem.move");
     }
     /** Registry: Animation controller controller.animation.spear.held. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_spear_held
     //% block="controller.animation.spear.held"
@@ -5871,6 +6556,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.spear.held");
     }
     /** Registry: Animation controller controller.animation.spear.hit. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_spear_hit
     //% block="controller.animation.spear.hit"
@@ -5878,6 +6564,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.spear.hit");
     }
     /** Registry: Animation controller controller.animation.spider.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (2): minecraft:cave_spider, minecraft:spider. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_spider_move
     //% block="controller.animation.spider.move"
@@ -5885,6 +6572,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.spider.move");
     }
     /** Registry: Animation controller controller.animation.sulfur_cube.swelling. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube" weight=50
     //% blockId=mcfunction_animation_controller_library_sulfur_cube_swelling
     //% block="controller.animation.sulfur_cube.swelling"
@@ -5892,6 +6580,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sulfur_cube.swelling");
     }
     /** Registry: Animation controller controller.animation.sulfur_cube.offset. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:sulfur_cube. Check Education version support. */
+    //% subcategory="Other Monsters"
     //% group="Sulfur Cube" weight=50
     //% blockId=mcfunction_animation_controller_library_sulfur_cube_offset
     //% block="controller.animation.sulfur_cube.offset"
@@ -5899,6 +6588,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.sulfur_cube.offset");
     }
     /** Registry: Animation controller controller.animation.tadpole.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:tadpole. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Tadpole" weight=50
     //% blockId=mcfunction_animation_controller_library_tadpole_general
     //% block="controller.animation.tadpole.general"
@@ -5906,6 +6596,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.tadpole.general");
     }
     /** Registry: Animation controller controller.animation.trident.wield. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Unmapped References"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_trident_wield
     //% block="controller.animation.trident.wield"
@@ -5913,6 +6604,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.trident.wield");
     }
     /** Registry: Animation controller controller.animation.tripod_camera.base_pose. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:tripod_camera. Check Education version support. */
+    //% subcategory="Education and Utility Objects"
     //% group="Tripod Camera" weight=50
     //% blockId=mcfunction_animation_controller_library_tripod_camera_base_pose
     //% block="controller.animation.tripod_camera.base_pose"
@@ -5920,6 +6612,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.tripod_camera.base_pose");
     }
     /** Registry: Animation controller controller.animation.turtle.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle" weight=50
     //% blockId=mcfunction_animation_controller_library_turtle_general
     //% block="controller.animation.turtle.general"
@@ -5927,6 +6620,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.turtle.general");
     }
     /** Registry: Animation controller controller.animation.turtle.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:turtle. Check Education version support. */
+    //% subcategory="Aquatic Creatures"
     //% group="Turtle" weight=50
     //% blockId=mcfunction_animation_controller_library_turtle_move
     //% block="controller.animation.turtle.move"
@@ -5934,6 +6628,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.turtle.move");
     }
     /** Registry: Animation controller controller.animation.vex.idle. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:vex. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vex" weight=50
     //% blockId=mcfunction_animation_controller_library_vex_idle
     //% block="controller.animation.vex.idle"
@@ -5941,6 +6636,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.vex.idle");
     }
     /** Registry: Animation controller controller.animation.vex.charge. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:vex. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vex" weight=50
     //% blockId=mcfunction_animation_controller_library_vex_charge
     //% block="controller.animation.vex.charge"
@@ -5948,6 +6644,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.vex.charge");
     }
     /** Registry: Animation controller controller.animation.villager_v2.baby. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_villager_v2_baby
     //% block="controller.animation.villager_v2.baby"
@@ -5955,6 +6652,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.villager_v2.baby");
     }
     /** Registry: Animation controller controller.animation.villager_v2.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2" weight=50
     //% blockId=mcfunction_animation_controller_library_villager_v2_general
     //% block="controller.animation.villager_v2.general"
@@ -5962,6 +6660,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.villager_v2.general");
     }
     /** Registry: Animation controller controller.animation.villager_v2.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:villager_v2. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager V2" weight=50
     //% blockId=mcfunction_animation_controller_library_villager_v2_move
     //% block="controller.animation.villager_v2.move"
@@ -5969,6 +6668,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.villager_v2.move");
     }
     /** Registry: Animation controller controller.animation.villager_v2.raise_arms. Resource-pack controller reference, not a guarantee of command support. Client entity references (2): minecraft:villager_v2, minecraft:wandering_trader. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_villager_v2_raise_arms
     //% block="controller.animation.villager_v2.raise_arms"
@@ -5976,6 +6676,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.villager_v2.raise_arms");
     }
     /** Registry: Animation controller controller.animation.villager.baby. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:villager. Check Education version support. */
+    //% subcategory="Players Villagers and NPCs"
     //% group="Villager" weight=50
     //% blockId=mcfunction_animation_controller_library_villager_baby
     //% block="controller.animation.villager.baby"
@@ -5983,6 +6684,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.villager.baby");
     }
     /** Registry: Animation controller controller.animation.villager.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (2): minecraft:villager, minecraft:wandering_trader. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_villager_general
     //% block="controller.animation.villager.general"
@@ -5990,6 +6692,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.villager.general");
     }
     /** Registry: Animation controller controller.animation.villager.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (4): minecraft:evocation_illager, minecraft:villager, minecraft:wandering_trader …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_villager_move
     //% block="controller.animation.villager.move"
@@ -5997,6 +6700,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.villager.move");
     }
     /** Registry: Animation controller controller.animation.vindicator.base. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator" weight=50
     //% blockId=mcfunction_animation_controller_library_vindicator_base
     //% block="controller.animation.vindicator.base"
@@ -6004,6 +6708,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.vindicator.base");
     }
     /** Registry: Animation controller controller.animation.vindicator.base.v1.0. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:vindicator. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Vindicator" weight=50
     //% blockId=mcfunction_animation_controller_library_vindicator_base_v1_0
     //% block="controller.animation.vindicator.base.v1.0"
@@ -6011,6 +6716,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.vindicator.base.v1.0");
     }
     /** Registry: Animation controller controller.animation.warden.shiver. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_controller_library_warden_shiver
     //% block="controller.animation.warden.shiver"
@@ -6018,6 +6724,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.warden.shiver");
     }
     /** Registry: Animation controller controller.animation.warden.sniff. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_controller_library_warden_sniff
     //% block="controller.animation.warden.sniff"
@@ -6025,6 +6732,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.warden.sniff");
     }
     /** Registry: Animation controller controller.animation.warden.roar. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_controller_library_warden_roar
     //% block="controller.animation.warden.roar"
@@ -6032,6 +6740,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.warden.roar");
     }
     /** Registry: Animation controller controller.animation.warden.melee_attacking. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_controller_library_warden_melee_attacking
     //% block="controller.animation.warden.melee_attacking"
@@ -6039,6 +6748,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.warden.melee_attacking");
     }
     /** Registry: Animation controller controller.animation.warden.sonic_boom. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:warden. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Warden" weight=50
     //% blockId=mcfunction_animation_controller_library_warden_sonic_boom
     //% block="controller.animation.warden.sonic_boom"
@@ -6046,6 +6756,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.warden.sonic_boom");
     }
     /** Registry: Animation controller controller.animation.witch.general. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:witch. Check Education version support. */
+    //% subcategory="Raid and Village Monsters"
     //% group="Witch" weight=50
     //% blockId=mcfunction_animation_controller_library_witch_general
     //% block="controller.animation.witch.general"
@@ -6053,6 +6764,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.witch.general");
     }
     /** Registry: Animation controller controller.animation.wither_boss.move. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wither. Check Education version support. */
+    //% subcategory="Bosses and Warden"
     //% group="Wither" weight=50
     //% blockId=mcfunction_animation_controller_library_wither_boss_move
     //% block="controller.animation.wither_boss.move"
@@ -6060,6 +6772,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wither_boss.move");
     }
     /** Registry: Animation controller controller.animation.wither_skeleton.attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wither_skeleton. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Wither Skeleton" weight=50
     //% blockId=mcfunction_animation_controller_library_wither_skeleton_attack
     //% block="controller.animation.wither_skeleton.attack"
@@ -6067,6 +6780,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wither_skeleton.attack");
     }
     /** Registry: Animation controller controller.animation.wolf.angry. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_controller_library_wolf_angry
     //% block="controller.animation.wolf.angry"
@@ -6074,6 +6788,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wolf.angry");
     }
     /** Registry: Animation controller controller.animation.wolf.baby_scaling. Resource-pack controller reference, not a guarantee of command support. Owner reference not mapped. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Unmapped" weight=50
     //% blockId=mcfunction_animation_controller_library_wolf_baby_scaling
     //% block="controller.animation.wolf.baby_scaling"
@@ -6081,6 +6796,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wolf.baby_scaling");
     }
     /** Registry: Animation controller controller.animation.wolf.head_rot_z. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_controller_library_wolf_head_rot_z
     //% block="controller.animation.wolf.head_rot_z"
@@ -6088,6 +6804,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wolf.head_rot_z");
     }
     /** Registry: Animation controller controller.animation.wolf.look_at. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_controller_library_wolf_look_at
     //% block="controller.animation.wolf.look_at"
@@ -6095,6 +6812,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wolf.look_at");
     }
     /** Registry: Animation controller controller.animation.wolf.setup. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_controller_library_wolf_setup
     //% block="controller.animation.wolf.setup"
@@ -6102,6 +6820,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wolf.setup");
     }
     /** Registry: Animation controller controller.animation.wolf.shaking. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_controller_library_wolf_shaking
     //% block="controller.animation.wolf.shaking"
@@ -6109,6 +6828,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wolf.shaking");
     }
     /** Registry: Animation controller controller.animation.wolf.sitting. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_controller_library_wolf_sitting
     //% block="controller.animation.wolf.sitting"
@@ -6116,6 +6836,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wolf.sitting");
     }
     /** Registry: Animation controller controller.animation.wolf.tail_default. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:wolf. Check Education version support. */
+    //% subcategory="Pets and Wildlife"
     //% group="Wolf" weight=50
     //% blockId=mcfunction_animation_controller_library_wolf_tail_default
     //% block="controller.animation.wolf.tail_default"
@@ -6123,6 +6844,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.wolf.tail_default");
     }
     /** Registry: Animation controller controller.animation.zombie.attack_bare_hand. Resource-pack controller reference, not a guarantee of command support. Client entity references (5): minecraft:husk, minecraft:zombie, minecraft:zombie_pigman …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_zombie_attack_bare_hand
     //% block="controller.animation.zombie.attack_bare_hand"
@@ -6130,6 +6852,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.zombie.attack_bare_hand");
     }
     /** Registry: Animation controller controller.animation.zombie.swimming. Resource-pack controller reference, not a guarantee of command support. Client entity references (10): minecraft:bogged, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    //% subcategory="Shared Entities"
     //% group="Shared / Common" weight=50
     //% blockId=mcfunction_animation_controller_library_zombie_swimming
     //% block="controller.animation.zombie.swimming"
@@ -6137,6 +6860,7 @@ namespace MCFunctionAnimationControllerLibrary {
         return new MCFunctionAnimationLibrary.ControllerValue("controller.animation.zombie.swimming");
     }
     /** Registry: Animation controller controller.animation.frostbite.attack. Resource-pack controller reference, not a guarantee of command support. Client entity references (1): minecraft:frostbite. Check Education version support. */
+    //% subcategory="Undead Monsters"
     //% group="Frostbite" weight=50
     //% blockId=mcfunction_animation_controller_library_frostbite_attack
     //% block="controller.animation.frostbite.attack"
