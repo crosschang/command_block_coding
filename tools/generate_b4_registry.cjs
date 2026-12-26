@@ -221,8 +221,11 @@ const plans=[
  ['animation_library.generated.ts',animation(animations,ownerMap.animations) + animationControllers(controllers,ownerMap.controllers)],
  ['fog_library.generated.ts',fog(load('fogs.json','fog'))]
 ];
+const {metadata,decorate,planRegistryHelp,applyRegistryHelp}=require('./sync_registry_help.cjs');
+const helpMetadata=metadata(root,'b4');
 let changes=0;
-for(const [file,expected] of plans){
+for(const [file,raw] of plans){
+ const expected=decorate(file,raw,helpMetadata).text;
  const target=path.join(out,file),actual=fs.existsSync(target)?fs.readFileSync(target,'utf8'):null;
  if(actual!==expected){
    changes++; console.log(`${check?'OUTDATED':'GENERATED'} ${path.relative(root,target)}`);
@@ -237,4 +240,6 @@ if(rootIndex < 0 && !(check && changes)) {
   const {planRegistryLabels, applyRegistryLabels} = require('./sync_registry_labels.cjs');
   const localeChanges = applyRegistryLabels(planRegistryLabels({root, scope:'b4'}),check);
   if(check && localeChanges) process.exitCode=1;
+  const helpChanges=applyRegistryHelp(planRegistryHelp({root,scope:'b4'}),check);
+  if(check && helpChanges) process.exitCode=1;
 }

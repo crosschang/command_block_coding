@@ -10,6 +10,7 @@
 
 namespace MCFunctionMusicLibrary {
 
+    /** Registry: Music track music.game. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_music_track_registry_music_game
@@ -18,6 +19,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game");
     }
 
+    /** Registry: Music track music.game_and_wild_equal_chance. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_music_track_registry_music_game_and_wild_equal_chance
@@ -26,6 +28,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game_and_wild_equal_chance");
     }
 
+    /** Registry: Music track music.game_and_wild_favor_game. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_music_track_registry_music_game_and_wild_favor_game
@@ -34,6 +37,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game_and_wild_favor_game");
     }
 
+    /** Registry: Music track music.game.basalt_deltas. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_music_track_registry_music_game_basalt_deltas
@@ -42,6 +46,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.basalt_deltas");
     }
 
+    /** Registry: Music track music.game.creative. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_music_track_registry_music_game_creative
@@ -50,6 +55,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.creative");
     }
 
+    /** Registry: Music track music.game.credits. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_music_track_registry_music_game_credits
@@ -58,6 +64,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.credits");
     }
 
+    /** Registry: Music track music.game.crimson_forest. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_music_track_registry_music_game_crimson_forest
@@ -66,6 +73,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.crimson_forest");
     }
 
+    /** Registry: Music track music.game.end. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_music_track_registry_music_game_end
@@ -74,6 +82,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.end");
     }
 
+    /** Registry: Music track music.game.endboss. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_music_track_registry_music_game_endboss
@@ -82,6 +91,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.endboss");
     }
 
+    /** Registry: Music track music.game.frozen_peaks. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_music_track_registry_music_game_frozen_peaks
@@ -90,6 +100,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.frozen_peaks");
     }
 
+    /** Registry: Music track music.game.meadow. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_music_track_registry_music_game_meadow
@@ -98,6 +109,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.meadow");
     }
 
+    /** Registry: Music track music.game.nether. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_music_track_registry_music_game_nether
@@ -106,6 +118,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.nether");
     }
 
+    /** Registry: Music track music.game.nether_wastes. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_music_track_registry_music_game_nether_wastes
@@ -114,6 +127,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.nether_wastes");
     }
 
+    /** Registry: Music track music.game.soulsand_valley. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_music_track_registry_music_game_soulsand_valley
@@ -122,6 +136,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.soulsand_valley");
     }
 
+    /** Registry: Music track music.game.swamp_music. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_music_track_registry_music_game_swamp_music
@@ -130,6 +145,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.swamp_music");
     }
 
+    /** Registry: Music track music.game.water. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_music_track_registry_music_game_water
@@ -138,6 +154,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.game.water");
     }
 
+    /** Registry: Music track music.menu. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_music_track_registry_music_menu
@@ -146,6 +163,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.menu");
     }
 
+    /** Registry: Music track music.overworld.bamboo_jungle. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_music_track_registry_music_overworld_bamboo_jungle
@@ -154,6 +172,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.bamboo_jungle");
     }
 
+    /** Registry: Music track music.overworld.cherry_grove. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_music_track_registry_music_overworld_cherry_grove
@@ -162,6 +181,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.cherry_grove");
     }
 
+    /** Registry: Music track music.overworld.deep_dark. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_music_track_registry_music_overworld_deep_dark
@@ -170,6 +190,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.deep_dark");
     }
 
+    /** Registry: Music track music.overworld.desert. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_music_track_registry_music_overworld_desert
@@ -178,6 +199,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.desert");
     }
 
+    /** Registry: Music track music.overworld.dripstone_caves. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_music_track_registry_music_overworld_dripstone_caves
@@ -186,6 +208,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.dripstone_caves");
     }
 
+    /** Registry: Music track music.overworld.flower_forest. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_music_track_registry_music_overworld_flower_forest
@@ -194,6 +217,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.flower_forest");
     }
 
+    /** Registry: Music track music.overworld.forest. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_music_track_registry_music_overworld_forest
@@ -202,6 +226,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.forest");
     }
 
+    /** Registry: Music track music.overworld.grove. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_music_track_registry_music_overworld_grove
@@ -210,6 +235,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.grove");
     }
 
+    /** Registry: Music track music.overworld.jagged_peaks. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_music_track_registry_music_overworld_jagged_peaks
@@ -218,6 +244,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.jagged_peaks");
     }
 
+    /** Registry: Music track music.overworld.jungle. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_music_track_registry_music_overworld_jungle
@@ -226,6 +253,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.jungle");
     }
 
+    /** Registry: Music track music.overworld.jungle_edge. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_music_track_registry_music_overworld_jungle_edge
@@ -234,6 +262,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.jungle_edge");
     }
 
+    /** Registry: Music track music.overworld.lush_caves. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_music_track_registry_music_overworld_lush_caves
@@ -242,6 +271,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.lush_caves");
     }
 
+    /** Registry: Music track music.overworld.mesa. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_music_track_registry_music_overworld_mesa
@@ -250,6 +280,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.mesa");
     }
 
+    /** Registry: Music track music.overworld.old_growth_taiga. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_music_track_registry_music_overworld_old_growth_taiga
@@ -258,6 +289,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.old_growth_taiga");
     }
 
+    /** Registry: Music track music.overworld.snowy_slopes. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_music_track_registry_music_overworld_snowy_slopes
@@ -266,6 +298,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.snowy_slopes");
     }
 
+    /** Registry: Music track music.overworld.stony_peaks. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_music_track_registry_music_overworld_stony_peaks
@@ -274,6 +307,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.stony_peaks");
     }
 
+    /** Registry: Music track music.overworld.sulfur_caves. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_music_track_registry_music_overworld_sulfur_caves
@@ -282,6 +316,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("music.overworld.sulfur_caves");
     }
 
+    /** Registry: Music track record.11. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_music_track_registry_record_11
@@ -290,6 +325,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.11");
     }
 
+    /** Registry: Music track record.13. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_music_track_registry_record_13
@@ -298,6 +334,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.13");
     }
 
+    /** Registry: Music track record.5. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_music_track_registry_record_5
@@ -306,6 +343,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.5");
     }
 
+    /** Registry: Music track record.blocks. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_music_track_registry_record_blocks
@@ -314,6 +352,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.blocks");
     }
 
+    /** Registry: Music track record.bounce. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_music_track_registry_record_bounce
@@ -322,6 +361,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.bounce");
     }
 
+    /** Registry: Music track record.cat. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_music_track_registry_record_cat
@@ -330,6 +370,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.cat");
     }
 
+    /** Registry: Music track record.chirp. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_music_track_registry_record_chirp
@@ -338,6 +379,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.chirp");
     }
 
+    /** Registry: Music track record.creator. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_music_track_registry_record_creator
@@ -346,6 +388,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.creator");
     }
 
+    /** Registry: Music track record.creator_music_box. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_music_track_registry_record_creator_music_box
@@ -354,6 +397,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.creator_music_box");
     }
 
+    /** Registry: Music track record.far. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_music_track_registry_record_far
@@ -362,6 +406,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.far");
     }
 
+    /** Registry: Music track record.flurry. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_music_track_registry_record_flurry
@@ -370,6 +415,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.flurry");
     }
 
+    /** Registry: Music track record.lava_chicken. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_music_track_registry_record_lava_chicken
@@ -378,6 +424,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.lava_chicken");
     }
 
+    /** Registry: Music track record.mall. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_music_track_registry_record_mall
@@ -386,6 +433,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.mall");
     }
 
+    /** Registry: Music track record.mellohi. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_music_track_registry_record_mellohi
@@ -394,6 +442,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.mellohi");
     }
 
+    /** Registry: Music track record.otherside. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_music_track_registry_record_otherside
@@ -402,6 +451,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.otherside");
     }
 
+    /** Registry: Music track record.pigstep. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_music_track_registry_record_pigstep
@@ -410,6 +460,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.pigstep");
     }
 
+    /** Registry: Music track record.precipice. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_music_track_registry_record_precipice
@@ -418,6 +469,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.precipice");
     }
 
+    /** Registry: Music track record.relic. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_music_track_registry_record_relic
@@ -426,6 +478,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.relic");
     }
 
+    /** Registry: Music track record.stal. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_music_track_registry_record_stal
@@ -434,6 +487,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.stal");
     }
 
+    /** Registry: Music track record.strad. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_music_track_registry_record_strad
@@ -442,6 +496,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.strad");
     }
 
+    /** Registry: Music track record.tears. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_music_track_registry_record_tears
@@ -450,6 +505,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.tears");
     }
 
+    /** Registry: Music track record.wait. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_music_track_registry_record_wait
@@ -458,6 +514,7 @@ namespace MCFunctionMusicLibrary {
         return MCFunctionFields.musicTrack("record.wait");
     }
 
+    /** Registry: Music track record.ward. Track ID for MUSIC. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_music_track_registry_record_ward

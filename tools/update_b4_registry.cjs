@@ -6,6 +6,7 @@ const path=require('node:path');
 const os=require('node:os');
 const { spawnSync }=require('node:child_process');
 const {planRegistryLabels, applyRegistryLabels}=require('./sync_registry_labels.cjs');
+const {planRegistryHelp,applyRegistryHelp}=require('./sync_registry_help.cjs');
 const root=path.resolve(__dirname,'..');
 const sourceDir=path.join(root,'registry/source/bedrock');
 const argv=process.argv.slice(2);
@@ -305,6 +306,8 @@ async function main(){
    // Validate candidate B4 locale edits before updating any live snapshot.
    // --skip-generate leaves reporters and their locale entries unchanged.
    const labelPlan=skipGenerate?null:planRegistryLabels({root,scope:'b4',generatedRoot:stagingRoot});
+   const helpPlan=skipGenerate?null:planRegistryHelp({root,scope:'b4',generatedRoot:stagingRoot});
+   if(helpPlan?.changes.some(change=>change.target.startsWith(stagingRoot+path.sep)))throw Error('Staged B4 reporter help is out of date');
    for(const [file,json] of next){
      if(file==='@ownerLinks'||file==='@fogMedia'){
        const target=file==='@ownerLinks'?ownerTarget:fogMediaTarget;
@@ -330,6 +333,7 @@ async function main(){
        console.log('GENERATED '+path.relative(root,target));
      }
      applyRegistryLabels(labelPlan);
+     applyRegistryHelp(helpPlan);
    }
  }finally{fs.rmSync(stagingRoot,{recursive:true,force:true});}
  console.log('B4 update complete; legacy registry sources/scripts were not touched. Review git diff.');

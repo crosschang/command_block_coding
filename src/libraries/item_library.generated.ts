@@ -10,6 +10,7 @@
 
 namespace MCFunctionItemLibrary {
 
+    /** Registry: Item minecraft:cyan_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_cyan_terracotta
@@ -18,6 +19,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_terracotta";
     }
 
+    /** Registry: Item minecraft:blue_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_blue_candle
@@ -26,6 +28,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_candle";
     }
 
+    /** Registry: Item minecraft:dark_oak_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_wood
@@ -34,6 +37,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_wood";
     }
 
+    /** Registry: Item minecraft:polished_basalt. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_polished_basalt
@@ -42,6 +46,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_basalt";
     }
 
+    /** Registry: Item minecraft:nether_gold_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_nether_gold_ore
@@ -50,6 +55,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_gold_ore";
     }
 
+    /** Registry: Item minecraft:zombie_head. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_zombie_head
@@ -58,6 +64,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:zombie_head";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_chain
@@ -66,6 +73,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_chain";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_chest
@@ -74,6 +82,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_chest";
     }
 
+    /** Registry: Item minecraft:leaf_litter. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_leaf_litter
@@ -82,6 +91,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leaf_litter";
     }
 
+    /** Registry: Item minecraft:warped_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_warped_door
@@ -90,6 +100,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_door";
     }
 
+    /** Registry: Item minecraft:light_blue_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_light_blue_concrete_powder
@@ -98,6 +109,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_concrete_powder";
     }
 
+    /** Registry: Item minecraft:bamboo_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_bamboo_block
@@ -106,6 +118,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_block";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_chiseled_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_chiseled_copper
@@ -114,6 +127,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_chiseled_copper";
     }
 
+    /** Registry: Item minecraft:wet_sponge. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_wet_sponge
@@ -122,6 +136,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wet_sponge";
     }
 
+    /** Registry: Item minecraft:end_stone_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_end_stone_brick_wall
@@ -130,6 +145,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:end_stone_brick_wall";
     }
 
+    /** Registry: Item minecraft:granite. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_granite
@@ -138,6 +154,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:granite";
     }
 
+    /** Registry: Item minecraft:blue_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_blue_stained_glass_pane
@@ -146,6 +163,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_fence_gate
@@ -154,6 +172,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fence_gate";
     }
 
+    /** Registry: Item minecraft:birch_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_birch_shelf
@@ -162,6 +181,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_shelf";
     }
 
+    /** Registry: Item minecraft:dark_oak_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_button
@@ -170,6 +190,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_button";
     }
 
+    /** Registry: Item minecraft:deepslate_copper_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_deepslate_copper_ore
@@ -178,6 +199,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_copper_ore";
     }
 
+    /** Registry: Item minecraft:chiseled_stone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_chiseled_stone_bricks
@@ -186,6 +208,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_stone_bricks";
     }
 
+    /** Registry: Item minecraft:nether_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_nether_brick_stairs
@@ -194,6 +217,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_brick_stairs";
     }
 
+    /** Registry: Item minecraft:yellow_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_yellow_shulker_box
@@ -202,6 +226,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_shulker_box";
     }
 
+    /** Registry: Item minecraft:lime_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_lime_stained_glass
@@ -210,6 +235,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_stained_glass";
     }
 
+    /** Registry: Item minecraft:red_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_red_wool
@@ -218,6 +244,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_wool";
     }
 
+    /** Registry: Item minecraft:jungle_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_jungle_button
@@ -226,6 +253,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_button";
     }
 
+    /** Registry: Item minecraft:spruce_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_spruce_stairs
@@ -234,6 +262,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_stairs";
     }
 
+    /** Registry: Item minecraft:acacia_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_acacia_shelf
@@ -242,6 +271,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_shelf";
     }
 
+    /** Registry: Item minecraft:diorite. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_diorite
@@ -250,6 +280,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diorite";
     }
 
+    /** Registry: Item minecraft:pale_oak_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_fence_gate
@@ -258,6 +289,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_fence_gate";
     }
 
+    /** Registry: Item minecraft:polished_tuff_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_polished_tuff_slab
@@ -266,6 +298,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_tuff_slab";
     }
 
+    /** Registry: Item minecraft:cherry_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_cherry_pressure_plate
@@ -274,6 +307,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_pressure_plate";
     }
 
+    /** Registry: Item minecraft:cherry_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_cherry_hanging_sign
@@ -282,6 +316,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_hanging_sign";
     }
 
+    /** Registry: Item minecraft:yellow_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_yellow_wool
@@ -290,6 +325,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_wool";
     }
 
+    /** Registry: Item minecraft:yellow_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_yellow_stained_glass_pane
@@ -298,6 +334,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:azure_bluet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_azure_bluet
@@ -306,6 +343,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:azure_bluet";
     }
 
+    /** Registry: Item minecraft:beacon. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_beacon
@@ -314,6 +352,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:beacon";
     }
 
+    /** Registry: Item minecraft:red_nether_brick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_red_nether_brick
@@ -322,6 +361,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_nether_brick";
     }
 
+    /** Registry: Item minecraft:brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_brick_wall
@@ -330,6 +370,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brick_wall";
     }
 
+    /** Registry: Item minecraft:polished_sulfur. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_polished_sulfur
@@ -338,6 +379,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_sulfur";
     }
 
+    /** Registry: Item minecraft:cobbled_deepslate_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_cobbled_deepslate_stairs
@@ -346,6 +388,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cobbled_deepslate_stairs";
     }
 
+    /** Registry: Item minecraft:smooth_sandstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_smooth_sandstone
@@ -354,6 +397,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_sandstone";
     }
 
+    /** Registry: Item minecraft:snow_layer. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_snow_layer
@@ -362,6 +406,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:snow_layer";
     }
 
+    /** Registry: Item minecraft:black_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_black_candle
@@ -370,6 +415,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_candle";
     }
 
+    /** Registry: Item minecraft:blue_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_blue_carpet
@@ -378,6 +424,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_carpet";
     }
 
+    /** Registry: Item minecraft:glow_frame. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_glow_frame
@@ -386,6 +433,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glow_frame";
     }
 
+    /** Registry: Item minecraft:hanging_roots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_hanging_roots
@@ -394,6 +442,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:hanging_roots";
     }
 
+    /** Registry: Item minecraft:red_sandstone_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_red_sandstone_wall
@@ -402,6 +451,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_sandstone_wall";
     }
 
+    /** Registry: Item minecraft:prismarine_bricks_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_prismarine_bricks_stairs
@@ -410,6 +460,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine_bricks_stairs";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_cut_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_cut_copper
@@ -418,6 +469,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_cut_copper";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_chain
@@ -426,6 +478,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_chain";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_chest
@@ -434,6 +487,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_chest";
     }
 
+    /** Registry: Item minecraft:calcite. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_calcite
@@ -442,6 +496,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:calcite";
     }
 
+    /** Registry: Item minecraft:diorite_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_diorite_slab
@@ -450,6 +505,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diorite_slab";
     }
 
+    /** Registry: Item minecraft:stripped_dark_oak_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_stripped_dark_oak_log
@@ -458,6 +514,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_dark_oak_log";
     }
 
+    /** Registry: Item minecraft:dead_bubble_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_dead_bubble_coral_fan
@@ -466,6 +523,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_bubble_coral_fan";
     }
 
+    /** Registry: Item minecraft:jungle_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_jungle_log
@@ -474,6 +532,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_log";
     }
 
+    /** Registry: Item minecraft:bubble_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_bubble_coral_fan
@@ -482,6 +541,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bubble_coral_fan";
     }
 
+    /** Registry: Item minecraft:sculk_shrieker. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_sculk_shrieker
@@ -490,6 +550,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sculk_shrieker";
     }
 
+    /** Registry: Item minecraft:gray_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_gray_wool
@@ -498,6 +559,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_wool";
     }
 
+    /** Registry: Item minecraft:orange_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_orange_stained_glass_pane
@@ -506,6 +568,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:gray_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_gray_carpet
@@ -514,6 +577,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_carpet";
     }
 
+    /** Registry: Item minecraft:lily_of_the_valley. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_lily_of_the_valley
@@ -522,6 +586,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lily_of_the_valley";
     }
 
+    /** Registry: Item minecraft:lime_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_lime_glazed_terracotta
@@ -530,6 +595,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_trapdoor
@@ -538,6 +604,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:trapdoor";
     }
 
+    /** Registry: Item minecraft:cactus_flower. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_cactus_flower
@@ -546,6 +613,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cactus_flower";
     }
 
+    /** Registry: Item minecraft:dead_brain_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_dead_brain_coral_fan
@@ -554,6 +622,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_brain_coral_fan";
     }
 
+    /** Registry: Item minecraft:seagrass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_seagrass
@@ -562,6 +631,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:seagrass";
     }
 
+    /** Registry: Item minecraft:tube_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_tube_coral_fan
@@ -570,6 +640,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tube_coral_fan";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_cut_copper_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_cut_copper_slab
@@ -578,6 +649,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_cut_copper_slab";
     }
 
+    /** Registry: Item minecraft:redstone_lamp. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_redstone_lamp
@@ -586,6 +658,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:redstone_lamp";
     }
 
+    /** Registry: Item minecraft:mossy_cobblestone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_mossy_cobblestone
@@ -594,6 +667,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mossy_cobblestone";
     }
 
+    /** Registry: Item minecraft:deepslate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_deepslate
@@ -602,6 +676,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate";
     }
 
+    /** Registry: Item minecraft:magenta_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_magenta_carpet
@@ -610,6 +685,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_carpet";
     }
 
+    /** Registry: Item minecraft:brown_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_brown_wool
@@ -618,6 +694,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_wool";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_chiseled_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_chiseled_copper
@@ -626,6 +703,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_chiseled_copper";
     }
 
+    /** Registry: Item minecraft:tuff_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_tuff_slab
@@ -634,6 +712,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tuff_slab";
     }
 
+    /** Registry: Item minecraft:cinnabar_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_cinnabar_wall
@@ -642,6 +721,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cinnabar_wall";
     }
 
+    /** Registry: Item minecraft:warped_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_warped_pressure_plate
@@ -650,6 +730,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_pressure_plate";
     }
 
+    /** Registry: Item minecraft:stripped_acacia_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_stripped_acacia_wood
@@ -658,6 +739,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_acacia_wood";
     }
 
+    /** Registry: Item minecraft:firefly_bush. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_firefly_bush
@@ -666,6 +748,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:firefly_bush";
     }
 
+    /** Registry: Item minecraft:diamond_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_diamond_block
@@ -674,6 +757,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_block";
     }
 
+    /** Registry: Item minecraft:oak_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_oak_stairs
@@ -682,6 +766,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_stairs";
     }
 
+    /** Registry: Item minecraft:oak_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_oak_log
@@ -690,6 +775,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_log";
     }
 
+    /** Registry: Item minecraft:brown_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_brown_stained_glass_pane
@@ -698,6 +784,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:sulfur_spike. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_sulfur_spike
@@ -706,6 +793,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_spike";
     }
 
+    /** Registry: Item minecraft:end_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_end_bricks
@@ -714,6 +802,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:end_bricks";
     }
 
+    /** Registry: Item minecraft:magenta_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_magenta_shulker_box
@@ -722,6 +811,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_shulker_box";
     }
 
+    /** Registry: Item minecraft:packed_ice. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_packed_ice
@@ -730,6 +820,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:packed_ice";
     }
 
+    /** Registry: Item minecraft:packed_mud. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_packed_mud
@@ -738,6 +829,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:packed_mud";
     }
 
+    /** Registry: Item minecraft:moss_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_moss_carpet
@@ -746,6 +838,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:moss_carpet";
     }
 
+    /** Registry: Item minecraft:warped_fungus. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_warped_fungus
@@ -754,6 +847,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_fungus";
     }
 
+    /** Registry: Item minecraft:oxidized_lightning_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_oxidized_lightning_rod
@@ -762,6 +856,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_lightning_rod";
     }
 
+    /** Registry: Item minecraft:polished_deepslate_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_polished_deepslate_slab
@@ -770,6 +865,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_deepslate_slab";
     }
 
+    /** Registry: Item minecraft:bamboo_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_bamboo_door
@@ -778,6 +874,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_door";
     }
 
+    /** Registry: Item minecraft:amethyst_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_amethyst_block
@@ -786,6 +883,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:amethyst_block";
     }
 
+    /** Registry: Item minecraft:gold_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_gold_block
@@ -794,6 +892,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gold_block";
     }
 
+    /** Registry: Item minecraft:flower_pot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_flower_pot
@@ -802,6 +901,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:flower_pot";
     }
 
+    /** Registry: Item minecraft:chiseled_bookshelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_chiseled_bookshelf
@@ -810,6 +910,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_bookshelf";
     }
 
+    /** Registry: Item minecraft:polished_deepslate_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_polished_deepslate_stairs
@@ -818,6 +919,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_deepslate_stairs";
     }
 
+    /** Registry: Item minecraft:lime_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_lime_shulker_box
@@ -826,6 +928,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_shulker_box";
     }
 
+    /** Registry: Item minecraft:weathered_chiseled_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_weathered_chiseled_copper
@@ -834,6 +937,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_chiseled_copper";
     }
 
+    /** Registry: Item minecraft:small_amethyst_bud. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_small_amethyst_bud
@@ -842,6 +946,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:small_amethyst_bud";
     }
 
+    /** Registry: Item minecraft:golden_dandelion. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_golden_dandelion
@@ -850,6 +955,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_dandelion";
     }
 
+    /** Registry: Item minecraft:activator_rail. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_activator_rail
@@ -858,6 +964,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:activator_rail";
     }
 
+    /** Registry: Item minecraft:iron_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_iron_trapdoor
@@ -866,6 +973,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_trapdoor";
     }
 
+    /** Registry: Item minecraft:muddy_mangrove_roots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_muddy_mangrove_roots
@@ -874,6 +982,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:muddy_mangrove_roots";
     }
 
+    /** Registry: Item minecraft:pale_oak_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_pressure_plate
@@ -882,6 +991,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_pressure_plate";
     }
 
+    /** Registry: Item minecraft:stripped_jungle_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_stripped_jungle_wood
@@ -890,6 +1000,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_jungle_wood";
     }
 
+    /** Registry: Item minecraft:noteblock. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_noteblock
@@ -898,6 +1009,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:noteblock";
     }
 
+    /** Registry: Item minecraft:tuff. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_tuff
@@ -906,6 +1018,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tuff";
     }
 
+    /** Registry: Item minecraft:mangrove_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_mangrove_log
@@ -914,6 +1027,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_log";
     }
 
+    /** Registry: Item minecraft:oxidized_cut_copper_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_oxidized_cut_copper_stairs
@@ -922,6 +1036,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_cut_copper_stairs";
     }
 
+    /** Registry: Item minecraft:pale_oak_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_fence
@@ -930,6 +1045,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_fence";
     }
 
+    /** Registry: Item minecraft:pale_oak_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_leaves
@@ -938,6 +1054,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_leaves";
     }
 
+    /** Registry: Item minecraft:sandstone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_sandstone_slab
@@ -946,6 +1063,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sandstone_slab";
     }
 
+    /** Registry: Item minecraft:mossy_stone_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_mossy_stone_brick_slab
@@ -954,6 +1072,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mossy_stone_brick_slab";
     }
 
+    /** Registry: Item minecraft:raw_gold_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_raw_gold_block
@@ -962,6 +1081,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:raw_gold_block";
     }
 
+    /** Registry: Item minecraft:allium. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_allium
@@ -970,6 +1090,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:allium";
     }
 
+    /** Registry: Item minecraft:white_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_white_shulker_box
@@ -978,6 +1099,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_shulker_box";
     }
 
+    /** Registry: Item minecraft:copper_grate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_copper_grate
@@ -986,6 +1108,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_grate";
     }
 
+    /** Registry: Item minecraft:black_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_black_wool
@@ -994,6 +1117,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_wool";
     }
 
+    /** Registry: Item minecraft:orange_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_orange_candle
@@ -1002,6 +1126,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_candle";
     }
 
+    /** Registry: Item minecraft:jungle_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_jungle_fence
@@ -1010,6 +1135,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_fence";
     }
 
+    /** Registry: Item minecraft:spruce_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_spruce_fence
@@ -1018,6 +1144,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_fence";
     }
 
+    /** Registry: Item minecraft:dark_oak_sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_sapling
@@ -1026,6 +1153,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_sapling";
     }
 
+    /** Registry: Item minecraft:melon_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_melon_block
@@ -1034,6 +1162,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:melon_block";
     }
 
+    /** Registry: Item minecraft:black_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_black_concrete_powder
@@ -1042,6 +1171,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_concrete_powder";
     }
 
+    /** Registry: Item minecraft:waxed_cut_copper_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_waxed_cut_copper_stairs
@@ -1050,6 +1180,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_cut_copper_stairs";
     }
 
+    /** Registry: Item minecraft:open_eyeblossom. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_open_eyeblossom
@@ -1058,6 +1189,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:open_eyeblossom";
     }
 
+    /** Registry: Item minecraft:mob_spawner. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_mob_spawner
@@ -1066,6 +1198,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mob_spawner";
     }
 
+    /** Registry: Item minecraft:pale_oak_sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_sapling
@@ -1074,6 +1207,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_sapling";
     }
 
+    /** Registry: Item minecraft:polished_granite. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_polished_granite
@@ -1082,6 +1216,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_granite";
     }
 
+    /** Registry: Item minecraft:magenta_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_magenta_candle
@@ -1090,6 +1225,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_candle";
     }
 
+    /** Registry: Item minecraft:light_gray_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_light_gray_stained_glass
@@ -1098,6 +1234,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_stained_glass";
     }
 
+    /** Registry: Item minecraft:obsidian. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_obsidian
@@ -1106,6 +1243,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:obsidian";
     }
 
+    /** Registry: Item minecraft:light_gray_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_light_gray_stained_glass_pane
@@ -1114,6 +1252,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:dark_oak_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_slab
@@ -1122,6 +1261,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_slab";
     }
 
+    /** Registry: Item minecraft:deepslate_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_deepslate_brick_wall
@@ -1130,6 +1270,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_brick_wall";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_grate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_grate
@@ -1138,6 +1279,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_grate";
     }
 
+    /** Registry: Item minecraft:exposed_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper
@@ -1146,6 +1288,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper";
     }
 
+    /** Registry: Item minecraft:waxed_copper_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_bars
@@ -1154,6 +1297,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_bars";
     }
 
+    /** Registry: Item minecraft:stone_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_stone_button
@@ -1162,6 +1306,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_button";
     }
 
+    /** Registry: Item minecraft:waxed_copper_bulb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_bulb
@@ -1170,6 +1315,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_bulb";
     }
 
+    /** Registry: Item minecraft:sponge. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_sponge
@@ -1178,6 +1324,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sponge";
     }
 
+    /** Registry: Item minecraft:bamboo_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_bamboo_fence
@@ -1186,6 +1333,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_fence";
     }
 
+    /** Registry: Item minecraft:normal_stone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_normal_stone_stairs
@@ -1194,6 +1342,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:normal_stone_stairs";
     }
 
+    /** Registry: Item minecraft:end_stone_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_end_stone_brick_slab
@@ -1202,6 +1351,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:end_stone_brick_slab";
     }
 
+    /** Registry: Item minecraft:hardened_clay. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_hardened_clay
@@ -1210,6 +1360,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:hardened_clay";
     }
 
+    /** Registry: Item minecraft:birch_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_birch_hanging_sign
@@ -1218,6 +1369,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_hanging_sign";
     }
 
+    /** Registry: Item minecraft:stripped_jungle_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_stripped_jungle_log
@@ -1226,6 +1378,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_jungle_log";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_golem_statue. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_golem_statue
@@ -1234,6 +1387,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_golem_statue";
     }
 
+    /** Registry: Item minecraft:light_block_9. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_light_block_9
@@ -1242,6 +1396,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_9";
     }
 
+    /** Registry: Item minecraft:light_block_8. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_light_block_8
@@ -1250,6 +1405,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_8";
     }
 
+    /** Registry: Item minecraft:light_block_7. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_light_block_7
@@ -1258,6 +1414,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_7";
     }
 
+    /** Registry: Item minecraft:light_block_6. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_light_block_6
@@ -1266,6 +1423,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_6";
     }
 
+    /** Registry: Item minecraft:light_block_5. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_light_block_5
@@ -1274,6 +1432,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_5";
     }
 
+    /** Registry: Item minecraft:light_block_4. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_light_block_4
@@ -1282,6 +1441,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_4";
     }
 
+    /** Registry: Item minecraft:light_block_3. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_light_block_3
@@ -1290,6 +1450,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_3";
     }
 
+    /** Registry: Item minecraft:light_block_2. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_light_block_2
@@ -1298,6 +1459,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_2";
     }
 
+    /** Registry: Item minecraft:light_block_1. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_light_block_1
@@ -1306,6 +1468,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_1";
     }
 
+    /** Registry: Item minecraft:light_block_0. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_light_block_0
@@ -1314,6 +1477,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_0";
     }
 
+    /** Registry: Item minecraft:pale_oak_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_door
@@ -1322,6 +1486,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_door";
     }
 
+    /** Registry: Item minecraft:oak_sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_oak_sapling
@@ -1330,6 +1495,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_sapling";
     }
 
+    /** Registry: Item minecraft:light_gray_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_light_gray_terracotta
@@ -1338,6 +1504,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_terracotta";
     }
 
+    /** Registry: Item minecraft:smoker. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_smoker
@@ -1346,6 +1513,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smoker";
     }
 
+    /** Registry: Item minecraft:brown_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_brown_stained_glass
@@ -1354,6 +1522,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_stained_glass";
     }
 
+    /** Registry: Item minecraft:andesite. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_andesite
@@ -1362,6 +1531,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:andesite";
     }
 
+    /** Registry: Item minecraft:fire_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_fire_coral
@@ -1370,6 +1540,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fire_coral";
     }
 
+    /** Registry: Item minecraft:stone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_stone
@@ -1378,6 +1549,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone";
     }
 
+    /** Registry: Item minecraft:smooth_sandstone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_smooth_sandstone_slab
@@ -1386,6 +1558,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_sandstone_slab";
     }
 
+    /** Registry: Item minecraft:birch_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_birch_log
@@ -1394,6 +1567,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_log";
     }
 
+    /** Registry: Item minecraft:tuff_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_tuff_brick_wall
@@ -1402,6 +1576,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tuff_brick_wall";
     }
 
+    /** Registry: Item minecraft:purpur_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_purpur_slab
@@ -1410,6 +1585,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purpur_slab";
     }
 
+    /** Registry: Item minecraft:brain_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_brain_coral
@@ -1418,6 +1594,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brain_coral";
     }
 
+    /** Registry: Item minecraft:stripped_spruce_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_stripped_spruce_wood
@@ -1426,6 +1603,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_spruce_wood";
     }
 
+    /** Registry: Item minecraft:orange_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_orange_wool
@@ -1434,6 +1612,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_wool";
     }
 
+    /** Registry: Item minecraft:respawn_anchor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_respawn_anchor
@@ -1442,6 +1621,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:respawn_anchor";
     }
 
+    /** Registry: Item minecraft:light_gray_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_light_gray_concrete
@@ -1450,6 +1630,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_concrete";
     }
 
+    /** Registry: Item minecraft:green_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_green_candle
@@ -1458,6 +1639,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_candle";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper
@@ -1466,6 +1648,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper";
     }
 
+    /** Registry: Item minecraft:birch_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_birch_wood
@@ -1474,6 +1657,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_wood";
     }
 
+    /** Registry: Item minecraft:red_sand. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_red_sand
@@ -1482,6 +1666,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_sand";
     }
 
+    /** Registry: Item minecraft:hay_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_hay_block
@@ -1490,6 +1675,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:hay_block";
     }
 
+    /** Registry: Item minecraft:jungle_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_jungle_wood
@@ -1498,6 +1684,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_wood";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper
@@ -1506,6 +1693,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper";
     }
 
+    /** Registry: Item minecraft:infested_cracked_stone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_infested_cracked_stone_bricks
@@ -1514,6 +1702,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:infested_cracked_stone_bricks";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_cut_copper_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_cut_copper_slab
@@ -1522,6 +1711,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_cut_copper_slab";
     }
 
+    /** Registry: Item minecraft:oak_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_oak_leaves
@@ -1530,6 +1720,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_leaves";
     }
 
+    /** Registry: Item minecraft:resin_clump. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_resin_clump
@@ -1538,6 +1729,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:resin_clump";
     }
 
+    /** Registry: Item minecraft:brain_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_brain_coral_fan
@@ -1546,6 +1738,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brain_coral_fan";
     }
 
+    /** Registry: Item minecraft:polished_tuff_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_polished_tuff_wall
@@ -1554,6 +1747,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_tuff_wall";
     }
 
+    /** Registry: Item minecraft:bamboo_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_bamboo_stairs
@@ -1562,6 +1756,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_stairs";
     }
 
+    /** Registry: Item minecraft:infested_mossy_stone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_infested_mossy_stone_bricks
@@ -1570,6 +1765,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:infested_mossy_stone_bricks";
     }
 
+    /** Registry: Item minecraft:torch. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_torch
@@ -1578,6 +1774,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:torch";
     }
 
+    /** Registry: Item minecraft:sulfur_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_sulfur_bricks
@@ -1586,6 +1783,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_bricks";
     }
 
+    /** Registry: Item minecraft:mud_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_mud_brick_wall
@@ -1594,6 +1792,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mud_brick_wall";
     }
 
+    /** Registry: Item minecraft:honey_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_honey_block
@@ -1602,6 +1801,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:honey_block";
     }
 
+    /** Registry: Item minecraft:dripstone_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_dripstone_block
@@ -1610,6 +1810,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dripstone_block";
     }
 
+    /** Registry: Item minecraft:vine. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_vine
@@ -1618,6 +1819,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:vine";
     }
 
+    /** Registry: Item minecraft:red_sandstone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_red_sandstone_slab
@@ -1626,6 +1828,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_sandstone_slab";
     }
 
+    /** Registry: Item minecraft:cherry_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_cherry_trapdoor
@@ -1634,6 +1837,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_trapdoor";
     }
 
+    /** Registry: Item minecraft:blackstone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_blackstone_slab
@@ -1642,6 +1846,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blackstone_slab";
     }
 
+    /** Registry: Item minecraft:gold_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_gold_ore
@@ -1650,6 +1855,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gold_ore";
     }
 
+    /** Registry: Item minecraft:yellow_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_yellow_glazed_terracotta
@@ -1658,6 +1864,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:dried_ghast. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_dried_ghast
@@ -1666,6 +1873,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dried_ghast";
     }
 
+    /** Registry: Item minecraft:warped_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_warped_planks
@@ -1674,6 +1882,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_planks";
     }
 
+    /** Registry: Item minecraft:piston. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_piston
@@ -1682,6 +1891,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:piston";
     }
 
+    /** Registry: Item minecraft:brown_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_brown_carpet
@@ -1690,6 +1900,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_carpet";
     }
 
+    /** Registry: Item minecraft:stone_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_stone_brick_stairs
@@ -1698,6 +1909,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_brick_stairs";
     }
 
+    /** Registry: Item minecraft:dead_bubble_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_dead_bubble_coral_block
@@ -1706,6 +1918,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_bubble_coral_block";
     }
 
+    /** Registry: Item minecraft:gray_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_gray_candle
@@ -1714,6 +1927,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_candle";
     }
 
+    /** Registry: Item minecraft:cherry_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_cherry_fence
@@ -1722,6 +1936,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_fence";
     }
 
+    /** Registry: Item minecraft:mangrove_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_mangrove_planks
@@ -1730,6 +1945,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_planks";
     }
 
+    /** Registry: Item minecraft:red_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_red_terracotta
@@ -1738,6 +1954,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_terracotta";
     }
 
+    /** Registry: Item minecraft:diorite_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_diorite_wall
@@ -1746,6 +1963,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diorite_wall";
     }
 
+    /** Registry: Item minecraft:dead_fire_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_dead_fire_coral_block
@@ -1754,6 +1972,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_fire_coral_block";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_bulb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_bulb
@@ -1762,6 +1981,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_bulb";
     }
 
+    /** Registry: Item minecraft:magenta_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_magenta_wool
@@ -1770,6 +1990,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_wool";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_bars
@@ -1778,6 +1999,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_bars";
     }
 
+    /** Registry: Item minecraft:magenta_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_magenta_glazed_terracotta
@@ -1786,6 +2008,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_brick_wall
@@ -1794,6 +2017,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_brick_wall";
     }
 
+    /** Registry: Item minecraft:mangrove_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_mangrove_slab
@@ -1802,6 +2026,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_slab";
     }
 
+    /** Registry: Item minecraft:orange_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_orange_glazed_terracotta
@@ -1810,6 +2035,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:smooth_basalt. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_smooth_basalt
@@ -1818,6 +2044,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_basalt";
     }
 
+    /** Registry: Item minecraft:waterlily. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_waterlily
@@ -1826,6 +2053,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waterlily";
     }
 
+    /** Registry: Item minecraft:stripped_pale_oak_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_stripped_pale_oak_wood
@@ -1834,6 +2062,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_pale_oak_wood";
     }
 
+    /** Registry: Item minecraft:emerald_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_emerald_block
@@ -1842,6 +2071,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:emerald_block";
     }
 
+    /** Registry: Item minecraft:suspicious_sand. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_suspicious_sand
@@ -1850,6 +2080,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:suspicious_sand";
     }
 
+    /** Registry: Item minecraft:mossy_cobblestone_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_mossy_cobblestone_wall
@@ -1858,6 +2089,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mossy_cobblestone_wall";
     }
 
+    /** Registry: Item minecraft:heavy_weighted_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_heavy_weighted_pressure_plate
@@ -1866,6 +2098,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:heavy_weighted_pressure_plate";
     }
 
+    /** Registry: Item minecraft:purple_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_purple_stained_glass
@@ -1874,6 +2107,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_stained_glass";
     }
 
+    /** Registry: Item minecraft:lightning_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_lightning_rod
@@ -1882,6 +2116,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lightning_rod";
     }
 
+    /** Registry: Item minecraft:acacia_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_acacia_leaves
@@ -1890,6 +2125,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_leaves";
     }
 
+    /** Registry: Item minecraft:black_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_black_stained_glass_pane
@@ -1898,6 +2134,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:cobblestone_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_cobblestone_wall
@@ -1906,6 +2143,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cobblestone_wall";
     }
 
+    /** Registry: Item minecraft:bamboo_mosaic_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_bamboo_mosaic_slab
@@ -1914,6 +2152,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_mosaic_slab";
     }
 
+    /** Registry: Item minecraft:dark_oak_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_log
@@ -1922,6 +2161,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_log";
     }
 
+    /** Registry: Item minecraft:acacia_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_acacia_hanging_sign
@@ -1930,6 +2170,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_hanging_sign";
     }
 
+    /** Registry: Item minecraft:ochre_froglight. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_ochre_froglight
@@ -1938,6 +2179,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ochre_froglight";
     }
 
+    /** Registry: Item minecraft:tuff_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_tuff_wall
@@ -1946,6 +2188,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tuff_wall";
     }
 
+    /** Registry: Item minecraft:observer. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_observer
@@ -1954,6 +2197,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:observer";
     }
 
+    /** Registry: Item minecraft:redstone_torch. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_redstone_torch
@@ -1962,6 +2206,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:redstone_torch";
     }
 
+    /** Registry: Item minecraft:silver_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_silver_glazed_terracotta
@@ -1970,6 +2215,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:silver_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:granite_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_granite_stairs
@@ -1978,6 +2224,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:granite_stairs";
     }
 
+    /** Registry: Item minecraft:pink_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_pink_concrete
@@ -1986,6 +2233,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_concrete";
     }
 
+    /** Registry: Item minecraft:dark_oak_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_hanging_sign
@@ -1994,6 +2242,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_hanging_sign";
     }
 
+    /** Registry: Item minecraft:brown_mushroom. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_brown_mushroom
@@ -2002,6 +2251,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_mushroom";
     }
 
+    /** Registry: Item minecraft:cyan_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_cyan_concrete_powder
@@ -2010,6 +2260,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_concrete_powder";
     }
 
+    /** Registry: Item minecraft:brown_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_brown_glazed_terracotta
@@ -2018,6 +2269,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:waxed_copper_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_trapdoor
@@ -2026,6 +2278,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_trapdoor";
     }
 
+    /** Registry: Item minecraft:spruce_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_spruce_shelf
@@ -2034,6 +2287,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_shelf";
     }
 
+    /** Registry: Item minecraft:oxidized_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper
@@ -2042,6 +2296,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper";
     }
 
+    /** Registry: Item minecraft:copper_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_copper_ore
@@ -2050,6 +2305,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_ore";
     }
 
+    /** Registry: Item minecraft:dark_oak_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_planks
@@ -2058,6 +2314,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_planks";
     }
 
+    /** Registry: Item minecraft:birch_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_birch_pressure_plate
@@ -2066,6 +2323,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_pressure_plate";
     }
 
+    /** Registry: Item minecraft:scaffolding. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_scaffolding
@@ -2074,6 +2332,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:scaffolding";
     }
 
+    /** Registry: Item minecraft:sandstone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_sandstone_stairs
@@ -2082,6 +2341,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sandstone_stairs";
     }
 
+    /** Registry: Item minecraft:stripped_bamboo_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_stripped_bamboo_block
@@ -2090,6 +2350,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_bamboo_block";
     }
 
+    /** Registry: Item minecraft:red_mushroom_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_red_mushroom_block
@@ -2098,6 +2359,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_mushroom_block";
     }
 
+    /** Registry: Item minecraft:cracked_stone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_cracked_stone_bricks
@@ -2106,6 +2368,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cracked_stone_bricks";
     }
 
+    /** Registry: Item minecraft:sculk_catalyst. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_sculk_catalyst
@@ -2114,6 +2377,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sculk_catalyst";
     }
 
+    /** Registry: Item minecraft:cobblestone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_cobblestone
@@ -2122,6 +2386,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cobblestone";
     }
 
+    /** Registry: Item minecraft:waxed_lightning_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_waxed_lightning_rod
@@ -2130,6 +2395,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_lightning_rod";
     }
 
+    /** Registry: Item minecraft:horn_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_horn_coral
@@ -2138,6 +2404,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:horn_coral";
     }
 
+    /** Registry: Item minecraft:yellow_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_yellow_concrete
@@ -2146,6 +2413,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_concrete";
     }
 
+    /** Registry: Item minecraft:mangrove_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_mangrove_shelf
@@ -2154,6 +2422,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_shelf";
     }
 
+    /** Registry: Item minecraft:cyan_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_cyan_carpet
@@ -2162,6 +2431,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_carpet";
     }
 
+    /** Registry: Item minecraft:warped_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_warped_shelf
@@ -2170,6 +2440,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_shelf";
     }
 
+    /** Registry: Item minecraft:smooth_sandstone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_smooth_sandstone_stairs
@@ -2178,6 +2449,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_sandstone_stairs";
     }
 
+    /** Registry: Item minecraft:jungle_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_jungle_pressure_plate
@@ -2186,6 +2458,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_pressure_plate";
     }
 
+    /** Registry: Item minecraft:blue_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_blue_terracotta
@@ -2194,6 +2467,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_terracotta";
     }
 
+    /** Registry: Item minecraft:sandstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_sandstone
@@ -2202,6 +2476,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sandstone";
     }
 
+    /** Registry: Item minecraft:light_weighted_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_light_weighted_pressure_plate
@@ -2210,6 +2485,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_weighted_pressure_plate";
     }
 
+    /** Registry: Item minecraft:undyed_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_undyed_shulker_box
@@ -2218,6 +2494,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:undyed_shulker_box";
     }
 
+    /** Registry: Item minecraft:polished_blackstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone
@@ -2226,6 +2503,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone";
     }
 
+    /** Registry: Item minecraft:mycelium. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_mycelium
@@ -2234,6 +2512,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mycelium";
     }
 
+    /** Registry: Item minecraft:exposed_lightning_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_exposed_lightning_rod
@@ -2242,6 +2521,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_lightning_rod";
     }
 
+    /** Registry: Item minecraft:bamboo. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_bamboo
@@ -2250,6 +2530,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo";
     }
 
+    /** Registry: Item minecraft:quartz_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_quartz_block
@@ -2258,6 +2539,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:quartz_block";
     }
 
+    /** Registry: Item minecraft:pale_oak_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_planks
@@ -2266,6 +2548,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_planks";
     }
 
+    /** Registry: Item minecraft:stone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_stone_stairs
@@ -2274,6 +2557,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_stairs";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_chiseled_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_chiseled_copper
@@ -2282,6 +2566,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_chiseled_copper";
     }
 
+    /** Registry: Item minecraft:gray_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_gray_stained_glass
@@ -2290,6 +2575,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_stained_glass";
     }
 
+    /** Registry: Item minecraft:green_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_green_terracotta
@@ -2298,6 +2584,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_terracotta";
     }
 
+    /** Registry: Item minecraft:deepslate_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_deepslate_brick_slab
@@ -2306,6 +2593,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_brick_slab";
     }
 
+    /** Registry: Item minecraft:warped_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_warped_stairs
@@ -2314,6 +2602,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_stairs";
     }
 
+    /** Registry: Item minecraft:smithing_table. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_smithing_table
@@ -2322,6 +2611,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smithing_table";
     }
 
+    /** Registry: Item minecraft:player_head. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_player_head
@@ -2330,6 +2620,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:player_head";
     }
 
+    /** Registry: Item minecraft:weathered_copper_grate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_grate
@@ -2338,6 +2629,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_grate";
     }
 
+    /** Registry: Item minecraft:poppy. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_poppy
@@ -2346,6 +2638,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:poppy";
     }
 
+    /** Registry: Item minecraft:sulfur_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_sulfur_slab
@@ -2354,6 +2647,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_slab";
     }
 
+    /** Registry: Item minecraft:tuff_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_tuff_brick_slab
@@ -2362,6 +2656,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tuff_brick_slab";
     }
 
+    /** Registry: Item minecraft:copper_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_copper_chain
@@ -2370,6 +2665,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_chain";
     }
 
+    /** Registry: Item minecraft:copper_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_copper_chest
@@ -2378,6 +2674,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_chest";
     }
 
+    /** Registry: Item minecraft:mossy_stone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_mossy_stone_bricks
@@ -2386,6 +2683,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mossy_stone_bricks";
     }
 
+    /** Registry: Item minecraft:green_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_green_wool
@@ -2394,6 +2692,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_wool";
     }
 
+    /** Registry: Item minecraft:green_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_green_carpet
@@ -2402,6 +2701,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_carpet";
     }
 
+    /** Registry: Item minecraft:prismarine_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_prismarine_brick_slab
@@ -2410,6 +2710,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine_brick_slab";
     }
 
+    /** Registry: Item minecraft:wooden_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_wooden_door
@@ -2418,6 +2719,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_door";
     }
 
+    /** Registry: Item minecraft:pitcher_plant. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_pitcher_plant
@@ -2426,6 +2728,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pitcher_plant";
     }
 
+    /** Registry: Item minecraft:spruce_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_spruce_pressure_plate
@@ -2434,6 +2737,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_pressure_plate";
     }
 
+    /** Registry: Item minecraft:netherite_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_netherite_block
@@ -2442,6 +2746,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_block";
     }
 
+    /** Registry: Item minecraft:pink_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_pink_wool
@@ -2450,6 +2755,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_wool";
     }
 
+    /** Registry: Item minecraft:redstone_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_redstone_block
@@ -2458,6 +2764,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:redstone_block";
     }
 
+    /** Registry: Item minecraft:birch_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_birch_fence_gate
@@ -2466,6 +2773,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_fence_gate";
     }
 
+    /** Registry: Item minecraft:quartz_pillar. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_quartz_pillar
@@ -2474,6 +2782,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:quartz_pillar";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_cut_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_cut_copper
@@ -2482,6 +2791,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_cut_copper";
     }
 
+    /** Registry: Item minecraft:jungle_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_jungle_hanging_sign
@@ -2490,6 +2800,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_hanging_sign";
     }
 
+    /** Registry: Item minecraft:birch_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_birch_slab
@@ -2498,6 +2809,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_slab";
     }
 
+    /** Registry: Item minecraft:loom. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_loom
@@ -2506,6 +2818,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:loom";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_lantern
@@ -2514,6 +2827,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_lantern";
     }
 
+    /** Registry: Item minecraft:dead_tube_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_dead_tube_coral_block
@@ -2522,6 +2836,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_tube_coral_block";
     }
 
+    /** Registry: Item minecraft:end_stone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_end_stone
@@ -2530,6 +2845,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:end_stone";
     }
 
+    /** Registry: Item minecraft:crimson_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_crimson_door
@@ -2538,6 +2854,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_door";
     }
 
+    /** Registry: Item minecraft:mangrove_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_mangrove_pressure_plate
@@ -2546,6 +2863,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_pressure_plate";
     }
 
+    /** Registry: Item minecraft:jungle_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_jungle_shelf
@@ -2554,6 +2872,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_shelf";
     }
 
+    /** Registry: Item minecraft:jungle_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_jungle_slab
@@ -2562,6 +2881,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_slab";
     }
 
+    /** Registry: Item minecraft:light_blue_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_light_blue_stained_glass_pane
@@ -2570,6 +2890,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:glowstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_glowstone
@@ -2578,6 +2899,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glowstone";
     }
 
+    /** Registry: Item minecraft:stone_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_stone_pressure_plate
@@ -2586,6 +2908,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_pressure_plate";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_cut_copper_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_cut_copper_stairs
@@ -2594,6 +2917,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_cut_copper_stairs";
     }
 
+    /** Registry: Item minecraft:mud_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_mud_brick_slab
@@ -2602,6 +2926,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mud_brick_slab";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_lightning_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_lightning_rod
@@ -2610,6 +2935,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_lightning_rod";
     }
 
+    /** Registry: Item minecraft:exposed_copper_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_lantern
@@ -2618,6 +2944,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_lantern";
     }
 
+    /** Registry: Item minecraft:farmland. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_farmland
@@ -2626,6 +2953,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:farmland";
     }
 
+    /** Registry: Item minecraft:cut_red_sandstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_cut_red_sandstone
@@ -2634,6 +2962,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cut_red_sandstone";
     }
 
+    /** Registry: Item minecraft:rail. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_rail
@@ -2642,6 +2971,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rail";
     }
 
+    /** Registry: Item minecraft:blackstone_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_blackstone_wall
@@ -2650,6 +2980,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blackstone_wall";
     }
 
+    /** Registry: Item minecraft:stone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_stone_bricks
@@ -2658,6 +2989,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_bricks";
     }
 
+    /** Registry: Item minecraft:mossy_cobblestone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_mossy_cobblestone_stairs
@@ -2666,6 +2998,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mossy_cobblestone_stairs";
     }
 
+    /** Registry: Item minecraft:detector_rail. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_detector_rail
@@ -2674,6 +3007,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:detector_rail";
     }
 
+    /** Registry: Item minecraft:blue_orchid. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_blue_orchid
@@ -2682,6 +3016,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_orchid";
     }
 
+    /** Registry: Item minecraft:green_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_green_stained_glass_pane
@@ -2690,6 +3025,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:polished_granite_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_polished_granite_stairs
@@ -2698,6 +3034,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_granite_stairs";
     }
 
+    /** Registry: Item minecraft:birch_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_birch_leaves
@@ -2706,6 +3043,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_leaves";
     }
 
+    /** Registry: Item minecraft:pink_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_pink_terracotta
@@ -2714,6 +3052,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_terracotta";
     }
 
+    /** Registry: Item minecraft:infested_cobblestone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_infested_cobblestone
@@ -2722,6 +3061,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:infested_cobblestone";
     }
 
+    /** Registry: Item minecraft:cracked_deepslate_tiles. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_cracked_deepslate_tiles
@@ -2730,6 +3070,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cracked_deepslate_tiles";
     }
 
+    /** Registry: Item minecraft:mangrove_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_mangrove_wood
@@ -2738,6 +3079,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_wood";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_golem_statue. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_golem_statue
@@ -2746,6 +3088,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_golem_statue";
     }
 
+    /** Registry: Item minecraft:red_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_red_glazed_terracotta
@@ -2754,6 +3097,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_chest
@@ -2762,6 +3106,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_chest";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_chain
@@ -2770,6 +3115,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_chain";
     }
 
+    /** Registry: Item minecraft:dark_oak_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_fence_gate
@@ -2778,6 +3124,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_fence_gate";
     }
 
+    /** Registry: Item minecraft:mossy_cobblestone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_mossy_cobblestone_slab
@@ -2786,6 +3133,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mossy_cobblestone_slab";
     }
 
+    /** Registry: Item minecraft:cobblestone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_cobblestone_slab
@@ -2794,6 +3142,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cobblestone_slab";
     }
 
+    /** Registry: Item minecraft:crimson_nylium. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_crimson_nylium
@@ -2802,6 +3151,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_nylium";
     }
 
+    /** Registry: Item minecraft:structure_void. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_structure_void
@@ -2810,6 +3160,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:structure_void";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_bars
@@ -2818,6 +3169,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_bars";
     }
 
+    /** Registry: Item minecraft:purple_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_purple_concrete
@@ -2826,6 +3178,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_concrete";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_bulb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_bulb
@@ -2834,6 +3187,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_bulb";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_brick_slab
@@ -2842,6 +3196,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_brick_slab";
     }
 
+    /** Registry: Item minecraft:normal_stone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_normal_stone_slab
@@ -2850,6 +3205,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:normal_stone_slab";
     }
 
+    /** Registry: Item minecraft:sulfur_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_sulfur_stairs
@@ -2858,6 +3214,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_stairs";
     }
 
+    /** Registry: Item minecraft:spruce_sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_spruce_sapling
@@ -2866,6 +3223,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_sapling";
     }
 
+    /** Registry: Item minecraft:yellow_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_yellow_terracotta
@@ -2874,6 +3232,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_terracotta";
     }
 
+    /** Registry: Item minecraft:snow. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_snow
@@ -2882,6 +3241,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:snow";
     }
 
+    /** Registry: Item minecraft:sand. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_sand
@@ -2890,6 +3250,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sand";
     }
 
+    /** Registry: Item minecraft:daylight_detector. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_daylight_detector
@@ -2898,6 +3259,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:daylight_detector";
     }
 
+    /** Registry: Item minecraft:stripped_mangrove_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_stripped_mangrove_wood
@@ -2906,6 +3268,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_mangrove_wood";
     }
 
+    /** Registry: Item minecraft:conduit. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_conduit
@@ -2914,6 +3277,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:conduit";
     }
 
+    /** Registry: Item minecraft:slime. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_slime
@@ -2922,6 +3286,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:slime";
     }
 
+    /** Registry: Item minecraft:copper_torch. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_copper_torch
@@ -2930,6 +3295,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_torch";
     }
 
+    /** Registry: Item minecraft:bone_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_bone_block
@@ -2938,6 +3304,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bone_block";
     }
 
+    /** Registry: Item minecraft:frame. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_frame
@@ -2946,6 +3313,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:frame";
     }
 
+    /** Registry: Item minecraft:spruce_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_spruce_log
@@ -2954,6 +3322,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_log";
     }
 
+    /** Registry: Item minecraft:lapis_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_lapis_block
@@ -2962,6 +3331,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lapis_block";
     }
 
+    /** Registry: Item minecraft:coal_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_coal_ore
@@ -2970,6 +3340,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coal_ore";
     }
 
+    /** Registry: Item minecraft:bamboo_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_bamboo_shelf
@@ -2978,6 +3349,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_shelf";
     }
 
+    /** Registry: Item minecraft:redstone_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_redstone_ore
@@ -2986,6 +3358,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:redstone_ore";
     }
 
+    /** Registry: Item minecraft:waxed_copper_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_chest
@@ -2994,6 +3367,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_chest";
     }
 
+    /** Registry: Item minecraft:green_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_green_stained_glass
@@ -3002,6 +3376,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_stained_glass";
     }
 
+    /** Registry: Item minecraft:waxed_copper_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_chain
@@ -3010,6 +3385,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_chain";
     }
 
+    /** Registry: Item minecraft:bubble_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_bubble_coral_block
@@ -3018,6 +3394,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bubble_coral_block";
     }
 
+    /** Registry: Item minecraft:infested_chiseled_stone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_infested_chiseled_stone_bricks
@@ -3026,6 +3403,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:infested_chiseled_stone_bricks";
     }
 
+    /** Registry: Item minecraft:polished_cinnabar_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_polished_cinnabar_wall
@@ -3034,6 +3412,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_cinnabar_wall";
     }
 
+    /** Registry: Item minecraft:nether_brick_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_nether_brick_fence
@@ -3042,6 +3421,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_brick_fence";
     }
 
+    /** Registry: Item minecraft:pink_tulip. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_pink_tulip
@@ -3050,6 +3430,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_tulip";
     }
 
+    /** Registry: Item minecraft:oak_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_oak_slab
@@ -3058,6 +3439,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_slab";
     }
 
+    /** Registry: Item minecraft:stripped_pale_oak_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_stripped_pale_oak_log
@@ -3066,6 +3448,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_pale_oak_log";
     }
 
+    /** Registry: Item minecraft:deepslate_tile_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_deepslate_tile_slab
@@ -3074,6 +3457,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_tile_slab";
     }
 
+    /** Registry: Item minecraft:pink_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_pink_concrete_powder
@@ -3082,6 +3466,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_concrete_powder";
     }
 
+    /** Registry: Item minecraft:pale_oak_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_slab
@@ -3090,6 +3475,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_slab";
     }
 
+    /** Registry: Item minecraft:dead_tube_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_dead_tube_coral
@@ -3098,6 +3484,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_tube_coral";
     }
 
+    /** Registry: Item minecraft:nether_wart_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_nether_wart_block
@@ -3106,6 +3493,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_wart_block";
     }
 
+    /** Registry: Item minecraft:prismarine_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_prismarine_slab
@@ -3114,6 +3502,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine_slab";
     }
 
+    /** Registry: Item minecraft:cherry_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_cherry_door
@@ -3122,6 +3511,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_door";
     }
 
+    /** Registry: Item minecraft:crimson_hyphae. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_crimson_hyphae
@@ -3130,6 +3520,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_hyphae";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_stairs
@@ -3138,6 +3529,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_stairs";
     }
 
+    /** Registry: Item minecraft:weathered_cut_copper_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_weathered_cut_copper_stairs
@@ -3146,6 +3538,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_cut_copper_stairs";
     }
 
+    /** Registry: Item minecraft:small_dripleaf_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_small_dripleaf_block
@@ -3154,6 +3547,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:small_dripleaf_block";
     }
 
+    /** Registry: Item minecraft:polished_sulfur_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_polished_sulfur_stairs
@@ -3162,6 +3556,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_sulfur_stairs";
     }
 
+    /** Registry: Item minecraft:pink_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_pink_stained_glass
@@ -3170,6 +3565,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_stained_glass";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_grate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_grate
@@ -3178,6 +3574,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_grate";
     }
 
+    /** Registry: Item minecraft:spruce_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_spruce_button
@@ -3186,6 +3583,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_button";
     }
 
+    /** Registry: Item minecraft:acacia_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_acacia_log
@@ -3194,6 +3592,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_log";
     }
 
+    /** Registry: Item minecraft:crimson_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_crimson_trapdoor
@@ -3202,6 +3601,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_trapdoor";
     }
 
+    /** Registry: Item minecraft:basalt. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_basalt
@@ -3210,6 +3610,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:basalt";
     }
 
+    /** Registry: Item minecraft:light_blue_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_light_blue_terracotta
@@ -3218,6 +3619,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_terracotta";
     }
 
+    /** Registry: Item minecraft:copper_golem_statue. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_copper_golem_statue
@@ -3226,6 +3628,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_golem_statue";
     }
 
+    /** Registry: Item minecraft:diamond_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_diamond_ore
@@ -3234,6 +3637,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_ore";
     }
 
+    /** Registry: Item minecraft:warped_roots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_warped_roots
@@ -3242,6 +3646,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_roots";
     }
 
+    /** Registry: Item minecraft:magenta_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_magenta_concrete
@@ -3250,6 +3655,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_concrete";
     }
 
+    /** Registry: Item minecraft:dark_prismarine. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_dark_prismarine
@@ -3258,6 +3664,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_prismarine";
     }
 
+    /** Registry: Item minecraft:sticky_piston. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_sticky_piston
@@ -3266,6 +3673,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sticky_piston";
     }
 
+    /** Registry: Item minecraft:ender_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_ender_chest
@@ -3274,6 +3682,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ender_chest";
     }
 
+    /** Registry: Item minecraft:medium_amethyst_bud. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_medium_amethyst_bud
@@ -3282,6 +3691,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:medium_amethyst_bud";
     }
 
+    /** Registry: Item minecraft:pink_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_pink_shulker_box
@@ -3290,6 +3700,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_shulker_box";
     }
 
+    /** Registry: Item minecraft:sculk_sensor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_sculk_sensor
@@ -3298,6 +3709,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sculk_sensor";
     }
 
+    /** Registry: Item minecraft:copper_bulb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_copper_bulb
@@ -3306,6 +3718,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_bulb";
     }
 
+    /** Registry: Item minecraft:copper_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_copper_bars
@@ -3314,6 +3727,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_bars";
     }
 
+    /** Registry: Item minecraft:oak_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_oak_shelf
@@ -3322,6 +3736,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_shelf";
     }
 
+    /** Registry: Item minecraft:diorite_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_diorite_stairs
@@ -3330,6 +3745,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diorite_stairs";
     }
 
+    /** Registry: Item minecraft:spruce_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_spruce_leaves
@@ -3338,6 +3754,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_leaves";
     }
 
+    /** Registry: Item minecraft:frog_spawn. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_frog_spawn
@@ -3346,6 +3763,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:frog_spawn";
     }
 
+    /** Registry: Item minecraft:acacia_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_acacia_door
@@ -3354,6 +3772,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_door";
     }
 
+    /** Registry: Item minecraft:red_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_red_shulker_box
@@ -3362,6 +3781,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_shulker_box";
     }
 
+    /** Registry: Item minecraft:stripped_cherry_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_stripped_cherry_log
@@ -3370,6 +3790,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_cherry_log";
     }
 
+    /** Registry: Item minecraft:crimson_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_crimson_button
@@ -3378,6 +3799,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_button";
     }
 
+    /** Registry: Item minecraft:acacia_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_acacia_planks
@@ -3386,6 +3808,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_planks";
     }
 
+    /** Registry: Item minecraft:fire_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_fire_coral_block
@@ -3394,6 +3817,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fire_coral_block";
     }
 
+    /** Registry: Item minecraft:magenta_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_magenta_concrete_powder
@@ -3402,6 +3826,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_concrete_powder";
     }
 
+    /** Registry: Item minecraft:iron_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_iron_door
@@ -3410,6 +3835,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_door";
     }
 
+    /** Registry: Item minecraft:honeycomb_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_honeycomb_block
@@ -3418,6 +3844,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:honeycomb_block";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_brick_stairs
@@ -3426,6 +3853,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_brick_stairs";
     }
 
+    /** Registry: Item minecraft:mangrove_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_mangrove_trapdoor
@@ -3434,6 +3862,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_trapdoor";
     }
 
+    /** Registry: Item minecraft:quartz_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_quartz_ore
@@ -3442,6 +3871,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:quartz_ore";
     }
 
+    /** Registry: Item minecraft:barrel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_barrel
@@ -3450,6 +3880,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:barrel";
     }
 
+    /** Registry: Item minecraft:smooth_quartz. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_smooth_quartz
@@ -3458,6 +3889,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_quartz";
     }
 
+    /** Registry: Item minecraft:coarse_dirt. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_coarse_dirt
@@ -3466,6 +3898,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coarse_dirt";
     }
 
+    /** Registry: Item minecraft:chorus_flower. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_chorus_flower
@@ -3474,6 +3907,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chorus_flower";
     }
 
+    /** Registry: Item minecraft:orange_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_orange_stained_glass
@@ -3482,6 +3916,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_stained_glass";
     }
 
+    /** Registry: Item minecraft:white_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_white_stained_glass_pane
@@ -3490,6 +3925,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:sulfur_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_sulfur_wall
@@ -3498,6 +3934,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_wall";
     }
 
+    /** Registry: Item minecraft:sulfur_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_sulfur_brick_stairs
@@ -3506,6 +3943,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_brick_stairs";
     }
 
+    /** Registry: Item minecraft:stripped_birch_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_stripped_birch_wood
@@ -3514,6 +3952,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_birch_wood";
     }
 
+    /** Registry: Item minecraft:cracked_nether_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_cracked_nether_bricks
@@ -3522,6 +3961,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cracked_nether_bricks";
     }
 
+    /** Registry: Item minecraft:light_blue_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_light_blue_candle
@@ -3530,6 +3970,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_candle";
     }
 
+    /** Registry: Item minecraft:pumpkin. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_pumpkin
@@ -3538,6 +3979,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pumpkin";
     }
 
+    /** Registry: Item minecraft:deepslate_tiles. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_deepslate_tiles
@@ -3546,6 +3988,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_tiles";
     }
 
+    /** Registry: Item minecraft:smooth_stone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_smooth_stone
@@ -3554,6 +3997,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_stone";
     }
 
+    /** Registry: Item minecraft:gray_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_gray_terracotta
@@ -3562,6 +4006,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_terracotta";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_trapdoor
@@ -3570,6 +4015,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_trapdoor";
     }
 
+    /** Registry: Item minecraft:granite_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_granite_slab
@@ -3578,6 +4024,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:granite_slab";
     }
 
+    /** Registry: Item minecraft:white_tulip. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_white_tulip
@@ -3586,6 +4033,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_tulip";
     }
 
+    /** Registry: Item minecraft:lime_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_lime_concrete
@@ -3594,6 +4042,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_concrete";
     }
 
+    /** Registry: Item minecraft:red_mushroom. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_red_mushroom
@@ -3602,6 +4051,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_mushroom";
     }
 
+    /** Registry: Item minecraft:gilded_blackstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_gilded_blackstone
@@ -3610,6 +4060,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gilded_blackstone";
     }
 
+    /** Registry: Item minecraft:magenta_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_magenta_terracotta
@@ -3618,6 +4069,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_terracotta";
     }
 
+    /** Registry: Item minecraft:exposed_cut_copper_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_exposed_cut_copper_stairs
@@ -3626,6 +4078,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_cut_copper_stairs";
     }
 
+    /** Registry: Item minecraft:mangrove_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_mangrove_stairs
@@ -3634,6 +4087,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_stairs";
     }
 
+    /** Registry: Item minecraft:polished_diorite_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_polished_diorite_slab
@@ -3642,6 +4096,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_diorite_slab";
     }
 
+    /** Registry: Item minecraft:cut_copper_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_cut_copper_stairs
@@ -3650,6 +4105,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cut_copper_stairs";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_lantern
@@ -3658,6 +4114,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_lantern";
     }
 
+    /** Registry: Item minecraft:cherry_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_cherry_button
@@ -3666,6 +4123,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_button";
     }
 
+    /** Registry: Item minecraft:mangrove_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_mangrove_fence_gate
@@ -3674,6 +4132,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_fence_gate";
     }
 
+    /** Registry: Item minecraft:sunflower. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_sunflower
@@ -3682,6 +4141,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sunflower";
     }
 
+    /** Registry: Item minecraft:pink_petals. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_pink_petals
@@ -3690,6 +4150,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_petals";
     }
 
+    /** Registry: Item minecraft:bamboo_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_bamboo_hanging_sign
@@ -3698,6 +4159,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_hanging_sign";
     }
 
+    /** Registry: Item minecraft:infested_deepslate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_infested_deepslate
@@ -3706,6 +4168,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:infested_deepslate";
     }
 
+    /** Registry: Item minecraft:soul_torch. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_soul_torch
@@ -3714,6 +4177,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:soul_torch";
     }
 
+    /** Registry: Item minecraft:podzol. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_podzol
@@ -3722,6 +4186,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:podzol";
     }
 
+    /** Registry: Item minecraft:copper_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_copper_block
@@ -3730,6 +4195,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_block";
     }
 
+    /** Registry: Item minecraft:deepslate_tile_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_deepslate_tile_stairs
@@ -3738,6 +4204,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_tile_stairs";
     }
 
+    /** Registry: Item minecraft:crimson_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_crimson_fence_gate
@@ -3746,6 +4213,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_fence_gate";
     }
 
+    /** Registry: Item minecraft:deadbush. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_deadbush
@@ -3754,6 +4222,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deadbush";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_bricks
@@ -3762,6 +4231,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_bricks";
     }
 
+    /** Registry: Item minecraft:red_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_red_candle
@@ -3770,6 +4240,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_candle";
     }
 
+    /** Registry: Item minecraft:cut_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_cut_copper
@@ -3778,6 +4249,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cut_copper";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_golem_statue. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_golem_statue
@@ -3786,6 +4258,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_golem_statue";
     }
 
+    /** Registry: Item minecraft:iron_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_iron_ore
@@ -3794,6 +4267,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_ore";
     }
 
+    /** Registry: Item minecraft:spruce_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_spruce_door
@@ -3802,6 +4276,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_door";
     }
 
+    /** Registry: Item minecraft:frosted_ice. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_frosted_ice
@@ -3810,6 +4285,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:frosted_ice";
     }
 
+    /** Registry: Item minecraft:chipped_anvil. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_chipped_anvil
@@ -3818,6 +4294,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chipped_anvil";
     }
 
+    /** Registry: Item minecraft:large_amethyst_bud. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_large_amethyst_bud
@@ -3826,6 +4303,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:large_amethyst_bud";
     }
 
+    /** Registry: Item minecraft:exposed_copper_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_door
@@ -3834,6 +4312,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_door";
     }
 
+    /** Registry: Item minecraft:suspicious_gravel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_suspicious_gravel
@@ -3842,6 +4321,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:suspicious_gravel";
     }
 
+    /** Registry: Item minecraft:warped_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_warped_trapdoor
@@ -3850,6 +4330,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_trapdoor";
     }
 
+    /** Registry: Item minecraft:brick_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_brick_block
@@ -3858,6 +4339,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brick_block";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_trapdoor
@@ -3866,6 +4348,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_trapdoor";
     }
 
+    /** Registry: Item minecraft:quartz_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_quartz_stairs
@@ -3874,6 +4357,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:quartz_stairs";
     }
 
+    /** Registry: Item minecraft:magenta_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_magenta_stained_glass_pane
@@ -3882,6 +4366,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:iron_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_iron_bars
@@ -3890,6 +4375,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_bars";
     }
 
+    /** Registry: Item minecraft:white_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_white_terracotta
@@ -3898,6 +4384,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_terracotta";
     }
 
+    /** Registry: Item minecraft:stripped_oak_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_stripped_oak_wood
@@ -3906,6 +4393,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_oak_wood";
     }
 
+    /** Registry: Item minecraft:light_blue_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_light_blue_carpet
@@ -3914,6 +4402,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_carpet";
     }
 
+    /** Registry: Item minecraft:oak_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_oak_hanging_sign
@@ -3922,6 +4411,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_hanging_sign";
     }
 
+    /** Registry: Item minecraft:white_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_white_concrete_powder
@@ -3930,6 +4420,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_concrete_powder";
     }
 
+    /** Registry: Item minecraft:crimson_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_crimson_planks
@@ -3938,6 +4429,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_planks";
     }
 
+    /** Registry: Item minecraft:stripped_dark_oak_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_stripped_dark_oak_wood
@@ -3946,6 +4438,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_dark_oak_wood";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_cut_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_cut_copper
@@ -3954,6 +4447,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_cut_copper";
     }
 
+    /** Registry: Item minecraft:white_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_white_stained_glass
@@ -3962,6 +4456,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_stained_glass";
     }
 
+    /** Registry: Item minecraft:oak_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_oak_wood
@@ -3970,6 +4465,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_wood";
     }
 
+    /** Registry: Item minecraft:purple_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_purple_stained_glass_pane
@@ -3978,6 +4474,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_trapdoor
@@ -3986,6 +4483,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_trapdoor";
     }
 
+    /** Registry: Item minecraft:jukebox. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_jukebox
@@ -3994,6 +4492,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jukebox";
     }
 
+    /** Registry: Item minecraft:stripped_cherry_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_stripped_cherry_wood
@@ -4002,6 +4501,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_cherry_wood";
     }
 
+    /** Registry: Item minecraft:jigsaw. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_jigsaw
@@ -4010,6 +4510,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jigsaw";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_golem_statue. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_golem_statue
@@ -4018,6 +4519,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_golem_statue";
     }
 
+    /** Registry: Item minecraft:chiseled_sulfur. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_chiseled_sulfur
@@ -4026,6 +4528,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_sulfur";
     }
 
+    /** Registry: Item minecraft:polished_cinnabar_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_polished_cinnabar_slab
@@ -4034,6 +4537,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_cinnabar_slab";
     }
 
+    /** Registry: Item minecraft:prismarine_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_prismarine_wall
@@ -4042,6 +4546,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine_wall";
     }
 
+    /** Registry: Item minecraft:border_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_border_block
@@ -4050,6 +4555,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:border_block";
     }
 
+    /** Registry: Item minecraft:shroomlight. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_shroomlight
@@ -4058,6 +4564,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:shroomlight";
     }
 
+    /** Registry: Item minecraft:bamboo_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_bamboo_fence_gate
@@ -4066,6 +4573,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_fence_gate";
     }
 
+    /** Registry: Item minecraft:cornflower. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_cornflower
@@ -4074,6 +4582,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cornflower";
     }
 
+    /** Registry: Item minecraft:chiseled_polished_blackstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_chiseled_polished_blackstone
@@ -4082,6 +4591,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_polished_blackstone";
     }
 
+    /** Registry: Item minecraft:dark_oak_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_stairs
@@ -4090,6 +4600,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_stairs";
     }
 
+    /** Registry: Item minecraft:deepslate_tile_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_deepslate_tile_wall
@@ -4098,6 +4609,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_tile_wall";
     }
 
+    /** Registry: Item minecraft:glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_glass_pane
@@ -4106,6 +4618,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glass_pane";
     }
 
+    /** Registry: Item minecraft:chiseled_deepslate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_chiseled_deepslate
@@ -4114,6 +4627,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_deepslate";
     }
 
+    /** Registry: Item minecraft:cut_copper_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_cut_copper_slab
@@ -4122,6 +4636,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cut_copper_slab";
     }
 
+    /** Registry: Item minecraft:red_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_red_stained_glass
@@ -4130,6 +4645,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_stained_glass";
     }
 
+    /** Registry: Item minecraft:pale_oak_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_wood
@@ -4138,6 +4654,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_wood";
     }
 
+    /** Registry: Item minecraft:infested_stone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_infested_stone_bricks
@@ -4146,6 +4663,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:infested_stone_bricks";
     }
 
+    /** Registry: Item minecraft:acacia_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_acacia_pressure_plate
@@ -4154,6 +4672,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_pressure_plate";
     }
 
+    /** Registry: Item minecraft:weathered_lightning_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_weathered_lightning_rod
@@ -4162,6 +4681,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_lightning_rod";
     }
 
+    /** Registry: Item minecraft:bamboo_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_bamboo_trapdoor
@@ -4170,6 +4690,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_trapdoor";
     }
 
+    /** Registry: Item minecraft:oxidized_chiseled_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_oxidized_chiseled_copper
@@ -4178,6 +4699,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_chiseled_copper";
     }
 
+    /** Registry: Item minecraft:raw_copper_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_raw_copper_block
@@ -4186,6 +4708,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:raw_copper_block";
     }
 
+    /** Registry: Item minecraft:tall_dry_grass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_tall_dry_grass
@@ -4194,6 +4717,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tall_dry_grass";
     }
 
+    /** Registry: Item minecraft:oxidized_cut_copper_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_oxidized_cut_copper_slab
@@ -4202,6 +4726,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_cut_copper_slab";
     }
 
+    /** Registry: Item minecraft:horn_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_horn_coral_block
@@ -4210,6 +4735,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:horn_coral_block";
     }
 
+    /** Registry: Item minecraft:dark_oak_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_shelf
@@ -4218,6 +4744,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_shelf";
     }
 
+    /** Registry: Item minecraft:beetroot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_beetroot
@@ -4226,6 +4753,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:beetroot";
     }
 
+    /** Registry: Item minecraft:white_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_white_candle
@@ -4234,6 +4762,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_candle";
     }
 
+    /** Registry: Item minecraft:andesite_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_andesite_stairs
@@ -4242,6 +4771,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:andesite_stairs";
     }
 
+    /** Registry: Item minecraft:birch_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_birch_planks
@@ -4250,6 +4780,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_planks";
     }
 
+    /** Registry: Item minecraft:golden_rail. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_golden_rail
@@ -4258,6 +4789,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_rail";
     }
 
+    /** Registry: Item minecraft:cyan_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_cyan_wool
@@ -4266,6 +4798,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_wool";
     }
 
+    /** Registry: Item minecraft:jungle_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_jungle_leaves
@@ -4274,6 +4807,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_leaves";
     }
 
+    /** Registry: Item minecraft:gray_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_gray_shulker_box
@@ -4282,6 +4816,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_shulker_box";
     }
 
+    /** Registry: Item minecraft:red_sandstone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_red_sandstone_stairs
@@ -4290,6 +4825,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_sandstone_stairs";
     }
 
+    /** Registry: Item minecraft:cyan_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_cyan_glazed_terracotta
@@ -4298,6 +4834,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:cracked_deepslate_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_cracked_deepslate_bricks
@@ -4306,6 +4843,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cracked_deepslate_bricks";
     }
 
+    /** Registry: Item minecraft:jungle_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_jungle_fence_gate
@@ -4314,6 +4852,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_fence_gate";
     }
 
+    /** Registry: Item minecraft:exposed_copper_grate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_grate
@@ -4322,6 +4861,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_grate";
     }
 
+    /** Registry: Item minecraft:waxed_copper_grate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_grate
@@ -4330,6 +4870,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_grate";
     }
 
+    /** Registry: Item minecraft:jungle_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_jungle_trapdoor
@@ -4338,6 +4879,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_trapdoor";
     }
 
+    /** Registry: Item minecraft:dirt_with_roots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_dirt_with_roots
@@ -4346,6 +4888,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dirt_with_roots";
     }
 
+    /** Registry: Item minecraft:coal_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_coal_block
@@ -4354,6 +4897,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coal_block";
     }
 
+    /** Registry: Item minecraft:white_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_white_wool
@@ -4362,6 +4906,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_wool";
     }
 
+    /** Registry: Item minecraft:warped_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_warped_fence_gate
@@ -4370,6 +4915,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_fence_gate";
     }
 
+    /** Registry: Item minecraft:cut_sandstone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_cut_sandstone_slab
@@ -4378,6 +4924,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cut_sandstone_slab";
     }
 
+    /** Registry: Item minecraft:skeleton_skull. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_skeleton_skull
@@ -4386,6 +4933,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:skeleton_skull";
     }
 
+    /** Registry: Item minecraft:exposed_copper_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_chest
@@ -4394,6 +4942,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_chest";
     }
 
+    /** Registry: Item minecraft:exposed_copper_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_chain
@@ -4402,6 +4951,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_chain";
     }
 
+    /** Registry: Item minecraft:composter. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_composter
@@ -4410,6 +4960,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:composter";
     }
 
+    /** Registry: Item minecraft:kelp. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_kelp
@@ -4418,6 +4969,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:kelp";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_door
@@ -4426,6 +4978,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_door";
     }
 
+    /** Registry: Item minecraft:deepslate_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_deepslate_bricks
@@ -4434,6 +4987,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_bricks";
     }
 
+    /** Registry: Item minecraft:blue_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_blue_glazed_terracotta
@@ -4442,6 +4996,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:light_blue_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_light_blue_glazed_terracotta
@@ -4450,6 +5005,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:rose_bush. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_rose_bush
@@ -4458,6 +5014,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rose_bush";
     }
 
+    /** Registry: Item minecraft:flowering_azalea. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_flowering_azalea
@@ -4466,6 +5023,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:flowering_azalea";
     }
 
+    /** Registry: Item minecraft:oxidized_cut_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_oxidized_cut_copper
@@ -4474,6 +5032,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_cut_copper";
     }
 
+    /** Registry: Item minecraft:blue_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_blue_wool
@@ -4482,6 +5041,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_wool";
     }
 
+    /** Registry: Item minecraft:pale_oak_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_hanging_sign
@@ -4490,6 +5050,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_hanging_sign";
     }
 
+    /** Registry: Item minecraft:weeping_vines. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_weeping_vines
@@ -4498,6 +5059,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weeping_vines";
     }
 
+    /** Registry: Item minecraft:chorus_plant. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_chorus_plant
@@ -4506,6 +5068,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chorus_plant";
     }
 
+    /** Registry: Item minecraft:mud_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_mud_brick_stairs
@@ -4514,6 +5077,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mud_brick_stairs";
     }
 
+    /** Registry: Item minecraft:stone_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_stone_brick_wall
@@ -4522,6 +5086,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_brick_wall";
     }
 
+    /** Registry: Item minecraft:smooth_red_sandstone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_smooth_red_sandstone_stairs
@@ -4530,6 +5095,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_red_sandstone_stairs";
     }
 
+    /** Registry: Item minecraft:andesite_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_andesite_wall
@@ -4538,6 +5104,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:andesite_wall";
     }
 
+    /** Registry: Item minecraft:white_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_white_glazed_terracotta
@@ -4546,6 +5113,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:stripped_warped_hyphae. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_stripped_warped_hyphae
@@ -4554,6 +5122,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_warped_hyphae";
     }
 
+    /** Registry: Item minecraft:trapped_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_trapped_chest
@@ -4562,6 +5131,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:trapped_chest";
     }
 
+    /** Registry: Item minecraft:acacia_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_acacia_trapdoor
@@ -4570,6 +5140,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_trapdoor";
     }
 
+    /** Registry: Item minecraft:weathered_copper_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_chest
@@ -4578,6 +5149,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_chest";
     }
 
+    /** Registry: Item minecraft:brain_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_brain_coral_block
@@ -4586,6 +5158,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brain_coral_block";
     }
 
+    /** Registry: Item minecraft:weathered_copper_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_chain
@@ -4594,6 +5167,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_chain";
     }
 
+    /** Registry: Item minecraft:bamboo_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_bamboo_planks
@@ -4602,6 +5176,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_planks";
     }
 
+    /** Registry: Item minecraft:glow_lichen. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_glow_lichen
@@ -4610,6 +5185,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glow_lichen";
     }
 
+    /** Registry: Item minecraft:purpur_pillar. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_purpur_pillar
@@ -4618,6 +5194,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purpur_pillar";
     }
 
+    /** Registry: Item minecraft:twisting_vines. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_twisting_vines
@@ -4626,6 +5203,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:twisting_vines";
     }
 
+    /** Registry: Item minecraft:chiseled_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_chiseled_copper
@@ -4634,6 +5212,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_copper";
     }
 
+    /** Registry: Item minecraft:dark_oak_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_door
@@ -4642,6 +5221,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_door";
     }
 
+    /** Registry: Item minecraft:oak_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_oak_fence
@@ -4650,6 +5230,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_fence";
     }
 
+    /** Registry: Item minecraft:pale_moss_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_pale_moss_block
@@ -4658,6 +5239,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_moss_block";
     }
 
+    /** Registry: Item minecraft:soul_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_soul_lantern
@@ -4666,6 +5248,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:soul_lantern";
     }
 
+    /** Registry: Item minecraft:dirt. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_dirt
@@ -4674,6 +5257,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dirt";
     }
 
+    /** Registry: Item minecraft:blue_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_blue_stained_glass
@@ -4682,6 +5266,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_stained_glass";
     }
 
+    /** Registry: Item minecraft:deny. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_deny
@@ -4690,6 +5275,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deny";
     }
 
+    /** Registry: Item minecraft:bee_nest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_bee_nest
@@ -4698,6 +5284,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bee_nest";
     }
 
+    /** Registry: Item minecraft:campfire. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_campfire
@@ -4706,6 +5293,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:campfire";
     }
 
+    /** Registry: Item minecraft:light_blue_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_light_blue_stained_glass
@@ -4714,6 +5302,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_stained_glass";
     }
 
+    /** Registry: Item minecraft:soul_soil. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_soul_soil
@@ -4722,6 +5311,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:soul_soil";
     }
 
+    /** Registry: Item minecraft:soul_sand. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_soul_sand
@@ -4730,6 +5320,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:soul_sand";
     }
 
+    /** Registry: Item minecraft:granite_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_granite_wall
@@ -4738,6 +5329,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:granite_wall";
     }
 
+    /** Registry: Item minecraft:spruce_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_spruce_hanging_sign
@@ -4746,6 +5338,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_hanging_sign";
     }
 
+    /** Registry: Item minecraft:polished_diorite. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_polished_diorite
@@ -4754,6 +5347,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_diorite";
     }
 
+    /** Registry: Item minecraft:reinforced_deepslate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_reinforced_deepslate
@@ -4762,6 +5356,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:reinforced_deepslate";
     }
 
+    /** Registry: Item minecraft:fletching_table. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_fletching_table
@@ -4770,6 +5365,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fletching_table";
     }
 
+    /** Registry: Item minecraft:cherry_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_cherry_leaves
@@ -4778,6 +5374,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_leaves";
     }
 
+    /** Registry: Item minecraft:creeper_head. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_creeper_head
@@ -4786,6 +5383,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:creeper_head";
     }
 
+    /** Registry: Item minecraft:black_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_black_glazed_terracotta
@@ -4794,6 +5392,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_cut_copper_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_cut_copper_stairs
@@ -4802,6 +5401,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_cut_copper_stairs";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_bulb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_bulb
@@ -4810,6 +5410,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_bulb";
     }
 
+    /** Registry: Item minecraft:dragon_head. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_dragon_head
@@ -4818,6 +5419,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dragon_head";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_bars
@@ -4826,6 +5428,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_bars";
     }
 
+    /** Registry: Item minecraft:calibrated_sculk_sensor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_calibrated_sculk_sensor
@@ -4834,6 +5437,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:calibrated_sculk_sensor";
     }
 
+    /** Registry: Item minecraft:dark_prismarine_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_dark_prismarine_slab
@@ -4842,6 +5446,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_prismarine_slab";
     }
 
+    /** Registry: Item minecraft:copper_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_copper_trapdoor
@@ -4850,6 +5455,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_trapdoor";
     }
 
+    /** Registry: Item minecraft:stripped_acacia_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_stripped_acacia_log
@@ -4858,6 +5464,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_acacia_log";
     }
 
+    /** Registry: Item minecraft:cinnabar_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_cinnabar_bricks
@@ -4866,6 +5473,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cinnabar_bricks";
     }
 
+    /** Registry: Item minecraft:warped_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_warped_fence
@@ -4874,6 +5482,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_fence";
     }
 
+    /** Registry: Item minecraft:crafting_table. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_crafting_table
@@ -4882,6 +5491,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crafting_table";
     }
 
+    /** Registry: Item minecraft:sea_pickle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_sea_pickle
@@ -4890,6 +5500,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sea_pickle";
     }
 
+    /** Registry: Item minecraft:pale_oak_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_shelf
@@ -4898,6 +5509,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_shelf";
     }
 
+    /** Registry: Item minecraft:potent_sulfur. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_potent_sulfur
@@ -4906,6 +5518,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:potent_sulfur";
     }
 
+    /** Registry: Item minecraft:brown_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_brown_concrete_powder
@@ -4914,6 +5527,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_concrete_powder";
     }
 
+    /** Registry: Item minecraft:mangrove_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_mangrove_hanging_sign
@@ -4922,6 +5536,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_hanging_sign";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_trapdoor
@@ -4930,6 +5545,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_trapdoor";
     }
 
+    /** Registry: Item minecraft:brown_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_brown_candle
@@ -4938,6 +5554,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_candle";
     }
 
+    /** Registry: Item minecraft:mossy_stone_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_mossy_stone_brick_stairs
@@ -4946,6 +5563,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mossy_stone_brick_stairs";
     }
 
+    /** Registry: Item minecraft:end_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_end_rod
@@ -4954,6 +5572,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:end_rod";
     }
 
+    /** Registry: Item minecraft:crimson_stem. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_crimson_stem
@@ -4962,6 +5581,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_stem";
     }
 
+    /** Registry: Item minecraft:green_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_green_concrete
@@ -4970,6 +5590,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_concrete";
     }
 
+    /** Registry: Item minecraft:crimson_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_crimson_slab
@@ -4978,6 +5599,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_slab";
     }
 
+    /** Registry: Item minecraft:warped_hyphae. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_warped_hyphae
@@ -4986,6 +5608,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_hyphae";
     }
 
+    /** Registry: Item minecraft:warped_wart_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_warped_wart_block
@@ -4994,6 +5617,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_wart_block";
     }
 
+    /** Registry: Item minecraft:light_gray_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_light_gray_shulker_box
@@ -5002,6 +5626,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_shulker_box";
     }
 
+    /** Registry: Item minecraft:resin_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_resin_bricks
@@ -5010,6 +5635,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:resin_bricks";
     }
 
+    /** Registry: Item minecraft:tuff_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_tuff_stairs
@@ -5018,6 +5644,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tuff_stairs";
     }
 
+    /** Registry: Item minecraft:yellow_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_yellow_carpet
@@ -5026,6 +5653,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_carpet";
     }
 
+    /** Registry: Item minecraft:cyan_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_cyan_stained_glass
@@ -5034,6 +5662,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_stained_glass";
     }
 
+    /** Registry: Item minecraft:black_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_black_stained_glass
@@ -5042,6 +5671,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_stained_glass";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_door
@@ -5050,6 +5680,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_door";
     }
 
+    /** Registry: Item minecraft:dead_horn_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_dead_horn_coral
@@ -5058,6 +5689,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_horn_coral";
     }
 
+    /** Registry: Item minecraft:grass_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_grass_block
@@ -5066,6 +5698,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:grass_block";
     }
 
+    /** Registry: Item minecraft:tripwire_hook. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_tripwire_hook
@@ -5074,6 +5707,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tripwire_hook";
     }
 
+    /** Registry: Item minecraft:dark_oak_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_pressure_plate
@@ -5082,6 +5716,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_pressure_plate";
     }
 
+    /** Registry: Item minecraft:copper_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_copper_door
@@ -5090,6 +5725,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_door";
     }
 
+    /** Registry: Item minecraft:stripped_birch_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_stripped_birch_log
@@ -5098,6 +5734,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_birch_log";
     }
 
+    /** Registry: Item minecraft:tinted_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_tinted_glass
@@ -5106,6 +5743,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tinted_glass";
     }
 
+    /** Registry: Item minecraft:big_dripleaf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_big_dripleaf
@@ -5114,6 +5752,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:big_dripleaf";
     }
 
+    /** Registry: Item minecraft:cut_sandstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_cut_sandstone
@@ -5122,6 +5761,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cut_sandstone";
     }
 
+    /** Registry: Item minecraft:warped_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_warped_hanging_sign
@@ -5130,6 +5770,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_hanging_sign";
     }
 
+    /** Registry: Item minecraft:lime_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_lime_wool
@@ -5138,6 +5779,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_wool";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_slab
@@ -5146,6 +5788,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_slab";
     }
 
+    /** Registry: Item minecraft:black_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_black_shulker_box
@@ -5154,6 +5797,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_shulker_box";
     }
 
+    /** Registry: Item minecraft:weathered_copper_golem_statue. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_golem_statue
@@ -5162,6 +5806,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_golem_statue";
     }
 
+    /** Registry: Item minecraft:jungle_sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_jungle_sapling
@@ -5170,6 +5815,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_sapling";
     }
 
+    /** Registry: Item minecraft:chiseled_sandstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_chiseled_sandstone
@@ -5178,6 +5824,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_sandstone";
     }
 
+    /** Registry: Item minecraft:barrier. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_barrier
@@ -5186,6 +5833,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:barrier";
     }
 
+    /** Registry: Item minecraft:black_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_black_carpet
@@ -5194,6 +5842,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_carpet";
     }
 
+    /** Registry: Item minecraft:pale_oak_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_log
@@ -5202,6 +5851,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_log";
     }
 
+    /** Registry: Item minecraft:weathered_cut_copper_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_weathered_cut_copper_slab
@@ -5210,6 +5860,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_cut_copper_slab";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_lantern
@@ -5218,6 +5869,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_lantern";
     }
 
+    /** Registry: Item minecraft:dark_oak_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_leaves
@@ -5226,6 +5878,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_leaves";
     }
 
+    /** Registry: Item minecraft:nether_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_nether_brick_slab
@@ -5234,6 +5887,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_brick_slab";
     }
 
+    /** Registry: Item minecraft:fern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_fern
@@ -5242,6 +5896,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fern";
     }
 
+    /** Registry: Item minecraft:torchflower. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_torchflower
@@ -5250,6 +5905,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:torchflower";
     }
 
+    /** Registry: Item minecraft:short_dry_grass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_short_dry_grass
@@ -5258,6 +5914,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:short_dry_grass";
     }
 
+    /** Registry: Item minecraft:infested_stone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_infested_stone
@@ -5266,6 +5923,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:infested_stone";
     }
 
+    /** Registry: Item minecraft:pale_hanging_moss. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_pale_hanging_moss
@@ -5274,6 +5932,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_hanging_moss";
     }
 
+    /** Registry: Item minecraft:pale_moss_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_pale_moss_carpet
@@ -5282,6 +5941,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_moss_carpet";
     }
 
+    /** Registry: Item minecraft:end_portal_frame. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_end_portal_frame
@@ -5290,6 +5950,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:end_portal_frame";
     }
 
+    /** Registry: Item minecraft:bamboo_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_bamboo_pressure_plate
@@ -5298,6 +5959,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_pressure_plate";
     }
 
+    /** Registry: Item minecraft:prismarine. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_prismarine
@@ -5306,6 +5968,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine";
     }
 
+    /** Registry: Item minecraft:exposed_copper_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_trapdoor
@@ -5314,6 +5977,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_trapdoor";
     }
 
+    /** Registry: Item minecraft:mushroom_stem. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_mushroom_stem
@@ -5322,6 +5986,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mushroom_stem";
     }
 
+    /** Registry: Item minecraft:black_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_black_terracotta
@@ -5330,6 +5995,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_terracotta";
     }
 
+    /** Registry: Item minecraft:resin_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_resin_brick_stairs
@@ -5338,6 +6004,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:resin_brick_stairs";
     }
 
+    /** Registry: Item minecraft:cinnabar_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_cinnabar_brick_stairs
@@ -5346,6 +6013,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cinnabar_brick_stairs";
     }
 
+    /** Registry: Item minecraft:deepslate_gold_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_deepslate_gold_ore
@@ -5354,6 +6022,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_gold_ore";
     }
 
+    /** Registry: Item minecraft:ancient_debris. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_ancient_debris
@@ -5362,6 +6031,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ancient_debris";
     }
 
+    /** Registry: Item minecraft:vault. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_vault
@@ -5370,6 +6040,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:vault";
     }
 
+    /** Registry: Item minecraft:beehive. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_beehive
@@ -5378,6 +6049,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:beehive";
     }
 
+    /** Registry: Item minecraft:jungle_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_jungle_door
@@ -5386,6 +6058,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_door";
     }
 
+    /** Registry: Item minecraft:glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_glass
@@ -5394,6 +6067,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glass";
     }
 
+    /** Registry: Item minecraft:wither_rose. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_wither_rose
@@ -5402,6 +6076,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wither_rose";
     }
 
+    /** Registry: Item minecraft:exposed_cut_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_exposed_cut_copper
@@ -5410,6 +6085,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_cut_copper";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_cut_copper_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_cut_copper_stairs
@@ -5418,6 +6094,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_cut_copper_stairs";
     }
 
+    /** Registry: Item minecraft:mangrove_roots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_mangrove_roots
@@ -5426,6 +6103,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_roots";
     }
 
+    /** Registry: Item minecraft:yellow_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_yellow_candle
@@ -5434,6 +6112,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_candle";
     }
 
+    /** Registry: Item minecraft:acacia_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_acacia_stairs
@@ -5442,6 +6121,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_stairs";
     }
 
+    /** Registry: Item minecraft:bamboo_mosaic_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_bamboo_mosaic_stairs
@@ -5450,6 +6130,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_mosaic_stairs";
     }
 
+    /** Registry: Item minecraft:brown_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_brown_concrete
@@ -5458,6 +6139,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_concrete";
     }
 
+    /** Registry: Item minecraft:cherry_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_cherry_slab
@@ -5466,6 +6148,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_slab";
     }
 
+    /** Registry: Item minecraft:chiseled_resin_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_chiseled_resin_bricks
@@ -5474,6 +6157,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_resin_bricks";
     }
 
+    /** Registry: Item minecraft:bubble_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_bubble_coral
@@ -5482,6 +6166,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bubble_coral";
     }
 
+    /** Registry: Item minecraft:orange_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_orange_shulker_box
@@ -5490,6 +6175,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_shulker_box";
     }
 
+    /** Registry: Item minecraft:light_gray_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_light_gray_candle
@@ -5498,6 +6184,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_candle";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_pressure_plate
@@ -5506,6 +6193,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_pressure_plate";
     }
 
+    /** Registry: Item minecraft:polished_granite_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_polished_granite_slab
@@ -5514,6 +6202,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_granite_slab";
     }
 
+    /** Registry: Item minecraft:cinnabar. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_cinnabar
@@ -5522,6 +6211,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cinnabar";
     }
 
+    /** Registry: Item minecraft:tuff_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_tuff_brick_stairs
@@ -5530,6 +6220,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tuff_brick_stairs";
     }
 
+    /** Registry: Item minecraft:blue_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_blue_shulker_box
@@ -5538,6 +6229,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_shulker_box";
     }
 
+    /** Registry: Item minecraft:exposed_copper_bulb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_bulb
@@ -5546,6 +6238,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_bulb";
     }
 
+    /** Registry: Item minecraft:exposed_copper_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_bars
@@ -5554,6 +6247,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_bars";
     }
 
+    /** Registry: Item minecraft:dead_fire_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_dead_fire_coral
@@ -5562,6 +6256,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_fire_coral";
     }
 
+    /** Registry: Item minecraft:stone_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_stone_brick_slab
@@ -5570,6 +6265,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_brick_slab";
     }
 
+    /** Registry: Item minecraft:crimson_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_crimson_stairs
@@ -5578,6 +6274,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_stairs";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_bars
@@ -5586,6 +6283,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_bars";
     }
 
+    /** Registry: Item minecraft:stripped_spruce_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_stripped_spruce_log
@@ -5594,6 +6292,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_spruce_log";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_bulb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_bulb
@@ -5602,6 +6301,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_bulb";
     }
 
+    /** Registry: Item minecraft:azalea_leaves_flowered. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_azalea_leaves_flowered
@@ -5610,6 +6310,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:azalea_leaves_flowered";
     }
 
+    /** Registry: Item minecraft:chiseled_cinnabar. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_chiseled_cinnabar
@@ -5618,6 +6319,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_cinnabar";
     }
 
+    /** Registry: Item minecraft:warped_nylium. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_warped_nylium
@@ -5626,6 +6328,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_nylium";
     }
 
+    /** Registry: Item minecraft:deepslate_emerald_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_deepslate_emerald_ore
@@ -5634,6 +6337,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_emerald_ore";
     }
 
+    /** Registry: Item minecraft:acacia_sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_acacia_sapling
@@ -5642,6 +6346,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_sapling";
     }
 
+    /** Registry: Item minecraft:quartz_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_quartz_bricks
@@ -5650,6 +6355,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:quartz_bricks";
     }
 
+    /** Registry: Item minecraft:andesite_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_andesite_slab
@@ -5658,6 +6364,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:andesite_slab";
     }
 
+    /** Registry: Item minecraft:lime_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_lime_candle
@@ -5666,6 +6373,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_candle";
     }
 
+    /** Registry: Item minecraft:structure_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_structure_block
@@ -5674,6 +6382,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:structure_block";
     }
 
+    /** Registry: Item minecraft:end_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_end_brick_stairs
@@ -5682,6 +6391,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:end_brick_stairs";
     }
 
+    /** Registry: Item minecraft:purple_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_purple_terracotta
@@ -5690,6 +6400,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_terracotta";
     }
 
+    /** Registry: Item minecraft:target. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_target
@@ -5698,6 +6409,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:target";
     }
 
+    /** Registry: Item minecraft:wooden_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_wooden_button
@@ -5706,6 +6418,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_button";
     }
 
+    /** Registry: Item minecraft:mangrove_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_mangrove_door
@@ -5714,6 +6427,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_door";
     }
 
+    /** Registry: Item minecraft:weathered_copper_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_door
@@ -5722,6 +6436,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_door";
     }
 
+    /** Registry: Item minecraft:pearlescent_froglight. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_pearlescent_froglight
@@ -5730,6 +6445,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pearlescent_froglight";
     }
 
+    /** Registry: Item minecraft:bamboo_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_bamboo_button
@@ -5738,6 +6454,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_button";
     }
 
+    /** Registry: Item minecraft:tall_grass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_tall_grass
@@ -5746,6 +6463,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tall_grass";
     }
 
+    /** Registry: Item minecraft:weathered_copper_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_lantern
@@ -5754,6 +6472,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_lantern";
     }
 
+    /** Registry: Item minecraft:light_block_12. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_light_block_12
@@ -5762,6 +6481,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_12";
     }
 
+    /** Registry: Item minecraft:light_block_13. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_light_block_13
@@ -5770,6 +6490,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_13";
     }
 
+    /** Registry: Item minecraft:light_block_10. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_light_block_10
@@ -5778,6 +6499,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_10";
     }
 
+    /** Registry: Item minecraft:light_block_11. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_light_block_11
@@ -5786,6 +6508,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_11";
     }
 
+    /** Registry: Item minecraft:light_block_14. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_light_block_14
@@ -5794,6 +6517,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_14";
     }
 
+    /** Registry: Item minecraft:light_block_15. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_light_block_15
@@ -5802,6 +6526,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block_15";
     }
 
+    /** Registry: Item minecraft:nether_sprouts. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_nether_sprouts
@@ -5810,6 +6535,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_sprouts";
     }
 
+    /** Registry: Item minecraft:cyan_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_cyan_stained_glass_pane
@@ -5818,6 +6544,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:dead_horn_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_dead_horn_coral_block
@@ -5826,6 +6553,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_horn_coral_block";
     }
 
+    /** Registry: Item minecraft:verdant_froglight. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_verdant_froglight
@@ -5834,6 +6562,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:verdant_froglight";
     }
 
+    /** Registry: Item minecraft:resin_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_resin_block
@@ -5842,6 +6571,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:resin_block";
     }
 
+    /** Registry: Item minecraft:warped_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_warped_slab
@@ -5850,6 +6580,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_slab";
     }
 
+    /** Registry: Item minecraft:warped_stem. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_warped_stem
@@ -5858,6 +6589,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_stem";
     }
 
+    /** Registry: Item minecraft:horn_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_horn_coral_fan
@@ -5866,6 +6598,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:horn_coral_fan";
     }
 
+    /** Registry: Item minecraft:green_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_green_shulker_box
@@ -5874,6 +6607,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_shulker_box";
     }
 
+    /** Registry: Item minecraft:large_fern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_large_fern
@@ -5882,6 +6616,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:large_fern";
     }
 
+    /** Registry: Item minecraft:stripped_crimson_hyphae. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_stripped_crimson_hyphae
@@ -5890,6 +6625,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_crimson_hyphae";
     }
 
+    /** Registry: Item minecraft:lever. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_lever
@@ -5898,6 +6634,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lever";
     }
 
+    /** Registry: Item minecraft:cinnabar_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_cinnabar_stairs
@@ -5906,6 +6643,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cinnabar_stairs";
     }
 
+    /** Registry: Item minecraft:bamboo_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_bamboo_slab
@@ -5914,6 +6652,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_slab";
     }
 
+    /** Registry: Item minecraft:brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_brick_stairs
@@ -5922,6 +6661,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brick_stairs";
     }
 
+    /** Registry: Item minecraft:weathered_copper_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_trapdoor
@@ -5930,6 +6670,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_trapdoor";
     }
 
+    /** Registry: Item minecraft:smooth_red_sandstone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_smooth_red_sandstone_slab
@@ -5938,6 +6679,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_red_sandstone_slab";
     }
 
+    /** Registry: Item minecraft:moss_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_moss_block
@@ -5946,6 +6688,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:moss_block";
     }
 
+    /** Registry: Item minecraft:purple_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_purple_concrete_powder
@@ -5954,6 +6697,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_concrete_powder";
     }
 
+    /** Registry: Item minecraft:pink_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_pink_glazed_terracotta
@@ -5962,6 +6706,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:short_grass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_short_grass
@@ -5970,6 +6715,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:short_grass";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_cut_copper_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_cut_copper_slab
@@ -5978,6 +6724,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_cut_copper_slab";
     }
 
+    /** Registry: Item minecraft:fire_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_fire_coral_fan
@@ -5986,6 +6733,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fire_coral_fan";
     }
 
+    /** Registry: Item minecraft:spruce_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_spruce_trapdoor
@@ -5994,6 +6742,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_trapdoor";
     }
 
+    /** Registry: Item minecraft:chain_command_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_chain_command_block
@@ -6002,6 +6751,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chain_command_block";
     }
 
+    /** Registry: Item minecraft:red_sandstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_red_sandstone
@@ -6010,6 +6760,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_sandstone";
     }
 
+    /** Registry: Item minecraft:red_nether_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_red_nether_brick_slab
@@ -6018,6 +6769,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_nether_brick_slab";
     }
 
+    /** Registry: Item minecraft:exposed_chiseled_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_exposed_chiseled_copper
@@ -6026,6 +6778,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_chiseled_copper";
     }
 
+    /** Registry: Item minecraft:spruce_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_spruce_fence_gate
@@ -6034,6 +6787,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_fence_gate";
     }
 
+    /** Registry: Item minecraft:exposed_cut_copper_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_exposed_cut_copper_slab
@@ -6042,6 +6796,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_cut_copper_slab";
     }
 
+    /** Registry: Item minecraft:red_nether_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_red_nether_brick_stairs
@@ -6050,6 +6805,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_nether_brick_stairs";
     }
 
+    /** Registry: Item minecraft:green_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_green_glazed_terracotta
@@ -6058,6 +6814,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:jungle_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_jungle_planks
@@ -6066,6 +6823,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_planks";
     }
 
+    /** Registry: Item minecraft:deepslate_redstone_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_deepslate_redstone_ore
@@ -6074,6 +6832,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_redstone_ore";
     }
 
+    /** Registry: Item minecraft:dead_brain_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_dead_brain_coral_block
@@ -6082,6 +6841,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_brain_coral_block";
     }
 
+    /** Registry: Item minecraft:mangrove_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_mangrove_fence
@@ -6090,6 +6850,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_fence";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_grate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_grate
@@ -6098,6 +6859,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_grate";
     }
 
+    /** Registry: Item minecraft:anvil. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_anvil
@@ -6106,6 +6868,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:anvil";
     }
 
+    /** Registry: Item minecraft:birch_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_birch_trapdoor
@@ -6114,6 +6877,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_trapdoor";
     }
 
+    /** Registry: Item minecraft:tuff_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_tuff_bricks
@@ -6122,6 +6886,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tuff_bricks";
     }
 
+    /** Registry: Item minecraft:mangrove_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_mangrove_leaves
@@ -6130,6 +6895,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_leaves";
     }
 
+    /** Registry: Item minecraft:cobbled_deepslate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_cobbled_deepslate
@@ -6138,6 +6904,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cobbled_deepslate";
     }
 
+    /** Registry: Item minecraft:quartz_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_quartz_slab
@@ -6146,6 +6913,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:quartz_slab";
     }
 
+    /** Registry: Item minecraft:bookshelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_bookshelf
@@ -6154,6 +6922,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bookshelf";
     }
 
+    /** Registry: Item minecraft:mud. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_mud
@@ -6162,6 +6931,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mud";
     }
 
+    /** Registry: Item minecraft:lit_pumpkin. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_lit_pumpkin
@@ -6170,6 +6940,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lit_pumpkin";
     }
 
+    /** Registry: Item minecraft:ice. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_ice
@@ -6178,6 +6949,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ice";
     }
 
+    /** Registry: Item minecraft:air. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_air
@@ -6186,6 +6958,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:air";
     }
 
+    /** Registry: Item minecraft:bed. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_bed
@@ -6194,6 +6967,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bed";
     }
 
+    /** Registry: Item minecraft:black_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_black_concrete
@@ -6202,6 +6976,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_concrete";
     }
 
+    /** Registry: Item minecraft:tnt. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_tnt
@@ -6210,6 +6985,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tnt";
     }
 
+    /** Registry: Item minecraft:web. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_web
@@ -6218,6 +6994,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:web";
     }
 
+    /** Registry: Item minecraft:dead_tube_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_dead_tube_coral_fan
@@ -6226,6 +7003,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_tube_coral_fan";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_chest
@@ -6234,6 +7012,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_chest";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_chain
@@ -6242,6 +7021,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_chain";
     }
 
+    /** Registry: Item minecraft:polished_diorite_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_polished_diorite_stairs
@@ -6250,6 +7030,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_diorite_stairs";
     }
 
+    /** Registry: Item minecraft:blue_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_blue_concrete_powder
@@ -6258,6 +7039,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_concrete_powder";
     }
 
+    /** Registry: Item minecraft:orange_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_orange_concrete
@@ -6266,6 +7048,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_concrete";
     }
 
+    /** Registry: Item minecraft:crying_obsidian. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_crying_obsidian
@@ -6274,6 +7057,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crying_obsidian";
     }
 
+    /** Registry: Item minecraft:lime_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_lime_carpet
@@ -6282,6 +7066,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_carpet";
     }
 
+    /** Registry: Item minecraft:closed_eyeblossom. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_closed_eyeblossom
@@ -6290,6 +7075,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:closed_eyeblossom";
     }
 
+    /** Registry: Item minecraft:dead_fire_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_dead_fire_coral_fan
@@ -6298,6 +7084,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_fire_coral_fan";
     }
 
+    /** Registry: Item minecraft:decorated_pot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_decorated_pot
@@ -6306,6 +7093,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:decorated_pot";
     }
 
+    /** Registry: Item minecraft:enchanting_table. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_enchanting_table
@@ -6314,6 +7102,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:enchanting_table";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_wall
@@ -6322,6 +7111,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_wall";
     }
 
+    /** Registry: Item minecraft:orange_tulip. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_orange_tulip
@@ -6330,6 +7120,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_tulip";
     }
 
+    /** Registry: Item minecraft:brown_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_brown_shulker_box
@@ -6338,6 +7129,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_shulker_box";
     }
 
+    /** Registry: Item minecraft:azalea. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_azalea
@@ -6346,6 +7138,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:azalea";
     }
 
+    /** Registry: Item minecraft:mud_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_mud_bricks
@@ -6354,6 +7147,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mud_bricks";
     }
 
+    /** Registry: Item minecraft:acacia_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_acacia_wood
@@ -6362,6 +7156,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_wood";
     }
 
+    /** Registry: Item minecraft:sulfur_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_sulfur_brick_wall
@@ -6370,6 +7165,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_brick_wall";
     }
 
+    /** Registry: Item minecraft:gray_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_gray_stained_glass_pane
@@ -6378,6 +7174,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:hopper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_hopper
@@ -6386,6 +7183,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:hopper";
     }
 
+    /** Registry: Item minecraft:bell. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_bell
@@ -6394,6 +7192,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bell";
     }
 
+    /** Registry: Item minecraft:lectern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_lectern
@@ -6402,6 +7201,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lectern";
     }
 
+    /** Registry: Item minecraft:bush. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_bush
@@ -6410,6 +7210,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bush";
     }
 
+    /** Registry: Item minecraft:stripped_crimson_stem. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_stripped_crimson_stem
@@ -6418,6 +7219,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_crimson_stem";
     }
 
+    /** Registry: Item minecraft:light_blue_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_light_blue_shulker_box
@@ -6426,6 +7228,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_shulker_box";
     }
 
+    /** Registry: Item minecraft:jungle_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_jungle_stairs
@@ -6434,6 +7237,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_stairs";
     }
 
+    /** Registry: Item minecraft:mangrove_propagule. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_mangrove_propagule
@@ -6442,6 +7246,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_propagule";
     }
 
+    /** Registry: Item minecraft:cactus. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_cactus
@@ -6450,6 +7255,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cactus";
     }
 
+    /** Registry: Item minecraft:budding_amethyst. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_budding_amethyst
@@ -6458,6 +7264,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:budding_amethyst";
     }
 
+    /** Registry: Item minecraft:sniffer_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_sniffer_egg
@@ -6466,6 +7273,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sniffer_egg";
     }
 
+    /** Registry: Item minecraft:birch_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_birch_stairs
@@ -6474,6 +7282,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_stairs";
     }
 
+    /** Registry: Item minecraft:nether_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_nether_brick_wall
@@ -6482,6 +7291,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_brick_wall";
     }
 
+    /** Registry: Item minecraft:purple_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_purple_glazed_terracotta
@@ -6490,6 +7300,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:green_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_green_concrete_powder
@@ -6498,6 +7309,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_concrete_powder";
     }
 
+    /** Registry: Item minecraft:bedrock. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_bedrock
@@ -6506,6 +7318,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bedrock";
     }
 
+    /** Registry: Item minecraft:spruce_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_spruce_slab
@@ -6514,6 +7327,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_slab";
     }
 
+    /** Registry: Item minecraft:blackstone_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_blackstone_stairs
@@ -6522,6 +7336,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blackstone_stairs";
     }
 
+    /** Registry: Item minecraft:blue_ice. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_blue_ice
@@ -6530,6 +7345,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_ice";
     }
 
+    /** Registry: Item minecraft:cyan_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_cyan_shulker_box
@@ -6538,6 +7354,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_shulker_box";
     }
 
+    /** Registry: Item minecraft:polished_andesite_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_polished_andesite_stairs
@@ -6546,6 +7363,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_andesite_stairs";
     }
 
+    /** Registry: Item minecraft:piglin_head. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_piglin_head
@@ -6554,6 +7372,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:piglin_head";
     }
 
+    /** Registry: Item minecraft:sculk. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_sculk
@@ -6562,6 +7381,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sculk";
     }
 
+    /** Registry: Item minecraft:netherrack. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_netherrack
@@ -6570,6 +7390,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherrack";
     }
 
+    /** Registry: Item minecraft:purple_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_purple_candle
@@ -6578,6 +7399,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_candle";
     }
 
+    /** Registry: Item minecraft:mangrove_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_mangrove_button
@@ -6586,6 +7408,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_button";
     }
 
+    /** Registry: Item minecraft:orange_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_orange_carpet
@@ -6594,6 +7417,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_carpet";
     }
 
+    /** Registry: Item minecraft:dead_horn_coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_dead_horn_coral_fan
@@ -6602,6 +7426,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_horn_coral_fan";
     }
 
+    /** Registry: Item minecraft:lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_lantern
@@ -6610,6 +7435,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lantern";
     }
 
+    /** Registry: Item minecraft:crimson_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_crimson_shelf
@@ -6618,6 +7444,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_shelf";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_copper_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_copper_door
@@ -6626,6 +7453,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_copper_door";
     }
 
+    /** Registry: Item minecraft:red_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_red_stained_glass_pane
@@ -6634,6 +7462,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_lightning_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_lightning_rod
@@ -6642,6 +7471,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_lightning_rod";
     }
 
+    /** Registry: Item minecraft:cinnabar_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_cinnabar_brick_slab
@@ -6650,6 +7480,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cinnabar_brick_slab";
     }
 
+    /** Registry: Item minecraft:pink_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_pink_stained_glass_pane
@@ -6658,6 +7489,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:light_blue_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_light_blue_wool
@@ -6666,6 +7498,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_wool";
     }
 
+    /** Registry: Item minecraft:allow. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_allow
@@ -6674,6 +7507,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:allow";
     }
 
+    /** Registry: Item minecraft:dark_oak_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_fence
@@ -6682,6 +7516,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_fence";
     }
 
+    /** Registry: Item minecraft:birch_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_birch_door
@@ -6690,6 +7525,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_door";
     }
 
+    /** Registry: Item minecraft:cherry_shelf. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_cherry_shelf
@@ -6698,6 +7534,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_shelf";
     }
 
+    /** Registry: Item minecraft:chest. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_chest
@@ -6706,6 +7543,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chest";
     }
 
+    /** Registry: Item minecraft:cherry_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_cherry_wood
@@ -6714,6 +7552,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_wood";
     }
 
+    /** Registry: Item minecraft:clay. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_clay
@@ -6722,6 +7561,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:clay";
     }
 
+    /** Registry: Item minecraft:cherry_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_cherry_stairs
@@ -6730,6 +7570,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_stairs";
     }
 
+    /** Registry: Item minecraft:cake. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_cake
@@ -6738,6 +7579,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cake";
     }
 
+    /** Registry: Item minecraft:crimson_hanging_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_crimson_hanging_sign
@@ -6746,6 +7588,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_hanging_sign";
     }
 
+    /** Registry: Item minecraft:sculk_vein. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_sculk_vein
@@ -6754,6 +7597,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sculk_vein";
     }
 
+    /** Registry: Item minecraft:dead_brain_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_dead_brain_coral
@@ -6762,6 +7606,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_brain_coral";
     }
 
+    /** Registry: Item minecraft:deepslate_coal_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_deepslate_coal_ore
@@ -6770,6 +7615,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_coal_ore";
     }
 
+    /** Registry: Item minecraft:weathered_cut_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_weathered_cut_copper
@@ -6778,6 +7624,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_cut_copper";
     }
 
+    /** Registry: Item minecraft:polished_cinnabar. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_polished_cinnabar
@@ -6786,6 +7633,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_cinnabar";
     }
 
+    /** Registry: Item minecraft:cracked_polished_blackstone_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_cracked_polished_blackstone_bricks
@@ -6794,6 +7642,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cracked_polished_blackstone_bricks";
     }
 
+    /** Registry: Item minecraft:wither_skeleton_skull. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_wither_skeleton_skull
@@ -6802,6 +7651,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wither_skeleton_skull";
     }
 
+    /** Registry: Item minecraft:polished_tuff. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_polished_tuff
@@ -6810,6 +7660,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_tuff";
     }
 
+    /** Registry: Item minecraft:magenta_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_magenta_stained_glass
@@ -6818,6 +7669,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_stained_glass";
     }
 
+    /** Registry: Item minecraft:acacia_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_acacia_button
@@ -6826,6 +7678,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_button";
     }
 
+    /** Registry: Item minecraft:chiseled_nether_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_chiseled_nether_bricks
@@ -6834,6 +7687,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_nether_bricks";
     }
 
+    /** Registry: Item minecraft:warped_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_warped_button
@@ -6842,6 +7696,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_button";
     }
 
+    /** Registry: Item minecraft:red_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_red_concrete_powder
@@ -6850,6 +7705,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_concrete_powder";
     }
 
+    /** Registry: Item minecraft:light_gray_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_light_gray_concrete_powder
@@ -6858,6 +7714,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_concrete_powder";
     }
 
+    /** Registry: Item minecraft:deepslate_lapis_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_deepslate_lapis_ore
@@ -6866,6 +7723,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_lapis_ore";
     }
 
+    /** Registry: Item minecraft:dead_bubble_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_dead_bubble_coral
@@ -6874,6 +7732,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dead_bubble_coral";
     }
 
+    /** Registry: Item minecraft:cherry_sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_cherry_sapling
@@ -6882,6 +7741,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_sapling";
     }
 
+    /** Registry: Item minecraft:cherry_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_cherry_log
@@ -6890,6 +7750,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_log";
     }
 
+    /** Registry: Item minecraft:prismarine_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_prismarine_stairs
@@ -6898,6 +7759,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine_stairs";
     }
 
+    /** Registry: Item minecraft:white_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_white_carpet
@@ -6906,6 +7768,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_carpet";
     }
 
+    /** Registry: Item minecraft:polished_sulfur_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_polished_sulfur_slab
@@ -6914,6 +7777,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_sulfur_slab";
     }
 
+    /** Registry: Item minecraft:cyan_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_cyan_concrete
@@ -6922,6 +7786,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_concrete";
     }
 
+    /** Registry: Item minecraft:polished_tuff_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_polished_tuff_stairs
@@ -6930,6 +7795,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_tuff_stairs";
     }
 
+    /** Registry: Item minecraft:dragon_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_dragon_egg
@@ -6938,6 +7804,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dragon_egg";
     }
 
+    /** Registry: Item minecraft:blue_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_blue_concrete
@@ -6946,6 +7813,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_concrete";
     }
 
+    /** Registry: Item minecraft:nether_brick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_nether_brick
@@ -6954,6 +7822,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_brick";
     }
 
+    /** Registry: Item minecraft:deepslate_iron_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_deepslate_iron_ore
@@ -6962,6 +7831,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_iron_ore";
     }
 
+    /** Registry: Item minecraft:oxeye_daisy. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_oxeye_daisy
@@ -6970,6 +7840,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxeye_daisy";
     }
 
+    /** Registry: Item minecraft:wheat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_wheat
@@ -6978,6 +7849,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wheat";
     }
 
+    /** Registry: Item minecraft:waxed_cut_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_waxed_cut_copper
@@ -6986,6 +7858,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_cut_copper";
     }
 
+    /** Registry: Item minecraft:sulfur. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_sulfur
@@ -6994,6 +7867,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur";
     }
 
+    /** Registry: Item minecraft:iron_chain. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_iron_chain
@@ -7002,6 +7876,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_chain";
     }
 
+    /** Registry: Item minecraft:resin_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_resin_brick_slab
@@ -7010,6 +7885,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:resin_brick_slab";
     }
 
+    /** Registry: Item minecraft:heavy_core. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_heavy_core
@@ -7018,6 +7894,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:heavy_core";
     }
 
+    /** Registry: Item minecraft:cobbled_deepslate_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_cobbled_deepslate_slab
@@ -7026,6 +7903,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cobbled_deepslate_slab";
     }
 
+    /** Registry: Item minecraft:lilac. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_lilac
@@ -7034,6 +7912,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lilac";
     }
 
+    /** Registry: Item minecraft:pale_oak_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_trapdoor
@@ -7042,6 +7921,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_trapdoor";
     }
 
+    /** Registry: Item minecraft:chiseled_quartz_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_chiseled_quartz_block
@@ -7050,6 +7930,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_quartz_block";
     }
 
+    /** Registry: Item minecraft:spore_blossom. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_spore_blossom
@@ -7058,6 +7939,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spore_blossom";
     }
 
+    /** Registry: Item minecraft:waxed_exposed_copper_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_waxed_exposed_copper_lantern
@@ -7066,6 +7948,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_exposed_copper_lantern";
     }
 
+    /** Registry: Item minecraft:pale_oak_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_stairs
@@ -7074,6 +7957,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_stairs";
     }
 
+    /** Registry: Item minecraft:emerald_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_emerald_ore
@@ -7082,6 +7966,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:emerald_ore";
     }
 
+    /** Registry: Item minecraft:brown_mushroom_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_brown_mushroom_block
@@ -7090,6 +7975,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_mushroom_block";
     }
 
+    /** Registry: Item minecraft:gray_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_gray_concrete_powder
@@ -7098,6 +7984,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_concrete_powder";
     }
 
+    /** Registry: Item minecraft:petrified_oak_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_petrified_oak_slab
@@ -7106,6 +7993,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:petrified_oak_slab";
     }
 
+    /** Registry: Item minecraft:gray_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_gray_concrete
@@ -7114,6 +8002,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_concrete";
     }
 
+    /** Registry: Item minecraft:pink_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_pink_candle
@@ -7122,6 +8011,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_candle";
     }
 
+    /** Registry: Item minecraft:red_nether_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_red_nether_brick_wall
@@ -7130,6 +8020,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_nether_brick_wall";
     }
 
+    /** Registry: Item minecraft:purple_shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_purple_shulker_box
@@ -7138,6 +8029,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_shulker_box";
     }
 
+    /** Registry: Item minecraft:carved_pumpkin. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_carved_pumpkin
@@ -7146,6 +8038,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:carved_pumpkin";
     }
 
+    /** Registry: Item minecraft:dropper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_dropper
@@ -7154,6 +8047,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dropper";
     }
 
+    /** Registry: Item minecraft:stripped_warped_stem. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_stripped_warped_stem
@@ -7162,6 +8056,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_warped_stem";
     }
 
+    /** Registry: Item minecraft:candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_candle
@@ -7170,6 +8065,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:candle";
     }
 
+    /** Registry: Item minecraft:polished_andesite_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_polished_andesite_slab
@@ -7178,6 +8074,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_andesite_slab";
     }
 
+    /** Registry: Item minecraft:pointed_dripstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_pointed_dripstone
@@ -7186,6 +8083,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pointed_dripstone";
     }
 
+    /** Registry: Item minecraft:red_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_red_carpet
@@ -7194,6 +8092,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_carpet";
     }
 
+    /** Registry: Item minecraft:cut_red_sandstone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_cut_red_sandstone_slab
@@ -7202,6 +8101,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cut_red_sandstone_slab";
     }
 
+    /** Registry: Item minecraft:deepslate_brick_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_deepslate_brick_stairs
@@ -7210,6 +8110,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_brick_stairs";
     }
 
+    /** Registry: Item minecraft:dark_prismarine_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_dark_prismarine_stairs
@@ -7218,6 +8119,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_prismarine_stairs";
     }
 
+    /** Registry: Item minecraft:creaking_heart. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_creaking_heart
@@ -7226,6 +8128,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:creaking_heart";
     }
 
+    /** Registry: Item minecraft:pale_oak_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_button
@@ -7234,6 +8137,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_button";
     }
 
+    /** Registry: Item minecraft:chiseled_tuff_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_chiseled_tuff_bricks
@@ -7242,6 +8146,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_tuff_bricks";
     }
 
+    /** Registry: Item minecraft:light_blue_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_light_blue_concrete
@@ -7250,6 +8155,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_concrete";
     }
 
+    /** Registry: Item minecraft:exposed_copper_golem_statue. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_exposed_copper_golem_statue
@@ -7258,6 +8164,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:exposed_copper_golem_statue";
     }
 
+    /** Registry: Item minecraft:red_tulip. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_red_tulip
@@ -7266,6 +8173,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_tulip";
     }
 
+    /** Registry: Item minecraft:cauldron. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_cauldron
@@ -7274,6 +8182,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cauldron";
     }
 
+    /** Registry: Item minecraft:tube_coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_tube_coral_block
@@ -7282,6 +8191,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tube_coral_block";
     }
 
+    /** Registry: Item minecraft:chiseled_red_sandstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_chiseled_red_sandstone
@@ -7290,6 +8200,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_red_sandstone";
     }
 
+    /** Registry: Item minecraft:birch_sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_birch_sapling
@@ -7298,6 +8209,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_sapling";
     }
 
+    /** Registry: Item minecraft:dark_oak_trapdoor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_trapdoor
@@ -7306,6 +8218,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_trapdoor";
     }
 
+    /** Registry: Item minecraft:orange_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_orange_terracotta
@@ -7314,6 +8227,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_terracotta";
     }
 
+    /** Registry: Item minecraft:brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_brick_slab
@@ -7322,6 +8236,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brick_slab";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper
@@ -7330,6 +8245,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper";
     }
 
+    /** Registry: Item minecraft:oak_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_oak_planks
@@ -7338,6 +8254,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_planks";
     }
 
+    /** Registry: Item minecraft:stripped_oak_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_stripped_oak_log
@@ -7346,6 +8263,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_oak_log";
     }
 
+    /** Registry: Item minecraft:smooth_stone_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_smooth_stone_slab
@@ -7354,6 +8272,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_stone_slab";
     }
 
+    /** Registry: Item minecraft:polished_andesite. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_polished_andesite
@@ -7362,6 +8281,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_andesite";
     }
 
+    /** Registry: Item minecraft:sea_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_sea_lantern
@@ -7370,6 +8290,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sea_lantern";
     }
 
+    /** Registry: Item minecraft:brewing_stand. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_brewing_stand
@@ -7378,6 +8299,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brewing_stand";
     }
 
+    /** Registry: Item minecraft:weathered_copper_bulb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_bulb
@@ -7386,6 +8308,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_bulb";
     }
 
+    /** Registry: Item minecraft:weathered_copper_bars. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper_bars
@@ -7394,6 +8317,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper_bars";
     }
 
+    /** Registry: Item minecraft:blast_furnace. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_blast_furnace
@@ -7402,6 +8326,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blast_furnace";
     }
 
+    /** Registry: Item minecraft:crimson_roots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_crimson_roots
@@ -7410,6 +8335,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_roots";
     }
 
+    /** Registry: Item minecraft:acacia_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_acacia_slab
@@ -7418,6 +8344,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_slab";
     }
 
+    /** Registry: Item minecraft:stonecutter_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_stonecutter_block
@@ -7426,6 +8353,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stonecutter_block";
     }
 
+    /** Registry: Item minecraft:smooth_quartz_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_smooth_quartz_slab
@@ -7434,6 +8362,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_quartz_slab";
     }
 
+    /** Registry: Item minecraft:sulfur_brick_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_sulfur_brick_slab
@@ -7442,6 +8371,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_brick_slab";
     }
 
+    /** Registry: Item minecraft:yellow_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_yellow_concrete_powder
@@ -7450,6 +8380,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_concrete_powder";
     }
 
+    /** Registry: Item minecraft:lime_stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_lime_stained_glass_pane
@@ -7458,6 +8389,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:yellow_stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_yellow_stained_glass
@@ -7466,6 +8398,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_stained_glass";
     }
 
+    /** Registry: Item minecraft:polished_cinnabar_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_polished_cinnabar_stairs
@@ -7474,6 +8407,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_cinnabar_stairs";
     }
 
+    /** Registry: Item minecraft:spruce_wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_spruce_wood
@@ -7482,6 +8416,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_wood";
     }
 
+    /** Registry: Item minecraft:blackstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_blackstone
@@ -7490,6 +8425,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blackstone";
     }
 
+    /** Registry: Item minecraft:acacia_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_acacia_fence_gate
@@ -7498,6 +8434,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_fence_gate";
     }
 
+    /** Registry: Item minecraft:wildflowers. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_wildflowers
@@ -7506,6 +8443,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wildflowers";
     }
 
+    /** Registry: Item minecraft:lapis_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_lapis_ore
@@ -7514,6 +8452,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lapis_ore";
     }
 
+    /** Registry: Item minecraft:red_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_red_concrete
@@ -7522,6 +8461,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_concrete";
     }
 
+    /** Registry: Item minecraft:pink_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_pink_carpet
@@ -7530,6 +8470,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_carpet";
     }
 
+    /** Registry: Item minecraft:smooth_quartz_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_smooth_quartz_stairs
@@ -7538,6 +8479,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_quartz_stairs";
     }
 
+    /** Registry: Item minecraft:waxed_copper_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_lantern
@@ -7546,6 +8488,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_lantern";
     }
 
+    /** Registry: Item minecraft:azalea_leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_azalea_leaves
@@ -7554,6 +8497,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:azalea_leaves";
     }
 
+    /** Registry: Item minecraft:purpur_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_purpur_block
@@ -7562,6 +8506,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purpur_block";
     }
 
+    /** Registry: Item minecraft:cyan_candle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_cyan_candle
@@ -7570,6 +8515,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_candle";
     }
 
+    /** Registry: Item minecraft:waxed_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper
@@ -7578,6 +8524,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper";
     }
 
+    /** Registry: Item minecraft:repeating_command_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_repeating_command_block
@@ -7586,6 +8533,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:repeating_command_block";
     }
 
+    /** Registry: Item minecraft:nether_wart. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_nether_wart
@@ -7594,6 +8542,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_wart";
     }
 
+    /** Registry: Item minecraft:purple_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_purple_carpet
@@ -7602,6 +8551,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_carpet";
     }
 
+    /** Registry: Item minecraft:crimson_fungus. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_crimson_fungus
@@ -7610,6 +8560,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_fungus";
     }
 
+    /** Registry: Item minecraft:cherry_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_cherry_planks
@@ -7618,6 +8569,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_planks";
     }
 
+    /** Registry: Item minecraft:polished_deepslate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_polished_deepslate
@@ -7626,6 +8578,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_deepslate";
     }
 
+    /** Registry: Item minecraft:smooth_red_sandstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_smooth_red_sandstone
@@ -7634,6 +8587,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:smooth_red_sandstone";
     }
 
+    /** Registry: Item minecraft:purpur_stairs. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_purpur_stairs
@@ -7642,6 +8596,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purpur_stairs";
     }
 
+    /** Registry: Item minecraft:tube_coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_tube_coral
@@ -7650,6 +8605,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tube_coral";
     }
 
+    /** Registry: Item minecraft:waxed_copper_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_door
@@ -7658,6 +8614,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_door";
     }
 
+    /** Registry: Item minecraft:cinnabar_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_cinnabar_brick_wall
@@ -7666,6 +8623,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cinnabar_brick_wall";
     }
 
+    /** Registry: Item minecraft:birch_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_birch_button
@@ -7674,6 +8632,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_button";
     }
 
+    /** Registry: Item minecraft:peony. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_peony
@@ -7682,6 +8641,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:peony";
     }
 
+    /** Registry: Item minecraft:command_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_command_block
@@ -7690,6 +8650,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:command_block";
     }
 
+    /** Registry: Item minecraft:polished_blackstone_button. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_polished_blackstone_button
@@ -7698,6 +8659,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_blackstone_button";
     }
 
+    /** Registry: Item minecraft:crafter. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_crafter
@@ -7706,6 +8668,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crafter";
     }
 
+    /** Registry: Item minecraft:spruce_planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_spruce_planks
@@ -7714,6 +8677,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_planks";
     }
 
+    /** Registry: Item minecraft:furnace. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_furnace
@@ -7722,6 +8686,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:furnace";
     }
 
+    /** Registry: Item minecraft:amethyst_cluster. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_amethyst_cluster
@@ -7730,6 +8695,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:amethyst_cluster";
     }
 
+    /** Registry: Item minecraft:waxed_chiseled_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_waxed_chiseled_copper
@@ -7738,6 +8704,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_chiseled_copper";
     }
 
+    /** Registry: Item minecraft:waxed_cut_copper_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_waxed_cut_copper_slab
@@ -7746,6 +8713,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_cut_copper_slab";
     }
 
+    /** Registry: Item minecraft:polished_deepslate_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_polished_deepslate_wall
@@ -7754,6 +8722,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_deepslate_wall";
     }
 
+    /** Registry: Item minecraft:dried_kelp_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_dried_kelp_block
@@ -7762,6 +8731,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dried_kelp_block";
     }
 
+    /** Registry: Item minecraft:crimson_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_crimson_fence
@@ -7770,6 +8740,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_fence";
     }
 
+    /** Registry: Item minecraft:cinnabar_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_cinnabar_slab
@@ -7778,6 +8749,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cinnabar_slab";
     }
 
+    /** Registry: Item minecraft:chiseled_tuff. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_chiseled_tuff
@@ -7786,6 +8758,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chiseled_tuff";
     }
 
+    /** Registry: Item minecraft:lime_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_lime_concrete_powder
@@ -7794,6 +8767,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_concrete_powder";
     }
 
+    /** Registry: Item minecraft:turtle_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_turtle_egg
@@ -7802,6 +8776,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:turtle_egg";
     }
 
+    /** Registry: Item minecraft:magma. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_magma
@@ -7810,6 +8785,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magma";
     }
 
+    /** Registry: Item minecraft:dispenser. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_dispenser
@@ -7818,6 +8794,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dispenser";
     }
 
+    /** Registry: Item minecraft:brown_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_brown_terracotta
@@ -7826,6 +8803,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_terracotta";
     }
 
+    /** Registry: Item minecraft:deepslate_diamond_ore. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_deepslate_diamond_ore
@@ -7834,6 +8812,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:deepslate_diamond_ore";
     }
 
+    /** Registry: Item minecraft:grindstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_grindstone
@@ -7842,6 +8821,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:grindstone";
     }
 
+    /** Registry: Item minecraft:waxed_copper_golem_statue. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_waxed_copper_golem_statue
@@ -7850,6 +8830,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_copper_golem_statue";
     }
 
+    /** Registry: Item minecraft:light_gray_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_light_gray_wool
@@ -7858,6 +8839,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_wool";
     }
 
+    /** Registry: Item minecraft:soul_campfire. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_soul_campfire
@@ -7866,6 +8848,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:soul_campfire";
     }
 
+    /** Registry: Item minecraft:prismarine_bricks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_prismarine_bricks
@@ -7874,6 +8857,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine_bricks";
     }
 
+    /** Registry: Item minecraft:wooden_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_wooden_pressure_plate
@@ -7882,6 +8866,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_pressure_plate";
     }
 
+    /** Registry: Item minecraft:sandstone_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_sandstone_wall
@@ -7890,6 +8875,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sandstone_wall";
     }
 
+    /** Registry: Item minecraft:birch_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_birch_fence
@@ -7898,6 +8884,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_fence";
     }
 
+    /** Registry: Item minecraft:waxed_oxidized_copper_grate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_waxed_oxidized_copper_grate
@@ -7906,6 +8893,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_oxidized_copper_grate";
     }
 
+    /** Registry: Item minecraft:damaged_anvil. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_damaged_anvil
@@ -7914,6 +8902,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:damaged_anvil";
     }
 
+    /** Registry: Item minecraft:white_concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_white_concrete
@@ -7922,6 +8911,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_concrete";
     }
 
+    /** Registry: Item minecraft:trial_spawner. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_trial_spawner
@@ -7930,6 +8920,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:trial_spawner";
     }
 
+    /** Registry: Item minecraft:acacia_fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_acacia_fence
@@ -7938,6 +8929,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_fence";
     }
 
+    /** Registry: Item minecraft:grass_path. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_grass_path
@@ -7946,6 +8938,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:grass_path";
     }
 
+    /** Registry: Item minecraft:resin_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_resin_brick_wall
@@ -7954,6 +8947,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:resin_brick_wall";
     }
 
+    /** Registry: Item minecraft:cobbled_deepslate_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_cobbled_deepslate_wall
@@ -7962,6 +8956,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cobbled_deepslate_wall";
     }
 
+    /** Registry: Item minecraft:waxed_weathered_lightning_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_waxed_weathered_lightning_rod
@@ -7970,6 +8965,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:waxed_weathered_lightning_rod";
     }
 
+    /** Registry: Item minecraft:orange_concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_orange_concrete_powder
@@ -7978,6 +8974,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_concrete_powder";
     }
 
+    /** Registry: Item minecraft:weathered_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_weathered_copper
@@ -7986,6 +8983,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:weathered_copper";
     }
 
+    /** Registry: Item minecraft:mossy_stone_brick_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_mossy_stone_brick_wall
@@ -7994,6 +8992,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mossy_stone_brick_wall";
     }
 
+    /** Registry: Item minecraft:polished_sulfur_wall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_polished_sulfur_wall
@@ -8002,6 +9001,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polished_sulfur_wall";
     }
 
+    /** Registry: Item minecraft:lime_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_lime_terracotta
@@ -8010,6 +9010,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_terracotta";
     }
 
+    /** Registry: Item minecraft:cherry_fence_gate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_cherry_fence_gate
@@ -8018,6 +9019,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_fence_gate";
     }
 
+    /** Registry: Item minecraft:gray_glazed_terracotta. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_gray_glazed_terracotta
@@ -8026,6 +9028,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_glazed_terracotta";
     }
 
+    /** Registry: Item minecraft:lodestone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_lodestone
@@ -8034,6 +9037,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lodestone";
     }
 
+    /** Registry: Item minecraft:bamboo_mosaic. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_bamboo_mosaic
@@ -8042,6 +9046,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_mosaic";
     }
 
+    /** Registry: Item minecraft:raw_iron_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_raw_iron_block
@@ -8050,6 +9055,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:raw_iron_block";
     }
 
+    /** Registry: Item minecraft:light_gray_carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_light_gray_carpet
@@ -8058,6 +9064,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_carpet";
     }
 
+    /** Registry: Item minecraft:purple_wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_purple_wool
@@ -8066,6 +9073,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_wool";
     }
 
+    /** Registry: Item minecraft:iron_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_iron_block
@@ -8074,6 +9082,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_block";
     }
 
+    /** Registry: Item minecraft:ladder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_ladder
@@ -8082,6 +9091,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ladder";
     }
 
+    /** Registry: Item minecraft:crimson_pressure_plate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_crimson_pressure_plate
@@ -8090,6 +9100,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_pressure_plate";
     }
 
+    /** Registry: Item minecraft:stripped_mangrove_log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_stripped_mangrove_log
@@ -8098,6 +9109,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stripped_mangrove_log";
     }
 
+    /** Registry: Item minecraft:copper_lantern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_copper_lantern
@@ -8106,6 +9118,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_lantern";
     }
 
+    /** Registry: Item minecraft:gravel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_gravel
@@ -8114,6 +9127,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gravel";
     }
 
+    /** Registry: Item minecraft:cartography_table. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_cartography_table
@@ -8122,6 +9136,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cartography_table";
     }
 
+    /** Registry: Item minecraft:oxidized_copper_door. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_oxidized_copper_door
@@ -8130,6 +9145,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oxidized_copper_door";
     }
 
+    /** Registry: Item minecraft:dandelion. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_dandelion
@@ -8138,6 +9154,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dandelion";
     }
 
+    /** Registry: Item minecraft:wool. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_wool
@@ -8146,6 +9163,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wool";
     }
 
+    /** Registry: Item minecraft:log. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_log
@@ -8154,6 +9172,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:log";
     }
 
+    /** Registry: Item minecraft:log2. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_log2
@@ -8162,6 +9181,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:log2";
     }
 
+    /** Registry: Item minecraft:coral. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_coral
@@ -8170,6 +9190,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coral";
     }
 
+    /** Registry: Item minecraft:fence. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_fence
@@ -8178,6 +9199,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fence";
     }
 
+    /** Registry: Item minecraft:carpet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_carpet
@@ -8186,6 +9208,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:carpet";
     }
 
+    /** Registry: Item minecraft:shulker_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_shulker_box
@@ -8194,6 +9217,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:shulker_box";
     }
 
+    /** Registry: Item minecraft:concrete. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_concrete
@@ -8202,6 +9226,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:concrete";
     }
 
+    /** Registry: Item minecraft:stained_hardened_clay. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_stained_hardened_clay
@@ -8210,6 +9235,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stained_hardened_clay";
     }
 
+    /** Registry: Item minecraft:concrete_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_concrete_powder
@@ -8218,6 +9244,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:concrete_powder";
     }
 
+    /** Registry: Item minecraft:stained_glass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_stained_glass
@@ -8226,6 +9253,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stained_glass";
     }
 
+    /** Registry: Item minecraft:stained_glass_pane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_stained_glass_pane
@@ -8234,6 +9262,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stained_glass_pane";
     }
 
+    /** Registry: Item minecraft:planks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_planks
@@ -8242,6 +9271,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:planks";
     }
 
+    /** Registry: Item minecraft:wooden_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_wooden_slab
@@ -8250,6 +9280,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_slab";
     }
 
+    /** Registry: Item minecraft:leaves. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_leaves
@@ -8258,6 +9289,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leaves";
     }
 
+    /** Registry: Item minecraft:leaves2. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_leaves2
@@ -8266,6 +9298,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leaves2";
     }
 
+    /** Registry: Item minecraft:wood. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_wood
@@ -8274,6 +9307,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wood";
     }
 
+    /** Registry: Item minecraft:sapling. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_sapling
@@ -8282,6 +9316,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sapling";
     }
 
+    /** Registry: Item minecraft:coral_fan. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_coral_fan
@@ -8290,6 +9325,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coral_fan";
     }
 
+    /** Registry: Item minecraft:coral_fan_dead. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_coral_fan_dead
@@ -8298,6 +9334,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coral_fan_dead";
     }
 
+    /** Registry: Item minecraft:red_flower. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_red_flower
@@ -8306,6 +9343,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_flower";
     }
 
+    /** Registry: Item minecraft:tallgrass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_tallgrass
@@ -8314,6 +9352,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tallgrass";
     }
 
+    /** Registry: Item minecraft:coral_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_coral_block
@@ -8322,6 +9361,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coral_block";
     }
 
+    /** Registry: Item minecraft:double_plant. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_double_plant
@@ -8330,6 +9370,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:double_plant";
     }
 
+    /** Registry: Item minecraft:stone_block_slab. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_stone_block_slab
@@ -8338,6 +9379,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_block_slab";
     }
 
+    /** Registry: Item minecraft:stone_block_slab2. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_stone_block_slab2
@@ -8346,6 +9388,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_block_slab2";
     }
 
+    /** Registry: Item minecraft:stone_block_slab3. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_stone_block_slab3
@@ -8354,6 +9397,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_block_slab3";
     }
 
+    /** Registry: Item minecraft:stone_block_slab4. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_stone_block_slab4
@@ -8362,6 +9406,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_block_slab4";
     }
 
+    /** Registry: Item minecraft:monster_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_monster_egg
@@ -8370,6 +9415,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:monster_egg";
     }
 
+    /** Registry: Item minecraft:stonebrick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_stonebrick
@@ -8378,6 +9424,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stonebrick";
     }
 
+    /** Registry: Item minecraft:light_block. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_light_block
@@ -8386,6 +9433,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_block";
     }
 
+    /** Registry: Item minecraft:skull. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_skull
@@ -8394,6 +9442,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:skull";
     }
 
+    /** Registry: Item minecraft:chicken. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_chicken
@@ -8402,6 +9451,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chicken";
     }
 
+    /** Registry: Item minecraft:rabbit. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_rabbit
@@ -8410,6 +9460,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rabbit";
     }
 
+    /** Registry: Item minecraft:cod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_cod
@@ -8418,6 +9469,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cod";
     }
 
+    /** Registry: Item minecraft:pufferfish. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_pufferfish
@@ -8426,6 +9478,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pufferfish";
     }
 
+    /** Registry: Item minecraft:salmon. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_salmon
@@ -8434,6 +9487,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:salmon";
     }
 
+    /** Registry: Item minecraft:minecart. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_minecart
@@ -8442,6 +9496,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:minecart";
     }
 
+    /** Registry: Item minecraft:hopper_minecart. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_hopper_minecart
@@ -8450,6 +9505,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:hopper_minecart";
     }
 
+    /** Registry: Item minecraft:tnt_minecart. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_tnt_minecart
@@ -8458,6 +9514,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tnt_minecart";
     }
 
+    /** Registry: Item minecraft:chest_minecart. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_chest_minecart
@@ -8466,6 +9523,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chest_minecart";
     }
 
+    /** Registry: Item minecraft:command_block_minecart. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_command_block_minecart
@@ -8474,6 +9532,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:command_block_minecart";
     }
 
+    /** Registry: Item minecraft:arrow. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_arrow
@@ -8482,6 +9541,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:arrow";
     }
 
+    /** Registry: Item minecraft:snowball. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_snowball
@@ -8490,6 +9550,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:snowball";
     }
 
+    /** Registry: Item minecraft:egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_egg
@@ -8498,6 +9559,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:egg";
     }
 
+    /** Registry: Item minecraft:painting. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_painting
@@ -8506,6 +9568,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:painting";
     }
 
+    /** Registry: Item minecraft:splash_potion. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_splash_potion
@@ -8514,6 +9577,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:splash_potion";
     }
 
+    /** Registry: Item minecraft:ender_pearl. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_ender_pearl
@@ -8522,6 +9586,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ender_pearl";
     }
 
+    /** Registry: Item minecraft:boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_boat
@@ -8530,6 +9595,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:boat";
     }
 
+    /** Registry: Item minecraft:chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_chest_boat
@@ -8538,6 +9604,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chest_boat";
     }
 
+    /** Registry: Item minecraft:lingering_potion. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_lingering_potion
@@ -8546,6 +9613,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lingering_potion";
     }
 
+    /** Registry: Item minecraft:armor_stand. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_armor_stand
@@ -8554,6 +9622,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:armor_stand";
     }
 
+    /** Registry: Item minecraft:wheat_seeds. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_wheat_seeds
@@ -8562,6 +9631,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wheat_seeds";
     }
 
+    /** Registry: Item minecraft:pumpkin_seeds. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_pumpkin_seeds
@@ -8570,6 +9640,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pumpkin_seeds";
     }
 
+    /** Registry: Item minecraft:melon_seeds. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_melon_seeds
@@ -8578,6 +9649,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:melon_seeds";
     }
 
+    /** Registry: Item minecraft:beetroot_seeds. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_beetroot_seeds
@@ -8586,6 +9658,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:beetroot_seeds";
     }
 
+    /** Registry: Item minecraft:torchflower_seeds. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_torchflower_seeds
@@ -8594,6 +9667,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:torchflower_seeds";
     }
 
+    /** Registry: Item minecraft:pitcher_pod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_pitcher_pod
@@ -8602,6 +9676,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pitcher_pod";
     }
 
+    /** Registry: Item minecraft:potato. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_potato
@@ -8610,6 +9685,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:potato";
     }
 
+    /** Registry: Item minecraft:poisonous_potato. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_poisonous_potato
@@ -8618,6 +9694,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:poisonous_potato";
     }
 
+    /** Registry: Item minecraft:carrot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_carrot
@@ -8626,6 +9703,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:carrot";
     }
 
+    /** Registry: Item minecraft:golden_carrot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_golden_carrot
@@ -8634,6 +9712,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_carrot";
     }
 
+    /** Registry: Item minecraft:apple. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_apple
@@ -8642,6 +9721,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:apple";
     }
 
+    /** Registry: Item minecraft:golden_apple. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_golden_apple
@@ -8650,6 +9730,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_apple";
     }
 
+    /** Registry: Item minecraft:enchanted_golden_apple. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_enchanted_golden_apple
@@ -8658,6 +9739,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:enchanted_golden_apple";
     }
 
+    /** Registry: Item minecraft:melon_slice. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_melon_slice
@@ -8666,6 +9748,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:melon_slice";
     }
 
+    /** Registry: Item minecraft:glistering_melon_slice. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_glistering_melon_slice
@@ -8674,6 +9757,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glistering_melon_slice";
     }
 
+    /** Registry: Item minecraft:sweet_berries. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_sweet_berries
@@ -8682,6 +9766,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sweet_berries";
     }
 
+    /** Registry: Item minecraft:glow_berries. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_glow_berries
@@ -8690,6 +9775,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glow_berries";
     }
 
+    /** Registry: Item minecraft:honeycomb. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_honeycomb
@@ -8698,6 +9784,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:honeycomb";
     }
 
+    /** Registry: Item minecraft:white_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_white_dye
@@ -8706,6 +9793,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_dye";
     }
 
+    /** Registry: Item minecraft:light_gray_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_light_gray_dye
@@ -8714,6 +9802,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_dye";
     }
 
+    /** Registry: Item minecraft:gray_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_gray_dye
@@ -8722,6 +9811,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_dye";
     }
 
+    /** Registry: Item minecraft:black_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_black_dye
@@ -8730,6 +9820,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_dye";
     }
 
+    /** Registry: Item minecraft:brown_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_brown_dye
@@ -8738,6 +9829,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_dye";
     }
 
+    /** Registry: Item minecraft:red_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_red_dye
@@ -8746,6 +9838,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_dye";
     }
 
+    /** Registry: Item minecraft:orange_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_orange_dye
@@ -8754,6 +9847,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_dye";
     }
 
+    /** Registry: Item minecraft:yellow_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_yellow_dye
@@ -8762,6 +9856,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_dye";
     }
 
+    /** Registry: Item minecraft:lime_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_lime_dye
@@ -8770,6 +9865,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_dye";
     }
 
+    /** Registry: Item minecraft:green_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_green_dye
@@ -8778,6 +9874,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_dye";
     }
 
+    /** Registry: Item minecraft:cyan_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_cyan_dye
@@ -8786,6 +9883,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_dye";
     }
 
+    /** Registry: Item minecraft:light_blue_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_light_blue_dye
@@ -8794,6 +9892,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_dye";
     }
 
+    /** Registry: Item minecraft:blue_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_blue_dye
@@ -8802,6 +9901,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_dye";
     }
 
+    /** Registry: Item minecraft:purple_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_purple_dye
@@ -8810,6 +9910,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_dye";
     }
 
+    /** Registry: Item minecraft:magenta_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_magenta_dye
@@ -8818,6 +9919,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_dye";
     }
 
+    /** Registry: Item minecraft:pink_dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_pink_dye
@@ -8826,6 +9928,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_dye";
     }
 
+    /** Registry: Item minecraft:ink_sac. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_ink_sac
@@ -8834,6 +9937,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ink_sac";
     }
 
+    /** Registry: Item minecraft:glow_ink_sac. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_glow_ink_sac
@@ -8842,6 +9946,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glow_ink_sac";
     }
 
+    /** Registry: Item minecraft:cocoa_beans. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_cocoa_beans
@@ -8850,6 +9955,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cocoa_beans";
     }
 
+    /** Registry: Item minecraft:lapis_lazuli. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_lapis_lazuli
@@ -8858,6 +9964,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lapis_lazuli";
     }
 
+    /** Registry: Item minecraft:bone_meal. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_bone_meal
@@ -8866,6 +9973,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bone_meal";
     }
 
+    /** Registry: Item minecraft:porkchop. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_porkchop
@@ -8874,6 +9982,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:porkchop";
     }
 
+    /** Registry: Item minecraft:beef. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_beef
@@ -8882,6 +9991,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:beef";
     }
 
+    /** Registry: Item minecraft:mutton. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_mutton
@@ -8890,6 +10000,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mutton";
     }
 
+    /** Registry: Item minecraft:tropical_fish. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_tropical_fish
@@ -8898,6 +10009,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tropical_fish";
     }
 
+    /** Registry: Item minecraft:brown_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_brown_egg
@@ -8906,6 +10018,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_egg";
     }
 
+    /** Registry: Item minecraft:blue_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_blue_egg
@@ -8914,6 +10027,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_egg";
     }
 
+    /** Registry: Item minecraft:sugar_cane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_sugar_cane
@@ -8922,6 +10036,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sugar_cane";
     }
 
+    /** Registry: Item minecraft:sugar. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_sugar
@@ -8930,6 +10045,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sugar";
     }
 
+    /** Registry: Item minecraft:rotten_flesh. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_rotten_flesh
@@ -8938,6 +10054,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rotten_flesh";
     }
 
+    /** Registry: Item minecraft:bone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_bone
@@ -8946,6 +10063,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bone";
     }
 
+    /** Registry: Item minecraft:spider_eye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_spider_eye
@@ -8954,6 +10072,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spider_eye";
     }
 
+    /** Registry: Item minecraft:chicken_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_chicken_spawn_egg
@@ -8962,6 +10081,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chicken_spawn_egg";
     }
 
+    /** Registry: Item minecraft:cow_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_cow_spawn_egg
@@ -8970,6 +10090,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cow_spawn_egg";
     }
 
+    /** Registry: Item minecraft:pig_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_pig_spawn_egg
@@ -8978,6 +10099,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pig_spawn_egg";
     }
 
+    /** Registry: Item minecraft:sheep_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_sheep_spawn_egg
@@ -8986,6 +10108,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sheep_spawn_egg";
     }
 
+    /** Registry: Item minecraft:camel_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_camel_spawn_egg
@@ -8994,6 +10117,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:camel_spawn_egg";
     }
 
+    /** Registry: Item minecraft:donkey_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_donkey_spawn_egg
@@ -9002,6 +10126,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:donkey_spawn_egg";
     }
 
+    /** Registry: Item minecraft:horse_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_horse_spawn_egg
@@ -9010,6 +10135,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:horse_spawn_egg";
     }
 
+    /** Registry: Item minecraft:mule_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_mule_spawn_egg
@@ -9018,6 +10144,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mule_spawn_egg";
     }
 
+    /** Registry: Item minecraft:cat_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_cat_spawn_egg
@@ -9026,6 +10153,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cat_spawn_egg";
     }
 
+    /** Registry: Item minecraft:parrot_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_parrot_spawn_egg
@@ -9034,6 +10162,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:parrot_spawn_egg";
     }
 
+    /** Registry: Item minecraft:wolf_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_wolf_spawn_egg
@@ -9042,6 +10171,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wolf_spawn_egg";
     }
 
+    /** Registry: Item minecraft:armadillo_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_armadillo_spawn_egg
@@ -9050,6 +10180,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:armadillo_spawn_egg";
     }
 
+    /** Registry: Item minecraft:bat_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_bat_spawn_egg
@@ -9058,6 +10189,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bat_spawn_egg";
     }
 
+    /** Registry: Item minecraft:bee_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_bee_spawn_egg
@@ -9066,6 +10198,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bee_spawn_egg";
     }
 
+    /** Registry: Item minecraft:fox_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_fox_spawn_egg
@@ -9074,6 +10207,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fox_spawn_egg";
     }
 
+    /** Registry: Item minecraft:goat_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_goat_spawn_egg
@@ -9082,6 +10216,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:goat_spawn_egg";
     }
 
+    /** Registry: Item minecraft:llama_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_llama_spawn_egg
@@ -9090,6 +10225,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:llama_spawn_egg";
     }
 
+    /** Registry: Item minecraft:ocelot_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_ocelot_spawn_egg
@@ -9098,6 +10234,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ocelot_spawn_egg";
     }
 
+    /** Registry: Item minecraft:panda_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_panda_spawn_egg
@@ -9106,6 +10243,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:panda_spawn_egg";
     }
 
+    /** Registry: Item minecraft:polar_bear_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_polar_bear_spawn_egg
@@ -9114,6 +10252,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:polar_bear_spawn_egg";
     }
 
+    /** Registry: Item minecraft:rabbit_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_rabbit_spawn_egg
@@ -9122,6 +10261,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rabbit_spawn_egg";
     }
 
+    /** Registry: Item minecraft:axolotl_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_axolotl_spawn_egg
@@ -9130,6 +10270,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:axolotl_spawn_egg";
     }
 
+    /** Registry: Item minecraft:cod_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_cod_spawn_egg
@@ -9138,6 +10279,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cod_spawn_egg";
     }
 
+    /** Registry: Item minecraft:dolphin_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_dolphin_spawn_egg
@@ -9146,6 +10288,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dolphin_spawn_egg";
     }
 
+    /** Registry: Item minecraft:frog_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_frog_spawn_egg
@@ -9154,6 +10297,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:frog_spawn_egg";
     }
 
+    /** Registry: Item minecraft:glow_squid_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_glow_squid_spawn_egg
@@ -9162,6 +10306,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glow_squid_spawn_egg";
     }
 
+    /** Registry: Item minecraft:nautilus_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_nautilus_spawn_egg
@@ -9170,6 +10315,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nautilus_spawn_egg";
     }
 
+    /** Registry: Item minecraft:pufferfish_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_pufferfish_spawn_egg
@@ -9178,6 +10324,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pufferfish_spawn_egg";
     }
 
+    /** Registry: Item minecraft:salmon_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_salmon_spawn_egg
@@ -9186,6 +10333,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:salmon_spawn_egg";
     }
 
+    /** Registry: Item minecraft:squid_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_squid_spawn_egg
@@ -9194,6 +10342,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:squid_spawn_egg";
     }
 
+    /** Registry: Item minecraft:tadpole_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_tadpole_spawn_egg
@@ -9202,6 +10351,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tadpole_spawn_egg";
     }
 
+    /** Registry: Item minecraft:tropical_fish_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_tropical_fish_spawn_egg
@@ -9210,6 +10360,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tropical_fish_spawn_egg";
     }
 
+    /** Registry: Item minecraft:turtle_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_turtle_spawn_egg
@@ -9218,6 +10369,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:turtle_spawn_egg";
     }
 
+    /** Registry: Item minecraft:allay_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_allay_spawn_egg
@@ -9226,6 +10378,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:allay_spawn_egg";
     }
 
+    /** Registry: Item minecraft:mooshroom_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_mooshroom_spawn_egg
@@ -9234,6 +10387,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mooshroom_spawn_egg";
     }
 
+    /** Registry: Item minecraft:sniffer_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_sniffer_spawn_egg
@@ -9242,6 +10396,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sniffer_spawn_egg";
     }
 
+    /** Registry: Item minecraft:copper_golem_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_copper_golem_spawn_egg
@@ -9250,6 +10405,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_golem_spawn_egg";
     }
 
+    /** Registry: Item minecraft:iron_golem_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_iron_golem_spawn_egg
@@ -9258,6 +10414,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_golem_spawn_egg";
     }
 
+    /** Registry: Item minecraft:snow_golem_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_snow_golem_spawn_egg
@@ -9266,6 +10423,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:snow_golem_spawn_egg";
     }
 
+    /** Registry: Item minecraft:trader_llama_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_trader_llama_spawn_egg
@@ -9274,6 +10432,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:trader_llama_spawn_egg";
     }
 
+    /** Registry: Item minecraft:villager_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_villager_spawn_egg
@@ -9282,6 +10441,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:villager_spawn_egg";
     }
 
+    /** Registry: Item minecraft:wandering_trader_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_wandering_trader_spawn_egg
@@ -9290,6 +10450,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wandering_trader_spawn_egg";
     }
 
+    /** Registry: Item minecraft:bogged_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_bogged_spawn_egg
@@ -9298,6 +10459,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bogged_spawn_egg";
     }
 
+    /** Registry: Item minecraft:camel_husk_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_camel_husk_spawn_egg
@@ -9306,6 +10468,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:camel_husk_spawn_egg";
     }
 
+    /** Registry: Item minecraft:drowned_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_drowned_spawn_egg
@@ -9314,6 +10477,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:drowned_spawn_egg";
     }
 
+    /** Registry: Item minecraft:husk_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_husk_spawn_egg
@@ -9322,6 +10486,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:husk_spawn_egg";
     }
 
+    /** Registry: Item minecraft:parched_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_parched_spawn_egg
@@ -9330,6 +10495,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:parched_spawn_egg";
     }
 
+    /** Registry: Item minecraft:skeleton_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_skeleton_spawn_egg
@@ -9338,6 +10504,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:skeleton_spawn_egg";
     }
 
+    /** Registry: Item minecraft:skeleton_horse_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_skeleton_horse_spawn_egg
@@ -9346,6 +10513,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:skeleton_horse_spawn_egg";
     }
 
+    /** Registry: Item minecraft:stray_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_stray_spawn_egg
@@ -9354,6 +10522,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stray_spawn_egg";
     }
 
+    /** Registry: Item minecraft:zombie_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_zombie_spawn_egg
@@ -9362,6 +10531,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:zombie_spawn_egg";
     }
 
+    /** Registry: Item minecraft:zombie_horse_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_zombie_horse_spawn_egg
@@ -9370,6 +10540,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:zombie_horse_spawn_egg";
     }
 
+    /** Registry: Item minecraft:zombie_nautilus_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_zombie_nautilus_spawn_egg
@@ -9378,6 +10549,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:zombie_nautilus_spawn_egg";
     }
 
+    /** Registry: Item minecraft:zombie_villager_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_zombie_villager_spawn_egg
@@ -9386,6 +10558,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:zombie_villager_spawn_egg";
     }
 
+    /** Registry: Item minecraft:cave_spider_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_cave_spider_spawn_egg
@@ -9394,6 +10567,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cave_spider_spawn_egg";
     }
 
+    /** Registry: Item minecraft:spider_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_spider_spawn_egg
@@ -9402,6 +10576,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spider_spawn_egg";
     }
 
+    /** Registry: Item minecraft:breeze_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_breeze_spawn_egg
@@ -9410,6 +10585,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:breeze_spawn_egg";
     }
 
+    /** Registry: Item minecraft:creaking_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_creaking_spawn_egg
@@ -9418,6 +10594,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:creaking_spawn_egg";
     }
 
+    /** Registry: Item minecraft:creeper_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_creeper_spawn_egg
@@ -9426,6 +10603,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:creeper_spawn_egg";
     }
 
+    /** Registry: Item minecraft:elder_guardian_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_elder_guardian_spawn_egg
@@ -9434,6 +10612,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:elder_guardian_spawn_egg";
     }
 
+    /** Registry: Item minecraft:guardian_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_guardian_spawn_egg
@@ -9442,6 +10621,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:guardian_spawn_egg";
     }
 
+    /** Registry: Item minecraft:phantom_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_phantom_spawn_egg
@@ -9450,6 +10630,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:phantom_spawn_egg";
     }
 
+    /** Registry: Item minecraft:silverfish_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_silverfish_spawn_egg
@@ -9458,6 +10639,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:silverfish_spawn_egg";
     }
 
+    /** Registry: Item minecraft:slime_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_slime_spawn_egg
@@ -9466,6 +10648,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:slime_spawn_egg";
     }
 
+    /** Registry: Item minecraft:sulfur_cube_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_sulfur_cube_spawn_egg
@@ -9474,6 +10657,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_cube_spawn_egg";
     }
 
+    /** Registry: Item minecraft:warden_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_warden_spawn_egg
@@ -9482,6 +10666,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warden_spawn_egg";
     }
 
+    /** Registry: Item minecraft:witch_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_witch_spawn_egg
@@ -9490,6 +10675,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:witch_spawn_egg";
     }
 
+    /** Registry: Item minecraft:evoker_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_evoker_spawn_egg
@@ -9498,6 +10684,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:evoker_spawn_egg";
     }
 
+    /** Registry: Item minecraft:pillager_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_pillager_spawn_egg
@@ -9506,6 +10693,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pillager_spawn_egg";
     }
 
+    /** Registry: Item minecraft:ravager_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_ravager_spawn_egg
@@ -9514,6 +10702,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ravager_spawn_egg";
     }
 
+    /** Registry: Item minecraft:vex_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_vex_spawn_egg
@@ -9522,6 +10711,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:vex_spawn_egg";
     }
 
+    /** Registry: Item minecraft:vindicator_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_vindicator_spawn_egg
@@ -9530,6 +10720,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:vindicator_spawn_egg";
     }
 
+    /** Registry: Item minecraft:blaze_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_blaze_spawn_egg
@@ -9538,6 +10729,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blaze_spawn_egg";
     }
 
+    /** Registry: Item minecraft:ghast_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_ghast_spawn_egg
@@ -9546,6 +10738,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ghast_spawn_egg";
     }
 
+    /** Registry: Item minecraft:happy_ghast_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_happy_ghast_spawn_egg
@@ -9554,6 +10747,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:happy_ghast_spawn_egg";
     }
 
+    /** Registry: Item minecraft:hoglin_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_hoglin_spawn_egg
@@ -9562,6 +10756,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:hoglin_spawn_egg";
     }
 
+    /** Registry: Item minecraft:magma_cube_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_magma_cube_spawn_egg
@@ -9570,6 +10765,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magma_cube_spawn_egg";
     }
 
+    /** Registry: Item minecraft:piglin_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_piglin_spawn_egg
@@ -9578,6 +10774,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:piglin_spawn_egg";
     }
 
+    /** Registry: Item minecraft:piglin_brute_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_piglin_brute_spawn_egg
@@ -9586,6 +10783,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:piglin_brute_spawn_egg";
     }
 
+    /** Registry: Item minecraft:strider_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_strider_spawn_egg
@@ -9594,6 +10792,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:strider_spawn_egg";
     }
 
+    /** Registry: Item minecraft:wither_skeleton_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_wither_skeleton_spawn_egg
@@ -9602,6 +10801,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wither_skeleton_spawn_egg";
     }
 
+    /** Registry: Item minecraft:zoglin_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_zoglin_spawn_egg
@@ -9610,6 +10810,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:zoglin_spawn_egg";
     }
 
+    /** Registry: Item minecraft:zombie_pigman_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_zombie_pigman_spawn_egg
@@ -9618,6 +10819,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:zombie_pigman_spawn_egg";
     }
 
+    /** Registry: Item minecraft:enderman_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_enderman_spawn_egg
@@ -9626,6 +10828,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:enderman_spawn_egg";
     }
 
+    /** Registry: Item minecraft:endermite_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_endermite_spawn_egg
@@ -9634,6 +10837,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:endermite_spawn_egg";
     }
 
+    /** Registry: Item minecraft:shulker_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_shulker_spawn_egg
@@ -9642,6 +10846,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:shulker_spawn_egg";
     }
 
+    /** Registry: Item minecraft:chorus_fruit. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_chorus_fruit
@@ -9650,6 +10855,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chorus_fruit";
     }
 
+    /** Registry: Item minecraft:popped_chorus_fruit. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_popped_chorus_fruit
@@ -9658,6 +10864,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:popped_chorus_fruit";
     }
 
+    /** Registry: Item minecraft:leather_helmet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_leather_helmet
@@ -9666,6 +10873,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leather_helmet";
     }
 
+    /** Registry: Item minecraft:copper_helmet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_copper_helmet
@@ -9674,6 +10882,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_helmet";
     }
 
+    /** Registry: Item minecraft:chainmail_helmet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_chainmail_helmet
@@ -9682,6 +10891,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chainmail_helmet";
     }
 
+    /** Registry: Item minecraft:iron_helmet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_iron_helmet
@@ -9690,6 +10900,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_helmet";
     }
 
+    /** Registry: Item minecraft:golden_helmet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_golden_helmet
@@ -9698,6 +10909,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_helmet";
     }
 
+    /** Registry: Item minecraft:diamond_helmet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_diamond_helmet
@@ -9706,6 +10918,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_helmet";
     }
 
+    /** Registry: Item minecraft:netherite_helmet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_netherite_helmet
@@ -9714,6 +10927,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_helmet";
     }
 
+    /** Registry: Item minecraft:leather_chestplate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_leather_chestplate
@@ -9722,6 +10936,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leather_chestplate";
     }
 
+    /** Registry: Item minecraft:copper_chestplate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_copper_chestplate
@@ -9730,6 +10945,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_chestplate";
     }
 
+    /** Registry: Item minecraft:chainmail_chestplate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_chainmail_chestplate
@@ -9738,6 +10954,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chainmail_chestplate";
     }
 
+    /** Registry: Item minecraft:iron_chestplate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_iron_chestplate
@@ -9746,6 +10963,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_chestplate";
     }
 
+    /** Registry: Item minecraft:golden_chestplate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_golden_chestplate
@@ -9754,6 +10972,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_chestplate";
     }
 
+    /** Registry: Item minecraft:diamond_chestplate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_diamond_chestplate
@@ -9762,6 +10981,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_chestplate";
     }
 
+    /** Registry: Item minecraft:netherite_chestplate. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_netherite_chestplate
@@ -9770,6 +10990,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_chestplate";
     }
 
+    /** Registry: Item minecraft:leather_leggings. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_leather_leggings
@@ -9778,6 +10999,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leather_leggings";
     }
 
+    /** Registry: Item minecraft:copper_leggings. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_copper_leggings
@@ -9786,6 +11008,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_leggings";
     }
 
+    /** Registry: Item minecraft:chainmail_leggings. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_chainmail_leggings
@@ -9794,6 +11017,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chainmail_leggings";
     }
 
+    /** Registry: Item minecraft:iron_leggings. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_iron_leggings
@@ -9802,6 +11026,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_leggings";
     }
 
+    /** Registry: Item minecraft:golden_leggings. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_golden_leggings
@@ -9810,6 +11035,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_leggings";
     }
 
+    /** Registry: Item minecraft:diamond_leggings. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_diamond_leggings
@@ -9818,6 +11044,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_leggings";
     }
 
+    /** Registry: Item minecraft:netherite_leggings. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_netherite_leggings
@@ -9826,6 +11053,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_leggings";
     }
 
+    /** Registry: Item minecraft:leather_boots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_leather_boots
@@ -9834,6 +11062,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leather_boots";
     }
 
+    /** Registry: Item minecraft:copper_boots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_copper_boots
@@ -9842,6 +11071,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_boots";
     }
 
+    /** Registry: Item minecraft:chainmail_boots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_chainmail_boots
@@ -9850,6 +11080,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chainmail_boots";
     }
 
+    /** Registry: Item minecraft:iron_boots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_iron_boots
@@ -9858,6 +11089,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_boots";
     }
 
+    /** Registry: Item minecraft:golden_boots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_golden_boots
@@ -9866,6 +11098,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_boots";
     }
 
+    /** Registry: Item minecraft:diamond_boots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_diamond_boots
@@ -9874,6 +11107,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_boots";
     }
 
+    /** Registry: Item minecraft:netherite_boots. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_netherite_boots
@@ -9882,6 +11116,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_boots";
     }
 
+    /** Registry: Item minecraft:wooden_sword. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_wooden_sword
@@ -9890,6 +11125,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_sword";
     }
 
+    /** Registry: Item minecraft:stone_sword. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_stone_sword
@@ -9898,6 +11134,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_sword";
     }
 
+    /** Registry: Item minecraft:copper_sword. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_copper_sword
@@ -9906,6 +11143,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_sword";
     }
 
+    /** Registry: Item minecraft:iron_sword. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_iron_sword
@@ -9914,6 +11152,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_sword";
     }
 
+    /** Registry: Item minecraft:golden_sword. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_golden_sword
@@ -9922,6 +11161,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_sword";
     }
 
+    /** Registry: Item minecraft:diamond_sword. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_diamond_sword
@@ -9930,6 +11170,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_sword";
     }
 
+    /** Registry: Item minecraft:netherite_sword. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_netherite_sword
@@ -9938,6 +11179,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_sword";
     }
 
+    /** Registry: Item minecraft:wooden_spear. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_wooden_spear
@@ -9946,6 +11188,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_spear";
     }
 
+    /** Registry: Item minecraft:stone_spear. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_stone_spear
@@ -9954,6 +11197,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_spear";
     }
 
+    /** Registry: Item minecraft:copper_spear. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_copper_spear
@@ -9962,6 +11206,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_spear";
     }
 
+    /** Registry: Item minecraft:iron_spear. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_iron_spear
@@ -9970,6 +11215,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_spear";
     }
 
+    /** Registry: Item minecraft:golden_spear. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_golden_spear
@@ -9978,6 +11224,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_spear";
     }
 
+    /** Registry: Item minecraft:diamond_spear. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_diamond_spear
@@ -9986,6 +11233,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_spear";
     }
 
+    /** Registry: Item minecraft:netherite_spear. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_netherite_spear
@@ -9994,6 +11242,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_spear";
     }
 
+    /** Registry: Item minecraft:wooden_axe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_wooden_axe
@@ -10002,6 +11251,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_axe";
     }
 
+    /** Registry: Item minecraft:stone_axe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_stone_axe
@@ -10010,6 +11260,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_axe";
     }
 
+    /** Registry: Item minecraft:copper_axe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_copper_axe
@@ -10018,6 +11269,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_axe";
     }
 
+    /** Registry: Item minecraft:iron_axe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_iron_axe
@@ -10026,6 +11278,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_axe";
     }
 
+    /** Registry: Item minecraft:golden_axe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_golden_axe
@@ -10034,6 +11287,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_axe";
     }
 
+    /** Registry: Item minecraft:diamond_axe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_diamond_axe
@@ -10042,6 +11296,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_axe";
     }
 
+    /** Registry: Item minecraft:netherite_axe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_netherite_axe
@@ -10050,6 +11305,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_axe";
     }
 
+    /** Registry: Item minecraft:wooden_pickaxe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_wooden_pickaxe
@@ -10058,6 +11314,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_pickaxe";
     }
 
+    /** Registry: Item minecraft:stone_pickaxe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_stone_pickaxe
@@ -10066,6 +11323,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_pickaxe";
     }
 
+    /** Registry: Item minecraft:copper_pickaxe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_copper_pickaxe
@@ -10074,6 +11332,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_pickaxe";
     }
 
+    /** Registry: Item minecraft:iron_pickaxe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_iron_pickaxe
@@ -10082,6 +11341,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_pickaxe";
     }
 
+    /** Registry: Item minecraft:golden_pickaxe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_golden_pickaxe
@@ -10090,6 +11350,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_pickaxe";
     }
 
+    /** Registry: Item minecraft:diamond_pickaxe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_diamond_pickaxe
@@ -10098,6 +11359,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_pickaxe";
     }
 
+    /** Registry: Item minecraft:netherite_pickaxe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_netherite_pickaxe
@@ -10106,6 +11368,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_pickaxe";
     }
 
+    /** Registry: Item minecraft:wooden_shovel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_wooden_shovel
@@ -10114,6 +11377,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_shovel";
     }
 
+    /** Registry: Item minecraft:stone_shovel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_stone_shovel
@@ -10122,6 +11386,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_shovel";
     }
 
+    /** Registry: Item minecraft:copper_shovel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_copper_shovel
@@ -10130,6 +11395,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_shovel";
     }
 
+    /** Registry: Item minecraft:iron_shovel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_iron_shovel
@@ -10138,6 +11404,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_shovel";
     }
 
+    /** Registry: Item minecraft:golden_shovel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_golden_shovel
@@ -10146,6 +11413,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_shovel";
     }
 
+    /** Registry: Item minecraft:diamond_shovel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_diamond_shovel
@@ -10154,6 +11422,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_shovel";
     }
 
+    /** Registry: Item minecraft:netherite_shovel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_netherite_shovel
@@ -10162,6 +11431,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_shovel";
     }
 
+    /** Registry: Item minecraft:wooden_hoe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_wooden_hoe
@@ -10170,6 +11440,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wooden_hoe";
     }
 
+    /** Registry: Item minecraft:stone_hoe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_stone_hoe
@@ -10178,6 +11449,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stone_hoe";
     }
 
+    /** Registry: Item minecraft:copper_hoe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_copper_hoe
@@ -10186,6 +11458,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_hoe";
     }
 
+    /** Registry: Item minecraft:iron_hoe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_iron_hoe
@@ -10194,6 +11467,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_hoe";
     }
 
+    /** Registry: Item minecraft:golden_hoe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_golden_hoe
@@ -10202,6 +11476,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_hoe";
     }
 
+    /** Registry: Item minecraft:diamond_hoe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_diamond_hoe
@@ -10210,6 +11485,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_hoe";
     }
 
+    /** Registry: Item minecraft:netherite_hoe. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_netherite_hoe
@@ -10218,6 +11494,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_hoe";
     }
 
+    /** Registry: Item minecraft:bow. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_bow
@@ -10226,6 +11503,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bow";
     }
 
+    /** Registry: Item minecraft:crossbow. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_crossbow
@@ -10234,6 +11512,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crossbow";
     }
 
+    /** Registry: Item minecraft:mace. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_mace
@@ -10242,6 +11521,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mace";
     }
 
+    /** Registry: Item minecraft:trident. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_trident
@@ -10250,6 +11530,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:trident";
     }
 
+    /** Registry: Item minecraft:shield. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_shield
@@ -10258,6 +11539,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:shield";
     }
 
+    /** Registry: Item minecraft:cooked_chicken. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_cooked_chicken
@@ -10266,6 +11548,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cooked_chicken";
     }
 
+    /** Registry: Item minecraft:cooked_porkchop. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_cooked_porkchop
@@ -10274,6 +11557,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cooked_porkchop";
     }
 
+    /** Registry: Item minecraft:cooked_beef. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_cooked_beef
@@ -10282,6 +11566,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cooked_beef";
     }
 
+    /** Registry: Item minecraft:cooked_mutton. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_cooked_mutton
@@ -10290,6 +11575,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cooked_mutton";
     }
 
+    /** Registry: Item minecraft:cooked_rabbit. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_cooked_rabbit
@@ -10298,6 +11584,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cooked_rabbit";
     }
 
+    /** Registry: Item minecraft:cooked_cod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_cooked_cod
@@ -10306,6 +11593,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cooked_cod";
     }
 
+    /** Registry: Item minecraft:cooked_salmon. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_cooked_salmon
@@ -10314,6 +11602,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cooked_salmon";
     }
 
+    /** Registry: Item minecraft:bread. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_bread
@@ -10322,6 +11611,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bread";
     }
 
+    /** Registry: Item minecraft:mushroom_stew. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_mushroom_stew
@@ -10330,6 +11620,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mushroom_stew";
     }
 
+    /** Registry: Item minecraft:beetroot_soup. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_beetroot_soup
@@ -10338,6 +11629,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:beetroot_soup";
     }
 
+    /** Registry: Item minecraft:rabbit_stew. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_rabbit_stew
@@ -10346,6 +11638,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rabbit_stew";
     }
 
+    /** Registry: Item minecraft:suspicious_stew. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_suspicious_stew
@@ -10354,6 +11647,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:suspicious_stew";
     }
 
+    /** Registry: Item minecraft:baked_potato. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_baked_potato
@@ -10362,6 +11656,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:baked_potato";
     }
 
+    /** Registry: Item minecraft:cookie. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_cookie
@@ -10370,6 +11665,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cookie";
     }
 
+    /** Registry: Item minecraft:pumpkin_pie. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_pumpkin_pie
@@ -10378,6 +11674,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pumpkin_pie";
     }
 
+    /** Registry: Item minecraft:dried_kelp. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_dried_kelp
@@ -10386,6 +11683,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dried_kelp";
     }
 
+    /** Registry: Item minecraft:fishing_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_fishing_rod
@@ -10394,6 +11692,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fishing_rod";
     }
 
+    /** Registry: Item minecraft:carrot_on_a_stick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_carrot_on_a_stick
@@ -10402,6 +11701,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:carrot_on_a_stick";
     }
 
+    /** Registry: Item minecraft:warped_fungus_on_a_stick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_warped_fungus_on_a_stick
@@ -10410,6 +11710,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_fungus_on_a_stick";
     }
 
+    /** Registry: Item minecraft:wind_charge. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_wind_charge
@@ -10418,6 +11719,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wind_charge";
     }
 
+    /** Registry: Item minecraft:shears. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_shears
@@ -10426,6 +11728,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:shears";
     }
 
+    /** Registry: Item minecraft:flint_and_steel. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_flint_and_steel
@@ -10434,6 +11737,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:flint_and_steel";
     }
 
+    /** Registry: Item minecraft:lead. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_lead
@@ -10442,6 +11746,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lead";
     }
 
+    /** Registry: Item minecraft:clock. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_clock
@@ -10450,6 +11755,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:clock";
     }
 
+    /** Registry: Item minecraft:compass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_compass
@@ -10458,6 +11764,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:compass";
     }
 
+    /** Registry: Item minecraft:recovery_compass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_recovery_compass
@@ -10466,6 +11773,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:recovery_compass";
     }
 
+    /** Registry: Item minecraft:goat_horn. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_goat_horn
@@ -10474,6 +11782,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:goat_horn";
     }
 
+    /** Registry: Item minecraft:empty_map. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_empty_map
@@ -10482,6 +11791,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:empty_map";
     }
 
+    /** Registry: Item minecraft:saddle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_saddle
@@ -10490,6 +11800,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:saddle";
     }
 
+    /** Registry: Item minecraft:white_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_white_harness
@@ -10498,6 +11809,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_harness";
     }
 
+    /** Registry: Item minecraft:light_gray_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_light_gray_harness
@@ -10506,6 +11818,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_harness";
     }
 
+    /** Registry: Item minecraft:gray_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_gray_harness
@@ -10514,6 +11827,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_harness";
     }
 
+    /** Registry: Item minecraft:black_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_black_harness
@@ -10522,6 +11836,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_harness";
     }
 
+    /** Registry: Item minecraft:brown_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_brown_harness
@@ -10530,6 +11845,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_harness";
     }
 
+    /** Registry: Item minecraft:red_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_red_harness
@@ -10538,6 +11854,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_harness";
     }
 
+    /** Registry: Item minecraft:orange_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_orange_harness
@@ -10546,6 +11863,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_harness";
     }
 
+    /** Registry: Item minecraft:yellow_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_yellow_harness
@@ -10554,6 +11872,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_harness";
     }
 
+    /** Registry: Item minecraft:lime_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_lime_harness
@@ -10562,6 +11881,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_harness";
     }
 
+    /** Registry: Item minecraft:green_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_green_harness
@@ -10570,6 +11890,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_harness";
     }
 
+    /** Registry: Item minecraft:cyan_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_cyan_harness
@@ -10578,6 +11899,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_harness";
     }
 
+    /** Registry: Item minecraft:light_blue_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_light_blue_harness
@@ -10586,6 +11908,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_harness";
     }
 
+    /** Registry: Item minecraft:blue_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_blue_harness
@@ -10594,6 +11917,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_harness";
     }
 
+    /** Registry: Item minecraft:purple_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_purple_harness
@@ -10602,6 +11926,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_harness";
     }
 
+    /** Registry: Item minecraft:magenta_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_magenta_harness
@@ -10610,6 +11935,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_harness";
     }
 
+    /** Registry: Item minecraft:pink_harness. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_pink_harness
@@ -10618,6 +11944,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_harness";
     }
 
+    /** Registry: Item minecraft:bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_bundle
@@ -10626,6 +11953,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bundle";
     }
 
+    /** Registry: Item minecraft:white_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_white_bundle
@@ -10634,6 +11962,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:white_bundle";
     }
 
+    /** Registry: Item minecraft:light_gray_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_light_gray_bundle
@@ -10642,6 +11971,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_gray_bundle";
     }
 
+    /** Registry: Item minecraft:gray_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_gray_bundle
@@ -10650,6 +11980,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gray_bundle";
     }
 
+    /** Registry: Item minecraft:black_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_black_bundle
@@ -10658,6 +11989,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:black_bundle";
     }
 
+    /** Registry: Item minecraft:brown_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_brown_bundle
@@ -10666,6 +11998,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brown_bundle";
     }
 
+    /** Registry: Item minecraft:red_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_red_bundle
@@ -10674,6 +12007,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:red_bundle";
     }
 
+    /** Registry: Item minecraft:orange_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_orange_bundle
@@ -10682,6 +12016,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:orange_bundle";
     }
 
+    /** Registry: Item minecraft:yellow_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_yellow_bundle
@@ -10690,6 +12025,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:yellow_bundle";
     }
 
+    /** Registry: Item minecraft:lime_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_lime_bundle
@@ -10698,6 +12034,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lime_bundle";
     }
 
+    /** Registry: Item minecraft:green_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_green_bundle
@@ -10706,6 +12043,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:green_bundle";
     }
 
+    /** Registry: Item minecraft:cyan_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_cyan_bundle
@@ -10714,6 +12052,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cyan_bundle";
     }
 
+    /** Registry: Item minecraft:light_blue_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_light_blue_bundle
@@ -10722,6 +12061,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:light_blue_bundle";
     }
 
+    /** Registry: Item minecraft:blue_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_blue_bundle
@@ -10730,6 +12070,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blue_bundle";
     }
 
+    /** Registry: Item minecraft:purple_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_purple_bundle
@@ -10738,6 +12079,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:purple_bundle";
     }
 
+    /** Registry: Item minecraft:magenta_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_magenta_bundle
@@ -10746,6 +12088,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magenta_bundle";
     }
 
+    /** Registry: Item minecraft:pink_bundle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_pink_bundle
@@ -10754,6 +12097,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pink_bundle";
     }
 
+    /** Registry: Item minecraft:leather_horse_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_leather_horse_armor
@@ -10762,6 +12106,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leather_horse_armor";
     }
 
+    /** Registry: Item minecraft:copper_horse_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_copper_horse_armor
@@ -10770,6 +12115,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_horse_armor";
     }
 
+    /** Registry: Item minecraft:iron_horse_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_iron_horse_armor
@@ -10778,6 +12124,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_horse_armor";
     }
 
+    /** Registry: Item minecraft:golden_horse_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_golden_horse_armor
@@ -10786,6 +12133,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_horse_armor";
     }
 
+    /** Registry: Item minecraft:diamond_horse_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_diamond_horse_armor
@@ -10794,6 +12142,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_horse_armor";
     }
 
+    /** Registry: Item minecraft:netherite_horse_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_netherite_horse_armor
@@ -10802,6 +12151,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_horse_armor";
     }
 
+    /** Registry: Item minecraft:wolf_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_wolf_armor
@@ -10810,6 +12160,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wolf_armor";
     }
 
+    /** Registry: Item minecraft:copper_nautilus_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_copper_nautilus_armor
@@ -10818,6 +12169,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_nautilus_armor";
     }
 
+    /** Registry: Item minecraft:iron_nautilus_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_iron_nautilus_armor
@@ -10826,6 +12178,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_nautilus_armor";
     }
 
+    /** Registry: Item minecraft:golden_nautilus_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_golden_nautilus_armor
@@ -10834,6 +12187,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:golden_nautilus_armor";
     }
 
+    /** Registry: Item minecraft:diamond_nautilus_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_diamond_nautilus_armor
@@ -10842,6 +12196,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond_nautilus_armor";
     }
 
+    /** Registry: Item minecraft:netherite_nautilus_armor. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_netherite_nautilus_armor
@@ -10850,6 +12205,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_nautilus_armor";
     }
 
+    /** Registry: Item minecraft:turtle_helmet. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_turtle_helmet
@@ -10858,6 +12214,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:turtle_helmet";
     }
 
+    /** Registry: Item minecraft:elytra. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_elytra
@@ -10866,6 +12223,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:elytra";
     }
 
+    /** Registry: Item minecraft:totem_of_undying. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_totem_of_undying
@@ -10874,6 +12232,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:totem_of_undying";
     }
 
+    /** Registry: Item minecraft:glass_bottle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_glass_bottle
@@ -10882,6 +12241,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glass_bottle";
     }
 
+    /** Registry: Item minecraft:experience_bottle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_experience_bottle
@@ -10890,6 +12250,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:experience_bottle";
     }
 
+    /** Registry: Item minecraft:potion. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_potion
@@ -10898,6 +12259,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:potion";
     }
 
+    /** Registry: Item minecraft:ominous_bottle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_ominous_bottle
@@ -10906,6 +12268,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ominous_bottle";
     }
 
+    /** Registry: Item minecraft:spyglass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_spyglass
@@ -10914,6 +12277,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spyglass";
     }
 
+    /** Registry: Item minecraft:brush. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_brush
@@ -10922,6 +12286,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brush";
     }
 
+    /** Registry: Item minecraft:stick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_stick
@@ -10930,6 +12295,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:stick";
     }
 
+    /** Registry: Item minecraft:music_disc_13. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_music_disc_13
@@ -10938,6 +12304,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_13";
     }
 
+    /** Registry: Item minecraft:music_disc_cat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_music_disc_cat
@@ -10946,6 +12313,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_cat";
     }
 
+    /** Registry: Item minecraft:music_disc_blocks. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_music_disc_blocks
@@ -10954,6 +12322,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_blocks";
     }
 
+    /** Registry: Item minecraft:music_disc_chirp. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_music_disc_chirp
@@ -10962,6 +12331,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_chirp";
     }
 
+    /** Registry: Item minecraft:music_disc_far. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_music_disc_far
@@ -10970,6 +12340,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_far";
     }
 
+    /** Registry: Item minecraft:music_disc_mall. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_music_disc_mall
@@ -10978,6 +12349,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_mall";
     }
 
+    /** Registry: Item minecraft:music_disc_mellohi. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_music_disc_mellohi
@@ -10986,6 +12358,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_mellohi";
     }
 
+    /** Registry: Item minecraft:music_disc_stal. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_music_disc_stal
@@ -10994,6 +12367,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_stal";
     }
 
+    /** Registry: Item minecraft:music_disc_strad. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_music_disc_strad
@@ -11002,6 +12376,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_strad";
     }
 
+    /** Registry: Item minecraft:music_disc_ward. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_music_disc_ward
@@ -11010,6 +12385,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_ward";
     }
 
+    /** Registry: Item minecraft:music_disc_11. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_music_disc_11
@@ -11018,6 +12394,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_11";
     }
 
+    /** Registry: Item minecraft:music_disc_wait. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_music_disc_wait
@@ -11026,6 +12403,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_wait";
     }
 
+    /** Registry: Item minecraft:music_disc_otherside. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_music_disc_otherside
@@ -11034,6 +12412,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_otherside";
     }
 
+    /** Registry: Item minecraft:music_disc_5. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_music_disc_5
@@ -11042,6 +12421,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_5";
     }
 
+    /** Registry: Item minecraft:music_disc_pigstep. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_music_disc_pigstep
@@ -11050,6 +12430,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_pigstep";
     }
 
+    /** Registry: Item minecraft:music_disc_relic. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_music_disc_relic
@@ -11058,6 +12439,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_relic";
     }
 
+    /** Registry: Item minecraft:music_disc_creator. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_music_disc_creator
@@ -11066,6 +12448,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_creator";
     }
 
+    /** Registry: Item minecraft:music_disc_creator_music_box. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_music_disc_creator_music_box
@@ -11074,6 +12457,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_creator_music_box";
     }
 
+    /** Registry: Item minecraft:music_disc_precipice. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_music_disc_precipice
@@ -11082,6 +12466,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_precipice";
     }
 
+    /** Registry: Item minecraft:music_disc_tears. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_music_disc_tears
@@ -11090,6 +12475,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_tears";
     }
 
+    /** Registry: Item minecraft:music_disc_lava_chicken. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_music_disc_lava_chicken
@@ -11098,6 +12484,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_lava_chicken";
     }
 
+    /** Registry: Item minecraft:music_disc_bounce. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_music_disc_bounce
@@ -11106,6 +12493,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:music_disc_bounce";
     }
 
+    /** Registry: Item minecraft:disc_fragment_5. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_disc_fragment_5
@@ -11114,6 +12502,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:disc_fragment_5";
     }
 
+    /** Registry: Item minecraft:glowstone_dust. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_glowstone_dust
@@ -11122,6 +12511,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:glowstone_dust";
     }
 
+    /** Registry: Item minecraft:oak_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_oak_sign
@@ -11130,6 +12520,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_sign";
     }
 
+    /** Registry: Item minecraft:spruce_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_spruce_sign
@@ -11138,6 +12529,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_sign";
     }
 
+    /** Registry: Item minecraft:birch_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_birch_sign
@@ -11146,6 +12538,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_sign";
     }
 
+    /** Registry: Item minecraft:jungle_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_jungle_sign
@@ -11154,6 +12547,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_sign";
     }
 
+    /** Registry: Item minecraft:acacia_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_acacia_sign
@@ -11162,6 +12556,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_sign";
     }
 
+    /** Registry: Item minecraft:dark_oak_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_sign
@@ -11170,6 +12565,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_sign";
     }
 
+    /** Registry: Item minecraft:mangrove_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_mangrove_sign
@@ -11178,6 +12574,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_sign";
     }
 
+    /** Registry: Item minecraft:cherry_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_cherry_sign
@@ -11186,6 +12583,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_sign";
     }
 
+    /** Registry: Item minecraft:pale_oak_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_sign
@@ -11194,6 +12592,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_sign";
     }
 
+    /** Registry: Item minecraft:bamboo_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_bamboo_sign
@@ -11202,6 +12601,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_sign";
     }
 
+    /** Registry: Item minecraft:crimson_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_crimson_sign
@@ -11210,6 +12610,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:crimson_sign";
     }
 
+    /** Registry: Item minecraft:warped_sign. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_warped_sign
@@ -11218,6 +12619,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:warped_sign";
     }
 
+    /** Registry: Item minecraft:honey_bottle. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_honey_bottle
@@ -11226,6 +12628,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:honey_bottle";
     }
 
+    /** Registry: Item minecraft:bowl. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_bowl
@@ -11234,6 +12637,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bowl";
     }
 
+    /** Registry: Item minecraft:bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_bucket
@@ -11242,6 +12646,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bucket";
     }
 
+    /** Registry: Item minecraft:milk_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_milk_bucket
@@ -11250,6 +12655,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:milk_bucket";
     }
 
+    /** Registry: Item minecraft:water_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_water_bucket
@@ -11258,6 +12664,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:water_bucket";
     }
 
+    /** Registry: Item minecraft:lava_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_lava_bucket
@@ -11266,6 +12673,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lava_bucket";
     }
 
+    /** Registry: Item minecraft:cod_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_cod_bucket
@@ -11274,6 +12682,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cod_bucket";
     }
 
+    /** Registry: Item minecraft:salmon_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_salmon_bucket
@@ -11282,6 +12691,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:salmon_bucket";
     }
 
+    /** Registry: Item minecraft:tropical_fish_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_tropical_fish_bucket
@@ -11290,6 +12700,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tropical_fish_bucket";
     }
 
+    /** Registry: Item minecraft:pufferfish_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_pufferfish_bucket
@@ -11298,6 +12709,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pufferfish_bucket";
     }
 
+    /** Registry: Item minecraft:powder_snow_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_powder_snow_bucket
@@ -11306,6 +12718,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:powder_snow_bucket";
     }
 
+    /** Registry: Item minecraft:axolotl_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_axolotl_bucket
@@ -11314,6 +12727,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:axolotl_bucket";
     }
 
+    /** Registry: Item minecraft:tadpole_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_tadpole_bucket
@@ -11322,6 +12736,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tadpole_bucket";
     }
 
+    /** Registry: Item minecraft:sulfur_cube_bucket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_sulfur_cube_bucket
@@ -11330,6 +12745,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sulfur_cube_bucket";
     }
 
+    /** Registry: Item minecraft:coal. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_coal
@@ -11338,6 +12754,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coal";
     }
 
+    /** Registry: Item minecraft:charcoal. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_charcoal
@@ -11346,6 +12763,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:charcoal";
     }
 
+    /** Registry: Item minecraft:diamond. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_diamond
@@ -11354,6 +12772,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:diamond";
     }
 
+    /** Registry: Item minecraft:iron_nugget. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_iron_nugget
@@ -11362,6 +12781,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_nugget";
     }
 
+    /** Registry: Item minecraft:raw_iron. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_raw_iron
@@ -11370,6 +12790,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:raw_iron";
     }
 
+    /** Registry: Item minecraft:raw_gold. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_raw_gold
@@ -11378,6 +12799,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:raw_gold";
     }
 
+    /** Registry: Item minecraft:copper_nugget. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_copper_nugget
@@ -11386,6 +12808,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_nugget";
     }
 
+    /** Registry: Item minecraft:raw_copper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_raw_copper
@@ -11394,6 +12817,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:raw_copper";
     }
 
+    /** Registry: Item minecraft:copper_ingot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_copper_ingot
@@ -11402,6 +12826,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:copper_ingot";
     }
 
+    /** Registry: Item minecraft:iron_ingot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_iron_ingot
@@ -11410,6 +12835,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:iron_ingot";
     }
 
+    /** Registry: Item minecraft:netherite_scrap. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_netherite_scrap
@@ -11418,6 +12844,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_scrap";
     }
 
+    /** Registry: Item minecraft:netherite_ingot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_netherite_ingot
@@ -11426,6 +12853,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_ingot";
     }
 
+    /** Registry: Item minecraft:gold_nugget. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_gold_nugget
@@ -11434,6 +12862,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gold_nugget";
     }
 
+    /** Registry: Item minecraft:gold_ingot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_gold_ingot
@@ -11442,6 +12871,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gold_ingot";
     }
 
+    /** Registry: Item minecraft:emerald. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_emerald
@@ -11450,6 +12880,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:emerald";
     }
 
+    /** Registry: Item minecraft:quartz. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_quartz
@@ -11458,6 +12889,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:quartz";
     }
 
+    /** Registry: Item minecraft:clay_ball. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_clay_ball
@@ -11466,6 +12898,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:clay_ball";
     }
 
+    /** Registry: Item minecraft:brick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_brick
@@ -11474,6 +12907,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brick";
     }
 
+    /** Registry: Item minecraft:netherbrick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_netherbrick
@@ -11482,6 +12916,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherbrick";
     }
 
+    /** Registry: Item minecraft:resin_brick. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_resin_brick
@@ -11490,6 +12925,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:resin_brick";
     }
 
+    /** Registry: Item minecraft:prismarine_shard. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_prismarine_shard
@@ -11498,6 +12934,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine_shard";
     }
 
+    /** Registry: Item minecraft:amethyst_shard. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_amethyst_shard
@@ -11506,6 +12943,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:amethyst_shard";
     }
 
+    /** Registry: Item minecraft:prismarine_crystals. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_prismarine_crystals
@@ -11514,6 +12952,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prismarine_crystals";
     }
 
+    /** Registry: Item minecraft:nautilus_shell. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_nautilus_shell
@@ -11522,6 +12961,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nautilus_shell";
     }
 
+    /** Registry: Item minecraft:heart_of_the_sea. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_heart_of_the_sea
@@ -11530,6 +12970,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:heart_of_the_sea";
     }
 
+    /** Registry: Item minecraft:turtle_scute. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_turtle_scute
@@ -11538,6 +12979,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:turtle_scute";
     }
 
+    /** Registry: Item minecraft:armadillo_scute. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_armadillo_scute
@@ -11546,6 +12988,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:armadillo_scute";
     }
 
+    /** Registry: Item minecraft:phantom_membrane. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_phantom_membrane
@@ -11554,6 +12997,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:phantom_membrane";
     }
 
+    /** Registry: Item minecraft:string. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_string
@@ -11562,6 +13006,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:string";
     }
 
+    /** Registry: Item minecraft:feather. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_feather
@@ -11570,6 +13015,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:feather";
     }
 
+    /** Registry: Item minecraft:flint. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_flint
@@ -11578,6 +13024,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:flint";
     }
 
+    /** Registry: Item minecraft:gunpowder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_gunpowder
@@ -11586,6 +13033,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:gunpowder";
     }
 
+    /** Registry: Item minecraft:leather. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_leather
@@ -11594,6 +13042,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:leather";
     }
 
+    /** Registry: Item minecraft:rabbit_hide. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_rabbit_hide
@@ -11602,6 +13051,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rabbit_hide";
     }
 
+    /** Registry: Item minecraft:rabbit_foot. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_rabbit_foot
@@ -11610,6 +13060,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rabbit_foot";
     }
 
+    /** Registry: Item minecraft:fire_charge. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_fire_charge
@@ -11618,6 +13069,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fire_charge";
     }
 
+    /** Registry: Item minecraft:blaze_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_blaze_rod
@@ -11626,6 +13078,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blaze_rod";
     }
 
+    /** Registry: Item minecraft:breeze_rod. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_breeze_rod
@@ -11634,6 +13087,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:breeze_rod";
     }
 
+    /** Registry: Item minecraft:blaze_powder. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_blaze_powder
@@ -11642,6 +13096,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blaze_powder";
     }
 
+    /** Registry: Item minecraft:magma_cream. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_magma_cream
@@ -11650,6 +13105,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:magma_cream";
     }
 
+    /** Registry: Item minecraft:fermented_spider_eye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_fermented_spider_eye
@@ -11658,6 +13114,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:fermented_spider_eye";
     }
 
+    /** Registry: Item minecraft:echo_shard. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_echo_shard
@@ -11666,6 +13123,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:echo_shard";
     }
 
+    /** Registry: Item minecraft:dragon_breath. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_dragon_breath
@@ -11674,6 +13132,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dragon_breath";
     }
 
+    /** Registry: Item minecraft:shulker_shell. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_shulker_shell
@@ -11682,6 +13141,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:shulker_shell";
     }
 
+    /** Registry: Item minecraft:ghast_tear. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_ghast_tear
@@ -11690,6 +13150,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ghast_tear";
     }
 
+    /** Registry: Item minecraft:slime_ball. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_slime_ball
@@ -11698,6 +13159,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:slime_ball";
     }
 
+    /** Registry: Item minecraft:ender_eye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_ender_eye
@@ -11706,6 +13168,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ender_eye";
     }
 
+    /** Registry: Item minecraft:nether_star. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_nether_star
@@ -11714,6 +13177,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:nether_star";
     }
 
+    /** Registry: Item minecraft:end_crystal. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_end_crystal
@@ -11722,6 +13186,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:end_crystal";
     }
 
+    /** Registry: Item minecraft:paper. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_paper
@@ -11730,6 +13195,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:paper";
     }
 
+    /** Registry: Item minecraft:book. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_book
@@ -11738,6 +13204,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:book";
     }
 
+    /** Registry: Item minecraft:writable_book. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_writable_book
@@ -11746,6 +13213,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:writable_book";
     }
 
+    /** Registry: Item minecraft:enchanted_book. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_enchanted_book
@@ -11754,6 +13222,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:enchanted_book";
     }
 
+    /** Registry: Item minecraft:oak_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_oak_boat
@@ -11762,6 +13231,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_boat";
     }
 
+    /** Registry: Item minecraft:spruce_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_spruce_boat
@@ -11770,6 +13240,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_boat";
     }
 
+    /** Registry: Item minecraft:birch_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_birch_boat
@@ -11778,6 +13249,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_boat";
     }
 
+    /** Registry: Item minecraft:jungle_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_jungle_boat
@@ -11786,6 +13258,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_boat";
     }
 
+    /** Registry: Item minecraft:acacia_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_acacia_boat
@@ -11794,6 +13267,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_boat";
     }
 
+    /** Registry: Item minecraft:dark_oak_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_boat
@@ -11802,6 +13276,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_boat";
     }
 
+    /** Registry: Item minecraft:mangrove_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_mangrove_boat
@@ -11810,6 +13285,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_boat";
     }
 
+    /** Registry: Item minecraft:cherry_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_cherry_boat
@@ -11818,6 +13294,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_boat";
     }
 
+    /** Registry: Item minecraft:pale_oak_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_boat
@@ -11826,6 +13303,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_boat";
     }
 
+    /** Registry: Item minecraft:bamboo_raft. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_bamboo_raft
@@ -11834,6 +13312,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_raft";
     }
 
+    /** Registry: Item minecraft:oak_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_oak_chest_boat
@@ -11842,6 +13321,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:oak_chest_boat";
     }
 
+    /** Registry: Item minecraft:spruce_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_spruce_chest_boat
@@ -11850,6 +13330,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spruce_chest_boat";
     }
 
+    /** Registry: Item minecraft:birch_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_birch_chest_boat
@@ -11858,6 +13339,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:birch_chest_boat";
     }
 
+    /** Registry: Item minecraft:jungle_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_jungle_chest_boat
@@ -11866,6 +13348,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:jungle_chest_boat";
     }
 
+    /** Registry: Item minecraft:acacia_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_acacia_chest_boat
@@ -11874,6 +13357,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:acacia_chest_boat";
     }
 
+    /** Registry: Item minecraft:dark_oak_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_dark_oak_chest_boat
@@ -11882,6 +13366,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dark_oak_chest_boat";
     }
 
+    /** Registry: Item minecraft:mangrove_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_mangrove_chest_boat
@@ -11890,6 +13375,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mangrove_chest_boat";
     }
 
+    /** Registry: Item minecraft:cherry_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_cherry_chest_boat
@@ -11898,6 +13384,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:cherry_chest_boat";
     }
 
+    /** Registry: Item minecraft:pale_oak_chest_boat. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_pale_oak_chest_boat
@@ -11906,6 +13393,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:pale_oak_chest_boat";
     }
 
+    /** Registry: Item minecraft:bamboo_chest_raft. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_bamboo_chest_raft
@@ -11914,6 +13402,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bamboo_chest_raft";
     }
 
+    /** Registry: Item minecraft:redstone. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_redstone
@@ -11922,6 +13411,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:redstone";
     }
 
+    /** Registry: Item minecraft:repeater. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_repeater
@@ -11930,6 +13420,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:repeater";
     }
 
+    /** Registry: Item minecraft:comparator. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_comparator
@@ -11938,6 +13429,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:comparator";
     }
 
+    /** Registry: Item minecraft:name_tag. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_name_tag
@@ -11946,6 +13438,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:name_tag";
     }
 
+    /** Registry: Item minecraft:banner. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_banner
@@ -11954,6 +13447,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:banner";
     }
 
+    /** Registry: Item minecraft:creeper_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_creeper_banner_pattern
@@ -11962,6 +13456,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:creeper_banner_pattern";
     }
 
+    /** Registry: Item minecraft:skull_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_skull_banner_pattern
@@ -11970,6 +13465,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:skull_banner_pattern";
     }
 
+    /** Registry: Item minecraft:flower_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_flower_banner_pattern
@@ -11978,6 +13474,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:flower_banner_pattern";
     }
 
+    /** Registry: Item minecraft:mojang_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_mojang_banner_pattern
@@ -11986,6 +13483,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mojang_banner_pattern";
     }
 
+    /** Registry: Item minecraft:field_masoned_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_field_masoned_banner_pattern
@@ -11994,6 +13492,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:field_masoned_banner_pattern";
     }
 
+    /** Registry: Item minecraft:bordure_indented_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_bordure_indented_banner_pattern
@@ -12002,6 +13501,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bordure_indented_banner_pattern";
     }
 
+    /** Registry: Item minecraft:piglin_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_piglin_banner_pattern
@@ -12010,6 +13510,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:piglin_banner_pattern";
     }
 
+    /** Registry: Item minecraft:globe_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_globe_banner_pattern
@@ -12018,6 +13519,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:globe_banner_pattern";
     }
 
+    /** Registry: Item minecraft:flow_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_flow_banner_pattern
@@ -12026,6 +13528,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:flow_banner_pattern";
     }
 
+    /** Registry: Item minecraft:guster_banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_guster_banner_pattern
@@ -12034,6 +13537,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:guster_banner_pattern";
     }
 
+    /** Registry: Item minecraft:angler_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_angler_pottery_sherd
@@ -12042,6 +13546,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:angler_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:archer_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_archer_pottery_sherd
@@ -12050,6 +13555,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:archer_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:arms_up_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_arms_up_pottery_sherd
@@ -12058,6 +13564,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:arms_up_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:blade_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_blade_pottery_sherd
@@ -12066,6 +13573,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:blade_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:brewer_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_brewer_pottery_sherd
@@ -12074,6 +13582,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:brewer_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:burn_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_burn_pottery_sherd
@@ -12082,6 +13591,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:burn_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:danger_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_danger_pottery_sherd
@@ -12090,6 +13600,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:danger_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:explorer_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_explorer_pottery_sherd
@@ -12098,6 +13609,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:explorer_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:flow_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_flow_pottery_sherd
@@ -12106,6 +13618,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:flow_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:friend_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_friend_pottery_sherd
@@ -12114,6 +13627,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:friend_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:guster_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_guster_pottery_sherd
@@ -12122,6 +13636,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:guster_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:heart_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_heart_pottery_sherd
@@ -12130,6 +13645,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:heart_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:heartbreak_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_heartbreak_pottery_sherd
@@ -12138,6 +13654,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:heartbreak_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:howl_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_howl_pottery_sherd
@@ -12146,6 +13663,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:howl_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:miner_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_miner_pottery_sherd
@@ -12154,6 +13672,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:miner_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:mourner_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_mourner_pottery_sherd
@@ -12162,6 +13681,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:mourner_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:plenty_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_item_registry_minecraft_plenty_pottery_sherd
@@ -12170,6 +13690,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:plenty_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:prize_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_item_registry_minecraft_prize_pottery_sherd
@@ -12178,6 +13699,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:prize_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:scrape_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_item_registry_minecraft_scrape_pottery_sherd
@@ -12186,6 +13708,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:scrape_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:sheaf_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_item_registry_minecraft_sheaf_pottery_sherd
@@ -12194,6 +13717,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sheaf_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:shelter_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_item_registry_minecraft_shelter_pottery_sherd
@@ -12202,6 +13726,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:shelter_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:skull_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_item_registry_minecraft_skull_pottery_sherd
@@ -12210,6 +13735,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:skull_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:snort_pottery_sherd. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_item_registry_minecraft_snort_pottery_sherd
@@ -12218,6 +13744,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:snort_pottery_sherd";
     }
 
+    /** Registry: Item minecraft:netherite_upgrade_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_item_registry_minecraft_netherite_upgrade_smithing_template
@@ -12226,6 +13753,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:netherite_upgrade_smithing_template";
     }
 
+    /** Registry: Item minecraft:sentry_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_item_registry_minecraft_sentry_armor_trim_smithing_template
@@ -12234,6 +13762,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:sentry_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:vex_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_item_registry_minecraft_vex_armor_trim_smithing_template
@@ -12242,6 +13771,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:vex_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:wild_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_item_registry_minecraft_wild_armor_trim_smithing_template
@@ -12250,6 +13780,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wild_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:coast_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_item_registry_minecraft_coast_armor_trim_smithing_template
@@ -12258,6 +13789,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:coast_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:dune_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_item_registry_minecraft_dune_armor_trim_smithing_template
@@ -12266,6 +13798,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dune_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:wayfinder_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_item_registry_minecraft_wayfinder_armor_trim_smithing_template
@@ -12274,6 +13807,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wayfinder_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:shaper_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_item_registry_minecraft_shaper_armor_trim_smithing_template
@@ -12282,6 +13816,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:shaper_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:raiser_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_item_registry_minecraft_raiser_armor_trim_smithing_template
@@ -12290,6 +13825,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:raiser_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:host_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_item_registry_minecraft_host_armor_trim_smithing_template
@@ -12298,6 +13834,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:host_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:ward_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_item_registry_minecraft_ward_armor_trim_smithing_template
@@ -12306,6 +13843,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ward_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:silence_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_item_registry_minecraft_silence_armor_trim_smithing_template
@@ -12314,6 +13852,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:silence_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:tide_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_item_registry_minecraft_tide_armor_trim_smithing_template
@@ -12322,6 +13861,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:tide_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:snout_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_item_registry_minecraft_snout_armor_trim_smithing_template
@@ -12330,6 +13870,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:snout_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:rib_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_item_registry_minecraft_rib_armor_trim_smithing_template
@@ -12338,6 +13879,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:rib_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:eye_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_item_registry_minecraft_eye_armor_trim_smithing_template
@@ -12346,6 +13888,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:eye_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:spire_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_item_registry_minecraft_spire_armor_trim_smithing_template
@@ -12354,6 +13897,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:spire_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:flow_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_item_registry_minecraft_flow_armor_trim_smithing_template
@@ -12362,6 +13906,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:flow_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:bolt_armor_trim_smithing_template. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_item_registry_minecraft_bolt_armor_trim_smithing_template
@@ -12370,6 +13915,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:bolt_armor_trim_smithing_template";
     }
 
+    /** Registry: Item minecraft:firework_rocket. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_item_registry_minecraft_firework_rocket
@@ -12378,6 +13924,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:firework_rocket";
     }
 
+    /** Registry: Item minecraft:firework_star. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_item_registry_minecraft_firework_star
@@ -12386,6 +13933,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:firework_star";
     }
 
+    /** Registry: Item minecraft:trial_key. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_item_registry_minecraft_trial_key
@@ -12394,6 +13942,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:trial_key";
     }
 
+    /** Registry: Item minecraft:ominous_trial_key. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_item_registry_minecraft_ominous_trial_key
@@ -12402,6 +13951,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ominous_trial_key";
     }
 
+    /** Registry: Item minecraft:filled_map. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_item_registry_minecraft_filled_map
@@ -12410,6 +13960,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:filled_map";
     }
 
+    /** Registry: Item minecraft:colored_torch_rg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_item_registry_minecraft_colored_torch_rg
@@ -12418,6 +13969,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:colored_torch_rg";
     }
 
+    /** Registry: Item minecraft:ender_dragon_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_item_registry_minecraft_ender_dragon_spawn_egg
@@ -12426,6 +13978,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:ender_dragon_spawn_egg";
     }
 
+    /** Registry: Item minecraft:wither_spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_item_registry_minecraft_wither_spawn_egg
@@ -12434,6 +13987,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:wither_spawn_egg";
     }
 
+    /** Registry: Item minecraft:colored_torch_bp. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_item_registry_minecraft_colored_torch_bp
@@ -12442,6 +13996,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:colored_torch_bp";
     }
 
+    /** Registry: Item minecraft:lodestone_compass. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_item_registry_minecraft_lodestone_compass
@@ -12450,6 +14005,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:lodestone_compass";
     }
 
+    /** Registry: Item minecraft:chemistry_table. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_item_registry_minecraft_chemistry_table
@@ -12458,6 +14014,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:chemistry_table";
     }
 
+    /** Registry: Item minecraft:dye. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_item_registry_minecraft_dye
@@ -12466,6 +14023,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:dye";
     }
 
+    /** Registry: Item minecraft:banner_pattern. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_item_registry_minecraft_banner_pattern
@@ -12474,6 +14032,7 @@ namespace MCFunctionItemLibrary {
         return "minecraft:banner_pattern";
     }
 
+    /** Registry: Item minecraft:spawn_egg. Item ID for GIVE/CLEAR. Check Education version support. */
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_item_registry_minecraft_spawn_egg

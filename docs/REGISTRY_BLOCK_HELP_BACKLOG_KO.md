@@ -1,7 +1,7 @@
 # Registry 블록 도움말 누락 — 후속 개발 백로그
 
 기록일: 2026-12-24  
-상태: **PENDING — 계획 기록만 완료, 구현·QA 미수행**  
+상태: **IMPLEMENTED — 소스·자동 검증 완료, 실제 MakeCode UI / 인게임 QA 대기** (2026-12-26)
 대상: `crosschang/command_block_coding`, PXT 확장 0.0.39, Minecraft MakeCode Target 2.2.14  
 기준 커밋: `5af2aaa96fa1607791300da32a39839125617a0b`
 
@@ -104,10 +104,79 @@ Registry(명령어에 사용할 ID 및 고정값 목록)에서 선택한 블록�
 - 사용자에게 안내 후 통합 QA를 시작하고, 자동 검사 / PXT 실제 UI / 인게임 실행
   결과를 각각 기록한다.
 
-## 6. 이번 기록의 범위
+## 6. 최초 기록의 범위
 
-백로그 문서화만 수행한다. Registry 데이터 재생성, 도움말 코드 작성·번역, 확장
-버전 변경, 실제 MakeCode UI/게임 QA는 이번 작업 대상이 아니며 완료로 표시하지 않는다.
+2026-12-24에는 백로그 문서화만 수행했다. 아래는 2026-12-26 구현 결과다.
+
+## 7. 구현 및 정적 검증 결과 (2026-12-26)
+
+작업 시작 기준: `49873bb068bb6199866f55c2ecab6efeb1aaa766`, PXT 확장 **0.0.42**.
+기존 Registry 데이터는 갱신하지 않았다. 실제 버전 필드와 `pxt.json.files`는
+변경하지 않았다. 행동팩·리소스팩·AST·컴파일러·검증기·명령 실행 경로 변경 없음.
+
+- 16종의 고정-ID reporter **8,126개** + 직접 입력 Event/Spawn Event 2개:
+  영어 JSDoc 및 한국어/일본어 도움말 **8,128개씩** 추가.
+- Registry 기반 공통 문장 + 실제 ID/명령 입력 용도. 개별 ID의 게임 내 효과·행동을
+  이름만으로 추정하지 않으며 Education 호환성 확인 필요를 표시한다.
+- 블록 ID: 실제 상태 목록, 허용값. 연속된 정수 범위는 `0..15` 형식,
+  나머지 값은 `|` 구분. 상태 데이터 없음과 알려진 상태 없음은 구분한다.
+  이 설명은 정적 메타데이터이며 실시간 상태 선택기 필터가 아니다.
+- 엔티티 계열/이벤트, 소유 엔티티, 등록 마법 부여 레벨, 게임 규칙 타입/값,
+  안개 미디어 필드, 애니메이션/컨트롤러의 클라이언트 엔티티 참조를 기존 데이터로 안내.
+  등록 관계는 Education에서 해당 명령이 실행된다는 보증이 아니다.
+- 기존 126개 상태 reporter 도움말과 모든 기존 KO/JA 도움말 값 및 Fog 툴팁 유지,
+  숨김 호환 controller 180개는 신규 공개 도움말 대상에서 제외.
+- `tools/sync_registry_help.cjs`: 결정론적 생성/검사, 신규/삭제된 생성 도움말 동기화,
+  수동 번역 충돌 시 중단. Core PowerShell 생성기 및 B4 생성/갱신 경로에 연결.
+  B4는 임시 후보에서 소스 및 번역 계획을 먼저 검증한다.
+
+| 검사 | 판정 |
+| --- | --- |
+| 정적 전체 공개 reporter/JSDoc/KO/JA 키 및 실제 ID 검사 | PASS: 8,128개 |
+| 공식 PXT 13.2.21 실제 JSDoc 파서, 패키지 locale 파일 로더, API 도움말 현지화 | PASS: 8,128개 × EN/KO/JA |
+| 공식 Minecraft MakeCode Target 2.2.14 전체 확장 컴파일 / 대표 12개 호출 JS→Blocks XML | PASS: 진단 없음 (실제 UI 아님) |
+| Registry 접두어/ID 현지화, 기존 수동 도움말, 기존 블록 상태 회귀 | PASS |
+| B4 생성기 `--check`와 안전 갱신 회귀 | PASS: 16개 테스트 |
+| 도움말 후보 추가/삭제/수동 값 충돌/범위 분리/반복 실행 | PASS |
+| 15개 생성 TS에서 관리 JSDoc만 제거한 결과 기존 소스와 바이트 비교 | PASS |
+| 기존 KO/JA 모든 도움말 값 및 `pxt.json` 바이트 보존 | PASS |
+| Core PowerShell 전체 생성기 `-Check` | 미수행: 현재 실행 환경 PowerShell 미설치; Node 도움말 검사와 PXT 검사는 수행 |
+| 실제 Education UI 툴팁/Toolbox, 로딩 속도/검색 및 JS↔Blocks 왕복 | 미검증 |
+| 실제 Education 명령 실행 | 미검증 |
+
+재현: `node tools/sync_registry_help.cjs --check`, `node tools/generate_b4_registry.cjs --check`,
+`node --test tests/B4_REGISTRY_SAFE_UPDATE_TEST.cjs`,
+`node tests/dev/registry_help_regression.cjs --pxt` (PXT 13.2.21, TypeScript 사용 가능 환경),
+`node tests/dev/block_localization_regression.cjs`,
+`node tests/dev/registry_label_regression.cjs`,
+`node tests/dev/block_state_guidance_regression.cjs`,
+`node tests/dev/makecode_native_variant_pxt_probe.cjs /path/to/official-target.js`.
+
+원본 파일 크기 (비압축, 바이트): 대상 15개 TS 2,394,147 → 3,585,872 (+1,191,725),
+KO JSDoc JSON 108,527 → 2,126,266 (+2,017,739),
+JA JSDoc JSON 116,991 → 2,365,671 (+2,248,680).
+합계 추가 **5,458,144 바이트**. PXT 공식 로더의 Node 실행은 성공했으나,
+온라인 캐시·패키지 갱신·교육용 앱 로딩 속도 및 메모리를 보장하지 않는다.
+
+## 8. 인게임 QA 대기 항목
+
+사용자 확인 및 사용자 직접 버전 변경/릴리즈 후 기존 CBX QA 월드와 UsedThis
+MakeCode 프로젝트에서 진행한다. 기존 소스 및 월드를 보존한다.
+버전뿐 아니라 실제 반영된 확장 커밋 확인을 우선한다.
+
+| ID | 확인 항목 | 기대 결과 |
+| --- | --- | --- |
+| H01 | EN/KO/JA 각각 Toolbox 및 작업 공간 도움말 | 해당 언어 설명, 실제 ID 원문 그대로 |
+| H02 | 아이템 ID bread, 블록 ID oak_log 및 상태 pillar_axis | 명령 입력 용도, oak_log 상태와 허용값, 기존 역방향 상태 도움말 |
+| H03 | 엔티티 allay, family, EVENT 및 SPAWN EVENT, 직접 입력 | 데이터 관계, 정확한 소유자, SUMMON 스폰 이벤트 선택 입력 |
+| H04 | Effect, Particle, Sound, Music Track, Enchant, Game Rule | 각 용도, 레벨/값 힌트, 영어 ID 유지 |
+| H05 | Camera, Fog, Animation, Animation Controller | 각 용도와 실제 참조 정보; Fog의 기존 툴팁 경로도 확인 |
+| H06 | 확장 갱신, Toolbox 열기/스크롤/검색 및 언어 전환 | 로딩 시간과 응답성 기록, 무응답 및 번역 누락 별도 기록 |
+| H07 | 대표 ID의 JS↔Blocks 왕복 및 GIVE/SETBLOCK/SUMMON 대표 실행 | 기존 ID 연결·값·명령 의미 보존 |
+
+반복 이벤트 무응답은 기존 QA의 별도 미확인 이슈다. 이번 도움말 변경으로
+해결되었다고 간주하지 않으며, 동일 이벤트의 등록/전송/컴파일/실행 증거를
+나중에 독립적으로 조사한다.
 
 참고:
 - [Registry 구조 및 기존 현지화 기록](REGISTRY.md)

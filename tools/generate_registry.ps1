@@ -19,6 +19,18 @@ $SourceDir = Join-Path $Root 'registry\source\bedrock'
 $DerivedDir = Join-Path $Root 'registry\derived\bedrock'
 $OutDir = Join-Path $Root 'src\libraries'
 $Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+# Decorate each candidate before byte comparison so -Check checks final JSDoc too.
+function Add-RegistryReporterHelp([string]$FileName, [string]$Text) {
+    $Temp = [System.IO.Path]::GetTempFileName()
+    try {
+        [System.IO.File]::WriteAllText($Temp, $Text, $Utf8NoBom)
+        & $NodeCommand.Source (Join-Path $PSScriptRoot 'sync_registry_help.cjs') --decorate $FileName $Temp
+        if ($LASTEXITCODE -ne 0) { throw "Registry help generation failed: $FileName" }
+        return [System.IO.File]::ReadAllText($Temp)
+    }
+    finally { Remove-Item -LiteralPath $Temp -Force -ErrorAction SilentlyContinue }
+}
+
 
 $FlatSpecs = @(
     [ordered]@{ Kind='items';     SourceDir=$SourceDir;  Namespace='MCFunctionItemLibrary';     Prefix='item';     ReturnType='string';                         WrapPrefix='';                         WrapSuffix=''; File='item_library.generated.ts' },
@@ -1009,7 +1021,7 @@ $Counts = [ordered]@{}
 
 foreach ($Spec in $FlatSpecs) {
     $OutPath = Join-Path $OutDir $Spec.File
-    $Expected = Generate-FlatLibrary $Spec
+    $Expected = Add-RegistryReporterHelp $Spec.File (Generate-FlatLibrary $Spec)
     $Actual = if (Test-Path $OutPath) { [System.IO.File]::ReadAllText($OutPath) } else { $null }
     if ($Actual -ne $Expected) {
         [void]$Changed.Add($OutPath.Substring($Root.Length + 1))
@@ -1162,7 +1174,7 @@ function Generate-GameRuleLookup {
     return (($Lines -join "`n") + "`n")
 }
 
-$GameruleGenerated = Generate-GameRuleLibrary
+$GameruleGenerated = Add-RegistryReporterHelp 'gamerule_library.generated.ts' (Generate-GameRuleLibrary)
 $GameruleLibraryPath = Join-Path $OutDir 'gamerule_library.generated.ts'
 $GameruleLibraryActual = if (Test-Path $GameruleLibraryPath) { [System.IO.File]::ReadAllText($GameruleLibraryPath) } else { $null }
 if ($GameruleLibraryActual -ne $GameruleGenerated) {
@@ -1237,7 +1249,7 @@ function Generate-EnchantmentLookup {
     return (($Lines -join "`n") + "`n")
 }
 
-$EnchantLibrary = Generate-EnchantmentLibrary
+$EnchantLibrary = Add-RegistryReporterHelp 'enchantment_library.generated.ts' (Generate-EnchantmentLibrary)
 $EnchantLibraryPath = Join-Path $OutDir 'enchantment_library.generated.ts'
 $EnchantLibraryActual = if (Test-Path $EnchantLibraryPath) { [System.IO.File]::ReadAllText($EnchantLibraryPath) } else { $null }
 if ($EnchantLibraryActual -ne $EnchantLibrary) {
@@ -1262,9 +1274,10 @@ foreach ($Spec in $GroupedSpecs) {
     $Generated = Generate-GroupedEventLibrary $Spec.Kind $Spec.Namespace $Spec.Category $Spec.Prefix $Spec.BlockIdPrefix $Spec.Color $Spec.Weight $Spec.Icon $Spec.File
     $OutPath = Join-Path $OutDir $Spec.File
     $Actual = if (Test-Path $OutPath) { [System.IO.File]::ReadAllText($OutPath) } else { $null }
-    if ($Actual -ne $Generated.Text) {
+    $Expected = Add-RegistryReporterHelp $Spec.File $Generated.Text
+    if ($Actual -ne $Expected) {
         [void]$Changed.Add($OutPath.Substring($Root.Length + 1))
-        if (-not $Check) { [System.IO.File]::WriteAllText($OutPath, $Generated.Text, $Utf8NoBom) }
+        if (-not $Check) { [System.IO.File]::WriteAllText($OutPath, $Expected, $Utf8NoBom) }
     }
     $Counts[$Spec.Kind] = $Generated.Count
 }
@@ -1291,3 +1304,6 @@ elseif ($Changed.Count -eq 0) {
 $LabelMode = if ($Check) { '--check' } else { '--write' }
 & $NodeCommand.Source (Join-Path $PSScriptRoot 'sync_registry_labels.cjs') $LabelMode --scope core
 if ($LASTEXITCODE -ne 0) { throw 'Core Registry locale synchronization failed.' }
+
+& $NodeCommand.Source (Join-Path $PSScriptRoot 'sync_registry_help.cjs') $LabelMode --scope core
+if ($LASTEXITCODE -ne 0) { throw 'Core Registry help synchronization failed.' }

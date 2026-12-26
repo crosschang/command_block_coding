@@ -364,8 +364,12 @@ The starter Sound Registry adds `record.cat` and the starter Music Registry adds
   editor memory or download time. Actual Education MakeCode load latency,
   toolbox rendering/search and JS-to-Blocks round trip remain a QA gate.
 - The 8,126 fixed-ID reporters' individual help/tooltip localization is a
-  separate scope; the currently existing help files are unchanged.
-  The pending scope, implementation order and acceptance checks are recorded in
+  separate scope, implemented on 2026-12-26 together with two direct event
+  inputs (8,128 public reporters in EN/KO/JA). The existing help values and
+  block-state help remain intact. `sync_registry_help.cjs` generates metadata-
+  backed help and integrates with Core and staged B4 generation. Actual
+  Education UI display and performance still require in-game QA. The scope,
+  verification evidence and acceptance checks are recorded in
   [REGISTRY_BLOCK_HELP_BACKLOG_KO.md](REGISTRY_BLOCK_HELP_BACKLOG_KO.md).
 
 Development checks: `node tools/sync_registry_labels.cjs --check` and

@@ -10,6 +10,7 @@
 
 namespace MCFunctionEffectLibrary {
 
+    /** Registry: Effect wither. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_effect_registry_wither
@@ -18,6 +19,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("wither");
     }
 
+    /** Registry: Effect speed. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_effect_registry_speed
@@ -26,6 +28,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("speed");
     }
 
+    /** Registry: Effect slowness. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_effect_registry_slowness
@@ -34,6 +37,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("slowness");
     }
 
+    /** Registry: Effect haste. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_effect_registry_haste
@@ -42,6 +46,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("haste");
     }
 
+    /** Registry: Effect mining_fatigue. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_effect_registry_mining_fatigue
@@ -50,6 +55,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("mining_fatigue");
     }
 
+    /** Registry: Effect strength. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_effect_registry_strength
@@ -58,6 +64,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("strength");
     }
 
+    /** Registry: Effect instant_health. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_effect_registry_instant_health
@@ -66,6 +73,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("instant_health");
     }
 
+    /** Registry: Effect instant_damage. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_effect_registry_instant_damage
@@ -74,6 +82,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("instant_damage");
     }
 
+    /** Registry: Effect jump_boost. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_effect_registry_jump_boost
@@ -82,6 +91,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("jump_boost");
     }
 
+    /** Registry: Effect nausea. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_effect_registry_nausea
@@ -90,6 +100,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("nausea");
     }
 
+    /** Registry: Effect regeneration. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_effect_registry_regeneration
@@ -98,6 +109,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("regeneration");
     }
 
+    /** Registry: Effect resistance. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_effect_registry_resistance
@@ -106,6 +118,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("resistance");
     }
 
+    /** Registry: Effect fire_resistance. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_effect_registry_fire_resistance
@@ -114,6 +127,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("fire_resistance");
     }
 
+    /** Registry: Effect water_breathing. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_effect_registry_water_breathing
@@ -122,6 +136,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("water_breathing");
     }
 
+    /** Registry: Effect invisibility. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_effect_registry_invisibility
@@ -130,6 +145,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("invisibility");
     }
 
+    /** Registry: Effect blindness. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_effect_registry_blindness
@@ -138,6 +154,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("blindness");
     }
 
+    /** Registry: Effect night_vision. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_effect_registry_night_vision
@@ -146,6 +163,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("night_vision");
     }
 
+    /** Registry: Effect hunger. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_effect_registry_hunger
@@ -154,6 +172,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("hunger");
     }
 
+    /** Registry: Effect weakness. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_effect_registry_weakness
@@ -162,6 +181,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("weakness");
     }
 
+    /** Registry: Effect poison. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_effect_registry_poison
@@ -170,6 +190,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("poison");
     }
 
+    /** Registry: Effect health_boost. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_effect_registry_health_boost
@@ -178,6 +199,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("health_boost");
     }
 
+    /** Registry: Effect absorption. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_effect_registry_absorption
@@ -186,6 +208,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("absorption");
     }
 
+    /** Registry: Effect saturation. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_effect_registry_saturation
@@ -194,6 +217,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("saturation");
     }
 
+    /** Registry: Effect levitation. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_effect_registry_levitation
@@ -202,6 +226,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("levitation");
     }
 
+    /** Registry: Effect fatal_poison. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_effect_registry_fatal_poison
@@ -210,6 +235,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("fatal_poison");
     }
 
+    /** Registry: Effect conduit_power. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_effect_registry_conduit_power
@@ -218,6 +244,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("conduit_power");
     }
 
+    /** Registry: Effect slow_falling. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_effect_registry_slow_falling
@@ -226,6 +253,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("slow_falling");
     }
 
+    /** Registry: Effect bad_omen. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_effect_registry_bad_omen
@@ -234,6 +262,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("bad_omen");
     }
 
+    /** Registry: Effect village_hero. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_effect_registry_village_hero
@@ -242,6 +271,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("village_hero");
     }
 
+    /** Registry: Effect darkness. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_effect_registry_darkness
@@ -250,6 +280,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("darkness");
     }
 
+    /** Registry: Effect trial_omen. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_effect_registry_trial_omen
@@ -258,6 +289,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("trial_omen");
     }
 
+    /** Registry: Effect wind_charged. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_effect_registry_wind_charged
@@ -266,6 +298,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("wind_charged");
     }
 
+    /** Registry: Effect weaving. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_effect_registry_weaving
@@ -274,6 +307,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("weaving");
     }
 
+    /** Registry: Effect oozing. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_effect_registry_oozing
@@ -282,6 +316,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("oozing");
     }
 
+    /** Registry: Effect infested. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_effect_registry_infested
@@ -290,6 +325,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("infested");
     }
 
+    /** Registry: Effect raid_omen. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_effect_registry_raid_omen
@@ -298,6 +334,7 @@ namespace MCFunctionEffectLibrary {
         return MCFunctionFields.effect("raid_omen");
     }
 
+    /** Registry: Effect breath_of_the_nautilus. Effect ID for EFFECT. Check Education version support. */
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_effect_registry_breath_of_the_nautilus

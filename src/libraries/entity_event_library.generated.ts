@@ -12,6 +12,7 @@
 //% groups='["Direct Input","Allay","Armadillo","Arrow","Axolotl","Bee","Blaze","Boat","Bogged","Breeze","Camel","Camel Husk","Cat","Cave Spider","Chest Boat","Chicken","Command Block Minecart","Copper Golem","Cow","Creaking","Creeper","Dolphin","Donkey","Drowned","Egg","Ender Crystal","Ender Dragon","Ender Pearl","Enderman","Evocation Illager","Fireball","Fishing Hook","Fox","Frog","Frostbite","Glow Squid","Goat","Guardian","Happy Ghast","Hoglin","Hopper Minecart","Horse","Husk","Iron Golem","Llama","Magma Cube","Mooshroom","Mule","Nautilus","Ocelot","Panda","Parched","Parrot","Pig","Piglin","Piglin Brute","Pillager","Player","Polar Bear","Pufferfish","Rabbit","Ravager","Salmon","Sheep","Shulker","Silverfish","Skeleton","Skeleton Horse","Slime","Sniffer","Snow Golem","Spider","Squid","Stray","Strider","Sulfur Cube","Tadpole","Tnt","Tnt Minecart","Trader Llama","Tropicalfish","Turtle","Vex","Villager","Villager V2","Vindicator","Wandering Trader","Warden","Witch","Wither","Wither Skeleton","Wither Skull","Wither Skull Dangerous","Wolf","Zoglin","Zombie","Zombie Horse","Zombie Nautilus","Zombie Pigman","Zombie Villager","Zombie Villager V2"]'
 namespace MCFunctionEntityEventLibrary {
 
+    /** Registry: Enter a custom EVENT ENTITY event ID. Custom namespaces are allowed. Verify that the target entity defines it. Check Education version support. */
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_entity_event_custom_id
@@ -22,6 +23,7 @@ namespace MCFunctionEntityEventLibrary {
         return eventId;
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:allay. Check Education version support. */
     //% group="Allay"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_allay_minecraft_entity_spawned
@@ -30,6 +32,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event pickup_item_delay. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:allay. Check Education version support. */
     //% group="Allay"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_allay_pickup_item_delay
@@ -38,6 +41,7 @@ namespace MCFunctionEntityEventLibrary {
         return "pickup_item_delay";
     }
 
+    /** Registry: Event pickup_item_delay_complete. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:allay. Check Education version support. */
     //% group="Allay"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_allay_pickup_item_delay_complete
@@ -46,6 +50,7 @@ namespace MCFunctionEntityEventLibrary {
         return "pickup_item_delay_complete";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_ageable_grow_up
@@ -54,6 +59,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_entity_born
@@ -62,6 +68,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_entity_spawned
@@ -70,6 +77,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:no_threat_detected. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_no_threat_detected
@@ -78,6 +86,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:no_threat_detected";
     }
 
+    /** Registry: Event minecraft:roll_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_roll_up
@@ -86,6 +95,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:roll_up";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_spawn_adult
@@ -94,6 +104,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_spawn_baby
@@ -102,6 +113,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_baby";
     }
 
+    /** Registry: Event minecraft:start_peeking. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_start_peeking
@@ -110,6 +122,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_peeking";
     }
 
+    /** Registry: Event minecraft:start_unrolling. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_start_unrolling
@@ -118,6 +131,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_unrolling";
     }
 
+    /** Registry: Event minecraft:stop_peeking. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_stop_peeking
@@ -126,6 +140,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_peeking";
     }
 
+    /** Registry: Event minecraft:threat_detected. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_threat_detected
@@ -134,6 +149,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:threat_detected";
     }
 
+    /** Registry: Event minecraft:unroll. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:armadillo. Check Education version support. */
     //% group="Armadillo"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_armadillo_minecraft_unroll
@@ -142,6 +158,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:unroll";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:arrow. Check Education version support. */
     //% group="Arrow"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_arrow_minecraft_entity_spawned
@@ -150,6 +167,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event attack_cooldown_complete_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_axolotl_attack_cooldown_complete_event
@@ -158,6 +176,7 @@ namespace MCFunctionEntityEventLibrary {
         return "attack_cooldown_complete_event";
     }
 
+    /** Registry: Event dried_out. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_axolotl_dried_out
@@ -166,6 +185,7 @@ namespace MCFunctionEntityEventLibrary {
         return "dried_out";
     }
 
+    /** Registry: Event enter_water. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_axolotl_enter_water
@@ -174,6 +194,7 @@ namespace MCFunctionEntityEventLibrary {
         return "enter_water";
     }
 
+    /** Registry: Event killed_enemy_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_axolotl_killed_enemy_event
@@ -182,6 +203,7 @@ namespace MCFunctionEntityEventLibrary {
         return "killed_enemy_event";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_axolotl_minecraft_ageable_grow_up
@@ -190,6 +212,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_axolotl_minecraft_entity_born
@@ -198,6 +221,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_axolotl_minecraft_entity_spawned
@@ -206,6 +230,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event recover_after_dried_out. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_axolotl_recover_after_dried_out
@@ -214,6 +239,7 @@ namespace MCFunctionEntityEventLibrary {
         return "recover_after_dried_out";
     }
 
+    /** Registry: Event start_drying_out. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_axolotl_start_drying_out
@@ -222,6 +248,7 @@ namespace MCFunctionEntityEventLibrary {
         return "start_drying_out";
     }
 
+    /** Registry: Event stop_drying_out. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:axolotl. Check Education version support. */
     //% group="Axolotl"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_axolotl_stop_drying_out
@@ -230,6 +257,7 @@ namespace MCFunctionEntityEventLibrary {
         return "stop_drying_out";
     }
 
+    /** Registry: Event abort_sheltering. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_bee_abort_sheltering
@@ -238,6 +266,7 @@ namespace MCFunctionEntityEventLibrary {
         return "abort_sheltering";
     }
 
+    /** Registry: Event attacked. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_bee_attacked
@@ -246,6 +275,7 @@ namespace MCFunctionEntityEventLibrary {
         return "attacked";
     }
 
+    /** Registry: Event calmed_down. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_bee_calmed_down
@@ -254,6 +284,7 @@ namespace MCFunctionEntityEventLibrary {
         return "calmed_down";
     }
 
+    /** Registry: Event collected_nectar. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_bee_collected_nectar
@@ -262,6 +293,7 @@ namespace MCFunctionEntityEventLibrary {
         return "collected_nectar";
     }
 
+    /** Registry: Event countdown_to_perish_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_bee_countdown_to_perish_event
@@ -270,6 +302,7 @@ namespace MCFunctionEntityEventLibrary {
         return "countdown_to_perish_event";
     }
 
+    /** Registry: Event fed_open_eyeblossom. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_bee_fed_open_eyeblossom
@@ -278,6 +311,7 @@ namespace MCFunctionEntityEventLibrary {
         return "fed_open_eyeblossom";
     }
 
+    /** Registry: Event fed_wither_rose. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_bee_fed_wither_rose
@@ -286,6 +320,7 @@ namespace MCFunctionEntityEventLibrary {
         return "fed_wither_rose";
     }
 
+    /** Registry: Event find_flower_timeout. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_bee_find_flower_timeout
@@ -294,6 +329,7 @@ namespace MCFunctionEntityEventLibrary {
         return "find_flower_timeout";
     }
 
+    /** Registry: Event find_hive_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_bee_find_hive_event
@@ -302,6 +338,7 @@ namespace MCFunctionEntityEventLibrary {
         return "find_hive_event";
     }
 
+    /** Registry: Event find_hive_timeout. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_bee_find_hive_timeout
@@ -310,6 +347,7 @@ namespace MCFunctionEntityEventLibrary {
         return "find_hive_timeout";
     }
 
+    /** Registry: Event hive_destroyed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_bee_hive_destroyed
@@ -318,6 +356,7 @@ namespace MCFunctionEntityEventLibrary {
         return "hive_destroyed";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_bee_minecraft_ageable_grow_up
@@ -326,6 +365,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_bee_minecraft_entity_born
@@ -334,6 +374,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_bee_minecraft_entity_spawned
@@ -342,6 +383,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:exited_disturbed_hive. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_bee_minecraft_exited_disturbed_hive
@@ -350,6 +392,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:exited_disturbed_hive";
     }
 
+    /** Registry: Event minecraft:exited_hive. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_bee_minecraft_exited_hive
@@ -358,6 +401,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:exited_hive";
     }
 
+    /** Registry: Event minecraft:exited_hive_on_fire. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_bee_minecraft_exited_hive_on_fire
@@ -366,6 +410,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:exited_hive_on_fire";
     }
 
+    /** Registry: Event minecraft:hive_full. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_bee_minecraft_hive_full
@@ -374,6 +419,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:hive_full";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_bee_minecraft_spawn_adult
@@ -382,6 +428,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event on_poison_effect_added. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_bee_on_poison_effect_added
@@ -390,6 +437,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_poison_effect_added";
     }
 
+    /** Registry: Event on_wither_effect_added. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_bee_on_wither_effect_added
@@ -398,6 +446,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_wither_effect_added";
     }
 
+    /** Registry: Event perish_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=69
     //% blockId=mcfunction_entity_event_minecraft_bee_perish_event
@@ -406,6 +455,7 @@ namespace MCFunctionEntityEventLibrary {
         return "perish_event";
     }
 
+    /** Registry: Event seek_shelter. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=68
     //% blockId=mcfunction_entity_event_minecraft_bee_seek_shelter
@@ -414,6 +464,7 @@ namespace MCFunctionEntityEventLibrary {
         return "seek_shelter";
     }
 
+    /** Registry: Event stop_panicking_after_fire. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bee. Check Education version support. */
     //% group="Bee"
     //% weight=67
     //% blockId=mcfunction_entity_event_minecraft_bee_stop_panicking_after_fire
@@ -422,6 +473,7 @@ namespace MCFunctionEntityEventLibrary {
         return "stop_panicking_after_fire";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:blaze. Check Education version support. */
     //% group="Blaze"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_blaze_minecraft_entity_spawned
@@ -430,6 +482,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_hurt_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:blaze. Check Education version support. */
     //% group="Blaze"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_blaze_minecraft_on_hurt_event
@@ -438,6 +491,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_hurt_event";
     }
 
+    /** Registry: Event switch_to_melee. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:blaze. Check Education version support. */
     //% group="Blaze"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_blaze_switch_to_melee
@@ -446,6 +500,7 @@ namespace MCFunctionEntityEventLibrary {
         return "switch_to_melee";
     }
 
+    /** Registry: Event switch_to_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:blaze. Check Education version support. */
     //% group="Blaze"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_blaze_switch_to_ranged
@@ -454,6 +509,7 @@ namespace MCFunctionEntityEventLibrary {
         return "switch_to_ranged";
     }
 
+    /** Registry: Event minecraft:add_can_ride. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:boat. Check Education version support. */
     //% group="Boat"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_boat_minecraft_add_can_ride
@@ -462,6 +518,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:add_can_ride";
     }
 
+    /** Registry: Event minecraft:entered_bubble_column_down. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:boat. Check Education version support. */
     //% group="Boat"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_boat_minecraft_entered_bubble_column_down
@@ -470,6 +527,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entered_bubble_column_down";
     }
 
+    /** Registry: Event minecraft:entered_bubble_column_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:boat. Check Education version support. */
     //% group="Boat"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_boat_minecraft_entered_bubble_column_up
@@ -478,6 +536,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entered_bubble_column_up";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:boat. Check Education version support. */
     //% group="Boat"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_boat_minecraft_entity_spawned
@@ -486,6 +545,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:exited_bubble_column. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:boat. Check Education version support. */
     //% group="Boat"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_boat_minecraft_exited_bubble_column
@@ -494,6 +554,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:exited_bubble_column";
     }
 
+    /** Registry: Event minecraft:sink. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:boat. Check Education version support. */
     //% group="Boat"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_boat_minecraft_sink
@@ -502,6 +563,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:sink";
     }
 
+    /** Registry: Event be_sheared. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
     //% group="Bogged"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_bogged_be_sheared
@@ -510,6 +572,7 @@ namespace MCFunctionEntityEventLibrary {
         return "be_sheared";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
     //% group="Bogged"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_bogged_minecraft_entity_spawned
@@ -518,6 +581,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:melee_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
     //% group="Bogged"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_bogged_minecraft_melee_mode
@@ -526,6 +590,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:melee_mode";
     }
 
+    /** Registry: Event minecraft:ranged_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
     //% group="Bogged"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_bogged_minecraft_ranged_mode
@@ -534,6 +599,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ranged_mode";
     }
 
+    /** Registry: Event minecraft:switch_to_hard_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
     //% group="Bogged"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_bogged_minecraft_switch_to_hard_ranged
@@ -542,6 +608,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_hard_ranged";
     }
 
+    /** Registry: Event minecraft:switch_to_normal_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:bogged. Check Education version support. */
     //% group="Bogged"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_bogged_minecraft_switch_to_normal_ranged
@@ -550,6 +617,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_normal_ranged";
     }
 
+    /** Registry: Event minecraft:start_playing_idle_ground_sound. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:breeze. Check Education version support. */
     //% group="Breeze"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_breeze_minecraft_start_playing_idle_ground_sound
@@ -558,6 +626,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_playing_idle_ground_sound";
     }
 
+    /** Registry: Event minecraft:stop_playing_idle_ground_sound. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:breeze. Check Education version support. */
     //% group="Breeze"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_breeze_minecraft_stop_playing_idle_ground_sound
@@ -566,6 +635,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_playing_idle_ground_sound";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_ageable_grow_up
@@ -574,6 +644,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:camel_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_camel_saddled
@@ -582,6 +653,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:camel_saddled";
     }
 
+    /** Registry: Event minecraft:camel_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_camel_unsaddled
@@ -590,6 +662,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:camel_unsaddled";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_entity_born
@@ -598,6 +671,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_entity_spawned
@@ -606,6 +680,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_spawn_adult
@@ -614,6 +689,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:start_sitting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_start_sitting
@@ -622,6 +698,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_sitting";
     }
 
+    /** Registry: Event minecraft:start_sitting_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_start_sitting_adult
@@ -630,6 +707,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_sitting_adult";
     }
 
+    /** Registry: Event minecraft:start_sitting_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_start_sitting_baby
@@ -638,6 +716,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_sitting_baby";
     }
 
+    /** Registry: Event minecraft:stop_sitting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_stop_sitting
@@ -646,6 +725,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_sitting";
     }
 
+    /** Registry: Event minecraft:stop_sitting_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_stop_sitting_adult
@@ -654,6 +734,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_sitting_adult";
     }
 
+    /** Registry: Event minecraft:stop_sitting_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel. Check Education version support. */
     //% group="Camel"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_camel_minecraft_stop_sitting_baby
@@ -662,6 +743,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_sitting_baby";
     }
 
+    /** Registry: Event minecraft:all_riders_dismounted. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
     //% group="Camel Husk"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_camel_husk_minecraft_all_riders_dismounted
@@ -670,6 +752,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:all_riders_dismounted";
     }
 
+    /** Registry: Event minecraft:camel_husk_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
     //% group="Camel Husk"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_camel_husk_minecraft_camel_husk_saddled
@@ -678,6 +761,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:camel_husk_saddled";
     }
 
+    /** Registry: Event minecraft:camel_husk_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
     //% group="Camel Husk"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_camel_husk_minecraft_camel_husk_unsaddled
@@ -686,6 +770,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:camel_husk_unsaddled";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
     //% group="Camel Husk"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_camel_husk_minecraft_entity_spawned
@@ -694,6 +779,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:rider_mounted. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
     //% group="Camel Husk"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_camel_husk_minecraft_rider_mounted
@@ -702,6 +788,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:rider_mounted";
     }
 
+    /** Registry: Event minecraft:spawn_with_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
     //% group="Camel Husk"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_camel_husk_minecraft_spawn_with_rider
@@ -710,6 +797,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_with_rider";
     }
 
+    /** Registry: Event minecraft:start_sitting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
     //% group="Camel Husk"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_camel_husk_minecraft_start_sitting
@@ -718,6 +806,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_sitting";
     }
 
+    /** Registry: Event minecraft:stop_sitting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:camel_husk. Check Education version support. */
     //% group="Camel Husk"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_camel_husk_minecraft_stop_sitting
@@ -726,6 +815,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_sitting";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_ageable_grow_up
@@ -734,6 +824,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:cat_gifted_owner. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_cat_gifted_owner
@@ -742,6 +833,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:cat_gifted_owner";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_entity_born
@@ -750,6 +842,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_entity_spawned
@@ -758,6 +851,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_on_tame
@@ -766,6 +860,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:pet_slept_with_owner. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_pet_slept_with_owner
@@ -774,6 +869,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:pet_slept_with_owner";
     }
 
+    /** Registry: Event minecraft:randomize_sound_variant. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_randomize_sound_variant
@@ -782,6 +878,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:randomize_sound_variant";
     }
 
+    /** Registry: Event minecraft:spawn_from_village. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_spawn_from_village
@@ -790,6 +887,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_from_village";
     }
 
+    /** Registry: Event minecraft:spawn_midnight_cat. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_spawn_midnight_cat
@@ -798,6 +896,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_midnight_cat";
     }
 
+    /** Registry: Event minecraft:spawn_tame_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_spawn_tame_adult
@@ -806,6 +905,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_adult";
     }
 
+    /** Registry: Event minecraft:spawn_tame_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_spawn_tame_baby
@@ -814,6 +914,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_baby";
     }
 
+    /** Registry: Event minecraft:spawn_wild_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_spawn_wild_adult
@@ -822,6 +923,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_adult";
     }
 
+    /** Registry: Event minecraft:spawn_wild_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cat. Check Education version support. */
     //% group="Cat"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_cat_minecraft_spawn_wild_baby
@@ -830,6 +932,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_baby";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
     //% group="Cave Spider"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_cave_spider_minecraft_become_angry
@@ -838,6 +941,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:become_hostile. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
     //% group="Cave Spider"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_cave_spider_minecraft_become_hostile
@@ -846,6 +950,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_hostile";
     }
 
+    /** Registry: Event minecraft:become_neutral. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
     //% group="Cave Spider"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_cave_spider_minecraft_become_neutral
@@ -854,6 +959,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_neutral";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
     //% group="Cave Spider"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_cave_spider_minecraft_entity_spawned
@@ -862,6 +968,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_spawned_with_biome_specific_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
     //% group="Cave Spider"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_cave_spider_minecraft_entity_spawned_with_biome_specific_jockey
@@ -870,6 +977,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned_with_biome_specific_jockey";
     }
 
+    /** Registry: Event minecraft:entity_spawned_with_default_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
     //% group="Cave Spider"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_cave_spider_minecraft_entity_spawned_with_default_jockey
@@ -878,6 +986,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned_with_default_jockey";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cave_spider. Check Education version support. */
     //% group="Cave Spider"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_cave_spider_minecraft_on_calm
@@ -886,6 +995,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:add_can_ride. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
     //% group="Chest Boat"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_chest_boat_minecraft_add_can_ride
@@ -894,6 +1004,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:add_can_ride";
     }
 
+    /** Registry: Event minecraft:entered_bubble_column_down. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
     //% group="Chest Boat"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_chest_boat_minecraft_entered_bubble_column_down
@@ -902,6 +1013,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entered_bubble_column_down";
     }
 
+    /** Registry: Event minecraft:entered_bubble_column_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
     //% group="Chest Boat"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_chest_boat_minecraft_entered_bubble_column_up
@@ -910,6 +1022,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entered_bubble_column_up";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
     //% group="Chest Boat"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_chest_boat_minecraft_entity_spawned
@@ -918,6 +1031,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:exited_bubble_column. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
     //% group="Chest Boat"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_chest_boat_minecraft_exited_bubble_column
@@ -926,6 +1040,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:exited_bubble_column";
     }
 
+    /** Registry: Event minecraft:sink. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chest_boat. Check Education version support. */
     //% group="Chest Boat"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_chest_boat_minecraft_sink
@@ -934,6 +1049,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:sink";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
     //% group="Chicken"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_chicken_minecraft_ageable_grow_up
@@ -942,6 +1058,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
     //% group="Chicken"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_chicken_minecraft_entity_born
@@ -950,6 +1067,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
     //% group="Chicken"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_chicken_minecraft_entity_spawned
@@ -958,6 +1076,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:hatch_cold. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
     //% group="Chicken"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_chicken_minecraft_hatch_cold
@@ -966,6 +1085,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:hatch_cold";
     }
 
+    /** Registry: Event minecraft:hatch_warm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
     //% group="Chicken"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_chicken_minecraft_hatch_warm
@@ -974,6 +1094,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:hatch_warm";
     }
 
+    /** Registry: Event minecraft:randomize_sound_variant. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
     //% group="Chicken"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_chicken_minecraft_randomize_sound_variant
@@ -982,6 +1103,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:randomize_sound_variant";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:chicken. Check Education version support. */
     //% group="Chicken"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_chicken_minecraft_spawn_adult
@@ -990,6 +1112,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:command_block_activate. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:command_block_minecart. Check Education version support. */
     //% group="Command Block Minecart"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_command_block_minecart_minecraft_command_block_activate
@@ -998,6 +1121,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:command_block_activate";
     }
 
+    /** Registry: Event minecraft:command_block_deactivate. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:command_block_minecart. Check Education version support. */
     //% group="Command Block Minecart"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_command_block_minecart_minecraft_command_block_deactivate
@@ -1006,6 +1130,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:command_block_deactivate";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:command_block_minecart. Check Education version support. */
     //% group="Command Block Minecart"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_command_block_minecart_minecraft_entity_spawned
@@ -1014,6 +1139,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:become_statue. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_become_statue
@@ -1022,6 +1148,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_statue";
     }
 
+    /** Registry: Event minecraft:begin_oxidizing. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_begin_oxidizing
@@ -1030,6 +1157,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:begin_oxidizing";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_entity_spawned
@@ -1038,6 +1166,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:from_player_default. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_from_player_default
@@ -1046,6 +1175,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_player_default";
     }
 
+    /** Registry: Event minecraft:from_player_exposed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_from_player_exposed
@@ -1054,6 +1184,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_player_exposed";
     }
 
+    /** Registry: Event minecraft:from_player_oxidized. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_from_player_oxidized
@@ -1062,6 +1193,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_player_oxidized";
     }
 
+    /** Registry: Event minecraft:from_player_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_from_player_spawned
@@ -1070,6 +1202,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_player_spawned";
     }
 
+    /** Registry: Event minecraft:from_player_weathered. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_from_player_weathered
@@ -1078,6 +1211,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_player_weathered";
     }
 
+    /** Registry: Event minecraft:from_serialized_entity. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_from_serialized_entity
@@ -1086,6 +1220,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_serialized_entity";
     }
 
+    /** Registry: Event minecraft:maximum_oxidation. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_maximum_oxidation
@@ -1094,6 +1229,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:maximum_oxidation";
     }
 
+    /** Registry: Event minecraft:on_sheared. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_on_sheared
@@ -1102,6 +1238,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_sheared";
     }
 
+    /** Registry: Event minecraft:on_take_flower. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_on_take_flower
@@ -1110,6 +1247,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_take_flower";
     }
 
+    /** Registry: Event minecraft:oxidize_copper. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_oxidize_copper
@@ -1118,6 +1256,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:oxidize_copper";
     }
 
+    /** Registry: Event minecraft:remove_oxidation_layer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_remove_oxidation_layer
@@ -1126,6 +1265,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:remove_oxidation_layer";
     }
 
+    /** Registry: Event minecraft:restart_oxidation_timer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_restart_oxidation_timer
@@ -1134,6 +1274,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:restart_oxidation_timer";
     }
 
+    /** Registry: Event minecraft:serialize_entity_succeeded. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_serialize_entity_succeeded
@@ -1142,6 +1283,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:serialize_entity_succeeded";
     }
 
+    /** Registry: Event minecraft:transport_items.start_place_fail. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_transport_items_start_place_fail
@@ -1150,6 +1292,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:transport_items.start_place_fail";
     }
 
+    /** Registry: Event minecraft:transport_items.start_place_succeed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_transport_items_start_place_succeed
@@ -1158,6 +1301,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:transport_items.start_place_succeed";
     }
 
+    /** Registry: Event minecraft:transport_items.start_take_fail. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_transport_items_start_take_fail
@@ -1166,6 +1310,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:transport_items.start_take_fail";
     }
 
+    /** Registry: Event minecraft:transport_items.start_take_succeed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_transport_items_start_take_succeed
@@ -1174,6 +1319,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:transport_items.start_take_succeed";
     }
 
+    /** Registry: Event minecraft:transport_items.stop_interaction. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_transport_items_stop_interaction
@@ -1182,6 +1328,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:transport_items.stop_interaction";
     }
 
+    /** Registry: Event minecraft:wax_off. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=69
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_wax_off
@@ -1190,6 +1337,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:wax_off";
     }
 
+    /** Registry: Event minecraft:wax_on. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:copper_golem. Check Education version support. */
     //% group="Copper Golem"
     //% weight=68
     //% blockId=mcfunction_entity_event_minecraft_copper_golem_minecraft_wax_on
@@ -1198,6 +1346,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:wax_on";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cow. Check Education version support. */
     //% group="Cow"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_cow_minecraft_ageable_grow_up
@@ -1206,6 +1355,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cow. Check Education version support. */
     //% group="Cow"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_cow_minecraft_entity_born
@@ -1214,6 +1364,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cow. Check Education version support. */
     //% group="Cow"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_cow_minecraft_entity_spawned
@@ -1222,6 +1373,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_transformed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cow. Check Education version support. */
     //% group="Cow"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_cow_minecraft_entity_transformed
@@ -1230,6 +1382,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_transformed";
     }
 
+    /** Registry: Event minecraft:randomize_sound_variant. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cow. Check Education version support. */
     //% group="Cow"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_cow_minecraft_randomize_sound_variant
@@ -1238,6 +1391,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:randomize_sound_variant";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:cow. Check Education version support. */
     //% group="Cow"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_cow_minecraft_spawn_adult
@@ -1246,6 +1400,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:become_hostile. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_become_hostile
@@ -1254,6 +1409,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_hostile";
     }
 
+    /** Registry: Event minecraft:become_neutral. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_become_neutral
@@ -1262,6 +1418,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_neutral";
     }
 
+    /** Registry: Event minecraft:crumble. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_crumble
@@ -1270,6 +1427,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:crumble";
     }
 
+    /** Registry: Event minecraft:crumble_and_notify_creaking_heart. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_crumble_and_notify_creaking_heart
@@ -1278,6 +1436,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:crumble_and_notify_creaking_heart";
     }
 
+    /** Registry: Event minecraft:damaged_by_entity. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_damaged_by_entity
@@ -1286,6 +1445,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:damaged_by_entity";
     }
 
+    /** Registry: Event minecraft:damaged_by_player. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_damaged_by_player
@@ -1294,6 +1454,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:damaged_by_player";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_entity_spawned
@@ -1302,6 +1463,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_spawned_by_creaking_heart. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_entity_spawned_by_creaking_heart
@@ -1310,6 +1472,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned_by_creaking_heart";
     }
 
+    /** Registry: Event minecraft:increment_swaying_ticks. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_increment_swaying_ticks
@@ -1318,6 +1481,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:increment_swaying_ticks";
     }
 
+    /** Registry: Event minecraft:on_target_start_looking. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_on_target_start_looking
@@ -1326,6 +1490,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_target_start_looking";
     }
 
+    /** Registry: Event minecraft:on_target_stop_looking. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_on_target_stop_looking
@@ -1334,6 +1499,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_target_stop_looking";
     }
 
+    /** Registry: Event minecraft:reset_swaying_ticks. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_reset_swaying_ticks
@@ -1342,6 +1508,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:reset_swaying_ticks";
     }
 
+    /** Registry: Event minecraft:start_twitching. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creaking. Check Education version support. */
     //% group="Creaking"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_creaking_minecraft_start_twitching
@@ -1350,6 +1517,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_twitching";
     }
 
+    /** Registry: Event minecraft:become_charged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creeper. Check Education version support. */
     //% group="Creeper"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_creeper_minecraft_become_charged
@@ -1358,6 +1526,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_charged";
     }
 
+    /** Registry: Event minecraft:start_exploding. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creeper. Check Education version support. */
     //% group="Creeper"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_creeper_minecraft_start_exploding
@@ -1366,6 +1535,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_exploding";
     }
 
+    /** Registry: Event minecraft:start_exploding_forced. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creeper. Check Education version support. */
     //% group="Creeper"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_creeper_minecraft_start_exploding_forced
@@ -1374,6 +1544,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_exploding_forced";
     }
 
+    /** Registry: Event minecraft:stop_exploding. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:creeper. Check Education version support. */
     //% group="Creeper"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_creeper_minecraft_stop_exploding
@@ -1382,6 +1553,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_exploding";
     }
 
+    /** Registry: Event ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_dolphin_ageable_grow_up
@@ -1390,6 +1562,7 @@ namespace MCFunctionEntityEventLibrary {
         return "ageable_grow_up";
     }
 
+    /** Registry: Event become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_dolphin_become_angry
@@ -1398,6 +1571,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_angry";
     }
 
+    /** Registry: Event dried_out. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_dolphin_dried_out
@@ -1406,6 +1580,7 @@ namespace MCFunctionEntityEventLibrary {
         return "dried_out";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_dolphin_minecraft_entity_born
@@ -1414,6 +1589,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_dolphin_minecraft_entity_spawned
@@ -1422,6 +1598,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event navigation_off_land. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_dolphin_navigation_off_land
@@ -1430,6 +1607,7 @@ namespace MCFunctionEntityEventLibrary {
         return "navigation_off_land";
     }
 
+    /** Registry: Event navigation_on_land. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_dolphin_navigation_on_land
@@ -1438,6 +1616,7 @@ namespace MCFunctionEntityEventLibrary {
         return "navigation_on_land";
     }
 
+    /** Registry: Event on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_dolphin_on_calm
@@ -1446,6 +1625,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_calm";
     }
 
+    /** Registry: Event recover_after_dried_out. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_dolphin_recover_after_dried_out
@@ -1454,6 +1634,7 @@ namespace MCFunctionEntityEventLibrary {
         return "recover_after_dried_out";
     }
 
+    /** Registry: Event start_dryingout. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_dolphin_start_dryingout
@@ -1462,6 +1643,7 @@ namespace MCFunctionEntityEventLibrary {
         return "start_dryingout";
     }
 
+    /** Registry: Event stop_dryingout. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:dolphin. Check Education version support. */
     //% group="Dolphin"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_dolphin_stop_dryingout
@@ -1470,6 +1652,7 @@ namespace MCFunctionEntityEventLibrary {
         return "stop_dryingout";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_ageable_grow_up
@@ -1478,6 +1661,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:donkey_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_donkey_saddled
@@ -1486,6 +1670,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:donkey_saddled";
     }
 
+    /** Registry: Event minecraft:donkey_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_donkey_unsaddled
@@ -1494,6 +1679,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:donkey_unsaddled";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_entity_born
@@ -1502,6 +1688,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_entity_spawned
@@ -1510,6 +1697,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_chest. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_on_chest
@@ -1518,6 +1706,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_chest";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_on_tame
@@ -1526,6 +1715,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_spawn_adult
@@ -1534,6 +1724,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:spawn_tame_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:donkey. Check Education version support. */
     //% group="Donkey"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_donkey_minecraft_spawn_tame_adult
@@ -1542,6 +1733,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_adult";
     }
 
+    /** Registry: Event minecraft:as_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_as_adult
@@ -1550,6 +1742,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_adult";
     }
 
+    /** Registry: Event minecraft:as_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_as_baby
@@ -1558,6 +1751,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby";
     }
 
+    /** Registry: Event minecraft:as_baby_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_as_baby_jockey
@@ -1566,6 +1760,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby_jockey";
     }
 
+    /** Registry: Event minecraft:as_ranged_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_as_ranged_adult
@@ -1574,6 +1769,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_ranged_adult";
     }
 
+    /** Registry: Event minecraft:as_ranged_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_as_ranged_baby
@@ -1582,6 +1778,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_ranged_baby";
     }
 
+    /** Registry: Event minecraft:as_ranged_baby_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_as_ranged_baby_jockey
@@ -1590,6 +1787,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_ranged_baby_jockey";
     }
 
+    /** Registry: Event minecraft:as_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_as_rider
@@ -1598,6 +1796,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_rider";
     }
 
+    /** Registry: Event minecraft:convert_to_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_convert_to_zombie
@@ -1606,6 +1805,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:convert_to_zombie";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_entity_born
@@ -1614,6 +1814,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_entity_spawned
@@ -1622,6 +1823,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:has_target. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_has_target
@@ -1630,6 +1832,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:has_target";
     }
 
+    /** Registry: Event minecraft:lost_target. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_lost_target
@@ -1638,6 +1841,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:lost_target";
     }
 
+    /** Registry: Event minecraft:start_transforming_into_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_start_transforming_into_zombie
@@ -1646,6 +1850,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_transforming_into_zombie";
     }
 
+    /** Registry: Event minecraft:stop_transforming. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_stop_transforming
@@ -1654,6 +1859,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_transforming";
     }
 
+    /** Registry: Event minecraft:switch_to_melee. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_switch_to_melee
@@ -1662,6 +1868,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_melee";
     }
 
+    /** Registry: Event minecraft:switch_to_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:drowned. Check Education version support. */
     //% group="Drowned"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_drowned_minecraft_switch_to_ranged
@@ -1670,6 +1877,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_ranged";
     }
 
+    /** Registry: Event minecraft:spawn_cold. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:egg. Check Education version support. */
     //% group="Egg"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_egg_minecraft_spawn_cold
@@ -1678,6 +1886,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_cold";
     }
 
+    /** Registry: Event minecraft:spawn_temperate. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:egg. Check Education version support. */
     //% group="Egg"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_egg_minecraft_spawn_temperate
@@ -1686,6 +1895,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_temperate";
     }
 
+    /** Registry: Event minecraft:spawn_warm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:egg. Check Education version support. */
     //% group="Egg"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_egg_minecraft_spawn_warm
@@ -1694,6 +1904,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_warm";
     }
 
+    /** Registry: Event minecraft:crystal_explode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ender_crystal. Check Education version support. */
     //% group="Ender Crystal"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_ender_crystal_minecraft_crystal_explode
@@ -1702,6 +1913,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:crystal_explode";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ender_dragon. Check Education version support. */
     //% group="Ender Dragon"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_ender_dragon_minecraft_entity_spawned
@@ -1710,6 +1922,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:start_death. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ender_dragon. Check Education version support. */
     //% group="Ender Dragon"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_ender_dragon_minecraft_start_death
@@ -1718,6 +1931,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_death";
     }
 
+    /** Registry: Event minecraft:start_fly. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ender_dragon. Check Education version support. */
     //% group="Ender Dragon"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_ender_dragon_minecraft_start_fly
@@ -1726,6 +1940,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_fly";
     }
 
+    /** Registry: Event minecraft:start_land. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ender_dragon. Check Education version support. */
     //% group="Ender Dragon"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_ender_dragon_minecraft_start_land
@@ -1734,6 +1949,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_land";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ender_pearl. Check Education version support. */
     //% group="Ender Pearl"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_ender_pearl_minecraft_entity_spawned
@@ -1742,6 +1958,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
     //% group="Enderman"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_enderman_minecraft_become_angry
@@ -1750,6 +1967,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
     //% group="Enderman"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_enderman_minecraft_entity_spawned
@@ -1758,6 +1976,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
     //% group="Enderman"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_enderman_minecraft_on_calm
@@ -1766,6 +1985,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:started_riding. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
     //% group="Enderman"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_enderman_minecraft_started_riding
@@ -1774,6 +1994,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:started_riding";
     }
 
+    /** Registry: Event minecraft:stopped_riding. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:enderman. Check Education version support. */
     //% group="Enderman"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_enderman_minecraft_stopped_riding
@@ -1782,6 +2003,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stopped_riding";
     }
 
+    /** Registry: Event minecraft:raid_expired. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:evocation_illager. Check Education version support. */
     //% group="Evocation Illager"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_evocation_illager_minecraft_raid_expired
@@ -1790,6 +2012,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:raid_expired";
     }
 
+    /** Registry: Event minecraft:spawn_for_raid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:evocation_illager. Check Education version support. */
     //% group="Evocation Illager"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_evocation_illager_minecraft_spawn_for_raid
@@ -1798,6 +2021,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_for_raid";
     }
 
+    /** Registry: Event minecraft:start_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:evocation_illager. Check Education version support. */
     //% group="Evocation Illager"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_evocation_illager_minecraft_start_celebrating
@@ -1806,6 +2030,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_celebrating";
     }
 
+    /** Registry: Event minecraft:stop_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:evocation_illager. Check Education version support. */
     //% group="Evocation Illager"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_evocation_illager_minecraft_stop_celebrating
@@ -1814,6 +2039,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_celebrating";
     }
 
+    /** Registry: Event minecraft:explode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fireball. Check Education version support. */
     //% group="Fireball"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_fireball_minecraft_explode
@@ -1822,6 +2048,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:explode";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fishing_hook. Check Education version support. */
     //% group="Fishing Hook"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_fishing_hook_minecraft_entity_spawned
@@ -1830,6 +2057,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_ageable_grow_up
@@ -1838,6 +2066,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:ambient_night. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_ambient_night
@@ -1846,6 +2075,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ambient_night";
     }
 
+    /** Registry: Event minecraft:ambient_normal. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_ambient_normal
@@ -1854,6 +2084,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ambient_normal";
     }
 
+    /** Registry: Event minecraft:ambient_sleep. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_ambient_sleep
@@ -1862,6 +2093,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ambient_sleep";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_entity_born
@@ -1870,6 +2102,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_entity_spawned
@@ -1878,6 +2111,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:fox_configure_day. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_fox_configure_day
@@ -1886,6 +2120,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:fox_configure_day";
     }
 
+    /** Registry: Event minecraft:fox_configure_defending. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_fox_configure_defending
@@ -1894,6 +2129,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:fox_configure_defending";
     }
 
+    /** Registry: Event minecraft:fox_configure_docile_day. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_fox_configure_docile_day
@@ -1902,6 +2138,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:fox_configure_docile_day";
     }
 
+    /** Registry: Event minecraft:fox_configure_docile_night. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_fox_configure_docile_night
@@ -1910,6 +2147,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:fox_configure_docile_night";
     }
 
+    /** Registry: Event minecraft:fox_configure_night. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_fox_configure_night
@@ -1918,6 +2156,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:fox_configure_night";
     }
 
+    /** Registry: Event minecraft:fox_configure_thunderstorm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:fox. Check Education version support. */
     //% group="Fox"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_fox_minecraft_fox_configure_thunderstorm
@@ -1926,6 +2165,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:fox_configure_thunderstorm";
     }
 
+    /** Registry: Event become_pregnant. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frog. Check Education version support. */
     //% group="Frog"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_frog_become_pregnant
@@ -1934,6 +2174,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_pregnant";
     }
 
+    /** Registry: Event laid_egg. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frog. Check Education version support. */
     //% group="Frog"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_frog_laid_egg
@@ -1942,6 +2183,7 @@ namespace MCFunctionEntityEventLibrary {
         return "laid_egg";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frog. Check Education version support. */
     //% group="Frog"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_frog_minecraft_entity_spawned
@@ -1950,6 +2192,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_transformed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frog. Check Education version support. */
     //% group="Frog"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_frog_minecraft_entity_transformed
@@ -1958,6 +2201,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_transformed";
     }
 
+    /** Registry: Event spawn_cold. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frog. Check Education version support. */
     //% group="Frog"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_frog_spawn_cold
@@ -1966,6 +2210,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_cold";
     }
 
+    /** Registry: Event spawn_temperate. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frog. Check Education version support. */
     //% group="Frog"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_frog_spawn_temperate
@@ -1974,6 +2219,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_temperate";
     }
 
+    /** Registry: Event spawn_warm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frog. Check Education version support. */
     //% group="Frog"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_frog_spawn_warm
@@ -1982,6 +2228,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_warm";
     }
 
+    /** Registry: Event minecraft:as_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_adult
@@ -1990,6 +2237,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_adult";
     }
 
+    /** Registry: Event minecraft:as_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_baby
@@ -1998,6 +2246,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby";
     }
 
+    /** Registry: Event minecraft:as_baby_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_baby_jockey
@@ -2006,6 +2255,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby_jockey";
     }
 
+    /** Registry: Event minecraft:as_ranged_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_ranged_adult
@@ -2014,6 +2264,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_ranged_adult";
     }
 
+    /** Registry: Event minecraft:as_ranged_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_ranged_baby
@@ -2022,6 +2273,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_ranged_baby";
     }
 
+    /** Registry: Event minecraft:as_ranged_baby_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_as_ranged_baby_jockey
@@ -2030,6 +2282,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_ranged_baby_jockey";
     }
 
+    /** Registry: Event minecraft:convert_to_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_convert_to_zombie
@@ -2038,6 +2291,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:convert_to_zombie";
     }
 
+    /** Registry: Event minecraft:disable_mode_switcher. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_disable_mode_switcher
@@ -2046,6 +2300,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:disable_mode_switcher";
     }
 
+    /** Registry: Event minecraft:enable_mode_switcher. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_enable_mode_switcher
@@ -2054,6 +2309,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:enable_mode_switcher";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_entity_born
@@ -2062,6 +2318,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_entity_spawned
@@ -2070,6 +2327,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:start_transforming_into_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_start_transforming_into_zombie
@@ -2078,6 +2336,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_transforming_into_zombie";
     }
 
+    /** Registry: Event minecraft:stop_transforming. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_stop_transforming
@@ -2086,6 +2345,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_transforming";
     }
 
+    /** Registry: Event minecraft:switch_to_melee. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_switch_to_melee
@@ -2094,6 +2354,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_melee";
     }
 
+    /** Registry: Event minecraft:switch_to_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:frostbite. Check Education version support. */
     //% group="Frostbite"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_frostbite_minecraft_switch_to_ranged
@@ -2102,6 +2363,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_ranged";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:glow_squid. Check Education version support. */
     //% group="Glow Squid"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_glow_squid_minecraft_ageable_grow_up
@@ -2110,6 +2372,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:glow_squid. Check Education version support. */
     //% group="Glow Squid"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_glow_squid_minecraft_entity_born
@@ -2118,6 +2381,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:glow_squid. Check Education version support. */
     //% group="Glow Squid"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_glow_squid_minecraft_entity_spawned
@@ -2126,6 +2390,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event attack_cooldown_complete_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:goat. Check Education version support. */
     //% group="Goat"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_goat_attack_cooldown_complete_event
@@ -2134,6 +2399,7 @@ namespace MCFunctionEntityEventLibrary {
         return "attack_cooldown_complete_event";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:goat. Check Education version support. */
     //% group="Goat"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_goat_minecraft_ageable_grow_up
@@ -2142,6 +2408,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:born_default. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:goat. Check Education version support. */
     //% group="Goat"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_goat_minecraft_born_default
@@ -2150,6 +2417,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:born_default";
     }
 
+    /** Registry: Event minecraft:born_screamer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:goat. Check Education version support. */
     //% group="Goat"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_goat_minecraft_born_screamer
@@ -2158,6 +2426,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:born_screamer";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:goat. Check Education version support. */
     //% group="Goat"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_goat_minecraft_entity_born
@@ -2166,6 +2435,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:goat. Check Education version support. */
     //% group="Goat"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_goat_minecraft_entity_spawned
@@ -2174,6 +2444,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event start_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:goat. Check Education version support. */
     //% group="Goat"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_goat_start_event
@@ -2182,6 +2453,7 @@ namespace MCFunctionEntityEventLibrary {
         return "start_event";
     }
 
+    /** Registry: Event minecraft:target_far_enough. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:guardian. Check Education version support. */
     //% group="Guardian"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_guardian_minecraft_target_far_enough
@@ -2190,6 +2462,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:target_far_enough";
     }
 
+    /** Registry: Event minecraft:target_too_close. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:guardian. Check Education version support. */
     //% group="Guardian"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_guardian_minecraft_target_too_close
@@ -2198,6 +2471,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:target_too_close";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_ageable_grow_up
@@ -2206,6 +2480,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:become_immobile. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_become_immobile
@@ -2214,6 +2489,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_immobile";
     }
 
+    /** Registry: Event minecraft:become_mobile. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_become_mobile
@@ -2222,6 +2498,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_mobile";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_entity_born
@@ -2230,6 +2507,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_entity_spawned
@@ -2238,6 +2516,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_harnessed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_on_harnessed
@@ -2246,6 +2525,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_harnessed";
     }
 
+    /** Registry: Event minecraft:on_passenger_dismount. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_on_passenger_dismount
@@ -2254,6 +2534,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_passenger_dismount";
     }
 
+    /** Registry: Event minecraft:on_passenger_mount. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_on_passenger_mount
@@ -2262,6 +2543,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_passenger_mount";
     }
 
+    /** Registry: Event minecraft:on_stop_tempting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_on_stop_tempting
@@ -2270,6 +2552,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_stop_tempting";
     }
 
+    /** Registry: Event minecraft:on_unharnessed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_on_unharnessed
@@ -2278,6 +2561,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unharnessed";
     }
 
+    /** Registry: Event minecraft:on_unleashed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_on_unleashed
@@ -2286,6 +2570,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unleashed";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_spawn_adult
@@ -2294,6 +2579,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:happy_ghast. Check Education version support. */
     //% group="Happy Ghast"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_happy_ghast_minecraft_spawn_baby
@@ -2302,6 +2588,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_baby";
     }
 
+    /** Registry: Event attack_cooldown_complete_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_hoglin_attack_cooldown_complete_event
@@ -2310,6 +2597,7 @@ namespace MCFunctionEntityEventLibrary {
         return "attack_cooldown_complete_event";
     }
 
+    /** Registry: Event become_angry_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_hoglin_become_angry_event
@@ -2318,6 +2606,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_angry_event";
     }
 
+    /** Registry: Event become_calm_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_hoglin_become_calm_event
@@ -2326,6 +2615,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_calm_event";
     }
 
+    /** Registry: Event become_zombie_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_hoglin_become_zombie_event
@@ -2334,6 +2624,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_zombie_event";
     }
 
+    /** Registry: Event escaped_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_hoglin_escaped_event
@@ -2342,6 +2633,7 @@ namespace MCFunctionEntityEventLibrary {
         return "escaped_event";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_hoglin_minecraft_ageable_grow_up
@@ -2350,6 +2642,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_hoglin_minecraft_entity_born
@@ -2358,6 +2651,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_hoglin_minecraft_entity_spawned
@@ -2366,6 +2660,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_hoglin_spawn_adult
@@ -2374,6 +2669,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult";
     }
 
+    /** Registry: Event spawn_adult_unhuntable. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_hoglin_spawn_adult_unhuntable
@@ -2382,6 +2678,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult_unhuntable";
     }
 
+    /** Registry: Event spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_hoglin_spawn_baby
@@ -2390,6 +2687,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_baby";
     }
 
+    /** Registry: Event start_zombification_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_hoglin_start_zombification_event
@@ -2398,6 +2696,7 @@ namespace MCFunctionEntityEventLibrary {
         return "start_zombification_event";
     }
 
+    /** Registry: Event stop_zombification_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hoglin. Check Education version support. */
     //% group="Hoglin"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_hoglin_stop_zombification_event
@@ -2406,6 +2705,7 @@ namespace MCFunctionEntityEventLibrary {
         return "stop_zombification_event";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hopper_minecart. Check Education version support. */
     //% group="Hopper Minecart"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_hopper_minecart_minecraft_entity_spawned
@@ -2414,6 +2714,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:hopper_activate. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hopper_minecart. Check Education version support. */
     //% group="Hopper Minecart"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_hopper_minecart_minecraft_hopper_activate
@@ -2422,6 +2723,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:hopper_activate";
     }
 
+    /** Registry: Event minecraft:hopper_deactivate. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:hopper_minecart. Check Education version support. */
     //% group="Hopper Minecart"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_hopper_minecart_minecraft_hopper_deactivate
@@ -2430,6 +2732,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:hopper_deactivate";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_ageable_grow_up
@@ -2438,6 +2741,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_entity_born
@@ -2446,6 +2750,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_entity_spawned
@@ -2454,6 +2759,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:horse_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_horse_saddled
@@ -2462,6 +2768,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:horse_saddled";
     }
 
+    /** Registry: Event minecraft:horse_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_horse_unsaddled
@@ -2470,6 +2777,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:horse_unsaddled";
     }
 
+    /** Registry: Event minecraft:make_black. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_make_black
@@ -2478,6 +2786,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:make_black";
     }
 
+    /** Registry: Event minecraft:make_brown. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_make_brown
@@ -2486,6 +2795,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:make_brown";
     }
 
+    /** Registry: Event minecraft:make_chestnut. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_make_chestnut
@@ -2494,6 +2804,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:make_chestnut";
     }
 
+    /** Registry: Event minecraft:make_creamy. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_make_creamy
@@ -2502,6 +2813,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:make_creamy";
     }
 
+    /** Registry: Event minecraft:make_darkbrown. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_make_darkbrown
@@ -2510,6 +2822,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:make_darkbrown";
     }
 
+    /** Registry: Event minecraft:make_gray. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_make_gray
@@ -2518,6 +2831,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:make_gray";
     }
 
+    /** Registry: Event minecraft:make_white. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_make_white
@@ -2526,6 +2840,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:make_white";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_on_tame
@@ -2534,6 +2849,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_spawn_adult
@@ -2542,6 +2858,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:spawn_tame_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:horse. Check Education version support. */
     //% group="Horse"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_horse_minecraft_spawn_tame_adult
@@ -2550,6 +2867,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_adult";
     }
 
+    /** Registry: Event minecraft:as_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_as_adult
@@ -2558,6 +2876,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_adult";
     }
 
+    /** Registry: Event minecraft:as_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_as_baby
@@ -2566,6 +2885,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby";
     }
 
+    /** Registry: Event minecraft:as_baby_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_as_baby_jockey
@@ -2574,6 +2894,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby_jockey";
     }
 
+    /** Registry: Event minecraft:convert_to_frostbite. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_convert_to_frostbite
@@ -2582,6 +2903,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:convert_to_frostbite";
     }
 
+    /** Registry: Event minecraft:convert_to_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_convert_to_zombie
@@ -2590,6 +2912,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:convert_to_zombie";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_entity_born
@@ -2598,6 +2921,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_entity_spawned
@@ -2606,6 +2930,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_start_riding_camel_husk. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_on_start_riding_camel_husk
@@ -2614,6 +2939,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_start_riding_camel_husk";
     }
 
+    /** Registry: Event minecraft:on_stop_riding_camel_husk. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_on_stop_riding_camel_husk
@@ -2622,6 +2948,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_stop_riding_camel_husk";
     }
 
+    /** Registry: Event minecraft:spawn_as_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_spawn_as_rider
@@ -2630,6 +2957,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_as_rider";
     }
 
+    /** Registry: Event minecraft:start_transforming_into_frostbite. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_start_transforming_into_frostbite
@@ -2638,6 +2966,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_transforming_into_frostbite";
     }
 
+    /** Registry: Event minecraft:start_transforming_into_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_start_transforming_into_zombie
@@ -2646,6 +2975,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_transforming_into_zombie";
     }
 
+    /** Registry: Event minecraft:stop_transforming. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:husk. Check Education version support. */
     //% group="Husk"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_husk_minecraft_stop_transforming
@@ -2654,6 +2984,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_transforming";
     }
 
+    /** Registry: Event minecraft:from_player. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:iron_golem. Check Education version support. */
     //% group="Iron Golem"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_iron_golem_minecraft_from_player
@@ -2662,6 +2993,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_player";
     }
 
+    /** Registry: Event minecraft:from_village. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:iron_golem. Check Education version support. */
     //% group="Iron Golem"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_iron_golem_minecraft_from_village
@@ -2670,6 +3002,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_village";
     }
 
+    /** Registry: Event minecraft:add_attributes. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_add_attributes
@@ -2678,6 +3011,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:add_attributes";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_ageable_grow_up
@@ -2686,6 +3020,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_become_angry
@@ -2694,6 +3029,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_entity_born
@@ -2702,6 +3038,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_entity_spawned
@@ -2710,6 +3047,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:join_caravan. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_join_caravan
@@ -2718,6 +3056,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:join_caravan";
     }
 
+    /** Registry: Event minecraft:leave_caravan. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_leave_caravan
@@ -2726,6 +3065,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:leave_caravan";
     }
 
+    /** Registry: Event minecraft:mad_at_wolf. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_mad_at_wolf
@@ -2734,6 +3074,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:mad_at_wolf";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_on_calm
@@ -2742,6 +3083,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:on_chest. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_on_chest
@@ -2750,6 +3092,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_chest";
     }
 
+    /** Registry: Event minecraft:on_leash. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_on_leash
@@ -2758,6 +3101,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_leash";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_on_tame
@@ -2766,6 +3110,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:on_unleash. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_on_unleash
@@ -2774,6 +3119,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unleash";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_spawn_adult
@@ -2782,6 +3128,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_spawn_baby
@@ -2790,6 +3137,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_baby";
     }
 
+    /** Registry: Event minecraft:spawn_tame_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:llama. Check Education version support. */
     //% group="Llama"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_llama_minecraft_spawn_tame_adult
@@ -2798,6 +3146,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_adult";
     }
 
+    /** Registry: Event minecraft:become_aggressive. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
     //% group="Magma Cube"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_magma_cube_minecraft_become_aggressive
@@ -2806,6 +3155,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_aggressive";
     }
 
+    /** Registry: Event minecraft:become_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
     //% group="Magma Cube"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_magma_cube_minecraft_become_calm
@@ -2814,6 +3164,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_calm";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
     //% group="Magma Cube"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_magma_cube_minecraft_entity_spawned
@@ -2822,6 +3173,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event spawn_large. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
     //% group="Magma Cube"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_magma_cube_spawn_large
@@ -2830,6 +3182,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_large";
     }
 
+    /** Registry: Event spawn_medium. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
     //% group="Magma Cube"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_magma_cube_spawn_medium
@@ -2838,6 +3191,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_medium";
     }
 
+    /** Registry: Event spawn_small. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:magma_cube. Check Education version support. */
     //% group="Magma Cube"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_magma_cube_spawn_small
@@ -2846,6 +3200,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_small";
     }
 
+    /** Registry: Event become_cow. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_become_cow
@@ -2854,6 +3209,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_cow";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ageable_grow_up
@@ -2862,6 +3218,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:ate_allium. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_allium
@@ -2870,6 +3227,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_allium";
     }
 
+    /** Registry: Event minecraft:ate_bluet. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_bluet
@@ -2878,6 +3236,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_bluet";
     }
 
+    /** Registry: Event minecraft:ate_closed_eyeblossom. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_closed_eyeblossom
@@ -2886,6 +3245,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_closed_eyeblossom";
     }
 
+    /** Registry: Event minecraft:ate_cornflower. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_cornflower
@@ -2894,6 +3254,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_cornflower";
     }
 
+    /** Registry: Event minecraft:ate_daisy. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_daisy
@@ -2902,6 +3263,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_daisy";
     }
 
+    /** Registry: Event minecraft:ate_dandelion. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_dandelion
@@ -2910,6 +3272,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_dandelion";
     }
 
+    /** Registry: Event minecraft:ate_lily. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_lily
@@ -2918,6 +3281,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_lily";
     }
 
+    /** Registry: Event minecraft:ate_open_eyeblossom. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_open_eyeblossom
@@ -2926,6 +3290,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_open_eyeblossom";
     }
 
+    /** Registry: Event minecraft:ate_orchid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_orchid
@@ -2934,6 +3299,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_orchid";
     }
 
+    /** Registry: Event minecraft:ate_poppy. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_poppy
@@ -2942,6 +3308,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_poppy";
     }
 
+    /** Registry: Event minecraft:ate_rose. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_rose
@@ -2950,6 +3317,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_rose";
     }
 
+    /** Registry: Event minecraft:ate_torchflower. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_torchflower
@@ -2958,6 +3326,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_torchflower";
     }
 
+    /** Registry: Event minecraft:ate_tulip. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_ate_tulip
@@ -2966,6 +3335,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ate_tulip";
     }
 
+    /** Registry: Event minecraft:become_brown. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_become_brown
@@ -2974,6 +3344,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_brown";
     }
 
+    /** Registry: Event minecraft:become_brown_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_become_brown_adult
@@ -2982,6 +3353,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_brown_adult";
     }
 
+    /** Registry: Event minecraft:become_red. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_become_red
@@ -2990,6 +3362,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_red";
     }
 
+    /** Registry: Event minecraft:become_red_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_become_red_adult
@@ -2998,6 +3371,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_red_adult";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_entity_born
@@ -3006,6 +3380,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_entity_spawned
@@ -3014,6 +3389,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:flowerless. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mooshroom. Check Education version support. */
     //% group="Mooshroom"
     //% weight=69
     //% blockId=mcfunction_entity_event_minecraft_mooshroom_minecraft_flowerless
@@ -3022,6 +3398,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:flowerless";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_ageable_grow_up
@@ -3030,6 +3407,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_entity_born
@@ -3038,6 +3416,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_entity_spawned
@@ -3046,6 +3425,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:mule_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_mule_saddled
@@ -3054,6 +3434,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:mule_saddled";
     }
 
+    /** Registry: Event minecraft:mule_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_mule_unsaddled
@@ -3062,6 +3443,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:mule_unsaddled";
     }
 
+    /** Registry: Event minecraft:on_chest. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_on_chest
@@ -3070,6 +3452,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_chest";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_on_tame
@@ -3078,6 +3461,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_spawn_adult
@@ -3086,6 +3470,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:spawn_tame_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:mule. Check Education version support. */
     //% group="Mule"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_mule_minecraft_spawn_tame_adult
@@ -3094,6 +3479,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_adult";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_ageable_grow_up
@@ -3102,6 +3488,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_become_angry
@@ -3110,6 +3497,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_entity_born
@@ -3118,6 +3506,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_entity_spawned
@@ -3126,6 +3515,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_armor_equip. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_armor_equip
@@ -3134,6 +3524,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_armor_equip";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_calm
@@ -3142,6 +3533,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:on_dismount. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_dismount
@@ -3150,6 +3542,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_dismount";
     }
 
+    /** Registry: Event minecraft:on_mount. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_mount
@@ -3158,6 +3551,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_mount";
     }
 
+    /** Registry: Event minecraft:on_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_saddled
@@ -3166,6 +3560,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_saddled";
     }
 
+    /** Registry: Event minecraft:on_saddled_in_water. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_saddled_in_water
@@ -3174,6 +3569,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_saddled_in_water";
     }
 
+    /** Registry: Event minecraft:on_saddled_out_of_water. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_saddled_out_of_water
@@ -3182,6 +3578,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_saddled_out_of_water";
     }
 
+    /** Registry: Event minecraft:on_stop_tempting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_stop_tempting
@@ -3190,6 +3587,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_stop_tempting";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_tame
@@ -3198,6 +3596,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:on_unleashed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_unleashed
@@ -3206,6 +3605,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unleashed";
     }
 
+    /** Registry: Event minecraft:on_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_on_unsaddled
@@ -3214,6 +3614,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unsaddled";
     }
 
+    /** Registry: Event minecraft:spawn_tame_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_spawn_tame_adult
@@ -3222,6 +3623,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_adult";
     }
 
+    /** Registry: Event minecraft:spawn_tame_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_spawn_tame_baby
@@ -3230,6 +3632,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_baby";
     }
 
+    /** Registry: Event minecraft:spawn_wild_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_spawn_wild_adult
@@ -3238,6 +3641,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_adult";
     }
 
+    /** Registry: Event minecraft:spawn_wild_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_spawn_wild_baby
@@ -3246,6 +3650,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_baby";
     }
 
+    /** Registry: Event minecraft:switch_to_ai_controlled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_switch_to_ai_controlled
@@ -3254,6 +3659,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_ai_controlled";
     }
 
+    /** Registry: Event minecraft:switch_to_player_controlled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:nautilus. Check Education version support. */
     //% group="Nautilus"
     //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_nautilus_minecraft_switch_to_player_controlled
@@ -3262,6 +3668,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_player_controlled";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
     //% group="Ocelot"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_ocelot_minecraft_ageable_grow_up
@@ -3270,6 +3677,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
     //% group="Ocelot"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_ocelot_minecraft_entity_born
@@ -3278,6 +3686,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_born_wild. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
     //% group="Ocelot"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_ocelot_minecraft_entity_born_wild
@@ -3286,6 +3695,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born_wild";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
     //% group="Ocelot"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_ocelot_minecraft_entity_spawned
@@ -3294,6 +3704,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_leash. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
     //% group="Ocelot"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_ocelot_minecraft_on_leash
@@ -3302,6 +3713,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_leash";
     }
 
+    /** Registry: Event minecraft:on_trust. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
     //% group="Ocelot"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_ocelot_minecraft_on_trust
@@ -3310,6 +3722,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_trust";
     }
 
+    /** Registry: Event minecraft:on_unleash. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ocelot. Check Education version support. */
     //% group="Ocelot"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_ocelot_minecraft_on_unleash
@@ -3318,6 +3731,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unleash";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_ageable_grow_up
@@ -3326,6 +3740,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:baby_on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_baby_on_calm
@@ -3334,6 +3749,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:baby_on_calm";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_become_angry
@@ -3342,6 +3758,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_entity_born
@@ -3350,6 +3767,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_entity_spawned
@@ -3358,6 +3776,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_on_calm
@@ -3366,6 +3785,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:on_scared. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_on_scared
@@ -3374,6 +3794,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_scared";
     }
 
+    /** Registry: Event minecraft:panda_aggressive. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_panda_aggressive
@@ -3382,6 +3803,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:panda_aggressive";
     }
 
+    /** Registry: Event minecraft:panda_brown. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_panda_brown
@@ -3390,6 +3812,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:panda_brown";
     }
 
+    /** Registry: Event minecraft:panda_lazy. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_panda_lazy
@@ -3398,6 +3821,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:panda_lazy";
     }
 
+    /** Registry: Event minecraft:panda_playful. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_panda_playful
@@ -3406,6 +3830,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:panda_playful";
     }
 
+    /** Registry: Event minecraft:panda_weak. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_panda_weak
@@ -3414,6 +3839,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:panda_weak";
     }
 
+    /** Registry: Event minecraft:panda_worried. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:panda. Check Education version support. */
     //% group="Panda"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_panda_minecraft_panda_worried
@@ -3422,6 +3848,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:panda_worried";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parched. Check Education version support. */
     //% group="Parched"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_parched_minecraft_entity_spawned
@@ -3430,6 +3857,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:melee_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parched. Check Education version support. */
     //% group="Parched"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_parched_minecraft_melee_mode
@@ -3438,6 +3866,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:melee_mode";
     }
 
+    /** Registry: Event minecraft:ranged_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parched. Check Education version support. */
     //% group="Parched"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_parched_minecraft_ranged_mode
@@ -3446,6 +3875,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ranged_mode";
     }
 
+    /** Registry: Event minecraft:switch_to_hard_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parched. Check Education version support. */
     //% group="Parched"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_parched_minecraft_switch_to_hard_ranged
@@ -3454,6 +3884,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_hard_ranged";
     }
 
+    /** Registry: Event minecraft:switch_to_normal_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parched. Check Education version support. */
     //% group="Parched"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_parched_minecraft_switch_to_normal_ranged
@@ -3462,6 +3893,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_normal_ranged";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parrot. Check Education version support. */
     //% group="Parrot"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_parrot_minecraft_entity_spawned
@@ -3470,6 +3902,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_not_riding_player. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parrot. Check Education version support. */
     //% group="Parrot"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_parrot_minecraft_on_not_riding_player
@@ -3478,6 +3911,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_not_riding_player";
     }
 
+    /** Registry: Event minecraft:on_riding_player. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parrot. Check Education version support. */
     //% group="Parrot"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_parrot_minecraft_on_riding_player
@@ -3486,6 +3920,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_riding_player";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:parrot. Check Education version support. */
     //% group="Parrot"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_parrot_minecraft_on_tame
@@ -3494,6 +3929,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event become_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pig. Check Education version support. */
     //% group="Pig"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_pig_become_zombie
@@ -3502,6 +3938,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_zombie";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pig. Check Education version support. */
     //% group="Pig"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_pig_minecraft_ageable_grow_up
@@ -3510,6 +3947,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pig. Check Education version support. */
     //% group="Pig"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_pig_minecraft_entity_born
@@ -3518,6 +3956,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pig. Check Education version support. */
     //% group="Pig"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_pig_minecraft_entity_spawned
@@ -3526,6 +3965,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pig. Check Education version support. */
     //% group="Pig"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_pig_minecraft_on_saddled
@@ -3534,6 +3974,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_saddled";
     }
 
+    /** Registry: Event minecraft:on_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pig. Check Education version support. */
     //% group="Pig"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_pig_minecraft_on_unsaddled
@@ -3542,6 +3983,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unsaddled";
     }
 
+    /** Registry: Event minecraft:randomize_sound_variant. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pig. Check Education version support. */
     //% group="Pig"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_pig_minecraft_randomize_sound_variant
@@ -3550,6 +3992,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:randomize_sound_variant";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pig. Check Education version support. */
     //% group="Pig"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_pig_minecraft_spawn_adult
@@ -3558,6 +4001,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event admire_item_started_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_piglin_admire_item_started_event
@@ -3566,6 +4010,7 @@ namespace MCFunctionEntityEventLibrary {
         return "admire_item_started_event";
     }
 
+    /** Registry: Event admire_item_stopped_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_piglin_admire_item_stopped_event
@@ -3574,6 +4019,7 @@ namespace MCFunctionEntityEventLibrary {
         return "admire_item_stopped_event";
     }
 
+    /** Registry: Event attack_cooldown_complete_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_piglin_attack_cooldown_complete_event
@@ -3582,6 +4028,7 @@ namespace MCFunctionEntityEventLibrary {
         return "attack_cooldown_complete_event";
     }
 
+    /** Registry: Event become_angry_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_piglin_become_angry_event
@@ -3590,6 +4037,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_angry_event";
     }
 
+    /** Registry: Event become_calm_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_piglin_become_calm_event
@@ -3598,6 +4046,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_calm_event";
     }
 
+    /** Registry: Event become_zombie_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_piglin_become_zombie_event
@@ -3606,6 +4055,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_zombie_event";
     }
 
+    /** Registry: Event important_block_destroyed_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_piglin_important_block_destroyed_event
@@ -3614,6 +4064,7 @@ namespace MCFunctionEntityEventLibrary {
         return "important_block_destroyed_event";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_piglin_minecraft_entity_born
@@ -3622,6 +4073,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_piglin_minecraft_entity_spawned
@@ -3630,6 +4082,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_piglin_spawn_adult
@@ -3638,6 +4091,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult";
     }
 
+    /** Registry: Event spawn_adult_melee. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_piglin_spawn_adult_melee
@@ -3646,6 +4100,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult_melee";
     }
 
+    /** Registry: Event spawn_adult_melee_no_hunting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_piglin_spawn_adult_melee_no_hunting
@@ -3654,6 +4109,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult_melee_no_hunting";
     }
 
+    /** Registry: Event spawn_adult_no_hunting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_piglin_spawn_adult_no_hunting
@@ -3662,6 +4118,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult_no_hunting";
     }
 
+    /** Registry: Event spawn_adult_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_piglin_spawn_adult_ranged
@@ -3670,6 +4127,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult_ranged";
     }
 
+    /** Registry: Event spawn_adult_ranged_no_hunting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_piglin_spawn_adult_ranged_no_hunting
@@ -3678,6 +4136,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult_ranged_no_hunting";
     }
 
+    /** Registry: Event spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_piglin_spawn_baby
@@ -3686,6 +4145,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_baby";
     }
 
+    /** Registry: Event start_zombification_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_piglin_start_zombification_event
@@ -3694,6 +4154,7 @@ namespace MCFunctionEntityEventLibrary {
         return "start_zombification_event";
     }
 
+    /** Registry: Event stop_zombification_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin. Check Education version support. */
     //% group="Piglin"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_piglin_stop_zombification_event
@@ -3702,6 +4163,7 @@ namespace MCFunctionEntityEventLibrary {
         return "stop_zombification_event";
     }
 
+    /** Registry: Event become_angry_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
     //% group="Piglin Brute"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_piglin_brute_become_angry_event
@@ -3710,6 +4172,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_angry_event";
     }
 
+    /** Registry: Event become_calm_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
     //% group="Piglin Brute"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_piglin_brute_become_calm_event
@@ -3718,6 +4181,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_calm_event";
     }
 
+    /** Registry: Event become_zombie_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
     //% group="Piglin Brute"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_piglin_brute_become_zombie_event
@@ -3726,6 +4190,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_zombie_event";
     }
 
+    /** Registry: Event go_back_to_spawn_failed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
     //% group="Piglin Brute"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_piglin_brute_go_back_to_spawn_failed
@@ -3734,6 +4199,7 @@ namespace MCFunctionEntityEventLibrary {
         return "go_back_to_spawn_failed";
     }
 
+    /** Registry: Event important_block_destroyed_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
     //% group="Piglin Brute"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_piglin_brute_important_block_destroyed_event
@@ -3742,6 +4208,7 @@ namespace MCFunctionEntityEventLibrary {
         return "important_block_destroyed_event";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
     //% group="Piglin Brute"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_piglin_brute_minecraft_entity_spawned
@@ -3750,6 +4217,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event start_zombification_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
     //% group="Piglin Brute"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_piglin_brute_start_zombification_event
@@ -3758,6 +4226,7 @@ namespace MCFunctionEntityEventLibrary {
         return "start_zombification_event";
     }
 
+    /** Registry: Event stop_zombification_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:piglin_brute. Check Education version support. */
     //% group="Piglin Brute"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_piglin_brute_stop_zombification_event
@@ -3766,6 +4235,7 @@ namespace MCFunctionEntityEventLibrary {
         return "stop_zombification_event";
     }
 
+    /** Registry: Event minecraft:calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_calm
@@ -3774,6 +4244,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:calm";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_entity_spawned
@@ -3782,6 +4253,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:melee_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_melee_mode
@@ -3790,6 +4262,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:melee_mode";
     }
 
+    /** Registry: Event minecraft:promote_to_illager_captain. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_promote_to_illager_captain
@@ -3798,6 +4271,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:promote_to_illager_captain";
     }
 
+    /** Registry: Event minecraft:promote_to_patrol_captain. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_promote_to_patrol_captain
@@ -3806,6 +4280,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:promote_to_patrol_captain";
     }
 
+    /** Registry: Event minecraft:raid_expired. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_raid_expired
@@ -3814,6 +4289,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:raid_expired";
     }
 
+    /** Registry: Event minecraft:ranged_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_ranged_mode
@@ -3822,6 +4298,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ranged_mode";
     }
 
+    /** Registry: Event minecraft:spawn_as_illager_captain. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_spawn_as_illager_captain
@@ -3830,6 +4307,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_as_illager_captain";
     }
 
+    /** Registry: Event minecraft:spawn_as_patrol_follower. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_spawn_as_patrol_follower
@@ -3838,6 +4316,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_as_patrol_follower";
     }
 
+    /** Registry: Event minecraft:spawn_for_raid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_spawn_for_raid
@@ -3846,6 +4325,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_for_raid";
     }
 
+    /** Registry: Event minecraft:start_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_start_celebrating
@@ -3854,6 +4334,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_celebrating";
     }
 
+    /** Registry: Event minecraft:stop_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pillager. Check Education version support. */
     //% group="Pillager"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_pillager_minecraft_stop_celebrating
@@ -3862,6 +4343,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_celebrating";
     }
 
+    /** Registry: Event minecraft:clear_add_raid_omen. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:player. Check Education version support. */
     //% group="Player"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_player_minecraft_clear_add_raid_omen
@@ -3870,6 +4352,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:clear_add_raid_omen";
     }
 
+    /** Registry: Event minecraft:gain_raid_omen. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:player. Check Education version support. */
     //% group="Player"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_player_minecraft_gain_raid_omen
@@ -3878,6 +4361,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:gain_raid_omen";
     }
 
+    /** Registry: Event minecraft:remove_raid_trigger. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:player. Check Education version support. */
     //% group="Player"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_player_minecraft_remove_raid_trigger
@@ -3886,6 +4370,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:remove_raid_trigger";
     }
 
+    /** Registry: Event minecraft:trigger_raid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:player. Check Education version support. */
     //% group="Player"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_player_minecraft_trigger_raid
@@ -3894,6 +4379,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:trigger_raid";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
     //% group="Polar Bear"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_polar_bear_minecraft_ageable_grow_up
@@ -3902,6 +4388,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:baby_on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
     //% group="Polar Bear"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_polar_bear_minecraft_baby_on_calm
@@ -3910,6 +4397,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:baby_on_calm";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
     //% group="Polar Bear"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_polar_bear_minecraft_entity_born
@@ -3918,6 +4406,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
     //% group="Polar Bear"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_polar_bear_minecraft_entity_spawned
@@ -3926,6 +4415,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_anger. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
     //% group="Polar Bear"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_polar_bear_minecraft_on_anger
@@ -3934,6 +4424,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_anger";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
     //% group="Polar Bear"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_polar_bear_minecraft_on_calm
@@ -3942,6 +4433,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:on_scared. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:polar_bear. Check Education version support. */
     //% group="Polar Bear"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_polar_bear_minecraft_on_scared
@@ -3950,6 +4442,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_scared";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_entity_spawned
@@ -3958,6 +4451,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:from_full_puff. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_from_full_puff
@@ -3966,6 +4460,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_full_puff";
     }
 
+    /** Registry: Event minecraft:on_deflate. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_on_deflate
@@ -3974,6 +4469,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_deflate";
     }
 
+    /** Registry: Event minecraft:on_full_puff. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_on_full_puff
@@ -3982,6 +4478,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_full_puff";
     }
 
+    /** Registry: Event minecraft:on_half_puff. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_on_half_puff
@@ -3990,6 +4487,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_half_puff";
     }
 
+    /** Registry: Event minecraft:on_normal_puff. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_on_normal_puff
@@ -3998,6 +4496,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_normal_puff";
     }
 
+    /** Registry: Event minecraft:start_full_puff. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_start_full_puff
@@ -4006,6 +4505,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_full_puff";
     }
 
+    /** Registry: Event minecraft:start_half_puff. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_start_half_puff
@@ -4014,6 +4514,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_half_puff";
     }
 
+    /** Registry: Event minecraft:to_full_puff. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:pufferfish. Check Education version support. */
     //% group="Pufferfish"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_pufferfish_minecraft_to_full_puff
@@ -4022,6 +4523,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:to_full_puff";
     }
 
+    /** Registry: Event grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
     //% group="Rabbit"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_rabbit_grow_up
@@ -4030,6 +4532,7 @@ namespace MCFunctionEntityEventLibrary {
         return "grow_up";
     }
 
+    /** Registry: Event in_desert. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
     //% group="Rabbit"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_rabbit_in_desert
@@ -4038,6 +4541,7 @@ namespace MCFunctionEntityEventLibrary {
         return "in_desert";
     }
 
+    /** Registry: Event in_snow. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
     //% group="Rabbit"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_rabbit_in_snow
@@ -4046,6 +4550,7 @@ namespace MCFunctionEntityEventLibrary {
         return "in_snow";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
     //% group="Rabbit"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_rabbit_minecraft_entity_born
@@ -4054,6 +4559,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:rabbit. Check Education version support. */
     //% group="Rabbit"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_rabbit_minecraft_entity_spawned
@@ -4062,6 +4568,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:become_stunned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_become_stunned
@@ -4070,6 +4577,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_stunned";
     }
 
+    /** Registry: Event minecraft:end_roar. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_end_roar
@@ -4078,6 +4586,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:end_roar";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_entity_spawned
@@ -4086,6 +4595,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:raid_expired. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_raid_expired
@@ -4094,6 +4604,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:raid_expired";
     }
 
+    /** Registry: Event minecraft:spawn_for_raid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_spawn_for_raid
@@ -4102,6 +4613,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_for_raid";
     }
 
+    /** Registry: Event minecraft:spawn_for_raid_with_evoker_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_spawn_for_raid_with_evoker_rider
@@ -4110,6 +4622,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_for_raid_with_evoker_rider";
     }
 
+    /** Registry: Event minecraft:spawn_for_raid_with_pillager_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_spawn_for_raid_with_pillager_rider
@@ -4118,6 +4631,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_for_raid_with_pillager_rider";
     }
 
+    /** Registry: Event minecraft:spawn_with_pillager_captain_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_spawn_with_pillager_captain_rider
@@ -4126,6 +4640,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_with_pillager_captain_rider";
     }
 
+    /** Registry: Event minecraft:spawn_with_pillager_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_spawn_with_pillager_rider
@@ -4134,6 +4649,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_with_pillager_rider";
     }
 
+    /** Registry: Event minecraft:spawn_with_vindicator_captain_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_spawn_with_vindicator_captain_rider
@@ -4142,6 +4658,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_with_vindicator_captain_rider";
     }
 
+    /** Registry: Event minecraft:spawn_with_vindicator_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_spawn_with_vindicator_rider
@@ -4150,6 +4667,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_with_vindicator_rider";
     }
 
+    /** Registry: Event minecraft:start_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_start_celebrating
@@ -4158,6 +4676,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_celebrating";
     }
 
+    /** Registry: Event minecraft:start_roar. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_start_roar
@@ -4166,6 +4685,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_roar";
     }
 
+    /** Registry: Event minecraft:stop_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:ravager. Check Education version support. */
     //% group="Ravager"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_ravager_minecraft_stop_celebrating
@@ -4174,6 +4694,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_celebrating";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:salmon. Check Education version support. */
     //% group="Salmon"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_salmon_minecraft_entity_spawned
@@ -4182,6 +4703,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_sheep_minecraft_ageable_grow_up
@@ -4190,6 +4712,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:cold_color. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_sheep_minecraft_cold_color
@@ -4198,6 +4721,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:cold_color";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_sheep_minecraft_entity_born
@@ -4206,6 +4730,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_sheep_minecraft_entity_spawned
@@ -4214,6 +4739,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_eat_block. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_sheep_minecraft_on_eat_block
@@ -4222,6 +4748,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_eat_block";
     }
 
+    /** Registry: Event minecraft:on_sheared. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_sheep_minecraft_on_sheared
@@ -4230,6 +4757,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_sheared";
     }
 
+    /** Registry: Event minecraft:temperate_color. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_sheep_minecraft_temperate_color
@@ -4238,6 +4766,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:temperate_color";
     }
 
+    /** Registry: Event minecraft:warm_color. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_sheep_minecraft_warm_color
@@ -4246,6 +4775,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:warm_color";
     }
 
+    /** Registry: Event spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_sheep_spawn_adult
@@ -4254,6 +4784,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult";
     }
 
+    /** Registry: Event spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_sheep_spawn_baby
@@ -4262,6 +4793,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_baby";
     }
 
+    /** Registry: Event wololo. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sheep. Check Education version support. */
     //% group="Sheep"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_sheep_wololo
@@ -4270,6 +4802,7 @@ namespace MCFunctionEntityEventLibrary {
         return "wololo";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_entity_spawned
@@ -4278,6 +4811,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:turn_black. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_black
@@ -4286,6 +4820,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_black";
     }
 
+    /** Registry: Event minecraft:turn_blue. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_blue
@@ -4294,6 +4829,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_blue";
     }
 
+    /** Registry: Event minecraft:turn_brown. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_brown
@@ -4302,6 +4838,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_brown";
     }
 
+    /** Registry: Event minecraft:turn_cyan. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_cyan
@@ -4310,6 +4847,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_cyan";
     }
 
+    /** Registry: Event minecraft:turn_gray. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_gray
@@ -4318,6 +4856,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_gray";
     }
 
+    /** Registry: Event minecraft:turn_green. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_green
@@ -4326,6 +4865,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_green";
     }
 
+    /** Registry: Event minecraft:turn_light_blue. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_light_blue
@@ -4334,6 +4874,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_light_blue";
     }
 
+    /** Registry: Event minecraft:turn_lime. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_lime
@@ -4342,6 +4883,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_lime";
     }
 
+    /** Registry: Event minecraft:turn_magenta. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_magenta
@@ -4350,6 +4892,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_magenta";
     }
 
+    /** Registry: Event minecraft:turn_orange. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_orange
@@ -4358,6 +4901,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_orange";
     }
 
+    /** Registry: Event minecraft:turn_pink. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_pink
@@ -4366,6 +4910,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_pink";
     }
 
+    /** Registry: Event minecraft:turn_purple. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_purple
@@ -4374,6 +4919,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_purple";
     }
 
+    /** Registry: Event minecraft:turn_red. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_red
@@ -4382,6 +4928,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_red";
     }
 
+    /** Registry: Event minecraft:turn_silver. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_silver
@@ -4390,6 +4937,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_silver";
     }
 
+    /** Registry: Event minecraft:turn_white. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_white
@@ -4398,6 +4946,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_white";
     }
 
+    /** Registry: Event minecraft:turn_yellow. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:shulker. Check Education version support. */
     //% group="Shulker"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_shulker_minecraft_turn_yellow
@@ -4406,6 +4955,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:turn_yellow";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:silverfish. Check Education version support. */
     //% group="Silverfish"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_silverfish_minecraft_become_angry
@@ -4414,6 +4964,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:silverfish. Check Education version support. */
     //% group="Silverfish"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_silverfish_minecraft_entity_spawned
@@ -4422,6 +4973,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:silverfish. Check Education version support. */
     //% group="Silverfish"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_silverfish_minecraft_on_calm
@@ -4430,6 +4982,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event become_stray_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_skeleton_become_stray_event
@@ -4438,6 +4991,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_stray_event";
     }
 
+    /** Registry: Event got_in_powder_snow. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_skeleton_got_in_powder_snow
@@ -4446,6 +5000,7 @@ namespace MCFunctionEntityEventLibrary {
         return "got_in_powder_snow";
     }
 
+    /** Registry: Event got_out_of_powder_snow. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_skeleton_got_out_of_powder_snow
@@ -4454,6 +5009,7 @@ namespace MCFunctionEntityEventLibrary {
         return "got_out_of_powder_snow";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_skeleton_minecraft_entity_spawned
@@ -4462,6 +5018,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:melee_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_skeleton_minecraft_melee_mode
@@ -4470,6 +5027,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:melee_mode";
     }
 
+    /** Registry: Event minecraft:ranged_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_skeleton_minecraft_ranged_mode
@@ -4478,6 +5036,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ranged_mode";
     }
 
+    /** Registry: Event minecraft:spring_trap. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_skeleton_minecraft_spring_trap
@@ -4486,6 +5045,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spring_trap";
     }
 
+    /** Registry: Event minecraft:switch_to_hard_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_skeleton_minecraft_switch_to_hard_ranged
@@ -4494,6 +5054,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_hard_ranged";
     }
 
+    /** Registry: Event minecraft:switch_to_normal_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton. Check Education version support. */
     //% group="Skeleton"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_skeleton_minecraft_switch_to_normal_ranged
@@ -4502,6 +5063,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_normal_ranged";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton_horse. Check Education version support. */
     //% group="Skeleton Horse"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_skeleton_horse_minecraft_entity_born
@@ -4510,6 +5072,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton_horse. Check Education version support. */
     //% group="Skeleton Horse"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_skeleton_horse_minecraft_entity_spawned
@@ -4518,6 +5081,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:set_trap. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton_horse. Check Education version support. */
     //% group="Skeleton Horse"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_skeleton_horse_minecraft_set_trap
@@ -4526,6 +5090,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:set_trap";
     }
 
+    /** Registry: Event minecraft:spring_trap. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:skeleton_horse. Check Education version support. */
     //% group="Skeleton Horse"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_skeleton_horse_minecraft_spring_trap
@@ -4534,6 +5099,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spring_trap";
     }
 
+    /** Registry: Event minecraft:become_aggressive. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:slime. Check Education version support. */
     //% group="Slime"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_slime_minecraft_become_aggressive
@@ -4542,6 +5108,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_aggressive";
     }
 
+    /** Registry: Event minecraft:become_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:slime. Check Education version support. */
     //% group="Slime"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_slime_minecraft_become_calm
@@ -4550,6 +5117,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_calm";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:slime. Check Education version support. */
     //% group="Slime"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_slime_minecraft_entity_spawned
@@ -4558,6 +5126,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event spawn_large. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:slime. Check Education version support. */
     //% group="Slime"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_slime_spawn_large
@@ -4566,6 +5135,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_large";
     }
 
+    /** Registry: Event spawn_medium. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:slime. Check Education version support. */
     //% group="Slime"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_slime_spawn_medium
@@ -4574,6 +5144,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_medium";
     }
 
+    /** Registry: Event spawn_small. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:slime. Check Education version support. */
     //% group="Slime"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_slime_spawn_small
@@ -4582,6 +5153,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_small";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_sniffer_minecraft_ageable_grow_up
@@ -4590,6 +5162,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_sniffer_minecraft_entity_born
@@ -4598,6 +5171,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_sniffer_minecraft_entity_spawned
@@ -4606,6 +5180,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_sniffer_minecraft_spawn_adult
@@ -4614,6 +5189,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event on_digging_start. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_digging_start
@@ -4622,6 +5198,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_digging_start";
     }
 
+    /** Registry: Event on_egg_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_egg_spawned
@@ -4630,6 +5207,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_egg_spawned";
     }
 
+    /** Registry: Event on_fail_during_digging. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_fail_during_digging
@@ -4638,6 +5216,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_fail_during_digging";
     }
 
+    /** Registry: Event on_fail_during_searching. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_fail_during_searching
@@ -4646,6 +5225,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_fail_during_searching";
     }
 
+    /** Registry: Event on_feeling_happy_end. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_feeling_happy_end
@@ -4654,6 +5234,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_feeling_happy_end";
     }
 
+    /** Registry: Event on_item_found. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_item_found
@@ -4662,6 +5243,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_item_found";
     }
 
+    /** Registry: Event on_pregnant. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_pregnant
@@ -4670,6 +5252,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_pregnant";
     }
 
+    /** Registry: Event on_rising_end. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_rising_end
@@ -4678,6 +5261,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_rising_end";
     }
 
+    /** Registry: Event on_scenting_success. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_scenting_success
@@ -4686,6 +5270,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_scenting_success";
     }
 
+    /** Registry: Event on_search_and_digging_success. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sniffer. Check Education version support. */
     //% group="Sniffer"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_sniffer_on_search_and_digging_success
@@ -4694,6 +5279,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_search_and_digging_success";
     }
 
+    /** Registry: Event minecraft:on_sheared. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:snow_golem. Check Education version support. */
     //% group="Snow Golem"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_snow_golem_minecraft_on_sheared
@@ -4702,6 +5288,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_sheared";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:spider. Check Education version support. */
     //% group="Spider"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_spider_minecraft_become_angry
@@ -4710,6 +5297,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:become_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:spider. Check Education version support. */
     //% group="Spider"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_spider_minecraft_become_calm
@@ -4718,6 +5306,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_calm";
     }
 
+    /** Registry: Event minecraft:become_hostile. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:spider. Check Education version support. */
     //% group="Spider"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_spider_minecraft_become_hostile
@@ -4726,6 +5315,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_hostile";
     }
 
+    /** Registry: Event minecraft:become_neutral. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:spider. Check Education version support. */
     //% group="Spider"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_spider_minecraft_become_neutral
@@ -4734,6 +5324,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_neutral";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:spider. Check Education version support. */
     //% group="Spider"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_spider_minecraft_entity_spawned
@@ -4742,6 +5333,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_spawned_with_biome_specific_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:spider. Check Education version support. */
     //% group="Spider"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_spider_minecraft_entity_spawned_with_biome_specific_jockey
@@ -4750,6 +5342,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned_with_biome_specific_jockey";
     }
 
+    /** Registry: Event minecraft:entity_spawned_with_default_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:spider. Check Education version support. */
     //% group="Spider"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_spider_minecraft_entity_spawned_with_default_jockey
@@ -4758,6 +5351,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned_with_default_jockey";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:squid. Check Education version support. */
     //% group="Squid"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_squid_minecraft_ageable_grow_up
@@ -4766,6 +5360,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:squid. Check Education version support. */
     //% group="Squid"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_squid_minecraft_entity_born
@@ -4774,6 +5369,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:squid. Check Education version support. */
     //% group="Squid"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_squid_minecraft_entity_spawned
@@ -4782,6 +5378,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event change_to_skeleton. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:stray. Check Education version support. */
     //% group="Stray"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_stray_change_to_skeleton
@@ -4790,6 +5387,7 @@ namespace MCFunctionEntityEventLibrary {
         return "change_to_skeleton";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:stray. Check Education version support. */
     //% group="Stray"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_stray_minecraft_entity_spawned
@@ -4798,6 +5396,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:melee_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:stray. Check Education version support. */
     //% group="Stray"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_stray_minecraft_melee_mode
@@ -4806,6 +5405,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:melee_mode";
     }
 
+    /** Registry: Event minecraft:ranged_mode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:stray. Check Education version support. */
     //% group="Stray"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_stray_minecraft_ranged_mode
@@ -4814,6 +5414,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ranged_mode";
     }
 
+    /** Registry: Event minecraft:switch_to_hard_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:stray. Check Education version support. */
     //% group="Stray"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_stray_minecraft_switch_to_hard_ranged
@@ -4822,6 +5423,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_hard_ranged";
     }
 
+    /** Registry: Event minecraft:switch_to_normal_ranged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:stray. Check Education version support. */
     //% group="Stray"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_stray_minecraft_switch_to_normal_ranged
@@ -4830,6 +5432,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_normal_ranged";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_strider_minecraft_ageable_grow_up
@@ -4838,6 +5441,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_strider_minecraft_entity_born
@@ -4846,6 +5450,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_strider_minecraft_entity_spawned
@@ -4854,6 +5459,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_strider_minecraft_on_saddled
@@ -4862,6 +5468,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_saddled";
     }
 
+    /** Registry: Event minecraft:on_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_strider_minecraft_on_unsaddled
@@ -4870,6 +5477,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unsaddled";
     }
 
+    /** Registry: Event minecraft:spawn_baby_strider_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_strider_minecraft_spawn_baby_strider_jockey
@@ -4878,6 +5486,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_baby_strider_jockey";
     }
 
+    /** Registry: Event on_not_riding_parent. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_strider_on_not_riding_parent
@@ -4886,6 +5495,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_not_riding_parent";
     }
 
+    /** Registry: Event spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_strider_spawn_adult
@@ -4894,6 +5504,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult";
     }
 
+    /** Registry: Event spawn_adult_parent_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_strider_spawn_adult_parent_jockey
@@ -4902,6 +5513,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult_parent_jockey";
     }
 
+    /** Registry: Event spawn_adult_piglin_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_strider_spawn_adult_piglin_jockey
@@ -4910,6 +5522,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult_piglin_jockey";
     }
 
+    /** Registry: Event spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_strider_spawn_baby
@@ -4918,6 +5531,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_baby";
     }
 
+    /** Registry: Event start_suffocating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_strider_start_suffocating
@@ -4926,6 +5540,7 @@ namespace MCFunctionEntityEventLibrary {
         return "start_suffocating";
     }
 
+    /** Registry: Event stop_suffocating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:strider. Check Education version support. */
     //% group="Strider"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_strider_stop_suffocating
@@ -4934,6 +5549,7 @@ namespace MCFunctionEntityEventLibrary {
         return "stop_suffocating";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_ageable_grow_up
@@ -4942,6 +5558,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:become_bouncy. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_bouncy
@@ -4950,6 +5567,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_bouncy";
     }
 
+    /** Registry: Event minecraft:become_cold. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_cold
@@ -4958,6 +5576,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_cold";
     }
 
+    /** Registry: Event minecraft:become_explosive. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_explosive
@@ -4966,6 +5585,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_explosive";
     }
 
+    /** Registry: Event minecraft:become_fast_flat. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_fast_flat
@@ -4974,6 +5594,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_fast_flat";
     }
 
+    /** Registry: Event minecraft:become_fast_sliding. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_fast_sliding
@@ -4982,6 +5603,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_fast_sliding";
     }
 
+    /** Registry: Event minecraft:become_high_resistance. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_high_resistance
@@ -4990,6 +5612,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_high_resistance";
     }
 
+    /** Registry: Event minecraft:become_hot. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_hot
@@ -4998,6 +5621,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_hot";
     }
 
+    /** Registry: Event minecraft:become_light. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_light
@@ -5006,6 +5630,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_light";
     }
 
+    /** Registry: Event minecraft:become_regular. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_regular
@@ -5014,6 +5639,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_regular";
     }
 
+    /** Registry: Event minecraft:become_slow_bouncy. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_slow_bouncy
@@ -5022,6 +5648,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_slow_bouncy";
     }
 
+    /** Registry: Event minecraft:become_slow_flat. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_slow_flat
@@ -5030,6 +5657,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_slow_flat";
     }
 
+    /** Registry: Event minecraft:become_slow_sliding. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_slow_sliding
@@ -5038,6 +5666,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_slow_sliding";
     }
 
+    /** Registry: Event minecraft:become_sticky. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_become_sticky
@@ -5046,6 +5675,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_sticky";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_entity_born
@@ -5054,6 +5684,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_entity_spawned
@@ -5062,6 +5693,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_block_absorbed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_block_absorbed
@@ -5070,6 +5702,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_block_absorbed";
     }
 
+    /** Registry: Event minecraft:on_block_ejected. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_block_ejected
@@ -5078,6 +5711,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_block_ejected";
     }
 
+    /** Registry: Event minecraft:on_gain_target. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_gain_target
@@ -5086,6 +5720,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_gain_target";
     }
 
+    /** Registry: Event minecraft:on_lose_target. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_lose_target
@@ -5094,6 +5729,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_lose_target";
     }
 
+    /** Registry: Event minecraft:on_pickup_timeout. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_pickup_timeout
@@ -5102,6 +5738,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_pickup_timeout";
     }
 
+    /** Registry: Event minecraft:on_sheared. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=69
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_on_sheared
@@ -5110,6 +5747,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_sheared";
     }
 
+    /** Registry: Event minecraft:spawn_medium. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=68
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_spawn_medium
@@ -5118,6 +5756,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_medium";
     }
 
+    /** Registry: Event minecraft:spawn_small. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=67
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_spawn_small
@@ -5126,6 +5765,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_small";
     }
 
+    /** Registry: Event minecraft:try_priming. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=66
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_try_priming
@@ -5134,6 +5774,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:try_priming";
     }
 
+    /** Registry: Event minecraft:try_priming_on_explosion. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:sulfur_cube. Check Education version support. */
     //% group="Sulfur Cube"
     //% weight=65
     //% blockId=mcfunction_entity_event_minecraft_sulfur_cube_minecraft_try_priming_on_explosion
@@ -5142,6 +5783,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:try_priming_on_explosion";
     }
 
+    /** Registry: Event ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tadpole. Check Education version support. */
     //% group="Tadpole"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_tadpole_ageable_grow_up
@@ -5150,6 +5792,7 @@ namespace MCFunctionEntityEventLibrary {
         return "ageable_grow_up";
     }
 
+    /** Registry: Event from_explosion. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tnt. Check Education version support. */
     //% group="Tnt"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_tnt_from_explosion
@@ -5158,6 +5801,7 @@ namespace MCFunctionEntityEventLibrary {
         return "from_explosion";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tnt_minecart. Check Education version support. */
     //% group="Tnt Minecart"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_tnt_minecart_minecraft_entity_spawned
@@ -5166,6 +5810,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_instant_prime. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tnt_minecart. Check Education version support. */
     //% group="Tnt Minecart"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_tnt_minecart_minecraft_on_instant_prime
@@ -5174,6 +5819,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_instant_prime";
     }
 
+    /** Registry: Event minecraft:on_prime. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tnt_minecart. Check Education version support. */
     //% group="Tnt Minecart"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_tnt_minecart_minecraft_on_prime
@@ -5182,6 +5828,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_prime";
     }
 
+    /** Registry: Event minecraft:add_attributes. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_add_attributes
@@ -5190,6 +5837,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:add_attributes";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_ageable_grow_up
@@ -5198,6 +5846,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_become_angry
@@ -5206,6 +5855,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:defend_wandering_trader. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_defend_wandering_trader
@@ -5214,6 +5864,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:defend_wandering_trader";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_entity_born
@@ -5222,6 +5873,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_entity_spawned
@@ -5230,6 +5882,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:from_wandering_trader. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_from_wandering_trader
@@ -5238,6 +5891,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:from_wandering_trader";
     }
 
+    /** Registry: Event minecraft:join_caravan. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_join_caravan
@@ -5246,6 +5900,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:join_caravan";
     }
 
+    /** Registry: Event minecraft:leave_caravan. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_leave_caravan
@@ -5254,6 +5909,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:leave_caravan";
     }
 
+    /** Registry: Event minecraft:mad_at_wolf. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_mad_at_wolf
@@ -5262,6 +5918,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:mad_at_wolf";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_on_calm
@@ -5270,6 +5927,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:on_chest. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_on_chest
@@ -5278,6 +5936,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_chest";
     }
 
+    /** Registry: Event minecraft:on_leash. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_on_leash
@@ -5286,6 +5945,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_leash";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_on_tame
@@ -5294,6 +5954,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:on_unleash. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_on_unleash
@@ -5302,6 +5963,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unleash";
     }
 
+    /** Registry: Event minecraft:remove_persistence. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_remove_persistence
@@ -5310,6 +5972,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:remove_persistence";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_spawn_adult
@@ -5318,6 +5981,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:trader_llama. Check Education version support. */
     //% group="Trader Llama"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_trader_llama_minecraft_spawn_baby
@@ -5326,6 +5990,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_baby";
     }
 
+    /** Registry: Event minecraft:become_anenonme. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_anenonme
@@ -5334,6 +5999,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_anenonme";
     }
 
+    /** Registry: Event minecraft:become_black_tang. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_black_tang
@@ -5342,6 +6008,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_black_tang";
     }
 
+    /** Registry: Event minecraft:become_blue_dory. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_blue_dory
@@ -5350,6 +6017,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_blue_dory";
     }
 
+    /** Registry: Event minecraft:become_butterfly_fish. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_butterfly_fish
@@ -5358,6 +6026,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_butterfly_fish";
     }
 
+    /** Registry: Event minecraft:become_cc_betta. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_cc_betta
@@ -5366,6 +6035,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_cc_betta";
     }
 
+    /** Registry: Event minecraft:become_cichlid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_cichlid
@@ -5374,6 +6044,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_cichlid";
     }
 
+    /** Registry: Event minecraft:become_clownfish. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_clownfish
@@ -5382,6 +6053,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_clownfish";
     }
 
+    /** Registry: Event minecraft:become_dog_fish. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_dog_fish
@@ -5390,6 +6062,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_dog_fish";
     }
 
+    /** Registry: Event minecraft:become_e_red_snapper. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_e_red_snapper
@@ -5398,6 +6071,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_e_red_snapper";
     }
 
+    /** Registry: Event minecraft:become_goat_fish. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_goat_fish
@@ -5406,6 +6080,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_goat_fish";
     }
 
+    /** Registry: Event minecraft:become_moorish_idol. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_moorish_idol
@@ -5414,6 +6089,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_moorish_idol";
     }
 
+    /** Registry: Event minecraft:become_ornate_butterfly. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_ornate_butterfly
@@ -5422,6 +6098,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_ornate_butterfly";
     }
 
+    /** Registry: Event minecraft:become_parrot_fish. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_parrot_fish
@@ -5430,6 +6107,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_parrot_fish";
     }
 
+    /** Registry: Event minecraft:become_queen_angel_fish. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_queen_angel_fish
@@ -5438,6 +6116,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_queen_angel_fish";
     }
 
+    /** Registry: Event minecraft:become_red_cichlid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_red_cichlid
@@ -5446,6 +6125,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_red_cichlid";
     }
 
+    /** Registry: Event minecraft:become_red_lipped_benny. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_red_lipped_benny
@@ -5454,6 +6134,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_red_lipped_benny";
     }
 
+    /** Registry: Event minecraft:become_red_snapper. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_red_snapper
@@ -5462,6 +6143,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_red_snapper";
     }
 
+    /** Registry: Event minecraft:become_threadfin. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_threadfin
@@ -5470,6 +6152,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_threadfin";
     }
 
+    /** Registry: Event minecraft:become_tomato_clown. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_tomato_clown
@@ -5478,6 +6161,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_tomato_clown";
     }
 
+    /** Registry: Event minecraft:become_triggerfish. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_triggerfish
@@ -5486,6 +6170,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_triggerfish";
     }
 
+    /** Registry: Event minecraft:become_yellow_tail_parrot. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_yellow_tail_parrot
@@ -5494,6 +6179,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_yellow_tail_parrot";
     }
 
+    /** Registry: Event minecraft:become_yellow_tang. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=69
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_become_yellow_tang
@@ -5502,6 +6188,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_yellow_tang";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:tropicalfish. Check Education version support. */
     //% group="Tropicalfish"
     //% weight=68
     //% blockId=mcfunction_entity_event_minecraft_tropicalfish_minecraft_entity_spawned
@@ -5510,6 +6197,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
     //% group="Turtle"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_turtle_minecraft_ageable_grow_up
@@ -5518,6 +6206,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:become_pregnant. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
     //% group="Turtle"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_turtle_minecraft_become_pregnant
@@ -5526,6 +6215,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_pregnant";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
     //% group="Turtle"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_turtle_minecraft_entity_born
@@ -5534,6 +6224,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
     //% group="Turtle"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_turtle_minecraft_entity_spawned
@@ -5542,6 +6233,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:go_lay_egg. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
     //% group="Turtle"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_turtle_minecraft_go_lay_egg
@@ -5550,6 +6242,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:go_lay_egg";
     }
 
+    /** Registry: Event minecraft:laid_egg. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:turtle. Check Education version support. */
     //% group="Turtle"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_turtle_minecraft_laid_egg
@@ -5558,6 +6251,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:laid_egg";
     }
 
+    /** Registry: Event minecraft:add_damage_timer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vex. Check Education version support. */
     //% group="Vex"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_vex_minecraft_add_damage_timer
@@ -5566,6 +6260,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:add_damage_timer";
     }
 
+    /** Registry: Event minecraft:add_periodic_damage. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vex. Check Education version support. */
     //% group="Vex"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_vex_minecraft_add_periodic_damage
@@ -5574,6 +6269,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:add_periodic_damage";
     }
 
+    /** Registry: Event become_witch. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_villager_become_witch
@@ -5582,6 +6278,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_witch";
     }
 
+    /** Registry: Event become_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_villager_become_zombie
@@ -5590,6 +6287,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_zombie";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_ageable_grow_up
@@ -5598,6 +6296,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:become_cleric. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_become_cleric
@@ -5606,6 +6305,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_cleric";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_entity_born
@@ -5614,6 +6314,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_entity_spawned
@@ -5622,6 +6323,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_transformed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_entity_transformed
@@ -5630,6 +6332,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_transformed";
     }
 
+    /** Registry: Event minecraft:spawn_armorer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_spawn_armorer
@@ -5638,6 +6341,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_armorer";
     }
 
+    /** Registry: Event minecraft:spawn_butcher. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_spawn_butcher
@@ -5646,6 +6350,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_butcher";
     }
 
+    /** Registry: Event minecraft:spawn_cleric. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_spawn_cleric
@@ -5654,6 +6359,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_cleric";
     }
 
+    /** Registry: Event minecraft:spawn_farmer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_spawn_farmer
@@ -5662,6 +6368,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_farmer";
     }
 
+    /** Registry: Event minecraft:spawn_librarian. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_spawn_librarian
@@ -5670,6 +6377,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_librarian";
     }
 
+    /** Registry: Event minecraft:start_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_start_celebrating
@@ -5678,6 +6386,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_celebrating";
     }
 
+    /** Registry: Event minecraft:stop_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager. Check Education version support. */
     //% group="Villager"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_villager_minecraft_stop_celebrating
@@ -5686,6 +6395,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_celebrating";
     }
 
+    /** Registry: Event become_witch. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_become_witch
@@ -5694,6 +6404,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_witch";
     }
 
+    /** Registry: Event become_zombie. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_become_zombie
@@ -5702,6 +6413,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_zombie";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_ageable_grow_up
@@ -5710,6 +6422,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:become_armorer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_armorer
@@ -5718,6 +6431,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_armorer";
     }
 
+    /** Registry: Event minecraft:become_butcher. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_butcher
@@ -5726,6 +6440,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_butcher";
     }
 
+    /** Registry: Event minecraft:become_cartographer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_cartographer
@@ -5734,6 +6449,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_cartographer";
     }
 
+    /** Registry: Event minecraft:become_cleric. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_cleric
@@ -5742,6 +6458,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_cleric";
     }
 
+    /** Registry: Event minecraft:become_farmer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_farmer
@@ -5750,6 +6467,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_farmer";
     }
 
+    /** Registry: Event minecraft:become_fisherman. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_fisherman
@@ -5758,6 +6476,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_fisherman";
     }
 
+    /** Registry: Event minecraft:become_fletcher. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_fletcher
@@ -5766,6 +6485,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_fletcher";
     }
 
+    /** Registry: Event minecraft:become_leatherworker. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_leatherworker
@@ -5774,6 +6494,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_leatherworker";
     }
 
+    /** Registry: Event minecraft:become_librarian. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_librarian
@@ -5782,6 +6503,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_librarian";
     }
 
+    /** Registry: Event minecraft:become_mason. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_mason
@@ -5790,6 +6512,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_mason";
     }
 
+    /** Registry: Event minecraft:become_sheperd. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_sheperd
@@ -5798,6 +6521,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_sheperd";
     }
 
+    /** Registry: Event minecraft:become_toolsmith. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_toolsmith
@@ -5806,6 +6530,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_toolsmith";
     }
 
+    /** Registry: Event minecraft:become_unskilled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_unskilled
@@ -5814,6 +6539,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_unskilled";
     }
 
+    /** Registry: Event minecraft:become_weaponsmith. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_become_weaponsmith
@@ -5822,6 +6548,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_weaponsmith";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_entity_born
@@ -5830,6 +6557,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_entity_spawned
@@ -5838,6 +6566,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_transformed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_entity_transformed
@@ -5846,6 +6575,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_transformed";
     }
 
+    /** Registry: Event minecraft:resupply_trades. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_resupply_trades
@@ -5854,6 +6584,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:resupply_trades";
     }
 
+    /** Registry: Event minecraft:schedule_bed_villager. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=69
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_bed_villager
@@ -5862,6 +6593,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_bed_villager";
     }
 
+    /** Registry: Event minecraft:schedule_gather_villager. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=68
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_gather_villager
@@ -5870,6 +6602,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_gather_villager";
     }
 
+    /** Registry: Event minecraft:schedule_home_villager. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=67
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_home_villager
@@ -5878,6 +6611,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_home_villager";
     }
 
+    /** Registry: Event minecraft:schedule_play_villager. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=66
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_play_villager
@@ -5886,6 +6620,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_play_villager";
     }
 
+    /** Registry: Event minecraft:schedule_wander_villager. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=65
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_wander_villager
@@ -5894,6 +6629,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_wander_villager";
     }
 
+    /** Registry: Event minecraft:schedule_work_farmer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=64
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_work_farmer
@@ -5902,6 +6638,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_work_farmer";
     }
 
+    /** Registry: Event minecraft:schedule_work_fisher. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=63
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_work_fisher
@@ -5910,6 +6647,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_work_fisher";
     }
 
+    /** Registry: Event minecraft:schedule_work_librarian. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=62
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_work_librarian
@@ -5918,6 +6656,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_work_librarian";
     }
 
+    /** Registry: Event minecraft:schedule_work_pro_villager. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=61
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_schedule_work_pro_villager
@@ -5926,6 +6665,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:schedule_work_pro_villager";
     }
 
+    /** Registry: Event minecraft:spawn_armorer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=60
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_spawn_armorer
@@ -5934,6 +6674,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_armorer";
     }
 
+    /** Registry: Event minecraft:spawn_butcher. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=59
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_spawn_butcher
@@ -5942,6 +6683,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_butcher";
     }
 
+    /** Registry: Event minecraft:spawn_cleric. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=58
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_spawn_cleric
@@ -5950,6 +6692,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_cleric";
     }
 
+    /** Registry: Event minecraft:spawn_farmer. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=57
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_spawn_farmer
@@ -5958,6 +6701,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_farmer";
     }
 
+    /** Registry: Event minecraft:spawn_from_village. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=56
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_spawn_from_village
@@ -5966,6 +6710,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_from_village";
     }
 
+    /** Registry: Event minecraft:spawn_librarian. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=55
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_spawn_librarian
@@ -5974,6 +6719,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_librarian";
     }
 
+    /** Registry: Event minecraft:start_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=54
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_start_celebrating
@@ -5982,6 +6728,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_celebrating";
     }
 
+    /** Registry: Event minecraft:stop_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:villager_v2. Check Education version support. */
     //% group="Villager V2"
     //% weight=53
     //% blockId=mcfunction_entity_event_minecraft_villager_v2_minecraft_stop_celebrating
@@ -5990,6 +6737,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_celebrating";
     }
 
+    /** Registry: Event minecraft:become_aggro. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_become_aggro
@@ -5998,6 +6746,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_aggro";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_entity_spawned
@@ -6006,6 +6755,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:promote_to_illager_captain. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_promote_to_illager_captain
@@ -6014,6 +6764,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:promote_to_illager_captain";
     }
 
+    /** Registry: Event minecraft:promote_to_patrol_captain. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_promote_to_patrol_captain
@@ -6022,6 +6773,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:promote_to_patrol_captain";
     }
 
+    /** Registry: Event minecraft:raid_expired. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_raid_expired
@@ -6030,6 +6782,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:raid_expired";
     }
 
+    /** Registry: Event minecraft:spawn_as_illager_captain. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_spawn_as_illager_captain
@@ -6038,6 +6791,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_as_illager_captain";
     }
 
+    /** Registry: Event minecraft:spawn_as_patrol_follower. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_spawn_as_patrol_follower
@@ -6046,6 +6800,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_as_patrol_follower";
     }
 
+    /** Registry: Event minecraft:spawn_for_raid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_spawn_for_raid
@@ -6054,6 +6809,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_for_raid";
     }
 
+    /** Registry: Event minecraft:start_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_start_celebrating
@@ -6062,6 +6818,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_celebrating";
     }
 
+    /** Registry: Event minecraft:start_johnny. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_start_johnny
@@ -6070,6 +6827,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_johnny";
     }
 
+    /** Registry: Event minecraft:stop_aggro. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_stop_aggro
@@ -6078,6 +6836,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_aggro";
     }
 
+    /** Registry: Event minecraft:stop_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_stop_celebrating
@@ -6086,6 +6845,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_celebrating";
     }
 
+    /** Registry: Event minecraft:stop_johnny. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:vindicator. Check Education version support. */
     //% group="Vindicator"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_vindicator_minecraft_stop_johnny
@@ -6094,6 +6854,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_johnny";
     }
 
+    /** Registry: Event minecraft:become_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wandering_trader. Check Education version support. */
     //% group="Wandering Trader"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_wandering_trader_minecraft_become_calm
@@ -6102,6 +6863,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_calm";
     }
 
+    /** Registry: Event minecraft:become_scared. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wandering_trader. Check Education version support. */
     //% group="Wandering Trader"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_wandering_trader_minecraft_become_scared
@@ -6110,6 +6872,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_scared";
     }
 
+    /** Registry: Event minecraft:scheduled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wandering_trader. Check Education version support. */
     //% group="Wandering Trader"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_wandering_trader_minecraft_scheduled
@@ -6118,6 +6881,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:scheduled";
     }
 
+    /** Registry: Event minecraft:start_despawn. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wandering_trader. Check Education version support. */
     //% group="Wandering Trader"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_wandering_trader_minecraft_start_despawn
@@ -6126,6 +6890,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_despawn";
     }
 
+    /** Registry: Event minecraft:emerged. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:warden. Check Education version support. */
     //% group="Warden"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_warden_minecraft_emerged
@@ -6134,6 +6899,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:emerged";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:warden. Check Education version support. */
     //% group="Warden"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_warden_minecraft_entity_spawned
@@ -6142,6 +6908,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:spawn_emerging. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:warden. Check Education version support. */
     //% group="Warden"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_warden_minecraft_spawn_emerging
@@ -6150,6 +6917,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_emerging";
     }
 
+    /** Registry: Event on_digging_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:warden. Check Education version support. */
     //% group="Warden"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_warden_on_digging_event
@@ -6158,6 +6926,7 @@ namespace MCFunctionEntityEventLibrary {
         return "on_digging_event";
     }
 
+    /** Registry: Event minecraft:raid_expired. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:witch. Check Education version support. */
     //% group="Witch"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_witch_minecraft_raid_expired
@@ -6166,6 +6935,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:raid_expired";
     }
 
+    /** Registry: Event minecraft:spawn_for_raid. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:witch. Check Education version support. */
     //% group="Witch"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_witch_minecraft_spawn_for_raid
@@ -6174,6 +6944,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_for_raid";
     }
 
+    /** Registry: Event minecraft:start_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:witch. Check Education version support. */
     //% group="Witch"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_witch_minecraft_start_celebrating
@@ -6182,6 +6953,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_celebrating";
     }
 
+    /** Registry: Event minecraft:stop_celebrating. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:witch. Check Education version support. */
     //% group="Witch"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_witch_minecraft_stop_celebrating
@@ -6190,6 +6962,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_celebrating";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wither. Check Education version support. */
     //% group="Wither"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_wither_minecraft_entity_spawned
@@ -6198,6 +6971,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wither_skeleton. Check Education version support. */
     //% group="Wither Skeleton"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_wither_skeleton_minecraft_entity_spawned
@@ -6206,6 +6980,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:explode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wither_skull. Check Education version support. */
     //% group="Wither Skull"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_wither_skull_minecraft_explode
@@ -6214,6 +6989,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:explode";
     }
 
+    /** Registry: Event minecraft:explode. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wither_skull_dangerous. Check Education version support. */
     //% group="Wither Skull Dangerous"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_wither_skull_dangerous_minecraft_explode
@@ -6222,6 +6998,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:explode";
     }
 
+    /** Registry: Event minecraft:ageable_grow_up. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_ageable_grow_up
@@ -6230,6 +7007,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_grow_up";
     }
 
+    /** Registry: Event minecraft:ageable_set_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_ageable_set_baby
@@ -6238,6 +7016,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:ageable_set_baby";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_become_angry
@@ -6246,6 +7025,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:become_armorable. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_become_armorable
@@ -6254,6 +7034,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_armorable";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_entity_born
@@ -6262,6 +7043,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_entity_spawned
@@ -6270,6 +7052,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:increase_max_health. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_increase_max_health
@@ -6278,6 +7061,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:increase_max_health";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_on_calm
@@ -6286,6 +7070,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_on_tame
@@ -6294,6 +7079,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:randomize_sound_variant. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_randomize_sound_variant
@@ -6302,6 +7088,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:randomize_sound_variant";
     }
 
+    /** Registry: Event minecraft:spawn_tame_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_tame_adult
@@ -6310,6 +7097,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_adult";
     }
 
+    /** Registry: Event minecraft:spawn_tame_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_tame_baby
@@ -6318,6 +7106,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_baby";
     }
 
+    /** Registry: Event minecraft:spawn_wild_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_adult
@@ -6326,6 +7115,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_adult";
     }
 
+    /** Registry: Event minecraft:spawn_wild_ashen. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_ashen
@@ -6334,6 +7124,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_ashen";
     }
 
+    /** Registry: Event minecraft:spawn_wild_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_baby
@@ -6342,6 +7133,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_baby";
     }
 
+    /** Registry: Event minecraft:spawn_wild_baby_or_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_baby_or_adult
@@ -6350,6 +7142,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_baby_or_adult";
     }
 
+    /** Registry: Event minecraft:spawn_wild_black. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_black
@@ -6358,6 +7151,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_black";
     }
 
+    /** Registry: Event minecraft:spawn_wild_chestnut. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_chestnut
@@ -6366,6 +7160,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_chestnut";
     }
 
+    /** Registry: Event minecraft:spawn_wild_pale. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_pale
@@ -6374,6 +7169,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_pale";
     }
 
+    /** Registry: Event minecraft:spawn_wild_rusty. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=71
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_rusty
@@ -6382,6 +7178,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_rusty";
     }
 
+    /** Registry: Event minecraft:spawn_wild_snowy. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=70
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_snowy
@@ -6390,6 +7187,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_snowy";
     }
 
+    /** Registry: Event minecraft:spawn_wild_spotted. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=69
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_spotted
@@ -6398,6 +7196,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_spotted";
     }
 
+    /** Registry: Event minecraft:spawn_wild_striped. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=68
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_striped
@@ -6406,6 +7205,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_striped";
     }
 
+    /** Registry: Event minecraft:spawn_wild_woods. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=67
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_spawn_wild_woods
@@ -6414,6 +7214,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild_woods";
     }
 
+    /** Registry: Event minecraft:upgrade_to_1_21_100. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:wolf. Check Education version support. */
     //% group="Wolf"
     //% weight=66
     //% blockId=mcfunction_entity_event_minecraft_wolf_minecraft_upgrade_to_1_21_100
@@ -6422,6 +7223,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:upgrade_to_1_21_100";
     }
 
+    /** Registry: Event become_angry_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
     //% group="Zoglin"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_zoglin_become_angry_event
@@ -6430,6 +7232,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_angry_event";
     }
 
+    /** Registry: Event become_calm_event. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
     //% group="Zoglin"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_zoglin_become_calm_event
@@ -6438,6 +7241,7 @@ namespace MCFunctionEntityEventLibrary {
         return "become_calm_event";
     }
 
+    /** Registry: Event minecraft:as_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
     //% group="Zoglin"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_zoglin_minecraft_as_adult
@@ -6446,6 +7250,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_adult";
     }
 
+    /** Registry: Event minecraft:as_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
     //% group="Zoglin"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_zoglin_minecraft_as_baby
@@ -6454,6 +7259,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
     //% group="Zoglin"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_zoglin_minecraft_entity_born
@@ -6462,6 +7268,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
     //% group="Zoglin"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_zoglin_minecraft_entity_spawned
@@ -6470,6 +7277,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_transformed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zoglin. Check Education version support. */
     //% group="Zoglin"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_zoglin_minecraft_entity_transformed
@@ -6478,6 +7286,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_transformed";
     }
 
+    /** Registry: Event minecraft:as_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_as_adult
@@ -6486,6 +7295,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_adult";
     }
 
+    /** Registry: Event minecraft:as_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_as_baby
@@ -6494,6 +7304,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby";
     }
 
+    /** Registry: Event minecraft:as_baby_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_as_baby_jockey
@@ -6502,6 +7313,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby_jockey";
     }
 
+    /** Registry: Event minecraft:convert_to_drowned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_convert_to_drowned
@@ -6510,6 +7322,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:convert_to_drowned";
     }
 
+    /** Registry: Event minecraft:convert_to_frostbite. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_convert_to_frostbite
@@ -6518,6 +7331,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:convert_to_frostbite";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_entity_born
@@ -6526,6 +7340,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_entity_spawned
@@ -6534,6 +7349,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_start_riding_zombie_horse. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_on_start_riding_zombie_horse
@@ -6542,6 +7358,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_start_riding_zombie_horse";
     }
 
+    /** Registry: Event minecraft:on_stop_riding_zombie_horse. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_on_stop_riding_zombie_horse
@@ -6550,6 +7367,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_stop_riding_zombie_horse";
     }
 
+    /** Registry: Event minecraft:spawn_as_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_spawn_as_rider
@@ -6558,6 +7376,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_as_rider";
     }
 
+    /** Registry: Event minecraft:start_transforming_into_drowned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_start_transforming_into_drowned
@@ -6566,6 +7385,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_transforming_into_drowned";
     }
 
+    /** Registry: Event minecraft:start_transforming_into_frostbite. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_start_transforming_into_frostbite
@@ -6574,6 +7394,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:start_transforming_into_frostbite";
     }
 
+    /** Registry: Event minecraft:stop_transforming. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie. Check Education version support. */
     //% group="Zombie"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_zombie_minecraft_stop_transforming
@@ -6582,6 +7403,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:stop_transforming";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_entity_born
@@ -6590,6 +7412,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_entity_spawned
@@ -6598,6 +7421,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:horse_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_horse_saddled
@@ -6606,6 +7430,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:horse_saddled";
     }
 
+    /** Registry: Event minecraft:horse_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_horse_unsaddled
@@ -6614,6 +7439,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:horse_unsaddled";
     }
 
+    /** Registry: Event minecraft:hostile_dismounted. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_hostile_dismounted
@@ -6622,6 +7448,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:hostile_dismounted";
     }
 
+    /** Registry: Event minecraft:hostile_mounted. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_hostile_mounted
@@ -6630,6 +7457,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:hostile_mounted";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_on_tame
@@ -6638,6 +7466,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_spawn_adult
@@ -6646,6 +7475,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult";
     }
 
+    /** Registry: Event minecraft:spawn_adult_with_rider. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_spawn_adult_with_rider
@@ -6654,6 +7484,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_adult_with_rider";
     }
 
+    /** Registry: Event minecraft:spawn_tame_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_spawn_tame_adult
@@ -6662,6 +7493,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame_adult";
     }
 
+    /** Registry: Event minecraft:upgrade_to_1_21_130. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_horse. Check Education version support. */
     //% group="Zombie Horse"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_zombie_horse_minecraft_upgrade_to_1_21_130
@@ -6670,6 +7502,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:upgrade_to_1_21_130";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_become_angry
@@ -6678,6 +7511,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_entity_spawned
@@ -6686,6 +7520,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:on_armor_equip. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_armor_equip
@@ -6694,6 +7529,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_armor_equip";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_calm
@@ -6702,6 +7538,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:on_drowned_dismount. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_drowned_dismount
@@ -6710,6 +7547,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_drowned_dismount";
     }
 
+    /** Registry: Event minecraft:on_drowned_mount. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_drowned_mount
@@ -6718,6 +7556,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_drowned_mount";
     }
 
+    /** Registry: Event minecraft:on_player_dismount. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_player_dismount
@@ -6726,6 +7565,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_player_dismount";
     }
 
+    /** Registry: Event minecraft:on_player_mount. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_player_mount
@@ -6734,6 +7574,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_player_mount";
     }
 
+    /** Registry: Event minecraft:on_saddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_saddled
@@ -6742,6 +7583,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_saddled";
     }
 
+    /** Registry: Event minecraft:on_saddled_in_water. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=81
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_saddled_in_water
@@ -6750,6 +7592,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_saddled_in_water";
     }
 
+    /** Registry: Event minecraft:on_saddled_out_of_water. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=80
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_saddled_out_of_water
@@ -6758,6 +7601,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_saddled_out_of_water";
     }
 
+    /** Registry: Event minecraft:on_stop_tempting. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=79
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_stop_tempting
@@ -6766,6 +7610,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_stop_tempting";
     }
 
+    /** Registry: Event minecraft:on_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=78
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_tame
@@ -6774,6 +7619,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_tame";
     }
 
+    /** Registry: Event minecraft:on_unleashed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=77
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_unleashed
@@ -6782,6 +7628,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unleashed";
     }
 
+    /** Registry: Event minecraft:on_unsaddled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=76
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_on_unsaddled
@@ -6790,6 +7637,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_unsaddled";
     }
 
+    /** Registry: Event minecraft:spawn_tame. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=75
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_spawn_tame
@@ -6798,6 +7646,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_tame";
     }
 
+    /** Registry: Event minecraft:spawn_wild. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=74
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_spawn_wild
@@ -6806,6 +7655,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_wild";
     }
 
+    /** Registry: Event minecraft:switch_to_ai_controlled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=73
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_switch_to_ai_controlled
@@ -6814,6 +7664,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_ai_controlled";
     }
 
+    /** Registry: Event minecraft:switch_to_player_controlled. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_nautilus. Check Education version support. */
     //% group="Zombie Nautilus"
     //% weight=72
     //% blockId=mcfunction_entity_event_minecraft_zombie_nautilus_minecraft_switch_to_player_controlled
@@ -6822,6 +7673,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:switch_to_player_controlled";
     }
 
+    /** Registry: Event minecraft:as_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_minecraft_as_baby
@@ -6830,6 +7682,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby";
     }
 
+    /** Registry: Event minecraft:become_angry. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_minecraft_become_angry
@@ -6838,6 +7691,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_angry";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_minecraft_entity_born
@@ -6846,6 +7700,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_minecraft_entity_spawned
@@ -6854,6 +7709,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_transformed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_minecraft_entity_transformed
@@ -6862,6 +7718,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_transformed";
     }
 
+    /** Registry: Event minecraft:on_calm. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_minecraft_on_calm
@@ -6870,6 +7727,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:on_calm";
     }
 
+    /** Registry: Event minecraft:spawn_as_strider_jockey. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_minecraft_spawn_as_strider_jockey
@@ -6878,6 +7736,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_as_strider_jockey";
     }
 
+    /** Registry: Event spawn_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_spawn_adult
@@ -6886,6 +7745,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_adult";
     }
 
+    /** Registry: Event spawn_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_pigman. Check Education version support. */
     //% group="Zombie Pigman"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_zombie_pigman_spawn_baby
@@ -6894,6 +7754,7 @@ namespace MCFunctionEntityEventLibrary {
         return "spawn_baby";
     }
 
+    /** Registry: Event from_village. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
     //% group="Zombie Villager"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_from_village
@@ -6902,6 +7763,7 @@ namespace MCFunctionEntityEventLibrary {
         return "from_village";
     }
 
+    /** Registry: Event minecraft:become_cleric. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
     //% group="Zombie Villager"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_minecraft_become_cleric
@@ -6910,6 +7772,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_cleric";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
     //% group="Zombie Villager"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_minecraft_entity_spawned
@@ -6918,6 +7781,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_transformed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
     //% group="Zombie Villager"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_minecraft_entity_transformed
@@ -6926,6 +7790,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_transformed";
     }
 
+    /** Registry: Event villager_converted. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager. Check Education version support. */
     //% group="Zombie Villager"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_villager_converted
@@ -6934,6 +7799,7 @@ namespace MCFunctionEntityEventLibrary {
         return "villager_converted";
     }
 
+    /** Registry: Event from_village. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=90
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_from_village
@@ -6942,6 +7808,7 @@ namespace MCFunctionEntityEventLibrary {
         return "from_village";
     }
 
+    /** Registry: Event minecraft:add_biome_and_skin. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=89
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_minecraft_add_biome_and_skin
@@ -6950,6 +7817,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:add_biome_and_skin";
     }
 
+    /** Registry: Event minecraft:as_baby. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=88
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_minecraft_as_baby
@@ -6958,6 +7826,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:as_baby";
     }
 
+    /** Registry: Event minecraft:become_cleric. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=87
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_minecraft_become_cleric
@@ -6966,6 +7835,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:become_cleric";
     }
 
+    /** Registry: Event minecraft:entity_born. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=86
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_minecraft_entity_born
@@ -6974,6 +7844,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_born";
     }
 
+    /** Registry: Event minecraft:entity_spawned. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=85
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_minecraft_entity_spawned
@@ -6982,6 +7853,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_spawned";
     }
 
+    /** Registry: Event minecraft:entity_transformed. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=84
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_minecraft_entity_transformed
@@ -6990,6 +7862,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:entity_transformed";
     }
 
+    /** Registry: Event minecraft:spawn_skilled_adult. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=83
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_minecraft_spawn_skilled_adult
@@ -6998,6 +7871,7 @@ namespace MCFunctionEntityEventLibrary {
         return "minecraft:spawn_skilled_adult";
     }
 
+    /** Registry: Event villager_converted. Event ID for EVENT ENTITY. Owner in behavior metadata: minecraft:zombie_villager_v2. Check Education version support. */
     //% group="Zombie Villager V2"
     //% weight=82
     //% blockId=mcfunction_entity_event_minecraft_zombie_villager_v2_villager_converted

@@ -2,6 +2,7 @@
  * Source: registry/source/bedrock/gamerules.json
  * Generator: tools/generate_registry.ps1 */
 namespace MCFunctionGameruleLibrary {
+    /** Registry: Game rule commandblockoutput. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_commandblockoutput
     //% block="gamerule commandblockoutput"
@@ -9,6 +10,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("commandblockoutput");
     }
 
+    /** Registry: Game rule commandblocksenabled. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_commandblocksenabled
     //% block="gamerule commandblocksenabled"
@@ -16,6 +18,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("commandblocksenabled");
     }
 
+    /** Registry: Game rule dodaylightcycle. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_dodaylightcycle
     //% block="gamerule dodaylightcycle"
@@ -23,6 +26,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("dodaylightcycle");
     }
 
+    /** Registry: Game rule doentitydrops. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_doentitydrops
     //% block="gamerule doentitydrops"
@@ -30,6 +34,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("doentitydrops");
     }
 
+    /** Registry: Game rule dofiretick. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_dofiretick
     //% block="gamerule dofiretick"
@@ -37,6 +42,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("dofiretick");
     }
 
+    /** Registry: Game rule doimmediaterespawn. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_doimmediaterespawn
     //% block="gamerule doimmediaterespawn"
@@ -44,6 +50,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("doimmediaterespawn");
     }
 
+    /** Registry: Game rule doinsomnia. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_doinsomnia
     //% block="gamerule doinsomnia"
@@ -51,6 +58,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("doinsomnia");
     }
 
+    /** Registry: Game rule dolimitedcrafting. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_dolimitedcrafting
     //% block="gamerule dolimitedcrafting"
@@ -58,6 +66,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("dolimitedcrafting");
     }
 
+    /** Registry: Game rule domobloot. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_domobloot
     //% block="gamerule domobloot"
@@ -65,6 +74,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("domobloot");
     }
 
+    /** Registry: Game rule domobspawning. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_domobspawning
     //% block="gamerule domobspawning"
@@ -72,6 +82,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("domobspawning");
     }
 
+    /** Registry: Game rule dotiledrops. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_dotiledrops
     //% block="gamerule dotiledrops"
@@ -79,6 +90,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("dotiledrops");
     }
 
+    /** Registry: Game rule doweathercycle. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_doweathercycle
     //% block="gamerule doweathercycle"
@@ -86,6 +98,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("doweathercycle");
     }
 
+    /** Registry: Game rule drowningdamage. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_drowningdamage
     //% block="gamerule drowningdamage"
@@ -93,6 +106,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("drowningdamage");
     }
 
+    /** Registry: Game rule falldamage. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_falldamage
     //% block="gamerule falldamage"
@@ -100,6 +114,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("falldamage");
     }
 
+    /** Registry: Game rule firedamage. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_firedamage
     //% block="gamerule firedamage"
@@ -107,6 +122,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("firedamage");
     }
 
+    /** Registry: Game rule freezedamage. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_freezedamage
     //% block="gamerule freezedamage"
@@ -114,6 +130,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("freezedamage");
     }
 
+    /** Registry: Game rule functioncommandlimit. Rule ID for GAMERULE. Integer ≥ 0 ≤ 10000. Check Education version support. */
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_functioncommandlimit
     //% block="gamerule functioncommandlimit"
@@ -121,6 +138,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("functioncommandlimit");
     }
 
+    /** Registry: Game rule keepinventory. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_keepinventory
     //% block="gamerule keepinventory"
@@ -128,6 +146,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("keepinventory");
     }
 
+    /** Registry: Game rule maxcommandchainlength. Rule ID for GAMERULE. Integer. Check Education version support. */
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_maxcommandchainlength
     //% block="gamerule maxcommandchainlength"
@@ -135,6 +154,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("maxcommandchainlength");
     }
 
+    /** Registry: Game rule mobgriefing. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_mobgriefing
     //% block="gamerule mobgriefing"
@@ -142,6 +162,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("mobgriefing");
     }
 
+    /** Registry: Game rule naturalregeneration. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_naturalregeneration
     //% block="gamerule naturalregeneration"
@@ -149,6 +170,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("naturalregeneration");
     }
 
+    /** Registry: Game rule playerssleepingpercentage. Rule ID for GAMERULE. Integer. Check Education version support. */
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_playerssleepingpercentage
     //% block="gamerule playerssleepingpercentage"
@@ -156,6 +178,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("playerssleepingpercentage");
     }
 
+    /** Registry: Game rule playerwaypoints. Rule ID for GAMERULE. Allowed values: everyone, off. Check Education version support. */
     //% group="Enum"
     //% blockId=mcfunction_gamerule_registry_playerwaypoints
     //% block="gamerule playerwaypoints"
@@ -163,6 +186,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("playerwaypoints");
     }
 
+    /** Registry: Game rule projectilescanbreakblocks. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_projectilescanbreakblocks
     //% block="gamerule projectilescanbreakblocks"
@@ -170,6 +194,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("projectilescanbreakblocks");
     }
 
+    /** Registry: Game rule pvp. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_pvp
     //% block="gamerule pvp"
@@ -177,6 +202,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("pvp");
     }
 
+    /** Registry: Game rule randomtickspeed. Rule ID for GAMERULE. Integer ≥ 0 ≤ 4096. Check Education version support. */
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_randomtickspeed
     //% block="gamerule randomtickspeed"
@@ -184,6 +210,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("randomtickspeed");
     }
 
+    /** Registry: Game rule recipesunlock. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_recipesunlock
     //% block="gamerule recipesunlock"
@@ -191,6 +218,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("recipesunlock");
     }
 
+    /** Registry: Game rule respawnblocksexplode. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_respawnblocksexplode
     //% block="gamerule respawnblocksexplode"
@@ -198,6 +226,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("respawnblocksexplode");
     }
 
+    /** Registry: Game rule sendcommandfeedback. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_sendcommandfeedback
     //% block="gamerule sendcommandfeedback"
@@ -205,6 +234,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("sendcommandfeedback");
     }
 
+    /** Registry: Game rule showbordereffect. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showbordereffect
     //% block="gamerule showbordereffect"
@@ -212,6 +242,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("showbordereffect");
     }
 
+    /** Registry: Game rule showcoordinates. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showcoordinates
     //% block="gamerule showcoordinates"
@@ -219,6 +250,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("showcoordinates");
     }
 
+    /** Registry: Game rule showdaysplayed. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showdaysplayed
     //% block="gamerule showdaysplayed"
@@ -226,6 +258,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("showdaysplayed");
     }
 
+    /** Registry: Game rule showdeathmessages. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showdeathmessages
     //% block="gamerule showdeathmessages"
@@ -233,6 +266,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("showdeathmessages");
     }
 
+    /** Registry: Game rule showrecipemessages. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showrecipemessages
     //% block="gamerule showrecipemessages"
@@ -240,6 +274,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("showrecipemessages");
     }
 
+    /** Registry: Game rule showtags. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_showtags
     //% block="gamerule showtags"
@@ -247,6 +282,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("showtags");
     }
 
+    /** Registry: Game rule spawnradius. Rule ID for GAMERULE. Integer ≥ 0 ≤ 128. Check Education version support. */
     //% group="Integer"
     //% blockId=mcfunction_gamerule_registry_spawnradius
     //% block="gamerule spawnradius"
@@ -254,6 +290,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("spawnradius");
     }
 
+    /** Registry: Game rule tntexplodes. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_tntexplodes
     //% block="gamerule tntexplodes"
@@ -261,6 +298,7 @@ namespace MCFunctionGameruleLibrary {
         return new GameRuleRef("tntexplodes");
     }
 
+    /** Registry: Game rule tntexplosiondropdecay. Rule ID for GAMERULE. Value: true or false. Check Education version support. */
     //% group="Boolean"
     //% blockId=mcfunction_gamerule_registry_tntexplosiondropdecay
     //% block="gamerule tntexplosiondropdecay"
