@@ -109,7 +109,7 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
                     shadowsByKey.set(key, shadowIds);
                     if (!hidden && !file.endsWith('.generated.ts') && localizedGroups.has(groupName || pathParts[0]))
                         requiredLabels.add(key);
-                    if (!hidden && (koreanToolboxes.has(drawer) || subcategoryName === "EXECUTE Single Block")) koreanToolboxLabels.add(key);
+                    if (!hidden && (koreanToolboxes.has(drawer) || (subcategoryName === "EXECUTE" && groupName === "Single Block"))) koreanToolboxLabels.add(key);
                 }
             }
             if (!hidden && !file.endsWith('.generated.ts') && blockLabels.has(key) &&

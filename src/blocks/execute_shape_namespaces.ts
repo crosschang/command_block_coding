@@ -85,7 +85,7 @@ namespace ExecuteC {
     }
 
     /** Combines execution context, conditions and RUN commands inside a C-shaped block. Put conditions before RUN. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
+    //% subcategory="EXECUTE" blockNamespace=Command
     //% group="C-shaped" weight=150
     //% blockId=mcfunction_execute_c_root
     //% block="EXECUTE (C-shaped)"
@@ -127,8 +127,8 @@ namespace ExecuteC {
     }
 
     /** Changes the executing entity without changing the execution position. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Execution conditions" weight=145
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=145
     //% blockId=mcfunction_execute_c_as
     //% block="as entity $target"
     //% target.shadow="mcfunction_target_selector"
@@ -136,8 +136,8 @@ namespace ExecuteC {
         append(Command.executeAs(target, Command.executeEnd()));
     }
     /** Uses the target entity's position, rotation and dimension without changing the executor. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Execution conditions" weight=144
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=144
     //% blockId=mcfunction_execute_c_at
     //% block="at entity $target"
     //% target.shadow="mcfunction_target_selector"
@@ -145,16 +145,16 @@ namespace ExecuteC {
         append(Command.executeAt(target, Command.executeEnd()));
     }
     /** Changes the dimension in which subsequent EXECUTE clauses and RUN are evaluated. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Execution conditions" weight=143
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=143
     //% blockId=mcfunction_execute_c_in
     //% block="in dimension $dimension"
     export function inDimension(dimension: Command.ExecuteDimensionChoice): void {
         append(Command.executeIn(dimension, Command.executeEnd()));
     }
     /** Changes the execution position used by later conditions and commands. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Position and rotation" weight=142
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=142
     //% blockId=mcfunction_execute_c_positioned
     //% block="positioned $position"
     //% position.shadow="mcfunction_position_absolute"
@@ -162,16 +162,16 @@ namespace ExecuteC {
         append(Command.executePositioned(position, Command.executeEnd()));
     }
     /** Changes the execution rotation without teleporting the executor. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Position and rotation" weight=141
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=141
     //% blockId=mcfunction_execute_c_rotated
     //% block="rotated $rotation"
     export function rotated(rotation: MCFunctionRotationFields.RotationValue): void {
         append(Command.executeRotated(rotation, Command.executeEnd()));
     }
     /** Changes the execution direction to face the specified position. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Position and rotation" weight=140
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=140
     //% blockId=mcfunction_execute_c_facing_position
     //% block="facing position $position"
     //% position.shadow="mcfunction_position_absolute"
@@ -179,8 +179,8 @@ namespace ExecuteC {
         append(Command.executeFacingPosition(position, Command.executeEnd()));
     }
     /** Turns the execution direction toward the selected entity's feet or eyes. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Position and rotation" weight=139
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=139
     //% blockId=mcfunction_execute_c_facing_entity
     //% block="facing entity $target anchor $anchor"
     //% target.shadow="mcfunction_target_selector"
@@ -189,8 +189,8 @@ namespace ExecuteC {
         append(Command.executeFacingEntity(target, anchor, Command.executeEnd()));
     }
     /** Rounds down the selected execution-position axes to block coordinates. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Position and rotation" weight=138
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=138
     //% blockId=mcfunction_execute_c_align
     //% block="align axes $axes"
     //% axes.shadow="text" axes.defl="xyz"
@@ -198,16 +198,16 @@ namespace ExecuteC {
         append(Command.executeAlign(axes, Command.executeEnd()));
     }
     /** Chooses feet or eyes as the anchor for local execution coordinates. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Position and rotation" weight=137
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=137
     //% blockId=mcfunction_execute_c_anchored
     //% block="anchored $anchor"
     export function anchored(anchor: Command.ExecuteAnchorChoice): void {
         append(Command.executeAnchored(anchor, Command.executeEnd()));
     }
     /** Adds an if or unless condition based on whether matching entities exist. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Execution conditions" weight=136
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=136
     //% blockId=mcfunction_execute_c_if_entity
     //% block="$mode entity $target"
     //% target.shadow="mcfunction_target_selector"
@@ -216,8 +216,8 @@ namespace ExecuteC {
         append(Command.executeIfEntity(mode, target, Command.executeEnd()));
     }
     /** Adds a condition checking a specific block at the selected position. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Execution conditions" weight=135
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=135
     //% blockId=mcfunction_execute_c_if_block
     //% block="$mode block at $position block $block"
     //% position.shadow="mcfunction_position_absolute"
@@ -227,8 +227,8 @@ namespace ExecuteC {
         append(Command.executeIfBlock(mode, position, block, Command.executeEnd()));
     }
     /** Adds a condition comparing two block regions. The scan mode controls which blocks are compared. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Execution conditions" weight=134
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=134
     //% blockId=mcfunction_execute_c_if_blocks
     //% block="$mode blocks from $begin to $end destination $dest scan $scan"
     export function ifBlocks(mode: Command.ExecutePolarity,
@@ -237,8 +237,8 @@ namespace ExecuteC {
         append(Command.executeIfBlocks(mode, begin, end, dest, scan, Command.executeEnd()));
     }
     /** Adds a condition testing a score against a numeric range. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Execution conditions" weight=133
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=133
     //% blockId=mcfunction_execute_c_if_score
     //% block="$mode score target $target objective $objective matches $range"
     //% target.shadow="mcfunction_target_selector"
@@ -248,8 +248,8 @@ namespace ExecuteC {
         append(Command.executeIfScore(mode, target, objective, range, Command.executeEnd()));
     }
     /** Adds a condition comparing scores from two targets or objectives. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Execution conditions" weight=132
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=132
     //% blockId=mcfunction_execute_c_if_score_compare
     //% block="$mode score target $target objective $objective $comparison source $source source objective $sourceObjective"
     //% target.shadow="mcfunction_target_selector"
@@ -264,8 +264,8 @@ namespace ExecuteC {
             source, sourceObjective, Command.executeEnd()));
     }
     /** Inserts a compatible single-block clause into the C-shaped EXECUTE sequence. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="Single-block clauses" weight=129
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=129
     //% blockId=mcfunction_execute_c_clause
     //% block="use single-block clause $value"
     //% value.shadow="mcfunction_execute_end"
@@ -274,8 +274,8 @@ namespace ExecuteC {
     }
 
     /** Contains commands to run after all preceding EXECUTE clauses are satisfied. */
-    //% subcategory="EXECUTE C-shaped" blockNamespace=Command
-    //% group="RUN" weight=160
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="C-shaped" weight=128
     //% blockId=mcfunction_execute_c_run_container
     //% block="RUN (C-shaped)"
     //% handlerStatement=1
@@ -311,8 +311,8 @@ namespace ExecuteC {
 //% groups='["Run", "Build", "AIMASSIST", "CAMERA", "CAMERASHAKE", "CLEAR", "CLONE", "CONTROLSCHEME", "DAMAGE", "DIALOGUE", "DIFFICULTY", "EFFECT", "ENCHANT", "EVENT", "EXECUTE", "FILL", "FOG", "FUNCTION", "GAMEMODE", "GAMERULE", "GIVE", "HUD", "INPUTPERMISSION", "KILL", "LOCATE", "LOOT", "ME", "MOBEVENT", "MUSIC", "PARTICLE", "PLACE", "PLAYANIMATION", "RAW COMMAND", "RECIPE", "RIDE", "SAY", "SCOREBOARD", "SCRIPTEVENT", "SETBLOCK", "SETWORLDSPAWN", "SOUND", "SPAWNPOINT", "SPREADPLAYERS", "STRUCTURE", "SUMMON", "TAG", "TELEPORT", "TELL", "TIME", "WEATHER", "XP"]'
 namespace ExecuteOne {
     /** Combines a connected clause chain with a RUN action to execute a command in the chosen context. */
-    //% subcategory="EXECUTE Single Block" blockNamespace=Command
-    //% group="Run" weight=140
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="Single Block" weight=140
     //% blockId=mcfunction_execute_one_execute
     //% block="EXECUTE clauses $clauses RUN $run"
     //% clauses.shadow="mcfunction_execute_end"
@@ -323,8 +323,8 @@ namespace ExecuteOne {
         Command.execute(clauses, run);
     }
     /** Runs a command value using a connected chain of EXECUTE clauses. */
-    //% subcategory="EXECUTE Single Block" blockNamespace=Command
-    //% group="Build" weight=139
+    //% subcategory="EXECUTE" blockNamespace=Command
+    //% group="Single Block" weight=139
     //% blockId=mcfunction_execute_one_command
     //% block="EXECUTE command clauses $clauses RUN $run"
     //% clauses.shadow="mcfunction_execute_end"

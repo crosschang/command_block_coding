@@ -17,8 +17,7 @@ const plan=[
     ['Scoreboard Tags and Queries','스코어보드·태그·조회','スコアボード・タグ・照会',20,'SCOREBOARD TAG TESTFOR LIST'],
     ['Functions and Automation Commands','함수·자동화','関数・自動化',22,'FUNCTION SCHEDULE SCRIPT SCRIPTEVENT GAMETEST'],
     ['Server and Administration Commands','서버·관리','サーバー・管理',7,'KICK|OP / DEOP|PERMISSION|SETMAXPLAYERS|WSSERVER|PACKSTACK|RELOAD'],
-    ['EXECUTE C-shaped','EXECUTE C자형','EXECUTE C字型',17],
-    ['EXECUTE Single Block','EXECUTE 원블록','EXECUTE 単一ブロック',86],
+    ['EXECUTE','EXECUTE','EXECUTE',103],
     ['Education Commands','교육용 명령','Education コマンド',31]
 ];
 const ns=b=>(b.attributes.blockNamespace||b.namespace).split('.')[0];
@@ -43,14 +42,24 @@ function verifyPxtApis(apis) {
         if(allowed)assert.deepEqual(new Set(blocks.map(b=>b.attributes.group)),new Set(allowed),name);
         for(const b of blocks)assert(apis.byQName.Command.attributes.groups.includes(b.attributes.group),b.qName+' missing group heading');
     }
+    const execute=commands.filter(b=>b.attributes.subcategory==='EXECUTE');
+    assert.equal(execute.filter(b=>b.attributes.group==='C-shaped').length,17);
+    assert.equal(execute.filter(b=>b.attributes.group==='Single Block').length,86);
+    assert.deepEqual(new Set(execute.map(b=>b.attributes.group)),new Set(['C-shaped','Single Block']));
+    assert(apis.byQName.Command.attributes.groups.indexOf('C-shaped')<apis.byQName.Command.attributes.groups.indexOf('Single Block'));
+    for(const shape of ['C-shaped','Single Block']){
+        const blocks=execute.filter(b=>b.attributes.group===shape).sort((a,b)=>b.attributes.weight-a.attributes.weight);
+        assert.equal(blocks[0].qName,shape==='C-shaped'?'ExecuteC.execute':'ExecuteOne.execute');
+        if(shape==='C-shaped')assert.equal(blocks.at(-1).qName,'ExecuteC.runC');
+    }
     const by=new Map(commands.map(b=>[b.qName,b]));
     for(const [qName,category] of [
         ['Command.give','Inventory and Item Commands'],
         ['Command.setblock','Building and Exploration Commands'],
-        ['ExecuteC.execute','EXECUTE C-shaped'],
-        ['ExecuteOne.execute','EXECUTE Single Block'],
-        ['ExecuteOne.command','EXECUTE Single Block'],
-        ['MCFunctionExecuteRun.say','EXECUTE Single Block'],
+        ['ExecuteC.execute','EXECUTE'],
+        ['ExecuteOne.execute','EXECUTE'],
+        ['ExecuteOne.command','EXECUTE'],
+        ['MCFunctionExecuteRun.say','EXECUTE'],
         ['Command.worldBuilder','Education Commands'],
         ['MCFunctionFields.ownAgent','Education Commands']
     ]) {
@@ -62,12 +71,14 @@ function verifyPxtApis(apis) {
         const locale=JSON.parse(fs.readFileSync(path.join(root,'_locales',lang,'command_block_coding-strings.json'),'utf8'));
         global.pxt.Util.setUserLanguage(lang);
         global.pxt.Util.copySubcategoryStrings(locale);
+        assert.equal(global.pxt.Util.rlf('{id:group}C-shaped'),locale['{id:group}C-shaped']);
+        assert.equal(global.pxt.Util.rlf('{id:group}Single Block'),lang==='ko'?'원블록':'単一ブロック');
         for(const c of plan){
             assert.equal(locale['{id:subcategory}'+c[0]],c[i]);
             assert.equal(global.pxt.Util.rlf('{id:subcategory}'+c[0]),c[i]);
         }
     }
     global.pxt.Util.setUserLanguage('en');
-    console.log('PASS actual PXT toolbox: 400 command blocks, one parent, 14 children, 2 direct tools, max 86, KO/JA labels and group headings.');
+    console.log('PASS actual PXT toolbox: 400 command blocks, one parent, 13 children, 2 direct tools, max 103, EXECUTE C-shaped 17 / Single Block 86, KO/JA labels and group headings.');
 }
 module.exports={verifyPxtApis};

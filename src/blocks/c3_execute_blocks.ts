@@ -89,8 +89,8 @@ namespace Command {
         executeC3ThroughRuntime(cmd);
     }
     /** Ends the chain of EXECUTE conditions and context changes. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=124
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=124
     //% blockId=mcfunction_execute_end
     //% blockNamespace=Command
     //% block="no more execute clauses"
@@ -99,8 +99,8 @@ namespace Command {
         return new ExecuteClauseValue({kind:k},next);
     }
     /** Adds an if or unless condition based on whether matching entities exist. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=123
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=123
     //% blockId=mcfunction_execute_if_entity
     //% blockNamespace=Command
     //% block="$mode entity $target next $next"
@@ -121,8 +121,8 @@ namespace Command {
         RotatedAs = 1
     }
     /** Copies either the position or the rotation of a selected entity, as chosen by the mode. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=124
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=124
     //% blockId=mcfunction_execute_as_context_compact
     //% blockNamespace=Command
     //% block="$mode entity $target next $next"
@@ -138,8 +138,8 @@ namespace Command {
         return v;
     }
     /** Adds a condition checking a specific block at the selected position. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=122
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=122
     //% blockId=mcfunction_execute_if_block
     //% blockNamespace=Command
     //% block="$mode block at $position block $block next $next"
@@ -157,8 +157,8 @@ namespace Command {
         return v;
     }
     /** Adds a condition comparing two block regions. The scan mode controls which blocks are compared. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=121
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=121
     //% blockId=mcfunction_execute_if_blocks
     //% blockNamespace=Command
     //% block="$mode blocks from $begin to $end destination $dest mode $scan next $next"
@@ -177,8 +177,8 @@ namespace Command {
         return v;
     }
     /** Adds a condition matching both the block identifier and the specified states at a position. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=121
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=121
     //% blockId=mcfunction_execute_if_block_states
     //% blockNamespace=Command
     //% block="$mode block at $position block $block states $states next $next"
@@ -210,8 +210,8 @@ namespace Command {
         FacingPosition = 1
     }
     /** Uses as to change the executor, or at to use the target's position, rotation and dimension. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=124
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=124
     //% blockId=mcfunction_execute_target_context_compact
     //% blockNamespace=Command
     //% block="$mode entity $target next $next"
@@ -228,8 +228,8 @@ namespace Command {
         return v;
     }
     /** Uses positioned to change the execution position, or facing to change the facing toward a position. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=123
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=123
     //% blockId=mcfunction_execute_position_context_compact
     //% blockNamespace=Command
     //% block="$mode $position next $next"
@@ -283,8 +283,8 @@ namespace Command {
         v.clause.position=position ? position.position : undefined; return v;
     }
     /** Changes the dimension in which subsequent EXECUTE clauses and RUN are evaluated. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=117
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=117
     //% blockId=mcfunction_execute_in
     //% blockNamespace=Command
     //% block="in $dimension next $next"
@@ -294,8 +294,8 @@ namespace Command {
         v.clause.dimension=<MCFunctionAST.ExecuteDimension><number>dimension; return v;
     }
     /** Changes the execution rotation without teleporting the executor. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=116
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=116
     //% blockId=mcfunction_execute_rotated
     //% blockNamespace=Command
     //% block="rotated $rotation next $next"
@@ -317,8 +317,8 @@ namespace Command {
         return v;
     }
     /** Turns the execution direction toward the selected entity's feet or eyes. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=114
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=114
     //% blockId=mcfunction_execute_facing_entity
     //% blockNamespace=Command
     //% block="facing entity $target anchor $anchor next $next"
@@ -335,8 +335,8 @@ namespace Command {
         return v;
     }
     /** Rounds down the selected execution-position axes to block coordinates. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=113
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=113
     //% blockId=mcfunction_execute_align
     //% blockNamespace=Command
     //% block="align axes $axes next $next"
@@ -346,8 +346,8 @@ namespace Command {
         let v=clause(MCFunctionAST.ExecuteClauseKind.Align,next); v.clause.axes=axes; return v;
     }
     /** Chooses feet or eyes as the anchor for local execution coordinates. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=113
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=113
     //% blockId=mcfunction_execute_anchored
     //% blockNamespace=Command
     //% block="anchored $anchor next $next"
@@ -358,8 +358,8 @@ namespace Command {
         return v;
     }
     /** Adds a condition testing a score against a numeric range. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=112
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=112
     //% blockId=mcfunction_execute_if_score
     //% blockNamespace=Command
     //% block="$mode score target $target objective $objective matches $range next $next"
@@ -388,8 +388,8 @@ namespace Command {
         GreaterOrEqual = 4
     }
     /** Adds a condition comparing scores from two targets or objectives. */
-    //% subcategory="EXECUTE Single Block"
-    //% group="EXECUTE" weight=112
+    //% subcategory="EXECUTE"
+    //% group="Single Block" weight=112
     //% blockId=mcfunction_execute_if_score_compare
     //% blockNamespace=Command
     //% block="$mode score target $target objective $objective comparator $operation source $source objective $sourceObjective next $next"
