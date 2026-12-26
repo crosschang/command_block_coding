@@ -18,7 +18,7 @@ const localizedGroups = new Set([
     'STRUCTURE', 'WEATHER'
 ]);
 const requiredLabels = new Set(['ResourceFiles.previewLiveDialogue|block']);
-const koreanToolboxes = new Set(['ExecuteOne', 'LanguageFile', 'DialogueOne']);
+const koreanToolboxes = new Set(['ExecuteOne', 'LanguageFile', 'DialogueOne', 'DialogueC']);
 const blockKeyById = new Map();
 const shadowsByKey = new Map();
 const koreanToolboxLabels = new Set([

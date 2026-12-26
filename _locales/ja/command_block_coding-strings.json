@@ -1,6 +1,5 @@
 {
     "{id:category}BLOCK ID": "ブロック ID",
-    "{id:category}DIALOGUE C-shaped blocks": "DIALOGUE C 字型ブロック",
     "{id:category}DIALOGUE single block": "DIALOGUE 単一ブロック",
     "{id:category}DIALOGUE PREVIEW": "会話プレビュー",
     "ResourceFiles|block": "会話プレビュー",
@@ -10,17 +9,13 @@
     "{id:category}ITEM ID": "アイテム ID",
     "{id:category}PREVIEW": "プレビュー",
     "{id:category}SELECTORS, COORDINATES AND ROTATION": "セレクター・座標・回転",
-    "{id:group}Buttons": "ボタン",
     "{id:group}C-shaped": "C 字型",
     "{id:group}Commands": "コマンド",
     "{id:group}Common Values": "共通の値",
     "{id:group}Diagnostics": "診断",
-    "{id:group}Events": "イベント",
-    "{id:group}Files": "ファイル",
     "{id:group}Queries": "取得",
     "{id:group}Registry": "レジストリ",
     "{id:group}MakeCode": "MakeCode",
-    "{id:group}Scenes": "シーン",
     "{id:group}Coordinates": "座標",
     "{id:group}Rotation": "回転",
     "{id:group}Selector Conditions": "セレクターの条件",
@@ -8656,5 +8651,6 @@
     "{id:subcategory}Server and Administration Commands": "サーバー・管理",
     "{id:subcategory}Education Commands": "Education コマンド",
     "{id:subcategory}EXECUTE": "EXECUTE",
-    "{id:group}Single Block": "単一ブロック"
+    "{id:group}Single Block": "単一ブロック",
+    "{id:category}DIALOGUE": "DIALOGUE"
 }

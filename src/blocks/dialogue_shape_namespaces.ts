@@ -1,14 +1,14 @@
-/** Dialogue categories separated by block shape, not by Scene/Button/Event.
+/** One DIALOGUE toolbox category, with C-shaped and single-block groups.
  * C-shaped: file / scene / button / OPEN / CLOSE (callback/handler blocks).
  * One-block: value reporters, fixed-slot alternatives and single statements.
  * All APIs delegate to preserved DialogueFile implementations; AST is unchanged.
  */
 
-//% color=#B97132 weight=85 icon="\uf086" block="DIALOGUE C-shaped blocks"
-//% groups='["Files","Scenes","Buttons","Events"]'
+//% color=#B97132 weight=85 icon="\uf086" block="DIALOGUE"
+//% groups='["C-shaped","Single Block"]'
 namespace DialogueC {
     /** Defines a dialogue JSON file with a file identifier, format version and contained scenes. */
-    //% group="Files"
+    //% group="C-shaped" weight=150
     //% blockId=mcresource_shape_c_file
     //% block="Dialogue JSON file $fileId format $formatVersion"
     //% fileId.shadow="text" fileId.defl="npc/intro"
@@ -20,7 +20,7 @@ namespace DialogueC {
     }
 
     /** Defines a dialogue scene with its identifier, NPC name, message and nested actions. */
-    //% group="Scenes"
+    //% group="C-shaped" weight=149
     //% blockId=mcresource_shape_c_scene
     //% block="SCENE (C-shaped) $sceneTag NPC name $npcName text $message"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
@@ -33,7 +33,7 @@ namespace DialogueC {
         DialogueFile.scene(sceneTag,npcName,message,handler);
     }
 
-    //% group="Buttons"
+    //% group="C-shaped" weight=148
     /** A scene can have up to six buttons. */
     //% blockId=mcresource_shape_c_button
     //% block="BUTTON (C-shaped) name $name"
@@ -45,7 +45,7 @@ namespace DialogueC {
     }
 
     /** Adds a transition to the specified dialogue scene. */
-    //% group="Buttons"
+    //% group="C-shaped" weight=147
     //% blockId=mcresource_shape_c_button_next_scene
     //% block="next scene $sceneTag"
     //% sceneTag.shadow="text" sceneTag.defl="next_scene"
@@ -54,7 +54,7 @@ namespace DialogueC {
     }
 
     /** Contains commands to run when the NPC dialogue opens. */
-    //% group="Events"
+    //% group="C-shaped" weight=146
     //% blockId=mcresource_shape_c_open_section
     //% block="OPEN (C-shaped) when NPC dialogue opens"
     //% handlerStatement=1
@@ -63,7 +63,7 @@ namespace DialogueC {
     }
 
     /** Contains commands to run when the NPC dialogue closes. */
-    //% group="Events"
+    //% group="C-shaped" weight=145
     //% blockId=mcresource_shape_c_close_section
     //% block="CLOSE (C-shaped) when NPC dialogue closes"
     //% handlerStatement=1
@@ -76,7 +76,7 @@ namespace DialogueC {
 //% groups='["Scenes","Buttons","Events","Commands"]'
         namespace DialogueOne {
     /** Defines a dialogue scene with its NPC name, message and up to six button choices. */
-    //% group="Scenes"
+    //% group="Single Block" blockNamespace=DialogueC weight=150
     //% blockId=mcresource_shape_one_scene_choices
     //% block="scene choices $sceneTag NPC name $npcName text $message | button 1 $choice1 || button 2 $choice2 | button 3 $choice3 | button 4 $choice4 | button 5 $choice5 | button 6 $choice6"
     //% expandableArgumentMode=enabled
@@ -98,7 +98,7 @@ namespace DialogueC {
     }
 
     /** Defines a scene with optional open and close actions and up to six buttons. */
-    //% group="Scenes"
+    //% group="Single Block" blockNamespace=DialogueC weight=151
     //% blockId=mcresource_shape_one_scene_typed
     //% block="SCENE $sceneTag NPC $npcName text $message | OPEN $open | CLOSE $close | BUTTON 1 $button1 || BUTTON 2 $button2 | BUTTON 3 $button3 | BUTTON 4 $button4 | BUTTON 5 $button5 | BUTTON 6 $button6"
     //% expandableArgumentMode=enabled
@@ -122,7 +122,7 @@ namespace DialogueC {
     }
 
     /** Creates a dialogue button with a displayed label and up to three command lines. */
-    //% group="Buttons"
+    //% group="Single Block" blockNamespace=DialogueC weight=147
     //% blockId=mcresource_shape_one_button_choice
     //% block="button choice name $name run $command || next command $command2 | next command $command3"
     //% expandableArgumentMode=enabled
@@ -137,7 +137,7 @@ namespace DialogueC {
     }
 
     /** Leaves the optional dialogue button unassigned. */
-    //% group="Buttons"
+    //% group="Single Block" blockNamespace=DialogueC weight=146
     //% blockId=mcresource_shape_one_button_none
     //% block="no BUTTON"
     export function none(): DialogueFile.ChoiceValue {
@@ -145,7 +145,7 @@ namespace DialogueC {
     }
 
     /** Creates the list of commands to execute when the scene opens. */
-    //% group="Events"
+    //% group="Single Block" blockNamespace=DialogueC weight=143
     //% blockId=mcresource_shape_one_open_slot
     //% block="OPEN || command 1 $line1 | command 2 $line2 | command 3 $line3 | command 4 $line4"
     //% expandableArgumentMode=enabled
@@ -160,7 +160,7 @@ namespace DialogueC {
     }
 
     /** Creates the list of commands to execute when the scene closes. */
-    //% group="Events"
+    //% group="Single Block" blockNamespace=DialogueC weight=142
     //% blockId=mcresource_shape_one_close_slot
     //% block="CLOSE || command 1 $line1 | command 2 $line2 | command 3 $line3 | command 4 $line4"
     //% expandableArgumentMode=enabled
@@ -175,7 +175,7 @@ namespace DialogueC {
     }
 
     /** Leaves the scene's open actions unassigned. */
-    //% group="Events"
+    //% group="Single Block" blockNamespace=DialogueC weight=141
     //% blockId=mcresource_shape_one_open_none
     //% block="no OPEN"
     export function openNone(): DialogueFile.OpenSlotValue {
@@ -183,7 +183,7 @@ namespace DialogueC {
     }
 
     /** Leaves the scene's close actions unassigned. */
-    //% group="Events"
+    //% group="Single Block" blockNamespace=DialogueC weight=140
     //% blockId=mcresource_shape_one_close_none
     //% block="no CLOSE"
     export function closeNone(): DialogueFile.CloseSlotValue {
@@ -191,7 +191,7 @@ namespace DialogueC {
     }
 
     /** Adds a raw command line to the current dialogue button. */
-    //% group="Commands"
+    //% group="Single Block" blockNamespace=DialogueC weight=105
     //% blockId=mcresource_shape_one_button_command
     //% block="button command $line"
     //% line.shadow="text" line.defl="give @initiator minecraft:gold_ingot"
@@ -200,7 +200,7 @@ namespace DialogueC {
     }
 
     /** Adds a raw command line to the current OPEN or CLOSE section. */
-    //% group="Commands"
+    //% group="Single Block" blockNamespace=DialogueC weight=104
     //% blockId=mcresource_shape_one_section_command
     //% block="scene OPEN / CLOSE command $line"
     //% line.shadow="text" line.defl="say hello"
@@ -209,7 +209,7 @@ namespace DialogueC {
     }
 
     /** Adds a raw command line that executes when the dialogue opens. */
-    //% group="Commands"
+    //% group="Single Block" blockNamespace=DialogueC weight=103
     //% blockId=mcresource_shape_one_on_open
     //% block="on open command $line"
     //% line.shadow="text" line.defl="say dialogue opened"
@@ -218,7 +218,7 @@ namespace DialogueC {
     }
 
     /** Adds a raw command line that executes when the dialogue closes. */
-    //% group="Commands"
+    //% group="Single Block" blockNamespace=DialogueC weight=102
     //% blockId=mcresource_shape_one_on_close
     //% block="on close command $line"
     //% line.shadow="text" line.defl="say dialogue closed"

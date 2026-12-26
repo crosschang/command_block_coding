@@ -476,3 +476,34 @@ JS→Blocks XML 변환(ExecuteC/ExecuteOne/Education 포함) PASS. 실게임 UI 
 그룹별 17/86개·그룹 표시 순서·KO/JA 문자열 검증, 전체 컴파일 및 대표 15개
 호출 JS→Blocks XML 변환 PASS. 실제 편집기 UI 및 스크롤·툴팁·실행 미검증.
 PXT 확장 버전 0.0.42와 행동팩 변경 없음.
+
+### 11.2 DIALOGUE 제작 카테고리 통합 (2026-12-26)
+
+사용자 승인에 따라 DIALOGUE C자형/원블록을 하나의 DIALOGUE 상위 카테고리
+안의 `C-shaped`(C자형)과 `Single Block`(원블록) 그룹으로 통합.
+기존 DialogueC의 도구상자 이름을 DIALOGUE로 변경하고 DialogueOne 표시
+블록에만 `blockNamespace=DialogueC`를 지정했다. 실제 DialogueC/DialogueOne
+함수 네임스페이스·블록 ID 및 숨은 DialogueFile/Scene/Button/Event 호환 API는
+유지했다. 공유 Resource AST, JSON 생성/검증, Dialogue Preview, RawText,
+COMMAND의 게임 내 DIALOGUE 명령과 EXECUTE는 변경하지 않았다.
+
+| 그룹 | 블록 수 | 배치 |
+| --- | ---: | --- |
+| C자형 | 6 | JSON 파일 정의, 장면, 버튼, 다음 장면, OPEN/CLOSE |
+| 원블록 | 19 | 장면 조립, 버튼, OPEN/CLOSE 및 문자열·AST RUN 명령 |
+
+기존 25개 블록을 모두 유지. 공통 JSON 파일 정의는 원래 속했던 C자형에
+두며 원블록으로 장면을 작성할 때도 사용할 수 있다. 두 그룹 내 표시 순서
+(weight)만 정리해 파일 정의·장면 조립을 위로 배치했다. 이전 Files/Scenes/
+Buttons/Events 그룹은 이제 사용하지 않아 해당 그룹 번역 키만 제거하고
+새 DIALOGUE 카테고리 키를 추가했다. 기존 API 본문·블록 입력·출력·도움말·
+기존 유효 locale 문구는 그대로다.
+
+검증: 전체 현지화 검사, Registry 라벨/도움말 동기화 검사, 공식 PXT
+13.2.21/Minecraft target 2.2.14 getBlocksInfo의 DIALOGUE 한 카테고리
+25개 및 그룹 6/19개, KO/JA 그룹 문자열, 기존 COMMAND/Registry 회귀 PASS.
+기존 대표 커맨드 15개 호출과 Dialogue C자형/원블록 혼합 fixture 컴파일,
+JS→Blocks XML에서 9개 대표 Dialogue 블록 ID 보존 PASS.
+실제 게임 내 UI, JS↔Blocks 편집기 왕복, JSON 생성·NPC 실행 및 라이브
+미리보기는 이번 변경 이후 미검증. 기존 CBX QA/UsedThis에서 확인할 것.
+PXT 확장 버전 0.0.42와 행동팩 변경 없음.

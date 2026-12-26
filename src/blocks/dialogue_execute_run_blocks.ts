@@ -4,7 +4,7 @@
  */
 namespace DialogueOne {
     /** Creates a named button using a typed command value from the RUN blocks. */
-    //% group="Buttons" weight=120
+    //% group="Single Block" blockNamespace=DialogueC weight=148
     //% blockId=mcresource_shape_one_button_execute_run
     //% block="button name $name RUN $action"
     //% name.shadow="mcresource_text_plain"
@@ -16,7 +16,7 @@ namespace DialogueOne {
             name ? name.text : undefined, action ? action.command : undefined));
     }
     /** Creates an open-action section using a typed RUN command value. */
-    //% group="Events" weight=119
+    //% group="Single Block" blockNamespace=DialogueC weight=145
     //% blockId=mcresource_shape_one_open_execute_run
     //% block="OPEN RUN $action"
     //% action.shadow="mcfunction_execute_run_group_say"
@@ -25,7 +25,7 @@ namespace DialogueOne {
             action ? action.command : undefined));
     }
     /** Creates a close-action section using a typed RUN command value. */
-    //% group="Events" weight=118
+    //% group="Single Block" blockNamespace=DialogueC weight=144
     //% blockId=mcresource_shape_one_close_execute_run
     //% block="CLOSE RUN $action"
     //% action.shadow="mcfunction_execute_run_group_say"
@@ -34,7 +34,7 @@ namespace DialogueOne {
             action ? action.command : undefined));
     }
     /** Adds a typed RUN command to the current dialogue button. */
-    //% group="Commands" weight=113
+    //% group="Single Block" blockNamespace=DialogueC weight=113
     //% blockId=mcresource_shape_one_button_command_run
     //% block="button command RUN $action"
     //% action.shadow="mcfunction_execute_run_group_say"
@@ -42,7 +42,7 @@ namespace DialogueOne {
         MCFunctionResourceProject.addRunCommand(3, action ? action.command : undefined);
     }
     /** Adds a typed RUN command to the current OPEN or CLOSE section. */
-    //% group="Commands" weight=112
+    //% group="Single Block" blockNamespace=DialogueC weight=112
     //% blockId=mcresource_shape_one_section_command_run
     //% block="OPEN / CLOSE command RUN $action"
     //% action.shadow="mcfunction_execute_run_group_say"
@@ -50,7 +50,7 @@ namespace DialogueOne {
         MCFunctionResourceProject.addRunCommand(4, action ? action.command : undefined);
     }
     /** Adds a typed RUN command that executes when the dialogue opens. */
-    //% group="Commands" weight=111
+    //% group="Single Block" blockNamespace=DialogueC weight=111
     //% blockId=mcresource_shape_one_on_open_run
     //% block="on open RUN $action"
     //% action.shadow="mcfunction_execute_run_group_say"
@@ -58,7 +58,7 @@ namespace DialogueOne {
         MCFunctionResourceProject.addRunCommand(1, action ? action.command : undefined);
     }
     /** Adds a typed RUN command that executes when the dialogue closes. */
-    //% group="Commands" weight=110
+    //% group="Single Block" blockNamespace=DialogueC weight=110
     //% blockId=mcresource_shape_one_on_close_run
     //% block="on close RUN $action"
     //% action.shadow="mcfunction_execute_run_group_say"
