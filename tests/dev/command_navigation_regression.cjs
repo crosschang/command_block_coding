@@ -17,7 +17,7 @@ const plan=[
     ['Scoreboard Tags and Queries','스코어보드·태그·조회','スコアボード・タグ・照会',20,'SCOREBOARD TAG TESTFOR LIST'],
     ['Functions and Automation Commands','함수·자동화','関数・自動化',22,'FUNCTION SCHEDULE SCRIPT SCRIPTEVENT GAMETEST'],
     ['Server and Administration Commands','서버·관리','サーバー・管理',7,'KICK|OP / DEOP|PERMISSION|SETMAXPLAYERS|WSSERVER|PACKSTACK|RELOAD'],
-    ['EXECUTE','EXECUTE','EXECUTE',106],
+    ['EXECUTE','EXECUTE','EXECUTE',110],
     ['Education Commands','교육용 명령','Education コマンド',31]
 ];
 const ns=b=>(b.attributes.blockNamespace||b.namespace).split('.')[0];
@@ -28,8 +28,8 @@ function verifyPxtApis(apis) {
     // PXT webapp determines categories from effective blockNamespace and
     // includes a subcategory only when that flyout has visible blocks.
     const commands=visible.filter(b=>previousCategories.has(ns(b)));
-    assert.equal(commands.length,403,'visible command membership');
-    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,403);
+    assert.equal(commands.length,407,'visible command membership');
+    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,407);
     assert(commands.every(b=>ns(b)==='Command'),'old command drawer still visible');
     assert.deepEqual(apis.byQName.Command.attributes.subcategories,plan.map(c=>c[0]));
     const parent=commands.filter(b=>!b.attributes.subcategory);
@@ -44,7 +44,7 @@ function verifyPxtApis(apis) {
     }
     const execute=commands.filter(b=>b.attributes.subcategory==='EXECUTE');
     assert.equal(execute.filter(b=>b.attributes.group==='C-shaped').length,17);
-    assert.equal(execute.filter(b=>b.attributes.group==='Single Block').length,89);
+    assert.equal(execute.filter(b=>b.attributes.group==='Single Block').length,93);
     assert.deepEqual(new Set(execute.map(b=>b.attributes.group)),new Set(['C-shaped','Single Block']));
     assert(apis.byQName.Command.attributes.groups.indexOf('C-shaped')<apis.byQName.Command.attributes.groups.indexOf('Single Block'));
     for(const shape of ['C-shaped','Single Block']){
@@ -60,6 +60,10 @@ function verifyPxtApis(apis) {
         ['ExecuteOne.execute','EXECUTE'],
         ['ExecuteOne.command','EXECUTE'],
         ['MCFunctionExecuteRun.say','EXECUTE'],
+        ['MCFunctionExecuteRun.abilityMayfly','EXECUTE'],
+        ['MCFunctionExecuteRun.worldBuilder','EXECUTE'],
+        ['MCFunctionExecuteRun.immutableWorld','EXECUTE'],
+        ['MCFunctionExecuteRun.removeEntity','EXECUTE'],
         ['MCFunctionExecuteRun.agentInteract','EXECUTE'],
         ['MCFunctionExecuteRun.codeBuilderNavigate','EXECUTE'],
         ['MCFunctionExecuteRun.codeBuilderReset','EXECUTE'],
@@ -82,6 +86,6 @@ function verifyPxtApis(apis) {
         }
     }
     global.pxt.Util.setUserLanguage('en');
-    console.log('PASS actual PXT toolbox: 403 command blocks, one parent, 13 children, 2 direct tools, max 106, EXECUTE C-shaped 17 / Single Block 89, KO/JA labels and group headings.');
+    console.log('PASS actual PXT toolbox: 407 command blocks, one parent, 13 children, 2 direct tools, max 110, EXECUTE C-shaped 17 / Single Block 93, KO/JA labels and group headings.');
 }
 module.exports={verifyPxtApis};

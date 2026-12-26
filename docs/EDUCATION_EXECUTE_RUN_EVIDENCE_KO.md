@@ -64,3 +64,55 @@ RESET은 UsedThis나 수업 원본에 실행하지 않고, 저장·복원 수단
 바닐라 `execute ... run` 문법 내 실행 여부만 별도 검증한다. 개별 실행
 PASS를 RUN PASS로 확장하지 않고, 미검증 명령은 새 RUN reporter에서
 계속 제외한다.
+
+## 후속 실게임 결과 반영 — 2026-12-26
+
+근거: 사용자가 전달한 `CBX-교육용명령-EXECUTE-RUN-인게임-QA-결과.md`.
+위의 최초 조사 및 정적 검증 기록은 당시 상태로 보존한다. 이번에는
+Windows Education CBX QA 월드의 호스트 바닐라 게임 채팅
+`/execute as @s at @s run ...`에서 명령의 실제 효과를 관찰했다.
+Education 26.34는 사용자 보고값(실제 빌드 번호 미확인), 확장 SHA도
+미확인이다. 게임 내 MakeCode 버전 13.2.21 / Minecraft target 2.2.14는
+확인했다. UsedThis 업데이트 미반영으로 종전 신규 RUN 원블록 3개의
+UI/실행 검증은 NOT TESTED였다.
+
+| QA | 실제 명령과 관찰 | 원장 판정 및 RUN 블록 결정 |
+| --- | --- | --- |
+| E01a/b | `ability @s mayfly true/false`: 실제 능력값 변경과 RUN 재조회 각각 확인 | MIXED(실제 비행 조작 미검증). mayfly 설정만 추가, mute·worldbuilder 능력 및 조회는 추가하지 않음 |
+| E02 | `worldbuilder` 두 번: false→true→false | MIXED(DENY 위 실제 설치·파괴 미검증). 권한 전환 추가 |
+| E03a/b | `immutableworld true/false`: 클래스룸 설정 변경 및 원복 확인 | MIXED(실제 손으로 설치·파괴 제한 미검증). Boolean 설정만 추가, 생략 조회는 추가하지 않음 |
+| E05 | `remove @e[tag=cbx_run_victim,c=1]`: 태그된 거치대 한 개 제거, 대조 거치대 유지 및 정리 확인 | PASS. 명시적 선택자 입력 추가, 다른 선택자·다중 제거 미검증 |
+| E04 | 거짓 `if block` 조건 뒤 `takepicture @s`: 구문/조건 처리만 관찰 | MIXED. 사진 생성 미검증으로 전용 RUN 추가 보류 |
+| E06a/b | 거짓 조건 뒤 `resourceuri named <name> [uri]`: 구문/조건 처리만 관찰 | MIXED. 링크 변경·복원 실제 효과 미검증으로 전용 RUN 추가 보류 |
+| E07~E11 | NPC Agent 및 Code Builder 실행, 새 RUN 블록·브릿지 실행 미시행 | NOT TESTED. 이전 실증 근거는 유지하되 새 PASS로 변경하지 않음 |
+
+시험 종료 시 mayfly=true, World Builder=false, immutableworld=false로
+복원했고 시험 거치대 두 개를 정리했다. 블록·인벤토리·포트폴리오·리소스
+링크 및 기존 프로젝트 코드에 변경 없음. 현재 결과는 호스트 채팅
+경로에서만 확인됐으며 커맨드 블록/NPC/브릿지 및 저권한 플레이어 경로를
+일반화하지 않는다.
+
+### 추가 원블록 및 검증 범위
+
+- `mcfunction_execute_run_group_ability_mayfly`:
+  플레이어 대상 + 고정 mayfly + true/false 선택. 일반 능력 조회/다른 능력은 보류.
+- `mcfunction_execute_run_group_worldbuilder`: 실행자 권한 전환.
+- `mcfunction_execute_run_group_immutableworld`: 필수 true/false 선택.
+- `mcfunction_execute_run_group_remove_entity`: 기존 SelectorValue 사용.
+  모든 엔티티 또는 자기 Agent 삭제를 기본값으로 넣지 않음; 기본 self(@s)
+  입력은 실제 제거 대상으로 시험되지 않았으므로 의도한 선택자로 바꾼다.
+- 원래 COMMAND 및 C자형 블록과 기존 3개 RUN ID, Core 엔진, Registry,
+  pxt.json.files, 0.0.42 버전, 행동팩은 그대로 보존.
+- COMMAND 403→407 / EXECUTE 106→110 / 원블록 89→93 / C자형 17 유지.
+- KO/JA 새 블록 라벨·도움말, 실제 확인 범위와 미검증 제약을 추가.
+- 정적 AST/Validator/Compiler 회귀: 정상 10개 및 오류 5개 차단.
+- 공식 PXT 13.2.21/target 2.2.14 전체 확장 컴파일과 신규 ID JS→Blocks XML
+  변환, 도구상자·현지화 검사 통과. 실제 편집기 왕복·브릿지 실행은 미수행.
+
+### 다음 인게임 QA
+
+사용자가 PXT 버전/업데이트를 관리하므로 자동 버전 변경·릴리즈는 하지
+않는다. 같은 UsedThis에 변경 내용이 반영된 것이 확인된 후 신규 4개와
+종전 3개 RUN 표시·연결·왕복을 통합 검증한다. 결과가 확인되기 전까지
+브릿지 실행 PASS를 기록하지 않는다. TAKEPICTURE의 실제 사진 생성,
+RESOURCEURI 링크 변경·복원은 시험 여건과 사용자 승인 후 별도 검증한다.

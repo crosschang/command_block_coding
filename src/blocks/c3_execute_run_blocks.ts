@@ -4,6 +4,51 @@
  * Do not serialize .mcfunction strings here.
  */
 namespace MCFunctionExecuteRun {
+    /** Creates an Education ABILITY mayfly setting command value, without executing it. Chat EXECUTE RUN verified true and false for the executing player; actual flight, other abilities and the bridge path are not verified. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_ability_mayfly group="Single Block" weight=110
+    //% blockNamespace=Command
+    //% block="run ABILITY player $target mayfly $value"
+    //% target.shadow="mcfunction_target_selector"
+    export function abilityMayfly(target: MCFunctionFields.TargetValue,
+        value: MCFunctionFields.BooleanLiteral): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createAbilityCommand(
+            target ? target.target : undefined, MCFunctionAST.AbilityAction.Set, "mayfly",
+            MCFunctionFields.booleanLiteralValue(value)));
+    }
+
+    /** Creates a command value to toggle the executing player's World Builder privilege, without executing it. Education only. The chat RUN test confirmed the privilege toggle; DENY placement and the bridge path need separate verification. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_worldbuilder group="Single Block" weight=110
+    //% blockNamespace=Command
+    //% block="run WORLDBUILDER toggle for executor"
+    export function worldBuilder(): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createWorldBuilderCommand());
+    }
+
+    /** Creates a command value to set the Education world's immutable setting, without executing it. Chat RUN verified both setting values; actual placement and breaking restrictions and the bridge path remain unverified. Changes the entire world. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_immutableworld group="Single Block" weight=110
+    //% blockNamespace=Command
+    //% block="run IMMUTABLEWORLD value $value"
+    export function immutableWorld(value: MCFunctionFields.BooleanLiteral): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createImmutableWorldCommand(
+            MCFunctionFields.booleanLiteralValue(value)));
+    }
+
+    /** Creates an Education entity removal command value, without executing it. Chat RUN removed one tagged test entity and left the control entity intact. Choose only intended entities; other target variants and the bridge path are unverified. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_remove_entity group="Single Block" weight=110
+    //% blockNamespace=Command
+    //% block="run REMOVE target $target"
+    //% target.shadow="mcfunction_selector_self"
+    export function removeEntity(target: MCFunctionFields.SelectorValue): Command.ExecuteRunValue {
+        let command: MCFunctionAST.RemoveCommand = {
+            kind: MCFunctionAST.CommandKind.Remove, target: target ? target.selector : undefined
+        };
+        return new Command.ExecuteRunValue(command);
+    }
+
     /** Creates an Agent interaction command value, without executing it. Education only; the NPC execute-as-initiator test verified forward interaction. The executor must own an Agent. Other directions and the MakeCode bridge path need separate verification. */
     //% subcategory="EXECUTE"
     //% blockId=mcfunction_execute_run_group_agent_interact group="Single Block" weight=110
