@@ -5,15 +5,37 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '../..');
-const order = ['A-B','C','D-F','G-K','L-M','N-O','P','Q-R','S','T-V','W-Z','0-9 / Other'];
+const taxonomy = require('../../registry/derived/bedrock/id_flyout_taxonomy.json');
+const order = taxonomy.categories.map(c=>c.name);
+assert.equal(new Set(order).size,order.length);
+assert(order.includes(taxonomy.fallback));
 const specs = [
     {kind:'item', namespace:'MCFunctionItemLibrary', parent:4},
     {kind:'block', namespace:'MCFunctionBlockLibrary', parent:2}
 ];
 const load = file => fs.readFileSync(path.join(root,file),'utf8');
 function expectedGroup(id) {
-    const ch = id.split(':').pop()[0]?.toUpperCase();
-    return order.slice(0,-1).find(group => group.length===1?ch===group:ch>=group[0]&&ch<=group[2]) || order.at(-1);
+    const local=id.split(':').pop();
+    const overrides=taxonomy.overrides.filter(r=>r.ids.includes(local));
+    assert(overrides.length<=1,'duplicate taxonomy override: '+id);
+    if(overrides.length)return overrides[0].category;
+    for(const rule of taxonomy.rules){
+        assert(order.includes(rule.category));
+        if((rule.ids.includes(local) || rule.patterns.some(p=>new RegExp(p).test(local))) &&
+            !rule.excludePatterns.some(p=>new RegExp(p).test(local)))return rule.category;
+    }
+    return taxonomy.fallback;
+}
+for(const [id,want] of Object.entries({
+    'minecraft:oak_log':'Wood','minecraft:diamond_sword':'Tools Weapons and Equipment',
+    'minecraft:stone_stairs':'Stone Stairs Slabs and Walls','minecraft:redstone_torch':'Redstone and Devices',
+    'minecraft:bread':'Food and Potions','minecraft:pig_spawn_egg':'Spawn Eggs',
+    'minecraft:command_block':'Education and Special IDs','minecraft:cyan_terracotta':'Colors and Building',
+    'minecraft:chiseled_bookshelf':'Crafting Storage and Utilities','minecraft:unknown_fixture_347':'Other IDs'
+}))assert.equal(expectedGroup(id),want,id);
+for(const lang of ['ko','ja']){
+    const locale=JSON.parse(load('_locales/'+lang+'/command_block_coding-strings.json'));
+    for(const c of taxonomy.categories)assert.equal(locale['{id:subcategory}'+c.name],c[lang]);
 }
 function readRows(spec) {
     const generated = load('src/libraries/'+spec.kind+'_library.generated.ts');
@@ -54,7 +76,16 @@ function verifyPxtApis(apis) {
         assert.equal(parent.length,spec.parent);
         for(const group of order)assert.equal(symbols.filter(s=>s.attributes.subcategory===group).length,rows.filter(r=>r.subcategory===group).length);
     }
-    console.log('PASS official PXT actual API metadata: parent/child partitions, IDs and JSDoc intact');
+    // Exercise the actual PXT subcategory translation path for both languages.
+    const util=global.pxt.Util;
+    for(const lang of ['ko','ja']){
+        util.setUserLanguage(lang);
+        const locale=JSON.parse(load('_locales/'+lang+'/command_block_coding-strings.json'));
+        util.copySubcategoryStrings(locale);
+        for(const c of taxonomy.categories)assert.equal(util.rlf('{id:subcategory}'+c.name),c[lang]);
+    }
+    util.setUserLanguage('en');
+    console.log('PASS official PXT actual API metadata: parent/child partitions, IDs, KO/JA subcategory labels and JSDoc intact');
 }
 if(require.main===module) {
     specs.forEach(readRows);

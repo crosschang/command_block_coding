@@ -11,7 +11,7 @@
 namespace MCFunctionBlockLibrary {
 
     /** Registry: Block minecraft:cyan_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_cyan_terracotta
@@ -21,7 +21,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_blue_candle
@@ -31,7 +31,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_wood
@@ -41,7 +41,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_birch_standing_sign
@@ -51,7 +51,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_basalt. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_polished_basalt
@@ -61,7 +61,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_gold_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_nether_gold_ore
@@ -71,7 +71,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:zombie_head. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_zombie_head
@@ -81,7 +81,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_chain
@@ -91,7 +91,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_chest
@@ -101,7 +101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:leaf_litter. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7; minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_leaf_litter
@@ -111,7 +111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_warped_door
@@ -121,7 +121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_light_blue_concrete_powder
@@ -131,7 +131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_block. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_bamboo_block
@@ -141,7 +141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:piston_arm_collision. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_piston_arm_collision
@@ -151,7 +151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_chiseled_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_chiseled_copper
@@ -161,7 +161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wet_sponge. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_wet_sponge
@@ -171,7 +171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_stone_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_end_stone_brick_wall
@@ -181,7 +181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:granite. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_granite
@@ -191,7 +191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_blue_stained_glass_pane
@@ -201,7 +201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_fence_gate
@@ -211,7 +211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_birch_shelf
@@ -221,7 +221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:powder_snow. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_powder_snow
@@ -231,7 +231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_button
@@ -241,7 +241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_copper_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_deepslate_copper_ore
@@ -251,7 +251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_stone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_chiseled_stone_bricks
@@ -261,7 +261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_nether_brick_stairs
@@ -271,7 +271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_yellow_shulker_box
@@ -281,7 +281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blackstone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_blackstone_double_slab
@@ -291,7 +291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_lime_stained_glass
@@ -301,7 +301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_red_wool
@@ -311,7 +311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_jungle_button
@@ -321,7 +321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_spruce_stairs
@@ -331,7 +331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_acacia_shelf
@@ -341,7 +341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:diorite. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_diorite
@@ -351,7 +351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_fence_gate
@@ -361,7 +361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_gray_candle_cake
@@ -371,7 +371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_tuff_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_polished_tuff_slab
@@ -381,7 +381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_cherry_pressure_plate
@@ -391,7 +391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_cherry_hanging_sign
@@ -401,7 +401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_yellow_wool
@@ -411,7 +411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_crimson_wall_sign
@@ -421,7 +421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_yellow_stained_glass_pane
@@ -431,7 +431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:azure_bluet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_azure_bluet
@@ -441,7 +441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:beacon. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_beacon
@@ -451,7 +451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_nether_brick. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_red_nether_brick
@@ -461,7 +461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_brick_wall
@@ -471,7 +471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_sulfur. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_polished_sulfur
@@ -481,7 +481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobbled_deepslate_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_cobbled_deepslate_stairs
@@ -491,7 +491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_sandstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_smooth_sandstone
@@ -501,7 +501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:snow_layer. Block ID for SETBLOCK/FILL. Bedrock states: covered_bit=false|true; height=0..7. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_snow_layer
@@ -511,7 +511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_brick_double_slab
@@ -521,7 +521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_black_candle
@@ -531,7 +531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_blue_carpet
@@ -541,7 +541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:glow_frame. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; item_frame_map_bit=false|true; item_frame_photo_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_glow_frame
@@ -551,7 +551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mud_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_mud_brick_double_slab
@@ -561,7 +561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:hanging_roots. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_hanging_roots
@@ -571,7 +571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_sandstone_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_red_sandstone_wall
@@ -581,7 +581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine_bricks_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_prismarine_bricks_stairs
@@ -591,7 +591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_cut_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_cut_copper
@@ -601,7 +601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_chain
@@ -611,7 +611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_chest
@@ -621,7 +621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:calcite. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_calcite
@@ -631,7 +631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:diorite_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_diorite_slab
@@ -641,7 +641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_dark_oak_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_stripped_dark_oak_log
@@ -651,7 +651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_bubble_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_dead_bubble_coral_fan
@@ -661,7 +661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_jungle_log
@@ -671,7 +671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bubble_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_bubble_coral_fan
@@ -681,7 +681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sculk_shrieker. Block ID for SETBLOCK/FILL. Bedrock states: active=false|true; can_summon=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_sculk_shrieker
@@ -691,7 +691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_gray_wool
@@ -701,7 +701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_orange_stained_glass_pane
@@ -711,7 +711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_gray_carpet
@@ -721,7 +721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lily_of_the_valley. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_lily_of_the_valley
@@ -731,7 +731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_lime_glazed_terracotta
@@ -741,7 +741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_trapdoor
@@ -751,7 +751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cactus_flower. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_cactus_flower
@@ -761,7 +761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_brain_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_dead_brain_coral_fan
@@ -771,7 +771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:seagrass. Block ID for SETBLOCK/FILL. Bedrock states: sea_grass_type=default|double_top|double_bot. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_seagrass
@@ -781,7 +781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tube_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_tube_coral_fan
@@ -791,7 +791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_cut_copper_slab
@@ -801,7 +801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:redstone_lamp. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_redstone_lamp
@@ -811,7 +811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_cobblestone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_mossy_cobblestone
@@ -821,7 +821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_deepslate
@@ -831,7 +831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_magenta_carpet
@@ -841,7 +841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pitcher_crop. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_pitcher_crop
@@ -851,7 +851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_brown_wool
@@ -861,7 +861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_chiseled_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_chiseled_copper
@@ -871,7 +871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_tuff_slab
@@ -881,7 +881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_wall
@@ -891,7 +891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_warped_pressure_plate
@@ -901,7 +901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_acacia_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_stripped_acacia_wood
@@ -911,7 +911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:firefly_bush. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_firefly_bush
@@ -921,7 +921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:diamond_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_diamond_block
@@ -931,7 +931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_prismarine_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_dark_prismarine_double_slab
@@ -941,7 +941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_oak_stairs
@@ -951,7 +951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_oak_log
@@ -961,7 +961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_brown_stained_glass_pane
@@ -971,7 +971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_spike. Block ID for SETBLOCK/FILL. Bedrock states: dripstone_thickness=tip|frustum|middle|base|merge; hanging=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_sulfur_spike
@@ -981,7 +981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_end_bricks
@@ -991,7 +991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_magenta_shulker_box
@@ -1001,7 +1001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:packed_ice. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_packed_ice
@@ -1011,7 +1011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:packed_mud. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_packed_mud
@@ -1021,7 +1021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_light_blue_candle_cake
@@ -1031,7 +1031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:moss_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_moss_carpet
@@ -1041,7 +1041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_fungus. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_warped_fungus
@@ -1051,7 +1051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_lightning_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; powered_bit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_oxidized_lightning_rod
@@ -1061,7 +1061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_deepslate_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_polished_deepslate_slab
@@ -1071,7 +1071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_bamboo_door
@@ -1081,7 +1081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:amethyst_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_amethyst_block
@@ -1091,7 +1091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_bubble_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_dead_bubble_coral_wall_fan
@@ -1101,7 +1101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gold_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_gold_block
@@ -1111,7 +1111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:flower_pot. Block ID for SETBLOCK/FILL. Bedrock states: update_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_flower_pot
@@ -1121,7 +1121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_bookshelf. Block ID for SETBLOCK/FILL. Bedrock states: books_stored=0..63; direction=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_chiseled_bookshelf
@@ -1131,7 +1131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_deepslate_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_polished_deepslate_stairs
@@ -1141,7 +1141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_lime_shulker_box
@@ -1151,7 +1151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_chiseled_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_weathered_chiseled_copper
@@ -1161,7 +1161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:small_amethyst_bud. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:block_face=down|up|north|south|west|east. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_small_amethyst_bud
@@ -1171,7 +1171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:golden_dandelion. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_golden_dandelion
@@ -1181,7 +1181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:activator_rail. Block ID for SETBLOCK/FILL. Bedrock states: rail_data_bit=false|true; rail_direction=0..9. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_activator_rail
@@ -1191,7 +1191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:iron_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_iron_trapdoor
@@ -1201,7 +1201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:potatoes. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_potatoes
@@ -1211,7 +1211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:muddy_mangrove_roots. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_muddy_mangrove_roots
@@ -1221,7 +1221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_pressure_plate
@@ -1231,7 +1231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_jungle_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_stripped_jungle_wood
@@ -1241,7 +1241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:noteblock. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_noteblock
@@ -1251,7 +1251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_tuff
@@ -1261,7 +1261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_mangrove_log
@@ -1271,7 +1271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_cut_copper_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_oxidized_cut_copper_stairs
@@ -1281,7 +1281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_fence
@@ -1291,7 +1291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_leaves
@@ -1301,7 +1301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_tile_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_deepslate_tile_double_slab
@@ -1311,7 +1311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sandstone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_sandstone_slab
@@ -1321,7 +1321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_stone_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_mossy_stone_brick_slab
@@ -1331,7 +1331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:raw_gold_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_raw_gold_block
@@ -1341,7 +1341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:allium. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_allium
@@ -1351,7 +1351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_white_shulker_box
@@ -1361,7 +1361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_grate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_copper_grate
@@ -1371,7 +1371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_black_wool
@@ -1381,7 +1381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_orange_candle
@@ -1391,7 +1391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:powered_comparator. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; output_lit_bit=false|true; output_subtract_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_powered_comparator
@@ -1401,7 +1401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_jungle_fence
@@ -1411,7 +1411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_sandstone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_cut_sandstone_double_slab
@@ -1421,7 +1421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_warped_wall_sign
@@ -1431,7 +1431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_spruce_fence
@@ -1441,7 +1441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_sapling
@@ -1451,7 +1451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:melon_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_melon_block
@@ -1461,7 +1461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_black_concrete_powder
@@ -1471,7 +1471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sandstone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_sandstone_double_slab
@@ -1481,7 +1481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_cut_copper_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_waxed_cut_copper_stairs
@@ -1491,7 +1491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:open_eyeblossom. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_open_eyeblossom
@@ -1501,7 +1501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mob_spawner. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_mob_spawner
@@ -1511,7 +1511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_sapling
@@ -1521,7 +1521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_granite. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_polished_granite
@@ -1531,7 +1531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_wall_sign
@@ -1541,7 +1541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:soul_fire. Block ID for SETBLOCK/FILL. Bedrock states: age=0..15. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_soul_fire
@@ -1551,7 +1551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_magenta_candle
@@ -1561,7 +1561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_mangrove_double_slab
@@ -1571,7 +1571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_quartz_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_smooth_quartz_double_slab
@@ -1581,7 +1581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_light_gray_stained_glass
@@ -1591,7 +1591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:obsidian. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_obsidian
@@ -1601,7 +1601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_light_gray_stained_glass_pane
@@ -1611,7 +1611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_slab
@@ -1621,7 +1621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_deepslate_brick_wall
@@ -1631,7 +1631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_grate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_grate
@@ -1641,7 +1641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_double_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_oxidized_double_cut_copper_slab
@@ -1651,7 +1651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper
@@ -1661,7 +1661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_deepslate_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_polished_deepslate_double_slab
@@ -1671,7 +1671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_bars
@@ -1681,7 +1681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_stone_button
@@ -1691,7 +1691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_nether_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_red_nether_brick_double_slab
@@ -1701,7 +1701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_bulb. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_bulb
@@ -1711,7 +1711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sponge. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_sponge
@@ -1721,7 +1721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_double_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_exposed_double_cut_copper_slab
@@ -1731,7 +1731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_bamboo_fence
@@ -1741,7 +1741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:normal_stone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_normal_stone_stairs
@@ -1751,7 +1751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:diorite_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_diorite_double_slab
@@ -1761,7 +1761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_stone_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_end_stone_brick_slab
@@ -1771,7 +1771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:hardened_clay. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_hardened_clay
@@ -1781,7 +1781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_birch_hanging_sign
@@ -1791,7 +1791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_jungle_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_stripped_jungle_log
@@ -1801,7 +1801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_golem_statue. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_golem_statue
@@ -1811,7 +1811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_9. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_light_block_9
@@ -1821,7 +1821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_8. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_light_block_8
@@ -1831,7 +1831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_7. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_light_block_7
@@ -1841,7 +1841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_6. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_light_block_6
@@ -1851,7 +1851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_5. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_light_block_5
@@ -1861,7 +1861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_4. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_light_block_4
@@ -1871,7 +1871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_3. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_light_block_3
@@ -1881,7 +1881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_2. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_light_block_2
@@ -1891,7 +1891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_1. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_light_block_1
@@ -1901,7 +1901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_0. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_light_block_0
@@ -1911,7 +1911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_door
@@ -1921,7 +1921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_oak_sapling
@@ -1931,7 +1931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_double_slab
@@ -1941,7 +1941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_light_gray_terracotta
@@ -1951,7 +1951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smoker. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_smoker
@@ -1961,7 +1961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_brown_stained_glass
@@ -1971,7 +1971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:andesite. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_andesite
@@ -1981,7 +1981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fire_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_fire_coral
@@ -1991,7 +1991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_stone
@@ -2001,7 +2001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_sandstone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_smooth_sandstone_slab
@@ -2011,7 +2011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_birch_log
@@ -2021,7 +2021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_tuff_brick_wall
@@ -2031,7 +2031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purpur_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_purpur_slab
@@ -2041,7 +2041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brain_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_brain_coral
@@ -2051,7 +2051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_spruce_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_stripped_spruce_wood
@@ -2061,7 +2061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_orange_wool
@@ -2071,7 +2071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_brick_double_slab
@@ -2081,7 +2081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_crimson_double_slab
@@ -2091,7 +2091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:respawn_anchor. Block ID for SETBLOCK/FILL. Bedrock states: respawn_anchor_charge=0..4. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_respawn_anchor
@@ -2101,7 +2101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_light_gray_concrete
@@ -2111,7 +2111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_green_candle
@@ -2121,7 +2121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper
@@ -2131,7 +2131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_sandstone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_red_sandstone_double_slab
@@ -2141,7 +2141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_birch_wood
@@ -2151,7 +2151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_sand. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_red_sand
@@ -2161,7 +2161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:hay_block. Block ID for SETBLOCK/FILL. Bedrock states: deprecated=0|1|2|3; pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_hay_block
@@ -2171,7 +2171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_jungle_wood
@@ -2181,7 +2181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper
@@ -2191,7 +2191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:infested_cracked_stone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_infested_cracked_stone_bricks
@@ -2201,7 +2201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_cut_copper_slab
@@ -2211,7 +2211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_oak_leaves
@@ -2221,7 +2221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:resin_clump. Block ID for SETBLOCK/FILL. Bedrock states: multi_face_direction_bits=0..63. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_resin_clump
@@ -2231,7 +2231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brain_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_brain_coral_fan
@@ -2241,7 +2241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_cyan_candle_cake
@@ -2251,7 +2251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_tuff_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_polished_tuff_wall
@@ -2261,7 +2261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_bamboo_stairs
@@ -2271,7 +2271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:infested_mossy_stone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_infested_mossy_stone_bricks
@@ -2281,7 +2281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:torch. Block ID for SETBLOCK/FILL. Bedrock states: torch_facing_direction=unknown|west|east|north|south|top. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_torch
@@ -2291,7 +2291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_sulfur_bricks
@@ -2301,7 +2301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mud_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_mud_brick_wall
@@ -2311,7 +2311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:honey_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_honey_block
@@ -2321,7 +2321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dripstone_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_dripstone_block
@@ -2331,7 +2331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:vine. Block ID for SETBLOCK/FILL. Bedrock states: vine_direction_bits=0..15. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_vine
@@ -2341,7 +2341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_sandstone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_red_sandstone_slab
@@ -2351,7 +2351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_cherry_trapdoor
@@ -2361,7 +2361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blackstone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_blackstone_slab
@@ -2371,7 +2371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gold_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_gold_ore
@@ -2381,7 +2381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_yellow_glazed_terracotta
@@ -2391,7 +2391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dried_ghast. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; rehydration_level=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_dried_ghast
@@ -2401,7 +2401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_warped_planks
@@ -2411,7 +2411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:piston. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_piston
@@ -2421,7 +2421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_brown_carpet
@@ -2431,7 +2431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_stone_brick_stairs
@@ -2441,7 +2441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_bubble_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_dead_bubble_coral_block
@@ -2451,7 +2451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_gray_candle
@@ -2461,7 +2461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_cherry_fence
@@ -2471,7 +2471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_mangrove_planks
@@ -2481,7 +2481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_red_terracotta
@@ -2491,7 +2491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:diorite_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_diorite_wall
@@ -2501,7 +2501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_fire_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_dead_fire_coral_block
@@ -2511,7 +2511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_bulb. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true; powered_bit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_bulb
@@ -2521,7 +2521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_magenta_wool
@@ -2531,7 +2531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_bars
@@ -2541,7 +2541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_magenta_glazed_terracotta
@@ -2551,7 +2551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:quartz_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_quartz_double_slab
@@ -2561,7 +2561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_brick_wall
@@ -2571,7 +2571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_mangrove_slab
@@ -2581,7 +2581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_orange_glazed_terracotta
@@ -2591,7 +2591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_basalt. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_smooth_basalt
@@ -2601,7 +2601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waterlily. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_waterlily
@@ -2611,7 +2611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_pale_oak_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_stripped_pale_oak_wood
@@ -2621,7 +2621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:emerald_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_emerald_block
@@ -2631,7 +2631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:suspicious_sand. Block ID for SETBLOCK/FILL. Bedrock states: brushed_progress=0|1|2|3; hanging=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_suspicious_sand
@@ -2641,7 +2641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_cobblestone_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_mossy_cobblestone_wall
@@ -2651,7 +2651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:heavy_weighted_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_heavy_weighted_pressure_plate
@@ -2661,7 +2661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_purple_stained_glass
@@ -2671,7 +2671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lightning_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; powered_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_lightning_rod
@@ -2681,7 +2681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_acacia_leaves
@@ -2691,7 +2691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_black_stained_glass_pane
@@ -2701,7 +2701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobblestone_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_cobblestone_wall
@@ -2711,7 +2711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_deepslate_brick_double_slab
@@ -2721,7 +2721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_spruce_double_slab
@@ -2731,7 +2731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_mosaic_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_bamboo_mosaic_slab
@@ -2741,7 +2741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_log
@@ -2751,7 +2751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_acacia_hanging_sign
@@ -2761,7 +2761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:ochre_froglight. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_ochre_froglight
@@ -2771,7 +2771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_tuff_wall
@@ -2781,7 +2781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:observer. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:facing_direction=down|up|north|south|west|east; powered_bit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_observer
@@ -2791,7 +2791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:redstone_torch. Block ID for SETBLOCK/FILL. Bedrock states: torch_facing_direction=unknown|west|east|north|south|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_redstone_torch
@@ -2801,7 +2801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:silver_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_silver_glazed_terracotta
@@ -2811,7 +2811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:granite_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_granite_stairs
@@ -2821,7 +2821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_pink_concrete
@@ -2831,7 +2831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_hanging_sign
@@ -2841,7 +2841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_mushroom. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_brown_mushroom
@@ -2851,7 +2851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_cyan_concrete_powder
@@ -2861,7 +2861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_fire_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_dead_fire_coral_wall_fan
@@ -2871,7 +2871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_brown_glazed_terracotta
@@ -2881,7 +2881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_trapdoor
@@ -2891,7 +2891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_spruce_shelf
@@ -2901,7 +2901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:resin_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_resin_brick_double_slab
@@ -2911,7 +2911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper
@@ -2921,7 +2921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_copper_ore
@@ -2931,7 +2931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_planks
@@ -2941,7 +2941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_sulfur_brick_double_slab
@@ -2951,7 +2951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_birch_pressure_plate
@@ -2961,7 +2961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:scaffolding. Block ID for SETBLOCK/FILL. Bedrock states: bottom=false|true; stability=0..7; stability_check=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_scaffolding
@@ -2971,7 +2971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sandstone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_sandstone_stairs
@@ -2981,7 +2981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_green_candle_cake
@@ -2991,7 +2991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_bamboo_block. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_stripped_bamboo_block
@@ -3001,7 +3001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_mushroom_block. Block ID for SETBLOCK/FILL. Bedrock states: huge_mushroom_bits=0..15. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_red_mushroom_block
@@ -3011,7 +3011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cracked_stone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_cracked_stone_bricks
@@ -3021,7 +3021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sculk_catalyst. Block ID for SETBLOCK/FILL. Bedrock states: bloom=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_sculk_catalyst
@@ -3031,7 +3031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobblestone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_cobblestone
@@ -3041,7 +3041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_lightning_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_waxed_lightning_rod
@@ -3051,7 +3051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:horn_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_horn_coral
@@ -3061,7 +3061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_yellow_concrete
@@ -3071,7 +3071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_mangrove_shelf
@@ -3081,7 +3081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_cyan_carpet
@@ -3091,7 +3091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_warped_shelf
@@ -3101,7 +3101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_oak_double_slab
@@ -3111,7 +3111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_sandstone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_smooth_sandstone_stairs
@@ -3121,7 +3121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_jungle_pressure_plate
@@ -3131,7 +3131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_double_cut_copper_slab
@@ -3141,7 +3141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_blue_terracotta
@@ -3151,7 +3151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sandstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_sandstone
@@ -3161,7 +3161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_brown_candle_cake
@@ -3171,7 +3171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_acacia_wall_sign
@@ -3181,7 +3181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_weighted_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_light_weighted_pressure_plate
@@ -3191,7 +3191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:undyed_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_undyed_shulker_box
@@ -3201,7 +3201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone
@@ -3211,7 +3211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mycelium. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_mycelium
@@ -3221,7 +3221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_lightning_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; powered_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_exposed_lightning_rod
@@ -3231,7 +3231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true; bamboo_leaf_size=no_leaves|small_leaves|large_leaves; bamboo_stalk_thickness=thin|thick. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_bamboo
@@ -3241,7 +3241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:quartz_block. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_quartz_block
@@ -3251,7 +3251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_planks
@@ -3261,7 +3261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_stone_stairs
@@ -3271,7 +3271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_chiseled_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_chiseled_copper
@@ -3281,7 +3281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_gray_stained_glass
@@ -3291,7 +3291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_green_terracotta
@@ -3301,7 +3301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_deepslate_brick_slab
@@ -3311,7 +3311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_warped_stairs
@@ -3321,7 +3321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smithing_table. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_smithing_table
@@ -3331,7 +3331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:player_head. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_player_head
@@ -3341,7 +3341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_grate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_grate
@@ -3351,7 +3351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:poppy. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_poppy
@@ -3361,7 +3361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_sulfur_slab
@@ -3371,7 +3371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_tuff_brick_slab
@@ -3381,7 +3381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_copper_chain
@@ -3391,7 +3391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_copper_chest
@@ -3401,7 +3401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_stone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_mossy_stone_bricks
@@ -3411,7 +3411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_green_wool
@@ -3421,7 +3421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_green_carpet
@@ -3431,7 +3431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_prismarine_brick_slab
@@ -3441,7 +3441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wooden_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_wooden_door
@@ -3451,7 +3451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pitcher_plant. Block ID for SETBLOCK/FILL. Bedrock states: upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_pitcher_plant
@@ -3461,7 +3461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_spruce_pressure_plate
@@ -3471,7 +3471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:netherite_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_netherite_block
@@ -3481,7 +3481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_pink_wool
@@ -3491,7 +3491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:redstone_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_redstone_block
@@ -3501,7 +3501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_birch_fence_gate
@@ -3511,7 +3511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:redstone_wire. Block ID for SETBLOCK/FILL. Bedrock states: redstone_east=none|side|up; redstone_north=none|side|up; redstone_signal=0..15; redstone_south=none|side|up; redstone_west=none|side|up. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_redstone_wire
@@ -3521,7 +3521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:quartz_pillar. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_quartz_pillar
@@ -3531,7 +3531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_cut_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_cut_copper
@@ -3541,7 +3541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lava. Block ID for SETBLOCK/FILL. Bedrock states: liquid_depth=0..15. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_lava
@@ -3551,7 +3551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_jungle_hanging_sign
@@ -3561,7 +3561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_birch_slab
@@ -3571,7 +3571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:loom. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_loom
@@ -3581,7 +3581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_lantern
@@ -3591,7 +3591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_tube_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_dead_tube_coral_block
@@ -3601,7 +3601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_stone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_end_stone
@@ -3611,7 +3611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_tuff_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_polished_tuff_double_slab
@@ -3621,7 +3621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_crimson_door
@@ -3631,7 +3631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_mangrove_pressure_plate
@@ -3641,7 +3641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_jungle_shelf
@@ -3651,7 +3651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_jungle_slab
@@ -3661,7 +3661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_light_blue_stained_glass_pane
@@ -3671,7 +3671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:glowstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_glowstone
@@ -3681,7 +3681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_stone_pressure_plate
@@ -3691,7 +3691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_cut_copper_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_cut_copper_stairs
@@ -3701,7 +3701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mud_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_mud_brick_slab
@@ -3711,7 +3711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_lightning_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_lightning_rod
@@ -3721,7 +3721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_lantern
@@ -3731,7 +3731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:farmland. Block ID for SETBLOCK/FILL. Bedrock states: moisturized_amount=0..7. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_farmland
@@ -3741,7 +3741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_brain_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_dead_brain_coral_wall_fan
@@ -3751,7 +3751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_red_sandstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_cut_red_sandstone
@@ -3761,7 +3761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:rail. Block ID for SETBLOCK/FILL. Bedrock states: rail_direction=0..9. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_rail
@@ -3771,7 +3771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blackstone_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_blackstone_wall
@@ -3781,7 +3781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_stone_bricks
@@ -3791,7 +3791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_cobblestone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_mossy_cobblestone_stairs
@@ -3801,7 +3801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:detector_rail. Block ID for SETBLOCK/FILL. Bedrock states: rail_data_bit=false|true; rail_direction=0..9. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_detector_rail
@@ -3811,7 +3811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_orchid. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_blue_orchid
@@ -3821,7 +3821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_green_stained_glass_pane
@@ -3831,7 +3831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_granite_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_polished_granite_stairs
@@ -3841,7 +3841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_birch_leaves
@@ -3851,7 +3851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_pink_terracotta
@@ -3861,7 +3861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_double_slab
@@ -3871,7 +3871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:infested_cobblestone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_infested_cobblestone
@@ -3881,7 +3881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_pink_candle_cake
@@ -3891,7 +3891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cracked_deepslate_tiles. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_cracked_deepslate_tiles
@@ -3901,7 +3901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brain_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_brain_coral_wall_fan
@@ -3911,7 +3911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_mangrove_wood
@@ -3921,7 +3921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_golem_statue. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_golem_statue
@@ -3931,7 +3931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_red_glazed_terracotta
@@ -3941,7 +3941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_chest
@@ -3951,7 +3951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_chain
@@ -3961,7 +3961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_fence_gate
@@ -3971,7 +3971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_cobblestone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_mossy_cobblestone_slab
@@ -3981,7 +3981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_mosaic_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_bamboo_mosaic_double_slab
@@ -3991,7 +3991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobblestone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_cobblestone_slab
@@ -4001,7 +4001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_nylium. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_crimson_nylium
@@ -4011,7 +4011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:structure_void. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_structure_void
@@ -4021,7 +4021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_bars
@@ -4031,7 +4031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_purple_concrete
@@ -4041,7 +4041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_bulb. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_bulb
@@ -4051,7 +4051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_brick_slab
@@ -4061,7 +4061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:normal_stone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_normal_stone_slab
@@ -4071,7 +4071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_sulfur_stairs
@@ -4081,7 +4081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_spruce_sapling
@@ -4091,7 +4091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_yellow_terracotta
@@ -4101,7 +4101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:snow. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_snow
@@ -4111,7 +4111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sand. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_sand
@@ -4121,7 +4121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:daylight_detector. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_daylight_detector
@@ -4131,7 +4131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_mangrove_standing_sign
@@ -4141,7 +4141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_mangrove_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_stripped_mangrove_wood
@@ -4151,7 +4151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:conduit. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_conduit
@@ -4161,7 +4161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:slime. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_slime
@@ -4171,7 +4171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_torch. Block ID for SETBLOCK/FILL. Bedrock states: torch_facing_direction=unknown|west|east|north|south|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_copper_torch
@@ -4181,7 +4181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bone_block. Block ID for SETBLOCK/FILL. Bedrock states: deprecated=0|1|2|3; pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_bone_block
@@ -4191,7 +4191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:frame. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; item_frame_map_bit=false|true; item_frame_photo_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_frame
@@ -4201,7 +4201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_spruce_log
@@ -4211,7 +4211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lapis_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_lapis_block
@@ -4221,7 +4221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coal_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_coal_ore
@@ -4231,7 +4231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_double_slab
@@ -4241,7 +4241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_stone_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_mossy_stone_brick_double_slab
@@ -4251,7 +4251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_red_sandstone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_cut_red_sandstone_double_slab
@@ -4261,7 +4261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_bamboo_shelf
@@ -4271,7 +4271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:redstone_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_redstone_ore
@@ -4281,7 +4281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_bamboo_double_slab
@@ -4291,7 +4291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_chest
@@ -4301,7 +4301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_green_stained_glass
@@ -4311,7 +4311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_chain
@@ -4321,7 +4321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bubble_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_bubble_coral_block
@@ -4331,7 +4331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:infested_chiseled_stone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_infested_chiseled_stone_bricks
@@ -4341,7 +4341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_cinnabar_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_polished_cinnabar_wall
@@ -4351,7 +4351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_brick_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_nether_brick_fence
@@ -4361,7 +4361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_tulip. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_pink_tulip
@@ -4371,7 +4371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_oak_slab
@@ -4381,7 +4381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_pale_oak_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_stripped_pale_oak_log
@@ -4391,7 +4391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_tile_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_deepslate_tile_slab
@@ -4401,7 +4401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_pink_concrete_powder
@@ -4411,7 +4411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_slab
@@ -4421,7 +4421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_tube_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_dead_tube_coral
@@ -4431,7 +4431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_wart_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_nether_wart_block
@@ -4441,7 +4441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_prismarine_slab
@@ -4451,7 +4451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_prismarine_double_slab
@@ -4461,7 +4461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_cherry_door
@@ -4471,7 +4471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_hyphae. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_crimson_hyphae
@@ -4481,7 +4481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_stairs
@@ -4491,7 +4491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_cut_copper_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_weathered_cut_copper_stairs
@@ -4501,7 +4501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:small_dripleaf_block. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_small_dripleaf_block
@@ -4511,7 +4511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_sulfur_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_polished_sulfur_stairs
@@ -4521,7 +4521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_pink_stained_glass
@@ -4531,7 +4531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_grate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_grate
@@ -4541,7 +4541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_spruce_button
@@ -4551,7 +4551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_acacia_log
@@ -4561,7 +4561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_crimson_trapdoor
@@ -4571,7 +4571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:basalt. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_basalt
@@ -4581,7 +4581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:normal_stone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_normal_stone_double_slab
@@ -4591,7 +4591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_stone_brick_double_slab
@@ -4601,7 +4601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_light_blue_terracotta
@@ -4611,7 +4611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lit_redstone_lamp. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_lit_redstone_lamp
@@ -4621,7 +4621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_golem_statue. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_copper_golem_statue
@@ -4631,7 +4631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:diamond_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_diamond_ore
@@ -4641,7 +4641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_roots. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_warped_roots
@@ -4651,7 +4651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_magenta_concrete
@@ -4661,7 +4661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_prismarine. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_dark_prismarine
@@ -4671,7 +4671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sticky_piston. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_sticky_piston
@@ -4681,7 +4681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:ender_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_ender_chest
@@ -4691,7 +4691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:medium_amethyst_bud. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:block_face=down|up|north|south|west|east. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_medium_amethyst_bud
@@ -4701,7 +4701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_pink_shulker_box
@@ -4711,7 +4711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_warped_double_slab
@@ -4721,7 +4721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_jungle_wall_sign
@@ -4731,7 +4731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sculk_sensor. Block ID for SETBLOCK/FILL. Bedrock states: sculk_sensor_phase=0|1|2. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_sculk_sensor
@@ -4741,7 +4741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_bulb. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true; powered_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_copper_bulb
@@ -4751,7 +4751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_copper_bars
@@ -4761,7 +4761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_oak_shelf
@@ -4771,7 +4771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:diorite_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_diorite_stairs
@@ -4781,7 +4781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_spruce_leaves
@@ -4791,7 +4791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:frog_spawn. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_frog_spawn
@@ -4801,7 +4801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_acacia_door
@@ -4811,7 +4811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_sandstone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_smooth_sandstone_double_slab
@@ -4821,7 +4821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_red_shulker_box
@@ -4831,7 +4831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_cherry_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_stripped_cherry_log
@@ -4841,7 +4841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_crimson_button
@@ -4851,7 +4851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_acacia_planks
@@ -4861,7 +4861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fire_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_fire_coral_block
@@ -4871,7 +4871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_magenta_concrete_powder
@@ -4881,7 +4881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:iron_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_iron_door
@@ -4891,7 +4891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:honeycomb_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_honeycomb_block
@@ -4901,7 +4901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_brick_stairs
@@ -4911,7 +4911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_mangrove_trapdoor
@@ -4921,7 +4921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:quartz_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_quartz_ore
@@ -4931,7 +4931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:daylight_detector_inverted. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_daylight_detector_inverted
@@ -4941,7 +4941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:barrel. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; open_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_barrel
@@ -4951,7 +4951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_quartz. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_smooth_quartz
@@ -4961,7 +4961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coarse_dirt. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_coarse_dirt
@@ -4971,7 +4971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chorus_flower. Block ID for SETBLOCK/FILL. Bedrock states: age=0..15. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_chorus_flower
@@ -4981,7 +4981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_orange_stained_glass
@@ -4991,7 +4991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_white_stained_glass_pane
@@ -5001,7 +5001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_brick_double_slab
@@ -5011,7 +5011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_cinnabar_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_polished_cinnabar_double_slab
@@ -5021,7 +5021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_sulfur_wall
@@ -5031,7 +5031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_sulfur_brick_stairs
@@ -5041,7 +5041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_birch_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_stripped_birch_wood
@@ -5051,7 +5051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cracked_nether_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_cracked_nether_bricks
@@ -5061,7 +5061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:powered_repeater. Block ID for SETBLOCK/FILL. Bedrock states: locked=false|true; minecraft:cardinal_direction=south|west|north|east; repeater_delay=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_powered_repeater
@@ -5071,7 +5071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_light_blue_candle
@@ -5081,7 +5081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pumpkin. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_pumpkin
@@ -5091,7 +5091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_tiles. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_deepslate_tiles
@@ -5101,7 +5101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_stone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_smooth_stone
@@ -5111,7 +5111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_gray_terracotta
@@ -5121,7 +5121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_trapdoor
@@ -5131,7 +5131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:granite_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_granite_slab
@@ -5141,7 +5141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_tulip. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_white_tulip
@@ -5151,7 +5151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_lime_concrete
@@ -5161,7 +5161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_black_candle_cake
@@ -5171,7 +5171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_mushroom. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_red_mushroom
@@ -5181,7 +5181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gilded_blackstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_gilded_blackstone
@@ -5191,7 +5191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_magenta_terracotta
@@ -5201,7 +5201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_cut_copper_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_exposed_cut_copper_stairs
@@ -5211,7 +5211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_mangrove_stairs
@@ -5221,7 +5221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_diorite_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_polished_diorite_slab
@@ -5231,7 +5231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_copper_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_cut_copper_stairs
@@ -5241,7 +5241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_lantern
@@ -5251,7 +5251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_cherry_button
@@ -5261,7 +5261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_yellow_candle_cake
@@ -5271,7 +5271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_mangrove_fence_gate
@@ -5281,7 +5281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sunflower. Block ID for SETBLOCK/FILL. Bedrock states: upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_sunflower
@@ -5291,7 +5291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_petals. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7; minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_pink_petals
@@ -5301,7 +5301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_bamboo_hanging_sign
@@ -5311,7 +5311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:infested_deepslate. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_infested_deepslate
@@ -5321,7 +5321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:soul_torch. Block ID for SETBLOCK/FILL. Bedrock states: torch_facing_direction=unknown|west|east|north|south|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_soul_torch
@@ -5331,7 +5331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:podzol. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_podzol
@@ -5341,7 +5341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_copper_block
@@ -5351,7 +5351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lit_redstone_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_lit_redstone_ore
@@ -5361,7 +5361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_tile_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_deepslate_tile_stairs
@@ -5371,7 +5371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_crimson_fence_gate
@@ -5381,7 +5381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deadbush. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_deadbush
@@ -5391,7 +5391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_double_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_double_cut_copper_slab
@@ -5401,7 +5401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_bricks
@@ -5411,7 +5411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_red_candle
@@ -5421,7 +5421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_cut_copper
@@ -5431,7 +5431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_golem_statue. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_golem_statue
@@ -5441,7 +5441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:iron_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_iron_ore
@@ -5451,7 +5451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_spruce_door
@@ -5461,7 +5461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:frosted_ice. Block ID for SETBLOCK/FILL. Bedrock states: age=0..15. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_frosted_ice
@@ -5471,7 +5471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chipped_anvil. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_chipped_anvil
@@ -5481,7 +5481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:large_amethyst_bud. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:block_face=down|up|north|south|west|east. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_large_amethyst_bud
@@ -5491,7 +5491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_door
@@ -5501,7 +5501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:suspicious_gravel. Block ID for SETBLOCK/FILL. Bedrock states: brushed_progress=0|1|2|3; hanging=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_suspicious_gravel
@@ -5511,7 +5511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_warped_trapdoor
@@ -5521,7 +5521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:flowing_water. Block ID for SETBLOCK/FILL. Bedrock states: liquid_depth=0..15. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_flowing_water
@@ -5531,7 +5531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brick_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_brick_block
@@ -5541,7 +5541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_trapdoor
@@ -5551,7 +5551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:quartz_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_quartz_stairs
@@ -5561,7 +5561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cave_vines. Block ID for SETBLOCK/FILL. Bedrock states: growing_plant_age=0..25. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_cave_vines
@@ -5571,7 +5571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_magenta_stained_glass_pane
@@ -5581,7 +5581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:iron_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_iron_bars
@@ -5591,7 +5591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_white_terracotta
@@ -5601,7 +5601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_oak_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_stripped_oak_wood
@@ -5611,7 +5611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_light_blue_carpet
@@ -5621,7 +5621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_oak_hanging_sign
@@ -5631,7 +5631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_white_concrete_powder
@@ -5641,7 +5641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:melon_stem. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; growth=0..7. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_melon_stem
@@ -5651,7 +5651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_crimson_planks
@@ -5661,7 +5661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_dark_oak_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_stripped_dark_oak_wood
@@ -5671,7 +5671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_cut_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_cut_copper
@@ -5681,7 +5681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_white_stained_glass
@@ -5691,7 +5691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:horn_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_horn_coral_wall_fan
@@ -5701,7 +5701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_oak_wood
@@ -5711,7 +5711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_purple_stained_glass_pane
@@ -5721,7 +5721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_trapdoor
@@ -5731,7 +5731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_wall_sign
@@ -5741,7 +5741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jukebox. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_jukebox
@@ -5751,7 +5751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_cherry_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_stripped_cherry_wood
@@ -5761,7 +5761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jigsaw. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; rotation=0|1|2|3. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_jigsaw
@@ -5771,7 +5771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_golem_statue. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_golem_statue
@@ -5781,7 +5781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_sulfur. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_chiseled_sulfur
@@ -5791,7 +5791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_cinnabar_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_polished_cinnabar_slab
@@ -5801,7 +5801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_prismarine_wall
@@ -5811,7 +5811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:border_block. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_border_block
@@ -5821,7 +5821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:shroomlight. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_shroomlight
@@ -5831,7 +5831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_bamboo_fence_gate
@@ -5841,7 +5841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cornflower. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_cornflower
@@ -5851,7 +5851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_polished_blackstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_chiseled_polished_blackstone
@@ -5861,7 +5861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_stairs
@@ -5871,7 +5871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_tile_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_deepslate_tile_wall
@@ -5881,7 +5881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_glass_pane
@@ -5891,7 +5891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_deepslate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_chiseled_deepslate
@@ -5901,7 +5901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_cut_copper_slab
@@ -5911,7 +5911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_sulfur_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_polished_sulfur_double_slab
@@ -5921,7 +5921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_red_stained_glass
@@ -5931,7 +5931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_wood
@@ -5941,7 +5941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:infested_stone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_infested_stone_bricks
@@ -5951,7 +5951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_acacia_pressure_plate
@@ -5961,7 +5961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_lightning_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_weathered_lightning_rod
@@ -5971,7 +5971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_bamboo_trapdoor
@@ -5981,7 +5981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_chiseled_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_oxidized_chiseled_copper
@@ -5991,7 +5991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_mangrove_wall_sign
@@ -6001,7 +6001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:raw_copper_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_raw_copper_block
@@ -6011,7 +6011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tall_dry_grass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_tall_dry_grass
@@ -6021,7 +6021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_oxidized_cut_copper_slab
@@ -6031,7 +6031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:horn_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_horn_coral_block
@@ -6041,7 +6041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_shelf
@@ -6051,7 +6051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:beetroot. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_beetroot
@@ -6061,7 +6061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_light_gray_candle_cake
@@ -6071,7 +6071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_white_candle
@@ -6081,7 +6081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:andesite_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_andesite_stairs
@@ -6091,7 +6091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_birch_planks
@@ -6101,7 +6101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:golden_rail. Block ID for SETBLOCK/FILL. Bedrock states: rail_data_bit=false|true; rail_direction=0..9. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_golden_rail
@@ -6111,7 +6111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_cyan_wool
@@ -6121,7 +6121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:petrified_oak_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_petrified_oak_double_slab
@@ -6131,7 +6131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:darkoak_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_darkoak_wall_sign
@@ -6141,7 +6141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_jungle_leaves
@@ -6151,7 +6151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_gray_shulker_box
@@ -6161,7 +6161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_sandstone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_red_sandstone_stairs
@@ -6171,7 +6171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_cyan_glazed_terracotta
@@ -6181,7 +6181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cracked_deepslate_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_cracked_deepslate_bricks
@@ -6191,7 +6191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fire_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_fire_coral_wall_fan
@@ -6201,7 +6201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_jungle_fence_gate
@@ -6211,7 +6211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_grate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_grate
@@ -6221,7 +6221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_grate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_grate
@@ -6231,7 +6231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_jungle_trapdoor
@@ -6241,7 +6241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dirt_with_roots. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_dirt_with_roots
@@ -6251,7 +6251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coal_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_coal_block
@@ -6261,7 +6261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_white_wool
@@ -6271,7 +6271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_warped_fence_gate
@@ -6281,7 +6281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_sandstone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_cut_sandstone_slab
@@ -6291,7 +6291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:skeleton_skull. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_skeleton_skull
@@ -6301,7 +6301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_chest
@@ -6311,7 +6311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_chain
@@ -6321,7 +6321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:composter. Block ID for SETBLOCK/FILL. Bedrock states: composter_fill_level=0..8. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_composter
@@ -6331,7 +6331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_double_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_waxed_double_cut_copper_slab
@@ -6341,7 +6341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:kelp. Block ID for SETBLOCK/FILL. Bedrock states: kelp_age=0..25. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_kelp
@@ -6351,7 +6351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_sulfur_double_slab
@@ -6361,7 +6361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_door
@@ -6371,7 +6371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_deepslate_bricks
@@ -6381,7 +6381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_blue_glazed_terracotta
@@ -6391,7 +6391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_light_blue_glazed_terracotta
@@ -6401,7 +6401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:rose_bush. Block ID for SETBLOCK/FILL. Bedrock states: upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_rose_bush
@@ -6411,7 +6411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:flowering_azalea. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_flowering_azalea
@@ -6421,7 +6421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_cut_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_oxidized_cut_copper
@@ -6431,7 +6431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_blue_wool
@@ -6441,7 +6441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_hanging_sign
@@ -6451,7 +6451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weeping_vines. Block ID for SETBLOCK/FILL. Bedrock states: weeping_vines_age=0..25. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_weeping_vines
@@ -6461,7 +6461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chorus_plant. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_down=false|true; minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_up=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_chorus_plant
@@ -6471,7 +6471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:water. Block ID for SETBLOCK/FILL. Bedrock states: liquid_depth=0..15. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_water
@@ -6481,7 +6481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mud_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_mud_brick_stairs
@@ -6491,7 +6491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:unpowered_repeater. Block ID for SETBLOCK/FILL. Bedrock states: locked=false|true; minecraft:cardinal_direction=south|west|north|east; repeater_delay=0|1|2|3. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_unpowered_repeater
@@ -6501,7 +6501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_stone_brick_wall
@@ -6511,7 +6511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_red_sandstone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_smooth_red_sandstone_stairs
@@ -6521,7 +6521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:andesite_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_andesite_wall
@@ -6531,7 +6531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_white_glazed_terracotta
@@ -6541,7 +6541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_warped_hyphae. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_stripped_warped_hyphae
@@ -6551,7 +6551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:trapped_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_trapped_chest
@@ -6561,7 +6561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_acacia_trapdoor
@@ -6571,7 +6571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_chest
@@ -6581,7 +6581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brain_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_brain_coral_block
@@ -6591,7 +6591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_chain
@@ -6601,7 +6601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_standing_sign
@@ -6611,7 +6611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_bamboo_planks
@@ -6621,7 +6621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:glow_lichen. Block ID for SETBLOCK/FILL. Bedrock states: multi_face_direction_bits=0..63. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_glow_lichen
@@ -6631,7 +6631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purpur_pillar. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_purpur_pillar
@@ -6641,7 +6641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wall_banner. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_wall_banner
@@ -6651,7 +6651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:twisting_vines. Block ID for SETBLOCK/FILL. Bedrock states: twisting_vines_age=0..25. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_twisting_vines
@@ -6661,7 +6661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_chiseled_copper
@@ -6671,7 +6671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_acacia_double_slab
@@ -6681,7 +6681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_door
@@ -6691,7 +6691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_oak_fence
@@ -6701,7 +6701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_moss_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_pale_moss_block
@@ -6711,7 +6711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:soul_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_soul_lantern
@@ -6721,7 +6721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dirt. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_dirt
@@ -6731,7 +6731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_blue_stained_glass
@@ -6741,7 +6741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deny. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_deny
@@ -6751,7 +6751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bee_nest. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; honey_level=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_bee_nest
@@ -6761,7 +6761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bubble_column. Block ID for SETBLOCK/FILL. Bedrock states: drag_down=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_bubble_column
@@ -6771,7 +6771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:campfire. Block ID for SETBLOCK/FILL. Bedrock states: extinguished=false|true; minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_campfire
@@ -6781,7 +6781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_stone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_smooth_stone_double_slab
@@ -6791,7 +6791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_light_blue_stained_glass
@@ -6801,7 +6801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:soul_soil. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_soul_soil
@@ -6811,7 +6811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:soul_sand. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_soul_sand
@@ -6821,7 +6821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:granite_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_granite_wall
@@ -6831,7 +6831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_spruce_hanging_sign
@@ -6841,7 +6841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_diorite. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_polished_diorite
@@ -6851,7 +6851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:reinforced_deepslate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_reinforced_deepslate
@@ -6861,7 +6861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fletching_table. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_fletching_table
@@ -6871,7 +6871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_cherry_leaves
@@ -6881,7 +6881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:creeper_head. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_creeper_head
@@ -6891,7 +6891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_black_glazed_terracotta
@@ -6901,7 +6901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_cut_copper_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_cut_copper_stairs
@@ -6911,7 +6911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_bulb. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_bulb
@@ -6921,7 +6921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dragon_head. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_dragon_head
@@ -6931,7 +6931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_bars
@@ -6941,7 +6941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:calibrated_sculk_sensor. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; sculk_sensor_phase=0|1|2. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_calibrated_sculk_sensor
@@ -6951,7 +6951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_prismarine_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_dark_prismarine_slab
@@ -6961,7 +6961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_copper_trapdoor
@@ -6971,7 +6971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_acacia_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_stripped_acacia_log
@@ -6981,7 +6981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_bricks
@@ -6991,7 +6991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobbled_deepslate_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_cobbled_deepslate_double_slab
@@ -7001,7 +7001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_warped_fence
@@ -7011,7 +7011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crafting_table. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_crafting_table
@@ -7021,7 +7021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sea_pickle. Block ID for SETBLOCK/FILL. Bedrock states: cluster_count=0|1|2|3; dead_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_sea_pickle
@@ -7031,7 +7031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_cherry_standing_sign
@@ -7041,7 +7041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_shelf
@@ -7051,7 +7051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:potent_sulfur. Block ID for SETBLOCK/FILL. Bedrock states: potent_sulfur_state=dry|wet|dormant|erupting|continuous. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_potent_sulfur
@@ -7061,7 +7061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_brown_concrete_powder
@@ -7071,7 +7071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_mangrove_hanging_sign
@@ -7081,7 +7081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_trapdoor
@@ -7091,7 +7091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_brown_candle
@@ -7101,7 +7101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_stone_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_mossy_stone_brick_stairs
@@ -7111,7 +7111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_end_rod
@@ -7121,7 +7121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_stem. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_crimson_stem
@@ -7131,7 +7131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_green_concrete
@@ -7141,7 +7141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_tuff_brick_double_slab
@@ -7151,7 +7151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_crimson_slab
@@ -7161,7 +7161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_hyphae. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_warped_hyphae
@@ -7171,7 +7171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_wart_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_warped_wart_block
@@ -7181,7 +7181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_light_gray_shulker_box
@@ -7191,7 +7191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:resin_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_resin_bricks
@@ -7201,7 +7201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:carrots. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_carrots
@@ -7211,7 +7211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_tuff_stairs
@@ -7221,7 +7221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_yellow_carpet
@@ -7231,7 +7231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_cyan_stained_glass
@@ -7241,7 +7241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_black_stained_glass
@@ -7251,7 +7251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_door
@@ -7261,7 +7261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_horn_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_dead_horn_coral
@@ -7271,7 +7271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:andesite_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_andesite_double_slab
@@ -7281,7 +7281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:grass_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_grass_block
@@ -7291,7 +7291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tripwire_hook. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; direction=0|1|2|3; powered_bit=false|true. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_tripwire_hook
@@ -7301,7 +7301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cave_vines_body_with_berries. Block ID for SETBLOCK/FILL. Bedrock states: growing_plant_age=0..25. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_cave_vines_body_with_berries
@@ -7311,7 +7311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_pressure_plate
@@ -7321,7 +7321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_copper_door
@@ -7331,7 +7331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_birch_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_stripped_birch_log
@@ -7341,7 +7341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tinted_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_tinted_glass
@@ -7351,7 +7351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:big_dripleaf. Block ID for SETBLOCK/FILL. Bedrock states: big_dripleaf_head=false|true; big_dripleaf_tilt=none|unstable|partial_tilt|full_tilt; minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_big_dripleaf
@@ -7361,7 +7361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_sandstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_cut_sandstone
@@ -7371,7 +7371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_warped_hanging_sign
@@ -7381,7 +7381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_lime_wool
@@ -7391,7 +7391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_blue_candle_cake
@@ -7401,7 +7401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sweet_berry_bush. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_sweet_berry_bush
@@ -7411,7 +7411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_slab
@@ -7421,7 +7421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:reeds. Block ID for SETBLOCK/FILL. Bedrock states: age=0..15. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_reeds
@@ -7431,7 +7431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_black_shulker_box
@@ -7441,7 +7441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_golem_statue. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_golem_statue
@@ -7451,7 +7451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_jungle_sapling
@@ -7461,7 +7461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_sandstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_chiseled_sandstone
@@ -7471,7 +7471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:barrier. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_barrier
@@ -7481,7 +7481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:torchflower_crop. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_torchflower_crop
@@ -7491,7 +7491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_black_carpet
@@ -7501,7 +7501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_log
@@ -7511,7 +7511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_jungle_standing_sign
@@ -7521,7 +7521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_cherry_double_slab
@@ -7531,7 +7531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_weathered_cut_copper_slab
@@ -7541,7 +7541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_lantern
@@ -7551,7 +7551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_leaves
@@ -7561,7 +7561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_nether_brick_slab
@@ -7571,7 +7571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fire. Block ID for SETBLOCK/FILL. Bedrock states: age=0..15; minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_up=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_fire
@@ -7581,7 +7581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fern. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_fern
@@ -7591,7 +7591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purpur_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_purpur_double_slab
@@ -7601,7 +7601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:torchflower. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_torchflower
@@ -7611,7 +7611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:short_dry_grass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_short_dry_grass
@@ -7621,7 +7621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:infested_stone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_infested_stone
@@ -7631,7 +7631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_hanging_moss. Block ID for SETBLOCK/FILL. Bedrock states: tip=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_pale_hanging_moss
@@ -7641,7 +7641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_moss_carpet. Block ID for SETBLOCK/FILL. Bedrock states: pale_moss_carpet_side_east=none|short|tall; pale_moss_carpet_side_north=none|short|tall; pale_moss_carpet_side_south=none|short|tall; pale_moss_carpet_side_west=none|short|tall; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_pale_moss_carpet
@@ -7651,7 +7651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_portal_frame. Block ID for SETBLOCK/FILL. Bedrock states: end_portal_eye_bit=false|true; minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_end_portal_frame
@@ -7661,7 +7661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_bamboo_pressure_plate
@@ -7671,7 +7671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_prismarine
@@ -7681,7 +7681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_magenta_candle_cake
@@ -7691,7 +7691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_trapdoor
@@ -7701,7 +7701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mushroom_stem. Block ID for SETBLOCK/FILL. Bedrock states: huge_mushroom_bits=0..15. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_mushroom_stem
@@ -7711,7 +7711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_black_terracotta
@@ -7721,7 +7721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:resin_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_resin_brick_stairs
@@ -7731,7 +7731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_brick_stairs
@@ -7741,7 +7741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_gold_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_deepslate_gold_ore
@@ -7751,7 +7751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:ancient_debris. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_ancient_debris
@@ -7761,7 +7761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:vault. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; ominous=false|true; vault_state=inactive|active|unlocking|ejecting. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_vault
@@ -7771,7 +7771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:beehive. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; honey_level=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_beehive
@@ -7781,7 +7781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_jungle_door
@@ -7791,7 +7791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_glass
@@ -7801,7 +7801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wither_rose. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_wither_rose
@@ -7811,7 +7811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_nether_brick_double_slab
@@ -7821,7 +7821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_cut_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_exposed_cut_copper
@@ -7831,7 +7831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_cut_copper_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_cut_copper_stairs
@@ -7841,7 +7841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_roots. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_mangrove_roots
@@ -7851,7 +7851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_yellow_candle
@@ -7861,7 +7861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_acacia_stairs
@@ -7871,7 +7871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_mosaic_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_bamboo_mosaic_stairs
@@ -7881,7 +7881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_brown_concrete
@@ -7891,7 +7891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_cherry_slab
@@ -7901,7 +7901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_resin_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_chiseled_resin_bricks
@@ -7911,7 +7911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bubble_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_bubble_coral
@@ -7921,7 +7921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_orange_shulker_box
@@ -7931,7 +7931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_light_gray_candle
@@ -7941,7 +7941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_pressure_plate
@@ -7951,7 +7951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_acacia_standing_sign
@@ -7961,7 +7961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_granite_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_polished_granite_slab
@@ -7971,7 +7971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_cinnabar
@@ -7981,7 +7981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_red_sandstone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_smooth_red_sandstone_double_slab
@@ -7991,7 +7991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_tuff_brick_stairs
@@ -8001,7 +8001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_blue_shulker_box
@@ -8011,7 +8011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_bulb. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true; powered_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_bulb
@@ -8021,7 +8021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_bars
@@ -8031,7 +8031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_fire_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_dead_fire_coral
@@ -8041,7 +8041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_stone_brick_slab
@@ -8051,7 +8051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_crimson_stairs
@@ -8061,7 +8061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_bars
@@ -8071,7 +8071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_spruce_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_stripped_spruce_log
@@ -8081,7 +8081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_bulb. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_bulb
@@ -8091,7 +8091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pumpkin_stem. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; growth=0..7. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_pumpkin_stem
@@ -8101,7 +8101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:azalea_leaves_flowered. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_azalea_leaves_flowered
@@ -8111,7 +8111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sticky_piston_arm_collision. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_sticky_piston_arm_collision
@@ -8121,7 +8121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_cinnabar. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_chiseled_cinnabar
@@ -8131,7 +8131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_nylium. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_warped_nylium
@@ -8141,7 +8141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_emerald_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_deepslate_emerald_ore
@@ -8151,7 +8151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_acacia_sapling
@@ -8161,7 +8161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:quartz_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_quartz_bricks
@@ -8171,7 +8171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:andesite_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_andesite_slab
@@ -8181,7 +8181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:unpowered_comparator. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; output_lit_bit=false|true; output_subtract_bit=false|true. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_unpowered_comparator
@@ -8191,7 +8191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_lime_candle
@@ -8201,7 +8201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:structure_block. Block ID for SETBLOCK/FILL. Bedrock states: structure_block_type=data|save|load|corner|invalid|export. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_structure_block
@@ -8211,7 +8211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_end_brick_stairs
@@ -8221,7 +8221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_purple_terracotta
@@ -8231,7 +8231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:target. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_target
@@ -8241,7 +8241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wooden_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_wooden_button
@@ -8251,7 +8251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_mangrove_door
@@ -8261,7 +8261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_stone_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_end_stone_brick_double_slab
@@ -8271,7 +8271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_door
@@ -8281,7 +8281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pearlescent_froglight. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_pearlescent_froglight
@@ -8291,7 +8291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_bamboo_button
@@ -8301,7 +8301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tall_grass. Block ID for SETBLOCK/FILL. Bedrock states: upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_tall_grass
@@ -8311,7 +8311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_lantern
@@ -8321,7 +8321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_12. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_light_block_12
@@ -8331,7 +8331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_13. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_light_block_13
@@ -8341,7 +8341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_10. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_light_block_10
@@ -8351,7 +8351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_11. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_light_block_11
@@ -8361,7 +8361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_14. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_light_block_14
@@ -8371,7 +8371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block_15. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_light_block_15
@@ -8381,7 +8381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_sprouts. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_nether_sprouts
@@ -8391,7 +8391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_cyan_stained_glass_pane
@@ -8401,7 +8401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_horn_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_dead_horn_coral_block
@@ -8411,7 +8411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:verdant_froglight. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_verdant_froglight
@@ -8421,7 +8421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:resin_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_resin_block
@@ -8431,7 +8431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_warped_slab
@@ -8441,7 +8441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_stem. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_warped_stem
@@ -8451,7 +8451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:horn_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_horn_coral_fan
@@ -8461,7 +8461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_green_shulker_box
@@ -8471,7 +8471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:large_fern. Block ID for SETBLOCK/FILL. Bedrock states: upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_large_fern
@@ -8481,7 +8481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_crimson_hyphae. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_stripped_crimson_hyphae
@@ -8491,7 +8491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cocoa. Block ID for SETBLOCK/FILL. Bedrock states: age=0..15; direction=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_cocoa
@@ -8501,7 +8501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lever. Block ID for SETBLOCK/FILL. Bedrock states: lever_direction=down_east_west|east|west|south|north|up_north_south|up_east_west|down_north_south; open_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_lever
@@ -8511,7 +8511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_stairs
@@ -8521,7 +8521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_bamboo_slab
@@ -8531,7 +8531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_brick_stairs
@@ -8541,7 +8541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_trapdoor
@@ -8551,7 +8551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_red_sandstone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_smooth_red_sandstone_slab
@@ -8561,7 +8561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:moss_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_moss_block
@@ -8571,7 +8571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_purple_concrete_powder
@@ -8581,7 +8581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_pink_glazed_terracotta
@@ -8591,7 +8591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:short_grass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_short_grass
@@ -8601,7 +8601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_cut_copper_slab
@@ -8611,7 +8611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fire_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_fire_coral_fan
@@ -8621,7 +8621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_spruce_trapdoor
@@ -8631,7 +8631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chain_command_block. Block ID for SETBLOCK/FILL. Bedrock states: conditional_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_chain_command_block
@@ -8641,7 +8641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_sandstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_red_sandstone
@@ -8651,7 +8651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_nether_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_red_nether_brick_slab
@@ -8661,7 +8661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_chiseled_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_exposed_chiseled_copper
@@ -8671,7 +8671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_spruce_fence_gate
@@ -8681,7 +8681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_exposed_cut_copper_slab
@@ -8691,7 +8691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_nether_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_red_nether_brick_stairs
@@ -8701,7 +8701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_green_glazed_terracotta
@@ -8711,7 +8711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_jungle_planks
@@ -8721,7 +8721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_redstone_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_deepslate_redstone_ore
@@ -8731,7 +8731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_brain_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_dead_brain_coral_block
@@ -8741,7 +8741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_mangrove_fence
@@ -8751,7 +8751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_grate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_grate
@@ -8761,7 +8761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:anvil. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_anvil
@@ -8771,7 +8771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_birch_trapdoor
@@ -8781,7 +8781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_tuff_bricks
@@ -8791,7 +8791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_mangrove_leaves
@@ -8801,7 +8801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobbled_deepslate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_cobbled_deepslate
@@ -8811,7 +8811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:quartz_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_quartz_slab
@@ -8821,7 +8821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bookshelf. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_bookshelf
@@ -8831,7 +8831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mud. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_mud
@@ -8841,7 +8841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lit_pumpkin. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_lit_pumpkin
@@ -8851,7 +8851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:ice. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_ice
@@ -8861,7 +8861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:air. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_air
@@ -8871,7 +8871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bed. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; head_piece_bit=false|true; occupied_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_bed
@@ -8881,7 +8881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:black_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_black_concrete
@@ -8891,7 +8891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tnt. Block ID for SETBLOCK/FILL. Bedrock states: explode_bit=false|true. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_tnt
@@ -8901,7 +8901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_purple_candle_cake
@@ -8911,7 +8911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:web. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_web
@@ -8921,7 +8921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_tube_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_dead_tube_coral_fan
@@ -8931,7 +8931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_chest
@@ -8941,7 +8941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_chain
@@ -8951,7 +8951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_standing_sign
@@ -8961,7 +8961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_diorite_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_polished_diorite_stairs
@@ -8971,7 +8971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_blue_concrete_powder
@@ -8981,7 +8981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_orange_concrete
@@ -8991,7 +8991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crying_obsidian. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_crying_obsidian
@@ -9001,7 +9001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_lime_carpet
@@ -9011,7 +9011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:closed_eyeblossom. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_closed_eyeblossom
@@ -9021,7 +9021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_fire_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_dead_fire_coral_fan
@@ -9031,7 +9031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:decorated_pot. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_decorated_pot
@@ -9041,7 +9041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:granite_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_granite_double_slab
@@ -9051,7 +9051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:enchanting_table. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_enchanting_table
@@ -9061,7 +9061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_wall
@@ -9071,7 +9071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_double_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_double_cut_copper_slab
@@ -9081,7 +9081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bubble_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_bubble_coral_wall_fan
@@ -9091,7 +9091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_tulip. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_orange_tulip
@@ -9101,7 +9101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_brown_shulker_box
@@ -9111,7 +9111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:azalea. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_azalea
@@ -9121,7 +9121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mud_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_mud_bricks
@@ -9131,7 +9131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_birch_wall_sign
@@ -9141,7 +9141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_bamboo_wall_sign
@@ -9151,7 +9151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_acacia_wood
@@ -9161,7 +9161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_sulfur_brick_wall
@@ -9171,7 +9171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_gray_stained_glass_pane
@@ -9181,7 +9181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:hopper. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; toggle_bit=false|true. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_hopper
@@ -9191,7 +9191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bell. Block ID for SETBLOCK/FILL. Bedrock states: attachment=standing|hanging|side|multiple; direction=0|1|2|3; toggle_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_bell
@@ -9201,7 +9201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lectern. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_lectern
@@ -9211,7 +9211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bush. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_bush
@@ -9221,7 +9221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_crimson_stem. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_stripped_crimson_stem
@@ -9231,7 +9231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:standing_banner. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_standing_banner
@@ -9241,7 +9241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_light_blue_shulker_box
@@ -9251,7 +9251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_jungle_stairs
@@ -9261,7 +9261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_propagule. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true; propagule_stage=0..4. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_mangrove_propagule
@@ -9271,7 +9271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cactus. Block ID for SETBLOCK/FILL. Bedrock states: age=0..15. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_cactus
@@ -9281,7 +9281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:budding_amethyst. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_budding_amethyst
@@ -9291,7 +9291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sniffer_egg. Block ID for SETBLOCK/FILL. Bedrock states: cracked_state=no_cracks|cracked|max_cracked. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_sniffer_egg
@@ -9301,7 +9301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_diorite_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_polished_diorite_double_slab
@@ -9311,7 +9311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_birch_stairs
@@ -9321,7 +9321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_nether_brick_wall
@@ -9331,7 +9331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_purple_glazed_terracotta
@@ -9341,7 +9341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:green_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_green_concrete_powder
@@ -9351,7 +9351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bedrock. Block ID for SETBLOCK/FILL. Bedrock states: infiniburn_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_bedrock
@@ -9361,7 +9361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_spruce_slab
@@ -9371,7 +9371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blackstone_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_blackstone_stairs
@@ -9381,7 +9381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_ice. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_blue_ice
@@ -9391,7 +9391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_cyan_shulker_box
@@ -9401,7 +9401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_andesite_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_polished_andesite_stairs
@@ -9411,7 +9411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_horn_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_dead_horn_coral_wall_fan
@@ -9421,7 +9421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:piglin_head. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_piglin_head
@@ -9431,7 +9431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sculk. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_sculk
@@ -9441,7 +9441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:netherrack. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_netherrack
@@ -9451,7 +9451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_purple_candle
@@ -9461,7 +9461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_spruce_standing_sign
@@ -9471,7 +9471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mangrove_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_mangrove_button
@@ -9481,7 +9481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_orange_carpet
@@ -9491,7 +9491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_horn_coral_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_fan_direction=0|1. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_dead_horn_coral_fan
@@ -9501,7 +9501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_lantern
@@ -9511,7 +9511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_crimson_shelf
@@ -9521,7 +9521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_copper_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_copper_door
@@ -9531,7 +9531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_red_stained_glass_pane
@@ -9541,7 +9541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lit_blast_furnace. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_lit_blast_furnace
@@ -9551,7 +9551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_lightning_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_lightning_rod
@@ -9561,7 +9561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_brick_slab
@@ -9571,7 +9571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_pink_stained_glass_pane
@@ -9581,7 +9581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_light_blue_wool
@@ -9591,7 +9591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:allow. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_allow
@@ -9601,7 +9601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_fence
@@ -9611,7 +9611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_birch_door
@@ -9621,7 +9621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_shelf. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east; powered_bit=false|true; powered_shelf_type=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_cherry_shelf
@@ -9631,7 +9631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chest. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_chest
@@ -9641,7 +9641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_cherry_wood
@@ -9651,7 +9651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:clay. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_clay
@@ -9661,7 +9661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_cherry_stairs
@@ -9671,7 +9671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cake. Block ID for SETBLOCK/FILL. Bedrock states: bite_counter=0..6. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_cake
@@ -9681,7 +9681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_hanging_sign. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; facing_direction=0..5; ground_sign_direction=0..15; hanging=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_crimson_hanging_sign
@@ -9691,7 +9691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sculk_vein. Block ID for SETBLOCK/FILL. Bedrock states: multi_face_direction_bits=0..63. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_sculk_vein
@@ -9701,7 +9701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_brain_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_dead_brain_coral
@@ -9711,7 +9711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_coal_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_deepslate_coal_ore
@@ -9721,7 +9721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_cut_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_weathered_cut_copper
@@ -9731,7 +9731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_warped_standing_sign
@@ -9741,7 +9741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_andesite_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_polished_andesite_double_slab
@@ -9751,7 +9751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_cinnabar. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_polished_cinnabar
@@ -9761,7 +9761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cracked_polished_blackstone_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_cracked_polished_blackstone_bricks
@@ -9771,7 +9771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_bamboo_standing_sign
@@ -9781,7 +9781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:flowing_lava. Block ID for SETBLOCK/FILL. Bedrock states: liquid_depth=0..15. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_flowing_lava
@@ -9791,7 +9791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wither_skeleton_skull. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_wither_skeleton_skull
@@ -9801,7 +9801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_tuff. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_polished_tuff
@@ -9811,7 +9811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magenta_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_magenta_stained_glass
@@ -9821,7 +9821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_acacia_button
@@ -9831,7 +9831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lit_furnace. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_lit_furnace
@@ -9841,7 +9841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_nether_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_chiseled_nether_bricks
@@ -9851,7 +9851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:warped_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_warped_button
@@ -9861,7 +9861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_red_concrete_powder
@@ -9871,7 +9871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_light_gray_concrete_powder
@@ -9881,7 +9881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_lapis_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_deepslate_lapis_ore
@@ -9891,7 +9891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_bubble_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_dead_bubble_coral
@@ -9901,7 +9901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_cherry_sapling
@@ -9911,7 +9911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_cherry_log
@@ -9921,7 +9921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_prismarine_stairs
@@ -9931,7 +9931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_white_carpet
@@ -9941,7 +9941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_sulfur_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_polished_sulfur_slab
@@ -9951,7 +9951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_cyan_concrete
@@ -9961,7 +9961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_tuff_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_polished_tuff_stairs
@@ -9971,7 +9971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dragon_egg. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_dragon_egg
@@ -9981,7 +9981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blue_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_blue_concrete
@@ -9991,7 +9991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_brick. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_nether_brick
@@ -10001,7 +10001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_iron_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_deepslate_iron_ore
@@ -10011,7 +10011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxeye_daisy. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_oxeye_daisy
@@ -10021,7 +10021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wheat. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_wheat
@@ -10031,7 +10031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_cut_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_waxed_cut_copper
@@ -10041,7 +10041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_sulfur
@@ -10051,7 +10051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:iron_chain. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_iron_chain
@@ -10061,7 +10061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:resin_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_resin_brick_slab
@@ -10071,7 +10071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:heavy_core. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_heavy_core
@@ -10081,7 +10081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobbled_deepslate_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_cobbled_deepslate_slab
@@ -10091,7 +10091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lilac. Block ID for SETBLOCK/FILL. Bedrock states: upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_lilac
@@ -10101,7 +10101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_trapdoor
@@ -10111,7 +10111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_quartz_block. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_chiseled_quartz_block
@@ -10121,7 +10121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spore_blossom. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_spore_blossom
@@ -10131,7 +10131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_exposed_copper_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_waxed_exposed_copper_lantern
@@ -10141,7 +10141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_crimson_standing_sign
@@ -10151,7 +10151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:darkoak_standing_sign. Block ID for SETBLOCK/FILL. Bedrock states: ground_sign_direction=0..15. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_darkoak_standing_sign
@@ -10161,7 +10161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_double_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_weathered_double_cut_copper_slab
@@ -10171,7 +10171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_stairs
@@ -10181,7 +10181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:emerald_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_emerald_ore
@@ -10191,7 +10191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_mushroom_block. Block ID for SETBLOCK/FILL. Bedrock states: huge_mushroom_bits=0..15. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_brown_mushroom_block
@@ -10201,7 +10201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_gray_concrete_powder
@@ -10211,7 +10211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:petrified_oak_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_petrified_oak_slab
@@ -10221,7 +10221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_gray_concrete
@@ -10231,7 +10231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_pink_candle
@@ -10241,7 +10241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_nether_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_red_nether_brick_wall
@@ -10251,7 +10251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_shulker_box. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_purple_shulker_box
@@ -10261,7 +10261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:carved_pumpkin. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_carved_pumpkin
@@ -10271,7 +10271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dropper. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; triggered_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_dropper
@@ -10281,7 +10281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_spruce_wall_sign
@@ -10291,7 +10291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_warped_stem. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_stripped_warped_stem
@@ -10301,7 +10301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_candle
@@ -10311,7 +10311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_andesite_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_polished_andesite_slab
@@ -10321,7 +10321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pointed_dripstone. Block ID for SETBLOCK/FILL. Bedrock states: dripstone_thickness=tip|frustum|middle|base|merge; hanging=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_pointed_dripstone
@@ -10331,7 +10331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_red_carpet
@@ -10341,7 +10341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cut_red_sandstone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_cut_red_sandstone_slab
@@ -10351,7 +10351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_brick_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_deepslate_brick_stairs
@@ -10361,7 +10361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_prismarine_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_dark_prismarine_stairs
@@ -10371,7 +10371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:creaking_heart. Block ID for SETBLOCK/FILL. Bedrock states: creaking_heart_state=uprooted|dormant|awake; natural=false|true; pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_creaking_heart
@@ -10381,7 +10381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_button
@@ -10391,7 +10391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_tuff_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_chiseled_tuff_bricks
@@ -10401,7 +10401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_blue_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_light_blue_concrete
@@ -10411,7 +10411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:exposed_copper_golem_statue. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_exposed_copper_golem_statue
@@ -10421,7 +10421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_tulip. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_red_tulip
@@ -10431,7 +10431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:trip_wire. Block ID for SETBLOCK/FILL. Bedrock states: attached_bit=false|true; disarmed_bit=false|true; minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true; powered_bit=false|true; suspended_bit=false|true. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_trip_wire
@@ -10441,7 +10441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cauldron. Block ID for SETBLOCK/FILL. Bedrock states: cauldron_liquid=water|lava|powder_snow; fill_level=0..6. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_cauldron
@@ -10451,7 +10451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cave_vines_head_with_berries. Block ID for SETBLOCK/FILL. Bedrock states: growing_plant_age=0..25. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_cave_vines_head_with_berries
@@ -10461,7 +10461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tube_coral_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_tube_coral_block
@@ -10471,7 +10471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_red_sandstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_chiseled_red_sandstone
@@ -10481,7 +10481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dead_tube_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_dead_tube_coral_wall_fan
@@ -10491,7 +10491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_birch_sapling
@@ -10501,7 +10501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dark_oak_trapdoor. Block ID for SETBLOCK/FILL. Bedrock states: direction=0|1|2|3; open_bit=false|true; upside_down_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_dark_oak_trapdoor
@@ -10511,7 +10511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_orange_terracotta
@@ -10521,7 +10521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_brick_slab
@@ -10531,7 +10531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper
@@ -10541,7 +10541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oak_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_oak_planks
@@ -10551,7 +10551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_oak_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_stripped_oak_log
@@ -10561,7 +10561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_stone_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_smooth_stone_slab
@@ -10571,7 +10571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_andesite. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_polished_andesite
@@ -10581,7 +10581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sea_lantern. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_sea_lantern
@@ -10591,7 +10591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brewing_stand. Block ID for SETBLOCK/FILL. Bedrock states: brewing_stand_slot_a_bit=false|true; brewing_stand_slot_b_bit=false|true; brewing_stand_slot_c_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_brewing_stand
@@ -10601,7 +10601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_sapling. Block ID for SETBLOCK/FILL. Bedrock states: age_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_bamboo_sapling
@@ -10611,7 +10611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_bulb. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_bulb
@@ -10621,7 +10621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper_bars. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper_bars
@@ -10631,7 +10631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blast_furnace. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_blast_furnace
@@ -10641,7 +10641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_roots. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_crimson_roots
@@ -10651,7 +10651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_acacia_slab
@@ -10661,7 +10661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stonecutter_block. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_stonecutter_block
@@ -10671,7 +10671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_quartz_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_smooth_quartz_slab
@@ -10681,7 +10681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sulfur_brick_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_sulfur_brick_slab
@@ -10691,7 +10691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_yellow_concrete_powder
@@ -10701,7 +10701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_white_candle_cake
@@ -10711,7 +10711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_candle_cake
@@ -10721,7 +10721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_stained_glass_pane. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_lime_stained_glass_pane
@@ -10731,7 +10731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:end_portal. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_end_portal
@@ -10741,7 +10741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_stained_glass. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_yellow_stained_glass
@@ -10751,7 +10751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_cinnabar_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_polished_cinnabar_stairs
@@ -10761,7 +10761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:jungle_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_jungle_double_slab
@@ -10771,7 +10771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_granite_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_polished_granite_double_slab
@@ -10781,7 +10781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_wood. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_spruce_wood
@@ -10791,7 +10791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:blackstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_blackstone
@@ -10801,7 +10801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_acacia_fence_gate
@@ -10811,7 +10811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lit_deepslate_redstone_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_lit_deepslate_redstone_ore
@@ -10821,7 +10821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wildflowers. Block ID for SETBLOCK/FILL. Bedrock states: growth=0..7; minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_wildflowers
@@ -10831,7 +10831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lit_smoker. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_lit_smoker
@@ -10841,7 +10841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lapis_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_lapis_ore
@@ -10851,7 +10851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_red_concrete
@@ -10861,7 +10861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pink_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_pink_carpet
@@ -10871,7 +10871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_quartz_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_smooth_quartz_stairs
@@ -10881,7 +10881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_red_candle_cake
@@ -10891,7 +10891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_lantern
@@ -10901,7 +10901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:azalea_leaves. Block ID for SETBLOCK/FILL. Bedrock states: persistent_bit=false|true; update_bit=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_azalea_leaves
@@ -10911,7 +10911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purpur_block. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_purpur_block
@@ -10921,7 +10921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_wall_sign. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_cherry_wall_sign
@@ -10931,7 +10931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cyan_candle. Block ID for SETBLOCK/FILL. Bedrock states: candles=0|1|2|3; lit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_cyan_candle
@@ -10941,7 +10941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper
@@ -10951,7 +10951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:repeating_command_block. Block ID for SETBLOCK/FILL. Bedrock states: conditional_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_repeating_command_block
@@ -10961,7 +10961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:nether_wart. Block ID for SETBLOCK/FILL. Bedrock states: age=0..15. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_nether_wart
@@ -10971,7 +10971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_purple_carpet
@@ -10981,7 +10981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_double_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_double_cut_copper_slab
@@ -10991,7 +10991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_fungus. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_crimson_fungus
@@ -11001,7 +11001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_cherry_planks
@@ -11011,7 +11011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_deepslate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_polished_deepslate
@@ -11021,7 +11021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tuff_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_tuff_double_slab
@@ -11031,7 +11031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:smooth_red_sandstone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_smooth_red_sandstone
@@ -11041,7 +11041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purpur_stairs. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:corner=none|inner_left|inner_right|outer_left|outer_right; upside_down_bit=false|true; weirdo_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_purpur_stairs
@@ -11051,7 +11051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tube_coral. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_tube_coral
@@ -11061,7 +11061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_door
@@ -11071,7 +11071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:portal. Block ID for SETBLOCK/FILL. Bedrock states: portal_axis=unknown|x|z. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_portal
@@ -11081,7 +11081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_brick_wall
@@ -11091,7 +11091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_birch_button
@@ -11101,7 +11101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:peony. Block ID for SETBLOCK/FILL. Bedrock states: upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_peony
@@ -11111,7 +11111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:command_block. Block ID for SETBLOCK/FILL. Bedrock states: conditional_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_command_block
@@ -11121,7 +11121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_blackstone_button. Block ID for SETBLOCK/FILL. Bedrock states: button_pressed_bit=false|true; facing_direction=0..5. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_polished_blackstone_button
@@ -11131,7 +11131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crafter. Block ID for SETBLOCK/FILL. Bedrock states: crafting=false|true; orientation=down_east|down_north|down_south|down_west|up_east|up_north|up_south|up_west|west_up|east_up|north_up|south_up; triggered_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_crafter
@@ -11141,7 +11141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:spruce_planks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_spruce_planks
@@ -11151,7 +11151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_cobblestone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_mossy_cobblestone_double_slab
@@ -11161,7 +11161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:furnace. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_furnace
@@ -11171,7 +11171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:amethyst_cluster. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:block_face=down|up|north|south|west|east. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_amethyst_cluster
@@ -11181,7 +11181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_chiseled_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_waxed_chiseled_copper
@@ -11191,7 +11191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_cut_copper_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_waxed_cut_copper_slab
@@ -11201,7 +11201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_deepslate_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_polished_deepslate_wall
@@ -11211,7 +11211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine_brick_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_prismarine_brick_double_slab
@@ -11221,7 +11221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dried_kelp_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_dried_kelp_block
@@ -11231,7 +11231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_crimson_fence
@@ -11241,7 +11241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cinnabar_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_cinnabar_slab
@@ -11251,7 +11251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chiseled_tuff. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_chiseled_tuff
@@ -11261,7 +11261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_lime_concrete_powder
@@ -11271,7 +11271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:turtle_egg. Block ID for SETBLOCK/FILL. Bedrock states: cracked_state=no_cracks|cracked|max_cracked; turtle_egg_count=one_egg|two_egg|three_egg|four_egg. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_turtle_egg
@@ -11281,7 +11281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:magma. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nether End and Underground"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_magma
@@ -11291,7 +11291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dispenser. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; triggered_bit=false|true. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_dispenser
@@ -11301,7 +11301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:brown_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_brown_terracotta
@@ -11311,7 +11311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobblestone_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_cobblestone_double_slab
@@ -11321,7 +11321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:deepslate_diamond_ore. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_deepslate_diamond_ore
@@ -11331,7 +11331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:grindstone. Block ID for SETBLOCK/FILL. Bedrock states: attachment=standing|hanging|side|multiple; direction=0|1|2|3. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_grindstone
@@ -11341,7 +11341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_copper_golem_statue. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_waxed_copper_golem_statue
@@ -11351,7 +11351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_light_gray_wool
@@ -11361,7 +11361,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:soul_campfire. Block ID for SETBLOCK/FILL. Bedrock states: extinguished=false|true; minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_soul_campfire
@@ -11371,7 +11371,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:prismarine_bricks. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_prismarine_bricks
@@ -11381,7 +11381,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wooden_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_wooden_pressure_plate
@@ -11391,7 +11391,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sandstone_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_sandstone_wall
@@ -11401,7 +11401,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_birch_fence
@@ -11411,7 +11411,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_lime_candle_cake
@@ -11421,7 +11421,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_oxidized_copper_grate. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_waxed_oxidized_copper_grate
@@ -11431,7 +11431,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:damaged_anvil. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:cardinal_direction=south|west|north|east. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_damaged_anvil
@@ -11441,7 +11441,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:birch_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_birch_double_slab
@@ -11451,7 +11451,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:white_concrete. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_white_concrete
@@ -11461,7 +11461,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:trial_spawner. Block ID for SETBLOCK/FILL. Bedrock states: ominous=false|true; trial_spawner_state=0..5. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_trial_spawner
@@ -11471,7 +11471,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:acacia_fence. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:connection_east=false|true; minecraft:connection_north=false|true; minecraft:connection_south=false|true; minecraft:connection_west=false|true. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_acacia_fence
@@ -11481,7 +11481,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:grass_path. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_grass_path
@@ -11491,7 +11491,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:resin_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_resin_brick_wall
@@ -11501,7 +11501,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cobbled_deepslate_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_cobbled_deepslate_wall
@@ -11511,7 +11511,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:waxed_weathered_lightning_rod. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5; powered_bit=false|true. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_waxed_weathered_lightning_rod
@@ -11521,7 +11521,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_concrete_powder. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_orange_concrete_powder
@@ -11531,7 +11531,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:orange_candle_cake. Block ID for SETBLOCK/FILL. Bedrock states: lit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Food and Potions"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_orange_candle_cake
@@ -11541,7 +11541,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:weathered_copper. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_weathered_copper
@@ -11551,7 +11551,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:mossy_stone_brick_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_mossy_stone_brick_wall
@@ -11561,7 +11561,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:unlit_redstone_torch. Block ID for SETBLOCK/FILL. Bedrock states: torch_facing_direction=unknown|west|east|north|south|top. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_unlit_redstone_torch
@@ -11571,7 +11571,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:polished_sulfur_wall. Block ID for SETBLOCK/FILL. Bedrock states: wall_connection_type_east=none|short|tall; wall_connection_type_north=none|short|tall; wall_connection_type_south=none|short|tall; wall_connection_type_west=none|short|tall; wall_post_bit=false|true. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_polished_sulfur_wall
@@ -11581,7 +11581,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pale_oak_double_slab. Block ID for SETBLOCK/FILL. Bedrock states: minecraft:vertical_half=bottom|top. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_pale_oak_double_slab
@@ -11591,7 +11591,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lime_terracotta. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_lime_terracotta
@@ -11601,7 +11601,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cherry_fence_gate. Block ID for SETBLOCK/FILL. Bedrock states: in_wall_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_cherry_fence_gate
@@ -11611,7 +11611,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gray_glazed_terracotta. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_gray_glazed_terracotta
@@ -11621,7 +11621,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lodestone. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_lodestone
@@ -11631,7 +11631,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:bamboo_mosaic. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="A-B"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_bamboo_mosaic
@@ -11641,7 +11641,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:raw_iron_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_raw_iron_block
@@ -11651,7 +11651,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_gray_carpet. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_light_gray_carpet
@@ -11661,7 +11661,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:purple_wool. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_purple_wool
@@ -11671,7 +11671,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:iron_block. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Ores and Materials"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_iron_block
@@ -11681,7 +11681,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:ladder. Block ID for SETBLOCK/FILL. Bedrock states: facing_direction=0..5. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_ladder
@@ -11691,7 +11691,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:crimson_pressure_plate. Block ID for SETBLOCK/FILL. Bedrock states: redstone_signal=0..15. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_crimson_pressure_plate
@@ -11701,7 +11701,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stripped_mangrove_log. Block ID for SETBLOCK/FILL. Bedrock states: pillar_axis=y|x|z. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_stripped_mangrove_log
@@ -11711,7 +11711,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:copper_lantern. Block ID for SETBLOCK/FILL. Bedrock states: hanging=false|true. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_copper_lantern
@@ -11721,7 +11721,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:gravel. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_gravel
@@ -11731,7 +11731,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:cartography_table. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_cartography_table
@@ -11741,7 +11741,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:oxidized_copper_door. Block ID for SETBLOCK/FILL. Bedrock states: door_hinge_bit=false|true; minecraft:cardinal_direction=south|west|north|east; open_bit=false|true; upper_block_bit=false|true. Check Education version support. */
-    //% subcategory="N-O"
+    //% subcategory="Copper and Oxidation"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_oxidized_copper_door
@@ -11751,7 +11751,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tube_coral_wall_fan. Block ID for SETBLOCK/FILL. Bedrock states: coral_direction=0|1|2|3. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_tube_coral_wall_fan
@@ -11761,7 +11761,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:dandelion. Block ID for SETBLOCK/FILL. No states listed in Bedrock metadata. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_dandelion
@@ -11771,7 +11771,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:movingblock. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_movingblock
@@ -11781,7 +11781,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:invisiblebedrock. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_invisiblebedrock
@@ -11791,7 +11791,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:grass. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="G-K"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_grass
@@ -11801,7 +11801,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:concretepowder. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_concretepowder
@@ -11811,7 +11811,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:pistonarmcollision. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_pistonarmcollision
@@ -11821,7 +11821,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_slab4. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_stone_slab4
@@ -11831,7 +11831,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_slab. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_stone_slab
@@ -11841,7 +11841,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tripwire. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Redstone and Devices"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_tripwire
@@ -11851,7 +11851,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sealantern. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_sealantern
@@ -11861,7 +11861,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_slab2. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_stone_slab2
@@ -11871,7 +11871,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stickypistonarmcollision. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_stickypistonarmcollision
@@ -11881,7 +11881,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_slab3. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_stone_slab3
@@ -11891,7 +11891,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_stone_slab. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_double_stone_slab
@@ -11901,7 +11901,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_stone_slab2. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_double_stone_slab2
@@ -11911,7 +11911,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_stone_slab3. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_double_stone_slab3
@@ -11921,7 +11921,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_stone_slab4. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_double_stone_slab4
@@ -11931,7 +11931,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:yellow_flower. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_yellow_flower
@@ -11941,7 +11941,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:chain. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_chain
@@ -11951,7 +11951,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wool. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_wool
@@ -11961,7 +11961,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:log. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=55
     //% blockId=mcfunction_block_registry_minecraft_log
@@ -11971,7 +11971,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:log2. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=54
     //% blockId=mcfunction_block_registry_minecraft_log2
@@ -11981,7 +11981,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coral. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=53
     //% blockId=mcfunction_block_registry_minecraft_coral
@@ -11991,7 +11991,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:fence. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Doors Fences and Signs"
     //% group="Registry"
     //% weight=52
     //% blockId=mcfunction_block_registry_minecraft_fence
@@ -12001,7 +12001,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:carpet. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=51
     //% blockId=mcfunction_block_registry_minecraft_carpet
@@ -12011,7 +12011,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:shulker_box. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=90
     //% blockId=mcfunction_block_registry_minecraft_shulker_box
@@ -12021,7 +12021,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:concrete. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=89
     //% blockId=mcfunction_block_registry_minecraft_concrete
@@ -12031,7 +12031,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stained_hardened_clay. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=88
     //% blockId=mcfunction_block_registry_minecraft_stained_hardened_clay
@@ -12041,7 +12041,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:concrete_powder. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Colors and Building"
     //% group="Registry"
     //% weight=87
     //% blockId=mcfunction_block_registry_minecraft_concrete_powder
@@ -12051,7 +12051,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stained_glass. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=86
     //% blockId=mcfunction_block_registry_minecraft_stained_glass
@@ -12061,7 +12061,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stained_glass_pane. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=85
     //% blockId=mcfunction_block_registry_minecraft_stained_glass_pane
@@ -12071,7 +12071,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:planks. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="P"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=84
     //% blockId=mcfunction_block_registry_minecraft_planks
@@ -12081,7 +12081,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wooden_slab. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=83
     //% blockId=mcfunction_block_registry_minecraft_wooden_slab
@@ -12091,7 +12091,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_wooden_slab. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=82
     //% blockId=mcfunction_block_registry_minecraft_double_wooden_slab
@@ -12101,7 +12101,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:leaves. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=81
     //% blockId=mcfunction_block_registry_minecraft_leaves
@@ -12111,7 +12111,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:leaves2. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=80
     //% blockId=mcfunction_block_registry_minecraft_leaves2
@@ -12121,7 +12121,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:wood. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="W-Z"
+    //% subcategory="Wood"
     //% group="Registry"
     //% weight=79
     //% blockId=mcfunction_block_registry_minecraft_wood
@@ -12131,7 +12131,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:sapling. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=78
     //% blockId=mcfunction_block_registry_minecraft_sapling
@@ -12141,7 +12141,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coral_fan. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=77
     //% blockId=mcfunction_block_registry_minecraft_coral_fan
@@ -12151,7 +12151,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coral_fan_dead. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=76
     //% blockId=mcfunction_block_registry_minecraft_coral_fan_dead
@@ -12161,7 +12161,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:red_flower. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="Q-R"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=75
     //% blockId=mcfunction_block_registry_minecraft_red_flower
@@ -12171,7 +12171,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:tallgrass. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="T-V"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=74
     //% blockId=mcfunction_block_registry_minecraft_tallgrass
@@ -12181,7 +12181,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coral_block. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=73
     //% blockId=mcfunction_block_registry_minecraft_coral_block
@@ -12191,7 +12191,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_plant. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Nature Terrain and Plants"
     //% group="Registry"
     //% weight=72
     //% blockId=mcfunction_block_registry_minecraft_double_plant
@@ -12201,7 +12201,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_block_slab. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=71
     //% blockId=mcfunction_block_registry_minecraft_stone_block_slab
@@ -12211,7 +12211,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_block_slab2. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=70
     //% blockId=mcfunction_block_registry_minecraft_stone_block_slab2
@@ -12221,7 +12221,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_block_slab3. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=69
     //% blockId=mcfunction_block_registry_minecraft_stone_block_slab3
@@ -12231,7 +12231,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stone_block_slab4. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=68
     //% blockId=mcfunction_block_registry_minecraft_stone_block_slab4
@@ -12241,7 +12241,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_stone_block_slab. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=67
     //% blockId=mcfunction_block_registry_minecraft_double_stone_block_slab
@@ -12251,7 +12251,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_stone_block_slab2. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=66
     //% blockId=mcfunction_block_registry_minecraft_double_stone_block_slab2
@@ -12261,7 +12261,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_stone_block_slab3. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=65
     //% blockId=mcfunction_block_registry_minecraft_double_stone_block_slab3
@@ -12271,7 +12271,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:double_stone_block_slab4. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="D-F"
+    //% subcategory="Stone Stairs Slabs and Walls"
     //% group="Registry"
     //% weight=64
     //% blockId=mcfunction_block_registry_minecraft_double_stone_block_slab4
@@ -12281,7 +12281,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:monster_egg. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=63
     //% blockId=mcfunction_block_registry_minecraft_monster_egg
@@ -12291,7 +12291,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:stonebrick. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Stone and Bricks"
     //% group="Registry"
     //% weight=62
     //% blockId=mcfunction_block_registry_minecraft_stonebrick
@@ -12301,7 +12301,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coral_fan_hang. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=61
     //% blockId=mcfunction_block_registry_minecraft_coral_fan_hang
@@ -12311,7 +12311,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coral_fan_hang2. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=60
     //% blockId=mcfunction_block_registry_minecraft_coral_fan_hang2
@@ -12321,7 +12321,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:coral_fan_hang3. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="C"
+    //% subcategory="Ocean Ice and Water"
     //% group="Registry"
     //% weight=59
     //% blockId=mcfunction_block_registry_minecraft_coral_fan_hang3
@@ -12331,7 +12331,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:light_block. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Education and Special IDs"
     //% group="Registry"
     //% weight=58
     //% blockId=mcfunction_block_registry_minecraft_light_block
@@ -12341,7 +12341,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:skull. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="S"
+    //% subcategory="Decoration Lighting and Glass"
     //% group="Registry"
     //% weight=57
     //% blockId=mcfunction_block_registry_minecraft_skull
@@ -12351,7 +12351,7 @@ namespace MCFunctionBlockLibrary {
     }
 
     /** Registry: Block minecraft:lava_cauldron. Block ID for SETBLOCK/FILL. Metadata not listed. Check Education version support. */
-    //% subcategory="L-M"
+    //% subcategory="Crafting Storage and Utilities"
     //% group="Registry"
     //% weight=56
     //% blockId=mcfunction_block_registry_minecraft_lava_cauldron

@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "scope": [
+    "items",
+    "blocks"
+  ],
+  "purpose": "Project-authored semantic toolbox navigation only. Canonical IDs and game compatibility are not changed. Official creative catalog group concepts inspired this taxonomy; individual assignments are Registry ID-based editorial rules, not Mojang creative inventory mappings. Unknown future IDs remain accessible in Other IDs.",
+  "categories": [
+    {
+      "name": "Wood",
+      "ko": "나무·목재",
+      "ja": "木材"
+    },
+    {
+      "name": "Stone and Bricks",
+      "ko": "석재·벽돌",
+      "ja": "石材・レンガ"
+    },
+    {
+      "name": "Stone Stairs Slabs and Walls",
+      "ko": "석재 계단·반블록·벽",
+      "ja": "石材の階段・ハーフブロック・塀"
+    },
+    {
+      "name": "Doors Fences and Signs",
+      "ko": "문·울타리·표지판",
+      "ja": "ドア・柵・看板"
+    },
+    {
+      "name": "Colors and Building",
+      "ko": "색상·건축",
+      "ja": "色彩・建材"
+    },
+    {
+      "name": "Copper and Oxidation",
+      "ko": "구리·산화",
+      "ja": "銅・酸化"
+    },
+    {
+      "name": "Decoration Lighting and Glass",
+      "ko": "장식·조명·유리",
+      "ja": "装飾・照明・ガラス"
+    },
+    {
+      "name": "Nature Terrain and Plants",
+      "ko": "자연·지형·식물",
+      "ja": "自然・地形・植物"
+    },
+    {
+      "name": "Ocean Ice and Water",
+      "ko": "바다·얼음·물",
+      "ja": "海・氷・水"
+    },
+    {
+      "name": "Ores and Materials",
+      "ko": "광물·제작 재료",
+      "ja": "鉱物・クラフト材料"
+    },
+    {
+      "name": "Nether End and Underground",
+      "ko": "네더·엔드·지하",
+      "ja": "ネザー・エンド・地下"
+    },
+    {
+      "name": "Redstone and Devices",
+      "ko": "레드스톤·장치",
+      "ja": "レッドストーン・装置"
+    },
+    {
+      "name": "Crafting Storage and Utilities",
+      "ko": "제작·보관·기능",
+      "ja": "作業・収納・機能"
+    },
+    {
+      "name": "Tools Weapons and Equipment",
+      "ko": "도구·무기·장비",
+      "ja": "道具・武器・装備"
+    },
+    {
+      "name": "Travel and Exploration",
+      "ko": "이동·탐험·휴대",
+      "ja": "移動・探索・携帯"
+    },
+    {
+      "name": "Food and Potions",
+      "ko": "음식·물약",
+      "ja": "食料・ポーション"
+    },
+    {
+      "name": "Spawn Eggs",
+      "ko": "스폰 알",
+      "ja": "スポーンエッグ"
+    },
+    {
+      "name": "Education and Special IDs",
+      "ko": "교육·특수 ID",
+      "ja": "教育・特殊ID"
+    },
+    {
+      "name": "Other IDs",
+      "ko": "기타 ID",
+      "ja": "その他のID"
+    }
+  ],
+  "overrides": [
+    {
+      "category": "Wood",
+      "ids": [
+        "ladder",
+        "log2",
+        "scaffolding"
+      ]
+    },
+    {
+      "category": "Stone and Bricks",
+      "ids": [
+        "calcite",
+        "hardened_clay",
+        "infested_stone",
+        "mud_bricks",
+        "quartz_bricks",
+        "smooth_quartz"
+      ]
+    },
+    {
+      "category": "Colors and Building",
+      "ids": [
+        "stained_hardened_clay"
+      ]
+    },
+    {
+      "category": "Decoration Lighting and Glass",
+      "ids": [
+        "campfire",
+        "soul_campfire"
+      ]
+    },
+    {
+      "category": "Nature Terrain and Plants",
+      "ids": [
+        "allium",
+        "azure_bluet",
+        "big_dripleaf",
+        "blue_egg",
+        "blue_orchid",
+        "bone_meal",
+        "brown_egg",
+        "bush",
+        "closed_eyeblossom",
+        "creaking_heart",
+        "dandelion",
+        "dirt_with_roots",
+        "double_plant",
+        "farmland",
+        "frog_spawn",
+        "glow_lichen",
+        "golden_dandelion",
+        "hay_block",
+        "leaf_litter",
+        "leaves2",
+        "lilac",
+        "lily_of_the_valley",
+        "open_eyeblossom",
+        "oxeye_daisy",
+        "pale_hanging_moss",
+        "peony",
+        "pink_petals",
+        "pitcher_plant",
+        "poppy",
+        "small_dripleaf_block",
+        "sniffer_egg",
+        "spore_blossom",
+        "turtle_egg",
+        "wither_rose"
+      ]
+    },
+    {
+      "category": "Ores and Materials",
+      "ids": [
+        "bone",
+        "bone_block",
+        "book",
+        "bowl",
+        "budding_amethyst",
+        "charcoal",
+        "feather",
+        "firework_star",
+        "flint",
+        "gunpowder",
+        "heart_of_the_sea",
+        "heavy_core",
+        "honeycomb",
+        "honeycomb_block",
+        "lapis_lazuli",
+        "leather",
+        "paper",
+        "phantom_membrane",
+        "popped_chorus_fruit",
+        "rabbit_hide",
+        "resin_clump",
+        "stick",
+        "string",
+        "sugar"
+      ]
+    },
+    {
+      "category": "Nether End and Underground",
+      "ids": [
+        "dragon_egg",
+        "dried_ghast",
+        "ender_eye",
+        "ender_pearl",
+        "magma"
+      ]
+    },
+    {
+      "category": "Redstone and Devices",
+      "ids": [
+        "honey_block",
+        "slime"
+      ]
+    },
+    {
+      "category": "Crafting Storage and Utilities",
+      "ids": [
+        "blast_furnace",
+        "chiseled_bookshelf",
+        "decorated_pot",
+        "enchanting_table",
+        "furnace",
+        "lit_blast_furnace",
+        "lit_furnace",
+        "lit_smoker",
+        "smoker"
+      ]
+    },
+    {
+      "category": "Travel and Exploration",
+      "ids": [
+        "firework_rocket",
+        "ominous_trial_key",
+        "trial_key",
+        "writable_book"
+      ]
+    },
+    {
+      "category": "Food and Potions",
+      "ids": [
+        "enchanted_book"
+      ]
+    },
+    {
+      "category": "Education and Special IDs",
+      "ids": [
+        "border_block",
+        "monster_egg"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "category": "Redstone and Devices",
+      "ids": [],
+      "patterns": [
+        "lightning_rod|redstone_(?:torch|lamp)|^unlit_redstone_torch$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Education and Special IDs",
+      "ids": [],
+      "patterns": [
+        "^element_[0-9]+$|^element[0-9]+$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Spawn Eggs",
+      "ids": [],
+      "patterns": [
+        "(_spawn_egg$|^spawn_egg$)"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Education and Special IDs",
+      "ids": [
+        "air",
+        "allow",
+        "barrier",
+        "border",
+        "chain_command_block",
+        "command_block",
+        "deny",
+        "end_gateway",
+        "end_portal",
+        "info_update",
+        "info_update2",
+        "invisible_bedrock",
+        "invisiblebedrock",
+        "jigsaw",
+        "light-block",
+        "light_block",
+        "movingblock",
+        "piston_arm_collision",
+        "pistonarmcollision",
+        "portal",
+        "repeating_command_block",
+        "reserved6",
+        "sticky_piston_arm_collision",
+        "stickypistonarmcollision",
+        "structure_block",
+        "structure_void",
+        "unknown"
+      ],
+      "patterns": [
+        "^(?:light_block(?:_\\d+)?|light_[0-9]+)$|command_block|^education_|^(?:chemistry_table|chemical_heat|compound|lab_table|material_reducer|element_constructor|underwater_torch|hard_glass|hard_stained_glass|camera|chalkboard|board|portfolio|agent_spawn_egg|allow|deny|border)$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Food and Potions",
+      "ids": [
+        "apple",
+        "baked_potato",
+        "beef",
+        "beetroot",
+        "beetroot_soup",
+        "bread",
+        "cake",
+        "carrot",
+        "chicken",
+        "chorus_fruit",
+        "cod",
+        "cookie",
+        "dried_kelp",
+        "egg",
+        "enchanted_golden_apple",
+        "glow_berries",
+        "golden_apple",
+        "golden_carrot",
+        "honey_bottle",
+        "melon_slice",
+        "mushroom_stew",
+        "mutton",
+        "poisonous_potato",
+        "porkchop",
+        "potato",
+        "pufferfish",
+        "pumpkin_pie",
+        "rabbit",
+        "rabbit_stew",
+        "rotten_flesh",
+        "salmon",
+        "spider_eye",
+        "suspicious_stew",
+        "sweet_berries",
+        "tropical_fish"
+      ],
+      "patterns": [
+        "^cooked_|^candle_cake$|_candle_cake$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Tools Weapons and Equipment",
+      "ids": [
+        "arrow",
+        "bow",
+        "crossbow",
+        "fire_charge",
+        "flint_and_steel",
+        "mace",
+        "shears",
+        "shield",
+        "totem_of_undying",
+        "trident",
+        "wind_charge"
+      ],
+      "patterns": [
+        "(?:^|_)(?:axe|pickaxe|shovel|hoe|sword|spear|helmet|chestplate|leggings|boots|armor)$",
+        "_harness$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Travel and Exploration",
+      "ids": [
+        "boat",
+        "brush",
+        "carrot_on_a_stick",
+        "chest_boat",
+        "clock",
+        "compass",
+        "elytra",
+        "empty_map",
+        "filled_map",
+        "fishing_rod",
+        "lead",
+        "lodestone_compass",
+        "minecart",
+        "name_tag",
+        "recovery_compass",
+        "saddle",
+        "spyglass",
+        "warped_fungus_on_a_stick"
+      ],
+      "patterns": [
+        "(?:_boat|_raft|minecart|_bucket|_bundle)$|^bucket$|^bundle$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Food and Potions",
+      "ids": [],
+      "patterns": [
+        "potion|^(?:dragon_breath|blaze_powder|blaze_rod|magma_cream|ghast_tear|fermented_spider_eye|glass_bottle|brewing_stand|rabbit_foot|glistering_melon_slice|experience_bottle|ominous_bottle)$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Colors and Building",
+      "ids": [],
+      "patterns": [
+        "_dye$|(?:^|_)(?:wool|carpet|terracotta|concrete|concretepowder)(?:_|$)|^dye$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Decoration Lighting and Glass",
+      "ids": [],
+      "patterns": [
+        "(?:^|_)glass(?:_|$)|candle|torch|lantern|glowstone|shroomlight|sea_lantern|sealantern|froglight"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Copper and Oxidation",
+      "ids": [],
+      "patterns": [
+        "copper"
+      ],
+      "excludePatterns": [
+        "^(?:raw_copper|copper_ingot|copper_nugget|copper_ore|deepslate_copper_ore)$"
+      ]
+    },
+    {
+      "category": "Redstone and Devices",
+      "ids": [
+        "activator_rail",
+        "calibrated_sculk_sensor",
+        "comparator",
+        "crafter",
+        "daylight_detector",
+        "daylight_detector_inverted",
+        "detector_rail",
+        "dispenser",
+        "dropper",
+        "golden_rail",
+        "hopper",
+        "lever",
+        "lightning_rod",
+        "observer",
+        "powered_rail",
+        "rail",
+        "redstone",
+        "repeater",
+        "sculk_sensor",
+        "target",
+        "trip_wire",
+        "tripwire"
+      ],
+      "patterns": [
+        "redstone|piston|repeater|comparator|rail$|pressure_plate|button$|tripwire|daylight_detector|^tnt$|^sculk_sensor$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Doors Fences and Signs",
+      "ids": [],
+      "patterns": [
+        "(?:^|_)(?:door|trapdoor|fence|fence_gate|sign)(?:$|_)|standing_sign|wall_sign"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Nature Terrain and Plants",
+      "ids": [
+        "bamboo",
+        "bamboo_sapling",
+        "beetroot",
+        "beetroot_seeds",
+        "brown_mushroom",
+        "brown_mushroom_block",
+        "carrots",
+        "carved_pumpkin",
+        "cave_vines",
+        "cave_vines_body_with_berries",
+        "cave_vines_head_with_berries",
+        "cocoa",
+        "cocoa_beans",
+        "crimson_fungus",
+        "crimson_roots",
+        "dead_bush",
+        "deadbush",
+        "fern",
+        "fungi",
+        "grass",
+        "jungle_leaves",
+        "large_fern",
+        "melon",
+        "melon_block",
+        "melon_seeds",
+        "melon_stem",
+        "mushroom_stem",
+        "nether_sprouts",
+        "nether_wart",
+        "oak_leaves",
+        "pitcher_crop",
+        "pitcher_pod",
+        "potatoes",
+        "pumpkin",
+        "pumpkin_seeds",
+        "pumpkin_stem",
+        "red_mushroom",
+        "red_mushroom_block",
+        "sea_grass",
+        "short_grass",
+        "sweet_berry_bush",
+        "tall_grass",
+        "tallgrass",
+        "torchflower_crop",
+        "torchflower_seeds",
+        "vine",
+        "vines",
+        "warped_fungus",
+        "warped_roots",
+        "wheat",
+        "wheat_seeds"
+      ],
+      "patterns": [
+        "^potted_|flower|_tulip$|(?:^|_)sapling$|(?:^|_)leaves$|_crop$|_seeds$|_stem$|^mushroom|_bush$|_vines$|_berries$|^coral_plant$|^grass|grass$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Wood",
+      "ids": [],
+      "patterns": [
+        "^(?:stripped_)?(?:acacia|birch|cherry|dark_oak|darkoak|jungle|mangrove|oak|pale_oak|spruce|crimson|warped|bamboo|wooden|petrified_oak)(?:_|$)",
+        "wood|(?:^|_)log(?:_|$)|(?:^|_)planks$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Ores and Materials",
+      "ids": [],
+      "patterns": [
+        "_ore$|^(?:raw_(?:iron|gold|copper)(?:_block)?|(?:iron|gold|diamond|emerald|lapis|coal|netherite|amethyst)(?:_block)?|amethyst_cluster|small_amethyst_bud|medium_amethyst_bud|large_amethyst_bud|copper_ingot|copper_nugget|gold_ingot|iron_ingot|iron_nugget|gold_nugget|netherite_ingot)$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Ocean Ice and Water",
+      "ids": [
+        "flowing_water",
+        "lily_pad",
+        "waterlily"
+      ],
+      "patterns": [
+        "coral|prismarine|sponge|water|bubble_column|sea_pickle|sea_grass|seagrass|kelp|dripstone|ice$|snow"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Nether End and Underground",
+      "ids": [],
+      "patterns": [
+        "(?:^|_)(?:nether|end|soul|blackstone|basalt|purpur|sculk)(?:_|$)|^netherrack$|^obsidian$|^crying_obsidian$|^ancient_debris$|^chorus_"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Stone Stairs Slabs and Walls",
+      "ids": [],
+      "patterns": [
+        "(?:_slab(?:\\d+)?|_stairs|_wall)$|^wall$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Stone and Bricks",
+      "ids": [],
+      "patterns": [
+        "andesite|diorite|granite|deepslate|tuff|cobble|sandstone|stone_brick|quartz_block|polished|chiseled|brick(?:_|$)|cinnabar|sulfur|resin_block|resin_bricks|^stone$|^smooth_stone$|^quartz$|^quartz_pillar$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Nature Terrain and Plants",
+      "ids": [
+        "azalea",
+        "bedrock",
+        "blue_ice",
+        "bubble_column",
+        "cactus",
+        "clay",
+        "coarse_dirt",
+        "cobweb",
+        "dirt",
+        "dried_kelp_block",
+        "dripstone_block",
+        "fire",
+        "flowering_azalea",
+        "flowing_lava",
+        "flowing_water",
+        "frosted_ice",
+        "grass",
+        "grass_block",
+        "gravel",
+        "hanging_roots",
+        "ice",
+        "kelp",
+        "lava",
+        "lily_pad",
+        "mangrove_roots",
+        "moss_block",
+        "moss_carpet",
+        "mud",
+        "muddy_mangrove_roots",
+        "mycelium",
+        "packed_ice",
+        "packed_mud",
+        "pale_moss_block",
+        "pale_moss_carpet",
+        "podzol",
+        "pointed_dripstone",
+        "powder_snow",
+        "red_sand",
+        "reeds",
+        "rooted_dirt",
+        "sand",
+        "sea_pickle",
+        "seagrass",
+        "snow",
+        "snow_layer",
+        "soul_fire",
+        "sugar_cane",
+        "suspicious_gravel",
+        "suspicious_sand",
+        "twisting_vines",
+        "vine",
+        "water",
+        "waterlily",
+        "web",
+        "weeping_vines"
+      ],
+      "patterns": [],
+      "excludePatterns": []
+    },
+    {
+      "category": "Crafting Storage and Utilities",
+      "ids": [
+        "anvil",
+        "barrel",
+        "beacon",
+        "bee_nest",
+        "beehive",
+        "bell",
+        "blast_furnace",
+        "bookshelf",
+        "brewing_stand",
+        "cartography_table",
+        "cauldron",
+        "chest",
+        "chiseled_bookshelf",
+        "composter",
+        "conduit",
+        "crafting_table",
+        "decorated_pot",
+        "enchanting_table",
+        "ender_chest",
+        "fletching_table",
+        "flower_pot",
+        "furnace",
+        "grindstone",
+        "jukebox",
+        "lava_cauldron",
+        "lectern",
+        "lit_blast_furnace",
+        "lit_furnace",
+        "lit_pumpkin",
+        "lit_smoker",
+        "lodestone",
+        "loom",
+        "mob_spawner",
+        "note_block",
+        "noteblock",
+        "respawn_anchor",
+        "smithing_table",
+        "smoker",
+        "spawner",
+        "stonecutter",
+        "stonecutter_block",
+        "trapped_chest",
+        "trial_spawner",
+        "vault"
+      ],
+      "patterns": [
+        "^(?:chest|barrel|shulker_box|undyed_shulker_box)|_shulker_box$|_shelf$|^cauldron$|^lit_|^anvil|_anvil$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Decoration Lighting and Glass",
+      "ids": [],
+      "patterns": [
+        "_bed$|^bed$|banner|skull|(?:^|_)head$|painting|frame|flower_pot|carpet|armor_stand|decorated_pot|^music_disc_|^disc_fragment_|^goat_horn$|^chain$|_chain$|^iron_bars$"
+      ],
+      "excludePatterns": []
+    },
+    {
+      "category": "Ores and Materials",
+      "ids": [],
+      "patterns": [
+        "_pottery_sherd$|_smithing_template$|_banner_pattern$|(?:^|_)(?:shard|shards|scute|ingot|nugget|scrap|fragment|dust|powder|sac|shell|ball|rod|brick|template|sherd|crystals)$"
+      ],
+      "excludePatterns": []
+    }
+  ],
+  "fallback": "Other IDs"
+}

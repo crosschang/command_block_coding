@@ -11,6 +11,7 @@ const helpKeys = new Set();
 const defaultKeys = new Set();
 const categoryNames = new Set();
 const groupNames = new Set();
+const subcategoryNames = new Set();
 const localizedGroups = new Set([
     'AGENT', 'Buttons', 'CAMERA', 'Commands', 'DIALOGUE', 'Events', 'EXECUTE',
     'Files', 'GAMETEST', 'LOOT', 'PLACE', 'RIDE', 'Scenes', 'SCOREBOARD',
@@ -75,6 +76,11 @@ for (const file of manifest.files.filter(file => file.endsWith('.ts'))) {
                 assert.doesNotMatch(annotation, /[가-힣]/, file + ' ' + qualifiedName + ' default block metadata');
                 for (const [, parameter] of annotation.matchAll(/\b(\w+)\.defl="[^"]+"/g))
                     defaultKeys.add(qualifiedName + '|param|' + parameter + '|defl');
+                const subcategory = /\bsubcategory="([^"]+)"/.exec(annotation);
+                if (subcategory) subcategoryNames.add(subcategory[1]);
+                const declaredSubcategories = /\bsubcategories='([^']+)'/.exec(annotation);
+                if (declaredSubcategories)
+                    for (const value of JSON.parse(declaredSubcategories[1])) subcategoryNames.add(value);
                 const group = /\bgroup="([^"]+)"/.exec(annotation);
                 if (group) {
                     groupName = group[1];
@@ -159,6 +165,7 @@ for (const language of ['ja', 'ko']) {
         assert.notEqual(text.trim(), '', key);
         if (key.startsWith('{id:category}')) assert(categoryNames.has(key.slice(13)), key);
         else if (key.startsWith('{id:group}')) assert(groupNames.has(key.slice(10)), key);
+        else if (key.startsWith('{id:subcategory}')) assert(subcategoryNames.has(key.slice('{id:subcategory}'.length)), key);
         else if (key.endsWith('|defl')) assert(defaultKeys.has(key), key);
         else {
             assert(blockLabels.has(key), key);
@@ -185,6 +192,7 @@ for (const language of ['ja', 'ko']) {
     }
     for (const key of publicHelpKeys) assert(help[key], language + ' ' + key);
     for (const group of groupNames) assert(strings['{id:group}' + group], language + ' group ' + group);
+    for (const sub of subcategoryNames) assert(strings['{id:subcategory}' + sub], language + ' subcategory ' + sub);
     const namespaceLabels = new Set([...blockLabels].filter(([key]) => !key.includes('.'))
         .filter(([key]) => strings[key]).map(([, label]) => label));
     for (const category of categoryNames) {

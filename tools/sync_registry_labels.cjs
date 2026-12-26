@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /**
- * Synchronize only generated fixed-ID reporter labels in PXT's existing
+ * Synchronize generated fixed-ID reporter labels and semantic ID subcategories in PXT's existing
  * language files. IDs, reporter names, block IDs, groups, and JS code stay
  * in the original generated TypeScript. No dependency on TypeScript or PXT.
  *
@@ -119,6 +119,14 @@ function planRegistryLabels({root, scope = 'all', generatedRoot = root}) {
             }
         }
     }
+    // Core owns the semantic ID subcategory labels; B4 candidates remain isolated.
+    const taxonomy = scope === 'b4' ? null : JSON.parse(fs.readFileSync(path.join(root,
+        'registry/derived/bedrock/id_flyout_taxonomy.json'), 'utf8'));
+    if (taxonomy) {
+        assert.equal(taxonomy.schemaVersion, 1);
+        assert(taxonomy.categories.some(c => c.name === taxonomy.fallback));
+        assert.equal(new Set(taxonomy.categories.map(c => c.name)).size, taxonomy.categories.length);
+    }
     const plans = [];
     for (const lang of ['ko', 'ja']) {
         const rel = '_locales/' + lang + '/' + manifest.name + '-strings.json';
@@ -133,6 +141,10 @@ function planRegistryLabels({root, scope = 'all', generatedRoot = root}) {
             if (m && namespaces.has(m[1]) && !managed.has(key) && !preserved.has(key)) delete table[key];
         }
         for (const key of [...managed.keys()].sort()) table[key] = managed.get(key)[lang];
+        if (taxonomy) for (const category of taxonomy.categories) {
+            assert(typeof category[lang] === 'string' && category[lang].trim(), category.name);
+            table['{id:subcategory}' + category.name] = category[lang];
+        }
         const after = JSON.stringify(table, null, 4) + '\n';
         plans.push({rel, file, before, after});
     }

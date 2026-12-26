@@ -179,24 +179,46 @@ function Quote-JsString([string]$Value) {
     return ($Value | ConvertTo-Json -Compress)
 }
 
-# Bound the initial flyout size in the two largest ID categories used in class.
-# The exact ID, blockId, function and return value remain unchanged.
-function Get-RegistryIdSubcategory([string]$Id) {
-    $LocalId = ($Id -split ':')[-1].ToUpperInvariant()
-    switch -Regex ($LocalId) {
-        '^[AB]' { return 'A-B' }
-        '^C' { return 'C' }
-        '^[DEF]' { return 'D-F' }
-        '^[GHIJK]' { return 'G-K' }
-        '^[LM]' { return 'L-M' }
-        '^[NO]' { return 'N-O' }
-        '^P' { return 'P' }
-        '^[QR]' { return 'Q-R' }
-        '^S' { return 'S' }
-        '^[TUV]' { return 'T-V' }
-        '^[WXYZ]' { return 'W-Z' }
-        default { return '0-9 / Other' }
+# Semantic ID navigation is a project-authored, generator-only taxonomy.
+# It does not alter IDs, block IDs, return values, help, or vanilla support.
+$IdTaxonomy = Get-Content -Raw -Encoding UTF8 (Join-Path $DerivedDir 'id_flyout_taxonomy.json') | ConvertFrom-Json
+$TaxonomyNames = @($IdTaxonomy.categories | ForEach-Object { [string]$_.name })
+if ($IdTaxonomy.schemaVersion -ne 1 -or $TaxonomyNames -cnotcontains $IdTaxonomy.fallback) {
+    throw 'Invalid Registry ID flyout taxonomy.'
+}
+$TaxonomyCache = New-Object 'System.Collections.Generic.Dictionary[string,string]'
+foreach ($Override in $IdTaxonomy.overrides) {
+    if ($TaxonomyNames -cnotcontains $Override.category) { throw "Invalid taxonomy override: $($Override.category)" }
+    foreach ($Value in $Override.ids) {
+        if ($TaxonomyCache.ContainsKey([string]$Value)) { throw "Duplicate taxonomy override: $Value" }
+        $TaxonomyCache[[string]$Value] = [string]$Override.category
     }
+}
+foreach ($Rule in $IdTaxonomy.rules) {
+    if ($TaxonomyNames -cnotcontains $Rule.category) { throw "Invalid taxonomy rule: $($Rule.category)" }
+}
+
+function Get-RegistryIdSubcategory([string]$Id) {
+    $LocalId = ($Id -split ':')[-1]
+    if ($TaxonomyCache.ContainsKey($LocalId)) { return $TaxonomyCache[$LocalId] }
+    foreach ($Rule in $IdTaxonomy.rules) {
+        $MatchesRule = $Rule.ids -ccontains $LocalId
+        if (-not $MatchesRule) {
+            foreach ($Pattern in $Rule.patterns) {
+                if ($LocalId -cmatch $Pattern) { $MatchesRule = $true; break }
+            }
+        }
+        if (-not $MatchesRule) { continue }
+        $Excluded = $false
+        foreach ($Pattern in $Rule.excludePatterns) {
+            if ($LocalId -cmatch $Pattern) { $Excluded = $true; break }
+        }
+        if ($Excluded) { continue }
+        $TaxonomyCache[$LocalId] = [string]$Rule.category
+        return $TaxonomyCache[$LocalId]
+    }
+    $TaxonomyCache[$LocalId] = [string]$IdTaxonomy.fallback
+    return $TaxonomyCache[$LocalId]
 }
 
 function Generate-FlatLibrary($Spec) {
