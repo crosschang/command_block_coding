@@ -79,6 +79,14 @@ add('main.ts', `player.onChat("qa", function () {
     ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.agentInteract(MCFunctionAST.AgentDirection.Forward))
     ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.codeBuilderNavigate(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())), true, "https://minecraft.makecode.com/#editor"))
     ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.codeBuilderReset(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()))))
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.takePicture(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()))))
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.takePicture(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())), Command.takePictureSourcePosition(MCFunctionPositionFields.absolute(0, -55, 0))))
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.takePicture(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())), Command.takePictureSourceCamera(Command.takePictureNearestCamera())))
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.resourceUriConfigure(Command.resourceUriTargetDefault(), "https://minecraft.makecode.com/"))
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.resourceUriConfigure(Command.resourceUriTargetNamed("CBX_RUN_QA"), "https://education.minecraft.net/"))
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.resourceUriClearTarget(Command.resourceUriTargetDefault()))
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.resourceUriClearTarget(Command.resourceUriTargetNamed("CBX_RUN_QA")))
+    ExecuteOne.execute(Command.executeEnd(), MCFunctionExecuteRun.resourceUriClear())
 })
 DialogueC.file("qa/dialogue", "1.20.80", function () {
     DialogueC.scene("intro", ResourceText.plain("NPC"), ResourceText.plain("Hello"), function () {
@@ -133,7 +141,7 @@ assert(xml.includes('type="mcfunction_native_block_item_id"'));
 assert(xml.includes('type="mcfunction_item_from_block_id"'));
 assert(xml.includes('type="mcfunction_block_registry_minecraft_standing_sign"'));
 assert(xml.includes('lesson&#58;custom') || xml.includes('lesson:custom'));
-for (const id of ['mcfunction_execute_c_root','mcfunction_execute_one_execute','mcfunction_execute_run_group_say','command_worldbuilder','mcfunction_execute_run_group_agent_interact','mcfunction_execute_run_group_codebuilder_navigate','mcfunction_execute_run_group_codebuilder_reset','mcfunction_execute_run_group_ability_mayfly','mcfunction_execute_run_group_worldbuilder','mcfunction_execute_run_group_immutableworld','mcfunction_execute_run_group_remove_entity'])
+for (const id of ['mcfunction_execute_c_root','mcfunction_execute_one_execute','mcfunction_execute_run_group_say','command_worldbuilder','mcfunction_execute_run_group_agent_interact','mcfunction_execute_run_group_codebuilder_navigate','mcfunction_execute_run_group_codebuilder_reset','mcfunction_execute_run_group_ability_mayfly','mcfunction_execute_run_group_worldbuilder','mcfunction_execute_run_group_immutableworld','mcfunction_execute_run_group_remove_entity','mcfunction_execute_run_group_takepicture','mcfunction_takepicture_source_position','mcfunction_takepicture_source_camera','mcfunction_execute_run_group_resourceuri_configure','mcfunction_execute_run_group_resourceuri_clear_target','mcfunction_execute_run_group_resourceuri_clear','mcfunction_resourceuri_target_default','mcfunction_resourceuri_target_named'])
     assert(xml.includes('type="'+id+'"'),id+' not preserved in block XML');
 for (const id of [
     'mcresource_shape_c_file','mcresource_shape_c_scene','mcresource_shape_c_button','mcresource_shape_c_button_next_scene',
@@ -143,7 +151,7 @@ for (const id of [
 require('./preview_navigation_regression.cjs').verifyLegacyXml(xml);
 assert(!xml.includes('type="typescript_statement"'));
 console.log('PASS: official PXT '+target.versions.pxt+' / Minecraft '+target.versions.target+
-    ' compiled all extension TS files with 22 representative command calls plus C-shaped and single-block Dialogue fixtures; JS → block XML preserved native values, Registry connection, custom ID and Dialogue block IDs, no diagnostics.');
+    ' compiled all extension TS files with 30 representative command calls plus C-shaped and single-block Dialogue fixtures; JS → block XML preserved native values, Registry connection, custom ID and Dialogue block IDs, no diagnostics.');
 console.log('Not a live editor round trip or Minecraft runtime test.');
 
 require('./dialogue_navigation_regression.cjs').verifyLocalizedPxtApis(pxtc.getApiInfo(result.ast, opts.jres))

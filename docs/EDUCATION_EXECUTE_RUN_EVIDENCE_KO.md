@@ -116,3 +116,63 @@ UI/실행 검증은 NOT TESTED였다.
 종전 3개 RUN 표시·연결·왕복을 통합 검증한다. 결과가 확인되기 전까지
 브릿지 실행 PASS를 기록하지 않는다. TAKEPICTURE의 실제 사진 생성,
 RESOURCEURI 링크 변경·복원은 시험 여건과 사용자 승인 후 별도 검증한다.
+
+## TAKEPICTURE · RESOURCEURI 추가 실게임 결과 — 2026-12-27 반영
+
+근거: 사용자 전달 `CBX-TAKEPICTURE-RESOURCEURI-EXECUTE-RUN-QA-결과.md`,
+`CBX-RESOURCEURI-CLEAR-EXECUTE-RUN-QA-추가결과.md`.
+이전 E04/E06은 거짓 조건 때문에 본문이 실행되지 않았다는 기록을
+그대로 보존하고, 실제 실행 성공 기록을 아래에 추가한다.
+
+환경: Windows, 기존 CBX QA 월드, 사용자 보고 Education 26.34
+(전체 빌드 번호·적용 확장 SHA 미확인). 호스트의 바닐라 채팅에서
+`/execute as @s at @s run ...`으로 조건 없이 실행했다.
+
+| QA | RUN 본문 | 실제 결과 |
+| --- | --- | --- |
+| T01 | `takepicture @s` | PASS. 플레이어 시점 사진 0→1장 |
+| T02 | `takepicture 0 -55 0 @s` | PASS. 절대좌표 촬영, 1→2장 |
+| T03 | `takepicture @e[tag=cbx_qa_photo_camera,c=1] @s` | PASS. 직접 설치한 `tripod_camera` 한 개 촬영, 2→3장; 해당 삼각대 소비 확인 |
+| R01 | `resourceuri default https://minecraft.makecode.com/` | PASS. 기본 버튼·URL 설정 |
+| R02 | `resourceuri named "CBX_RUN_QA" https://education.minecraft.net/` | PASS. 이름 지정 버튼이 기본 버튼을 대체, URL 설정 |
+| R03 | `resourceuri named "CBX_RUN_QA" https://minecraft.makecode.com/` | PASS. 동일 이름의 URL 변경 |
+| R04 | `resourceuri named "CBX_RUN_QA"` | PASS. URL 빈값, 이름 지정 비활성 버튼 유지 |
+| R05 | 기본 링크 재설정 후 `resourceuri default` | PASS. URL 및 링크 영역 제거 |
+| R06a | 기본 링크 설정 후 `resourceuri clear` | PASS. URL·버튼 제거, 이름 기본값 복원 |
+| R06b | 이름 지정 링크 설정 후 `resourceuri clear` | PASS. URL·사용자 지정 버튼 제거, 이름 기본값 복원 |
+
+T02는 새 사진이 포트폴리오에 들어갔지만 제출 후 첫 화면에 미리보기가
+표시되지 않았고, T03은 미리보기를 약 5.3초에, 사진을 약 14초에 확인했다.
+관찰 시간은 메뉴 조작을 포함하며 게임 내부 처리 시간은 아니다.
+R02~R04 한국어 채팅 메시지는 이름과 URL 표시 위치가 뒤바뀌었다.
+판정은 메뉴·클래스룸 실제 상태로 했다. 시작 시 URL/링크 버튼 없음 →
+시험 종료 시 동일 상태 복원, 시험 사진 3장만 삭제, 아이템/삼각대/태그
+정리 확인. 링크 클릭 후 외부 페이지 로딩, 복수 링크 동시 제거는 미검증.
+
+### RUN 블록 반영
+
+기존 COMMAND 입력 구조를 재사용해 추가 원블록 수를 최소화한다.
+
+- `mcfunction_execute_run_group_takepicture`: 플레이어 + 선택적 기존
+  TakePictureSourceValue(좌표/카메라)로 촬영 3종을 하나의 RUN 블록에서 지원.
+- `mcfunction_execute_run_group_resourceuri_configure`: 기존 ResourceUriTargetValue
+  (기본/이름 지정) + 필수 URI.
+- `mcfunction_execute_run_group_resourceuri_clear_target`: URI 없는 기본/이름 지정
+  동작. 이름 지정 비활성 버튼이 남는다는 설명 포함.
+- `mcfunction_execute_run_group_resourceuri_clear`: 전체 해제 전용, 기존 월드
+  링크 보존 안내. 조회형은 여전히 노출하지 않음.
+- 기존 AST, Validator, Compiler와 입력의 shadow를 연결한다. 기존 공개
+  API·블록 ID, C자형, Registry, 행동팩, pxt.json.files 및 0.0.42 유지.
+- 영어 JSDoc 및 KO/JA 라벨·도움말 추가.
+- COMMAND 407→411 / EXECUTE 110→114 / 원블록 93→97 / C자형 17 유지.
+
+### 정적 검증과 다음 QA
+
+- AST/Validator/Compiler 회귀: 정상 19개, 오류 차단 14개 PASS.
+- 공식 PXT 13.2.21 / Minecraft target 2.2.14: 전체 확장 컴파일, 신규 RUN
+  블록 및 입력 블록 JS→Blocks XML 검증, 도구상자 분류 검사 PASS.
+- KO/JA 현지화 및 Registry 도움말/라벨·B4 생성기 검사 PASS.
+- PowerShell 7.6.11 / Core 생성기 16.0.0 전체 -Check, 격리 복사본 재생성, 재생성 후 -Check PASS. 생성 TS 및 locale JSON 26개 바이트 일치.
+- 실제 UsedThis 업데이트 적용, 편집기 JS↔Blocks 왕복, 커맨드 블록,
+  mcfunction 및 행동팩 브릿지 실행은 후속 인게임 QA 대상. 채팅 PASS를
+  해당 경로까지 확대하지 않는다.

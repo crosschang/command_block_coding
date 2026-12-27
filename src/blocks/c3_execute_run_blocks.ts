@@ -86,6 +86,63 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createCodeBuilderResetCommand(target));
     }
 
+    /** Creates an Education photo command value, without executing it. Chat EXECUTE RUN verified player, absolute position and tripod camera modes. A selected tripod was consumed after capture. Check the player's portfolio; the preview may be delayed. Other execution paths are unverified. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_takepicture group="Single Block" weight=110
+    //% blockNamespace=Command
+    //% block="run TAKEPICTURE player $player || $source"
+    //% player.shadow="mcfunction_target_selector" source.shadow="mcfunction_takepicture_source_position"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    export function takePicture(player: MCFunctionFields.TargetValue,
+        source?: Command.TakePictureSourceValue): Command.ExecuteRunValue {
+        let command: MCFunctionAST.TakePictureCommand = {
+            kind: MCFunctionAST.CommandKind.TakePicture,
+            mode: source ? source.mode : MCFunctionAST.TakePictureMode.Player,
+            player: player ? player.target : undefined,
+            position: source ? MCFunctionBlocks.areaPosition(source.position) : undefined,
+            camera: source && source.camera ? source.camera.selector : undefined
+        };
+        return new Command.ExecuteRunValue(command);
+    }
+
+    function resourceUriTargetAction(target: Command.ResourceUriTargetValue): MCFunctionAST.ResourceUriAction {
+        return target && (target.action === MCFunctionAST.ResourceUriAction.Default ||
+            target.action === MCFunctionAST.ResourceUriAction.Named)
+            ? target.action : <MCFunctionAST.ResourceUriAction>-1;
+    }
+
+    /** Creates an Education resource link command value, without executing it. Default and named links, including URL changes, passed chat EXECUTE RUN. A named link can replace the default button. Enter a URI; this is not a lookup. Other execution paths are unverified. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_resourceuri_configure group="Single Block" weight=110
+    //% blockNamespace=Command
+    //% block="run RESOURCEURI set link for $target URI $uri"
+    //% target.shadow="mcfunction_resourceuri_target_default" uri.shadow="text" uri.defl=""
+    //% inlineInputMode=external
+    export function resourceUriConfigure(target: Command.ResourceUriTargetValue, uri: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createResourceUriCommand(
+            resourceUriTargetAction(target), target ? target.name : undefined, uri));
+    }
+
+    /** Creates an Education resource link removal command value, without executing it. Omitting the URI clears the default link or disables the named button, as verified in chat EXECUTE RUN. The named button can remain inactive. This is not a lookup; other execution paths are unverified. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_resourceuri_clear_target group="Single Block" weight=109
+    //% blockNamespace=Command
+    //% block="run RESOURCEURI clear link $target"
+    //% target.shadow="mcfunction_resourceuri_target_default"
+    export function resourceUriClearTarget(target: Command.ResourceUriTargetValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createResourceUriCommand(
+            resourceUriTargetAction(target), target ? target.name : undefined, undefined, true));
+    }
+
+    /** Creates an Education RESOURCEURI clear command value, without executing it. Chat EXECUTE RUN removed the active default or named link, removed the menu button and restored the default name. Changes the world resource link, so preserve any existing settings first. Multiple simultaneous links and other execution paths are unverified. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_resourceuri_clear group="Single Block" weight=108
+    //% blockNamespace=Command
+    //% block="run RESOURCEURI clear all links"
+    export function resourceUriClear(): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createResourceUriCommand(MCFunctionAST.ResourceUriAction.Clear));
+    }
+
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Toggles precipitation in the world. */
     //% subcategory="EXECUTE"
     //% blockId=mcfunction_execute_run_group_toggledownfall group="Single Block" weight=90
