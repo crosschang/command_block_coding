@@ -5,7 +5,7 @@
 namespace MCFunctionExecuteRun {
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Lists tags attached to the selected target entity or entities. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=108
+    //% group="RUN - Scoreboard Tags and Queries" weight=108
     //% blockId=mcfunction_execute_run_group_tag_list
     //% blockNamespace=Command
     //% block="run TAG target $target LIST"

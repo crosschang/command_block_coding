@@ -6,7 +6,7 @@
 namespace MCFunctionExecuteRun {
     /** Creates an Education ABILITY mayfly setting command value, without executing it. Chat EXECUTE RUN verified true and false for the executing player; actual flight, other abilities and the bridge path are not verified. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_ability_mayfly group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_ability_mayfly group="RUN - Education Commands" weight=110
     //% blockNamespace=Command
     //% block="run ABILITY player $target mayfly $value"
     //% target.shadow="mcfunction_target_selector"
@@ -19,7 +19,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value to toggle the executing player's World Builder privilege, without executing it. Education only. The chat RUN test confirmed the privilege toggle; DENY placement and the bridge path need separate verification. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_worldbuilder group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_worldbuilder group="RUN - Education Commands" weight=110
     //% blockNamespace=Command
     //% block="run WORLDBUILDER toggle for executor"
     export function worldBuilder(): Command.ExecuteRunValue {
@@ -28,7 +28,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value to set the Education world's immutable setting, without executing it. Chat RUN verified both setting values; actual placement and breaking restrictions and the bridge path remain unverified. Changes the entire world. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_immutableworld group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_immutableworld group="RUN - Education Commands" weight=110
     //% blockNamespace=Command
     //% block="run IMMUTABLEWORLD value $value"
     export function immutableWorld(value: MCFunctionFields.BooleanLiteral): Command.ExecuteRunValue {
@@ -38,7 +38,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates an Education entity removal command value, without executing it. Chat RUN removed one tagged test entity and left the control entity intact. Choose only intended entities; other target variants and the bridge path are unverified. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_remove_entity group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_remove_entity group="RUN - Education Commands" weight=110
     //% blockNamespace=Command
     //% block="run REMOVE target $target"
     //% target.shadow="mcfunction_selector_self"
@@ -51,7 +51,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates an Agent interaction command value, without executing it. Education only; the NPC execute-as-initiator test verified forward interaction. The executor must own an Agent. Other directions and the MakeCode bridge path need separate verification. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_agent_interact group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_agent_interact group="RUN - Education Commands" weight=110
     //% blockNamespace=Command
     //% block="run AGENT interact $direction"
     //% direction.defl=MCFunctionAST.AgentDirection.Forward
@@ -66,7 +66,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a Code Builder tutorial assignment command value, without executing it. Education only. EXECUTE RUN worked in a command block; NPC and function execution have reported failures. Verify the runtime and version. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_codebuilder_navigate group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_codebuilder_navigate group="RUN - Education Commands" weight=110
     //% blockNamespace=Command
     //% block="run CODEBUILDER assign tutorial to $target | open now $autoOpen | URL $url"
     //% target.shadow="mcfunction_target_selector" autoOpen.shadow="toggleOnOff" autoOpen.defl=true
@@ -78,7 +78,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a Code Builder reset command value, without executing it. Education only. Reset may erase the player's current work; save it first. EXECUTE RUN was confirmed in a command block, but execution depends on the runtime and version. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_codebuilder_reset group="Single Block" weight=109
+    //% blockId=mcfunction_execute_run_group_codebuilder_reset group="RUN - Education Commands" weight=109
     //% blockNamespace=Command
     //% block="run CODEBUILDER reset for $target"
     //% target.shadow="mcfunction_target_selector"
@@ -88,7 +88,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates an Education photo command value, without executing it. Chat EXECUTE RUN verified player, absolute position and tripod camera modes. A selected tripod was consumed after capture. Check the player's portfolio; the preview may be delayed. Other execution paths are unverified. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_takepicture group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_takepicture group="RUN - Education Commands" weight=110
     //% blockNamespace=Command
     //% block="run TAKEPICTURE player $player || $source"
     //% player.shadow="mcfunction_target_selector" source.shadow="mcfunction_takepicture_source_position"
@@ -113,7 +113,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates an Education resource link command value, without executing it. Default and named links, including URL changes, passed chat EXECUTE RUN. A named link can replace the default button. Enter a URI; this is not a lookup. Other execution paths are unverified. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_resourceuri_configure group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_resourceuri_configure group="RUN - Education Commands" weight=110
     //% blockNamespace=Command
     //% block="run RESOURCEURI set link for $target URI $uri"
     //% target.shadow="mcfunction_resourceuri_target_default" uri.shadow="text" uri.defl=""
@@ -125,7 +125,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates an Education resource link removal command value, without executing it. Omitting the URI clears the default link or disables the named button, as verified in chat EXECUTE RUN. The named button can remain inactive. This is not a lookup; other execution paths are unverified. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_resourceuri_clear_target group="Single Block" weight=109
+    //% blockId=mcfunction_execute_run_group_resourceuri_clear_target group="RUN - Education Commands" weight=109
     //% blockNamespace=Command
     //% block="run RESOURCEURI clear link $target"
     //% target.shadow="mcfunction_resourceuri_target_default"
@@ -136,7 +136,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates an Education RESOURCEURI clear command value, without executing it. Chat EXECUTE RUN removed the active default or named link, removed the menu button and restored the default name. Changes the world resource link, so preserve any existing settings first. Multiple simultaneous links and other execution paths are unverified. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_resourceuri_clear group="Single Block" weight=108
+    //% blockId=mcfunction_execute_run_group_resourceuri_clear group="RUN - Education Commands" weight=108
     //% blockNamespace=Command
     //% block="run RESOURCEURI clear all links"
     export function resourceUriClear(): Command.ExecuteRunValue {
@@ -145,7 +145,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Toggles precipitation in the world. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_toggledownfall group="Single Block" weight=90
+    //% blockId=mcfunction_execute_run_group_toggledownfall group="RUN - World and Environment" weight=90
     //% blockNamespace=Command
     //% block="run TOGGLEDOWNFALL"
     export function toggleDownfall(): Command.ExecuteRunValue {
@@ -154,7 +154,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Queries or changes the specified mob event setting, according to the supplied option. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_mobevent group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_mobevent group="RUN - Entities and Combat" weight=110
     //% blockNamespace=Command
     //% block="run MOBEVENT $event || value $value"
     //% expandableArgumentMode="enabled"
@@ -165,7 +165,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs DAYLOCK, optionally providing the daylight-cycle lock value. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_daylock group="Single Block" weight=90
+    //% blockId=mcfunction_execute_run_group_daylock group="RUN - World and Environment" weight=90
     //% blockNamespace=Command
     //% block="run DAYLOCK || lock $lock"
     //% expandableArgumentMode="enabled"
@@ -175,7 +175,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sends a message with a namespaced event ID to a Script API receiver. A compatible active pack is required for handling. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_scriptevent group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_scriptevent group="RUN - Functions and Automation" weight=110
     //% blockNamespace=Command
     //% block="run SCRIPTEVENT ID $messageId message $message"
     //% messageId.shadow="text" messageId.defl="lesson:start"
@@ -187,7 +187,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Broadcasts an action-style chat message attributed to the executor. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_me group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_me group="RUN - Messages and Dialogue" weight=110
     //% blockNamespace=Command
     //% block="run ME $message"
     //% message.shadow="text" message.defl="is ready"
@@ -197,7 +197,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Gives or removes the selected recipe for the target players. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_recipe group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_recipe group="RUN - Inventory and Items" weight=110
     //% blockNamespace=Command
     //% block="run RECIPE $action player $target recipe $recipe"
     //% target.shadow="mcfunction_target_selector"
@@ -210,7 +210,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a registered world-generation feature at the specified or current position. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_place_feature group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_place_feature group="RUN - Building and Exploration" weight=110
     //% blockNamespace=Command
     //% block="run PLACE FEATURE $feature || position $position"
     //% feature.shadow="text" feature.defl="minecraft:undecorated_jungle_tree_feature"
@@ -222,7 +222,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a registered feature rule at the specified or current position. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_place_featurerule group="Single Block" weight=109
+    //% blockId=mcfunction_execute_run_group_place_featurerule group="RUN - Building and Exploration" weight=109
     //% blockNamespace=Command
     //% block="run PLACE FEATURERULE $rule || position $position"
     //% rule.shadow="text" rule.defl="minecraft:warped_fungus_feature"
@@ -234,7 +234,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a jigsaw generation from a pool and target, bounded by maximum depth. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_place_jigsaw group="Single Block" weight=108
+    //% blockId=mcfunction_execute_run_group_place_jigsaw group="RUN - Building and Exploration" weight=108
     //% blockNamespace=Command
     //% block="run PLACE JIGSAW pool $pool target $jigsawTarget max depth $maxDepth || options $options"
     //% pool.shadow="text" jigsawTarget.shadow="text" maxDepth.defl=1
@@ -247,7 +247,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a registered world-generation structure by ID with optional placement settings. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_place_structure group="Single Block" weight=107
+    //% blockId=mcfunction_execute_run_group_place_structure group="RUN - Building and Exploration" weight=107
     //% blockNamespace=Command
     //% block="run PLACE STRUCTURE $structure || options $options"
     //% structure.shadow="text" structure.defl="minecraft:trial_chambers"
@@ -259,7 +259,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Generates loot from the selected source and sends it to the selected destination. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_loot group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_loot group="RUN - Inventory and Items" weight=110
     //% blockNamespace=Command
     //% block="run LOOT destination $destination source $source"
     //% destination.shadow="mcfunction_loot_give" source.shadow="mcfunction_loot_table"
@@ -270,7 +270,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Spreads selected targets around the center, respecting minimum distance and maximum range. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_spreadplayers group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_spreadplayers group="RUN - Player and Movement" weight=110
     //% blockNamespace=Command
     //% block="run SPREADPLAYERS center x $x z $z minimum distance $minimumDistance max range $maxRange target $target || max height $maxHeight"
     //% x.shadow="mcfunction_spread_coordinate_absolute" z.shadow="mcfunction_spread_coordinate_absolute"
@@ -285,7 +285,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Searches for the specified biome from the execution position. Result availability depends on the runtime. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_locate_biome group="Single Block" weight=110
+    //% blockId=mcfunction_execute_run_group_locate_biome group="RUN - Building and Exploration" weight=110
     //% blockNamespace=Command
     //% block="run LOCATE BIOME $biome"
     //% biome.shadow="text" biome.defl="minecraft:plains"
@@ -295,7 +295,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Searches for the specified structure with optional search settings. */
     //% subcategory="EXECUTE"
-    //% blockId=mcfunction_execute_run_group_locate_structure group="Single Block" weight=109
+    //% blockId=mcfunction_execute_run_group_locate_structure group="RUN - Building and Exploration" weight=109
     //% blockNamespace=Command
     //% block="run LOCATE STRUCTURE $structure || $options"
     //% structure.shadow="text" structure.defl="minecraft:village"
@@ -306,7 +306,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Saves the selected block region under a structure name with optional storage settings. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=100
+    //% group="RUN - Building and Exploration" weight=100
     //% blockId=mcfunction_execute_run_group_structure_save
     //% blockNamespace=Command
     //% block="run STRUCTURE SAVE $name from $from to $to || options $options"
@@ -322,7 +322,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Places a saved structure at the specified position with optional rotation and other loading settings. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=99
+    //% group="RUN - Building and Exploration" weight=99
     //% blockId=mcfunction_execute_run_group_structure_load
     //% blockNamespace=Command
     //% block="run STRUCTURE LOAD $name at $to || options $options"
@@ -336,7 +336,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Removes a saved structure by name; it does not remove its already placed blocks. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=98
+    //% group="RUN - Building and Exploration" weight=98
     //% blockId=mcfunction_execute_run_group_structure_delete
     //% blockNamespace=Command
     //% block="run STRUCTURE DELETE $name"
@@ -347,7 +347,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Adds or removes experience according to the chosen unit and amount; levels and points use different rules. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=100
+    //% group="RUN - Inventory and Items" weight=100
     //% blockId=mcfunction_execute_run_group_xp
     //% blockNamespace=Command
     //% block="run XP $amount $unit || target $target"
@@ -361,7 +361,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Broadcasts a chat message from the current execution context. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Messages and Dialogue" weight=110
     //% blockId=mcfunction_execute_run_group_say
     //% blockNamespace=Command
     //% block="run SAY $message"
@@ -371,7 +371,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected scoreboard objective or player-score operation. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=100
+    //% group="RUN - Scoreboard Tags and Queries" weight=100
     //% blockId=mcfunction_execute_run_group_scoreboard
     //% blockNamespace=Command
     //% block="run SCOREBOARD $action"
@@ -380,7 +380,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Uses an explicitly entered Minecraft command line. Enter supported syntax without the leading slash. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=90
+    //% group="RUN - Raw Command" weight=90
     //% blockId=mcfunction_execute_run_group_raw
     //% blockNamespace=Command
     //% block="run RAW COMMAND $line"
@@ -390,7 +390,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Calls the function identified by the given name. The function must be available to the chosen runtime. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=106
+    //% group="RUN - Functions and Automation" weight=106
     //% blockId=mcfunction_execute_run_group_mcfunction
     //% blockNamespace=Command
     //% block="run FUNCTION $functionId"
@@ -400,7 +400,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Kills the selected entities, or the executing entity when the target is omitted. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=106
+    //% group="RUN - Entities and Combat" weight=106
     //% blockId=mcfunction_execute_run_group_kill
     //% blockNamespace=Command
     //% block="run KILL || target $target"
@@ -492,7 +492,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected game-rule query or setting operation. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=103
+    //% group="RUN - World and Environment" weight=103
     //% blockId=mcfunction_execute_run_group_gamerule
     //% blockNamespace=Command
     //% block="run GAMERULE $action"
@@ -501,7 +501,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected mount, dismount or summon operation for target entities. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=103
+    //% group="RUN - Entities and Combat" weight=103
     //% blockId=mcfunction_execute_run_group_ride
     //% blockNamespace=Command
     //% block="run RIDE target $target action $action"
@@ -519,7 +519,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected dialogue operation for the NPC. Authored scenes may use the dialogue preview bridge. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=100
+    //% group="RUN - Messages and Dialogue" weight=100
     //% blockId=mcfunction_execute_run_group_dialogue
     //% blockNamespace=Command
     //% block="run DIALOGUE NPC $npc action $action"
@@ -566,7 +566,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Plays a registered animation on the selected entities with optional playback settings. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Entities and Combat" weight=110
     //% blockId=mcfunction_execute_run_group_playanimation
     //% blockNamespace=Command
     //% block="run PLAYANIMATION entity $target animation $animation || options $options"
@@ -588,7 +588,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected fog-stack operation for target players. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Camera and Visual Effects" weight=110
     //% blockId=mcfunction_execute_run_group_fog
     //% blockNamespace=Command
     //% block="run FOG player $target action $action"
@@ -606,7 +606,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies the specified amount of damage to target entities with an optional cause. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Entities and Combat" weight=110
     //% blockId=mcfunction_execute_run_group_damage
     //% blockNamespace=Command
     //% block="run DAMAGE target $target amount $amount || cause $cause"
@@ -622,7 +622,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies damage with a specified cause and attacking entity. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Entities and Combat" weight=109
     //% blockId=mcfunction_execute_run_group_damage_from_entity
     //% blockNamespace=Command
     //% block="run DAMAGE target $target amount $amount cause $cause from $damager"
@@ -641,7 +641,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Triggers the specified entity event, with an optional owner type hint for validation. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Entities and Combat" weight=110
     //% blockId=mcfunction_execute_run_group_event
     //% blockNamespace=Command
     //% block="run EVENT entity $target trigger $eventId || owner $ownerEntityId"
@@ -658,7 +658,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the chosen control scheme for selected players. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Player and Movement" weight=110
     //% blockId=mcfunction_execute_run_group_controlscheme_set
     //% blockNamespace=Command
     //% block="run CONTROLSCHEME player $target set $scheme"
@@ -672,7 +672,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clears the control scheme override for selected players. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Player and Movement" weight=109
     //% blockId=mcfunction_execute_run_group_controlscheme_clear
     //% blockNamespace=Command
     //% block="run CONTROLSCHEME player $target clear"
@@ -684,7 +684,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies aim-assist settings for selected players. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Camera and Visual Effects" weight=110
     //% blockId=mcfunction_execute_run_group_aimassist_set
     //% blockNamespace=Command
     //% block="run AIMASSIST player $target set || options $options"
@@ -704,7 +704,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clears active aim-assist settings for selected players. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Camera and Visual Effects" weight=109
     //% blockId=mcfunction_execute_run_group_aimassist_clear
     //% blockNamespace=Command
     //% block="run AIMASSIST player $target clear"
@@ -715,7 +715,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies an aim-assist preset identified by ID. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=108
+    //% group="RUN - Camera and Visual Effects" weight=108
     //% blockId=mcfunction_execute_run_group_aimassist_preset
     //% blockNamespace=Command
     //% block="run AIMASSIST player $target preset $presetId"
@@ -730,7 +730,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clone a region using optional mask/filter and clone mode reporters. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Building and Exploration" weight=110
     //% blockId=mcfunction_execute_run_group_clone
     //% blockNamespace=Command
     //% block="run CLONE begin $begin end $end destination $destination || $mask $mode"
@@ -756,7 +756,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Emit a Bedrock/Education particle at the executor or an optional Position. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Camera and Visual Effects" weight=110
     //% blockId=mcfunction_execute_run_group_particle
     //% blockNamespace=Command
     //% block="run PARTICLE $particle || at $position"
@@ -772,7 +772,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Plays a sound for selected players with optional position, volume, pitch and minimum volume. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Audio" weight=110
     //% blockId=mcfunction_execute_run_group_playsound
     //% blockNamespace=Command
     //% block="run PLAYSOUND $sound || target $target position $position $volume $pitch $minimumVolume"
@@ -798,7 +798,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Stops the specified sound, or all sounds when the sound is omitted. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Audio" weight=109
     //% blockId=mcfunction_execute_run_group_stopsound
     //% blockNamespace=Command
     //% block="run STOPSOUND $target || sound $sound"
@@ -814,7 +814,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected music playback, stop or volume operation. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Audio" weight=110
     //% blockId=mcfunction_execute_run_group_music
     //% blockNamespace=Command
     //% block="run MUSIC $operation"
@@ -826,7 +826,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies the chosen enchantment to the targeted player's held item at the specified level. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Inventory and Items" weight=110
     //% blockId=mcfunction_execute_run_group_enchant
     //% blockNamespace=Command
     //% block="run ENCHANT target $target enchantment $enchantment || level $level"
@@ -848,7 +848,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sends a private message to selected players using the chosen command alias. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Messages and Dialogue" weight=110
     //% blockId=mcfunction_execute_run_group_tell
     //% blockNamespace=Command
     //% block="run TELL $target message $message || command alias $alias"
@@ -863,7 +863,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world time to the selected time-of-day preset. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - World and Environment" weight=110
     //% blockId=mcfunction_execute_run_group_time_preset
     //% blockNamespace=Command
     //% block="run TIME set $preset"
@@ -873,7 +873,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world time to a specified tick value. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - World and Environment" weight=109
     //% blockId=mcfunction_execute_run_group_time_ticks
     //% blockNamespace=Command
     //% block="run TIME set ticks $ticks" ticks.defl=6000
@@ -883,7 +883,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Advances the world time by the specified number of ticks. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=108
+    //% group="RUN - World and Environment" weight=108
     //% blockId=mcfunction_execute_run_group_time_add
     //% blockNamespace=Command
     //% block="run TIME add ticks $ticks" ticks.defl=1000
@@ -893,7 +893,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Queries the selected time value, such as daytime, gametime or day. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=107
+    //% group="RUN - World and Environment" weight=107
     //% blockId=mcfunction_execute_run_group_time_query
     //% blockNamespace=Command
     //% block="run TIME query $query"
@@ -905,7 +905,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world's weather with an optional duration in ticks. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - World and Environment" weight=110
     //% blockId=mcfunction_execute_run_group_weather
     //% blockNamespace=Command
     //% block="run WEATHER $weather || duration $duration"
@@ -920,7 +920,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Changes the world's game difficulty. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - World and Environment" weight=110
     //% blockId=mcfunction_execute_run_group_difficulty
     //% blockNamespace=Command
     //% block="run DIFFICULTY $difficulty"
@@ -931,7 +931,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Starts camera shake for selected players, with optional intensity, duration and type. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Camera and Visual Effects" weight=110
     //% blockId=mcfunction_execute_run_group_camerashake_add
     //% blockNamespace=Command
     //% block="run CAMERASHAKE add target $target || $intensity $seconds $shakeType"
@@ -952,7 +952,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Stops camera shake for selected players. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Camera and Visual Effects" weight=109
     //% blockId=mcfunction_execute_run_group_camerashake_stop
     //% blockNamespace=Command
     //% block="run CAMERASHAKE stop || target $target"
@@ -965,7 +965,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Runs the selected camera action for the target players. Some actions require compatible presets or resources. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Camera and Visual Effects" weight=110
     //% blockId=mcfunction_execute_run_group_camera
     //% blockNamespace=Command
     //% block="run CAMERA target $target action $action"
@@ -980,7 +980,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Changes the visibility of a selected HUD element for the target players. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Messages and Dialogue" weight=110
     //% blockId=mcfunction_execute_run_group_hud
     //% blockNamespace=Command
     //% block="run HUD target $target $visibility || element $element"
@@ -998,7 +998,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Enables or disables the specified input permission for the target players. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Player and Movement" weight=110
     //% blockId=mcfunction_execute_run_group_inputpermission
     //% blockNamespace=Command
     //% block="run INPUTPERMISSION target $target permission $permission state $state"
@@ -1015,7 +1015,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets a player's personal spawn point, optionally specifying a target and position. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Player and Movement" weight=110
     //% blockId=mcfunction_execute_run_group_spawnpoint
     //% blockNamespace=Command
     //% block="run SPAWNPOINT || target $target position $position"
@@ -1032,7 +1032,7 @@ namespace MCFunctionExecuteRun {
     }
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clears a player's personal spawn point. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Player and Movement" weight=109
     //% blockId=mcfunction_execute_run_group_clearspawnpoint
     //% blockNamespace=Command
     //% block="run CLEARSPAWNPOINT || target $target"
@@ -1046,7 +1046,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world spawn position, optionally providing coordinates. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Player and Movement" weight=110
     //% blockId=mcfunction_execute_run_group_setworldspawn
     //% blockNamespace=Command
     //% block="run SETWORLDSPAWN || position $position"
@@ -1060,7 +1060,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Set game mode for the executor or an optional player target. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Player and Movement" weight=110
     //% blockId=mcfunction_execute_run_group_gamemode
     //% blockNamespace=Command
     //% block="run GAMEMODE $mode || target $target"
@@ -1075,7 +1075,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Clear player inventory items. Optional Bedrock argument order is target -> item -> data -> maxCount. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Inventory and Items" weight=110
     //% blockId=mcfunction_execute_run_group_clear
     //% blockNamespace=Command
     //% block="run CLEAR || target $target $item $data $maxCount"
@@ -1095,7 +1095,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Applies or clears a status effect. For applying an effect, optional inputs follow duration, amplifier and hide particles in that order. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=110
+    //% group="RUN - Entities and Combat" weight=110
     //% blockId=mcfunction_execute_run_group_effect
     //% blockNamespace=Command
     //% block="run EFFECT target $target action $action || $duration $amplifier $particles"
@@ -1125,7 +1125,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Summons the specified entity with an optional name and position. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Entities and Combat" weight=109
     //% blockId=mcfunction_execute_run_summon_simple_full
     //% blockNamespace=Command
     //% block="run SUMMON entity $entity || name $nameTag at $spawnPosition"
@@ -1143,7 +1143,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Summons an entity at a position using the selected orientation and optional spawn event and name. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=108
+    //% group="RUN - Entities and Combat" weight=108
     //% blockId=mcfunction_execute_run_summon_advanced
     //% blockNamespace=Command
     //% block="run SUMMON ADVANCED entity $entity at $spawnPosition orientation $orientation || spawn event $spawnEvent name $nameTag"
@@ -1166,7 +1166,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Teleports the executing entity to a destination with optional orientation and collision checking. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Player and Movement" weight=109
     //% blockId=mcfunction_execute_run_tp_self
     //% blockNamespace=Command
     //% block="run TP destination $destination check blocks $checkForBlocks || $orientation"
@@ -1185,7 +1185,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Teleports the selected entity to a destination with optional orientation and collision checking. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=108
+    //% group="RUN - Player and Movement" weight=108
     //% blockId=mcfunction_execute_run_tp_target
     //% blockNamespace=Command
     //% block="run TP TARGET victim $victim destination $destination check blocks $checkForBlocks || $orientation"
@@ -1207,7 +1207,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Manage tags stored on entities. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=106
+    //% group="RUN - Scoreboard Tags and Queries" weight=106
     //% blockId=mcfunction_execute_run_tag_action
     //% blockNamespace=Command
     //% block="run TAG target $target action $action"
@@ -1224,7 +1224,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Gives an item to selected players. Optional arguments are count, data and item components, in that order. Unconnected count or data inputs are omitted unless a verified MakeCode selection requires data. Explicit data wins with a warning on conflict. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=106
+    //% group="RUN - Inventory and Items" weight=106
     //% blockId=mcfunction_execute_run_give_full
     //% blockNamespace=Command
     //% block="run GIVE target $target item $item || $count $data $components"
@@ -1250,7 +1250,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Set one block using shared Position / Block / block-state values. Required native states are preserved; explicit states win with a warning on conflict. Bed colour cannot be specified by SETBLOCK. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=109
+    //% group="RUN - Building and Exploration" weight=109
     //% blockId=mcfunction_execute_run_setblock_full
     //% blockNamespace=Command
     //% block="run SETBLOCK position $position block $block || $states $mode"
@@ -1273,7 +1273,7 @@ namespace MCFunctionExecuteRun {
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Fill a region with a block, optional block states, and fill handling. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=106
+    //% group="RUN - Building and Exploration" weight=106
     //% blockId=mcfunction_execute_run_fill_full
     //% blockNamespace=Command
     //% block="run FILL from $from to $to block $block || $states $handling"

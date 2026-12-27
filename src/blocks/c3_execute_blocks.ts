@@ -90,7 +90,7 @@ namespace Command {
     }
     /** Ends the chain of EXECUTE conditions and context changes. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=124
+    //% group="Single Block - Build and Conditions" weight=124
     //% blockId=mcfunction_execute_end
     //% blockNamespace=Command
     //% block="no more execute clauses"
@@ -100,7 +100,7 @@ namespace Command {
     }
     /** Adds an if or unless condition based on whether matching entities exist. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=123
+    //% group="Single Block - Build and Conditions" weight=123
     //% blockId=mcfunction_execute_if_entity
     //% blockNamespace=Command
     //% block="$mode entity $target next $next"
@@ -122,7 +122,7 @@ namespace Command {
     }
     /** Copies either the position or the rotation of a selected entity, as chosen by the mode. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=124
+    //% group="Single Block - Build and Conditions" weight=124
     //% blockId=mcfunction_execute_as_context_compact
     //% blockNamespace=Command
     //% block="$mode entity $target next $next"
@@ -139,7 +139,7 @@ namespace Command {
     }
     /** Adds a condition checking a specific block at the selected position. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=122
+    //% group="Single Block - Build and Conditions" weight=122
     //% blockId=mcfunction_execute_if_block
     //% blockNamespace=Command
     //% block="$mode block at $position block $block next $next"
@@ -158,7 +158,7 @@ namespace Command {
     }
     /** Adds a condition comparing two block regions. The scan mode controls which blocks are compared. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=121
+    //% group="Single Block - Build and Conditions" weight=121
     //% blockId=mcfunction_execute_if_blocks
     //% blockNamespace=Command
     //% block="$mode blocks from $begin to $end destination $dest mode $scan next $next"
@@ -178,7 +178,7 @@ namespace Command {
     }
     /** Adds a condition matching both the block identifier and the specified states at a position. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=121
+    //% group="Single Block - Build and Conditions" weight=121
     //% blockId=mcfunction_execute_if_block_states
     //% blockNamespace=Command
     //% block="$mode block at $position block $block states $states next $next"
@@ -211,7 +211,7 @@ namespace Command {
     }
     /** Uses as to change the executor, or at to use the target's position, rotation and dimension. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=124
+    //% group="Single Block - Build and Conditions" weight=124
     //% blockId=mcfunction_execute_target_context_compact
     //% blockNamespace=Command
     //% block="$mode entity $target next $next"
@@ -229,7 +229,7 @@ namespace Command {
     }
     /** Uses positioned to change the execution position, or facing to change the facing toward a position. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=123
+    //% group="Single Block - Build and Conditions" weight=123
     //% blockId=mcfunction_execute_position_context_compact
     //% blockNamespace=Command
     //% block="$mode $position next $next"
@@ -284,7 +284,7 @@ namespace Command {
     }
     /** Changes the dimension in which subsequent EXECUTE clauses and RUN are evaluated. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=117
+    //% group="Single Block - Build and Conditions" weight=117
     //% blockId=mcfunction_execute_in
     //% blockNamespace=Command
     //% block="in $dimension next $next"
@@ -295,7 +295,7 @@ namespace Command {
     }
     /** Changes the execution rotation without teleporting the executor. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=116
+    //% group="Single Block - Build and Conditions" weight=116
     //% blockId=mcfunction_execute_rotated
     //% blockNamespace=Command
     //% block="rotated $rotation next $next"
@@ -318,7 +318,7 @@ namespace Command {
     }
     /** Turns the execution direction toward the selected entity's feet or eyes. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=114
+    //% group="Single Block - Build and Conditions" weight=114
     //% blockId=mcfunction_execute_facing_entity
     //% blockNamespace=Command
     //% block="facing entity $target anchor $anchor next $next"
@@ -336,7 +336,7 @@ namespace Command {
     }
     /** Rounds down the selected execution-position axes to block coordinates. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=113
+    //% group="Single Block - Build and Conditions" weight=113
     //% blockId=mcfunction_execute_align
     //% blockNamespace=Command
     //% block="align axes $axes next $next"
@@ -347,7 +347,7 @@ namespace Command {
     }
     /** Chooses feet or eyes as the anchor for local execution coordinates. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=113
+    //% group="Single Block - Build and Conditions" weight=113
     //% blockId=mcfunction_execute_anchored
     //% blockNamespace=Command
     //% block="anchored $anchor next $next"
@@ -359,7 +359,7 @@ namespace Command {
     }
     /** Adds a condition testing a score against a numeric range. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=112
+    //% group="Single Block - Build and Conditions" weight=112
     //% blockId=mcfunction_execute_if_score
     //% blockNamespace=Command
     //% block="$mode score target $target objective $objective matches $range next $next"
@@ -389,7 +389,7 @@ namespace Command {
     }
     /** Adds a condition comparing scores from two targets or objectives. */
     //% subcategory="EXECUTE"
-    //% group="Single Block" weight=112
+    //% group="Single Block - Build and Conditions" weight=112
     //% blockId=mcfunction_execute_if_score_compare
     //% blockNamespace=Command
     //% block="$mode score target $target objective $objective comparator $operation source $source objective $sourceObjective next $next"

@@ -312,7 +312,7 @@ namespace ExecuteC {
 namespace ExecuteOne {
     /** Combines a connected clause chain with a RUN action to execute a command in the chosen context. */
     //% subcategory="EXECUTE" blockNamespace=Command
-    //% group="Single Block" weight=140
+    //% group="Single Block - Build and Conditions" weight=140
     //% blockId=mcfunction_execute_one_execute
     //% block="EXECUTE clauses $clauses RUN $run"
     //% clauses.shadow="mcfunction_execute_end"
@@ -324,7 +324,7 @@ namespace ExecuteOne {
     }
     /** Runs a command value using a connected chain of EXECUTE clauses. */
     //% subcategory="EXECUTE" blockNamespace=Command
-    //% group="Single Block" weight=139
+    //% group="Single Block - Build and Conditions" weight=139
     //% blockId=mcfunction_execute_one_command
     //% block="EXECUTE command clauses $clauses RUN $run"
     //% clauses.shadow="mcfunction_execute_end"
