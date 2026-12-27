@@ -3,20 +3,22 @@
 //% groups='["Direct Input", "MakeCode", "Registry"]'
 //% subcategories='["Wood","Stone and Bricks","Stone Stairs Slabs and Walls","Doors Fences and Signs","Colors and Building","Copper and Oxidation","Decoration Lighting and Glass","Nature Terrain and Plants","Ocean Ice and Water","Ores and Materials","Nether End and Underground","Redstone and Devices","Crafting Storage and Utilities","Tools Weapons and Equipment","Travel and Exploration","Food and Potions","Spawn Eggs","Education and Special IDs","Other IDs"]'
 namespace MCFunctionItemLibrary {
-    /** Supplies a item identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
+    /** Supplies a direct item ID or converts a connected Block ID reporter to an inventory item ID. Text and item Registry strings are preserved. Connected block values reuse the existing block-to-item mapping, including verified native GIVE data; unmapped placed-only blocks are rejected. Block states are not automatically converted to data. */
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_item_custom_id
-    //% block="item custom id $itemId"
+    //% block="item ID $itemId"
     //% itemId.shadow="text"
     //% itemId.defl="minecraft:stone"
-    export function custom(itemId: string): string {
-        return itemId;
+    export function custom(itemId: string | MCFunctionFields.BlockValue): string {
+        if (typeof itemId === "string") return itemId;
+        return MCFunctionMakeCodeNativePilot.resolveBlockValueAsItem(itemId);
     }
 
     /** Converts a block Registry, direct block ID or native block reporter to its inventory item ID. Custom namespaces are preserved. Unmapped placed-only blocks are rejected; block states are not automatically converted to data. */
     //% group="Direct Input" weight=90
     //% blockId=mcfunction_item_from_block_id
+    //% blockHidden=true
     //% block="block ID to item ID $block"
     //% block.shadow="mcfunction_block_custom_id"
     export function fromBlock(block: MCFunctionFields.BlockValue): string {

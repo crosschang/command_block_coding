@@ -73,7 +73,7 @@ function verifyPxtApis(apis){
     const by=apis.byQName, umbrella=by[nav.fixed.namespace];
     assert.deepEqual(umbrella.attributes.subcategories,Object.values(nav.fixed.children).map(c=>c.name));
     assert.deepEqual(umbrella.attributes.groups,nav.fixedGroups);
-    assert.equal(umbrella.attributes.block,'FIXED ID');
+    assert.equal(umbrella.attributes.block,'OTHER ID');
     const blocks=global.pxtc.getBlocksInfo(apis).blocks;
     const routed=blocks.filter(s=>s.attributes.blockNamespace===nav.fixed.namespace);
     assert.equal(routed.length,allRows.filter(r=>nav.fixed.children[r.kind]).length+Object.values(nav.fixed.children).reduce((sum,c)=>sum+c.directCount,0));
@@ -119,4 +119,22 @@ function verifyPxtApis(apis){
     console.log('PASS official PXT metadata: semantic Registry parent/child membership, localized labels, IDs and help intact');
 }
 if(require.main===module)console.log('PASS Registry navigation static coverage, semantic cases, fallback and budget');
-module.exports={verifyPxtApis};
+async function verifyLocalizedPxtApis(apis){
+    const manifest=JSON.parse(load('pxt.json'));
+    const pkg={id:'this',config:manifest,readFile:load,
+        bundledStringsForFile:global.pxt.Package.prototype.bundledStringsForFile};
+    for(const [lang,label] of [['ko','기타 ID'],['ja','その他 ID']]){
+        const name=nav.fixed.namespace;
+        const subset={byQName:{[name]:JSON.parse(JSON.stringify(apis.byQName[name]))}};
+        try{
+            global.pxt.Util.setUserLanguage(lang);
+            const loaded=await global.pxt.Package.prototype.packageLocalizationStringsAsync.call(pkg,lang);
+            await global.pxtc.localizeApisAsync(subset,{localizationStringsAsync:async()=>loaded});
+            assert.equal(subset.byQName[name].attributes.block,label,lang+' localized toolbox name');
+        }finally{
+            global.pxt.Util.setUserLanguage('en');
+        }
+    }
+    console.log('PASS actual PXT package-localized OTHER ID toolbox name (KO/JA).');
+}
+module.exports={verifyPxtApis,verifyLocalizedPxtApis};

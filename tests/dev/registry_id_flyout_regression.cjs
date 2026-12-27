@@ -10,7 +10,7 @@ const order = taxonomy.categories.map(c=>c.name);
 assert.equal(new Set(order).size,order.length);
 assert(order.includes(taxonomy.fallback));
 const specs = [
-    {kind:'item', namespace:'MCFunctionItemLibrary', parent:4},
+    {kind:'item', namespace:'MCFunctionItemLibrary', parent:3, hidden:['mcfunction_item_from_block_id']},
     {kind:'block', namespace:'MCFunctionBlockLibrary', parent:2}
 ];
 const load = file => fs.readFileSync(path.join(root,file),'utf8');
@@ -47,7 +47,8 @@ function readRows(spec) {
     assert.equal(rows.length,source.length);
     assert.deepEqual(new Set(rows.map(r=>r.id)),new Set(source.map(x=>x.id)));
     assert.equal(new Set(rows.map(r=>r.blockId)).size,rows.length);
-    assert.equal((manual.match(/\/\/% blockId=/g)||[]).length,spec.parent);
+    assert.equal((manual.match(/\/\/% blockId=/g)||[]).length,spec.parent+(spec.hidden||[]).length);
+    assert.equal((manual.match(/\/\/% blockHidden=true/g)||[]).length,(spec.hidden||[]).length);
     assert(!/\/\/% subcategory=/.test(manual),'manual direct/native selectors must stay in parent');
     for(const r of rows)assert.equal(r.subcategory,expectedGroup(r.id),r.id);
     const groups=Object.fromEntries(order.map(g=>[g,rows.filter(r=>r.subcategory===g).length]));
@@ -74,6 +75,19 @@ function verifyPxtApis(apis) {
         }
         const parent=symbols.filter(s=>!s.attributes.subcategory&&!s.attributes.advanced);
         assert.equal(parent.length,spec.parent);
+        if(spec.kind==='item'){
+            assert.deepEqual(new Set(parent.map(s=>s.attributes.blockId)),new Set([
+                'mcfunction_item_custom_id','mcfunction_native_item_id','mcfunction_native_block_item_id'
+            ]));
+            const unified=by['MCFunctionItemLibrary.custom'];
+            assert.equal(unified.retType,'string');
+            assert.deepEqual(new Set(unified.parameters[0].type.split(/\s*\|\s*/)),new Set(['string','MCFunctionFields.BlockValue']));
+            assert.equal(global.pxt.blocks.compileInfo(unified).parameters[0].shadowBlockId,'text');
+            const legacy=by['MCFunctionItemLibrary.fromBlock'];
+            assert.equal(legacy.attributes.blockId,'mcfunction_item_from_block_id');
+            assert.equal(legacy.attributes.blockHidden,true);
+            assert.equal(legacy.parameters[0].type,'MCFunctionFields.BlockValue');
+        }
         for(const group of order)assert.equal(symbols.filter(s=>s.attributes.subcategory===group).length,rows.filter(r=>r.subcategory===group).length);
     }
     // Exercise the actual PXT subcategory translation path for both languages.

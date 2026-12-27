@@ -643,3 +643,21 @@ reporter가 존재하지 않는 서버·관리 제목은 표시하지 않는다.
 COMMAND 하위 및 Registry 선택기 응답성과 스크롤/툴팁도 전후 비교하되,
 개인 파일을 열거나 새 프로젝트·월드를 만들지 않는다. 실제 실행 경로는
 기존 교육용 명령 QA에서 별도로 판정한다.
+
+## 15. 기타 ID 표시명 변경 및 아이템 입력 통합 (2026-12-27)
+
+- 기존 `FIXED ID`(고정값 ID) UI 표시명을 **OTHER ID / 기타 ID /
+  その他 ID**로 변경한다. 내부 네임스페이스 `MCFunctionFixedIdLibrary`,
+  6개 하위 카테고리, 268개 블록, Registry ID와 생성 규칙은 유지.
+  카테고리 표시용 키와 패키지 네임스페이스 현지화 키를 함께 적용한다.
+- ITEM ID의 직접 입력과 블록→아이템 변환을 기존 `custom` 리포터에
+  `string | MCFunctionFields.BlockValue` 입력을 지원하도록 통합한다.
+  기존 변환 블록 ID/API는 숨김 호환용으로 유지. ITEM ID 부모에서 보이는
+  도구 4→3개, Registry 1559개·분류/기존 BLOCK ID 유지.
+- 기존 COMMAND, EXECUTE, DIALOGUE의 그룹과 블록 수에 변동 없음.
+  새로운 확장 소스 파일, pxt.json.files·버전(0.0.42), 행동팩 변경 없음.
+- 영어 기본 라벨/도움말 및 KO/JA 현지화, 공식 PXT 전체 컴파일/JS→Blocks
+  XML/실제 API 부모 분류 및 패키지 현지화 검증, 네이티브·Registry
+  변환 회귀 검사 PASS. 기존 가져온 프로젝트의 편집기 내 연결·표시 및
+  왕복, 실제 게임 명령 실행은 별도 QA. 상세 기록은
+  `docs/MAKECODE_NATIVE_ID_CATALOG_KO.md`의 아이템 ID 통합 절 참조.

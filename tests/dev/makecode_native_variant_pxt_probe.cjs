@@ -67,6 +67,11 @@ add('main.ts', `player.onChat("qa", function () {
     Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.standingSign()))
     Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.fromMakeCodeBlock(MUSHROOM14)))
     Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.fromBlock(MCFunctionBlockLibrary.custom("lesson:custom")))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.custom("minecraft:diamond_sword"))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.custom(MCFunctionItemLibrary.bread()))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.custom(MCFunctionBlockLibrary.standingSign()))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.custom(MCFunctionBlockLibrary.fromMakeCodeBlock(MUSHROOM14)))
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionItemLibrary.custom(MCFunctionBlockLibrary.custom("lesson:custom")))
     ExecuteC.execute(function () {
         ExecuteC.runC(function () { Command.say("QA") })
     })
@@ -139,6 +144,17 @@ assert(xml.includes('type="minecraftBlock"')); // block value nested in the unch
 assert(xml.includes('type="minecraftItem"'));
 assert(xml.includes('type="mcfunction_native_block_item_id"'));
 assert(xml.includes('type="mcfunction_item_from_block_id"'));
+assert(xml.includes('type="mcfunction_item_custom_id"'));
+assert(xml.includes('minecraft:diamond_sword')||xml.includes('minecraft&#58;diamond_sword'));
+assert(xml.includes('type="mcfunction_item_registry_minecraft_bread"'));
+// Verify all five new inputs occupy the same itemId socket, with the default text shadow.
+const mergedInputs=[...xml.matchAll(/<block type="mcfunction_item_custom_id"[^>]*>\s*<value name="itemId">([\s\S]*?)<\/value>/g)].map(m=>m[1]);
+assert.equal(mergedInputs.length,5);
+for(const input of mergedInputs) assert(input.includes('<shadow type="text"'));
+for(const identity of ['minecraft:diamond_sword','mcfunction_item_registry_minecraft_bread',
+    'mcfunction_block_registry_minecraft_standing_sign','mcfunction_native_block_id','mcfunction_block_custom_id'])
+    assert.equal(mergedInputs.filter(input=>input.includes(identity)||input.includes(identity.replace(':','&#58;'))).length,1,identity);
+
 assert(xml.includes('type="mcfunction_block_registry_minecraft_standing_sign"'));
 assert(xml.includes('lesson&#58;custom') || xml.includes('lesson:custom'));
 for (const id of ['mcfunction_execute_c_root','mcfunction_execute_one_execute','mcfunction_execute_run_group_say','command_worldbuilder','mcfunction_execute_run_group_agent_interact','mcfunction_execute_run_group_codebuilder_navigate','mcfunction_execute_run_group_codebuilder_reset','mcfunction_execute_run_group_ability_mayfly','mcfunction_execute_run_group_worldbuilder','mcfunction_execute_run_group_immutableworld','mcfunction_execute_run_group_remove_entity','mcfunction_execute_run_group_takepicture','mcfunction_takepicture_source_position','mcfunction_takepicture_source_camera','mcfunction_execute_run_group_resourceuri_configure','mcfunction_execute_run_group_resourceuri_clear_target','mcfunction_execute_run_group_resourceuri_clear','mcfunction_resourceuri_target_default','mcfunction_resourceuri_target_named'])
@@ -151,8 +167,10 @@ for (const id of [
 require('./preview_navigation_regression.cjs').verifyLegacyXml(xml);
 assert(!xml.includes('type="typescript_statement"'));
 console.log('PASS: official PXT '+target.versions.pxt+' / Minecraft '+target.versions.target+
-    ' compiled all extension TS files with 30 representative command calls plus C-shaped and single-block Dialogue fixtures; JS → block XML preserved native values, Registry connection, custom ID and Dialogue block IDs, no diagnostics.');
+    ' compiled all extension TS files with 35 representative command calls plus C-shaped and single-block Dialogue fixtures; JS → block XML preserved native values, Registry connection, custom ID and Dialogue block IDs, no diagnostics.');
 console.log('Not a live editor round trip or Minecraft runtime test.');
 
-require('./dialogue_navigation_regression.cjs').verifyLocalizedPxtApis(pxtc.getApiInfo(result.ast, opts.jres))
+const localizedApis=pxtc.getApiInfo(result.ast, opts.jres);
+require('./dialogue_navigation_regression.cjs').verifyLocalizedPxtApis(localizedApis)
+    .then(()=>require('./registry_navigation_regression.cjs').verifyLocalizedPxtApis(localizedApis))
     .catch(e => { console.error(e); process.exitCode = 1; });

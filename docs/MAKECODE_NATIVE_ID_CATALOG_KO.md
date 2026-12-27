@@ -413,3 +413,34 @@ Item의 침대 16종은 `blockHidden=1`이며 실제 후보에서 제외된다. 
 - 공식 PXT 13.2.21 전체 등록 TS + 12개 예시 컴파일, JS→Blocks XML에서 원래 상수·새 두 Reporter·기존 Registry 연결·Custom ID 보존, 진단 0. 실제 에디터 왕복/게임 실행은 미검증.
 - 블록 상태/직접 WARNING 출력·중복 억제, 한국어/일본어 블록 및 도움말, Registry 레이블 회귀 PASS.
 - 인게임 QA 대기. 사용자 버전 변경·릴리즈·행동팩은 건드리지 않는다. 기존 `CBX QA` / `UsedThis`에서 최신 소스 반영을 확인하고 침대 Block.Bed + 명시 data, 표지판·현수막 두 경로, MUSHROOM14, 공기 미매핑, Custom ID(실행 제외 또는 존재 확인), 명시 data/state 경고, EXECUTE/RUN을 대표 케이스로 비교한다.
+
+## 아이템 ID 직접 입력·블록 변환 통합 (2026-12-27)
+
+사용자 요청에 따라 ITEM ID 상위 목록에 보이는 직접 입력과 블록→아이템
+변환을 기존 `MCFunctionItemLibrary.custom` 한 블록으로 합친다.
+기존 `mcfunction_item_custom_id` ID와 기본 텍스트 shadow, 문자열 반환 타입은
+유지하고, 입력 타입만 `string | MCFunctionFields.BlockValue`로 확장한다.
+
+- 문자열 및 아이템 Registry의 문자열 입력은 그대로 통과한다. 텍스트로
+  입력한 블록 ID라고 해서 임의로 블록→아이템 별칭을 적용하지 않는다.
+- BlockValue 입력은 기존 `resolveBlockValueAsItem` 경로를 그대로 사용한다.
+  예: standing_sign → oak_sign, 커스텀 namespace 그대로, 검증된 native
+  block-as-item data 보존, 설치 전용/미확인 블록 변환 거부.
+- 기존 `MCFunctionItemLibrary.fromBlock` 함수와 `mcfunction_item_from_block_id`
+  블록은 삭제하지 않고 도구상자에서만 숨긴다. 기존 프로젝트의 직렬화/호출
+  호환을 유지한다. 기존 MakeCode 아이템/블록(지급용) 선택기는 각각 유지.
+- 기존 ITEM ID 상위 직접 도구 표시 4개→3개. 1559개 Registry 하위 분류와
+  BLOCK ID 카테고리·블록 반환 타입은 그대로 유지.
+- 공식 PXT 13.2.21, Minecraft target 2.2.14 컴파일 및 JS→Blocks XML
+  검사에서 문자열·아이템 Registry·블록 Registry·네이티브 블록·직접 입력
+  블록이 모두 동일 `itemId` 입력 슬롯을 사용하고, 숨김 호환 블록 ID도
+  보존됨을 확인했다. 실제 편집기의 드래그 연결 및 JS↔Blocks 왕복은 미검증.
+- 모의 테스트: 아이템 Registry 문자열 1559개 그대로 유지, MakeCode
+  블록 767개(748 매핑/19 거부), 블록 Registry 1235개(1079 매핑/156 거부)
+  모두 기존 변환과 일치. MUSHROOM14 data=14 보존과 명시 data 덮어쓰기
+  기존 경로 유지. 실게임에서 모든 ID가 지급된다는 의미는 아니다.
+
+다음 QA는 기존 UsedThis 또는 웹 MakeCode에서 새로 반영된 소스를 확인한
+후 통합 블록에 텍스트, 아이템 Registry, 블록 Registry, MakeCode 블록
+리포터를 각각 연결하여 표시·값·왕복 변환을 확인한다. 실제 GIVE/SETBLOCK
+실행 검증은 기존 CBX QA 월드에서 별도로 진행한다.

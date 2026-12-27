@@ -195,6 +195,7 @@ let nativeAccepted=0, nativeRejected=0, registryAccepted=0, registryRejected=0;
 for(const e of data.entries.filter(e=>e.kind==='block')){
     const selected=itemLib.fromMakeCodeBlock(e.value);
     assert.equal(itemLib.fromBlock(blockLib.fromMakeCodeBlock(e.value)),selected);
+    assert.equal(itemLib.custom(blockLib.fromMakeCodeBlock(e.value)),selected,'unified native block '+e.symbol);
     const id=e.status==='mapped'?(e.blockGiveId||blockItemId(e.commandId)):undefined;
     const before=executed.length;
     C.give(selection,selected);
@@ -215,6 +216,7 @@ for(const e of data.entries.filter(e=>e.kind==='block')){
 }
 for(const id of blockIds){
     const value=itemLib.fromBlock(blockLib.custom(id));
+    assert.equal(itemLib.custom(blockLib.custom(id)),value,'unified Registry block '+id);
     const expected=blockItemId(id);
     const before=executed.length;
     C.give(selection,value);
@@ -230,6 +232,14 @@ for(const id of blockIds){
     }
 }
 assert.deepEqual([nativeAccepted,nativeRejected,registryAccepted,registryRejected],[748,19,1079,156]);
+// Direct strings must never enter the block conversion policy (including item-only IDs).
+for(const id of itemIds)assert.equal(itemLib.custom(id),id,'unified direct item '+id);
+for(const id of ['minecraft:bread','minecraft:standing_sign','lesson:custom','stone'])
+    assert.equal(itemLib.custom(id),id);
+assert.equal(itemLib.custom(blockLib.standingSign()),'minecraft:oak_sign');
+assert.equal(itemLib.custom(blockLib.custom('lesson:custom')),'lesson:custom');
+assert(itemLib.custom(blockLib.custom('minecraft:water')).includes('CBX_BLOCK_ITEM_UNMAPPED'));
+assert(itemLib.custom(undefined).includes('CBX_BLOCK_ITEM_UNMAPPED'));
 assert.equal(itemLib.fromBlock(blockLib.standingSign()),'minecraft:oak_sign');
 assert.equal(itemLib.fromBlock(blockLib.standingBanner()),'minecraft:banner');
 assert.equal(itemLib.fromBlock(blockLib.stone()),'minecraft:stone');
@@ -245,6 +255,9 @@ assert.equal(executed.at(-1),'give @s minecraft:bed 1 14');
 C.give(selection,itemLib.fromMakeCodeBlock(SYM.BANNER.value),undefined,C.giveData(15));
 assert.equal(executed.at(-1),'give @s minecraft:banner 1 15');
 const nativeMushroom=itemLib.fromBlock(block('MUSHROOM14'));
+assert.equal(itemLib.custom(block('MUSHROOM14')),nativeMushroom);
+C.give(selection,itemLib.custom(block('MUSHROOM14')));
+assert.equal(executed.at(-1),'give @s minecraft:brown_mushroom_block 1 14');
 C.give(selection,nativeMushroom,undefined,C.giveData(0));
 assert.equal(executed.at(-1),'give @s minecraft:brown_mushroom_block 1 0');
 assert.deepEqual(captured.at(-1),['NATIVE_ITEM_DATA_OVERRIDE']);
