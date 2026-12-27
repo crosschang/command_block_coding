@@ -7,6 +7,24 @@ namespace MCFunctionResourceDialoguePreview {
     let session = "";
     let sequence = 0;
     let sending = false;
+    let previewLocale = "ko_KR";
+
+    function checkLocale(locale: string): boolean {
+        if (MCFunctionResourceValidator.localeValid(locale)) return true;
+        MCFunctionPreview.previewSay(MCFunctionNotice.text(
+            "언어 코드는 en_US 또는 ko_KR 형식으로 입력하세요.",
+            "Enter a language code such as en_US or ko_KR.",
+            "en_US または ko_KR の形式で言語コードを入力してください。"));
+        return false;
+    }
+
+    export function setLocale(locale: string): void {
+        if (MCFunctionResourceProject.allowDialoguePreview() && checkLocale(locale)) previewLocale = locale;
+    }
+
+    export function getLocale(): string {
+        return previewLocale;
+    }
 
     function snapshot(start: string, locale: string, open?: MCFunctionAST.DialogueCommand): string {
         const docs = MCFunctionResourceProject.dialogueDocuments();
@@ -91,7 +109,7 @@ namespace MCFunctionResourceDialoguePreview {
             const scenes = documents[i].scenes;
             for (let j = 0; j < scenes.length; j++) {
                 if (scenes[j].sceneTag !== dialogue.sceneName) continue;
-                show(dialogue.sceneName, "ko_KR", dialogue);
+                show(dialogue.sceneName, previewLocale, dialogue);
                 return true;
             }
         }
@@ -99,7 +117,7 @@ namespace MCFunctionResourceDialoguePreview {
     }
 
     export function show(start: string, locale: string, open?: MCFunctionAST.DialogueCommand): void {
-        if (!MCFunctionResourceProject.allowDialoguePreview()) return;
+        if (!MCFunctionResourceProject.allowDialoguePreview() || !checkLocale(locale)) return;
         if (sending) {
             MCFunctionPreview.previewSay(MCFunctionNotice.text(
                 "대화 데이터를 보내는 중입니다.",
@@ -180,14 +198,24 @@ namespace MCFunctionResourceDialoguePreview {
 }
 
 namespace ResourceFiles {
-    /** Opens a preview of the authored dialogue scene. Select a locale to resolve its translation keys. */
+    /** Opens a preview of the authored dialogue scene using the configured language unless a language is specified. */
     //% group="Preview" weight=100
     //% blockId=mcresource_dialogue_live_preview
     //% block="Preview dialogue from scene $sceneTag || language $locale"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
-    //% locale.shadow="text" locale.defl="ko_KR"
+    //% locale.shadow="mcresource_dialogue_locale" locale.defl=ResourceFiles.DialogueLanguage.Korean
     //% expandableArgumentMode="enabled"
-    export function previewLiveDialogue(sceneTag: string, locale = "ko_KR"): void {
-        MCFunctionResourceDialoguePreview.show(sceneTag, locale);
+    export function previewLiveDialogue(sceneTag: string, locale?: string): void {
+        MCFunctionResourceDialoguePreview.show(sceneTag,
+            locale === undefined ? MCFunctionResourceDialoguePreview.getLocale() : locale);
+    }
+
+    /** Sets the default language for live dialogue previews and authored DIALOGUE OPEN commands. An explicit preview language overrides it for that preview only. */
+    //% group="Preview" weight=98
+    //% blockId=mcresource_dialogue_preview_language
+    //% block="set dialogue preview language $locale"
+    //% locale.shadow="mcresource_dialogue_locale" locale.defl=ResourceFiles.DialogueLanguage.Korean
+    export function setPreviewLanguage(locale: string): void {
+        MCFunctionResourceDialoguePreview.setLocale(locale);
     }
 }

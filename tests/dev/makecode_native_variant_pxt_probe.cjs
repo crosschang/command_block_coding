@@ -104,6 +104,22 @@ DialogueC.file("qa/dialogue", "1.20.80", function () {
         DialogueOne.openRun(MCFunctionExecuteRun.say("Opened")), DialogueOne.closeNone(),
         DialogueOne.buttonRun(ResourceText.plain("OK"), MCFunctionExecuteRun.say("OK")))
 })
+// Dialogue resource locales: explicit dropdown, direct text and omitted language.
+LanguageFile.define(ResourceFiles.dialogueLocale(ResourceFiles.DialogueLanguage.English), function () {
+    LanguageFile.entry("dialogue.welcome", "Welcome")
+})
+LanguageFile.define(ResourceFiles.dialogueLocale(ResourceFiles.DialogueLanguage.Japanese), function () {
+    LanguageFile.entry("dialogue.welcome", "Welcome")
+})
+player.onChat("qa_dialogue_locale", function () {
+    ResourceFiles.setPreviewLanguage(ResourceFiles.dialogueLocale(ResourceFiles.DialogueLanguage.FrenchCanada))
+    ResourceFiles.previewLiveDialogue("intro")
+    ResourceFiles.previewLiveDialogue("intro", ResourceFiles.dialogueLocale(ResourceFiles.DialogueLanguage.Ukrainian))
+    ResourceFiles.openNpcDialogue("intro", ResourceFiles.dialogueLocale(ResourceFiles.DialogueLanguage.ChineseTraditional))
+    ResourceFiles.previewLiveDialogue("intro", "de_DE")
+    ResourceFiles.setPreviewLanguage("xx_YY")
+    player.say(ResourceFiles.diagnostics())
+})
 // Compile/decompile-only compatibility fixture for the 8 hidden Preview blocks.
 // Do not run this fixture in-game: readbacks must be consumed in a later event.
 player.onChat("qa_hidden_preview", function () {
@@ -165,6 +181,7 @@ for (const id of [
     'mcresource_shape_one_button_execute_run','mcresource_shape_one_button_command_run'
 ]) assert(xml.includes('type="'+id+'"'),id+' not preserved in block XML');
 require('./preview_navigation_regression.cjs').verifyLegacyXml(xml);
+require('./dialogue_navigation_regression.cjs').verifyLanguageXml(xml);
 assert(!xml.includes('type="typescript_statement"'));
 console.log('PASS: official PXT '+target.versions.pxt+' / Minecraft '+target.versions.target+
     ' compiled all extension TS files with 35 representative command calls plus C-shaped and single-block Dialogue fixtures; JS → block XML preserved native values, Registry connection, custom ID and Dialogue block IDs, no diagnostics.');

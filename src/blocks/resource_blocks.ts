@@ -100,7 +100,7 @@ namespace LanguageFile {
     //% blockId=mcresource_lang_file_define
     //% group="LANG FILE" weight=100
     //% block="LANG file $locale"
-    //% locale.shadow="text" locale.defl="en_US"
+    //% locale.shadow="mcresource_dialogue_locale" locale.defl=ResourceFiles.DialogueLanguage.English
     //% blockAllowMultiple=1
     //% topblock=true
     export function define(locale: string, handler: () => void): void {
@@ -197,23 +197,108 @@ namespace DialogueFile {
 }
 /** Preview and validate dialogue. Keep the resource export plan available for conversion. */
 //% color=#607D8B weight=82 icon="\uf1c5" block="DIALOGUE PREVIEW"
-//% groups='["Preview", "Diagnostics"]'
+//% groups='["Preview"]'
 namespace ResourceFiles {
+    // Minecraft Bedrock official language codes:
+    // https://github.com/Mojang/bedrock-samples/blob/main/resource_pack/texts/languages.json
+    // Keep the original Korean = 0 and English = 1 for saved MakeCode projects.
     export enum DialogueLanguage {
         //% block="Korean (ko_KR)"
-        Korean,
-        //% block="English (en_US)"
-        English
+        Korean = 0,
+        //% block="English (US) (en_US)"
+        English = 1,
+        //% block="English (UK) (en_GB)"
+        EnglishUK = 2,
+        //% block="Japanese (ja_JP)"
+        Japanese = 3,
+        //% block="Chinese (Simplified) (zh_CN)"
+        ChineseSimplified = 4,
+        //% block="Chinese (Traditional) (zh_TW)"
+        ChineseTraditional = 5,
+        //% block="Bulgarian (bg_BG)"
+        Bulgarian = 6,
+        //% block="Czech (cs_CZ)"
+        Czech = 7,
+        //% block="Danish (da_DK)"
+        Danish = 8,
+        //% block="German (de_DE)"
+        German = 9,
+        //% block="Greek (el_GR)"
+        Greek = 10,
+        //% block="Spanish (Spain) (es_ES)"
+        SpanishSpain = 11,
+        //% block="Spanish (Mexico) (es_MX)"
+        SpanishMexico = 12,
+        //% block="Finnish (fi_FI)"
+        Finnish = 13,
+        //% block="French (Canada) (fr_CA)"
+        FrenchCanada = 14,
+        //% block="French (France) (fr_FR)"
+        FrenchFrance = 15,
+        //% block="Hungarian (hu_HU)"
+        Hungarian = 16,
+        //% block="Indonesian (id_ID)"
+        Indonesian = 17,
+        //% block="Italian (it_IT)"
+        Italian = 18,
+        //% block="Norwegian (Bokmål) (nb_NO)"
+        Norwegian = 19,
+        //% block="Dutch (nl_NL)"
+        Dutch = 20,
+        //% block="Polish (pl_PL)"
+        Polish = 21,
+        //% block="Portuguese (Brazil) (pt_BR)"
+        PortugueseBrazil = 22,
+        //% block="Portuguese (Portugal) (pt_PT)"
+        PortuguesePortugal = 23,
+        //% block="Russian (ru_RU)"
+        Russian = 24,
+        //% block="Slovak (sk_SK)"
+        Slovak = 25,
+        //% block="Swedish (sv_SE)"
+        Swedish = 26,
+        //% block="Turkish (tr_TR)"
+        Turkish = 27,
+        //% block="Ukrainian (uk_UA)"
+        Ukrainian = 28
     }
 
     /** Choose a language, or use a text block to enter a different language code. */
-    //% group="Preview" weight=98
+    //% group="Preview" weight=97
     //% blockId=mcresource_dialogue_locale
     //% block="$language"
+    //% language.defl=ResourceFiles.DialogueLanguage.Korean
     export function dialogueLocale(language: DialogueLanguage): string {
         switch (language) {
             case DialogueLanguage.Korean: return "ko_KR";
             case DialogueLanguage.English: return "en_US";
+            case DialogueLanguage.EnglishUK: return "en_GB";
+            case DialogueLanguage.Japanese: return "ja_JP";
+            case DialogueLanguage.ChineseSimplified: return "zh_CN";
+            case DialogueLanguage.ChineseTraditional: return "zh_TW";
+            case DialogueLanguage.Bulgarian: return "bg_BG";
+            case DialogueLanguage.Czech: return "cs_CZ";
+            case DialogueLanguage.Danish: return "da_DK";
+            case DialogueLanguage.German: return "de_DE";
+            case DialogueLanguage.Greek: return "el_GR";
+            case DialogueLanguage.SpanishSpain: return "es_ES";
+            case DialogueLanguage.SpanishMexico: return "es_MX";
+            case DialogueLanguage.Finnish: return "fi_FI";
+            case DialogueLanguage.FrenchCanada: return "fr_CA";
+            case DialogueLanguage.FrenchFrance: return "fr_FR";
+            case DialogueLanguage.Hungarian: return "hu_HU";
+            case DialogueLanguage.Indonesian: return "id_ID";
+            case DialogueLanguage.Italian: return "it_IT";
+            case DialogueLanguage.Norwegian: return "nb_NO";
+            case DialogueLanguage.Dutch: return "nl_NL";
+            case DialogueLanguage.Polish: return "pl_PL";
+            case DialogueLanguage.PortugueseBrazil: return "pt_BR";
+            case DialogueLanguage.PortuguesePortugal: return "pt_PT";
+            case DialogueLanguage.Russian: return "ru_RU";
+            case DialogueLanguage.Slovak: return "sk_SK";
+            case DialogueLanguage.Swedish: return "sv_SE";
+            case DialogueLanguage.Turkish: return "tr_TR";
+            case DialogueLanguage.Ukrainian: return "uk_UA";
         }
         return "";
     }
@@ -222,7 +307,7 @@ namespace ResourceFiles {
     //% blockId=mcresource_preview_dialogue blockHidden=true
     //% block="preview dialogue scene $sceneTag in $locale"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
-    //% locale.shadow="mcresource_dialogue_locale"
+    //% locale.shadow="mcresource_dialogue_locale" locale.defl=ResourceFiles.DialogueLanguage.Korean
     export function previewDialogue(sceneTag: string, locale: string): void {
         MCFunctionResourcePreview.show(sceneTag, locale);
     }
@@ -232,7 +317,7 @@ namespace ResourceFiles {
     //% blockId=mcresource_open_npc_dialogue
     //% block="open NPC dialogue $sceneTag language $locale"
     //% sceneTag.shadow="text" sceneTag.defl="intro"
-    //% locale.shadow="mcresource_dialogue_locale"
+    //% locale.shadow="mcresource_dialogue_locale" locale.defl=ResourceFiles.DialogueLanguage.Korean
     export function openNpcDialogue(sceneTag: string, locale: string): void {
         MCFunctionResourcePreview.openNpcDialogue(sceneTag, locale);
     }
@@ -259,8 +344,8 @@ namespace ResourceFiles {
         return MCFunctionResourceProject.outputText(path);
     }
     /** Displays validation diagnostics for the defined language and dialogue resources. */
-    //% group="Diagnostics" weight=97
-    //% blockId=mcresource_file_diagnostics
+    //% group="Preview" weight=97
+    //% blockId=mcresource_file_diagnostics blockHidden=true
     //% block="resource validation report"
     export function diagnostics(): string {
         return MCFunctionResourceProject.diagnosticText();
