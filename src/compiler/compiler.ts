@@ -1,5 +1,55 @@
 /** Minecraft command compiler: AST -> .mcfunction command line. */
 namespace MCFunctionCompiler {
+    // Preview-only binding metadata. Canonical AST compilation/export stays unchanged.
+    // The sentinel exists only during a synchronous second compilation, at typed
+    // bare Selector nodes, never in the transmitted command.
+    const dialogueInitiatorToken = "@initiator";
+    const dialogueInitiatorSlot = "\u0000CBX_INITIATOR_SLOT\u0000";
+    let markDialogueInitiator = false;
+
+    export interface DialogueInitiatorBinding {
+        line: string;
+        positions: number[];
+    }
+
+    /** A Raw/Function/Schedule leaf is opaque here, not a live typed button command. */
+    function permitsDialogueBinding(command: MCFunctionAST.CommandNode): boolean {
+        if (command.kind === MCFunctionAST.CommandKind.Execute)
+            return permitsDialogueBinding((<MCFunctionAST.ExecuteCommand>command).run);
+        return command.kind !== MCFunctionAST.CommandKind.Raw &&
+            command.kind !== MCFunctionAST.CommandKind.McFunction &&
+            command.kind !== MCFunctionAST.CommandKind.Schedule;
+    }
+
+    /** UTF-16 offsets of typed, bare @initiator selectors; unsupported contexts
+     * remain unbound; the receiver rejects unbound tokens outside supported literals.
+     */
+    export function dialogueInitiatorBinding(command: MCFunctionAST.CommandNode, line: string): DialogueInitiatorBinding {
+        if (line.indexOf(dialogueInitiatorToken) < 0 || line.indexOf(dialogueInitiatorSlot) >= 0 ||
+            !permitsDialogueBinding(command)) return undefined;
+        let marked = "";
+        let previous = markDialogueInitiator;
+        markDialogueInitiator = true;
+        try {
+            marked = compileCommand(command);
+        } finally {
+            markDialogueInitiator = previous;
+        }
+        let positions: number[] = [];
+        let restored = "";
+        let remaining = marked;
+        while (remaining.indexOf(dialogueInitiatorSlot) >= 0) {
+            let index = remaining.indexOf(dialogueInitiatorSlot);
+            restored += remaining.substr(0, index);
+            positions.push(restored.length);
+            restored += dialogueInitiatorToken;
+            remaining = remaining.substr(index + dialogueInitiatorSlot.length);
+        }
+        restored += remaining;
+        if (restored !== line) return undefined;
+        return { line: line, positions: positions };
+    }
+
     export function compileCommand(command: MCFunctionAST.CommandNode): string {
         if (command.kind == MCFunctionAST.CommandKind.Execute) return compileExecute(<MCFunctionAST.ExecuteCommand>command);
 
@@ -1652,6 +1702,8 @@ namespace MCFunctionCompiler {
             selector.scores.length == 0 &&
             selector.hasItems.length == 0
         ) {
+            if (markDialogueInitiator && selector.base === MCFunctionAST.SelectorBase.Initiator)
+                return dialogueInitiatorSlot;
             return result;
         }
 

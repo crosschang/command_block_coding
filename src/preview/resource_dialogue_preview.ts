@@ -70,7 +70,15 @@ namespace MCFunctionResourceDialoguePreview {
                     const commands: string[] = [];
                     for (let k = 0; k < button.commands.length; k++) {
                         if (MCFunctionRuntime.rejectRestrictedPreview(button.commands[k])) return undefined;
-                        commands.push(quote(MCFunctionCompiler.compileCommand(button.commands[k])));
+                        const line = MCFunctionCompiler.compileCommand(button.commands[k]);
+                        const binding = MCFunctionCompiler.dialogueInitiatorBinding(button.commands[k], line);
+                        if (binding) {
+                            const positions: string[] = [];
+                            for (let n = 0; n < binding.positions.length; n++)
+                                positions.push("" + binding.positions[n]);
+                            commands.push("{\"kind\":\"initiator-v1\",\"line\":" + quote(binding.line) +
+                                ",\"positions\":[" + positions.join(",") + "]}");
+                        } else commands.push(quote(line));
                     }
                     data += ",\"commands\":[" + commands.join(",") + "]";
                 }
