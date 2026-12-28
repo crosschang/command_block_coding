@@ -11,7 +11,7 @@ namespace MCFunctionFogLibrary {
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Direct Input" weight=99
     //% blockId=mcfunction_fog_custom_id
-    //% block="fog custom ID $id"
+    //% block="fog ID $id"
     //% id.shadow="text" id.defl="custom_pack:example"
     export function custom(id: string): FogValue { return new FogValue(id); }
 }

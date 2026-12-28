@@ -29,7 +29,7 @@ namespace MCFunctionEntityLibrary {
     /** Same direct ID input with the original command-specific default. */
     //% group="Direct Input"
     //% blockId=mcfunction_entity_input_cow blockHidden=true
-    //% block="entity custom id $entityId"
+    //% block="entity ID $entityId"
     //% entityId.shadow="text" entityId.defl="minecraft:cow"
     export function cowInput(entityId: string): MCFunctionFields.EntityValue {
         return custom(entityId);
@@ -43,7 +43,7 @@ namespace MCFunctionGameruleLibrary {
     //% subcategory="Game Rule IDs"
     //% group="Direct Input"
     //% blockId=mcfunction_gamerule_input_randomtickspeed blockHidden=true
-    //% block="gamerule direct value $ruleId"
+    //% block="game rule ID $ruleId"
     //% ruleId.shadow="text" ruleId.defl="randomtickspeed"
     export function randomTickSpeedInput(ruleId: string): GameRuleRef {
         return custom(ruleId);
@@ -54,7 +54,7 @@ namespace MCFunctionGameruleLibrary {
     //% subcategory="Game Rule IDs"
     //% group="Direct Input"
     //% blockId=mcfunction_gamerule_input_playerwaypoints blockHidden=true
-    //% block="gamerule direct value $ruleId"
+    //% block="game rule ID $ruleId"
     //% ruleId.shadow="text" ruleId.defl="playerwaypoints"
     export function playerWaypointsInput(ruleId: string): GameRuleRef {
         return custom(ruleId);
@@ -68,7 +68,7 @@ namespace MCFunctionFogLibrary {
     //% subcategory="Fog IDs"
     //% group="Direct Input"
     //% blockId=mcfunction_fog_input_default blockHidden=true
-    //% block="fog custom ID $id"
+    //% block="fog ID $id"
     //% id.shadow="text" id.defl="minecraft:fog_default"
     export function defaultFogInput(id: string): FogValue {
         return custom(id);
@@ -82,7 +82,7 @@ namespace MCFunctionCameraPresetLibrary {
     //% subcategory="Camera Presets"
     //% group="Direct Input"
     //% blockId=mcfunction_camera_input_first_person blockHidden=true
-    //% block="camera custom preset $presetId"
+    //% block="camera preset ID $presetId"
     //% presetId.shadow="text" presetId.defl="minecraft:first_person"
     export function firstPersonInput(presetId: string): Command.CameraPresetValue {
         return custom(presetId);
@@ -94,7 +94,7 @@ namespace MCFunctionSpawnEventLibrary {
     /** Same direct ID input with the original command-specific default. */
     //% group="Direct Input"
     //% blockId=mcfunction_spawn_event_input_optional blockHidden=true
-    //% block="spawn event custom $eventId"
+    //% block="spawn event ID $eventId"
     //% eventId.shadow="text" eventId.defl=""
     export function optionalInput(eventId: string): string {
         return custom(eventId);

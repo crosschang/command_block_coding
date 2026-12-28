@@ -7,7 +7,7 @@ namespace MCFunctionBlockLibrary {
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_block_custom_id
-    //% block="block custom id $blockId"
+    //% block="block ID $blockId"
     //% blockId.shadow="text"
     //% blockId.defl="minecraft:stone"
     export function custom(blockId: string): MCFunctionFields.BlockValue {

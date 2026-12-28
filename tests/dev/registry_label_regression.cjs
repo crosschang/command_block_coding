@@ -93,8 +93,8 @@ for (const file of manifest.files.filter(p=>p.startsWith('src/libraries/') && p.
 }
 assert.equal(counts.size,prefixes.size);
 for (const [ns,ko,ja] of [
-    ['MCFunctionEntityEventLibrary','이벤트 ID 직접 입력 $eventId','イベント ID を入力 $eventId'],
-    ['MCFunctionSpawnEventLibrary','스폰 이벤트 ID 직접 입력 $eventId','スポーンイベント ID を入力 $eventId']
+    ['MCFunctionEntityEventLibrary','이벤트 ID $eventId','イベント ID $eventId'],
+    ['MCFunctionSpawnEventLibrary','스폰 이벤트 ID $eventId','スポーンイベント ID $eventId']
 ]) {
     assert.equal(locales.ko[ns+'.custom|block'],ko);
     assert.equal(locales.ja[ns+'.custom|block'],ja);

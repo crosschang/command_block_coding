@@ -7,7 +7,7 @@ namespace MCFunctionCameraPresetLibrary {
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Custom" weight=99
     //% blockId=mcfunction_camera_library_custom
-    //% block="camera custom preset $presetId"
+    //% block="camera preset ID $presetId"
     //% presetId.shadow="text" presetId.defl="example:my_camera"
     export function custom(presetId: string): Command.CameraPresetValue {
         return new Command.CameraPresetValue(presetId);

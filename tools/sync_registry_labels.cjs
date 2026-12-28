@@ -61,9 +61,9 @@ function parseGenerated(text, spec) {
             // Only the explicit owner-scoped custom event input is generated
             // in these libraries; all other direct inputs are hand-authored.
             assert(spec.owner && name === 'custom' && params === 'eventId: string' &&
-                label === spec.en + ' custom $eventId', key + ': unexpected direct reporter');
-            rows.push({key, direct: true, ko: spec.ko + ' ID 직접 입력 $eventId',
-                ja: spec.ja + ' ID を入力 $eventId'});
+                label === spec.en + ' ID $eventId', key + ': unexpected direct reporter');
+            rows.push({key, direct: true, ko: spec.ko + ' ID $eventId',
+                ja: spec.ja + ' ID $eventId'});
             continue;
         }
         const body = fragment.slice(decls[0].index + decls[0][0].length);

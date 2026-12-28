@@ -17,7 +17,7 @@ namespace MCFunctionSpawnEventLibrary {
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_spawn_event_custom_id
-    //% block="spawn event custom $eventId"
+    //% block="spawn event ID $eventId"
     //% eventId.shadow="text"
     //% eventId.defl="minecraft:entity_spawned"
     export function custom(eventId: string): string {

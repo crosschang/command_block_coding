@@ -36,9 +36,51 @@ const adapters={
   'MCFunctionCameraPresetLibrary.firstPersonInput':'MCFunctionCameraPresetLibrary.custom',
   'MCFunctionSpawnEventLibrary.optionalInput':'MCFunctionSpawnEventLibrary.custom'
 };
+const directLabels={
+    "MCFunctionItemLibrary.custom": ["item ID $itemId", "아이템 ID $itemId", "アイテム ID $itemId"],
+    "MCFunctionBlockLibrary.custom": ["block ID $blockId", "블록 ID $blockId", "ブロック ID $blockId"],
+    "MCFunctionEntityLibrary.custom": ["entity ID $entityId", "엔티티 ID $entityId", "エンティティ ID $entityId"],
+    "MCFunctionParticleLibrary.custom": ["particle ID $particleId", "파티클 ID $particleId", "パーティクル ID $particleId"],
+    "MCFunctionSoundLibrary.custom": ["sound ID $soundId", "소리 ID $soundId", "サウンド ID $soundId"],
+    "MCFunctionEffectLibrary.custom": ["effect ID $effectId", "효과 ID $effectId", "効果 ID $effectId"],
+    "MCFunctionEnchantmentLibrary.custom": ["enchantment name $name", "마법 부여 이름 $name", "エンチャント名 $name"],
+    "MCFunctionGameruleLibrary.custom": ["game rule ID $ruleId", "게임 규칙 ID $ruleId", "ゲームルール ID $ruleId"],
+    "MCFunctionMusicLibrary.custom": ["music track ID $trackId", "음악 트랙 ID $trackId", "音楽トラック ID $trackId"],
+    "MCFunctionFogLibrary.custom": ["fog ID $id", "안개 ID $id", "フォグ ID $id"],
+    "MCFunctionCameraPresetLibrary.custom": ["camera preset ID $presetId", "카메라 프리셋 ID $presetId", "カメラプリセット ID $presetId"],
+    "MCFunctionFamilyLibrary.custom": ["entity family $family", "엔티티 계열 $family", "ファミリー $family"],
+    "MCFunctionEntityEventLibrary.custom": ["event ID $eventId", "이벤트 ID $eventId", "イベント ID $eventId"],
+    "MCFunctionSpawnEventLibrary.custom": ["spawn event ID $eventId", "스폰 이벤트 ID $eventId", "スポーンイベント ID $eventId"],
+    "MCFunctionAnimationLibrary.custom": ["animation ID $id", "애니메이션 ID $id", "アニメーション ID $id"],
+    "MCFunctionAnimationControllerLibrary.custom": ["animation controller ID $id", "애니메이션 컨트롤러 ID $id", "アニメーションコントローラー ID $id"],
+};
+async function verifyLocalizedPxtApis(apis){
+    const manifest=JSON.parse(fs.readFileSync(path.join(root,'pxt.json'),'utf8'));
+    const pkg={id:'this',config:manifest,readFile:f=>fs.readFileSync(path.join(root,f),'utf8'),
+        bundledStringsForFile:global.pxt.Package.prototype.bundledStringsForFile};
+    const all={...directLabels,...Object.fromEntries(Object.entries(adapters).map(([name,canonical])=>[name,directLabels[canonical]]))};
+    for(const [index,lang] of ['ko','ja'].entries()){
+        const subset={byQName:Object.fromEntries(Object.keys(all).map(k=>[k,JSON.parse(JSON.stringify(apis.byQName[k]))]))};
+        try {
+            global.pxt.Util.setUserLanguage(lang);
+            const loaded=await global.pxt.Package.prototype.packageLocalizationStringsAsync.call(pkg,lang);
+            await global.pxtc.localizeApisAsync(subset,{localizationStringsAsync:async()=>loaded});
+            for(const [name,labels] of Object.entries(all)){
+                assert.equal(subset.byQName[name].attributes.block,labels[index+1],lang+' '+name);
+            }
+        } finally {
+            global.pxt.Util.setUserLanguage('en');
+        }
+    }
+    console.log('PASS actual PXT package localization: 16 direct ID reporters and 8 default-specific hidden adapters, KO/JA.');
+}
 function verifyPxtApis(apis) {
     const pxt=global.pxt, info=global.pxtc.getBlocksInfo(apis);
     const by=apis.byQName;
+    for(const [name,[en]] of Object.entries(directLabels)){
+        assert.equal(by[name].attributes.block,en,name+' EN label');
+        assert.equal(by[name].attributes.group,name.startsWith('MCFunctionCameraPresetLibrary.')?'Custom':'Direct Input',name+' existing group');
+    }
     // Invoke the original pinned PXT toolbox XML routines, not a rewrite of
     // their default rules. Only the pure ID-shadow path is used with this DOM.
     const runner=fs.readFileSync(path.join(path.dirname(require.resolve('pxt-core/package.json')),'built/tests/blocksrunner.js'),'utf8');
@@ -173,5 +215,5 @@ function verifyRuntime(){
     assert.deepEqual(captured,['agent collect all','agent collect minecraft:white_wool','agent setitem 1 minecraft:orange_wool 1 0']);
     console.log('PASS mock AST/compiler: legacy IDs, explicit defaults, absent/empty spawn events, EVENT owner hint, CLEAR/EFFECT/STOPSound omit, AGENT all/item.');
 }
-module.exports={verifyPxtApis,verifyXml,verifyRuntime};
+module.exports={verifyPxtApis,verifyLocalizedPxtApis,verifyXml,verifyRuntime};
 if(require.main===module)verifyRuntime();

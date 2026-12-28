@@ -213,4 +213,5 @@ console.log('Not a live editor round trip or Minecraft runtime test.');
 const localizedApis=pxtc.getApiInfo(result.ast, opts.jres);
 require('./dialogue_navigation_regression.cjs').verifyLocalizedPxtApis(localizedApis)
     .then(()=>require('./registry_navigation_regression.cjs').verifyLocalizedPxtApis(localizedApis))
+    .then(()=>require('./id_shadow_regression.cjs').verifyLocalizedPxtApis(localizedApis))
     .catch(e => { console.error(e); process.exitCode = 1; });

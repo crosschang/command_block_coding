@@ -6,7 +6,7 @@ namespace MCFunctionEntityLibrary {
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_entity_custom_id
-    //% block="entity custom id $entityId"
+    //% block="entity ID $entityId"
     //% entityId.shadow="text"
     //% entityId.defl="minecraft:zombie"
     export function custom(entityId: string): MCFunctionFields.EntityValue {

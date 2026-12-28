@@ -7,7 +7,7 @@ namespace MCFunctionMusicLibrary {
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_music_custom_id
-    //% block="music direct track $trackId"
+    //% block="music track ID $trackId"
     //% trackId.shadow="text"
     //% trackId.defl="record.cat"
     export function custom(trackId: string): MCFunctionFields.MusicTrackValue {

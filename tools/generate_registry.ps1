@@ -962,11 +962,11 @@ function Generate-GroupedEventLibrary(
 
     if ($Kind -eq 'entity_events') {
         $CustomBlockIdLine = '    //% blockId=mcfunction_entity_event_custom_id'
-        $CustomBlockLine = '    //% block="event custom $eventId"'
+        $CustomBlockLine = '    //% block="event ID $eventId"'
     }
     else {
         $CustomBlockIdLine = '    //% blockId=mcfunction_spawn_event_custom_id'
-        $CustomBlockLine = '    //% block="spawn event custom $eventId"'
+        $CustomBlockLine = '    //% block="spawn event ID $eventId"'
     }
 
     $Lines = New-Object 'System.Collections.Generic.List[string]'

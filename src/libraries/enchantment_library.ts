@@ -17,7 +17,7 @@ namespace MCFunctionEnchantmentLibrary {
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_enchantment_direct
-    //% block="enchantment direct value $name"
+    //% block="enchantment name $name"
     //% name.shadow="text" name.defl="sharpness"
     export function custom(name: string): EnchantmentRef {
         return new EnchantmentRef(MCFunctionAST.EnchantmentIdKind.Name, name);

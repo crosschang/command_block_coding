@@ -8,7 +8,7 @@ namespace MCFunctionEffectLibrary {
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_effect_custom_id
-    //% block="effect direct value $effectId"
+    //% block="effect ID $effectId"
     //% effectId.shadow="text"
     //% effectId.defl="speed"
     export function custom(effectId: string): MCFunctionFields.EffectValue {

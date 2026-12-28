@@ -5,7 +5,7 @@ namespace MCFunctionSoundLibrary {
     /** Supplies a sound identifier directly for a matching command input. Use an identifier supported by the game or active pack. */
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_sound_custom_id
-    //% block="sound direct id $soundId"
+    //% block="sound ID $soundId"
     //% soundId.shadow="text"
     //% soundId.defl="random.click"
     export function custom(soundId: string): MCFunctionFields.SoundValue {

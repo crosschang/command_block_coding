@@ -11,7 +11,7 @@ namespace MCFunctionGameruleLibrary {
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Direct Input" weight=100
     //% blockId=mcfunction_gamerule_direct
-    //% block="gamerule direct value $ruleId"
+    //% block="game rule ID $ruleId"
     //% ruleId.shadow="text"
     //% ruleId.defl="keepinventory"
     export function custom(ruleId: string): GameRuleRef {

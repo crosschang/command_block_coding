@@ -6,7 +6,7 @@ namespace MCFunctionParticleLibrary {
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_particle_custom_id
-    //% block="particle custom id $particleId"
+    //% block="particle ID $particleId"
     //% particleId.shadow="text"
     //% particleId.defl="minecraft:basic_flame_particle"
     export function custom(particleId: string): MCFunctionFields.ParticleValue {

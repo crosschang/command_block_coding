@@ -6,7 +6,7 @@ namespace MCFunctionFamilyLibrary {
     //% group="Direct Input"
     //% weight=100
     //% blockId=mcfunction_family_custom_id
-    //% block="family custom $family"
+    //% block="entity family $family"
     //% family.shadow="text"
     //% family.defl="monster"
     export function custom(family: string): string {
