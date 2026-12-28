@@ -119,6 +119,24 @@ function planRegistryLabels({root, scope = 'all', generatedRoot = root}) {
             }
         }
     }
+    // Default-specific shadow adapters share Registry namespaces but are
+    // hand-authored in one registered file. Preserve their localized labels
+    // without treating stale generated reporters as hand-authored.
+    const defaultShadows = 'src/fields/id_shadow_defaults.ts';
+    if (manifest.files.includes(defaultShadows)) {
+        const source=fs.readFileSync(path.join(root,defaultShadows),'utf8');
+        let namespace;
+        for(const line of source.split(/\r?\n/)){
+            const ns=/^namespace (\w+)\s*\{$/.exec(line);
+            if(ns)namespace=ns[1];
+            const fn=/^    export function ([\w$]+)\(/.exec(line);
+            if(fn&&namespaces.has(namespace)){
+                const key=namespace+'.'+fn[1]+'|block';
+                assert(!managed.has(key)&&!preserved.has(key),'Generated/hand shadow collision: '+key);
+                preserved.add(key);
+            }
+        }
+    }
     // Core owns the semantic ID subcategory labels; B4 candidates remain isolated.
     const taxonomy = scope === 'b4' ? null : JSON.parse(fs.readFileSync(path.join(root,
         'registry/derived/bedrock/id_flyout_taxonomy.json'), 'utf8'));

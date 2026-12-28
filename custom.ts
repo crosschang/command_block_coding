@@ -148,7 +148,7 @@ namespace Command {
     //% block="PARTICLE $particle || position $position"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
-    //% particle.shadow="mcfunction_particle_registry_minecraft_basic_flame_particle"
+    //% particle.shadow="mcfunction_particle_custom_id"
     //% position.shadow="mcfunction_position_relative"
     export function particle(
         particle: MCFunctionFields.ParticleValue,
@@ -272,7 +272,7 @@ namespace Command {
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
     //% target.shadow="mcfunction_selector_self"
-    //% item.shadow="mcfunction_item_id_text_shadow"
+    //% item.shadow="mcfunction_item_custom_id"
     //% count.shadow="mcfunction_give_count"
     //% data.shadow="mcfunction_give_data"
     //% components.shadow="mcfunction_item_components"
@@ -373,7 +373,7 @@ namespace Command {
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% entity.shadow="mcfunction_entity_custom_id" spawnPosition.shadow="mcfunction_position_relative"
     //% orientation.shadow="mcfunction_summon_orientation_none"
-    //% nameTag.shadow="text" nameTag.defl="" spawnEvent.shadow="text" spawnEvent.defl=""
+    //% nameTag.shadow="text" nameTag.defl="" spawnEvent.shadow="mcfunction_spawn_event_input_optional"
     export function summon(
         entity: MCFunctionFields.EntityValue,
         nameTag?: string,
@@ -433,8 +433,7 @@ namespace Command {
     //% entity.shadow="mcfunction_entity_custom_id"
     //% spawnPosition.shadow="mcfunction_position_relative"
     //% orientation.shadow="mcfunction_summon_orientation_none"
-    //% spawnEvent.shadow="text"
-    //% spawnEvent.defl=""
+    //% spawnEvent.shadow="mcfunction_spawn_event_input_optional"
     //% nameTag.shadow="text"
     //% nameTag.defl=""
     export function summonAdvanced(
@@ -508,7 +507,7 @@ namespace Command {
     //% blockId=mcfunction_effect_action_apply
     //% group="EFFECT" weight=99
     //% block="apply effect $effect"
-    //% effect.shadow="mcfunction_effect_registry_speed"
+    //% effect.shadow="mcfunction_effect_custom_id"
     export function effectApply(
         effect: MCFunctionFields.EffectValue
     ): EffectActionValue {
@@ -527,7 +526,7 @@ namespace Command {
     //% group="EFFECT" weight=98
     //% block="clear || effect $effect"
     //% expandableArgumentMode="enabled"
-    //% effect.shadow="mcfunction_effect_registry_speed"
+    //% effect.shadow="mcfunction_effect_custom_id"
     export function effectClear(
         effect?: MCFunctionFields.EffectValue
     ): EffectActionValue {
@@ -1145,7 +1144,7 @@ namespace Command {
     //% blockId=mcfunction_clear_item
     //% group="CLEAR" weight=99
     //% block="item $item"
-    //% item.shadow="mcfunction_item_id_text_shadow"
+    //% item.shadow="mcfunction_item_custom_id"
     export function clearItem(item: string): ClearItemValue {
         return new ClearItemValue(item);
     }

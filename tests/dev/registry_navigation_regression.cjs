@@ -75,7 +75,7 @@ function verifyPxtApis(apis){
     assert.deepEqual(umbrella.attributes.groups,nav.fixedGroups);
     assert.equal(umbrella.attributes.block,'OTHER ID');
     const blocks=global.pxtc.getBlocksInfo(apis).blocks;
-    const routed=blocks.filter(s=>s.attributes.blockNamespace===nav.fixed.namespace);
+    const routed=blocks.filter(s=>s.attributes.blockNamespace===nav.fixed.namespace&&!s.attributes.blockHidden&&!s.attributes.hidden&&!s.attributes.advanced);
     assert.equal(routed.length,allRows.filter(r=>nav.fixed.children[r.kind]).length+Object.values(nav.fixed.children).reduce((sum,c)=>sum+c.directCount,0));
     assert(routed.every(s=>s.attributes.subcategory),'No fixed IDs at umbrella root');
 

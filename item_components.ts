@@ -1,15 +1,14 @@
 /**
  * MakeCode-facing Item Component blocks.
  *
- * This intentionally reuses the existing mcfunction_item_id_text_shadow from
- * src/fields/value_input.ts. Do NOT redefine that blockId here.
- * Full Registry reporters can replace these direct-input shadows.
+ * Uses the shared Block ID reporter. The legacy hidden shadow below stays
+ * callable for saved projects; Registry and native reporters remain replaceable.
  */
 //% color="#C98900" weight=88 icon="\uf06b" block="ITEM"
 //% groups='["Item Components"]'
 namespace MCFunctionItemComponents {
 
-    // Hidden direct BlockValue shadow used only by component inputs.
+    // Legacy hidden BlockValue shadow retained for existing projects.
     //% blockId=mcfunction_component_block_id_shadow
     //% block="$blockId"
     //% blockHidden=true
@@ -32,7 +31,7 @@ namespace MCFunctionItemComponents {
     //% weight=89
     //% blockId=mcfunction_item_component_can_destroy
     //% block="can destroy block $blockValue add then $components"
-    //% blockValue.shadow="mcfunction_component_block_id_shadow"
+    //% blockValue.shadow="mcfunction_block_custom_id"
     //% components.shadow="mcfunction_item_components"
     export function addCanDestroy(
         blockValue: MCFunctionFields.BlockValue,
@@ -46,7 +45,7 @@ namespace MCFunctionItemComponents {
     //% weight=88
     //% blockId=mcfunction_item_component_can_place_on
     //% block="can place on block $blockValue add then $components"
-    //% blockValue.shadow="mcfunction_component_block_id_shadow"
+    //% blockValue.shadow="mcfunction_block_custom_id"
     //% components.shadow="mcfunction_item_components"
     export function addCanPlaceOn(
         blockValue: MCFunctionFields.BlockValue,

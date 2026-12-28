@@ -203,6 +203,7 @@
         "src/libraries/animation_library.generated.ts",
         "src/libraries/fog_library.ts",
         "src/libraries/fog_library.generated.ts",
+        "src/fields/id_shadow_defaults.ts",
         "commands/b4_actions.ts",
         "src/blocks/b4_blocks.ts",
         "src/blocks/camera_blocks.ts",

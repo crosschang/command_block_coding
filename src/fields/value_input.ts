@@ -42,7 +42,13 @@ namespace MCFunctionFields {
         return new EntityValue(entityId);
     }
 
-    /** Direct/custom entity ID shadow used by Selector type conditions. */
+    /** Read an entity ID from a typed reporter or a legacy string; keep omitted values omitted. */
+    export function entityIdOf(value: string | EntityValue): string {
+        if (typeof value === "string") return value;
+        return value ? value.entityId : undefined;
+    }
+
+    /** Legacy direct entity ID shadow retained for saved projects. */
     //% blockId=mcfunction_entity_select
     //% block="$entityId"
     //% blockHidden=true
@@ -64,7 +70,7 @@ namespace MCFunctionFields {
         return new ItemValue(itemId);
     }
 
-    /** Direct/custom item ID shadow for hasitem. */
+    /** Legacy direct item ID shadow retained for saved projects. */
     //% blockId=mcfunction_item_id_text_shadow
     //% block="$itemId"
     //% blockHidden=true

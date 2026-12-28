@@ -50,7 +50,7 @@ namespace Command {
     //% group="RIDE" weight=96
     //% block="summon ride rule $rule || spawn event $eventId name $nameTag"
     //% expandableArgumentMode="enabled"
-    //% eventId.shadow="text" eventId.defl=""
+    //% eventId.shadow="mcfunction_spawn_event_input_optional"
     //% nameTag.shadow="text" nameTag.defl=""
     export function rideSummonRideOptions(rule: RideSummonRuleChoice,
         eventId?: string, nameTag?: string): RideSummonOptionsValue {
@@ -64,7 +64,7 @@ namespace Command {
     //% group="RIDE" weight=95
     //% block="summon rider spawn event $eventId || name $nameTag"
     //% expandableArgumentMode="enabled"
-    //% eventId.shadow="text" eventId.defl=""
+    //% eventId.shadow="mcfunction_spawn_event_input_optional"
     //% nameTag.shadow="text" nameTag.defl=""
     export function rideSummonRiderOptions(eventId: string,
         nameTag?: string): RideSummonOptionsValue {

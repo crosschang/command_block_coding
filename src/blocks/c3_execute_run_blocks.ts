@@ -428,7 +428,7 @@ namespace MCFunctionExecuteRun {
     //% blockHidden=true
     //% blockId=mcfunction_execute_run_group_summon
     //% block="run SUMMON entity $entity at $position"
-    //% entity.shadow="mcfunction_entity_select"
+    //% entity.shadow="mcfunction_entity_custom_id"
     //% position.shadow="mcfunction_position_absolute"
     //% inlineInputMode=external
     export function summon(entity: MCFunctionFields.EntityValue,
@@ -648,12 +648,12 @@ namespace MCFunctionExecuteRun {
     //% expandableArgumentMode="enabled"
     //% target.shadow="mcfunction_target_selector"
     //% eventId.shadow="mcfunction_entity_event_custom_id"
-    //% ownerEntityId.shadow="text" ownerEntityId.defl="minecraft:cow"
+    //% ownerEntityId.shadow="mcfunction_entity_input_cow"
     //% inlineInputMode=external
     export function eventEntity(target: MCFunctionFields.TargetValue,
-        eventId: string, ownerEntityId?: string): Command.ExecuteRunValue {
+        eventId: string, ownerEntityId?: string | MCFunctionFields.EntityValue): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createEventCommand(
-            target ? target.target : undefined, eventId, ownerEntityId));
+            target ? target.target : undefined, eventId, MCFunctionFields.entityIdOf(ownerEntityId)));
     }
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the chosen control scheme for selected players. */
@@ -761,7 +761,7 @@ namespace MCFunctionExecuteRun {
     //% blockNamespace=Command
     //% block="run PARTICLE $particle || at $position"
     //% expandableArgumentMode="enabled"
-    //% particle.shadow="mcfunction_particle_registry_minecraft_basic_flame_particle"
+    //% particle.shadow="mcfunction_particle_custom_id"
     //% position.shadow="mcfunction_position_relative"
     //% inlineInputMode=external
     export function particle(particle: MCFunctionFields.ParticleValue,
@@ -777,7 +777,7 @@ namespace MCFunctionExecuteRun {
     //% blockNamespace=Command
     //% block="run PLAYSOUND $sound || target $target position $position $volume $pitch $minimumVolume"
     //% expandableArgumentMode="enabled"
-    //% sound.shadow="mcfunction_sound_registry_random_click"
+    //% sound.shadow="mcfunction_sound_custom_id"
     //% target.shadow="mcfunction_selector_all_players"
     //% position.shadow="mcfunction_position_relative"
     //% volume.shadow="mcfunction_sound_volume"
@@ -804,7 +804,7 @@ namespace MCFunctionExecuteRun {
     //% block="run STOPSOUND $target || sound $sound"
     //% expandableArgumentMode="enabled"
     //% target.shadow="mcfunction_selector_all_players"
-    //% sound.shadow="mcfunction_sound_registry_random_click"
+    //% sound.shadow="mcfunction_sound_custom_id"
     //% inlineInputMode=external
     export function stopSound(target: MCFunctionFields.SelectorValue,
         sound?: MCFunctionFields.SoundValue): Command.ExecuteRunValue {
@@ -832,7 +832,7 @@ namespace MCFunctionExecuteRun {
     //% block="run ENCHANT target $target enchantment $enchantment || level $level"
     //% expandableArgumentMode="enabled"
     //% target.shadow="mcfunction_selector_self"
-    //% enchantment.shadow="mcfunction_enchantment_registry_sharpness"
+    //% enchantment.shadow="mcfunction_enchantment_direct"
     //% level.shadow="mcfunction_enchant_level"
     //% inlineInputMode=external
     export function enchant(target: MCFunctionFields.SelectorValue,
@@ -1152,7 +1152,7 @@ namespace MCFunctionExecuteRun {
     //% entity.shadow="mcfunction_entity_custom_id"
     //% spawnPosition.shadow="mcfunction_position_relative"
     //% orientation.shadow="mcfunction_summon_orientation_none"
-    //% spawnEvent.shadow="text" spawnEvent.defl=""
+    //% spawnEvent.shadow="mcfunction_spawn_event_input_optional"
     //% nameTag.shadow="text" nameTag.defl=""
     export function summonAdvanced(entity: MCFunctionFields.EntityValue,
         spawnPosition: MCFunctionPositionFields.PositionValue,
@@ -1231,7 +1231,7 @@ namespace MCFunctionExecuteRun {
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
     //% target.shadow="mcfunction_selector_self"
-    //% item.shadow="mcfunction_item_id_text_shadow"
+    //% item.shadow="mcfunction_item_custom_id"
     //% count.shadow="mcfunction_give_count"
     //% data.shadow="mcfunction_give_data"
     //% components.shadow="mcfunction_item_components"

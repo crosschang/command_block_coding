@@ -38,7 +38,7 @@ namespace Command {
     //% block="PLAYSOUND $sound || target $target position $position $volume $pitch $minimumVolume"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
-    //% sound.shadow="mcfunction_sound_registry_random_click"
+    //% sound.shadow="mcfunction_sound_custom_id"
     //% target.shadow="mcfunction_selector_all_players"
     //% position.shadow="mcfunction_position_relative"
     //% volume.shadow="mcfunction_sound_volume"
@@ -70,7 +70,7 @@ namespace Command {
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
     //% target.shadow="mcfunction_selector_all_players"
-    //% sound.shadow="mcfunction_sound_registry_random_click"
+    //% sound.shadow="mcfunction_sound_custom_id"
     export function stopSound(
         target: MCFunctionFields.SelectorValue,
         sound?: MCFunctionFields.SoundValue
@@ -127,7 +127,7 @@ namespace Command {
     //% block="MUSIC PLAY track $track || $volume $fade $repeat"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
-    //% track.shadow="mcfunction_music_track_registry_record_cat"
+    //% track.shadow="mcfunction_music_custom_id"
     //% volume.shadow="mcfunction_music_volume_option"
     //% fade.shadow="mcfunction_music_fade_option"
     //% repeat.shadow="mcfunction_music_repeat_option"
@@ -148,7 +148,7 @@ namespace Command {
     //% block="MUSIC QUEUE track $track || $volume $fade $repeat"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
-    //% track.shadow="mcfunction_music_track_registry_record_cat"
+    //% track.shadow="mcfunction_music_custom_id"
     //% volume.shadow="mcfunction_music_volume_option"
     //% fade.shadow="mcfunction_music_fade_option"
     //% repeat.shadow="mcfunction_music_repeat_option"
@@ -212,7 +212,7 @@ namespace Command {
     //% block="action $mode track $track || $volume $fade $repeat"
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
-    //% track.shadow="mcfunction_music_track_registry_record_cat"
+    //% track.shadow="mcfunction_music_custom_id"
     //% volume.shadow="mcfunction_music_volume_option"
     //% fade.shadow="mcfunction_music_fade_option"
     //% repeat.shadow="mcfunction_music_repeat_option"

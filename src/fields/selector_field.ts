@@ -321,7 +321,7 @@ namespace MCFunctionFields {
     //% blockId=mcfunction_selector_entity_type_condition
     //% block="type $entity|exclude $exclude|next $next"
     //% inlineInputMode=external
-    //% entity.shadow="mcfunction_entity_select"
+    //% entity.shadow="mcfunction_entity_custom_id"
     //% next.shadow="mcfunction_selector_no_condition"
     export function addEntityTypeCondition(
         entity: EntityValue,
@@ -644,7 +644,7 @@ namespace MCFunctionFields {
     //% blockId=mcfunction_selector_family_filter
     //% block="family $family|exclude $exclude|next $next"
     //% inlineInputMode=external
-    //% family.defl="monster"
+    //% family.shadow="mcfunction_family_custom_id"
     //% exclude.defl=false
     //% next.shadow="mcfunction_selector_no_condition"
     export function addFamilyFilter(
@@ -1074,7 +1074,7 @@ namespace MCFunctionFields {
     //% blockId=mcfunction_selector_hasitem_filter
     //% block="has item $item|quantity $quantity|next $next"
     //% inlineInputMode=external
-    //% item.shadow="mcfunction_item_id_text_shadow"
+    //% item.shadow="mcfunction_item_custom_id"
     //% quantity.shadow="mcfunction_range_min"
     //% next.shadow="mcfunction_selector_no_condition"
     export function addHasItemFilter(
@@ -1105,7 +1105,7 @@ namespace MCFunctionFields {
     //% blockId=mcfunction_selector_hasitem_advanced
     //% block="has item details $item|quantity $quantity|location $location|slot $slot|data $data|next $next"
     //% inlineInputMode=external
-    //% item.shadow="mcfunction_item_id_text_shadow"
+    //% item.shadow="mcfunction_item_custom_id"
     //% quantity.shadow="mcfunction_range_min"
     //% slot.defl=0
     //% data.defl=0

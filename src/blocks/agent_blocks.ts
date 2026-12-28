@@ -136,7 +136,7 @@ namespace Command {
     //% subcategory="Education Commands"
     //% blockId=command_agent_collect blockNamespace=Command group="AGENT" weight=110
     //% block="AGENT collect items || item $itemId"
-    //% expandableArgumentMode="enabled" itemId.shadow="mcfunction_item_registry_minecraft_white_wool"
+    //% expandableArgumentMode="enabled" itemId.shadow="mcfunction_item_input_white_wool"
     export function agentCollect(itemId?: string): void {
         executeAgent(MCFunctionAST.AgentAction.Collect, { itemId: itemId == undefined ? "all" : itemId });
     }
@@ -156,7 +156,7 @@ namespace Command {
     //% blockId=command_agent_setitem blockNamespace=Command group="AGENT" weight=108
     //% block="AGENT set item in slot $slot | item $itemId | count $count data value $data"
     //% slot.min=1 slot.max=27 slot.defl=1 count.min=1 count.defl=1 data.min=0 data.defl=0
-    //% itemId.shadow="mcfunction_item_registry_minecraft_orange_wool" inlineInputMode=external
+    //% itemId.shadow="mcfunction_item_input_orange_wool" inlineInputMode=external
     export function agentSetItem(slot: number, itemId: string, count: number, data: number): void {
         executeAgent(MCFunctionAST.AgentAction.SetItem,
             { slot: slot, itemId: itemId, count: count, data: data });

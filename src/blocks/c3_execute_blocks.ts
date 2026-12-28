@@ -476,7 +476,7 @@ namespace Command {
     //% group="EXECUTE" weight=105
     //% blockId=mcfunction_execute_run_summon
     //% block="run SUMMON entity $entity at $position"
-    //% entity.shadow="mcfunction_entity_select"
+    //% entity.shadow="mcfunction_entity_custom_id"
     //% position.shadow="mcfunction_position_absolute"
     //% inlineInputMode=external
     export function executeRunSummon(entity: MCFunctionFields.EntityValue,

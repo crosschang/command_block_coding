@@ -22,7 +22,7 @@ namespace Command {
     //% expandableArgumentMode="enabled"
     //% inlineInputMode=external
     //% target.shadow="mcfunction_selector_self"
-    //% enchantment.shadow="mcfunction_enchantment_registry_sharpness"
+    //% enchantment.shadow="mcfunction_enchantment_direct"
     //% level.shadow="mcfunction_enchant_level"
     export function enchant(
         target: MCFunctionFields.SelectorValue,

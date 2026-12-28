@@ -96,11 +96,11 @@ namespace Command {
     //% inlineInputMode=external
     //% target.shadow="mcfunction_target_selector"
     //% eventId.shadow="mcfunction_entity_event_custom_id"
-    //% ownerEntityId.shadow="text" ownerEntityId.defl="minecraft:cow"
+    //% ownerEntityId.shadow="mcfunction_entity_input_cow"
     export function eventEntity(target: MCFunctionFields.TargetValue,
-        eventId: string, ownerEntityId?: string): void {
+        eventId: string, ownerEntityId?: string | MCFunctionFields.EntityValue): void {
         executeAudioCommand(MCFunctionBlocks.createEventCommand(
-            target ? target.target : undefined, eventId, ownerEntityId));
+            target ? target.target : undefined, eventId, MCFunctionFields.entityIdOf(ownerEntityId)));
     }
 
     export enum ControlSchemeChoice {

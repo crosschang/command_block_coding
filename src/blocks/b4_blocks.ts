@@ -98,7 +98,7 @@ namespace Command {
     //% blockId=mcfunction_fog_action_push
     //% group="FOG" weight=99
     //% block="push fog $fogId as $userId"
-    //% fogId.shadow="mcfunction_fog_builtin_default"
+    //% fogId.shadow="mcfunction_fog_input_default"
     //% userId.shadow="text" userId.defl="cbi_fog_test"
     export function fogPush(fogId: MCFunctionFogLibrary.FogValue,
         userId: string): FogActionValue {

@@ -120,6 +120,26 @@ player.onChat("qa_dialogue_locale", function () {
     ResourceFiles.setPreviewLanguage("xx_YY")
     player.say(ResourceFiles.diagnostics())
 })
+// Shared ID shadows, original defaults and legacy direct APIs (compile only).
+player.onChat("qa_id_shadows", function () {
+    Command.agentCollect()
+    Command.agentCollect(MCFunctionItemLibrary.whiteWoolInput("minecraft:white_wool"))
+    Command.agentSetItem(1, MCFunctionItemLibrary.orangeWoolInput("minecraft:orange_wool"), 1, 0)
+    Command.give(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionFields.itemIdTextShadow("minecraft:stone"))
+    Command.summon(MCFunctionFields.entityInput("minecraft:zombie"))
+    Command.summon(MCFunctionEntityLibrary.custom("minecraft:zombie"), "", MCFunctionPositionFields.relative(0, 0, 0), Command.summonNoOrientation(), MCFunctionSpawnEventLibrary.optionalInput(""))
+    Command.eventEntity(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())), "minecraft:entity_spawned")
+    Command.eventEntity(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())), "minecraft:entity_spawned", "minecraft:cow")
+    Command.eventEntity(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())), "minecraft:entity_spawned", MCFunctionEntityLibrary.cowInput("minecraft:cow"))
+    Command.gamerule(Command.gameruleIntegerAction(MCFunctionGameruleLibrary.randomTickSpeedInput("randomtickspeed"), 1))
+    Command.gamerule(Command.gameruleEnumAction(MCFunctionGameruleLibrary.playerWaypointsInput("playerwaypoints"), "everyone"))
+    Command.fog(MCFunctionFields.targetSelector(MCFunctionFields.self(MCFunctionFields.noSelectorCondition())), Command.fogPush(MCFunctionFogLibrary.defaultFogInput("minecraft:fog_default"), "qa"))
+    Command.cameraSet(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), MCFunctionCameraPresetLibrary.firstPersonInput("minecraft:first_person"))
+    Command.cameraSet(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), Command.cameraPresetCustom("lesson:old"))
+    Command.clear(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()))
+    Command.effect(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()), Command.effectClear())
+    Command.stopSound(MCFunctionFields.self(MCFunctionFields.noSelectorCondition()))
+})
 // Compile/decompile-only compatibility fixture for the 8 hidden Preview blocks.
 // Do not run this fixture in-game: readbacks must be consumed in a later event.
 player.onChat("qa_hidden_preview", function () {
@@ -147,6 +167,7 @@ require('./registry_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(re
 require('./command_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 require('./dialogue_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 require('./preview_navigation_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
+require('./id_shadow_regression.cjs').verifyPxtApis(pxtc.getApiInfo(result.ast, opts.jres));
 const dc = pxtc.decompile(result.ast, opts, 'main.ts', true);
 assert(dc.success, JSON.stringify(dc.diagnostics));
 assert.equal(dc.diagnostics.length, 0);
@@ -164,7 +185,7 @@ assert(xml.includes('type="mcfunction_item_custom_id"'));
 assert(xml.includes('minecraft:diamond_sword')||xml.includes('minecraft&#58;diamond_sword'));
 assert(xml.includes('type="mcfunction_item_registry_minecraft_bread"'));
 // Verify all five new inputs occupy the same itemId socket, with the default text shadow.
-const mergedInputs=[...xml.matchAll(/<block type="mcfunction_item_custom_id"[^>]*>\s*<value name="itemId">([\s\S]*?)<\/value>/g)].map(m=>m[1]);
+const mergedInputs=[...xml.matchAll(/<(?:block|shadow) type="mcfunction_item_custom_id"[^>]*>\s*<value name="itemId">([\s\S]*?)<\/value>/g)].map(m=>m[1]);
 assert.equal(mergedInputs.length,5);
 for(const input of mergedInputs) assert(input.includes('<shadow type="text"'));
 for(const identity of ['minecraft:diamond_sword','mcfunction_item_registry_minecraft_bread',
@@ -182,6 +203,8 @@ for (const id of [
 ]) assert(xml.includes('type="'+id+'"'),id+' not preserved in block XML');
 require('./preview_navigation_regression.cjs').verifyLegacyXml(xml);
 require('./dialogue_navigation_regression.cjs').verifyLanguageXml(xml);
+require('./id_shadow_regression.cjs').verifyXml(xml);
+for (const id of ['mcfunction_item_input_white_wool','mcfunction_item_input_orange_wool','mcfunction_entity_input_cow','mcfunction_gamerule_input_randomtickspeed','mcfunction_gamerule_input_playerwaypoints','mcfunction_fog_input_default','mcfunction_camera_input_first_person','mcfunction_spawn_event_input_optional','mcfunction_item_id_text_shadow','mcfunction_entity_select','mcfunction_camera_preset_custom']) assert(xml.includes('type="'+id+'"'),id+' lost in decompile');
 assert(!xml.includes('type="typescript_statement"'));
 console.log('PASS: official PXT '+target.versions.pxt+' / Minecraft '+target.versions.target+
     ' compiled all extension TS files with 35 representative command calls plus C-shaped and single-block Dialogue fixtures; JS → block XML preserved native values, Registry connection, custom ID and Dialogue block IDs, no diagnostics.');

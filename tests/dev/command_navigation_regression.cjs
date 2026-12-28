@@ -12,7 +12,7 @@ const plan=[
     ['Entity and Combat Commands','엔티티·전투','エンティティ・戦闘',31,'SUMMON KILL EFFECT DAMAGE EVENT RIDE MOBEVENT PLAYANIMATION'],
     ['Building and Exploration Commands','건축·탐험','建築・探索',38,'SETBLOCK FILL CLONE STRUCTURE PLACE LOCATE TICKINGAREA'],
     ['World and Environment Commands','월드·환경','ワールド・環境',17,'GAMERULE DIFFICULTY TIME WEATHER'],
-    ['Camera and Visual Commands','카메라·시각 효과','カメラ・視覚効果',54,'CAMERA CAMERASHAKE AIMASSIST FOG PARTICLE'],
+    ['Camera and Visual Commands','카메라·시각 효과','カメラ・視覚効果',53,'CAMERA CAMERASHAKE AIMASSIST FOG PARTICLE'],
     ['Audio Commands','음향·음악','サウンド・音楽',12,'SOUND MUSIC'],
     ['Scoreboard Tags and Queries','스코어보드·태그·조회','スコアボード・タグ・照会',20,'SCOREBOARD TAG TESTFOR LIST'],
     ['Functions and Automation Commands','함수·자동화','関数・自動化',22,'FUNCTION SCHEDULE SCRIPT SCRIPTEVENT GAMETEST'],
@@ -45,8 +45,8 @@ function verifyPxtApis(apis) {
     // PXT webapp determines categories from effective blockNamespace and
     // includes a subcategory only when that flyout has visible blocks.
     const commands=visible.filter(b=>previousCategories.has(ns(b)));
-    assert.equal(commands.length,411,'visible command membership');
-    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,411);
+    assert.equal(commands.length,410,'visible command membership');
+    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,410);
     assert(commands.every(b=>ns(b)==='Command'),'old command drawer still visible');
     assert.deepEqual(apis.byQName.Command.attributes.subcategories,plan.map(c=>c[0]));
     const parent=commands.filter(b=>!b.attributes.subcategory);
@@ -126,6 +126,6 @@ function verifyPxtApis(apis) {
         }
     }
     global.pxt.Util.setUserLanguage('en');
-    console.log('PASS actual PXT toolbox: 411 command blocks, one parent, 13 children, 2 direct tools, max 114, EXECUTE C-shaped 17 / Single Block build 17 / RUN 80 in 12 semantic groups, KO/JA labels and group headings.');
+    console.log('PASS actual PXT toolbox: 410 command blocks, one parent, 13 children, 2 direct tools, max 114, EXECUTE C-shaped 17 / Single Block build 17 / RUN 80 in 12 semantic groups, KO/JA labels and group headings.');
 }
 module.exports={verifyPxtApis};

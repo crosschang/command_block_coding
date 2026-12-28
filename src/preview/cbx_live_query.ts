@@ -298,7 +298,7 @@ namespace MCFunctionLiveQuery {
      * Enum rules are not Boolean/number data and remain unsupported here. */
     //% blockId=cbxq4_request_gamerule
     //% block="LIVE QUERY request gamerule $rule"
-    //% rule.shadow="mcfunction_gamerule_registry_keepinventory"
+    //% rule.shadow="mcfunction_gamerule_direct"
     //% weight=87
     //% blockHidden=true
     //% hidden=true
