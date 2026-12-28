@@ -18,7 +18,6 @@ const namespaces = {
     camera_preset:'CameraPreset', fog:'Fog', animation:'Animation', controller:'AnimationController'
 };
 const prefixes = ['Registry: ', '레지스트리: ', 'レジストリ: '];
-const verify = ['Check Education version support.', 'Education 버전 지원 여부를 확인하세요.', 'Education のバージョン対応を確認してください。'];
 const tri = (en,ko,ja) => [en,ko,ja];
 const kinds = {
     item:tri('Item','아이템','アイテム'), block:tri('Block','블록','ブロック'),
@@ -91,7 +90,7 @@ function build(row,d) {
         'Enter a custom '+(kind==='spawn_event'?'optional SUMMON spawn event':'EVENT ENTITY event')+' ID. Custom namespaces are allowed. Verify that the target entity defines it.',
         (kind==='spawn_event'?'SUMMON의 선택적 스폰 이벤트':'EVENT ENTITY의 이벤트')+' ID를 직접 입력합니다. 커스텀 네임스페이스도 허용되며 대상 엔티티가 해당 이벤트를 정의하는지 확인하세요.',
         (kind==='spawn_event'?'SUMMON の省略可能なスポーンイベント':'EVENT ENTITY のイベント')+' ID を直接入力します。カスタム名前空間も使用でき、対象エンティティの定義を確認してください。'
-    ).map((s,i)=>prefixes[i]+s+' '+verify[i]);
+    ).map((s,i)=>prefixes[i]+s);
     const details=[];
     if(kind==='block') {
         const entry=d.usage.get(id);
@@ -148,7 +147,7 @@ function build(row,d) {
         if(a?.length)details.push(tri('Client entity references ('+a.length+'): '+examples(a)+'.','클라이언트 엔티티 참조('+a.length+'): '+examples(a)+'.','クライアントエンティティ参照 ('+a.length+'): '+examples(a)+'。'));
         else details.push(tri('Owner reference not mapped.','소유 엔티티 참조 미확인.','所有エンティティ参照は未確認。'));
     }
-    const out=[0,1,2].map(i=>[prefixes[i]+kinds[kind][i]+' '+id+'.', uses[kind][i], ...details.map(t=>t[i]), verify[i]].join(' '));
+    const out=[0,1,2].map(i=>[prefixes[i]+kinds[kind][i]+' '+id+'.', uses[kind][i], ...details.map(t=>t[i])].join(' '));
     return out;
 }
 const managed = /^    \/\*\* Registry: [^\r\n]* \*\/\r?\n/gm;

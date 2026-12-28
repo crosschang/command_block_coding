@@ -11,7 +11,7 @@
 //% subcategories='["Combat and Explosions","Fire Smoke and Heat","Water Bubbles and Ice","Nature and Growth","Block Dust and Debris","Magic and Status Effects","Portal and Devices","Creature Particles","Education and Special Particles","Other Particles"]'
 namespace MCFunctionParticleLibrary {
 
-    /** Registry: Particle minecraft:arrow_spell_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:arrow_spell_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=90
@@ -21,7 +21,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:arrow_spell_emitter");
     }
 
-    /** Registry: Particle minecraft:balloon_gas_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:balloon_gas_particle. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=89
@@ -31,7 +31,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:balloon_gas_particle");
     }
 
-    /** Registry: Particle minecraft:basic_bubble_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:basic_bubble_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=88
@@ -41,7 +41,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:basic_bubble_particle");
     }
 
-    /** Registry: Particle minecraft:basic_bubble_particle_manual. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:basic_bubble_particle_manual. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=87
@@ -51,7 +51,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:basic_bubble_particle_manual");
     }
 
-    /** Registry: Particle minecraft:basic_crit_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:basic_crit_particle. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=86
@@ -61,7 +61,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:basic_crit_particle");
     }
 
-    /** Registry: Particle minecraft:basic_flame_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:basic_flame_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=85
@@ -71,7 +71,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:basic_flame_particle");
     }
 
-    /** Registry: Particle minecraft:basic_portal_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:basic_portal_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=84
@@ -81,7 +81,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:basic_portal_particle");
     }
 
-    /** Registry: Particle minecraft:basic_smoke_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:basic_smoke_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=83
@@ -91,7 +91,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:basic_smoke_particle");
     }
 
-    /** Registry: Particle minecraft:biome_tinted_leaves_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:biome_tinted_leaves_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=82
@@ -101,7 +101,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:biome_tinted_leaves_particle");
     }
 
-    /** Registry: Particle minecraft:bleach. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:bleach. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=81
@@ -111,7 +111,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:bleach");
     }
 
-    /** Registry: Particle minecraft:block_destruct. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:block_destruct. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=80
@@ -121,7 +121,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:block_destruct");
     }
 
-    /** Registry: Particle minecraft:block_slide. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:block_slide. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=79
@@ -131,7 +131,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:block_slide");
     }
 
-    /** Registry: Particle minecraft:blue_flame_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:blue_flame_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=78
@@ -141,7 +141,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:blue_flame_particle");
     }
 
-    /** Registry: Particle minecraft:breaking_item_icon. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:breaking_item_icon. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=77
@@ -151,7 +151,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:breaking_item_icon");
     }
 
-    /** Registry: Particle minecraft:breaking_item_terrain. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:breaking_item_terrain. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=76
@@ -161,7 +161,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:breaking_item_terrain");
     }
 
-    /** Registry: Particle minecraft:breeze_ground_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:breeze_ground_particle. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=75
@@ -171,7 +171,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:breeze_ground_particle");
     }
 
-    /** Registry: Particle minecraft:breeze_wind_explosion_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:breeze_wind_explosion_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=74
@@ -181,7 +181,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:breeze_wind_explosion_emitter");
     }
 
-    /** Registry: Particle minecraft:bubble_column_bubble. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:bubble_column_bubble. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=73
@@ -191,7 +191,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:bubble_column_bubble");
     }
 
-    /** Registry: Particle minecraft:bubble_column_down_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:bubble_column_down_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=72
@@ -201,7 +201,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:bubble_column_down_particle");
     }
 
-    /** Registry: Particle minecraft:bubble_column_up_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:bubble_column_up_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=71
@@ -211,7 +211,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:bubble_column_up_particle");
     }
 
-    /** Registry: Particle minecraft:camera_shoot_explosion. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:camera_shoot_explosion. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=70
@@ -221,7 +221,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:camera_shoot_explosion");
     }
 
-    /** Registry: Particle minecraft:campfire_smoke_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:campfire_smoke_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=69
@@ -231,7 +231,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:campfire_smoke_particle");
     }
 
-    /** Registry: Particle minecraft:campfire_tall_smoke_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:campfire_tall_smoke_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=68
@@ -241,7 +241,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:campfire_tall_smoke_particle");
     }
 
-    /** Registry: Particle minecraft:candle_flame_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:candle_flame_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=67
@@ -251,7 +251,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:candle_flame_particle");
     }
 
-    /** Registry: Particle minecraft:cauldron_bubble_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:cauldron_bubble_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=66
@@ -261,7 +261,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:cauldron_bubble_particle");
     }
 
-    /** Registry: Particle minecraft:cauldron_splash_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:cauldron_splash_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=65
@@ -271,7 +271,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:cauldron_splash_particle");
     }
 
-    /** Registry: Particle minecraft:cauldron_spell_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:cauldron_spell_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=64
@@ -281,7 +281,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:cauldron_spell_emitter");
     }
 
-    /** Registry: Particle minecraft:cherry_leaves_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:cherry_leaves_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=63
@@ -291,7 +291,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:cherry_leaves_particle");
     }
 
-    /** Registry: Particle minecraft:colored_flame_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:colored_flame_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=62
@@ -301,7 +301,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:colored_flame_particle");
     }
 
-    /** Registry: Particle minecraft:conduit_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:conduit_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=61
@@ -311,7 +311,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:conduit_particle");
     }
 
-    /** Registry: Particle minecraft:conduit_absorb_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:conduit_absorb_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=60
@@ -321,7 +321,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:conduit_absorb_particle");
     }
 
-    /** Registry: Particle minecraft:conduit_attack_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:conduit_attack_emitter. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=59
@@ -331,7 +331,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:conduit_attack_emitter");
     }
 
-    /** Registry: Particle minecraft:creaking_crumble_body. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:creaking_crumble_body. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=58
@@ -341,7 +341,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:creaking_crumble_body");
     }
 
-    /** Registry: Particle minecraft:creaking_crumble_head. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:creaking_crumble_head. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=57
@@ -351,7 +351,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:creaking_crumble_head");
     }
 
-    /** Registry: Particle minecraft:creaking_heart_trail. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:creaking_heart_trail. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=56
@@ -361,7 +361,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:creaking_heart_trail");
     }
 
-    /** Registry: Particle minecraft:critical_hit_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:critical_hit_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=55
@@ -371,7 +371,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:critical_hit_emitter");
     }
 
-    /** Registry: Particle minecraft:crop_growth_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:crop_growth_emitter. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=54
@@ -381,7 +381,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:crop_growth_emitter");
     }
 
-    /** Registry: Particle minecraft:crop_growth_area_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:crop_growth_area_emitter. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=53
@@ -391,7 +391,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:crop_growth_area_emitter");
     }
 
-    /** Registry: Particle minecraft:dolphin_move_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:dolphin_move_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=52
@@ -401,7 +401,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:dolphin_move_particle");
     }
 
-    /** Registry: Particle minecraft:dragon_breath_fire. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:dragon_breath_fire. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=51
@@ -411,7 +411,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:dragon_breath_fire");
     }
 
-    /** Registry: Particle minecraft:dragon_breath_lingering. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:dragon_breath_lingering. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=90
@@ -421,7 +421,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:dragon_breath_lingering");
     }
 
-    /** Registry: Particle minecraft:dragon_breath_trail. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:dragon_breath_trail. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=89
@@ -431,7 +431,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:dragon_breath_trail");
     }
 
-    /** Registry: Particle minecraft:dragon_death_explosion_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:dragon_death_explosion_emitter. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=88
@@ -441,7 +441,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:dragon_death_explosion_emitter");
     }
 
-    /** Registry: Particle minecraft:dragon_destroy_block. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:dragon_destroy_block. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=87
@@ -451,7 +451,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:dragon_destroy_block");
     }
 
-    /** Registry: Particle minecraft:dragon_dying_explosion. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:dragon_dying_explosion. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=86
@@ -461,7 +461,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:dragon_dying_explosion");
     }
 
-    /** Registry: Particle minecraft:stalactite_lava_drip_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:stalactite_lava_drip_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=85
@@ -471,7 +471,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:stalactite_lava_drip_particle");
     }
 
-    /** Registry: Particle minecraft:stalactite_water_drip_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:stalactite_water_drip_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=84
@@ -481,7 +481,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:stalactite_water_drip_particle");
     }
 
-    /** Registry: Particle minecraft:dust_plume. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:dust_plume. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=83
@@ -491,7 +491,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:dust_plume");
     }
 
-    /** Registry: Particle minecraft:electric_spark_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:electric_spark_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=82
@@ -501,7 +501,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:electric_spark_particle");
     }
 
-    /** Registry: Particle minecraft:enchanting_table_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:enchanting_table_particle. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=81
@@ -511,7 +511,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:enchanting_table_particle");
     }
 
-    /** Registry: Particle minecraft:end_chest. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:end_chest. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=80
@@ -521,7 +521,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:end_chest");
     }
 
-    /** Registry: Particle minecraft:endrod. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:endrod. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=79
@@ -531,7 +531,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:endrod");
     }
 
-    /** Registry: Particle minecraft:elephant_tooth_paste_vapor_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:elephant_tooth_paste_vapor_particle. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=78
@@ -541,7 +541,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:elephant_tooth_paste_vapor_particle");
     }
 
-    /** Registry: Particle minecraft:evocation_fang_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:evocation_fang_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=77
@@ -551,7 +551,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:evocation_fang_particle");
     }
 
-    /** Registry: Particle minecraft:evoker_spell. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:evoker_spell. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=76
@@ -561,7 +561,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:evoker_spell");
     }
 
-    /** Registry: Particle minecraft:cauldron_explosion_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:cauldron_explosion_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=75
@@ -571,7 +571,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:cauldron_explosion_emitter");
     }
 
-    /** Registry: Particle minecraft:death_explosion_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:death_explosion_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=74
@@ -581,7 +581,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:death_explosion_emitter");
     }
 
-    /** Registry: Particle minecraft:egg_destroy_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:egg_destroy_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=73
@@ -591,7 +591,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:egg_destroy_emitter");
     }
 
-    /** Registry: Particle minecraft:eyeofender_death_explode_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:eyeofender_death_explode_particle. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=72
@@ -601,7 +601,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:eyeofender_death_explode_particle");
     }
 
-    /** Registry: Particle minecraft:misc_fire_vapor_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:misc_fire_vapor_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=71
@@ -611,7 +611,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:misc_fire_vapor_particle");
     }
 
-    /** Registry: Particle minecraft:explosion_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:explosion_particle. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=70
@@ -621,7 +621,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:explosion_particle");
     }
 
-    /** Registry: Particle minecraft:explosion_manual. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:explosion_manual. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=69
@@ -631,7 +631,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:explosion_manual");
     }
 
-    /** Registry: Particle minecraft:eye_of_ender_bubble_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:eye_of_ender_bubble_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=68
@@ -641,7 +641,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:eye_of_ender_bubble_particle");
     }
 
-    /** Registry: Particle minecraft:eyeblossom_close. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:eyeblossom_close. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=67
@@ -651,7 +651,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:eyeblossom_close");
     }
 
-    /** Registry: Particle minecraft:eyeblossom_open. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:eyeblossom_open. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=66
@@ -661,7 +661,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:eyeblossom_open");
     }
 
-    /** Registry: Particle minecraft:falling_border_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_border_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=65
@@ -671,7 +671,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_border_dust_particle");
     }
 
-    /** Registry: Particle minecraft:falling_dust. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_dust. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=64
@@ -681,7 +681,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_dust");
     }
 
-    /** Registry: Particle minecraft:falling_dust_concrete_powder_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_dust_concrete_powder_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=63
@@ -691,7 +691,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_dust_concrete_powder_particle");
     }
 
-    /** Registry: Particle minecraft:falling_dust_dragon_egg_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_dust_dragon_egg_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=62
@@ -701,7 +701,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_dust_dragon_egg_particle");
     }
 
-    /** Registry: Particle minecraft:falling_dust_gravel_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_dust_gravel_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=61
@@ -711,7 +711,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_dust_gravel_particle");
     }
 
-    /** Registry: Particle minecraft:falling_dust_red_sand_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_dust_red_sand_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=60
@@ -721,7 +721,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_dust_red_sand_particle");
     }
 
-    /** Registry: Particle minecraft:falling_dust_sand_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_dust_sand_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=59
@@ -731,7 +731,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_dust_sand_particle");
     }
 
-    /** Registry: Particle minecraft:falling_dust_scaffolding_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_dust_scaffolding_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=58
@@ -741,7 +741,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_dust_scaffolding_particle");
     }
 
-    /** Registry: Particle minecraft:falling_dust_top_snow_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:falling_dust_top_snow_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=57
@@ -751,7 +751,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:falling_dust_top_snow_particle");
     }
 
-    /** Registry: Particle minecraft:firefly_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:firefly_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=56
@@ -761,7 +761,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:firefly_particle");
     }
 
-    /** Registry: Particle minecraft:fish_hook_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:fish_hook_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=55
@@ -771,7 +771,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:fish_hook_particle");
     }
 
-    /** Registry: Particle minecraft:fish_pos_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:fish_pos_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=54
@@ -781,7 +781,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:fish_pos_particle");
     }
 
-    /** Registry: Particle minecraft:freezing_ambient. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:freezing_ambient. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=53
@@ -791,7 +791,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:freezing_ambient");
     }
 
-    /** Registry: Particle minecraft:freezing_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:freezing_emitter. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=52
@@ -801,7 +801,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:freezing_emitter");
     }
 
-    /** Registry: Particle minecraft:geyser_base. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:geyser_base. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=51
@@ -811,7 +811,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:geyser_base");
     }
 
-    /** Registry: Particle minecraft:geyser_plume. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:geyser_plume. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=90
@@ -821,7 +821,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:geyser_plume");
     }
 
-    /** Registry: Particle minecraft:geyser_poof. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:geyser_poof. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=89
@@ -831,7 +831,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:geyser_poof");
     }
 
-    /** Registry: Particle minecraft:glow_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:glow_particle. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=88
@@ -841,7 +841,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:glow_particle");
     }
 
-    /** Registry: Particle minecraft:green_flame_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:green_flame_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=87
@@ -851,7 +851,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:green_flame_particle");
     }
 
-    /** Registry: Particle minecraft:guardian_attack_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:guardian_attack_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=86
@@ -861,7 +861,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:guardian_attack_particle");
     }
 
-    /** Registry: Particle minecraft:guardian_water_move_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:guardian_water_move_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=85
@@ -871,7 +871,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:guardian_water_move_particle");
     }
 
-    /** Registry: Particle minecraft:heart_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:heart_particle. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=84
@@ -881,7 +881,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:heart_particle");
     }
 
-    /** Registry: Particle minecraft:honey_drip_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:honey_drip_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=83
@@ -891,7 +891,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:honey_drip_particle");
     }
 
-    /** Registry: Particle minecraft:huge_explosion_lab_misc_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:huge_explosion_lab_misc_emitter. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=82
@@ -901,7 +901,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:huge_explosion_lab_misc_emitter");
     }
 
-    /** Registry: Particle minecraft:huge_explosion_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:huge_explosion_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=81
@@ -911,7 +911,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:huge_explosion_emitter");
     }
 
-    /** Registry: Particle minecraft:ice_evaporation_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:ice_evaporation_emitter. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=80
@@ -921,7 +921,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:ice_evaporation_emitter");
     }
 
-    /** Registry: Particle minecraft:infested_ambient. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:infested_ambient. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=79
@@ -931,7 +931,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:infested_ambient");
     }
 
-    /** Registry: Particle minecraft:infested_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:infested_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=78
@@ -941,7 +941,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:infested_emitter");
     }
 
-    /** Registry: Particle minecraft:ink_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:ink_emitter. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=77
@@ -951,7 +951,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:ink_emitter");
     }
 
-    /** Registry: Particle minecraft:knockback_roar_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:knockback_roar_particle. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=76
@@ -961,7 +961,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:knockback_roar_particle");
     }
 
-    /** Registry: Particle minecraft:lab_table_heatblock_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:lab_table_heatblock_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=75
@@ -971,7 +971,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:lab_table_heatblock_dust_particle");
     }
 
-    /** Registry: Particle minecraft:lab_table_misc_mystical_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:lab_table_misc_mystical_particle. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=74
@@ -981,7 +981,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:lab_table_misc_mystical_particle");
     }
 
-    /** Registry: Particle minecraft:large_explosion. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:large_explosion. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=73
@@ -991,7 +991,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:large_explosion");
     }
 
-    /** Registry: Particle minecraft:lava_drip_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:lava_drip_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=72
@@ -1001,7 +1001,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:lava_drip_particle");
     }
 
-    /** Registry: Particle minecraft:lava_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:lava_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=71
@@ -1011,7 +1011,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:lava_particle");
     }
 
-    /** Registry: Particle minecraft:llama_spit_smoke. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:llama_spit_smoke. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=70
@@ -1021,7 +1021,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:llama_spit_smoke");
     }
 
-    /** Registry: Particle minecraft:magic_critical_hit_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:magic_critical_hit_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=69
@@ -1031,7 +1031,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:magic_critical_hit_emitter");
     }
 
-    /** Registry: Particle minecraft:magnesium_salts_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:magnesium_salts_emitter. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=68
@@ -1041,7 +1041,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:magnesium_salts_emitter");
     }
 
-    /** Registry: Particle minecraft:mob_block_spawn_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:mob_block_spawn_emitter. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=67
@@ -1051,7 +1051,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:mob_block_spawn_emitter");
     }
 
-    /** Registry: Particle minecraft:mob_portal. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:mob_portal. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=66
@@ -1061,7 +1061,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:mob_portal");
     }
 
-    /** Registry: Particle minecraft:mobflame_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:mobflame_emitter. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=65
@@ -1071,7 +1071,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:mobflame_emitter");
     }
 
-    /** Registry: Particle minecraft:mobflame_single. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:mobflame_single. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=64
@@ -1081,7 +1081,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:mobflame_single");
     }
 
-    /** Registry: Particle minecraft:mobspell_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:mobspell_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=63
@@ -1091,7 +1091,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:mobspell_emitter");
     }
 
-    /** Registry: Particle minecraft:mobspell_ambient. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:mobspell_ambient. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=62
@@ -1101,7 +1101,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:mobspell_ambient");
     }
 
-    /** Registry: Particle minecraft:mobspell_lingering. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:mobspell_lingering. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=61
@@ -1111,7 +1111,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:mobspell_lingering");
     }
 
-    /** Registry: Particle minecraft:mycelium_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:mycelium_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=60
@@ -1121,7 +1121,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:mycelium_dust_particle");
     }
 
-    /** Registry: Particle minecraft:nautilus_bubbles_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:nautilus_bubbles_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=59
@@ -1131,7 +1131,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:nautilus_bubbles_particle");
     }
 
-    /** Registry: Particle minecraft:nectar_drip_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:nectar_drip_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=58
@@ -1141,7 +1141,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:nectar_drip_particle");
     }
 
-    /** Registry: Particle minecraft:note_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:note_particle. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=57
@@ -1151,7 +1151,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:note_particle");
     }
 
-    /** Registry: Particle minecraft:noxious_gas_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:noxious_gas_particle. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=56
@@ -1161,7 +1161,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:noxious_gas_particle");
     }
 
-    /** Registry: Particle minecraft:obsidian_glow_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:obsidian_glow_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=55
@@ -1171,7 +1171,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:obsidian_glow_dust_particle");
     }
 
-    /** Registry: Particle minecraft:obsidian_tear_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:obsidian_tear_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=54
@@ -1181,7 +1181,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:obsidian_tear_particle");
     }
 
-    /** Registry: Particle minecraft:ominous_spawning_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:ominous_spawning_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=53
@@ -1191,7 +1191,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:ominous_spawning_particle");
     }
 
-    /** Registry: Particle minecraft:oozing_ambient. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:oozing_ambient. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=52
@@ -1201,7 +1201,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:oozing_ambient");
     }
 
-    /** Registry: Particle minecraft:oozing_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:oozing_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=51
@@ -1211,7 +1211,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:oozing_emitter");
     }
 
-    /** Registry: Particle minecraft:orange_poplar_leaves_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:orange_poplar_leaves_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=90
@@ -1221,7 +1221,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:orange_poplar_leaves_particle");
     }
 
-    /** Registry: Particle minecraft:pale_oak_leaves_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:pale_oak_leaves_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=89
@@ -1231,7 +1231,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:pale_oak_leaves_particle");
     }
 
-    /** Registry: Particle minecraft:pause_mob_growth. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:pause_mob_growth. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=88
@@ -1241,7 +1241,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:pause_mob_growth");
     }
 
-    /** Registry: Particle minecraft:phantom_trail_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:phantom_trail_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=87
@@ -1251,7 +1251,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:phantom_trail_particle");
     }
 
-    /** Registry: Particle minecraft:portal_directional. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:portal_directional. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=86
@@ -1261,7 +1261,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:portal_directional");
     }
 
-    /** Registry: Particle minecraft:portal_east_west. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:portal_east_west. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=85
@@ -1271,7 +1271,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:portal_east_west");
     }
 
-    /** Registry: Particle minecraft:portal_north_south. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:portal_north_south. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=84
@@ -1281,7 +1281,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:portal_north_south");
     }
 
-    /** Registry: Particle minecraft:portal_reverse_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:portal_reverse_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=83
@@ -1291,7 +1291,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:portal_reverse_particle");
     }
 
-    /** Registry: Particle minecraft:raid_omen_ambient. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:raid_omen_ambient. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=82
@@ -1301,7 +1301,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:raid_omen_ambient");
     }
 
-    /** Registry: Particle minecraft:raid_omen_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:raid_omen_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=81
@@ -1311,7 +1311,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:raid_omen_emitter");
     }
 
-    /** Registry: Particle minecraft:rain_splash_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:rain_splash_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=80
@@ -1321,7 +1321,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:rain_splash_particle");
     }
 
-    /** Registry: Particle minecraft:red_poplar_leaves_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:red_poplar_leaves_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=79
@@ -1331,7 +1331,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:red_poplar_leaves_particle");
     }
 
-    /** Registry: Particle minecraft:redstone_ore_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:redstone_ore_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=78
@@ -1341,7 +1341,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:redstone_ore_dust_particle");
     }
 
-    /** Registry: Particle minecraft:redstone_repeater_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:redstone_repeater_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=77
@@ -1351,7 +1351,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:redstone_repeater_dust_particle");
     }
 
-    /** Registry: Particle minecraft:redstone_torch_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:redstone_torch_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=76
@@ -1361,7 +1361,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:redstone_torch_dust_particle");
     }
 
-    /** Registry: Particle minecraft:redstone_wire_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:redstone_wire_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=75
@@ -1371,7 +1371,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:redstone_wire_dust_particle");
     }
 
-    /** Registry: Particle minecraft:reset_mob_growth. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:reset_mob_growth. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=74
@@ -1381,7 +1381,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:reset_mob_growth");
     }
 
-    /** Registry: Particle minecraft:rising_border_dust_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:rising_border_dust_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=73
@@ -1391,7 +1391,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:rising_border_dust_particle");
     }
 
-    /** Registry: Particle minecraft:sculk_charge_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sculk_charge_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=72
@@ -1401,7 +1401,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sculk_charge_particle");
     }
 
-    /** Registry: Particle minecraft:sculk_charge_pop_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sculk_charge_pop_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=71
@@ -1411,7 +1411,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sculk_charge_pop_particle");
     }
 
-    /** Registry: Particle minecraft:sculk_sensor_redstone_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sculk_sensor_redstone_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=70
@@ -1421,7 +1421,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sculk_sensor_redstone_particle");
     }
 
-    /** Registry: Particle minecraft:sculk_soul_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sculk_soul_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=69
@@ -1431,7 +1431,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sculk_soul_particle");
     }
 
-    /** Registry: Particle minecraft:shriek_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:shriek_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=68
@@ -1441,7 +1441,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:shriek_particle");
     }
 
-    /** Registry: Particle minecraft:shulker_bullet. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:shulker_bullet. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=67
@@ -1451,7 +1451,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:shulker_bullet");
     }
 
-    /** Registry: Particle minecraft:silverfish_grief_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:silverfish_grief_emitter. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=66
@@ -1461,7 +1461,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:silverfish_grief_emitter");
     }
 
-    /** Registry: Particle minecraft:small_flame_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:small_flame_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=65
@@ -1471,7 +1471,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:small_flame_particle");
     }
 
-    /** Registry: Particle minecraft:small_soul_fire_flame. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:small_soul_fire_flame. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=64
@@ -1481,7 +1481,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:small_soul_fire_flame");
     }
 
-    /** Registry: Particle minecraft:smash_ground_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:smash_ground_particle. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=63
@@ -1491,7 +1491,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:smash_ground_particle");
     }
 
-    /** Registry: Particle minecraft:smash_ground_particle_center. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:smash_ground_particle_center. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=62
@@ -1501,7 +1501,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:smash_ground_particle_center");
     }
 
-    /** Registry: Particle minecraft:sneeze. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sneeze. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=61
@@ -1511,7 +1511,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sneeze");
     }
 
-    /** Registry: Particle minecraft:snowflake_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:snowflake_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=60
@@ -1521,7 +1521,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:snowflake_particle");
     }
 
-    /** Registry: Particle minecraft:sonic_explosion. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sonic_explosion. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=59
@@ -1531,7 +1531,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sonic_explosion");
     }
 
-    /** Registry: Particle minecraft:soul_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:soul_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=58
@@ -1541,7 +1541,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:soul_particle");
     }
 
-    /** Registry: Particle minecraft:sparkler_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sparkler_emitter. Particle ID for PARTICLE. */
     //% subcategory="Education and Special Particles"
     //% group="Registry"
     //% weight=57
@@ -1551,7 +1551,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sparkler_emitter");
     }
 
-    /** Registry: Particle minecraft:splash_spell_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:splash_spell_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=56
@@ -1561,7 +1561,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:splash_spell_emitter");
     }
 
-    /** Registry: Particle minecraft:sponge_absorb_water_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sponge_absorb_water_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=55
@@ -1571,7 +1571,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sponge_absorb_water_particle");
     }
 
-    /** Registry: Particle minecraft:spore_blossom_ambient_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:spore_blossom_ambient_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=54
@@ -1581,7 +1581,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:spore_blossom_ambient_particle");
     }
 
-    /** Registry: Particle minecraft:spore_blossom_shower_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:spore_blossom_shower_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=53
@@ -1591,7 +1591,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:spore_blossom_shower_particle");
     }
 
-    /** Registry: Particle minecraft:squid_flee_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:squid_flee_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=52
@@ -1601,7 +1601,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:squid_flee_particle");
     }
 
-    /** Registry: Particle minecraft:squid_ink_bubble. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:squid_ink_bubble. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=51
@@ -1611,7 +1611,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:squid_ink_bubble");
     }
 
-    /** Registry: Particle minecraft:squid_move_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:squid_move_particle. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=90
@@ -1621,7 +1621,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:squid_move_particle");
     }
 
-    /** Registry: Particle minecraft:stunned_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:stunned_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=89
@@ -1631,7 +1631,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:stunned_emitter");
     }
 
-    /** Registry: Particle minecraft:sulfur_bubble_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sulfur_bubble_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=88
@@ -1641,7 +1641,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sulfur_bubble_particle");
     }
 
-    /** Registry: Particle minecraft:sulfur_cube_goo. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:sulfur_cube_goo. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=87
@@ -1651,7 +1651,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:sulfur_cube_goo");
     }
 
-    /** Registry: Particle minecraft:totem_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:totem_particle. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=86
@@ -1661,7 +1661,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:totem_particle");
     }
 
-    /** Registry: Particle minecraft:totem_manual. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:totem_manual. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=85
@@ -1671,7 +1671,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:totem_manual");
     }
 
-    /** Registry: Particle minecraft:trial_omen_ambient. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:trial_omen_ambient. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=84
@@ -1681,7 +1681,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:trial_omen_ambient");
     }
 
-    /** Registry: Particle minecraft:trial_omen_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:trial_omen_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=83
@@ -1691,7 +1691,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:trial_omen_emitter");
     }
 
-    /** Registry: Particle minecraft:trial_omen_single. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:trial_omen_single. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=82
@@ -1701,7 +1701,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:trial_omen_single");
     }
 
-    /** Registry: Particle minecraft:trial_spawner_detection. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:trial_spawner_detection. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=81
@@ -1711,7 +1711,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:trial_spawner_detection");
     }
 
-    /** Registry: Particle minecraft:trial_spawner_detection_ominous. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:trial_spawner_detection_ominous. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=80
@@ -1721,7 +1721,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:trial_spawner_detection_ominous");
     }
 
-    /** Registry: Particle minecraft:underwater_torch_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:underwater_torch_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=79
@@ -1731,7 +1731,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:underwater_torch_particle");
     }
 
-    /** Registry: Particle minecraft:vault_connection_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:vault_connection_particle. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=78
@@ -1741,7 +1741,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:vault_connection_particle");
     }
 
-    /** Registry: Particle minecraft:vibration_signal. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:vibration_signal. Particle ID for PARTICLE. */
     //% subcategory="Portal and Devices"
     //% group="Registry"
     //% weight=77
@@ -1751,7 +1751,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:vibration_signal");
     }
 
-    /** Registry: Particle minecraft:villager_angry. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:villager_angry. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=76
@@ -1761,7 +1761,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:villager_angry");
     }
 
-    /** Registry: Particle minecraft:villager_happy. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:villager_happy. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=75
@@ -1771,7 +1771,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:villager_happy");
     }
 
-    /** Registry: Particle minecraft:warden_dig. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:warden_dig. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=74
@@ -1781,7 +1781,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:warden_dig");
     }
 
-    /** Registry: Particle minecraft:water_drip_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:water_drip_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=73
@@ -1791,7 +1791,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:water_drip_particle");
     }
 
-    /** Registry: Particle minecraft:water_evaporation_actor_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:water_evaporation_actor_emitter. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=72
@@ -1801,7 +1801,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:water_evaporation_actor_emitter");
     }
 
-    /** Registry: Particle minecraft:water_evaporation_bucket_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:water_evaporation_bucket_emitter. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=71
@@ -1811,7 +1811,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:water_evaporation_bucket_emitter");
     }
 
-    /** Registry: Particle minecraft:water_evaporation_manual. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:water_evaporation_manual. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=70
@@ -1821,7 +1821,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:water_evaporation_manual");
     }
 
-    /** Registry: Particle minecraft:water_splash_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:water_splash_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=69
@@ -1831,7 +1831,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:water_splash_particle");
     }
 
-    /** Registry: Particle minecraft:water_splash_particle_manual. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:water_splash_particle_manual. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=68
@@ -1841,7 +1841,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:water_splash_particle_manual");
     }
 
-    /** Registry: Particle minecraft:water_wake_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:water_wake_particle. Particle ID for PARTICLE. */
     //% subcategory="Water Bubbles and Ice"
     //% group="Registry"
     //% weight=67
@@ -1851,7 +1851,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:water_wake_particle");
     }
 
-    /** Registry: Particle minecraft:wax_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:wax_particle. Particle ID for PARTICLE. */
     //% subcategory="Block Dust and Debris"
     //% group="Registry"
     //% weight=66
@@ -1861,7 +1861,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:wax_particle");
     }
 
-    /** Registry: Particle minecraft:weaving_ambient. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:weaving_ambient. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=65
@@ -1871,7 +1871,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:weaving_ambient");
     }
 
-    /** Registry: Particle minecraft:weaving_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:weaving_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=64
@@ -1881,7 +1881,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:weaving_emitter");
     }
 
-    /** Registry: Particle minecraft:white_smoke_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:white_smoke_particle. Particle ID for PARTICLE. */
     //% subcategory="Fire Smoke and Heat"
     //% group="Registry"
     //% weight=63
@@ -1891,7 +1891,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:white_smoke_particle");
     }
 
-    /** Registry: Particle minecraft:wind_charged_ambient. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:wind_charged_ambient. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=62
@@ -1901,7 +1901,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:wind_charged_ambient");
     }
 
-    /** Registry: Particle minecraft:wind_charged_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:wind_charged_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=61
@@ -1911,7 +1911,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:wind_charged_emitter");
     }
 
-    /** Registry: Particle minecraft:wind_explosion_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:wind_explosion_emitter. Particle ID for PARTICLE. */
     //% subcategory="Combat and Explosions"
     //% group="Registry"
     //% weight=60
@@ -1921,7 +1921,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:wind_explosion_emitter");
     }
 
-    /** Registry: Particle minecraft:witchspell_emitter. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:witchspell_emitter. Particle ID for PARTICLE. */
     //% subcategory="Magic and Status Effects"
     //% group="Registry"
     //% weight=59
@@ -1931,7 +1931,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:witchspell_emitter");
     }
 
-    /** Registry: Particle minecraft:wither_boss_invulnerable. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:wither_boss_invulnerable. Particle ID for PARTICLE. */
     //% subcategory="Creature Particles"
     //% group="Registry"
     //% weight=58
@@ -1941,7 +1941,7 @@ namespace MCFunctionParticleLibrary {
         return MCFunctionFields.particle("minecraft:wither_boss_invulnerable");
     }
 
-    /** Registry: Particle minecraft:yellow_poplar_leaves_particle. Particle ID for PARTICLE. Check Education version support. */
+    /** Registry: Particle minecraft:yellow_poplar_leaves_particle. Particle ID for PARTICLE. */
     //% subcategory="Nature and Growth"
     //% group="Registry"
     //% weight=57

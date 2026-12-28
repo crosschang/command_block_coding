@@ -11,7 +11,7 @@
 //% subcategories='["Farm Animals","Pets and Wildlife","Aquatic Creatures","Aquatic Monsters","Friendly and Utility Entities","Undead Monsters","Raid and Village Monsters","Nether and End Creatures","Other Monsters","Bosses and Warden","Players Villagers and NPCs","Vehicles and Transport","Projectiles and Effects","Education and Utility Objects","Other Entities","Shared Entities"]'
 namespace MCFunctionFamilyLibrary {
 
-    /** Registry: Entity family actor. Value for the family selector filter. Listed entities (1): minecraft:cushion. Check Education version support. */
+    /** Registry: Entity family actor. Value for the family selector filter. Listed entities (1): minecraft:cushion. */
     //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=90
@@ -21,7 +21,7 @@ namespace MCFunctionFamilyLibrary {
         return "actor";
     }
 
-    /** Registry: Entity family adult_piglin. Value for the family selector filter. Listed entities (1): minecraft:piglin_brute. Check Education version support. */
+    /** Registry: Entity family adult_piglin. Value for the family selector filter. Listed entities (1): minecraft:piglin_brute. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=89
@@ -31,7 +31,7 @@ namespace MCFunctionFamilyLibrary {
         return "adult_piglin";
     }
 
-    /** Registry: Entity family allay. Value for the family selector filter. Listed entities (1): minecraft:allay. Check Education version support. */
+    /** Registry: Entity family allay. Value for the family selector filter. Listed entities (1): minecraft:allay. */
     //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=88
@@ -41,7 +41,7 @@ namespace MCFunctionFamilyLibrary {
         return "allay";
     }
 
-    /** Registry: Entity family animal. Value for the family selector filter. Listed entities (2): minecraft:goat, minecraft:sulfur_cube. Check Education version support. */
+    /** Registry: Entity family animal. Value for the family selector filter. Listed entities (2): minecraft:goat, minecraft:sulfur_cube. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=87
@@ -51,7 +51,7 @@ namespace MCFunctionFamilyLibrary {
         return "animal";
     }
 
-    /** Registry: Entity family aquatic. Value for the family selector filter. Listed entities (14): minecraft:axolotl, minecraft:cod, minecraft:dolphin …. Check Education version support. */
+    /** Registry: Entity family aquatic. Value for the family selector filter. Listed entities (14): minecraft:axolotl, minecraft:cod, minecraft:dolphin …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=86
@@ -61,7 +61,7 @@ namespace MCFunctionFamilyLibrary {
         return "aquatic";
     }
 
-    /** Registry: Entity family armadillo. Value for the family selector filter. Listed entities (1): minecraft:armadillo. Check Education version support. */
+    /** Registry: Entity family armadillo. Value for the family selector filter. Listed entities (1): minecraft:armadillo. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=85
@@ -71,7 +71,7 @@ namespace MCFunctionFamilyLibrary {
         return "armadillo";
     }
 
-    /** Registry: Entity family armor_stand. Value for the family selector filter. Listed entities (1): minecraft:armor_stand. Check Education version support. */
+    /** Registry: Entity family armor_stand. Value for the family selector filter. Listed entities (1): minecraft:armor_stand. */
     //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=84
@@ -81,7 +81,7 @@ namespace MCFunctionFamilyLibrary {
         return "armor_stand";
     }
 
-    /** Registry: Entity family armorer. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family armorer. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=83
@@ -91,7 +91,7 @@ namespace MCFunctionFamilyLibrary {
         return "armorer";
     }
 
-    /** Registry: Entity family arrow. Value for the family selector filter. Listed entities (1): minecraft:arrow. Check Education version support. */
+    /** Registry: Entity family arrow. Value for the family selector filter. Listed entities (1): minecraft:arrow. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=82
@@ -101,7 +101,7 @@ namespace MCFunctionFamilyLibrary {
         return "arrow";
     }
 
-    /** Registry: Entity family arthropod. Value for the family selector filter. Listed entities (5): minecraft:bee, minecraft:cave_spider, minecraft:endermite …. Check Education version support. */
+    /** Registry: Entity family arthropod. Value for the family selector filter. Listed entities (5): minecraft:bee, minecraft:cave_spider, minecraft:endermite …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=81
@@ -111,7 +111,7 @@ namespace MCFunctionFamilyLibrary {
         return "arthropod";
     }
 
-    /** Registry: Entity family artisan. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. Check Education version support. */
+    /** Registry: Entity family artisan. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=80
@@ -121,7 +121,7 @@ namespace MCFunctionFamilyLibrary {
         return "artisan";
     }
 
-    /** Registry: Entity family axolotl. Value for the family selector filter. Listed entities (1): minecraft:axolotl. Check Education version support. */
+    /** Registry: Entity family axolotl. Value for the family selector filter. Listed entities (1): minecraft:axolotl. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=79
@@ -131,7 +131,7 @@ namespace MCFunctionFamilyLibrary {
         return "axolotl";
     }
 
-    /** Registry: Entity family baby_piglin. Value for the family selector filter. Listed entities (1): minecraft:piglin. Check Education version support. */
+    /** Registry: Entity family baby_piglin. Value for the family selector filter. Listed entities (1): minecraft:piglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=78
@@ -141,7 +141,7 @@ namespace MCFunctionFamilyLibrary {
         return "baby_piglin";
     }
 
-    /** Registry: Entity family baby_turtle. Value for the family selector filter. Listed entities (1): minecraft:turtle. Check Education version support. */
+    /** Registry: Entity family baby_turtle. Value for the family selector filter. Listed entities (1): minecraft:turtle. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=77
@@ -151,7 +151,7 @@ namespace MCFunctionFamilyLibrary {
         return "baby_turtle";
     }
 
-    /** Registry: Entity family baby_undead. Value for the family selector filter. Listed entities (6): minecraft:drowned, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    /** Registry: Entity family baby_undead. Value for the family selector filter. Listed entities (6): minecraft:drowned, minecraft:frostbite, minecraft:husk …. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=76
@@ -161,7 +161,7 @@ namespace MCFunctionFamilyLibrary {
         return "baby_undead";
     }
 
-    /** Registry: Entity family baby_zombie_pigman. Value for the family selector filter. Listed entities (1): minecraft:zombie_pigman. Check Education version support. */
+    /** Registry: Entity family baby_zombie_pigman. Value for the family selector filter. Listed entities (1): minecraft:zombie_pigman. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=75
@@ -171,7 +171,7 @@ namespace MCFunctionFamilyLibrary {
         return "baby_zombie_pigman";
     }
 
-    /** Registry: Entity family bat. Value for the family selector filter. Listed entities (1): minecraft:bat. Check Education version support. */
+    /** Registry: Entity family bat. Value for the family selector filter. Listed entities (1): minecraft:bat. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
@@ -181,7 +181,7 @@ namespace MCFunctionFamilyLibrary {
         return "bat";
     }
 
-    /** Registry: Entity family bee. Value for the family selector filter. Listed entities (1): minecraft:bee. Check Education version support. */
+    /** Registry: Entity family bee. Value for the family selector filter. Listed entities (1): minecraft:bee. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=73
@@ -191,7 +191,7 @@ namespace MCFunctionFamilyLibrary {
         return "bee";
     }
 
-    /** Registry: Entity family blacksmith. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. Check Education version support. */
+    /** Registry: Entity family blacksmith. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=72
@@ -201,7 +201,7 @@ namespace MCFunctionFamilyLibrary {
         return "blacksmith";
     }
 
-    /** Registry: Entity family blaze. Value for the family selector filter. Listed entities (1): minecraft:blaze. Check Education version support. */
+    /** Registry: Entity family blaze. Value for the family selector filter. Listed entities (1): minecraft:blaze. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=71
@@ -211,7 +211,7 @@ namespace MCFunctionFamilyLibrary {
         return "blaze";
     }
 
-    /** Registry: Entity family boat. Value for the family selector filter. Listed entities (2): minecraft:boat, minecraft:chest_boat. Check Education version support. */
+    /** Registry: Entity family boat. Value for the family selector filter. Listed entities (2): minecraft:boat, minecraft:chest_boat. */
     //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=70
@@ -221,7 +221,7 @@ namespace MCFunctionFamilyLibrary {
         return "boat";
     }
 
-    /** Registry: Entity family bogged. Value for the family selector filter. Listed entities (1): minecraft:bogged. Check Education version support. */
+    /** Registry: Entity family bogged. Value for the family selector filter. Listed entities (1): minecraft:bogged. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=69
@@ -231,7 +231,7 @@ namespace MCFunctionFamilyLibrary {
         return "bogged";
     }
 
-    /** Registry: Entity family breeze. Value for the family selector filter. Listed entities (1): minecraft:breeze. Check Education version support. */
+    /** Registry: Entity family breeze. Value for the family selector filter. Listed entities (1): minecraft:breeze. */
     //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=68
@@ -241,7 +241,7 @@ namespace MCFunctionFamilyLibrary {
         return "breeze";
     }
 
-    /** Registry: Entity family breeze_wind_charge_projectile. Value for the family selector filter. Listed entities (1): minecraft:breeze_wind_charge_projectile. Check Education version support. */
+    /** Registry: Entity family breeze_wind_charge_projectile. Value for the family selector filter. Listed entities (1): minecraft:breeze_wind_charge_projectile. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=67
@@ -251,7 +251,7 @@ namespace MCFunctionFamilyLibrary {
         return "breeze_wind_charge_projectile";
     }
 
-    /** Registry: Entity family butcher. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family butcher. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=66
@@ -261,7 +261,7 @@ namespace MCFunctionFamilyLibrary {
         return "butcher";
     }
 
-    /** Registry: Entity family camel. Value for the family selector filter. Listed entities (1): minecraft:camel. Check Education version support. */
+    /** Registry: Entity family camel. Value for the family selector filter. Listed entities (1): minecraft:camel. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=65
@@ -271,7 +271,7 @@ namespace MCFunctionFamilyLibrary {
         return "camel";
     }
 
-    /** Registry: Entity family camel_husk. Value for the family selector filter. Listed entities (1): minecraft:camel_husk. Check Education version support. */
+    /** Registry: Entity family camel_husk. Value for the family selector filter. Listed entities (1): minecraft:camel_husk. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=64
@@ -281,7 +281,7 @@ namespace MCFunctionFamilyLibrary {
         return "camel_husk";
     }
 
-    /** Registry: Entity family cartographer. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family cartographer. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=63
@@ -291,7 +291,7 @@ namespace MCFunctionFamilyLibrary {
         return "cartographer";
     }
 
-    /** Registry: Entity family cat. Value for the family selector filter. Listed entities (1): minecraft:cat. Check Education version support. */
+    /** Registry: Entity family cat. Value for the family selector filter. Listed entities (1): minecraft:cat. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=62
@@ -301,7 +301,7 @@ namespace MCFunctionFamilyLibrary {
         return "cat";
     }
 
-    /** Registry: Entity family cavespider. Value for the family selector filter. Listed entities (1): minecraft:cave_spider. Check Education version support. */
+    /** Registry: Entity family cavespider. Value for the family selector filter. Listed entities (1): minecraft:cave_spider. */
     //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=61
@@ -311,7 +311,7 @@ namespace MCFunctionFamilyLibrary {
         return "cavespider";
     }
 
-    /** Registry: Entity family chicken. Value for the family selector filter. Listed entities (1): minecraft:chicken. Check Education version support. */
+    /** Registry: Entity family chicken. Value for the family selector filter. Listed entities (1): minecraft:chicken. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=60
@@ -321,7 +321,7 @@ namespace MCFunctionFamilyLibrary {
         return "chicken";
     }
 
-    /** Registry: Entity family cleric. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family cleric. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=59
@@ -331,7 +331,7 @@ namespace MCFunctionFamilyLibrary {
         return "cleric";
     }
 
-    /** Registry: Entity family cod. Value for the family selector filter. Listed entities (1): minecraft:cod. Check Education version support. */
+    /** Registry: Entity family cod. Value for the family selector filter. Listed entities (1): minecraft:cod. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=58
@@ -341,7 +341,7 @@ namespace MCFunctionFamilyLibrary {
         return "cod";
     }
 
-    /** Registry: Entity family copper_golem. Value for the family selector filter. Listed entities (1): minecraft:copper_golem. Check Education version support. */
+    /** Registry: Entity family copper_golem. Value for the family selector filter. Listed entities (1): minecraft:copper_golem. */
     //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=57
@@ -351,7 +351,7 @@ namespace MCFunctionFamilyLibrary {
         return "copper_golem";
     }
 
-    /** Registry: Entity family cow. Value for the family selector filter. Listed entities (1): minecraft:cow. Check Education version support. */
+    /** Registry: Entity family cow. Value for the family selector filter. Listed entities (1): minecraft:cow. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=56
@@ -361,7 +361,7 @@ namespace MCFunctionFamilyLibrary {
         return "cow";
     }
 
-    /** Registry: Entity family creaking. Value for the family selector filter. Listed entities (1): minecraft:creaking. Check Education version support. */
+    /** Registry: Entity family creaking. Value for the family selector filter. Listed entities (1): minecraft:creaking. */
     //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=55
@@ -371,7 +371,7 @@ namespace MCFunctionFamilyLibrary {
         return "creaking";
     }
 
-    /** Registry: Entity family creeper. Value for the family selector filter. Listed entities (1): minecraft:creeper. Check Education version support. */
+    /** Registry: Entity family creeper. Value for the family selector filter. Listed entities (1): minecraft:creeper. */
     //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=54
@@ -381,7 +381,7 @@ namespace MCFunctionFamilyLibrary {
         return "creeper";
     }
 
-    /** Registry: Entity family cushion. Value for the family selector filter. Listed entities (1): minecraft:cushion. Check Education version support. */
+    /** Registry: Entity family cushion. Value for the family selector filter. Listed entities (1): minecraft:cushion. */
     //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=53
@@ -391,7 +391,7 @@ namespace MCFunctionFamilyLibrary {
         return "cushion";
     }
 
-    /** Registry: Entity family dolphin. Value for the family selector filter. Listed entities (1): minecraft:dolphin. Check Education version support. */
+    /** Registry: Entity family dolphin. Value for the family selector filter. Listed entities (1): minecraft:dolphin. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=52
@@ -401,7 +401,7 @@ namespace MCFunctionFamilyLibrary {
         return "dolphin";
     }
 
-    /** Registry: Entity family donkey. Value for the family selector filter. Listed entities (1): minecraft:donkey. Check Education version support. */
+    /** Registry: Entity family donkey. Value for the family selector filter. Listed entities (1): minecraft:donkey. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=51
@@ -411,7 +411,7 @@ namespace MCFunctionFamilyLibrary {
         return "donkey";
     }
 
-    /** Registry: Entity family dragon. Value for the family selector filter. Listed entities (1): minecraft:ender_dragon. Check Education version support. */
+    /** Registry: Entity family dragon. Value for the family selector filter. Listed entities (1): minecraft:ender_dragon. */
     //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=90
@@ -421,7 +421,7 @@ namespace MCFunctionFamilyLibrary {
         return "dragon";
     }
 
-    /** Registry: Entity family dragon_fireball. Value for the family selector filter. Listed entities (1): minecraft:dragon_fireball. Check Education version support. */
+    /** Registry: Entity family dragon_fireball. Value for the family selector filter. Listed entities (1): minecraft:dragon_fireball. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=89
@@ -431,7 +431,7 @@ namespace MCFunctionFamilyLibrary {
         return "dragon_fireball";
     }
 
-    /** Registry: Entity family drowned. Value for the family selector filter. Listed entities (1): minecraft:drowned. Check Education version support. */
+    /** Registry: Entity family drowned. Value for the family selector filter. Listed entities (1): minecraft:drowned. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=88
@@ -441,7 +441,7 @@ namespace MCFunctionFamilyLibrary {
         return "drowned";
     }
 
-    /** Registry: Entity family egg. Value for the family selector filter. Listed entities (1): minecraft:egg. Check Education version support. */
+    /** Registry: Entity family egg. Value for the family selector filter. Listed entities (1): minecraft:egg. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=87
@@ -451,7 +451,7 @@ namespace MCFunctionFamilyLibrary {
         return "egg";
     }
 
-    /** Registry: Entity family ender_pearl. Value for the family selector filter. Listed entities (1): minecraft:ender_pearl. Check Education version support. */
+    /** Registry: Entity family ender_pearl. Value for the family selector filter. Listed entities (1): minecraft:ender_pearl. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=86
@@ -461,7 +461,7 @@ namespace MCFunctionFamilyLibrary {
         return "ender_pearl";
     }
 
-    /** Registry: Entity family enderman. Value for the family selector filter. Listed entities (1): minecraft:enderman. Check Education version support. */
+    /** Registry: Entity family enderman. Value for the family selector filter. Listed entities (1): minecraft:enderman. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=85
@@ -471,7 +471,7 @@ namespace MCFunctionFamilyLibrary {
         return "enderman";
     }
 
-    /** Registry: Entity family endermite. Value for the family selector filter. Listed entities (1): minecraft:endermite. Check Education version support. */
+    /** Registry: Entity family endermite. Value for the family selector filter. Listed entities (1): minecraft:endermite. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=84
@@ -481,7 +481,7 @@ namespace MCFunctionFamilyLibrary {
         return "endermite";
     }
 
-    /** Registry: Entity family evocation_illager. Value for the family selector filter. Listed entities (1): minecraft:evocation_illager. Check Education version support. */
+    /** Registry: Entity family evocation_illager. Value for the family selector filter. Listed entities (1): minecraft:evocation_illager. */
     //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=83
@@ -491,7 +491,7 @@ namespace MCFunctionFamilyLibrary {
         return "evocation_illager";
     }
 
-    /** Registry: Entity family farmer. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family farmer. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=82
@@ -501,7 +501,7 @@ namespace MCFunctionFamilyLibrary {
         return "farmer";
     }
 
-    /** Registry: Entity family fireball. Value for the family selector filter. Listed entities (1): minecraft:fireball. Check Education version support. */
+    /** Registry: Entity family fireball. Value for the family selector filter. Listed entities (1): minecraft:fireball. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=81
@@ -511,7 +511,7 @@ namespace MCFunctionFamilyLibrary {
         return "fireball";
     }
 
-    /** Registry: Entity family fireworks_rocket. Value for the family selector filter. Listed entities (1): minecraft:fireworks_rocket. Check Education version support. */
+    /** Registry: Entity family fireworks_rocket. Value for the family selector filter. Listed entities (1): minecraft:fireworks_rocket. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=80
@@ -521,7 +521,7 @@ namespace MCFunctionFamilyLibrary {
         return "fireworks_rocket";
     }
 
-    /** Registry: Entity family fish. Value for the family selector filter. Listed entities (4): minecraft:cod, minecraft:pufferfish, minecraft:salmon …. Check Education version support. */
+    /** Registry: Entity family fish. Value for the family selector filter. Listed entities (4): minecraft:cod, minecraft:pufferfish, minecraft:salmon …. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=79
@@ -531,7 +531,7 @@ namespace MCFunctionFamilyLibrary {
         return "fish";
     }
 
-    /** Registry: Entity family fisherman. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family fisherman. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=78
@@ -541,7 +541,7 @@ namespace MCFunctionFamilyLibrary {
         return "fisherman";
     }
 
-    /** Registry: Entity family fishing_hook. Value for the family selector filter. Listed entities (1): minecraft:fishing_hook. Check Education version support. */
+    /** Registry: Entity family fishing_hook. Value for the family selector filter. Listed entities (1): minecraft:fishing_hook. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=77
@@ -551,7 +551,7 @@ namespace MCFunctionFamilyLibrary {
         return "fishing_hook";
     }
 
-    /** Registry: Entity family fletcher. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family fletcher. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=76
@@ -561,7 +561,7 @@ namespace MCFunctionFamilyLibrary {
         return "fletcher";
     }
 
-    /** Registry: Entity family fox. Value for the family selector filter. Listed entities (1): minecraft:fox. Check Education version support. */
+    /** Registry: Entity family fox. Value for the family selector filter. Listed entities (1): minecraft:fox. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
@@ -571,7 +571,7 @@ namespace MCFunctionFamilyLibrary {
         return "fox";
     }
 
-    /** Registry: Entity family frog. Value for the family selector filter. Listed entities (1): minecraft:frog. Check Education version support. */
+    /** Registry: Entity family frog. Value for the family selector filter. Listed entities (1): minecraft:frog. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=74
@@ -581,7 +581,7 @@ namespace MCFunctionFamilyLibrary {
         return "frog";
     }
 
-    /** Registry: Entity family frostbite. Value for the family selector filter. Listed entities (1): minecraft:frostbite. Check Education version support. */
+    /** Registry: Entity family frostbite. Value for the family selector filter. Listed entities (1): minecraft:frostbite. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=73
@@ -591,7 +591,7 @@ namespace MCFunctionFamilyLibrary {
         return "frostbite";
     }
 
-    /** Registry: Entity family ghast. Value for the family selector filter. Listed entities (1): minecraft:ghast. Check Education version support. */
+    /** Registry: Entity family ghast. Value for the family selector filter. Listed entities (1): minecraft:ghast. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=72
@@ -601,7 +601,7 @@ namespace MCFunctionFamilyLibrary {
         return "ghast";
     }
 
-    /** Registry: Entity family goat. Value for the family selector filter. Listed entities (1): minecraft:goat. Check Education version support. */
+    /** Registry: Entity family goat. Value for the family selector filter. Listed entities (1): minecraft:goat. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=71
@@ -611,7 +611,7 @@ namespace MCFunctionFamilyLibrary {
         return "goat";
     }
 
-    /** Registry: Entity family guardian. Value for the family selector filter. Listed entities (1): minecraft:guardian. Check Education version support. */
+    /** Registry: Entity family guardian. Value for the family selector filter. Listed entities (1): minecraft:guardian. */
     //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=70
@@ -621,7 +621,7 @@ namespace MCFunctionFamilyLibrary {
         return "guardian";
     }
 
-    /** Registry: Entity family guardian_elder. Value for the family selector filter. Listed entities (1): minecraft:elder_guardian. Check Education version support. */
+    /** Registry: Entity family guardian_elder. Value for the family selector filter. Listed entities (1): minecraft:elder_guardian. */
     //% subcategory="Aquatic Monsters"
     //% group="Registry"
     //% weight=69
@@ -631,7 +631,7 @@ namespace MCFunctionFamilyLibrary {
         return "guardian_elder";
     }
 
-    /** Registry: Entity family happy_ghast. Value for the family selector filter. Listed entities (1): minecraft:happy_ghast. Check Education version support. */
+    /** Registry: Entity family happy_ghast. Value for the family selector filter. Listed entities (1): minecraft:happy_ghast. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=68
@@ -641,7 +641,7 @@ namespace MCFunctionFamilyLibrary {
         return "happy_ghast";
     }
 
-    /** Registry: Entity family hoglin. Value for the family selector filter. Listed entities (1): minecraft:hoglin. Check Education version support. */
+    /** Registry: Entity family hoglin. Value for the family selector filter. Listed entities (1): minecraft:hoglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=67
@@ -651,7 +651,7 @@ namespace MCFunctionFamilyLibrary {
         return "hoglin";
     }
 
-    /** Registry: Entity family hoglin_adult. Value for the family selector filter. Listed entities (1): minecraft:hoglin. Check Education version support. */
+    /** Registry: Entity family hoglin_adult. Value for the family selector filter. Listed entities (1): minecraft:hoglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=66
@@ -661,7 +661,7 @@ namespace MCFunctionFamilyLibrary {
         return "hoglin_adult";
     }
 
-    /** Registry: Entity family hoglin_baby. Value for the family selector filter. Listed entities (1): minecraft:hoglin. Check Education version support. */
+    /** Registry: Entity family hoglin_baby. Value for the family selector filter. Listed entities (1): minecraft:hoglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=65
@@ -671,7 +671,7 @@ namespace MCFunctionFamilyLibrary {
         return "hoglin_baby";
     }
 
-    /** Registry: Entity family hoglin_huntable. Value for the family selector filter. Listed entities (1): minecraft:hoglin. Check Education version support. */
+    /** Registry: Entity family hoglin_huntable. Value for the family selector filter. Listed entities (1): minecraft:hoglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=64
@@ -681,7 +681,7 @@ namespace MCFunctionFamilyLibrary {
         return "hoglin_huntable";
     }
 
-    /** Registry: Entity family horse. Value for the family selector filter. Listed entities (1): minecraft:horse. Check Education version support. */
+    /** Registry: Entity family horse. Value for the family selector filter. Listed entities (1): minecraft:horse. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=63
@@ -691,7 +691,7 @@ namespace MCFunctionFamilyLibrary {
         return "horse";
     }
 
-    /** Registry: Entity family husk. Value for the family selector filter. Listed entities (1): minecraft:husk. Check Education version support. */
+    /** Registry: Entity family husk. Value for the family selector filter. Listed entities (1): minecraft:husk. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=62
@@ -701,7 +701,7 @@ namespace MCFunctionFamilyLibrary {
         return "husk";
     }
 
-    /** Registry: Entity family husk_rider. Value for the family selector filter. Listed entities (1): minecraft:husk. Check Education version support. */
+    /** Registry: Entity family husk_rider. Value for the family selector filter. Listed entities (1): minecraft:husk. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=61
@@ -711,7 +711,7 @@ namespace MCFunctionFamilyLibrary {
         return "husk_rider";
     }
 
-    /** Registry: Entity family ice_ball. Value for the family selector filter. Listed entities (1): minecraft:ice_ball. Check Education version support. */
+    /** Registry: Entity family ice_ball. Value for the family selector filter. Listed entities (1): minecraft:ice_ball. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=60
@@ -721,7 +721,7 @@ namespace MCFunctionFamilyLibrary {
         return "ice_ball";
     }
 
-    /** Registry: Entity family illager. Value for the family selector filter. Listed entities (3): minecraft:evocation_illager, minecraft:pillager, minecraft:vindicator. Check Education version support. */
+    /** Registry: Entity family illager. Value for the family selector filter. Listed entities (3): minecraft:evocation_illager, minecraft:pillager, minecraft:vindicator. */
     //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=59
@@ -731,7 +731,7 @@ namespace MCFunctionFamilyLibrary {
         return "illager";
     }
 
-    /** Registry: Entity family inanimate. Value for the family selector filter. Listed entities (12): minecraft:armor_stand, minecraft:boat, minecraft:chest_boat …. Check Education version support. */
+    /** Registry: Entity family inanimate. Value for the family selector filter. Listed entities (12): minecraft:armor_stand, minecraft:boat, minecraft:chest_boat …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=58
@@ -741,7 +741,7 @@ namespace MCFunctionFamilyLibrary {
         return "inanimate";
     }
 
-    /** Registry: Entity family irongolem. Value for the family selector filter. Listed entities (1): minecraft:iron_golem. Check Education version support. */
+    /** Registry: Entity family irongolem. Value for the family selector filter. Listed entities (1): minecraft:iron_golem. */
     //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=57
@@ -751,7 +751,7 @@ namespace MCFunctionFamilyLibrary {
         return "irongolem";
     }
 
-    /** Registry: Entity family leatherworker. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family leatherworker. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=56
@@ -761,7 +761,7 @@ namespace MCFunctionFamilyLibrary {
         return "leatherworker";
     }
 
-    /** Registry: Entity family librarian. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family librarian. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=55
@@ -771,7 +771,7 @@ namespace MCFunctionFamilyLibrary {
         return "librarian";
     }
 
-    /** Registry: Entity family lightning. Value for the family selector filter. Listed entities (1): minecraft:lightning_bolt. Check Education version support. */
+    /** Registry: Entity family lightning. Value for the family selector filter. Listed entities (1): minecraft:lightning_bolt. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=54
@@ -781,7 +781,7 @@ namespace MCFunctionFamilyLibrary {
         return "lightning";
     }
 
-    /** Registry: Entity family lingering_potion. Value for the family selector filter. Listed entities (1): minecraft:lingering_potion. Check Education version support. */
+    /** Registry: Entity family lingering_potion. Value for the family selector filter. Listed entities (1): minecraft:lingering_potion. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=53
@@ -791,7 +791,7 @@ namespace MCFunctionFamilyLibrary {
         return "lingering_potion";
     }
 
-    /** Registry: Entity family llama. Value for the family selector filter. Listed entities (2): minecraft:llama, minecraft:trader_llama. Check Education version support. */
+    /** Registry: Entity family llama. Value for the family selector filter. Listed entities (2): minecraft:llama, minecraft:trader_llama. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=52
@@ -801,7 +801,7 @@ namespace MCFunctionFamilyLibrary {
         return "llama";
     }
 
-    /** Registry: Entity family llama_spit. Value for the family selector filter. Listed entities (1): minecraft:llama_spit. Check Education version support. */
+    /** Registry: Entity family llama_spit. Value for the family selector filter. Listed entities (1): minecraft:llama_spit. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=51
@@ -811,7 +811,7 @@ namespace MCFunctionFamilyLibrary {
         return "llama_spit";
     }
 
-    /** Registry: Entity family magmacube. Value for the family selector filter. Listed entities (1): minecraft:magma_cube. Check Education version support. */
+    /** Registry: Entity family magmacube. Value for the family selector filter. Listed entities (1): minecraft:magma_cube. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=90
@@ -821,7 +821,7 @@ namespace MCFunctionFamilyLibrary {
         return "magmacube";
     }
 
-    /** Registry: Entity family minecart. Value for the family selector filter. Listed entities (5): minecraft:chest_minecart, minecraft:command_block_minecart, minecraft:hopper_minecart …. Check Education version support. */
+    /** Registry: Entity family minecart. Value for the family selector filter. Listed entities (5): minecraft:chest_minecart, minecraft:command_block_minecart, minecraft:hopper_minecart …. */
     //% subcategory="Vehicles and Transport"
     //% group="Registry"
     //% weight=89
@@ -831,7 +831,7 @@ namespace MCFunctionFamilyLibrary {
         return "minecart";
     }
 
-    /** Registry: Entity family mob. Value for the family selector filter. Listed entities (88): minecraft:allay, minecraft:armadillo, minecraft:armor_stand …. Check Education version support. */
+    /** Registry: Entity family mob. Value for the family selector filter. Listed entities (88): minecraft:allay, minecraft:armadillo, minecraft:armor_stand …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=88
@@ -841,7 +841,7 @@ namespace MCFunctionFamilyLibrary {
         return "mob";
     }
 
-    /** Registry: Entity family monster. Value for the family selector filter. Listed entities (40): minecraft:blaze, minecraft:bogged, minecraft:breeze …. Check Education version support. */
+    /** Registry: Entity family monster. Value for the family selector filter. Listed entities (40): minecraft:blaze, minecraft:bogged, minecraft:breeze …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=87
@@ -851,7 +851,7 @@ namespace MCFunctionFamilyLibrary {
         return "monster";
     }
 
-    /** Registry: Entity family mule. Value for the family selector filter. Listed entities (1): minecraft:mule. Check Education version support. */
+    /** Registry: Entity family mule. Value for the family selector filter. Listed entities (1): minecraft:mule. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=86
@@ -861,7 +861,7 @@ namespace MCFunctionFamilyLibrary {
         return "mule";
     }
 
-    /** Registry: Entity family mushroomcow. Value for the family selector filter. Listed entities (1): minecraft:mooshroom. Check Education version support. */
+    /** Registry: Entity family mushroomcow. Value for the family selector filter. Listed entities (1): minecraft:mooshroom. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=85
@@ -871,7 +871,7 @@ namespace MCFunctionFamilyLibrary {
         return "mushroomcow";
     }
 
-    /** Registry: Entity family nautilus. Value for the family selector filter. Listed entities (1): minecraft:nautilus. Check Education version support. */
+    /** Registry: Entity family nautilus. Value for the family selector filter. Listed entities (1): minecraft:nautilus. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=84
@@ -881,7 +881,7 @@ namespace MCFunctionFamilyLibrary {
         return "nautilus";
     }
 
-    /** Registry: Entity family nitwit. Value for the family selector filter. Listed entities (2): minecraft:villager_v2, minecraft:zombie_villager_v2. Check Education version support. */
+    /** Registry: Entity family nitwit. Value for the family selector filter. Listed entities (2): minecraft:villager_v2, minecraft:zombie_villager_v2. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=83
@@ -891,7 +891,7 @@ namespace MCFunctionFamilyLibrary {
         return "nitwit";
     }
 
-    /** Registry: Entity family npc. Value for the family selector filter. Listed entities (1): minecraft:npc. Check Education version support. */
+    /** Registry: Entity family npc. Value for the family selector filter. Listed entities (1): minecraft:npc. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=82
@@ -901,7 +901,7 @@ namespace MCFunctionFamilyLibrary {
         return "npc";
     }
 
-    /** Registry: Entity family ocelot. Value for the family selector filter. Listed entities (1): minecraft:ocelot. Check Education version support. */
+    /** Registry: Entity family ocelot. Value for the family selector filter. Listed entities (1): minecraft:ocelot. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=81
@@ -911,7 +911,7 @@ namespace MCFunctionFamilyLibrary {
         return "ocelot";
     }
 
-    /** Registry: Entity family pacified. Value for the family selector filter. Listed entities (1): minecraft:bee. Check Education version support. */
+    /** Registry: Entity family pacified. Value for the family selector filter. Listed entities (1): minecraft:bee. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=80
@@ -921,7 +921,7 @@ namespace MCFunctionFamilyLibrary {
         return "pacified";
     }
 
-    /** Registry: Entity family panda. Value for the family selector filter. Listed entities (1): minecraft:panda. Check Education version support. */
+    /** Registry: Entity family panda. Value for the family selector filter. Listed entities (1): minecraft:panda. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=79
@@ -931,7 +931,7 @@ namespace MCFunctionFamilyLibrary {
         return "panda";
     }
 
-    /** Registry: Entity family panda_aggressive. Value for the family selector filter. Listed entities (1): minecraft:panda. Check Education version support. */
+    /** Registry: Entity family panda_aggressive. Value for the family selector filter. Listed entities (1): minecraft:panda. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=78
@@ -941,7 +941,7 @@ namespace MCFunctionFamilyLibrary {
         return "panda_aggressive";
     }
 
-    /** Registry: Entity family parched. Value for the family selector filter. Listed entities (1): minecraft:parched. Check Education version support. */
+    /** Registry: Entity family parched. Value for the family selector filter. Listed entities (1): minecraft:parched. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=77
@@ -951,7 +951,7 @@ namespace MCFunctionFamilyLibrary {
         return "parched";
     }
 
-    /** Registry: Entity family parrot_tame. Value for the family selector filter. Listed entities (1): minecraft:parrot. Check Education version support. */
+    /** Registry: Entity family parrot_tame. Value for the family selector filter. Listed entities (1): minecraft:parrot. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=76
@@ -961,7 +961,7 @@ namespace MCFunctionFamilyLibrary {
         return "parrot_tame";
     }
 
-    /** Registry: Entity family parrot_wild. Value for the family selector filter. Listed entities (1): minecraft:parrot. Check Education version support. */
+    /** Registry: Entity family parrot_wild. Value for the family selector filter. Listed entities (1): minecraft:parrot. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=75
@@ -971,7 +971,7 @@ namespace MCFunctionFamilyLibrary {
         return "parrot_wild";
     }
 
-    /** Registry: Entity family peasant. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. Check Education version support. */
+    /** Registry: Entity family peasant. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=74
@@ -981,7 +981,7 @@ namespace MCFunctionFamilyLibrary {
         return "peasant";
     }
 
-    /** Registry: Entity family phantom. Value for the family selector filter. Listed entities (1): minecraft:phantom. Check Education version support. */
+    /** Registry: Entity family phantom. Value for the family selector filter. Listed entities (1): minecraft:phantom. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=73
@@ -991,7 +991,7 @@ namespace MCFunctionFamilyLibrary {
         return "phantom";
     }
 
-    /** Registry: Entity family pig. Value for the family selector filter. Listed entities (1): minecraft:pig. Check Education version support. */
+    /** Registry: Entity family pig. Value for the family selector filter. Listed entities (1): minecraft:pig. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=72
@@ -1001,7 +1001,7 @@ namespace MCFunctionFamilyLibrary {
         return "pig";
     }
 
-    /** Registry: Entity family piglin. Value for the family selector filter. Listed entities (2): minecraft:piglin, minecraft:piglin_brute. Check Education version support. */
+    /** Registry: Entity family piglin. Value for the family selector filter. Listed entities (2): minecraft:piglin, minecraft:piglin_brute. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=71
@@ -1011,7 +1011,7 @@ namespace MCFunctionFamilyLibrary {
         return "piglin";
     }
 
-    /** Registry: Entity family piglin_brute. Value for the family selector filter. Listed entities (1): minecraft:piglin_brute. Check Education version support. */
+    /** Registry: Entity family piglin_brute. Value for the family selector filter. Listed entities (1): minecraft:piglin_brute. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=70
@@ -1021,7 +1021,7 @@ namespace MCFunctionFamilyLibrary {
         return "piglin_brute";
     }
 
-    /** Registry: Entity family piglin_hunter. Value for the family selector filter. Listed entities (1): minecraft:piglin. Check Education version support. */
+    /** Registry: Entity family piglin_hunter. Value for the family selector filter. Listed entities (1): minecraft:piglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=69
@@ -1031,7 +1031,7 @@ namespace MCFunctionFamilyLibrary {
         return "piglin_hunter";
     }
 
-    /** Registry: Entity family pillager. Value for the family selector filter. Listed entities (1): minecraft:pillager. Check Education version support. */
+    /** Registry: Entity family pillager. Value for the family selector filter. Listed entities (1): minecraft:pillager. */
     //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=68
@@ -1041,7 +1041,7 @@ namespace MCFunctionFamilyLibrary {
         return "pillager";
     }
 
-    /** Registry: Entity family player. Value for the family selector filter. Listed entities (1): minecraft:player. Check Education version support. */
+    /** Registry: Entity family player. Value for the family selector filter. Listed entities (1): minecraft:player. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=67
@@ -1051,7 +1051,7 @@ namespace MCFunctionFamilyLibrary {
         return "player";
     }
 
-    /** Registry: Entity family polarbear. Value for the family selector filter. Listed entities (1): minecraft:polar_bear. Check Education version support. */
+    /** Registry: Entity family polarbear. Value for the family selector filter. Listed entities (1): minecraft:polar_bear. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=66
@@ -1061,7 +1061,7 @@ namespace MCFunctionFamilyLibrary {
         return "polarbear";
     }
 
-    /** Registry: Entity family priest. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. Check Education version support. */
+    /** Registry: Entity family priest. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=65
@@ -1071,7 +1071,7 @@ namespace MCFunctionFamilyLibrary {
         return "priest";
     }
 
-    /** Registry: Entity family projectile. Value for the family selector filter. Listed entities (20): minecraft:arrow, minecraft:breeze_wind_charge_projectile, minecraft:dragon_fireball …. Check Education version support. */
+    /** Registry: Entity family projectile. Value for the family selector filter. Listed entities (20): minecraft:arrow, minecraft:breeze_wind_charge_projectile, minecraft:dragon_fireball …. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=64
@@ -1081,7 +1081,7 @@ namespace MCFunctionFamilyLibrary {
         return "projectile";
     }
 
-    /** Registry: Entity family pufferfish. Value for the family selector filter. Listed entities (1): minecraft:pufferfish. Check Education version support. */
+    /** Registry: Entity family pufferfish. Value for the family selector filter. Listed entities (1): minecraft:pufferfish. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=63
@@ -1091,7 +1091,7 @@ namespace MCFunctionFamilyLibrary {
         return "pufferfish";
     }
 
-    /** Registry: Entity family rabbit. Value for the family selector filter. Listed entities (1): minecraft:rabbit. Check Education version support. */
+    /** Registry: Entity family rabbit. Value for the family selector filter. Listed entities (1): minecraft:rabbit. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=62
@@ -1101,7 +1101,7 @@ namespace MCFunctionFamilyLibrary {
         return "rabbit";
     }
 
-    /** Registry: Entity family ravager. Value for the family selector filter. Listed entities (1): minecraft:ravager. Check Education version support. */
+    /** Registry: Entity family ravager. Value for the family selector filter. Listed entities (1): minecraft:ravager. */
     //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=61
@@ -1111,7 +1111,7 @@ namespace MCFunctionFamilyLibrary {
         return "ravager";
     }
 
-    /** Registry: Entity family salmon. Value for the family selector filter. Listed entities (1): minecraft:salmon. Check Education version support. */
+    /** Registry: Entity family salmon. Value for the family selector filter. Listed entities (1): minecraft:salmon. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=60
@@ -1121,7 +1121,7 @@ namespace MCFunctionFamilyLibrary {
         return "salmon";
     }
 
-    /** Registry: Entity family sheep. Value for the family selector filter. Listed entities (1): minecraft:sheep. Check Education version support. */
+    /** Registry: Entity family sheep. Value for the family selector filter. Listed entities (1): minecraft:sheep. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=59
@@ -1131,7 +1131,7 @@ namespace MCFunctionFamilyLibrary {
         return "sheep";
     }
 
-    /** Registry: Entity family shepherd. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family shepherd. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=58
@@ -1141,7 +1141,7 @@ namespace MCFunctionFamilyLibrary {
         return "shepherd";
     }
 
-    /** Registry: Entity family shulker. Value for the family selector filter. Listed entities (1): minecraft:shulker. Check Education version support. */
+    /** Registry: Entity family shulker. Value for the family selector filter. Listed entities (1): minecraft:shulker. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=57
@@ -1151,7 +1151,7 @@ namespace MCFunctionFamilyLibrary {
         return "shulker";
     }
 
-    /** Registry: Entity family shulker_bullet. Value for the family selector filter. Listed entities (1): minecraft:shulker_bullet. Check Education version support. */
+    /** Registry: Entity family shulker_bullet. Value for the family selector filter. Listed entities (1): minecraft:shulker_bullet. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=56
@@ -1161,7 +1161,7 @@ namespace MCFunctionFamilyLibrary {
         return "shulker_bullet";
     }
 
-    /** Registry: Entity family silverfish. Value for the family selector filter. Listed entities (1): minecraft:silverfish. Check Education version support. */
+    /** Registry: Entity family silverfish. Value for the family selector filter. Listed entities (1): minecraft:silverfish. */
     //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=55
@@ -1171,7 +1171,7 @@ namespace MCFunctionFamilyLibrary {
         return "silverfish";
     }
 
-    /** Registry: Entity family skeleton. Value for the family selector filter. Listed entities (6): minecraft:bogged, minecraft:parched, minecraft:skeleton …. Check Education version support. */
+    /** Registry: Entity family skeleton. Value for the family selector filter. Listed entities (6): minecraft:bogged, minecraft:parched, minecraft:skeleton …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=54
@@ -1181,7 +1181,7 @@ namespace MCFunctionFamilyLibrary {
         return "skeleton";
     }
 
-    /** Registry: Entity family skeletonhorse. Value for the family selector filter. Listed entities (1): minecraft:skeleton_horse. Check Education version support. */
+    /** Registry: Entity family skeletonhorse. Value for the family selector filter. Listed entities (1): minecraft:skeleton_horse. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=53
@@ -1191,7 +1191,7 @@ namespace MCFunctionFamilyLibrary {
         return "skeletonhorse";
     }
 
-    /** Registry: Entity family slime. Value for the family selector filter. Listed entities (1): minecraft:slime. Check Education version support. */
+    /** Registry: Entity family slime. Value for the family selector filter. Listed entities (1): minecraft:slime. */
     //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=52
@@ -1201,7 +1201,7 @@ namespace MCFunctionFamilyLibrary {
         return "slime";
     }
 
-    /** Registry: Entity family small_fireball. Value for the family selector filter. Listed entities (1): minecraft:small_fireball. Check Education version support. */
+    /** Registry: Entity family small_fireball. Value for the family selector filter. Listed entities (1): minecraft:small_fireball. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=51
@@ -1211,7 +1211,7 @@ namespace MCFunctionFamilyLibrary {
         return "small_fireball";
     }
 
-    /** Registry: Entity family sniffer. Value for the family selector filter. Listed entities (1): minecraft:sniffer. Check Education version support. */
+    /** Registry: Entity family sniffer. Value for the family selector filter. Listed entities (1): minecraft:sniffer. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=90
@@ -1221,7 +1221,7 @@ namespace MCFunctionFamilyLibrary {
         return "sniffer";
     }
 
-    /** Registry: Entity family snowball. Value for the family selector filter. Listed entities (1): minecraft:snowball. Check Education version support. */
+    /** Registry: Entity family snowball. Value for the family selector filter. Listed entities (1): minecraft:snowball. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=89
@@ -1231,7 +1231,7 @@ namespace MCFunctionFamilyLibrary {
         return "snowball";
     }
 
-    /** Registry: Entity family snowgolem. Value for the family selector filter. Listed entities (1): minecraft:snow_golem. Check Education version support. */
+    /** Registry: Entity family snowgolem. Value for the family selector filter. Listed entities (1): minecraft:snow_golem. */
     //% subcategory="Friendly and Utility Entities"
     //% group="Registry"
     //% weight=88
@@ -1241,7 +1241,7 @@ namespace MCFunctionFamilyLibrary {
         return "snowgolem";
     }
 
-    /** Registry: Entity family spider. Value for the family selector filter. Listed entities (1): minecraft:spider. Check Education version support. */
+    /** Registry: Entity family spider. Value for the family selector filter. Listed entities (1): minecraft:spider. */
     //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=87
@@ -1251,7 +1251,7 @@ namespace MCFunctionFamilyLibrary {
         return "spider";
     }
 
-    /** Registry: Entity family splash_potion. Value for the family selector filter. Listed entities (1): minecraft:splash_potion. Check Education version support. */
+    /** Registry: Entity family splash_potion. Value for the family selector filter. Listed entities (1): minecraft:splash_potion. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=86
@@ -1261,7 +1261,7 @@ namespace MCFunctionFamilyLibrary {
         return "splash_potion";
     }
 
-    /** Registry: Entity family squid. Value for the family selector filter. Listed entities (2): minecraft:glow_squid, minecraft:squid. Check Education version support. */
+    /** Registry: Entity family squid. Value for the family selector filter. Listed entities (2): minecraft:glow_squid, minecraft:squid. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=85
@@ -1271,7 +1271,7 @@ namespace MCFunctionFamilyLibrary {
         return "squid";
     }
 
-    /** Registry: Entity family stone_mason. Value for the family selector filter. Listed entities (2): minecraft:villager_v2, minecraft:zombie_villager_v2. Check Education version support. */
+    /** Registry: Entity family stone_mason. Value for the family selector filter. Listed entities (2): minecraft:villager_v2, minecraft:zombie_villager_v2. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=84
@@ -1281,7 +1281,7 @@ namespace MCFunctionFamilyLibrary {
         return "stone_mason";
     }
 
-    /** Registry: Entity family stray. Value for the family selector filter. Listed entities (1): minecraft:stray. Check Education version support. */
+    /** Registry: Entity family stray. Value for the family selector filter. Listed entities (1): minecraft:stray. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=83
@@ -1291,7 +1291,7 @@ namespace MCFunctionFamilyLibrary {
         return "stray";
     }
 
-    /** Registry: Entity family strider. Value for the family selector filter. Listed entities (1): minecraft:strider. Check Education version support. */
+    /** Registry: Entity family strider. Value for the family selector filter. Listed entities (1): minecraft:strider. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=82
@@ -1301,7 +1301,7 @@ namespace MCFunctionFamilyLibrary {
         return "strider";
     }
 
-    /** Registry: Entity family strider_adult. Value for the family selector filter. Listed entities (1): minecraft:strider. Check Education version support. */
+    /** Registry: Entity family strider_adult. Value for the family selector filter. Listed entities (1): minecraft:strider. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=81
@@ -1311,7 +1311,7 @@ namespace MCFunctionFamilyLibrary {
         return "strider_adult";
     }
 
-    /** Registry: Entity family strider_baby. Value for the family selector filter. Listed entities (1): minecraft:strider. Check Education version support. */
+    /** Registry: Entity family strider_baby. Value for the family selector filter. Listed entities (1): minecraft:strider. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=80
@@ -1321,7 +1321,7 @@ namespace MCFunctionFamilyLibrary {
         return "strider_baby";
     }
 
-    /** Registry: Entity family sulfur_cube. Value for the family selector filter. Listed entities (1): minecraft:sulfur_cube. Check Education version support. */
+    /** Registry: Entity family sulfur_cube. Value for the family selector filter. Listed entities (1): minecraft:sulfur_cube. */
     //% subcategory="Other Monsters"
     //% group="Registry"
     //% weight=79
@@ -1331,7 +1331,7 @@ namespace MCFunctionFamilyLibrary {
         return "sulfur_cube";
     }
 
-    /** Registry: Entity family tadpole. Value for the family selector filter. Listed entities (1): minecraft:tadpole. Check Education version support. */
+    /** Registry: Entity family tadpole. Value for the family selector filter. Listed entities (1): minecraft:tadpole. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=78
@@ -1341,7 +1341,7 @@ namespace MCFunctionFamilyLibrary {
         return "tadpole";
     }
 
-    /** Registry: Entity family thrown_trident. Value for the family selector filter. Listed entities (1): minecraft:thrown_trident. Check Education version support. */
+    /** Registry: Entity family thrown_trident. Value for the family selector filter. Listed entities (1): minecraft:thrown_trident. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=77
@@ -1351,7 +1351,7 @@ namespace MCFunctionFamilyLibrary {
         return "thrown_trident";
     }
 
-    /** Registry: Entity family tnt. Value for the family selector filter. Listed entities (1): minecraft:tnt. Check Education version support. */
+    /** Registry: Entity family tnt. Value for the family selector filter. Listed entities (1): minecraft:tnt. */
     //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=76
@@ -1361,7 +1361,7 @@ namespace MCFunctionFamilyLibrary {
         return "tnt";
     }
 
-    /** Registry: Entity family toolsmith. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family toolsmith. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=75
@@ -1371,7 +1371,7 @@ namespace MCFunctionFamilyLibrary {
         return "toolsmith";
     }
 
-    /** Registry: Entity family trader_llama. Value for the family selector filter. Listed entities (1): minecraft:trader_llama. Check Education version support. */
+    /** Registry: Entity family trader_llama. Value for the family selector filter. Listed entities (1): minecraft:trader_llama. */
     //% subcategory="Farm Animals"
     //% group="Registry"
     //% weight=74
@@ -1381,7 +1381,7 @@ namespace MCFunctionFamilyLibrary {
         return "trader_llama";
     }
 
-    /** Registry: Entity family tripodcamera. Value for the family selector filter. Listed entities (1): minecraft:tripod_camera. Check Education version support. */
+    /** Registry: Entity family tripodcamera. Value for the family selector filter. Listed entities (1): minecraft:tripod_camera. */
     //% subcategory="Education and Utility Objects"
     //% group="Registry"
     //% weight=73
@@ -1391,7 +1391,7 @@ namespace MCFunctionFamilyLibrary {
         return "tripodcamera";
     }
 
-    /** Registry: Entity family tropicalfish. Value for the family selector filter. Listed entities (1): minecraft:tropicalfish. Check Education version support. */
+    /** Registry: Entity family tropicalfish. Value for the family selector filter. Listed entities (1): minecraft:tropicalfish. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=72
@@ -1401,7 +1401,7 @@ namespace MCFunctionFamilyLibrary {
         return "tropicalfish";
     }
 
-    /** Registry: Entity family turtle. Value for the family selector filter. Listed entities (1): minecraft:turtle. Check Education version support. */
+    /** Registry: Entity family turtle. Value for the family selector filter. Listed entities (1): minecraft:turtle. */
     //% subcategory="Aquatic Creatures"
     //% group="Registry"
     //% weight=71
@@ -1411,7 +1411,7 @@ namespace MCFunctionFamilyLibrary {
         return "turtle";
     }
 
-    /** Registry: Entity family undead. Value for the family selector filter. Listed entities (19): minecraft:bogged, minecraft:camel_husk, minecraft:drowned …. Check Education version support. */
+    /** Registry: Entity family undead. Value for the family selector filter. Listed entities (19): minecraft:bogged, minecraft:camel_husk, minecraft:drowned …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=70
@@ -1421,7 +1421,7 @@ namespace MCFunctionFamilyLibrary {
         return "undead";
     }
 
-    /** Registry: Entity family unskilled. Value for the family selector filter. Listed entities (2): minecraft:villager_v2, minecraft:zombie_villager_v2. Check Education version support. */
+    /** Registry: Entity family unskilled. Value for the family selector filter. Listed entities (2): minecraft:villager_v2, minecraft:zombie_villager_v2. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=69
@@ -1431,7 +1431,7 @@ namespace MCFunctionFamilyLibrary {
         return "unskilled";
     }
 
-    /** Registry: Entity family vex. Value for the family selector filter. Listed entities (1): minecraft:vex. Check Education version support. */
+    /** Registry: Entity family vex. Value for the family selector filter. Listed entities (1): minecraft:vex. */
     //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=68
@@ -1441,7 +1441,7 @@ namespace MCFunctionFamilyLibrary {
         return "vex";
     }
 
-    /** Registry: Entity family villager. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. Check Education version support. */
+    /** Registry: Entity family villager. Value for the family selector filter. Listed entities (2): minecraft:villager, minecraft:villager_v2. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=67
@@ -1451,7 +1451,7 @@ namespace MCFunctionFamilyLibrary {
         return "villager";
     }
 
-    /** Registry: Entity family vindicator. Value for the family selector filter. Listed entities (1): minecraft:vindicator. Check Education version support. */
+    /** Registry: Entity family vindicator. Value for the family selector filter. Listed entities (1): minecraft:vindicator. */
     //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=66
@@ -1461,7 +1461,7 @@ namespace MCFunctionFamilyLibrary {
         return "vindicator";
     }
 
-    /** Registry: Entity family wandering_trader. Value for the family selector filter. Listed entities (1): minecraft:wandering_trader. Check Education version support. */
+    /** Registry: Entity family wandering_trader. Value for the family selector filter. Listed entities (1): minecraft:wandering_trader. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=65
@@ -1471,7 +1471,7 @@ namespace MCFunctionFamilyLibrary {
         return "wandering_trader";
     }
 
-    /** Registry: Entity family wandering_trader_despawning. Value for the family selector filter. Listed entities (1): minecraft:wandering_trader. Check Education version support. */
+    /** Registry: Entity family wandering_trader_despawning. Value for the family selector filter. Listed entities (1): minecraft:wandering_trader. */
     //% subcategory="Players Villagers and NPCs"
     //% group="Registry"
     //% weight=64
@@ -1481,7 +1481,7 @@ namespace MCFunctionFamilyLibrary {
         return "wandering_trader_despawning";
     }
 
-    /** Registry: Entity family warden. Value for the family selector filter. Listed entities (1): minecraft:warden. Check Education version support. */
+    /** Registry: Entity family warden. Value for the family selector filter. Listed entities (1): minecraft:warden. */
     //% subcategory="Bosses and Warden"
     //% group="Registry"
     //% weight=63
@@ -1491,7 +1491,7 @@ namespace MCFunctionFamilyLibrary {
         return "warden";
     }
 
-    /** Registry: Entity family weaponsmith. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. Check Education version support. */
+    /** Registry: Entity family weaponsmith. Value for the family selector filter. Listed entities (4): minecraft:villager, minecraft:villager_v2, minecraft:zombie_villager …. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=62
@@ -1501,7 +1501,7 @@ namespace MCFunctionFamilyLibrary {
         return "weaponsmith";
     }
 
-    /** Registry: Entity family wind_charge. Value for the family selector filter. Listed entities (2): minecraft:breeze_wind_charge_projectile, minecraft:wind_charge_projectile. Check Education version support. */
+    /** Registry: Entity family wind_charge. Value for the family selector filter. Listed entities (2): minecraft:breeze_wind_charge_projectile, minecraft:wind_charge_projectile. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=61
@@ -1511,7 +1511,7 @@ namespace MCFunctionFamilyLibrary {
         return "wind_charge";
     }
 
-    /** Registry: Entity family wind_charge_projectile. Value for the family selector filter. Listed entities (2): minecraft:breeze_wind_charge_projectile, minecraft:wind_charge_projectile. Check Education version support. */
+    /** Registry: Entity family wind_charge_projectile. Value for the family selector filter. Listed entities (2): minecraft:breeze_wind_charge_projectile, minecraft:wind_charge_projectile. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=60
@@ -1521,7 +1521,7 @@ namespace MCFunctionFamilyLibrary {
         return "wind_charge_projectile";
     }
 
-    /** Registry: Entity family witch. Value for the family selector filter. Listed entities (1): minecraft:witch. Check Education version support. */
+    /** Registry: Entity family witch. Value for the family selector filter. Listed entities (1): minecraft:witch. */
     //% subcategory="Raid and Village Monsters"
     //% group="Registry"
     //% weight=59
@@ -1531,7 +1531,7 @@ namespace MCFunctionFamilyLibrary {
         return "witch";
     }
 
-    /** Registry: Entity family wither. Value for the family selector filter. Listed entities (2): minecraft:wither, minecraft:wither_skeleton. Check Education version support. */
+    /** Registry: Entity family wither. Value for the family selector filter. Listed entities (2): minecraft:wither, minecraft:wither_skeleton. */
     //% subcategory="Shared Entities"
     //% group="Registry"
     //% weight=58
@@ -1541,7 +1541,7 @@ namespace MCFunctionFamilyLibrary {
         return "wither";
     }
 
-    /** Registry: Entity family wither_skull. Value for the family selector filter. Listed entities (1): minecraft:wither_skull. Check Education version support. */
+    /** Registry: Entity family wither_skull. Value for the family selector filter. Listed entities (1): minecraft:wither_skull. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=57
@@ -1551,7 +1551,7 @@ namespace MCFunctionFamilyLibrary {
         return "wither_skull";
     }
 
-    /** Registry: Entity family wither_skull_dangerous. Value for the family selector filter. Listed entities (1): minecraft:wither_skull_dangerous. Check Education version support. */
+    /** Registry: Entity family wither_skull_dangerous. Value for the family selector filter. Listed entities (1): minecraft:wither_skull_dangerous. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=56
@@ -1561,7 +1561,7 @@ namespace MCFunctionFamilyLibrary {
         return "wither_skull_dangerous";
     }
 
-    /** Registry: Entity family wolf. Value for the family selector filter. Listed entities (1): minecraft:wolf. Check Education version support. */
+    /** Registry: Entity family wolf. Value for the family selector filter. Listed entities (1): minecraft:wolf. */
     //% subcategory="Pets and Wildlife"
     //% group="Registry"
     //% weight=55
@@ -1571,7 +1571,7 @@ namespace MCFunctionFamilyLibrary {
         return "wolf";
     }
 
-    /** Registry: Entity family xp_bottle. Value for the family selector filter. Listed entities (1): minecraft:xp_bottle. Check Education version support. */
+    /** Registry: Entity family xp_bottle. Value for the family selector filter. Listed entities (1): minecraft:xp_bottle. */
     //% subcategory="Projectiles and Effects"
     //% group="Registry"
     //% weight=54
@@ -1581,7 +1581,7 @@ namespace MCFunctionFamilyLibrary {
         return "xp_bottle";
     }
 
-    /** Registry: Entity family zoglin. Value for the family selector filter. Listed entities (1): minecraft:zoglin. Check Education version support. */
+    /** Registry: Entity family zoglin. Value for the family selector filter. Listed entities (1): minecraft:zoglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=53
@@ -1591,7 +1591,7 @@ namespace MCFunctionFamilyLibrary {
         return "zoglin";
     }
 
-    /** Registry: Entity family zoglin_adult. Value for the family selector filter. Listed entities (1): minecraft:zoglin. Check Education version support. */
+    /** Registry: Entity family zoglin_adult. Value for the family selector filter. Listed entities (1): minecraft:zoglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=52
@@ -1601,7 +1601,7 @@ namespace MCFunctionFamilyLibrary {
         return "zoglin_adult";
     }
 
-    /** Registry: Entity family zoglin_baby. Value for the family selector filter. Listed entities (1): minecraft:zoglin. Check Education version support. */
+    /** Registry: Entity family zoglin_baby. Value for the family selector filter. Listed entities (1): minecraft:zoglin. */
     //% subcategory="Nether and End Creatures"
     //% group="Registry"
     //% weight=51
@@ -1611,7 +1611,7 @@ namespace MCFunctionFamilyLibrary {
         return "zoglin_baby";
     }
 
-    /** Registry: Entity family zombie. Value for the family selector filter. Listed entities (6): minecraft:drowned, minecraft:frostbite, minecraft:husk …. Check Education version support. */
+    /** Registry: Entity family zombie. Value for the family selector filter. Listed entities (6): minecraft:drowned, minecraft:frostbite, minecraft:husk …. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=90
@@ -1621,7 +1621,7 @@ namespace MCFunctionFamilyLibrary {
         return "zombie";
     }
 
-    /** Registry: Entity family zombie_nautilus. Value for the family selector filter. Listed entities (1): minecraft:zombie_nautilus. Check Education version support. */
+    /** Registry: Entity family zombie_nautilus. Value for the family selector filter. Listed entities (1): minecraft:zombie_nautilus. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=89
@@ -1631,7 +1631,7 @@ namespace MCFunctionFamilyLibrary {
         return "zombie_nautilus";
     }
 
-    /** Registry: Entity family zombie_pigman. Value for the family selector filter. Listed entities (1): minecraft:zombie_pigman. Check Education version support. */
+    /** Registry: Entity family zombie_pigman. Value for the family selector filter. Listed entities (1): minecraft:zombie_pigman. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=88
@@ -1641,7 +1641,7 @@ namespace MCFunctionFamilyLibrary {
         return "zombie_pigman";
     }
 
-    /** Registry: Entity family zombie_rider. Value for the family selector filter. Listed entities (1): minecraft:zombie. Check Education version support. */
+    /** Registry: Entity family zombie_rider. Value for the family selector filter. Listed entities (1): minecraft:zombie. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=87
@@ -1651,7 +1651,7 @@ namespace MCFunctionFamilyLibrary {
         return "zombie_rider";
     }
 
-    /** Registry: Entity family zombie_villager. Value for the family selector filter. Listed entities (2): minecraft:zombie_villager, minecraft:zombie_villager_v2. Check Education version support. */
+    /** Registry: Entity family zombie_villager. Value for the family selector filter. Listed entities (2): minecraft:zombie_villager, minecraft:zombie_villager_v2. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=86
@@ -1661,7 +1661,7 @@ namespace MCFunctionFamilyLibrary {
         return "zombie_villager";
     }
 
-    /** Registry: Entity family zombiehorse. Value for the family selector filter. Listed entities (1): minecraft:zombie_horse. Check Education version support. */
+    /** Registry: Entity family zombiehorse. Value for the family selector filter. Listed entities (1): minecraft:zombie_horse. */
     //% subcategory="Undead Monsters"
     //% group="Registry"
     //% weight=85

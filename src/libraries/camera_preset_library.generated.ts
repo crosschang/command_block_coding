@@ -1,6 +1,6 @@
 /** AUTO-GENERATED reporters from registry/source/bedrock/camera_presets.json. */
 namespace MCFunctionCameraPresetLibrary {
-    /** Registry: Camera preset minecraft:first_person. Preset ID for CAMERA. Check Education version support. */
+    /** Registry: Camera preset minecraft:first_person. Preset ID for CAMERA. */
     //% subcategory="Camera Presets"
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Built-in" weight=98
@@ -9,7 +9,7 @@ namespace MCFunctionCameraPresetLibrary {
     export function firstPerson(): Command.CameraPresetValue {
         return new Command.CameraPresetValue("minecraft:first_person");
     }
-    /** Registry: Camera preset minecraft:third_person. Preset ID for CAMERA. Check Education version support. */
+    /** Registry: Camera preset minecraft:third_person. Preset ID for CAMERA. */
     //% subcategory="Camera Presets"
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Built-in" weight=97
@@ -18,7 +18,7 @@ namespace MCFunctionCameraPresetLibrary {
     export function thirdPerson(): Command.CameraPresetValue {
         return new Command.CameraPresetValue("minecraft:third_person");
     }
-    /** Registry: Camera preset minecraft:third_person_front. Preset ID for CAMERA. Check Education version support. */
+    /** Registry: Camera preset minecraft:third_person_front. Preset ID for CAMERA. */
     //% subcategory="Camera Presets"
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Built-in" weight=96
@@ -27,7 +27,7 @@ namespace MCFunctionCameraPresetLibrary {
     export function thirdPersonFront(): Command.CameraPresetValue {
         return new Command.CameraPresetValue("minecraft:third_person_front");
     }
-    /** Registry: Camera preset minecraft:free. Preset ID for CAMERA. Check Education version support. */
+    /** Registry: Camera preset minecraft:free. Preset ID for CAMERA. */
     //% subcategory="Camera Presets"
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Built-in" weight=95
@@ -36,7 +36,7 @@ namespace MCFunctionCameraPresetLibrary {
     export function free(): Command.CameraPresetValue {
         return new Command.CameraPresetValue("minecraft:free");
     }
-    /** Registry: Camera preset minecraft:fixed_boom. Preset ID for CAMERA. Check Education version support. */
+    /** Registry: Camera preset minecraft:fixed_boom. Preset ID for CAMERA. */
     //% subcategory="Camera Presets"
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Built-in" weight=94
@@ -45,7 +45,7 @@ namespace MCFunctionCameraPresetLibrary {
     export function fixedBoom(): Command.CameraPresetValue {
         return new Command.CameraPresetValue("minecraft:fixed_boom");
     }
-    /** Registry: Camera preset minecraft:follow_orbit. Preset ID for CAMERA. Check Education version support. */
+    /** Registry: Camera preset minecraft:follow_orbit. Preset ID for CAMERA. */
     //% subcategory="Camera Presets"
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Built-in" weight=93
@@ -54,7 +54,7 @@ namespace MCFunctionCameraPresetLibrary {
     export function followOrbit(): Command.CameraPresetValue {
         return new Command.CameraPresetValue("minecraft:follow_orbit");
     }
-    /** Registry: Camera preset minecraft:control_scheme_camera. Preset ID for CAMERA. Check Education version support. */
+    /** Registry: Camera preset minecraft:control_scheme_camera. Preset ID for CAMERA. */
     //% subcategory="Camera Presets"
     //% blockNamespace=MCFunctionFixedIdLibrary
     //% group="Built-in" weight=92

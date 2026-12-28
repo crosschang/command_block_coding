@@ -443,7 +443,7 @@ function Get-BlockStateHelpSuffix($State, $Usage, $CommandIds) {
         if ($Examples.Count -eq 3) { break }
     }
     $ExampleText = if ($Examples.Count -gt 0) { $Examples.ToArray() -join ', ' } else { 'none' }
-    return ('Bedrock Registry values: ' + (Get-BlockStateValueText $State) + '. Example block IDs (' + $Matching.Count + ' listed): ' + $ExampleText + '. Verify Education version support.')
+    return ('Bedrock Registry values: ' + (Get-BlockStateValueText $State) + '. Example block IDs (' + $Matching.Count + ' listed): ' + $ExampleText + '.')
 }
 
 function Generate-BlockStateRegistryLookup() {

@@ -14,9 +14,15 @@ const plan=planRegistryHelp({root});
 assert.equal(plan.changes.length,0,'stale generated help');
 const rows=new Map(plan.rows.map(r=>[r.key,r]));
 assert.equal(rows.size,plan.rows.length);
+const versionBoilerplate=[
+    /(?:Check|Verify) Education version support\./,
+    /Education 버전(?: 지원 여부를 확인하세요\.|별 지원 확인 필요\.)/,
+    /Education のバージョン(?:対応|別対応)を確認してください。/
+];
 const counts={};
 for(const row of rows.values()) {
     counts[row.kind]=(counts[row.kind]||0)+1;
+    for(const [i,help] of row.help.entries())assert(!versionBoilerplate[i].test(help),row.key+' redundant version notice');
     for(const [i,lang] of langs.entries()) {
         assert(row.help[i+1].match(i===0?/[가-힣]/:/[\u3040-\u30ff]/),lang+' '+row.key);
         if(!row.direct) assert(row.help[i+1].includes(row.id),row.key);
@@ -28,6 +34,8 @@ for(const [i,lang] of langs.entries()) {
     for(const row of rows.values())assert.equal(catalogs[i][row.key],row.help[i+1],row.key);
     const stateCount=Object.keys(catalogs[i]).filter(k=>/^MCFunctionBlockStateLibrary\.(?!custom)\w+$/.test(k)).length;
     assert(stateCount>=126,'missing pre-existing state help '+lang);
+    for(const [key,value] of Object.entries(catalogs[i]))if(/^MCFunctionBlockStateLibrary\./.test(key))
+        assert(!versionBoilerplate[i+1].test(value),lang+' '+key+' redundant version notice');
 }
 const find=(kind,id)=>plan.rows.find(r=>r.kind===kind&&r.id===id);
 assert.match(find('block','minecraft:oak_log').help[0],/pillar_axis=\w\|\w\|\w/);
@@ -43,6 +51,12 @@ for(const file of files('all')){
     const raw=read(file), decorated=decorate(file,stripHelp(raw),metadata(root,'all'));
     assert.equal(decorated.text,raw,file+' regeneration mismatch');
 }
+for(const file of ['src/libraries/block_state_library.ts','src/libraries/block_state_library.generated.ts']){
+    assert(!versionBoilerplate[0].test(read(file)),file+' redundant version notice');
+    assert.match(read(file),/Bedrock Registry values:/,file+' allowed-value help');
+    assert.match(read(file),/Example block IDs/,file+' state example help');
+}
+assert(!versionBoilerplate[0].test(read('tools/generate_registry.ps1')),'generator must not restore boilerplate');
 assert.equal(planRegistryHelp({root,scope:'core'}).changes.length,0);
 assert.equal(planRegistryHelp({root,scope:'b4'}).changes.length,0);
 
