@@ -683,3 +683,10 @@ COMMAND 하위 및 Registry 선택기 응답성과 스크롤/툴팁도 전후 �
   변환 회귀 검사 PASS. 기존 가져온 프로젝트의 편집기 내 연결·표시 및
   왕복, 실제 게임 명령 실행은 별도 QA. 상세 기록은
   `docs/MAKECODE_NATIVE_ID_CATALOG_KO.md`의 아이템 ID 통합 절 참조.
+
+## 16. v0.0.43 통합 UI·ID·현지화 QA 결과 연결 (2026-12-28)
+
+- [통합 QA 요청서·실게임 관찰 원장](CBX_V0_0_43_UI_ID_QA_KO.md): 실제 인게임 MakeCode에서 COMMAND 하위 13개, EXECUTE 형태·RUN 목록, DIALOGUE 통합, 일반 미리보기 3개·대화 미리보기 4개, 기타 ID 6개, 아이템 ID 상위 3개와 29개 언어 코드의 대표 관찰을 기록. 대부분 MIXED이며 전수 위치·연결·왕복·현지화 및 Tooltip/성능 측정은 미완료.
+- G01·G02·G03·G04·G05·G07의 대표 월드 결과는 해당 사례 범위에서 PASS. G06 실제 팝업 결과 미기록, [별도 LANG·DIALOGUE 한영일 QA 계획/모의 검증](CBX_V0_0_43_LANG_DIALOGUE_QA_KO.md) 참조.
+- 선행 공식 PXT/PowerShell 정적 검증 및 생성 검사: 커밋 [4315768](https://github.com/crosschang/command_block_coding/commit/43157686f51c58487b1e7da063afb8ae70e37161) 및 해당 회귀 기록 참조. 도움말 전수 실제 표시/스크롤/성능 또는 한영일 실제 편집기 검증으로 일반화하지 않는다.
+- 이전 백로그의 구현 상태·검증 기록을 보존한다. 이번에는 QA 문서만 갱신하며 pxt.json, 블록 소스·행동팩·릴리즈는 변경하지 않는다.

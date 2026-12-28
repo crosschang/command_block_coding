@@ -444,3 +444,9 @@ Item의 침대 16종은 `blockHidden=1`이며 실제 후보에서 제외된다. 
 후 통합 블록에 텍스트, 아이템 Registry, 블록 Registry, MakeCode 블록
 리포터를 각각 연결하여 표시·값·왕복 변환을 확인한다. 실제 GIVE/SETBLOCK
 실행 검증은 기존 CBX QA 월드에서 별도로 진행한다.
+
+## 2026-12-28 후속 QA 원장 연결
+
+- [v0.0.42 공통 변환 실게임 QA](CBX_V0_0_42_BLOCK_ITEM_CONVERSION_QA_KO.md): 초기 R01·R03 미응답, N03·W02 부분 관찰을 보존하고 별도 진단 이벤트로 네 건 모두 기능 PASS. 원래 이벤트 미응답 원인은 미확정. 기존 W03 상태 덮어쓰기 경고와 기본 OAK_SIGN/BANNER 상태 설치, EXECUTE RUN 대표 실행도 기록.
+- [v0.0.43 통합 UI·ID QA](CBX_V0_0_43_UI_ID_QA_KO.md): 통합 아이템 ID 및 지급용 선택기, G01 빵, G02 다이아몬드 블록 및 참나무 표지판, G03 침대 data 14 및 버섯 data 14, G04 모래/버섯 설치, G05 대표 EXECUTE RUN, G07 버섯 명시 data 13 우선 및 `NATIVE_ITEM_DATA_OVERRIDE` 관찰 PASS.
+- 실제 UI의 일부 대표 연결/왕복만 확인했고 1,235개 매핑 전체 또는 모든 명령 경로의 실게임 검증은 아니다. 전수 매핑 수치, 미확인 값 및 Bedrock/Education 구분은 그대로 보존한다. 과거 절의 당시 미검증 상태는 이 후속 원장과 함께 해석한다.
