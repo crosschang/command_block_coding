@@ -189,6 +189,28 @@ pwsh -NoProfile -File tools/generate_registry.ps1 -ExpectedVersion 16.0.0
 pwsh -NoProfile -File tools/generate_registry.ps1 -Check -ExpectedVersion 16.0.0
 ```
 
+### 7.2 직접 입력 명칭·도움말 정리 후 Core PowerShell 전체 재검증 (2026-12-28)
+
+- 검증 대상 커밋: `1dbc0bddd18acb79d8b07fc758c42f116fac5174`, PXT 0.0.42.
+- 환경: Linux x64 (Debian 13), 공식 Microsoft Debian PowerShell 7.6.11 패키지
+  SHA-256 일치, Node.js 24.24.0, Core 생성기 16.0.0.
+- 검사 관련 소스·입력 및 생성 파일·현지화·도구·manifest 56개 Git blob을
+  해당 커밋과 대조하여 모두 일치했다. 작업 저장소가 아닌 격리 복사본에서 수행했다.
+
+| 시험 | 판정 |
+| --- | --- |
+| 최초 전체 `-Check -ExpectedVersion 16.0.0` | PASS, 종료 코드 0, 검사 공간 파일 SHA-256 불변 |
+| Core 생성 TS 18개(라이브러리 13개, 조회 5개) 제거 후 실제 재생성 | PASS, 18개 모두 원본과 바이트 일치 |
+| KO/JA 빵·직접 이벤트·직접 스폰 이벤트의 라벨 및 도움말, 총 12개 항목 제거 후 복원 | PASS, 도움말 JSON 2개 바이트 일치, 라벨 JSON 2개 키/값 일치(키 순서만 변경) |
+| 단축된 이벤트 ID/스폰 이벤트 ID 명칭 및 반복 Education 지원 확인 문구 제거 유지 | PASS |
+| 재생성 이후 `-Check` 및 마지막 해시 검사 | PASS, 종료 코드 0, 검사 전후 파일 SHA-256 불변 |
+| Core 라벨/도움말 | PASS, 고정 ID 7,316개, 직접 입력 2개, 도움말 7,318개, 변경 0 |
+| 전체 Registry 라벨/도움말 동기화 검사 | PASS, 고정 ID 7,404개, 생성 직접 입력 2개, 도움말 8,128개, 변경 0 |
+| 블록 상태 모의 회귀 검사 | PASS, 126개 상태·716개 값·1,833개 관계·6개 명령 경로 |
+
+추가 소스 수정이나 버전 변경은 필요하지 않았다. 위 판정은 생성·정적/모의
+검증에 한정하며, 실제 MakeCode 사이트 및 인게임 QA는 아직 수행하지 않았다.
+
 ## 8. 인게임 QA 대기 항목
 
 사용자 확인 및 사용자 직접 버전 변경/릴리즈 후 기존 CBX QA 월드와 UsedThis
