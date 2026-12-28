@@ -60,11 +60,11 @@ for (const state of catalog) {
 function suffix(id, lang) {
     const {values, count, examples} = guidance.get(id);
     if (lang === 'ko') return 'Bedrock Registry 허용값: ' + values.replace('(integers)', '(정수)') +
-        '. 적용 예시(등록 블록 ' + count + '개): ' + (examples || '없음') + '. Education 버전별 지원 확인 필요.';
+        '. 적용 예시(등록 블록 ' + count + '개): ' + (examples || '없음') + '.';
     if (lang === 'ja') return 'Bedrock Registry の許容値: ' + values.replace('(integers)', '(整数)') +
-        '. 適用例（登録ブロック ' + count + ' 個）: ' + (examples || 'なし') + '. Education のバージョン別対応を確認してください。';
+        '. 適用例（登録ブロック ' + count + ' 個）: ' + (examples || 'なし') + '.';
     return 'Bedrock Registry values: ' + values + '. Example block IDs (' + count + ' listed): ' +
-        (examples || 'none') + '. Verify Education version support.';
+        (examples || 'none') + '.';
 }
 const names = new Map();
 const handPath = 'src/libraries/block_state_library.ts';

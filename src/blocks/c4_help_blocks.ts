@@ -59,11 +59,7 @@ namespace Command {
     //% action.shadow="mcfunction_title_show"
     //% inlineInputMode=external
     export function title(target: MCFunctionFields.TargetValue, action: TitleActionValue): void {
-        executeAudioCommand(MCFunctionBlocks.createTitleCommand(target ? target.target : undefined,
-            action ? action.action : <MCFunctionAST.TitleAction>-1,
-            action ? action.location : undefined, action ? action.text : undefined,
-            action ? action.fadeIn : undefined, action ? action.stay : undefined,
-            action ? action.fadeOut : undefined));
+        executeAudioCommand(MCFunctionBlocks.createTitleFromAction(target, action));
     }
 
     /** Sends a composed RawText message to selected players. */
@@ -73,11 +69,7 @@ namespace Command {
     //% block="TELLRAW player $target message $message"
     //% target.shadow="mcfunction_target_selector" message.shadow="mcresource_text_raw"
     export function tellRaw(target: MCFunctionFields.TargetValue, message: ResourceText.Value): void {
-        executeAudioCommand({
-            kind: MCFunctionAST.CommandKind.TellRaw,
-            target: target ? target.target : undefined,
-            message: rawCommandMessage(message)
-        } as MCFunctionAST.TellRawCommand);
+        executeAudioCommand(MCFunctionBlocks.createTellRawFromInput(target, message));
     }
 
     /** Displays a composed RawText screen message. Use the shared TITLE actions for clear, reset and timing. */
@@ -87,17 +79,7 @@ namespace Command {
     //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_titleraw_show"
     //% inlineInputMode=external
     export function titleRaw(target: MCFunctionFields.TargetValue, action: TitleActionValue): void {
-        let command: MCFunctionAST.TitleRawCommand = {
-            kind: MCFunctionAST.CommandKind.TitleRaw,
-            target: target ? target.target : undefined,
-            action: action ? action.action : <MCFunctionAST.TitleAction>-1,
-            location: action ? action.location : undefined,
-            message: action ? action.rawMessage : undefined,
-            fadeIn: action ? action.fadeIn : undefined,
-            stay: action ? action.stay : undefined,
-            fadeOut: action ? action.fadeOut : undefined
-        };
-        executeAudioCommand(command);
+        executeAudioCommand(MCFunctionBlocks.createTitleRawFromAction(target, action));
     }
 
     /** Creates a screen message using RawText, allowing translations and dynamic values. */
@@ -140,7 +122,7 @@ namespace Command {
     }
 
     function rawCommandMessage(message: ResourceText.Value): MCFunctionResource.TextValue {
-        return message && message.text ? MCFunctionResource.join(message.text, undefined) : undefined;
+        return MCFunctionBlocks.copyRawCommandMessage(message);
     }
 
     export class ReplaceItemHandlingValue {
@@ -165,10 +147,7 @@ namespace Command {
     }
     function replaceStack(id: string, count?: GiveCountValue, data?: GiveDataValue,
         components?: MCFunctionFields.ItemComponentsValue): MCFunctionAST.ItemStack {
-        let stack = MCFunctionAST.createItemStack(id,
-            count ? count.count : undefined, data ? data.data : undefined);
-        if (components) stack.components = components.components;
-        return stack;
+        return MCFunctionBlocks.createReplaceStack(id, count, data, components);
     }
     export class ReplaceItemDestinationValue {
         kind: MCFunctionAST.ReplaceItemDestination;
@@ -192,17 +171,7 @@ namespace Command {
     //% data.shadow="mcfunction_give_data" components.shadow="mcfunction_item_components"
     export function replaceItem(destination: ReplaceItemDestinationValue, item: string, handling?: ReplaceItemHandlingValue,
         count?: GiveCountValue, data?: GiveDataValue, components?: MCFunctionFields.ItemComponentsValue): void {
-        let command: MCFunctionAST.ReplaceItemCommand = {
-            kind: MCFunctionAST.CommandKind.ReplaceItem,
-            destination: destination ? destination.kind : <MCFunctionAST.ReplaceItemDestination>-1,
-            slotId: destination ? destination.slotId : undefined,
-            position: destination ? destination.position : undefined,
-            target: destination ? destination.target : undefined,
-            slot: destination ? destination.slot : undefined,
-            item: replaceStack(item, count, data, components),
-            handling: handling ? handling.handling : undefined
-        };
-        executeAudioCommand(command);
+        executeAudioCommand(MCFunctionBlocks.createReplaceItemFromInputs(destination, item, handling, count, data, components));
     }
 
     /** Specifies a block container position and slot index for item replacement. */

@@ -1693,6 +1693,32 @@ namespace MCFunctionCompiler {
         return appendSummonOptionalTail(result, command.spawnEvent, command.nameTag);
     }
 
+    // A selector's name is literal text, not a fragment of selector syntax.
+    // Preserve previously entered valid quoted tokens for existing projects.
+    function compileSelectorName(value: string): string {
+        if (value == undefined) return quoteCommandString("");
+        let simple = value.length > 0;
+        for (let i = 0; i < value.length; i++) {
+            let ch = value.charAt(i);
+            if ("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_.:-".indexOf(ch) < 0)
+                simple = false;
+        }
+        if (simple) return value;
+        if (value.length >= 2 && value.charAt(0) == "\"") {
+            let escaped = false;
+            for (let i = 1; i < value.length; i++) {
+                let ch = value.charAt(i);
+                if (escaped) { escaped = false; continue; }
+                if (ch == "\\") { escaped = true; continue; }
+                if (ch == "\"") {
+                    if (i == value.length - 1) return value;
+                    break;
+                }
+            }
+        }
+        return quoteCommandString(value);
+    }
+
     /** Compile a structured Selector AST into Bedrock/Education selector syntax. */
     export function compileSelector(selector: MCFunctionAST.Selector): string {
         let result = MCFunctionAST.selectorBaseToken(selector.base);
@@ -1716,7 +1742,7 @@ namespace MCFunctionCompiler {
             let filter = selector.filters[i];
             result = result + filter.key + "=";
             if (filter.inverted) result = result + "!";
-            result = result + filter.value;
+            result = result + (filter.key == "name" ? compileSelectorName(filter.value) : filter.value);
             hasPrevious = true;
         }
 

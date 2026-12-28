@@ -73,6 +73,20 @@ namespace MCFunctionValidator {
     export function validateSelector(selector: MCFunctionAST.Selector): ValidationIssue[] {
         let issues: ValidationIssue[] = [];
 
+        for (let i = 0; i < selector.filters.length; i++) {
+            let filter = selector.filters[i];
+            if (filter.key == "name" && (filter.value == undefined ||
+                filter.value.indexOf("\n") >= 0 || filter.value.indexOf("\r") >= 0 ||
+                filter.value.indexOf("\u0000") >= 0)) {
+                issues.push({
+                    level: ValidationLevel.Error, code: "SELECTOR_NAME_INVALID",
+                    message: "A selector name must be a single-line string.",
+                    messageKo: "선택자 이름은 한 줄의 문자열이어야 합니다.",
+                    messageJa: "セレクター名は1行の文字列で指定してください。"
+                });
+            }
+        }
+
         validateSingleFilter(selector, "x", "X", issues);
         validateSingleFilter(selector, "y", "Y", issues);
         validateSingleFilter(selector, "z", "Z", issues);

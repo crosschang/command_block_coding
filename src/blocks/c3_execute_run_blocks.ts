@@ -861,6 +861,55 @@ namespace MCFunctionExecuteRun {
             target ? target.selector : undefined, message, alias));
     }
 
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sends composed RawText to the target players. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Messages and Dialogue" weight=110
+    //% blockId=mcfunction_execute_run_group_tellraw
+    //% blockNamespace=Command
+    //% block="run TELLRAW player $target message $message"
+    //% target.shadow="mcfunction_target_selector" message.shadow="mcresource_text_raw"
+    export function tellRaw(target: MCFunctionFields.TargetValue, message: ResourceText.Value): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTellRawFromInput(target, message));
+    }
+
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Displays a title, subtitle or action-bar message, or changes the title settings. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Messages and Dialogue" weight=110
+    //% blockId=mcfunction_execute_run_group_title
+    //% blockNamespace=Command
+    //% block="run TITLE player $target action $action"
+    //% target.shadow="mcfunction_target_selector"
+    //% action.shadow="mcfunction_title_show"
+    //% inlineInputMode=external
+    export function title(target: MCFunctionFields.TargetValue, action: Command.TitleActionValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTitleFromAction(target, action));
+    }
+
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Displays composed RawText or changes title settings. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_titleraw group="RUN - Messages and Dialogue" weight=111
+    //% blockNamespace=Command
+    //% block="run TITLERAW player $target action $action"
+    //% target.shadow="mcfunction_target_selector" action.shadow="mcfunction_titleraw_show"
+    //% inlineInputMode=external
+    export function titleRaw(target: MCFunctionFields.TargetValue, action: Command.TitleActionValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTitleRawFromAction(target, action));
+    }
+
+    /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Replaces a block-container or entity-slot item with optional handling, count, data and components. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_replaceitem group="RUN - Inventory and Items" weight=111
+    //% blockNamespace=Command
+    //% block="run REPLACEITEM destination $destination item $item || existing item $handling | count $count | data $data | components $components"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% destination.shadow="mcfunction_replaceitem_destination_block" item.shadow="mcfunction_item_custom_id"
+    //% handling.shadow="mcfunction_replaceitem_destroy" count.shadow="mcfunction_give_count"
+    //% data.shadow="mcfunction_give_data" components.shadow="mcfunction_item_components"
+    export function replaceItem(destination: Command.ReplaceItemDestinationValue, item: string, handling?: Command.ReplaceItemHandlingValue,
+        count?: Command.GiveCountValue, data?: Command.GiveDataValue, components?: MCFunctionFields.ItemComponentsValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createReplaceItemFromInputs(destination, item, handling, count, data, components));
+    }
+
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets the world time to the selected time-of-day preset. */
     //% subcategory="EXECUTE"
     //% group="RUN - World and Environment" weight=110

@@ -1,0 +1,125 @@
+// Node >=24 smoke test of the actual adapters, compiler and validator.
+// No PXT typecheck, Blockly rendering, Script API or in-game execution.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const cp = require('node:child_process');
+const root = path.resolve(__dirname, '../..');
+const read = file => fs.readFileSync(path.join(root,file),'utf8');
+const manifest = JSON.parse(read('pxt.json'));
+const dependencies = manifest.files.filter(f => /^(src\/ast|commands)\/.+\.ts$/.test(f) ||
+    /^src\/project\/resource_(ast|codec)\.ts$/.test(f));
+function body(file, ns) {
+    const match=read(file).match(new RegExp('(?:^|\\n)namespace '+ns+'\\s*\\{([\\s\\S]*)\\}\\s*$'));
+    assert(match,file);
+    return match[1];
+}
+const ast=[],other=[];
+for(const file of dependencies) {
+    if(/(?:^|\n)namespace MCFunctionAST\s*\{/.test(read(file))) ast.push(body(file,'MCFunctionAST'));
+    else other.push(read(file));
+}
+const commands=['src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts'].map(f=>body(f,'Command'));
+const expected=['tellRaw','title','titleRaw','replaceItem'];
+const source=read('src/blocks/c3_execute_run_blocks.ts');
+const visible=[...(source+'\n'+read('src/blocks/c3_tag_list_run_blocks.ts')).matchAll(/((?:    \/\/%[^\n]*\n)+)    export function (\w+)/g)].filter(m=>m[1].includes('group="RUN - ')&&!m[1].includes('blockHidden=true')).map(m=>m[2]);
+assert.equal(visible.length,84);
+assert.equal(new Set(visible).size,84);
+for (const name of expected) {
+    const block=source.match(new RegExp('block="(run [^"]+)"[\\s\\S]*?export function '+name+'\\('));
+    // Anchor the annotation immediately before the intended definition.
+    const header=source.split('export function '+name+'(')[0].split('/**').at(-1);
+    const label=header.match(/block="([^"]+)"/)[1];
+    assert(block && label.startsWith('run '),name);
+    for(const locale of ['ko','ja']){
+        const labels=JSON.parse(read('_locales/'+locale+'/command_block_coding-strings.json'));
+        const docs=JSON.parse(read('_locales/'+locale+'/command_block_coding-jsdoc-strings.json'));
+        const key='MCFunctionExecuteRun.'+name;
+        assert.deepEqual(labels[key+'|block'].match(/\$\w+/g),label.match(/\$\w+/g),key);
+        assert(docs[key].length>20,key+' help');
+    }
+}
+const fixture=String.raw`
+import assert from "node:assert/strict";
+const A=MCFunctionAST,C=MCFunctionCompiler,V=MCFunctionValidator,R=MCFunctionResource;
+const sel=(base,filters=[])=>({base,filters,scores:[],hasItems:[]});
+const name=(value,inverted=false)=>sel(A.SelectorBase.AllEntities,[{key:"name",value,inverted}]);
+const cases=[
+ ["Alex",false,'@e[name=Alex]'],
+ ["CBX QA Initiator",false,'@e[name="CBX QA Initiator"]'],
+ ["CBX QA Initiator",true,'@e[name=!"CBX QA Initiator"]'],
+ ['"CBX QA Initiator"',false,'@e[name="CBX QA Initiator"]'],
+ ['A"B\\C',false,'@e[name="A\\"B\\\\C"]'],
+ ["학생 日本語",false,'@e[name="학생 日本語"]'],
+ ["a,b]",false,'@e[name="a,b]"]'],
+ ["!Alex",false,'@e[name="!Alex"]'],
+ ["",false,'@e[name=""]']
+];
+for(const [value,inverse,expected] of cases) {
+    const s=name(value,inverse),before=JSON.stringify(s);
+    assert.equal(C.compileSelector(s),expected);
+    assert.equal(JSON.stringify(s),before);
+    assert(!V.hasError(V.validateSelector(s)));
+}
+assert.equal(C.compileSelector(sel(A.SelectorBase.AllEntities,[{key:"tag",value:"qa_tag",inverted:true}])),"@e[tag=!qa_tag]");
+for(const invalid of ["a\nb","a\rb","a\u0000b",undefined])
+    assert(V.validateSelector(name(invalid)).some(i=>i.code==="SELECTOR_NAME_INVALID"&&i.level===V.ValidationLevel.Error));
+const t={target:{kind:A.PlayerTargetKind.Selector,selector:sel(A.SelectorBase.Self)}};
+const initiator={target:{kind:A.PlayerTargetKind.Selector,selector:sel(A.SelectorBase.Initiator)}};
+const message={text:R.raw({kind:R.TextPartKind.Translate,value:"cbx.test"})};
+const at=Command.TitleLocationChoice.Actionbar;
+const block=Command.replaceItemDestinationBlock({position:A.createAbsolutePosition(1,64,2)},0);
+const entity=Command.replaceItemDestinationEntity(t,A.SlotLocation.Hotbar,1);
+const components=A.createItemCommandComponents();components.keepOnDeath=true;
+const comp={components};
+const cases2=[
+ ["tellRaw",[t,message],'tellraw @s {"rawtext":[{"translate":"cbx.test"}]}'],
+ ["title",[t,Command.titleShow(at,"hello")],"title @s actionbar hello"],
+ ["title",[t,Command.titleClear()],"title @s clear"],
+ ["title",[t,Command.titleReset()],"title @s reset"],
+ ["title",[t,Command.titleTimes(1,2,3)],"title @s times 1 2 3"],
+ ["titleRaw",[t,Command.titleRawShow(at,message)],'titleraw @s actionbar {"rawtext":[{"translate":"cbx.test"}]}'],
+ ["titleRaw",[t,Command.titleClear()],"titleraw @s clear"],
+ ["titleRaw",[t,Command.titleReset()],"titleraw @s reset"],
+ ["titleRaw",[t,Command.titleTimes(1,2,3)],"titleraw @s times 1 2 3"],
+ ["replaceItem",[block,"minecraft:bread"],"replaceitem block 1 64 2 slot.container 0 minecraft:bread"],
+ ["replaceItem",[entity,"minecraft:bread",Command.replaceItemKeep(),{count:2},{data:0}],"replaceitem entity @s slot.hotbar 1 keep minecraft:bread 2 0"],
+ ["replaceItem",[entity,"minecraft:bread",undefined,undefined,{data:0}],"replaceitem entity @s slot.hotbar 1 minecraft:bread 1 0"],
+ ["replaceItem",[entity,"minecraft:bread",Command.replaceItemDestroy(),undefined,undefined,comp],'replaceitem entity @s slot.hotbar 1 destroy minecraft:bread 1 0 {"minecraft:keep_on_death":{}}']
+];
+for (const [key,args,expected] of cases2) {
+    const count=captured.length;
+    const value=MCFunctionExecuteRun[key](...args);
+    assert(value instanceof Command.ExecuteRunValue);
+    assert.equal(captured.length,count,"reporter must not execute");
+    Command[key](...args);
+    assert.deepEqual(value.command,captured.at(-1),key+" direct AST equality");
+    assert.equal(C.compileCommand(value.command),expected,key);
+    assert(!V.hasError(V.validateCommand(value.command)),key+" "+JSON.stringify(V.validateCommand(value.command)));
+    const nested=A.createExecuteCommand([{kind:A.ExecuteClauseKind.As,target:t.target}],value.command);
+    assert.equal(C.compileCommand(nested),"execute as @s run "+expected);
+}
+const whoMessage=MCFunctionExecuteRun.tellRaw(initiator,message).command;
+const line=C.compileCommand(whoMessage);
+assert.deepEqual(C.dialogueInitiatorBinding(whoMessage,line),{line,positions:[8]});
+const whoReplace=MCFunctionExecuteRun.replaceItem(Command.replaceItemDestinationEntity(initiator,A.SlotLocation.Hotbar,1),"minecraft:bread").command;
+const replaceLine=C.compileCommand(whoReplace);
+assert.deepEqual(C.dialogueInitiatorBinding(whoReplace,replaceLine),{line:replaceLine,positions:[19]});
+console.log("PASS selector name quoting / validation, 13 direct-vs-RUN AST and nested compiler cases, initiator positions");
+`;
+const temp=fs.mkdtempSync(path.join(os.tmpdir(),'cbx-run-name-'));
+try{
+    const file=path.join(temp,'fixture.ts');
+    const sourceText=[
+        'namespace MCFunctionAST {\n'+ast.join('\n')+'\n}', ...other,
+        read('src/registry/registry_lookup.generated.ts'),
+        'namespace MCFunctionMakeCodeNativePilot {\n'+['src/registry/makecode_native_pilot.generated.ts','src/registry/makecode_native_pilot.ts'].map(f=>body(f,'MCFunctionMakeCodeNativePilot')).join('\n')+'\n}',
+        read('src/compiler/compiler.ts'), read('src/validator/validator.ts'),
+        'const captured=[];\nnamespace Command {\nfunction executeAudioCommand(command){ captured.push(command); }\n'+commands.join('\n')+'\n}',
+        read('src/blocks/command_adapter.ts'),source,fixture
+    ].join('\n');
+    fs.writeFileSync(file,sourceText);
+    cp.execFileSync(process.execPath,['--experimental-transform-types',file],{stdio:'inherit'});
+} finally {fs.rmSync(temp,{recursive:true,force:true});}
+console.log('PASS 84 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');

@@ -149,6 +149,66 @@ namespace MCFunctionBlocks {
         return MCFunctionAST.createExecuteCommand(clauses, run);
     }
 
+    // Shared input adaptation for ordinary commands and typed RUN values.
+    export function copyRawCommandMessage(message: ResourceText.Value): MCFunctionResource.TextValue {
+        return message && message.text ? MCFunctionResource.join(message.text, undefined) : undefined;
+    }
+
+    export function createTitleFromAction(target: MCFunctionFields.TargetValue,
+        action: Command.TitleActionValue): MCFunctionAST.TitleCommand {
+        return createTitleCommand(target ? target.target : undefined,
+            action ? action.action : <MCFunctionAST.TitleAction>-1,
+            action ? action.location : undefined, action ? action.text : undefined,
+            action ? action.fadeIn : undefined, action ? action.stay : undefined,
+            action ? action.fadeOut : undefined);
+    }
+
+    export function createTellRawFromInput(target: MCFunctionFields.TargetValue,
+        message: ResourceText.Value): MCFunctionAST.TellRawCommand {
+        return {
+            kind: MCFunctionAST.CommandKind.TellRaw,
+            target: target ? target.target : undefined,
+            message: copyRawCommandMessage(message)
+        };
+    }
+
+    export function createTitleRawFromAction(target: MCFunctionFields.TargetValue,
+        action: Command.TitleActionValue): MCFunctionAST.TitleRawCommand {
+        return {
+            kind: MCFunctionAST.CommandKind.TitleRaw,
+            target: target ? target.target : undefined,
+            action: action ? action.action : <MCFunctionAST.TitleAction>-1,
+            location: action ? action.location : undefined,
+            message: action ? action.rawMessage : undefined,
+            fadeIn: action ? action.fadeIn : undefined,
+            stay: action ? action.stay : undefined,
+            fadeOut: action ? action.fadeOut : undefined
+        };
+    }
+
+    export function createReplaceStack(id: string, count?: Command.GiveCountValue,
+        data?: Command.GiveDataValue, components?: MCFunctionFields.ItemComponentsValue): MCFunctionAST.ItemStack {
+        let stack = MCFunctionAST.createItemStack(id,
+            count ? count.count : undefined, data ? data.data : undefined);
+        if (components) stack.components = components.components;
+        return stack;
+    }
+
+    export function createReplaceItemFromInputs(destination: Command.ReplaceItemDestinationValue,
+        item: string, handling?: Command.ReplaceItemHandlingValue, count?: Command.GiveCountValue,
+        data?: Command.GiveDataValue, components?: MCFunctionFields.ItemComponentsValue): MCFunctionAST.ReplaceItemCommand {
+        return {
+            kind: MCFunctionAST.CommandKind.ReplaceItem,
+            destination: destination ? destination.kind : <MCFunctionAST.ReplaceItemDestination>-1,
+            slotId: destination ? destination.slotId : undefined,
+            position: destination ? destination.position : undefined,
+            target: destination ? destination.target : undefined,
+            slot: destination ? destination.slot : undefined,
+            item: createReplaceStack(item, count, data, components),
+            handling: handling ? handling.handling : undefined
+        };
+    }
+
     // C4 command reporters use the same adapter boundary as the existing blocks.
     export function createTitleCommand(target: MCFunctionAST.PlayerTarget,
         action: MCFunctionAST.TitleAction, location?: MCFunctionAST.TitleLocation,
