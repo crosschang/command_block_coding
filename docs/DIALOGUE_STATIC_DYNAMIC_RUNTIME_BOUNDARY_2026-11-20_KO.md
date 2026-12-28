@@ -43,3 +43,11 @@
 - https://learn.microsoft.com/en-us/minecraft/creator/documents/npcdialoguedesigner?view=minecraft-bedrock-stable
 - https://learn.microsoft.com/en-us/minecraft/creator/reference/content/rawmessagejson?view=minecraft-bedrock-stable
 - https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server-ui/minecraft-server-ui?view=minecraft-bedrock-stable
+
+## 2026-12-28 후속 연구 연결
+
+[실제 NPC/라이브 폼 @initiator 처리·멀티플레이 연구 및 독립 QA 계획](NPC_DIALOGUE_INITIATOR_SCRIPT_API_MULTIPLAYER_RESEARCH_KO.md)을 참조한다.
+수신 플레이어와 NPC 실행 문맥, DIALOGUE/LANG 스냅샷 전달, 설치 장면 호출 및
+실제 팝업 결과의 검증을 각각 분리한다. Script API 후보의 임시 대상 결속과
+실게임 동시 접속 검증은 미완료 상태다. 정적 파일을 런타임에 자유롭게
+수정할 수 있다고 가정하지 않는다.

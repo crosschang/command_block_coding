@@ -98,3 +98,11 @@ execute if entity @s[tag=computer1] run tag @initiator add examination_1
 - https://learn.microsoft.com/en-us/minecraft/creator/documents/npcdialoguedesigner?view=minecraft-bedrock-stable
 - https://bugs.mojang.com/browse/MCPE-163092 (관련 아님)
 - https://bugs.mojang.com/browse/MCPE-229540 (관련 아님)
+
+## 2026-12-28 후속 연구 연결
+
+Script API의 native NPC initiator 이벤트 및 라이브 폼 수신자 식별을 활용하는
+[멀티플레이 연구·독립 QA 요청](NPC_DIALOGUE_INITIATOR_SCRIPT_API_MULTIPLAYER_RESEARCH_KO.md)을 추가했다.
+공식 API·현행 Extension·별도 행동팩 소스 감사와 기존 수신기의 모의 검증에
+근거한 후속 후보이며 Education 신규 실게임 재현 및 매핑 구현은 미완료다.
+위 과거 FAIL/조건형 미검증 및 RawText 제한을 그대로 보존한다.
