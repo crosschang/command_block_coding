@@ -20,12 +20,12 @@ for(const file of dependencies) {
     if(/(?:^|\n)namespace MCFunctionAST\s*\{/.test(read(file))) ast.push(body(file,'MCFunctionAST'));
     else other.push(read(file));
 }
-const commands=['src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts','src/blocks/session_command_blocks.ts','src/blocks/world_search_blocks.ts','src/blocks/area_schedule_blocks.ts'].map(f=>body(f,'Command'));
-const expected=['tellRaw','title','titleRaw','replaceItem','listPlayers','testFor','scheduleDelayAdd'];
+const commands=['src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts','src/blocks/session_command_blocks.ts','src/blocks/world_search_blocks.ts','src/blocks/area_schedule_blocks.ts','src/blocks/simple_command_blocks.ts'].map(f=>body(f,'Command'));
+const expected=['tellRaw','title','titleRaw','replaceItem','listPlayers','testFor','scheduleDelayAdd','inputPermissionQuery','weatherQuery'];
 const source=read('src/blocks/c3_execute_run_blocks.ts');
 const visible=[...(source+'\n'+read('src/blocks/c3_tag_list_run_blocks.ts')).matchAll(/((?:    \/\/%[^\n]*\n)+)    export function (\w+)/g)].filter(m=>m[1].includes('group="RUN - ')&&!m[1].includes('blockHidden=true')).map(m=>m[2]);
-assert.equal(visible.length,87);
-assert.equal(new Set(visible).size,87);
+assert.equal(visible.length,89);
+assert.equal(new Set(visible).size,89);
 for (const name of expected) {
     const block=source.match(new RegExp('block="(run [^"]+)"[\\s\\S]*?export function '+name+'\\('));
     // Anchor the annotation immediately before the intended definition.
@@ -40,6 +40,9 @@ for (const name of expected) {
         assert(docs[key].length>20,key+' help');
     }
 }
+const scanHeader=read('src/blocks/world_search_blocks.ts').split('export function testForBlocksCheck(')[0].split('/**').at(-1);
+assert(!scanHeader.includes('scan.defl='),'optional scan must not carry an expression default');
+assert(scanHeader.includes('|| scan mode $scan'));
 const fixture=String.raw`
 import assert from "node:assert/strict";
 const A=MCFunctionAST,C=MCFunctionCompiler,V=MCFunctionValidator,R=MCFunctionResource;
@@ -76,7 +79,13 @@ const comp={components};
 const p1={position:A.createAbsolutePosition(1,64,2)};
 const p2={position:A.createAbsolutePosition(2,64,3)};
 const p3={position:A.createAbsolutePosition(5,64,6)};
+const movement=Command.InputPermissionChoice.Movement;
+const self={selector:t.target.selector};
 const cases2=[
+ ["inputPermissionQuery",[self,movement],"inputpermission query @s movement"],
+ ["inputPermissionQuery",[self,movement,Command.InputStateChoice.Enabled],"inputpermission query @s movement enabled"],
+ ["inputPermissionQuery",[self,movement,Command.InputStateChoice.Disabled],"inputpermission query @s movement disabled"],
+ ["weatherQuery",[],"weather query"],
  ["listPlayers",[],"list"],
  ["testFor",[Command.testForEntityCheck(t)],"testfor @s"],
  ["testFor",[Command.testForBlockCheck(p1,{blockId:"minecraft:stone"})],"testforblock 1 64 2 minecraft:stone"],
@@ -113,26 +122,58 @@ for (const [key,args,expected] of cases2) {
     const nested=A.createExecuteCommand([{kind:A.ExecuteClauseKind.As,target:t.target}],value.command);
     assert.equal(C.compileCommand(nested),"execute as @s run "+expected);
 }
+// The collapsed scan input must preserve the absent suffix. An actual invalid
+// enum (including NaN) must not be silently replaced by all.
+const absent=Command.testForBlocksCheck(p1,p2,p3,undefined);
+assert.equal(absent.check.scan,undefined);
+for(const bad of [NaN,-1,99]) {
+    const invalid=MCFunctionExecuteRun.testFor(Command.testForBlocksCheck(p1,p2,p3,bad)).command;
+    assert(V.validateCommand(invalid).some(i=>i.code==="TESTFORBLOCKS_SCAN_INVALID"&&i.level===V.ValidationLevel.Error));
+}
+const query=MCFunctionExecuteRun.inputPermissionQuery(self,movement).command;
+assert.equal(query.query,true);
+assert.equal(query.state,undefined);
+assert(V.validateCommand(MCFunctionExecuteRun.inputPermissionQuery(self,movement,99).command).some(i=>i.code==="INPUTPERMISSION_STATE_INVALID"));
+// Existing typed bridge query dispatch and scope metadata must be used for
+// both new reporters: no raw command routing or wire-format change.
+for (const leaf of [
+ query,
+ MCFunctionExecuteRun.inputPermissionQuery(self,movement,Command.InputStateChoice.Enabled).command,
+ MCFunctionExecuteRun.inputPermissionQuery(self,movement,Command.InputStateChoice.Disabled).command,
+ MCFunctionExecuteRun.weatherQuery().command]) {
+    assert(MCFunctionRuntime.isBridgeDisplayQuery(leaf));
+    const nested=A.createExecuteCommand([{kind:A.ExecuteClauseKind.As,target:t.target}],leaf);
+    assert.equal(MCFunctionRuntime.displayQueryLeaf(nested),leaf);
+    const plain=MCFunctionOrderedPreview.prepareFunctionChunk([leaf]);
+    const scoped=MCFunctionOrderedPreview.prepareFunctionChunk([nested]);
+    assert.equal(plain.encoded,MCFunctionOrderedPreview.encodeUtf16("\u0000?"+C.compileCommand(leaf)));
+    assert.equal(scoped.encoded,MCFunctionOrderedPreview.encodeUtf16("\u0000?"+C.compileCommand(leaf).length+":"+C.compileCommand(nested)));
+}
+assert(!MCFunctionRuntime.isBridgeDisplayQuery(MCFunctionExecuteRun.inputPermission(self,movement,Command.InputStateChoice.Enabled).command));
 const whoMessage=MCFunctionExecuteRun.tellRaw(initiator,message).command;
 const line=C.compileCommand(whoMessage);
 assert.deepEqual(C.dialogueInitiatorBinding(whoMessage,line),{line,positions:[8]});
 const whoReplace=MCFunctionExecuteRun.replaceItem(Command.replaceItemDestinationEntity(initiator,A.SlotLocation.Hotbar,1),"minecraft:bread").command;
 const replaceLine=C.compileCommand(whoReplace);
 assert.deepEqual(C.dialogueInitiatorBinding(whoReplace,replaceLine),{line:replaceLine,positions:[19]});
-console.log("PASS selector name quoting / validation, 23 direct-vs-RUN AST and nested compiler cases, initiator positions");
+console.log("PASS selector name quoting / validation, 27 direct-vs-RUN AST and nested compiler cases, 8 typed query payloads, initiator positions");
 `;
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'cbx-run-name-'));
 try{
     const file=path.join(temp,'fixture.ts');
     const sourceText=[
-        'namespace MCFunctionAST {\n'+ast.join('\n')+'\n}', ...other,
+        'namespace MCFunctionAST {\n'+ast.join('\n')+'\n}',
+        // Node transform-types does not bind all unqualified namespace enum references.
+        // Supply the same exported enum used by the real TypeScript/PXT namespace compiler.
+        'const CommandKind=MCFunctionAST.CommandKind;', ...other,
         read('src/registry/registry_lookup.generated.ts'),
         'namespace MCFunctionMakeCodeNativePilot {\n'+['src/registry/makecode_native_pilot.generated.ts','src/registry/makecode_native_pilot.ts'].map(f=>body(f,'MCFunctionMakeCodeNativePilot')).join('\n')+'\n}',
         read('src/compiler/compiler.ts'), read('src/validator/validator.ts'), read('src/fields/value_input.ts'),
         'const captured=[];\nnamespace Command {\nfunction executeAudioCommand(command){ captured.push(command); }\n'+commands.join('\n')+'\n}',
-        read('src/blocks/command_adapter.ts'),source,fixture
+        read('src/blocks/command_adapter.ts'),source,
+        read('src/preview/runtime_dispatcher.ts'),read('src/preview/ordered_preview.ts'),fixture
     ].join('\n');
     fs.writeFileSync(file,sourceText);
     cp.execFileSync(process.execPath,['--experimental-transform-types',file],{stdio:'inherit'});
 } finally {fs.rmSync(temp,{recursive:true,force:true});}
-console.log('PASS 87 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');
+console.log('PASS 89 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');

@@ -436,6 +436,9 @@ namespace MCFunctionBlocks {
         duration?: number): MCFunctionAST.WeatherCommand {
         return MCFunctionAST.createWeatherCommand(weather, duration);
     }
+    export function createWeatherQueryCommand(): MCFunctionAST.CommandNode {
+        return { kind: MCFunctionAST.CommandKind.WeatherQuery };
+    }
     export function createDifficultyCommand(difficulty: MCFunctionAST.DifficultyType): MCFunctionAST.DifficultyCommand {
         return MCFunctionAST.createDifficultyCommand(difficulty);
     }
@@ -447,6 +450,13 @@ namespace MCFunctionBlocks {
         permission: MCFunctionAST.InputPermissionType,
         state: MCFunctionAST.InputPermissionState): MCFunctionAST.InputPermissionCommand {
         return MCFunctionAST.createInputPermissionCommand(target, permission, state);
+    }
+
+    export function createInputPermissionQueryCommand(target: MCFunctionFields.SelectorValue,
+        permission: Command.InputPermissionChoice, state?: Command.InputStateChoice): MCFunctionAST.InputPermissionCommand {
+        return MCFunctionAST.createInputPermissionQueryCommand(
+            target ? target.selector : undefined, <MCFunctionAST.InputPermissionType><number>permission,
+            state === undefined ? undefined : <MCFunctionAST.InputPermissionState><number>state);
     }
 
     export function createEnchantCommand(

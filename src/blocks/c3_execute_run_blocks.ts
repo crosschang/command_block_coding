@@ -1003,6 +1003,16 @@ namespace MCFunctionExecuteRun {
             <MCFunctionAST.WeatherType><number>weather, duration ? duration.duration : undefined));
     }
 
+    /** Creates a command value to query weather. Connect it to RUN or a dialogue command input; it does not execute on its own. Preview distinguishes current, observed, saved and unavailable weather when displaying the query. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - World and Environment" weight=109
+    //% blockId=mcfunction_execute_run_group_weather_query
+    //% blockNamespace=Command
+    //% block="run WEATHER query current weather"
+    export function weatherQuery(): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createWeatherQueryCommand());
+    }
+
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Changes the world's game difficulty. */
     //% subcategory="EXECUTE"
     //% group="RUN - World and Environment" weight=110
@@ -1096,6 +1106,19 @@ namespace MCFunctionExecuteRun {
             target ? target.selector : undefined,
             <MCFunctionAST.InputPermissionType><number>permission,
             <MCFunctionAST.InputPermissionState><number>state));
+    }
+
+    /** Creates a command value to query the selected player input permission, with an optional enabled or disabled state filter. Connect it to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Player and Movement" weight=109
+    //% blockId=mcfunction_execute_run_group_inputpermission_query
+    //% blockNamespace=Command
+    //% block="run INPUTPERMISSION query target $target permission $permission || state filter $state"
+    //% target.shadow="mcfunction_selector_self"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    export function inputPermissionQuery(target: MCFunctionFields.SelectorValue,
+        permission: Command.InputPermissionChoice, state?: Command.InputStateChoice): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createInputPermissionQueryCommand(target, permission, state));
     }
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Sets a player's personal spawn point, optionally specifying a target and position. */

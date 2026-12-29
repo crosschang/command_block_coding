@@ -157,3 +157,45 @@ A 3개를 1차 개발 대상으로 확정한다. B 2개는 중복된 전수 시�
 4. SCHEDULE 2S 기본 모드로 읽기 전용 확인용 함수 1회 발화, 거짓 조건에서 0회. 현재 팩에 실제 함수가 없는 경우 미검증 처리(팩을 새로 만들지 않음). 다른 단위/예약 정책은 대표 옵션의 JS↔Blocks 보존과 실제 실행을 따로 표시한다.
 5. 위 A의 결과와 B 보완 게이트(RQ02 movement N1/필터, RS04 이름+함수 N1/최신 scoped 취소 효과)를 기록한다. 기존 원복 방침 및 안정판/베타/실행 경로 분리 준수. 이후 B 구현, L 설계/구현, H 검증으로 순차 진행한다.
 
+
+## 9. 1차 인게임 결과 및 2차 구현 갱신 (2026-12-29)
+
+근거: 비공개 QA 보관소 커밋 `6a82e5c4ade3fd87e2637681de11c1843bcade1f`의 `EXECUTE_RUN_PHASE1_INGAME_QA_RESULT_KO.md`와 준비 문서/시험 코드. 원본 기록은 별도 보관하고 계정명 및 팩 소스를 공개하지 않는다. 기존 CBX QA/UsedThis, 보고된 확장 0.0.45, 1인. 실제 로드 SHA, Education 빌드·OS, 활성 팩 실게임 해시/종류, 차원·절대좌표, 전송 ID 미확인. 최신 확장 소스 기준 `70d427c8ca8f9a0ef1be9702c6db2662094bf1a1`의 사용자 변경 PXT 0.0.46 유지.
+
+| 항목 | 1차 실제 결과 및 후속 판정 |
+|---|---|
+| A-U01 | 한국어 신규 LIST/TESTFOR/SCHEDULE 연결 및 JS 값 보존 PASS. 개별 도움말 미확인, EN/JA NOT_RUN. |
+| A-R01 LIST | N0/N1 및 원블록 무조건·참에서 실제 1인 명단, 거짓에서 새 명단 없음 PASS. 다인 NOT_RUN. |
+| A-R02 TESTFOR | 엔티티 존재/부재, 블록 ID 일치/불일치, 상태 명시/생략/불일치, masked PASS. all 실제 동일/불일치 확인; 거짓과 실제 불일치 공통 표시 때문에 조건-미실행 판별 MIXED. scan 생략은 EXECUTE_VALIDATION/RUN blocked FAIL. 시험 3칸 원복 PASS. |
+| A-R03 SCHEDULE delay add | 2S 기본 모드 N0/N1 각각 1회, 원블록 무조건·참·거짓 1/1/0회 PASS. 정확한 발화 시간, 다른 단위 및 append/replace 미확인. |
+| B-RQ02 INPUTPERMISSION query | movement가 활성인 1인에서 N0/N1/C, 생략/enabled/disabled 필터 실제 대조 PASS. N1의 disabled 불일치는 상위 0명 실패, C 거짓의 ‘없음’은 매치 없음과 조건 건너뜀의 구별 불가. 실제 비활성 계정·다인·다른 권한 NOT_RUN. 이 대표 범위에서 typed RUN 추가 확정. |
+| B-RS04 SCHEDULE area clear named | QA 점수 목표 부재로 N0/N1/C 전부 BLOCKED. 과거 이름+함수 실증을 지우지 않되 최신 회귀 PASS 아님. 새 RUN 보류. |
+| L WEATHER | 이전 scoped 안내 경로와 과거 베타 CURRENT/안정 OBSERVED/SAVED/UNAVAILABLE 증거 유지. 기존 WEATHER 조회 typed RUN 값 추가 허용(안내 경로), 최신 scoped 실제값 미확인. |
+| L TICKINGAREA | 현재 값 조회 불가와 기존 안내 유지. 아래 안전한 SESSION_KNOWN 게이트를 통과하기 전 신규 RUN 노출과 세션 기록 기능 구현 보류. |
+
+### 9.1 수정 및 구현
+
+- TESTFORBLOCKS: 선택 enum 기본값 표현식 `scan.defl=Command.TestForScanChoice.All` 제거. 기존 enum의 All 첫 항목 및 Masked 유지, adapter에서 `undefined`를 숫자 변환 전에 보존. 사용자가 명시한 NaN/잘못된 값은 Validator에서 계속 오류 처리. 소스에서 의심 원인 제거 및 생략/명시 단위 테스트 통과, **실제 PXT 문제 원인 및 게임 수정 성공은 아직 확정 아님**.
+- INPUTPERMISSION query: 일반 COMMAND와 `MCFunctionBlocks.createInputPermissionQueryCommand` 공유. `MCFunctionExecuteRun.inputPermissionQuery(target,permission,state?)`는 기존 권한/상태 enum, 기본 self shadow, 생략 필터 유지. 실제 검증 범위는 movement 활성·필터 대조 한정. 다른 권한을 보여 주는 것은 기존 입력 재사용이며 실게임 PASS 확대가 아니다.
+- WEATHER query: 일반 COMMAND와 `MCFunctionBlocks.createWeatherQueryCommand` 공유. `MCFunctionExecuteRun.weatherQuery()`는 typed WeatherQuery이며 기존 scoped query metadata/receiver 사용. 현재/관측/저장/조회불가 출처를 그대로 둔다. 과거 베타 성공을 현재 안정판의 CURRENT로 주장하지 않는다.
+- 신규 2개 RUN의 배치는 EXECUTE 하위 플레이어·이동 및 월드·환경 그룹. KO/EN/JA 라벨·도움말, 고유 blockId와 기존 API 보존. RUN 값은 연결용이고 단독 실행 없음. 새 PXT 소스 파일·manifest·버전·행동팩 변경 없음.
+
+### 9.2 예약 취소 QA 대체 방법 (행동팩 변경 없음)
+
+현재 0.0.28 배포 후보의 로컬 아카이브를 읽기 전용 조사했다(게임에 설치된 실제 해시와 별도). `qa7/mark_a`, `qa7/mark_b`는 해당 후보에 없었으며, 조회용 `cbxp4o2f/check` 및 식별 메시지·점수 조회만 수행하는 `cbxp4sb/report`가 포함되어 있다. 기존 함수와 전용 목표 부재를 해결하기 위해 새 팩을 만들거나 기존 점수를 설치/수정하지 않는다. 각 함수가 실제 설치됐으며 직접 단독 호출에서 구별되는 출력이 1회 발생하는지 확인한 경우에만 이 두 함수를 대조 fixture로 이용한다. 실제 미로드 영역 두 곳 및 대기 예약을 안전하게 확보할 수 없다면 BLOCKED 유지. [2차 QA 요청서](EXECUTE_RUN_PHASE2_INGAME_QA_REQUEST_KO.md)의 B-RS04를 따른다.
+
+### 9.3 TICKINGAREA SESSION_KNOWN 구현 검토
+
+0.0.28 배포 후보의 기존 조회 처리와 현재 확장자 ACK 경로를 대조했다. 목록은 실제 바닐라 영역을 읽지 못하며 조회 안내 후 READBACK_UNAVAILABLE(10), 거짓 조건에서는 안내 없이 DONE(2). 일반 조회는 `query`, typed 실행은 `native_command` 경로이며 현재 `observeSessionBooleanSetting`은 단일 native_command DONE에만 호출된다. 단순히 DONE을 기록하는 보완은 불충분하다.
+
+- 명시적 차원으로 한정되지 않은 standalone/동적 EXECUTE, 좌표 제거/자동 이름, 다중 실행자, 함수 묶음 ACK에서는 영역별 차원 및 개별 성공을 단정할 수 없다. 실제 차원 미확인 레코드는 기존 영역 없음으로 표시하지 않는다.
+- 첫 지원 범위는 명확한 단일 실행자·명시 차원·고유 이름의 명령 성공 ACK에 한정한다. 명시적인 named add/remove/preload true/false의 실제 상태 대조부터 하고, 관련 결과를 별도 기록한 뒤 차원+이름 키 기반 세션 저장소를 설계한다. remove_all은 기존 월드에서 실행하지 않는다.
+- 전송 ID/성공 상태와 일치한 경우에만 갱신한다. 목록은 단일 typed TICKINGAREA 요청에 READBACK_UNAVAILABLE이 있을 때만 추가 부가정보를 표시한다. 거짓 DONE은 추가 표시 없음. ERROR/ZERO_RESULT/timeout/외부 변경은 최신 실제값이 아니며 기존 성공 기록을 stale/불확실로 분리한다.
+- 실제값 조회를 SESSION_KNOWN으로 대체해서 PASS 처리하지 않는다. 기존 안내 및 canonical command는 유지한다. 명시 차원·성공 ACK·대조군 효과가 충족된 후 별도 소스 구현 및 회귀 검증을 한다. 이번 커밋은 **검토와 최소 인게임 시험 정의만 포함**하며 행동팩·Preview 상태 추적 구현·새 TICKINGAREA RUN은 변경하지 않는다.
+
+### 9.4 2차 검사
+
+- Node 24 소스 기반 일반/RUN AST·컴파일·중첩 대조 27개, 생략 상태/오류 유지, typed 일반 및 중첩 query payload 8개, KO/JA 라벨/도움말·placeholder 및 공개 RUN 89개 기대값 검증 통과.
+- Execute/Dialogue 구조 17/17 및 initiator 기존 회귀 통과. 새 RUN 값의 단독 무실행 확인. PXT 실제 flyout 기대값 COMMAND 419, EXECUTE 123, RUN 89로 갱신(실제 PXT 컴파일·인게임 미실행). Node 모의 fixture에는 TypeScript namespace enum 연결을 위한 보완이 있으며 실제 게임/Script API의 대체 테스트가 아니다.
+- Core PowerShell과 PXT 전체 검사는 현재 작업 환경에서 해당 런타임·도구를 사용할 수 없어 미실행. 이전 B4/fixture 문제는 해결했다고 주장하지 않는다.
+- 행동팩과 PXT 0.0.46 유지. 다음 단계는 [2차 인게임 QA 요청서](EXECUTE_RUN_PHASE2_INGAME_QA_REQUEST_KO.md)의 시험이다. 기존 예약 취소/SESSION_KNOWN 조건 충족 여부 및 LANG/DIALOGUE는 별도 보존한다.

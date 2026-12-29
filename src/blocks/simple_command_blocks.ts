@@ -226,7 +226,7 @@ namespace Command {
     //% blockId=command_weather_query group="WEATHER" weight=99
     //% block="WEATHER query current weather"
     export function weatherQuery(): void {
-        executeAudioCommand({ kind: MCFunctionAST.CommandKind.WeatherQuery });
+        executeAudioCommand(MCFunctionBlocks.createWeatherQueryCommand());
     }
     /** Changes the world's game difficulty. */
     //% subcategory="World and Environment Commands"
@@ -272,8 +272,6 @@ namespace Command {
     //% expandableArgumentMode="enabled" inlineInputMode=external
     export function inputPermissionQuery(target: MCFunctionFields.SelectorValue,
         permission: InputPermissionChoice, state?: InputStateChoice): void {
-        executeAudioCommand(MCFunctionAST.createInputPermissionQueryCommand(
-            target ? target.selector : undefined, <MCFunctionAST.InputPermissionType><number>permission,
-            <MCFunctionAST.InputPermissionState><number>state));
+        executeAudioCommand(MCFunctionBlocks.createInputPermissionQueryCommand(target, permission, state));
     }
 }

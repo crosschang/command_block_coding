@@ -151,15 +151,16 @@ namespace Command {
     //% block="TESTFORBLOCKS source from $begin to $end | comparison area begins at $destination || scan mode $scan"
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% begin.shadow="mcfunction_position_absolute" end.shadow="mcfunction_position_absolute"
-    //% destination.shadow="mcfunction_position_absolute" scan.defl=Command.TestForScanChoice.All
+    //% destination.shadow="mcfunction_position_absolute"
     export function testForBlocksCheck(begin: MCFunctionPositionFields.PositionValue,
         end: MCFunctionPositionFields.PositionValue, destination: MCFunctionPositionFields.PositionValue,
         scan?: TestForScanChoice): TestForCheckValue {
+        // Preserve omission before adapting the optional enum. Do not coerce invalid values.
         return new TestForCheckValue({
             kind: MCFunctionAST.TestForKind.Blocks,
             begin: MCFunctionBlocks.areaPosition(begin), end: MCFunctionBlocks.areaPosition(end),
             destination: MCFunctionBlocks.areaPosition(destination),
-            scan: <MCFunctionAST.ExecuteScan><number>scan
+            scan: scan === undefined ? undefined : <MCFunctionAST.ExecuteScan><number>scan
         });
     }
 }
