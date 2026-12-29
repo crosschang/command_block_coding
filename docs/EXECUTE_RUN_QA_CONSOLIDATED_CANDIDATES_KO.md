@@ -1,0 +1,114 @@
+# EXECUTE RUN QA 통합 원장 및 구현 후보 확정 (2026-12-29 KST)
+
+## 0. 기준 및 상태
+
+- 확장자 기준: `crosschang/command_block_coding` `fa38739a5fbd3f7c29dbaaebdd92a52701dee081`, PXT `0.0.45`. 앞선 QA 요청서의 0.0.44에서 사용자 버전 변경 0.0.45가 반영된 상태이며 그 사이 명령 소스 변경은 없다.
+- 신규 QA 원본: 별도 비공개 QA 보관소의 `CBX-v0.0.45-EXECUTE-RUN-READONLY-QA-KO.md`, 커밋 `c09564399c09eec1b370710527b15003e8fb8304`. 원본과 요청 ID 등은 해당 보관소에서 유지한다. 본 문서는 공개 확장자용 기술 결과 요약이며 계정명·내부 경로·팩 소스를 복제하지 않는다.
+- 최신 QA: 기존 CBX QA / UsedThis, 한 명, 확장 0.0.45, 대화 수신기 PONG 0.0.28 및 PACKSTACK에 통합 DEV 0.0.28 표시. 정확한 Education 빌드 및 적용 팩 해시, 확장 커밋 SHA의 인게임 독립 확인은 기록에 없음.
+- 이전 증거: Education macOS 1.26.32 및 각 당시 확장·브릿지 버전. 최신 환경 전체에 자동 승격하지 않는다.
+- 이번 작업은 과거·신규 결과의 합본과 후보 선별이다. **소스, 행동팩, PXT 버전, 기존 원장, 릴리즈 변경 없음. 신규 인게임 시험 미실행.**
+- LANG/DIALOGUE, I06 및 initiator 통합 검증은 별도 작업이다.
+
+## 1. 판정 규칙
+
+N0 = 바닐라 단독 명령. N1 = 바닐라 `execute ... run` 직접 실행. C = 기존 MakeCode C자형 또는 모던 EXECUTE의 실제 브릿지 실행(각 원본 경로 명기). S = 조건·실행 문맥·조회 출력 대조. 모의/정적 검증은 실게임과 별도.
+
+기존 [구현 전 QA 요청서](EXECUTE_RUN_PREIMPLEMENTATION_RUNTIME_QA_KO.md)의 요구를 유지하면서 이미 확인한 입력·경로를 다시 검증할 대상으로 중복 계산하지 않는다.
+
+후보 그룹:
+- **A / 확정**: N1 및 C에서 동일 의미의 대표 입력과 실제 결과를 확인. 명시한 조합에 한해서 구현 후보로 확정한다. 공유 조립값의 다른 하위 옵션에 PASS를 확대하지 않는다.
+- **B / 우선 후보(보완 게이트)**: 실제 scoped C 실행 또는 과거 모던 EXECUTE 효과는 확보했으나 N1 독립 대조, 최신 대표 회귀 등이 남음. 설계 재사용 대상으로 확정하되 누락된 짧은 검증을 완료한 뒤 구현 범위를 확정한다.
+- **L / 제한 후보**: 바닐라 RUN과 기존 조회 안내 경로 확인, 실제 값 반환은 불가/제한. 기존 한계가 보존되는 설계 후보이며 실제값 조회가 완료됐다는 뜻이 아님. 정식 연결 및 필요한 범위 확인 후 구현.
+- **H / 보류**: RUN 경로 실증 부족, 불일치 또는 위험한 동작. 이미 확인한 단독 COMMAND 결과는 유지하며 필요한 RUN만 재검증.
+- **X / 제외**: 기존 실행 제한 또는 의도적 차단.
+
+여기서 후보 확정은 블록 설계·구현 준비의 판정이며, 신규 원블록의 PXT 연결·실행 QA나 릴리즈 완료 판정이 아니다.
+
+## 2. 일반 명령 RUN 후보 14개 통합 표
+
+14는 [전수 조사](RUN_BLOCK_AND_SUBACTION_INVENTORY_KO.md)에서 제안한 조립값 단위 수다. 각 행 내부의 여러 옵션은 하위 사례이지 별도 블록 수가 아니다.
+
+| 후보 / 요청 ID | 이전 QA 및 후속 근거 | 신규 0.0.45 QA | 통합 판정 / 확정 범위 및 남은 게이트 |
+|---|---|---|---|
+| WEATHER query / RQ01 | QA-06-023~026: 안정판 UNAVAILABLE·OBSERVED·SAVED, 베타 CURRENT 각각 통과. 공통 안정/베타 코드는 v0.0.15·0.0.20에서도 유지. | N0/N1 맑음; C 무조건·참은 수동 확인 안내/읽기 실패, 거짓은 안내 없음. 이전 관측/저장 상태와 동일한 준비 조건 아님. | L. 현재값·관측값·저장값·조회 불가를 구분하는 기존 설계 유지. 대표 현재 RUN은 안내 경로만 입증. 최신 OBSERVED/SAVED 조건과 참·거짓 바닐라 대조 남음. |
+| INPUTPERMISSION query / RQ02 | QA-08-069/070: 두 플레이어 movement, 필터 생략·enabled·disabled 단독 조회 실제 결과 PASS. | N0 movement 활성 1/비활성 0; C 참에서 enabled, 거짓에서 없음. N1 독립 대조와 필터 옵션 미실행. | B. movement 상태 생략의 scoped C 실제 조회 확보. N1 동일 입력 및 enabled/disabled 대표 대조만 추가. 다른 권한 종류는 실증 범위 아님. |
+| TESTFOR 통합 / RQ03a–c | QA-05-001~005: 엔티티 유/무, 블록 ID·상태 일치/불일치, 영역 all/masked 단독 브릿지 PASS. | a/b: N0 및 C 참 일치, 거짓 미충족. c: N1 all 일치; C 참 일치, 거짓 미충족, JS↔Blocks 뒤 참 재실행 일치. 실제 대상 부재/상태 불일치·masked는 신규 C 미실행. | A. 공통 TESTFOR 조립값의 `testforblocks ... all` 일치 대표 조합 확정. a/b의 N1 및 실제 불일치/상태/마스크 scoped 대조는 남은 옵션 검증. 거짓 조건 미충족은 실제 블록 불일치 증거가 아님. |
+| LIST / RQ04 | QA-06-004/005: 단독 채팅 명단 및 MakeCode 값 경로, 두 명→한 명 일치. | N0/N1 무조건·참에서 한 명/동일 이름, 거짓 실패; C 무조건·참 같은 명단, 거짓 미표시. | A. 단일 실행자·대상 범위의 명단 조회 확정. 과거 두 명 단독 증거 유지; 최신 scoped 다인·수신자 분리만 추가. |
+| PACKSTACK / RQ05 | QA-06-006~011: server/client × 3개 상세 옵션 단독 개수 PASS; 이름·UUID·버전은 기본 게임 명령으로 확인. | N0 server 14개, C 참 `실행 결과 합계 1개` + 상세 수동 안내, 거짓 0/조건 미충족. | H. 1은 팩 총수가 아님. 최신 단독 C 밖 PACKSTACK vs 바닐라 RUN vs scoped C를 같은 팩 구성/옵션으로 대조해 차이 지점 확인. 상세값 반환을 새로 약속하지 않음. |
+| TICKINGAREA add / RA01 | QA-07-003~005: 직사각형·원, preload 생략/true/false 단독 실제 목록·상태 PASS. | 임시 영역 1개 추가는 바닐라 단독 진단 준비; RUN add 미시험. | H. 기존 AST·일반 블록 유지. 대표 named add의 N1/C 및 실제 목록만 우선, 형상·옵션 확장 검증 별도. |
+| TICKINGAREA remove / RA02 | QA-07-012/013: 이름/좌표 단독 제거 PASS, 대조 영역 유지. | 진단용 임시 영역 바닐라 단독 제거·0개 원복; RUN remove 미시험. | H. 대표 이름·좌표 RUN과 대조 영역 유지 확인 필요. |
+| TICKINGAREA remove_all / RA05 | QA-07-014: 단독 실행은 시험 오버월드 두 영역만 제거, 네더 영역 유지. | 미시험. | H. 시도 범위는 현재 실행 차원이라는 기존 관찰만 유지. 사용자 승인된 폐기 복제본/시험 영역만 존재할 때 RUN 대조. 원본에서 금지. |
+| TICKINGAREA list / RA03 | QA-07-006/007 조건부; v0.0.12 조회 4건 중 현재/전체 차원 조회 불가·원래 명령 안내 확인. | N0 현재/전체 빈 목록. N1 전체 목록 0개일 때 상위 오류, 임시 영역 1개일 때 목록/1개 및 오류 없음, 제거 후 오류 재현. C 단독/참 안내, 거짓 안내 없음, 참 후속 LIST/SAY 및 거짓 미표시 확인. | L. 기존 안내 및 EXECUTE 순서 유지 확정. 실제 목록 반환 불가, 0개를 접근 불가와 혼동 금지. SESSION_KNOWN은 4절의 별도 확장자 설계 후보이며 아직 정식 구현/실게임 미검증. |
+| TICKINGAREA preload 조회/설정 / RA04 | QA-07-008/009 단독 조회 조건부, v0.0.12 이름/좌표 안내 확인; QA-07-010/011 이름·좌표 true/false 단독 설정 PASS. | 신규 RUN preload 미시험. | H. 조회와 설정 효과를 각각 대조한 후 공통 조립값으로 추가. SESSION_KNOWN은 명시적 성공 설정만 추적. |
+| SCHEDULE delay add / RS01 | QA-07-015~017 단위 생략/T/S 발화 구간 확인, 정확한 틱 미측정; QA-07-018 D 단독 발화 대조 PASS, QA-07-019~021 기본/replace/append 단독 실행 횟수 확인. | N0 40T append 1회, N1 2S 기본 모드 1회, C 2S 기본 모드 1회 실제 읽기 전용 함수 실행. 정확한 틱/동시 예약 정책 미확인. | A. `2S` 기본 모드 RUN 실행 후보 확정. 다른 단위/정책은 단독 증거를 재사용하며 RUN 대표 추가 대조. |
+| SCHEDULE cancel(시간/영역/전체 함수 예약) / RS02 | QA-07-022/023/027 단독 취소 실제 효과 확인. | 미시험. | H. 아래 이름+함수 취소와 다른 AST 분기. 대기 예약을 만들고 취소하지 않은 대조군과 비교하는 RUN 시험 필요. |
+| SCHEDULE area add / RS03 | QA-07-024/025 직사각형·원형 단독 후 실제 로드 발화 PASS, QA-07-026 이름 예약은 이미 로드 상태로 조건부. | 미시험. | H. 대표 직사각형/원/이름 RUN 실행과 대기→로드 전환 확인. |
+| SCHEDULE area clear named / RS04 | QA-07-028 최초 함수 생략 Validator FAIL; 후속 종합 문서에서 이름만 취소 통과라고 언급, 상세 증거 미확보. QA-07-029 최초 대기취소 불충분 → 12-20 동일 이름+함수만 실제 취소 PASS. 12-21 `qa18sch` 및 v0.0.20 `qa19run 13` 모던 EXECUTE도 A/B 0/0→0/1→1/1 PASS, 원복. | 미시험. | B. **과거 실제 RUN 지원이 입증된 이름+함수 명시형**을 우선 후보로 확정. 최신 브릿지 대표 회귀 및 독립 N1 대조만 추가. 함수 생략은 최초 실패와 후속 요약의 차이를 보존하고 별도 증거/대기취소 재검증. |
+
+### 후보 합계 (일반 14개)
+
+| 그룹 | 수 | 범위 |
+|---|---:|---|
+| A 확정 | 3 | LIST, TESTFOR 통합(현재 확정 분기 all), SCHEDULE delay add(2S 기본) |
+| B 우선 후보 | 2 | INPUTPERMISSION query, SCHEDULE area clear named(이름+함수) |
+| L 제한 후보 | 2 | WEATHER query, TICKINGAREA list |
+| H 보류 | 7 | PACKSTACK, TICKINGAREA add/remove/remove_all/preload, SCHEDULE cancel/area add |
+| 합계 | 14 | A/B/L 합계 7개 후보이며 신규 블록 7개가 이미 구현됐다는 의미가 아님. |
+
+A 3개를 1차 개발 대상으로 확정한다. B 2개는 중복된 전수 시험 없이 위의 보완 게이트만 끝낸 뒤 같은 구현 묶음에 편입할 수 있다. L 2개는 실제 조회값과 안내·세션 기록의 차이를 유지하는 설계로 분리한다. H는 현재 증거 없이 RUN을 노출하지 않는다. 공통 입력의 옵션이 기존 조립값을 통해 보이는 경우에도 개별 옵션의 판정 범위를 유지하고 미검증을 PASS로 표시하지 않는다.
+
+## 3. 교육 명령 및 개발용 GameTest 후속 원장
+
+| 명령 | 이전 기록 / 최신 결과 | 후보 결정 |
+|---|---|---|
+| ABILITY mute/worldbuilder 설정 | 기존 mayfly 단독 설정·SESSION_KNOWN 결과 및 12-26 mayfly RUN 실증. 다른 두 능력 RUN 설정은 확인되지 않음. | H. 기존 mayfly RUN 유지. mute/worldbuilder의 true/false 실제 RUN 효과와 복원 확인. |
+| ABILITY 지정/전체 조회 | 12-20 베타 전체 조회 DONE, 값 미표시; 안정 v0.0.15에서 필터 없는 @s의 mayfly SESSION_KNOWN unknown→true→false와 기본 명령 대조 PASS. 최신 지정 N0 mute=false, 전체 N1 능력명 목록; C는 값/안내 미관찰, 요청 진단 미계측. | H(조회 연결 문제). 현재 `noticeUnavailableQueryOutput`/성공 설정 추적 재사용 검토, C 단일 요청 진단 후 참·거짓·소유자 범위 및 실제 표시 대조. SESSION_KNOWN을 현재 권한으로 간주하지 않음. |
+| AGENT 이동/행동 12종 및 create | QA-09-001~014 단독 이동/행동 증거, create는 조건부. INTERACT는 이미 추가됐으며 NPC `execute as @initiator ... run agent interact forward` 실제 효과 증거. | H. 다른 13개 동작에 기존 INTERACT나 일반 COMMAND의 성공을 확대하지 않음. 대표 실제 NPC/바닐라 RUN 및 C 경로만 확인 후 하위 동작 추가. |
+| AGENT 조회 8종 | 12-20 `qa9agentqa` 재시험으로 7종 PASS, `inspectdata` 보완 및 커밋 91b0823에서 x/z/y=1/2/0 대조 PASS → **8종 단독 실게임 PASS**. 구 원장의 초기 실패 기록은 보존. 최신 getposition N0/N1 권한 오류, C 조회 미관찰. | H(실행 경로 및 소유권). 기존 MakeCode Agent API의 단독 조회 경로 재사용. 같은 Agent로 단독/C를 비교하고 다른 실행자·거짓 조건에서 잘못된 에이전트의 값을 표시하지 않는지 검증. |
+| IMMUTABLEWORLD 생략 조회 | QA-09-036~038 일반, 기존 true/false RUN 실증; 생략 RUN 미확인. | H. 조회인지 변경인지 실제 상태 전후 비교, 기존 RUN Boolean 유지. 전역 설정 복제본에서만 시험. |
+| CODEBUILDER NAVIGATE 옵션 | 과거 일반 QA-09-023~027, 6월 사용자 보고 및 기존 RUN 대상/autoOpen/URL. 추가 URL lock/editor/lang 옵션과 autoOpen=false RUN 효과 미확인. | H. 기존 URL 생성 방식 유지, 승인한 격리된 프로젝트에서만 추가 옵션 검증. RESET 기존 RUN은 별도 승인 없이는 시험하지 않음. |
+| GAMETEST CREATE/POS | 초기 QA-11-002~004 CREATE 조건부·POS 미표시. 후속 v0.0.20 `qa19edge 2`(조항 없는 POS), `qa19pos 4`(위치/회전 조합 POS) 기본/브릿지 좌표 일치. v0.0.21 `qa21deep 3` 3층 EXECUTE CREATE 실제 구조 등록 후 단독 POS 일치, 하늘 조회 불가 정상. | **개발자용 별도 후보 2개 동작.** 이미 실증된 POS 조합 및 중첩 CREATE에 한정. 등록된 시험 구조/전용 환경 및 최신 대표 회귀 필요. 일반 수업용 14개 수에 포함하지 않음. |
+| GAMETEST 나머지 8종 | QA-11-001,005~012 베타 전용 단독/기본 명령 증거(반복/실패 중단/집합/중단·정리). 직접 RUN 효과 미확인. | H. 초기 실패 기록의 후속 CREATE/POS 결과를 다른 동작의 RUN PASS로 확대하지 않음. 별도 개발용 등록 환경에서만 시험하고 stopall/clearall 원본 금지. |
+
+이미 공개된 교육용 RUN은 그대로 유지한다. TAKEPICTURE/RESOURCEURI 명시적 설정·clear, REMOVE, WORLDBUILDER, AGENT INTERACT, CODEBUILDER 기본형, ABILITY mayfly, IMMUTABLEWORLD 설정 등의 기존 증거는 [교육 RUN 근거](EDUCATION_EXECUTE_RUN_EVIDENCE_KO.md) 기준이다. RESOURCEURI Show, ExportOnly/GameChatOnly 8종, RELOAD 및 주석은 X이며 RAW로 우회하지 않는다.
+
+## 4. TICKINGAREA SESSION_KNOWN 설계 후보 (행동팩 변경 금지)
+
+과거 문서에서는 실제 명령으로 만든 영역의 현재값 접근 불가 및 원래 명령 안내를 확정했다. TICKINGAREA 자체의 SESSION_KNOWN 구현/합의 기록은 확인되지 않았으므로 이번 검토의 신규 설계 후보로 표시한다. ABILITY/MOBEVENT의 검증된 SESSION_KNOWN 판정과 별개다.
+
+0.0.28 배포 후보의 수신 함수와 최신 확장 소스를 검토했다(팩 파일 해시 확인은 저장소 배포 후보에 한정). 한 개 typed 조회의 동작은:
+- 참/조건 없음: 수신기가 기존 기본 명령 안내를 표시하고 READBACK_UNAVAILABLE(10).
+- 거짓: 기존 수신기의 실행 문맥 검사 후 출력 없음, DONE(2).
+- 실제 변경 명령: 양의 successCount에서 정상 완료; ZERO_RESULT(9)는 성공 미확인(조건 실패로 단정하지 않음), 오류/타임아웃은 결과 불확실.
+- 확장 `MCFunctionOrderedPreview.submitChunk`에는 이미 단일 native_command의 DONE 뒤 `observeSessionBooleanSetting` 호출 지점이 있다. 단순 함수 정의/값 생성에서는 갱신하면 안 된다.
+
+앞선 별도 가능성 검토에서는 실제 배포 후보 함수의 외부 API를 모의하여 7건, 확장자 측 최소 기록 시험 모델 4건을 통과했다(합계 11/11). 정식 Extension 회귀/실게임이 아니고 저장소 프로덕션 구현은 없다.
+
+안전한 첫 적용 조건:
+1. 단일 검증된 typed AST의 실제 ACK와 요청 ID를 사용한다. 기존 팩과 query scope 메타데이터 유지. 조회에서 단일 typed TICKINGAREA만 READBACK_UNAVAILABLE이면 부가 세션 기록을 표시하고 거짓 DONE이면 추가 출력하지 않는다. 기존 기본 명령 안내는 그대로 둔다.
+2. 명시적 차원과 이름이 확정 가능한 성공한 ADD/REMOVE/PRELOAD/REMOVE_ALL의 기록만 갱신한다. 차원을 확인할 수 없는 경우 차원 미확인/기록 불가로 분리하며 묵시적으로 overworld를 지정하지 않는다. 현재 값 조회로 표현하지 않는다. 이름 없는 자동 생성 영역, 좌표 기반 제거, 상대·로컬 좌표, 여러 실행자/동적 차원은 해석이 입증되기 전까지 추정하지 않는다.
+3. 현재 차원 LIST는 차원을 확인한 기록만, all-dimensions는 차원별 알려진 기록과 미확인 범위를 구분한다. 기록이 비어도 월드에 영역이 없다는 뜻이 아니다. PRELOAD 생략값은 명시적 설정의 성공을 확인할 때만 표시한다(과거 기본 false 관찰을 모든 실행으로 확대하지 않음).
+4. ZERO_RESULT/ERROR/TIMEOUT 등은 성공 갱신하지 않는다. 부분 효과 또는 외부 변경 가능성은 미확인/오래된 성공 기록으로 표시한다. RAW·외부 게임 채팅·다른 행동팩·FunctionFile 묶음 효과를 완전 추적한다고 주장하지 않는다. 집계 ACK만으로 개별 변경 성공을 추정하지 않는다. 세션 새 시작 시 기록 범위 재설정.
+5. 한영일 안내, 실제 `.mcfunction` 명령/AST·Compiler 의미, 기존 COMMAND와 RUN 형태, 기본값·생략 옵션 보존. 실제값과 마지막 성공 설정값을 구분한다.
+
+이 설계 후보를 TICKINGAREA list 제한 후보와 연계하되, ADD/REMOVE/PRELOAD의 RUN 실행 증거 확보 및 정식 확장자 구현/정적·모의 검증 후 별도 인게임 QA 공지한다.
+
+## 5. 다음 작업 및 최소 QA
+
+1. **1차 구현 후보 A 3개:** 기존 일반 명령의 typed AST 생성 함수를 재사용하여 LIST, TESTFOR 통합, SCHEDULE delay add의 RUN 값 설계를 진행한다. 확인된 대표 분기와 기존 옵션을 보존하고 미검증 옵션을 명시. RUN 값 생성 자체는 실행하지 않으며 별도 신규 원블록의 JS↔Blocks·실행 QA 필요.
+2. **B 2개 보완:** INPUTPERMISSION movement N1 및 필터 대조, SCHEDULE 이름+함수 명시형 N1/최신 대표 scoped C 실제 취소 대조. 이전 각 조합 전수 QA를 처음부터 반복하지 않는다.
+3. **L 2개:** WEATHER의 기존 출처 상태 재사용, TICKINGAREA 조회 안내 및 SESSION_KNOWN 안전 구현 검토/정식 구현. 실제 읽기 가능 여부와 출력 안내 분리. PACKSTACK 개수 불일치는 별도 H 진단.
+4. **나머지 H:** 영역/예약의 누락 RUN 대표 동작 및 교육 하위 동작의 실행 문맥 검증만 추가한다. GameTest 두 동작은 별도 개발용 후보라는 점을 유지하고 전용 월드 없으면 보류. 위험한 전체 제거/초기화는 원본 금지.
+5. **검증:** 기존 AST/Validator/Compiler, canonical 명령 문자열, typed 값의 무실행, JS↔Blocks, 선택 인수 생략, KO/EN/JA 블록 표시와 도움말, 기존 RUN ID, Registry/도구상자 성능, Core PowerShell 전체 검사. 기존 행동팩 유지. 인게임 QA 단계에서는 먼저 사용자에게 알리고 새 시험 결과를 별도 원장에 기록한다.
+6. LANG/DIALOGUE 번역 연결 및 initiator I06 등 별도 QA와 수정 단계는 따로 진행한다. 이 합본은 해당 작업을 마감하지 않는다.
+
+## 6. 근거 및 정정 사항
+
+- [RUN 전수 조사](RUN_BLOCK_AND_SUBACTION_INVENTORY_KO.md), [구현 전 QA 요청서](EXECUTE_RUN_PREIMPLEMENTATION_RUNTIME_QA_KO.md), [교육 RUN 증거](EDUCATION_EXECUTE_RUN_EVIDENCE_KO.md)
+- [원본 CSV 원장](EDUCATION_COMMAND_RUNTIME_QA_CHECKLIST_KO.csv)
+- [QA 6~12단계 상세: LIST/PACKSTACK](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#L38), [날씨](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#L124), [영역/예약](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#L259), [INPUTPERMISSION](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#L681), [조회 처리 원칙](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#L1172)
+- [v0.0.12 조회 안내 검증](EDUCATION_COMMAND_RUNTIME_QA_BRIDGE_012_KO.md#L110)
+- [후속 ABILITY 단독 SESSION_KNOWN](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L453), [AGENT 8건 보완](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L481), [SCHEDULE 선택 취소](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L508), [모던 EXECUTE 선택 취소](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L726), [v0.0.20 POS 및 선택 취소](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L832), [v0.0.21 중첩 CREATE](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L893)
+- 현재 소스: [query adapter](../src/preview/query_adapter.ts), [ordered ACK](../src/preview/ordered_preview.ts), [조회 분류](../src/preview/runtime_dispatcher.ts), [Compiler](../src/compiler/compiler.ts), [C자형 캡처](../src/blocks/execute_shape_namespaces.ts), [영역/예약 일반 블록](../src/blocks/area_schedule_blocks.ts).
+
+이 문서가 2026-12-29 조사 문서의 후보별 판정을 보완한다. CSV의 초기 실패와 이후 상세 문서의 재시험 성공은 서로 덮어쓰지 않는다. 특히 AGENT 단독 조회 8종, SCHEDULE 이름+함수 RUN, GameTest POS/중첩 CREATE의 후속 증거가 종전 조사에서 충분히 반영되지 않았으므로 이 합본에서 정정했다. 이후 결과가 추가될 때는 이 문서의 후보별 범위를 갱신하고 원본 QA 기록을 보존한다.
