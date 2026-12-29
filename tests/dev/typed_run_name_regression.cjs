@@ -142,6 +142,64 @@ for (const [key,args,expected] of cases2) {
     const nested=A.createExecuteCommand([{kind:A.ExecuteClauseKind.As,target:t.target}],value.command);
     assert.equal(C.compileCommand(nested),"execute as @s run "+expected);
 }
+// Remaining H candidates: exercise the existing C-shaped capture, not new
+// one-block reporters. Only the dispatch boundary is faked; no game executes.
+const pending=[
+ ["scheduleCancel",[Command.ScheduleCancelScope.Delay,"lesson/init"],"schedule delay clear lesson/init"],
+ ["scheduleCancel",[Command.ScheduleCancelScope.Area,"lesson/init"],"schedule on_area_loaded clear function lesson/init"],
+ ["scheduleCancel",[Command.ScheduleCancelScope.All,"lesson/init"],"schedule clear lesson/init"],
+ ["scheduleAreaAdd",[box,"lesson/init"],"schedule on_area_loaded add 1 64 2 2 64 3 lesson/init"],
+ ["scheduleAreaAdd",[circle,"lesson/init"],"schedule on_area_loaded add circle 1 64 2 1 lesson/init"],
+ ["scheduleAreaAdd",[Command.scheduleNamedArea("lesson"),"lesson/init"],"schedule on_area_loaded add tickingarea lesson lesson/init"],
+ ["scheduleAreaClearNamed",["lesson"],"schedule on_area_loaded clear tickingarea lesson"],
+ ["tickingAreaRemoveAll",[],"tickingarea remove_all"]
+];
+for(const [type,id] of [[A.PackStackType.Server,"server"],[A.PackStackType.Client,"client"]]){
+    for(const [details,suffix] of [[undefined,""],[A.PackStackDetails.Default,""],[A.PackStackDetails.Verbose," verbose"],[A.PackStackDetails.VerboseWithoutVanilla," verbose exclude-vanilla"]])
+        pending.push(["packStack",[type,details],"packstack "+id+suffix]);
+}
+const runC=(handler,polarity=Command.ExecutePolarity.If)=>ExecuteC.execute(()=>{
+    ExecuteC.asEntity(t);
+    ExecuteC.atEntity(t);
+    ExecuteC.ifEntity(polarity,t);
+    ExecuteC.runC(handler);
+});
+for(const [key,args,expected] of pending){
+    Command[key](...args);
+    const direct=captured.at(-1);
+    assert.equal(C.compileCommand(direct),expected,key);
+    assert(!V.hasError(V.validateCommand(direct)),key);
+    const before=captured.length, sent=dispatches.length, errors=structureErrors.length;
+    for(const [polarity,condition] of [[Command.ExecutePolarity.If,"if"],[Command.ExecutePolarity.Unless,"unless"]]){
+        runC(()=>Command[key](...args),polarity);
+        const nested=dispatches.at(-1);
+        assert.equal(C.compileCommand(nested),"execute as @s at @s "+condition+" entity @s run "+expected,key);
+        assert.equal(!!MCFunctionRuntime.displayQueryLeaf(nested),key==="packStack",key);
+        assert.equal(captured.length,before,"RUN C command must not execute separately");
+        assert.equal(structureErrors.length,errors);
+        if(key==="packStack"){
+            assert.deepEqual(MCFunctionRuntime.displayQueryLeaf(nested),direct);
+            assert.equal(MCFunctionOrderedPreview.prepareFunctionChunk([direct]).encoded,
+                MCFunctionOrderedPreview.encodeUtf16("\u0000?"+expected));
+            assert.equal(MCFunctionOrderedPreview.prepareFunctionChunk([nested]).encoded,
+                MCFunctionOrderedPreview.encodeUtf16("\u0000?"+expected.length+":"+C.compileCommand(nested)));
+        }
+    }
+    assert.equal(dispatches.length,sent+2);
+}
+for(const [key,args] of [
+ ["scheduleCancel",[-1,"lesson/init"]],
+ ["scheduleCancel",[Command.ScheduleCancelScope.Delay,""]],
+ ["scheduleCancel",[Command.ScheduleCancelScope.Area,"/lesson/init"]],
+ ["scheduleAreaAdd",[box,""]],
+ ["scheduleAreaAdd",[undefined,"lesson/init"]]
+]){
+    const sent=dispatches.length, errors=structureErrors.length;
+    runC(()=>Command[key](...args));
+    assert.equal(dispatches.length,sent,"invalid C RUN must not dispatch");
+    assert.equal(structureErrors.length,errors+1);
+}
+console.log("PASS 16 pending ordinary AST cases, 32 actual C-shaped compilation/capture cases, 24 PACKSTACK query payload comparisons, 5 invalid C RUN gates");
 // Required RUN cancellation MUST NOT broaden a missing function to name-only.
 for(const missing of [undefined,""," ","/lesson/init"]) {
     const invalid=MCFunctionExecuteRun.scheduleAreaClearNamed("lesson",missing).command;
@@ -297,6 +355,20 @@ submit(add);
 assert.match(list(),/fresh/);
 S.notePotentialChanges([A.createRawCommand("say unknown")]);
 assert.match(list(),/fresh.*uncertain/);
+// Whole-area removal has no per-name receipt. Preserve uncertainty instead
+// of clearing history or inventing a world count. Fake receipts only.
+submit(run(ow,"tickingAreaAddRegion",box,"whole_remove_probe_ow"));
+submit(run(nether,"tickingAreaAddRegion",box,"whole_remove_probe_nether"));
+Command.tickingAreaRemoveAll();
+const removeAll=captured.at(-1);
+submit(inDim(ow,removeAll));
+history=list();
+assert.match(history,/overworld \/ whole_remove_probe_ow \/ preload=unknown.*uncertain/);
+assert.match(history,/nether \/ whole_remove_probe_nether \/ preload=unknown/);
+assert(!history.split("\n").find(x=>x.includes("whole_remove_probe_nether")).includes("uncertain"));
+submit(removeAll);
+assert.match(list(),/nether \/ whole_remove_probe_nether \/ preload=unknown.*uncertain/);
+console.log("PASS simulated remove_all receipt conservatively invalidates relevant dimension or unknown scope");
 const beforeInvalid=commits;
 O.submit("native_command",[run(ow,"scheduleAreaClearNamed","lesson","")]);
 assert.equal(O.lastAckStatus(),O.AckStatus.Rejected);
@@ -315,8 +387,10 @@ try{
         read('src/registry/registry_lookup.generated.ts'),
         'namespace MCFunctionMakeCodeNativePilot {\n'+['src/registry/makecode_native_pilot.generated.ts','src/registry/makecode_native_pilot.ts'].map(f=>body(f,'MCFunctionMakeCodeNativePilot')).join('\n')+'\n}',
         read('src/compiler/compiler.ts'), read('src/validator/validator.ts'), read('src/fields/value_input.ts'),
-        'const captured=[];\nnamespace Command {\nfunction executeAudioCommand(command){ captured.push(command); }\n'+commands.join('\n')+'\n}',
-        read('src/blocks/command_adapter.ts'),source,
+        'const captured=[],dispatches=[],structureErrors=[];\nnamespace Command {\nfunction executeAudioCommand(command){ if(!ExecuteC.captureRunCommand(MCFunctionValidator.validateCommand(command),command))captured.push(command); }\n'+commands.join('\n')+'\n}',
+        read('src/blocks/command_adapter.ts'),source,read('src/blocks/execute_shape_namespaces.ts'),
+        'namespace FunctionFile { export function allowCommandExecution(){return true;} export function capturePreviewAction(issues,action,command){return ExecuteC.captureRunCommand(issues,command);} export function reportStructureError(code,message){structureErrors.push({code,message});} }',
+        'namespace RuntimeBridge { export function initializePreview(){} } namespace MCFunctionTagListDirect {export function tryDisplay(){return false;}} namespace MCFunctionCBX12Bridge {export function isEnabled(){return true;} export function execute(command){dispatches.push(command);}}',
         read('src/preview/runtime_dispatcher.ts'),
         'const notices=[]; namespace MCFunctionNotice { export function text(ko,en,ja){return en;} } namespace MCFunctionPreview { export function previewSay(message){notices.push(message);} export function observeSessionBooleanSetting(command){} }',
         'Array.prototype.removeAt=function(i){return this.splice(i,1)[0];};',

@@ -263,3 +263,38 @@ ACK 2는 해당 변경 응답, ACK 10은 실제값 readback 불가, ACK 9는 성
 **결정:** TICKINGAREA 4종 RUN 및 SESSION_KNOWN을 위 대표 범위에서 실게임 검증 완료로 채택한다. 기능 실패가 발견되지 않은 상태이므로 행동팩·AST·Compiler·Preview를 재수정하지 않고, 확인된 C01–C08 대표 시험을 반복하지 않는다. 미검증 변형의 표기는 유지한다. 후속 [SCHEDULE·UI 집중 QA 요청서](EXECUTE_RUN_PHASE3_REMAINING_QA_REQUEST_KO.md)에서 A01–A05의 미검증 범위 및 B02–B04를 완료 또는 근거 있게 BLOCKED 처리한 뒤, 나머지 RUN 후보를 기존 문헌/안정·베타 QA 및 실제 지원 범위로 확정한다. 별도 LANG/DIALOGUE 언어 연결 문제 및 Core PowerShell 전체 재생성/PXT 통합 검사는 이후 작업이며 아직 완료로 표시하지 않는다.
 
 이번 갱신은 QA 문서만 수정한다. 사용자 변경 PXT 0.0.48, 94개 공개 RUN 기대값, 기존 확장 소스와 행동팩 유지. 새 실제 QA/컴파일/모의 실행을 수행했다고 기록하지 않는다.
+
+## 12. 3차 후속 결과 통합과 남은 일반 RUN 사전 검증 (2026-12-29)
+
+근거: 별도 QA 보관소의 `aa1c24d5107ddde917cc0cbcf11b3ddd6a4fa9c6`에 보존된 `EXECUTE_RUN_PHASE3_INGAME_QA_RESULT_KO.md`. 현재 Extension 기준 `fc7eca816efc3fa9cd6c9b60fa36ea795281aaec`, pxt.json 실제 0.0.48. 보고된 기존 CBX QA/UsedThis 및 표시 버전 기준이며 설치 팩 해시, 로드 SHA, 안정/베타 구분은 독립 재확인되지 않았다.
+
+| 항목 | 최신 후속 결과 | 최종 적용 범위 |
+|---|---|---|
+| A01–A03 | SCHEDULE 이름+함수 동시 표시, TICKINGAREA 4종 및 참조 연결, 대표 JS↔Blocks 값 보존 확인 | 관찰 범위 PASS. 원형/상대좌표는 팔레트만 확인, 해당 조합 왕복 미검증. |
+| A04 | KO/EN/JA 신규 5종 기본 라벨·도움말 PASS(Dive 순차 화면 보고) | 선택 입력 문구/Preview 안내 언어, UsedThis 전체 코드 보존 및 일본어→한국어 복원 미확인. LANG/DIALOGUE 언어 연결 시험과 별개. |
+| A05a | 값 생성 후 미연결, 신규 ID/CHUNK 없음 | 미전송 PASS. 실제 예약 보존 대조는 A05b와 별개. |
+| A05b | 빈 함수명 EXECUTE_VALIDATION 차단/미전송. 후속 대기 예약 A/check·A/report·B/check=1·1·1(Dive 보고) | 검증 차단 및 실제 예약 보존 PASS(후속 화면 보고 범위). |
+| B02 | q731420_35 ACK=2, A/check·A/report·B/check=0·1·1 | 선택 취소 원블록 PASS. |
+| B03 | q731420_36 ACK=9, 1·1·1 | 거짓 조건에서 실행 예약 보존 PASS. |
+| B04 | O0 q731420_37 ACK=2, N0/N1 각각 지정 예약 1개 제거, 세 경로 모두 0·1·1(Dive 보고) | 기존 일반/기본 명령 대조 PASS(보고 범위). 명령 원문 전체를 독립 확보한 것은 아니며 범용 schedule clear/다른 scope의 증거로 확대하지 않음. |
+| 원복 | 시험 영역만 이름으로 제거, 전체 차원 목록에 영역 없음 보고 | 해당 시험 정리 PASS. |
+
+### 12.1 나머지 일반 RUN 후보
+
+현재 일반 후보 중 전용 RUN을 추가하지 않은 네 묶음은 아래와 같다. 이미 통과한 94개 원블록과 기존 COMMAND/C자형을 변경하지 않는다.
+
+| 우선 | ID·명령 | 소스 확인 / 과거 실게임 근거 | 현재 결정 |
+|---|---|---|---|
+| 1 | RQ05 PACKSTACK | server/client와 기본/verbose/exclude-vanilla 일반 AST가 존재. QA-06-006~011 기존 단독 개수와 실제 기본 명령 대조. 최근 N0 server 14팩인 구성의 scoped C 참 응답은 실행 결과 합계 1; 이는 팩 개수가 아니다. | H: N0/N1/일반/참·거짓 C를 같은 구성으로 확인. 실제 개수와 successCount를 혼동하지 않음. |
+| 2 | RS03 SCHEDULE area add | box/circle/named 기존 AST. QA-07-024/025 단독 영역 로드 발화, QA-07-026 이름형의 이미 로드된 조건부 사례. | H: 각 형태의 RUN 대기→로드 발화 및 거짓 조건 대조. |
+| 3 | RS02 SCHEDULE cancel | Delay/Area/All 각 함수 단위의 AST. QA-07-022/023/027 기존 단독 경로에서 취소 효과가 관찰됨. | H: scope 분리·유지 대조, 독립 native RUN과 C RUN 효과 필요. |
+| 4 | RA05 TICKINGAREA remove_all | QA-07-014 단독에서 오버월드 시험 영역 두 개 제거·네더 대조군 유지. | H: 사용자 별도 승인과 시험 영역만 존재한다는 보장이 없으면 실제 일괄 삭제 금지. SESSION_KNOWN은 관련 기록의 불확실성만 보수적으로 표시. |
+
+SCHEDULE 이름만 취소(함수 생략) 변형은 일반 COMMAND의 기존 AST를 보존하되, 이미 지원한 RUN의 필수 함수 입력을 완화하지 않는다. QA-07-028의 과거 제한 및 최신 이름+함수 성공을 이름만 취소 성공으로 오인하지 않는다. 개발용 GAMETEST와 Education 전용 하위 동작, 관리자/채팅 전용 및 내보내기 전용 항목은 이 네 묶음에서 별도 관리한다.
+
+### 12.2 소스 기반 사전 검사와 작업 게이트
+
+- 기존 Node 24 fixture 확장: 일반 AST→Compiler/Validator 16가지(기본 PACKSTACK 생략/명시 구별 시나리오 포함), 실제 ExecuteC 캡처와 참/거짓 조건 문자열 32가지, PACKSTACK standalone/scoped query metadata 24가지 시나리오, 잘못된 취소 scope·함수·영역 5가지 차단 PASS. 기존 Command의 비실행/모의 dispatch 경계, canonical AST와 실제 ExecuteC 로직을 사용하되 게임 조건의 참·거짓 평가는 수행하지 않는다.
+- 가상 scoreboard/ACK 수신기를 이용한 remove_all 차원별 stale 처리 및 범위 미확인 시 전체 불확실 처리 PASS. 실제 삭제/현재 세계 상태를 증명하지 않는다. 기존 42개 AST 대조, TICKINGAREA 기록 게이트, 94개 공개 RUN, 한·일 도움말/placeholder, 구조 테스트 17/17, initiator 회귀 PASS.
+- 기존 소스 파일 사본의 해당 소스·fixture blob SHA와 remote manifest를 확인하여 검사했다. PXT 타입 검사/Blockly/실제 게임, Core PowerShell 전체 재생성 미실행. 공개 API·기존 명령 AST/Compiler/Validator·행동팩 및 pxt.json은 변경하지 않는다. 따라서 새 사용자용 RUN은 아직 0개이다.
+- [4차 사전 인게임 QA 요청서](EXECUTE_RUN_PHASE4_PREIMPLEMENTATION_QA_REQUEST_KO.md): 기존 C자형으로 후보를 먼저 확인. PASS가 있는 최소 범위만 이후 전용 RUN으로 추가하고, 판정이 불충분한 나머지를 미검증 또는 제한으로 명시한다. 테스트/문서만 변경하므로 Extension 재릴리즈 및 팩 교체 불필요.
