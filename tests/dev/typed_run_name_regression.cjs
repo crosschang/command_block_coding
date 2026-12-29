@@ -20,12 +20,12 @@ for(const file of dependencies) {
     if(/(?:^|\n)namespace MCFunctionAST\s*\{/.test(read(file))) ast.push(body(file,'MCFunctionAST'));
     else other.push(read(file));
 }
-const commands=['src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts'].map(f=>body(f,'Command'));
-const expected=['tellRaw','title','titleRaw','replaceItem'];
+const commands=['src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts','src/blocks/session_command_blocks.ts','src/blocks/world_search_blocks.ts','src/blocks/area_schedule_blocks.ts'].map(f=>body(f,'Command'));
+const expected=['tellRaw','title','titleRaw','replaceItem','listPlayers','testFor','scheduleDelayAdd'];
 const source=read('src/blocks/c3_execute_run_blocks.ts');
 const visible=[...(source+'\n'+read('src/blocks/c3_tag_list_run_blocks.ts')).matchAll(/((?:    \/\/%[^\n]*\n)+)    export function (\w+)/g)].filter(m=>m[1].includes('group="RUN - ')&&!m[1].includes('blockHidden=true')).map(m=>m[2]);
-assert.equal(visible.length,84);
-assert.equal(new Set(visible).size,84);
+assert.equal(visible.length,87);
+assert.equal(new Set(visible).size,87);
 for (const name of expected) {
     const block=source.match(new RegExp('block="(run [^"]+)"[\\s\\S]*?export function '+name+'\\('));
     // Anchor the annotation immediately before the intended definition.
@@ -73,7 +73,20 @@ const block=Command.replaceItemDestinationBlock({position:A.createAbsolutePositi
 const entity=Command.replaceItemDestinationEntity(t,A.SlotLocation.Hotbar,1);
 const components=A.createItemCommandComponents();components.keepOnDeath=true;
 const comp={components};
+const p1={position:A.createAbsolutePosition(1,64,2)};
+const p2={position:A.createAbsolutePosition(2,64,3)};
+const p3={position:A.createAbsolutePosition(5,64,6)};
 const cases2=[
+ ["listPlayers",[],"list"],
+ ["testFor",[Command.testForEntityCheck(t)],"testfor @s"],
+ ["testFor",[Command.testForBlockCheck(p1,{blockId:"minecraft:stone"})],"testforblock 1 64 2 minecraft:stone"],
+ ["testFor",[Command.testForBlocksCheck(p1,p2,p3)],"testforblocks 1 64 2 2 64 3 5 64 6"],
+ ["testFor",[Command.testForBlocksCheck(p1,p2,p3,Command.TestForScanChoice.All)],"testforblocks 1 64 2 2 64 3 5 64 6 all"],
+ ["testFor",[Command.testForBlocksCheck(p1,p2,p3,Command.TestForScanChoice.Masked)],"testforblocks 1 64 2 2 64 3 5 64 6 masked"],
+ ["scheduleDelayAdd",["lesson/init",2,A.ScheduleTimeUnit.Seconds],"schedule delay add lesson/init 2S"],
+ ["scheduleDelayAdd",["lesson/init",20,A.ScheduleTimeUnit.BareTicks,Command.scheduleDelayModeNone()],"schedule delay add lesson/init 20"],
+ ["scheduleDelayAdd",["lesson/init",40,A.ScheduleTimeUnit.Ticks,Command.scheduleDelayMode(A.ScheduleDelayMode.Append)],"schedule delay add lesson/init 40T append"],
+ ["scheduleDelayAdd",["lesson/init",1,A.ScheduleTimeUnit.Days,Command.scheduleDelayMode(A.ScheduleDelayMode.Replace)],"schedule delay add lesson/init 1D replace"],
  ["tellRaw",[t,message],'tellraw @s {"rawtext":[{"translate":"cbx.test"}]}'],
  ["title",[t,Command.titleShow(at,"hello")],"title @s actionbar hello"],
  ["title",[t,Command.titleClear()],"title @s clear"],
@@ -106,7 +119,7 @@ assert.deepEqual(C.dialogueInitiatorBinding(whoMessage,line),{line,positions:[8]
 const whoReplace=MCFunctionExecuteRun.replaceItem(Command.replaceItemDestinationEntity(initiator,A.SlotLocation.Hotbar,1),"minecraft:bread").command;
 const replaceLine=C.compileCommand(whoReplace);
 assert.deepEqual(C.dialogueInitiatorBinding(whoReplace,replaceLine),{line:replaceLine,positions:[19]});
-console.log("PASS selector name quoting / validation, 13 direct-vs-RUN AST and nested compiler cases, initiator positions");
+console.log("PASS selector name quoting / validation, 23 direct-vs-RUN AST and nested compiler cases, initiator positions");
 `;
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'cbx-run-name-'));
 try{
@@ -115,11 +128,11 @@ try{
         'namespace MCFunctionAST {\n'+ast.join('\n')+'\n}', ...other,
         read('src/registry/registry_lookup.generated.ts'),
         'namespace MCFunctionMakeCodeNativePilot {\n'+['src/registry/makecode_native_pilot.generated.ts','src/registry/makecode_native_pilot.ts'].map(f=>body(f,'MCFunctionMakeCodeNativePilot')).join('\n')+'\n}',
-        read('src/compiler/compiler.ts'), read('src/validator/validator.ts'),
+        read('src/compiler/compiler.ts'), read('src/validator/validator.ts'), read('src/fields/value_input.ts'),
         'const captured=[];\nnamespace Command {\nfunction executeAudioCommand(command){ captured.push(command); }\n'+commands.join('\n')+'\n}',
         read('src/blocks/command_adapter.ts'),source,fixture
     ].join('\n');
     fs.writeFileSync(file,sourceText);
     cp.execFileSync(process.execPath,['--experimental-transform-types',file],{stdio:'inherit'});
 } finally {fs.rmSync(temp,{recursive:true,force:true});}
-console.log('PASS 84 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');
+console.log('PASS 87 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');

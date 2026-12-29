@@ -101,8 +101,9 @@ test('namespace/toolbox metadata preserves original Execute and RUN IDs',()=>{
  assert.match(executeUI,/blockId=mcfunction_execute_one_command/);
  assert.match(coreExecute,/blockId=command_execute_unified[\s\S]*?blockHidden=true/);
  assert.match(runBlocks,/blockId=mcfunction_execute_run_group_nested_execute[\s\S]*?blockHidden=true/);
- assert.ok((runBlocks.match(/blockNamespace=ExecuteOne/g)||[]).length>30);
- assert.match(tagListRun,/blockId=mcfunction_execute_run_group_tag_list\s*\n\s*\/\/% blockNamespace=ExecuteOne/);
+ assert.ok((runBlocks.match(/blockNamespace=Command/g)||[]).length>30);
+ assert.doesNotMatch(runBlocks,/blockNamespace=ExecuteOne/);
+ assert.match(tagListRun,/blockId=mcfunction_execute_run_group_tag_list\s*\n\s*\/\/% blockNamespace=Command/);
  assert.doesNotMatch(runBlocks,/block="EXECUTE RUN"/);
  assert.match(codec,/MCFunctionCompiler\.compileCommand\(items\[i\]\)/);
 });

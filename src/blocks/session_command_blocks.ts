@@ -242,7 +242,7 @@ namespace Command {
     //% blockId=command_list_players group="LIST" weight=110
     //% block="LIST connected players"
     export function listPlayers(): void {
-        executeAudioCommand({ kind: MCFunctionAST.CommandKind.ListPlayers });
+        executeAudioCommand(MCFunctionBlocks.createListPlayersCommand());
     }
 
     /** Show the pack count in Preview. Use the verbose command in game chat for names, UUIDs and versions. */

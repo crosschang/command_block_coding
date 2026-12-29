@@ -112,3 +112,48 @@ A 3개를 1차 개발 대상으로 확정한다. B 2개는 중복된 전수 시�
 - 현재 소스: [query adapter](../src/preview/query_adapter.ts), [ordered ACK](../src/preview/ordered_preview.ts), [조회 분류](../src/preview/runtime_dispatcher.ts), [Compiler](../src/compiler/compiler.ts), [C자형 캡처](../src/blocks/execute_shape_namespaces.ts), [영역/예약 일반 블록](../src/blocks/area_schedule_blocks.ts).
 
 이 문서가 2026-12-29 조사 문서의 후보별 판정을 보완한다. CSV의 초기 실패와 이후 상세 문서의 재시험 성공은 서로 덮어쓰지 않는다. 특히 AGENT 단독 조회 8종, SCHEDULE 이름+함수 RUN, GameTest POS/중첩 CREATE의 후속 증거가 종전 조사에서 충분히 반영되지 않았으므로 이 합본에서 정정했다. 이후 결과가 추가될 때는 이 문서의 후보별 범위를 갱신하고 원본 QA 기록을 보존한다.
+
+## 7. 베타 Script API 성공 기록 보강 (2026-12-29)
+
+이전 시험의 베타 API는 당시 환경의 실증이며, 최신 0.0.28 안정판이나 최신 scoped RUN의 성공과 동일하지 않다. 특히 API 호출 가능 여부, DONE(요청 완료), 실제 값/상태 대조, EXECUTE 문맥을 별도 판정한다.
+
+| 기능 및 당시 환경 | 확인된 성공과 한계 | 현재 후보에 반영 |
+|---|---|---|
+| WEATHER, QA-06-026, Education macOS 1.26.32, 베타 브릿지 0.0.11 (12-15) | `getWeather`로 맑음/비 CURRENT 실제값을 기본 명령과 대조. 당시 단독 조회. 안정판의 OBSERVED/SAVED/UNAVAILABLE은 별도 증거. | L 유지. 현재 0.0.28의 scoped RUN 실제값 확인이 남아 있음. 기존 출처 구분과 API 유무에 따른 fallback 유지. |
+| LOCATE BIOME, 베타 0.0.11/0.0.12 및 0.0.22 | `findClosestBiome` / `calculateClosestBiomeFromSeed` 경로의 단독 채팅·MakeCode 좌표 결과가 기본 명령과 대조됨. 초기 QA-06-030에서는 도착 지점의 실제 biome은 독립 확인하지 않음. | 기존 RUN 유지. 신규 scoped 좌표 실제 반환 및 위치/차원 대조 미확인. 구조물 검색까지 성공으로 확대하지 않음. |
+| GAMERULE playerWaypoints, 베타 0.0.12/0.0.13/0.0.22 | 0.0.12 단독 읽기 성공, 설정 초기 실패; 0.0.13 `world.gameRules.playerWaypoints` 양방향 설정·조회 대조 성공, 0.0.22 읽기 재확인. | 기존 GAMERULE 경로 유지. 다른 API나 실행 문맥의 신규 PASS가 아님. |
+| GAMETEST CREATE/POS, 베타 0.0.13~0.0.15, 후속 0.0.20/0.0.21 | 0.0.13 POS 출력 없음; 0.0.14 CREATE 실제 설치 후 successCount=0으로 등록 실패; 0.0.15 등록 보완 후 POS 상대 좌표 (0,1,0), (4,1,0), (0,1,6), ray (4,3,4) 실제 대조 성공. 등록 없음/범위 밖은 조회 불가 처리. 0.0.20 scoped POS 및 0.0.21 중첩 CREATE 후속 검증은 3절의 별도 개발자용 후보 증거. | 개발용 POS/중첩 CREATE 후보 유지. 다른 GameTest 하위 동작과 최신 안정판 전체 지원으로 확대하지 않음. QA-11-001/005~012의 기본 베타 명령 시험은 직접 Script API 성공과 별도. |
+
+**성공으로 승격하지 않는 항목:** ABILITY/MOBEVENT 베타 0.0.13 조회는 DONE이지만 값 미표시. TICKINGAREA는 실제 명령 생성 영역 목록을 베타 API로 읽은 성공 증거 없음(베타 TickingAreaManager 범위와 바닐라 명령 영역 구분), SESSION_KNOWN은 실제 조회가 아닌 확장 측 성공 기록 후보로 유지. PACKSTACK 상세 실제값 반환의 베타 성공 증거 없음. AGENT 8종은 단독 MakeCode Agent API 성공이며 베타 Script API 성공으로 분류하지 않는다.
+
+0.0.20의 안정/베타 팩 공통 스크립트는 동일하고 manifest의 서버 API 의존성은 2.8.0/2.9.0-beta로 분리됐던 기록이 있다. 현재 유지하는 0.0.28 배포 후보는 안정 2.8.0이며 기존 API 유무 검사 경로를 그대로 유지한다. 이번 비교는 새 베타 팩의 설치·빌드·실게임 시험이 아니다.
+
+근거: [QA 6~12단계 날씨](EDUCATION_COMMAND_RUNTIME_QA_STAGES_06_TO_12_PLAN_KO.md#L182), [브릿지 0.0.12](EDUCATION_COMMAND_RUNTIME_QA_BRIDGE_012_KO.md#L162), [베타 비교](EDUCATION_COMMAND_RUNTIME_QA_BRIDGE_012_KO.md#L207), [GameTest 초기·후속](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L361), [API 성공 보완](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L402), [0.0.20](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L870), [0.0.22](EDUCATION_COMMAND_RUNTIME_QA_PLAN_KO.md#L954). 이전 판정 원장 및 실패 자료는 보존한다.
+
+## 8. 1차 구현 갱신 및 신규 원블록 인게임 QA 게이트
+
+기준은 원장 작성 커밋 813c97a593c382edef68516155ad28226486d27c, PXT 0.0.45 유지. A 3종만 구현한다. 일반 COMMAND와 RUN의 AST 생성 함수를 공유하고, 기존 Compiler/Validator/Preview/행동팩은 변경하지 않았다. RUN 생성은 실행이 아니다. 신규 파일, manifest 변경, 행동팩 변경, 릴리즈 없음.
+
+| 신규 RUN 함수 (MCFunctionExecuteRun) | 그룹 / 연결 | 실게임 확인 범위 |
+|---|---|---|
+| listPlayers() | COMMAND → EXECUTE → RUN · 스코어보드·태그·조회 | 명단 무조건/참, 거짓 무표시, 기존 단독 LIST 대조. |
+| testFor(check) | 같은 그룹, 기존 TESTFOR 조립값 및 엔티티 체크 기본 shadow | 확정 all 일치부터; entity/block/blocks, 상태, masked, 실제 불일치, 조건 거짓 별도 판정. |
+| scheduleDelayAdd(functionId,time,unit,mode?) | COMMAND → EXECUTE → RUN · 함수·자동화 | 기존 기본값 lesson/init, 20, 시간 단위 및 생략/replace/append 유지. 실증 대표 2S 기본 모드만 우선 검증. 가용한 읽기 전용 시험 함수 사용. |
+
+정적·모의 검사:
+- Node 24 소스 기반 `tests/dev/typed_run_name_regression.cjs`: 23개 일반/RUN AST·컴파일·중첩 대조 통과(신규 10개), RUN 값 생성 자체 무실행 및 Validator, KO/JA 라벨·도움말·placeholder 확인, visible RUN 87개.
+- `tests/EXECUTE_SHAPES_DIALOGUE_RUN_REGRESSION.cjs`: 기존 Command 통합 도구상자 기준으로 오래된 ExecuteOne namespace 기대값만 정정, 17/17 통과.
+- `tests/dev/dialogue_initiator_binding_regression.cjs`: selector, 중첩, literal/필터, snapshot, 언어와 canonical NPC 출력 회귀 통과.
+- 실제 PXT 도구상자 검사 기대값은 414→417, EXECUTE 118→121, RUN 84→87로 갱신. 현재 환경에는 PXT/TypeScript/PowerShell이 없어 실제 PXT 컴파일·Core PowerShell 전체 검사 미실행. 별도 B4 registry 테스트 7/16(실패 9개: 테스트 fixture/생성기 기존 경로 문제), MakeCode link probe는 누락 fixture로 미완료; 이 실행은 완전 원격 체크아웃이 아닌 검증된 코드 사본에서 시행했으므로 원격 전체 검사 결과로 보지 않는다. Registry 변경 없음.
+- 실제 게임 신규 원블록, JS↔Blocks, 확장 적용 SHA, 표기 및 동작은 미검증. B/L/H 후보와 교육/GameTest 후보는 기존 게이트 유지.
+
+### 인게임 QA (다음 단계, 사용자 공지 후)
+
+기존 CBX QA 월드와 UsedThis 프로젝트만 사용. 기존 행동팩 0.0.28 유지. 현재 확장 소스가 적용됐는지 확인하고, 사용자 코드 보존. PXT 버전은 사용자가 직접 관리한다. 새 월드나 프로젝트를 만들지 않는다. 설치된 시험 함수 및 안전한 시험 구역을 확인하고 쓰기 동작 없는 기존 함수만 사용한다.
+
+1. EXECUTE 원블록 RUN의 LIST/TESTFOR/SCHEDULE 3종이 올바른 하위 그룹에 표시되는지, 한영일 설명/기본 shadow/선택 인수 및 JS↔Blocks 왕복의 함수와 값 보존을 확인한다. RUN 값만 연결/생성했을 때 명령이 실행되지 않는지도 확인한다.
+2. LIST의 단독·N1·새 원블록 무조건/참/거짓 실행으로 이름과 명수 출력, 거짓에서 출력 없음 대조. 다인 시험은 별도.
+3. TESTFORBLOCKS all 일치 대표 시험을 먼저 하고 entity 유무, ID 및 상태 불일치, masked를 실제 비교 결과와 구분해 기록한다. 거짓 조건에서 미실행과 실제 검사 불일치를 구분한다.
+4. SCHEDULE 2S 기본 모드로 읽기 전용 확인용 함수 1회 발화, 거짓 조건에서 0회. 현재 팩에 실제 함수가 없는 경우 미검증 처리(팩을 새로 만들지 않음). 다른 단위/예약 정책은 대표 옵션의 JS↔Blocks 보존과 실제 실행을 따로 표시한다.
+5. 위 A의 결과와 B 보완 게이트(RQ02 movement N1/필터, RS04 이름+함수 N1/최신 scoped 취소 효과)를 기록한다. 기존 원복 방침 및 안정판/베타/실행 경로 분리 준수. 이후 B 구현, L 설계/구현, H 검증으로 순차 진행한다.
+

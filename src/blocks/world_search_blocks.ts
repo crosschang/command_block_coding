@@ -110,10 +110,7 @@ namespace Command {
     //% block="TESTFOR check $check"
     //% check.shadow="mcfunction_testfor_entity_check"
     export function testFor(check: TestForCheckValue): void {
-        let command: MCFunctionAST.TestForCommand = {
-            kind: MCFunctionAST.CommandKind.TestFor, check: check ? check.check : undefined
-        };
-        executeAudioCommand(command);
+        executeAudioCommand(MCFunctionBlocks.createTestForCommand(check));
     }
 
     /** Tests whether an entity matching the target selector exists. */

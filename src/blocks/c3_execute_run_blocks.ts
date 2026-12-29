@@ -378,6 +378,42 @@ namespace MCFunctionExecuteRun {
     export function scoreboard(action: Command.ScoreboardActionValue): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(action ? MCFunctionBlocks.createScoreboardCommand(action.command) : undefined);
     }
+    /** Creates a command value to list connected players. Connect it to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Scoreboard Tags and Queries" weight=98
+    //% blockId=mcfunction_execute_run_group_list_players
+    //% blockNamespace=Command
+    //% block="run LIST connected players"
+    export function listPlayers(): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createListPlayersCommand());
+    }
+
+    /** Creates a command value for the connected TESTFOR, TESTFORBLOCK or TESTFORBLOCKS check. Connect it to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Scoreboard Tags and Queries" weight=97
+    //% blockId=mcfunction_execute_run_group_testfor_unified
+    //% blockNamespace=Command
+    //% block="run TESTFOR check $check"
+    //% check.shadow="mcfunction_testfor_entity_check"
+    export function testFor(check: Command.TestForCheckValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTestForCommand(check));
+    }
+
+    /** Creates a command value to schedule a function from the active behavior pack after the selected time. Connect it to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Functions and Automation" weight=105
+    //% blockId=mcfunction_execute_run_group_schedule_delay_add
+    //% blockNamespace=Command
+    //% block="run SCHEDULE run $functionId after $time $unit || $mode"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% functionId.shadow="text" functionId.defl="lesson/init" time.defl=20
+    //% mode.shadow="mcfunction_schedule_delay_mode_none"
+    export function scheduleDelayAdd(functionId: string, time: number,
+        unit: MCFunctionAST.ScheduleTimeUnit, mode?: Command.ScheduleDelayModeValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.DelayAdd,
+            functionId, time, unit, mode ? mode.mode : undefined));
+    }
+
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Uses an explicitly entered Minecraft command line. Enter supported syntax without the leading slash. */
     //% subcategory="EXECUTE"
     //% group="RUN - Raw Command" weight=90

@@ -89,6 +89,14 @@ namespace MCFunctionBlocks {
             target: target ? target.target : undefined, maxHeight: maxHeight ? maxHeight.coordinate : undefined};
     }
 
+    export function createListPlayersCommand(): MCFunctionAST.CommandNode {
+        return { kind: MCFunctionAST.CommandKind.ListPlayers };
+    }
+
+    export function createTestForCommand(check: Command.TestForCheckValue): MCFunctionAST.TestForCommand {
+        return { kind: MCFunctionAST.CommandKind.TestFor, check: check ? check.check : undefined };
+    }
+
     export function createLocateCommand(kind: MCFunctionAST.LocateKind, id: string,
         options?: Command.LocateNewChunksValue): MCFunctionAST.LocateCommand {
         return {kind: MCFunctionAST.CommandKind.Locate, locateKind: kind, id: id,

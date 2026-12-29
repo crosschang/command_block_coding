@@ -17,7 +17,7 @@ const plan=[
     ['Scoreboard Tags and Queries','스코어보드·태그·조회','スコアボード・タグ・照会',20,'SCOREBOARD TAG TESTFOR LIST'],
     ['Functions and Automation Commands','함수·자동화','関数・自動化',22,'FUNCTION SCHEDULE SCRIPT SCRIPTEVENT GAMETEST'],
     ['Server and Administration Commands','서버·관리','サーバー・管理',7,'KICK|OP / DEOP|PERMISSION|SETMAXPLAYERS|WSSERVER|PACKSTACK|RELOAD'],
-    ['EXECUTE','EXECUTE','EXECUTE',118],
+    ['EXECUTE','EXECUTE','EXECUTE',121],
     ['Education Commands','교육용 명령','Education コマンド',31]
 ];
 // Flat PXT group headings within COMMAND > EXECUTE. All dedicated RUN reporters
@@ -32,8 +32,8 @@ const runGroups = [
     ["RUN - World and Environment", "RUN · 월드·환경", "RUN · ワールド・環境", "World and Environment Commands", "gamerule difficulty timeSetPreset timeSetTicks timeAddTicks timeQuery dayLock weather toggleDownfall"],
     ["RUN - Camera and Visual Effects", "RUN · 카메라·시각 효과", "RUN · カメラ・視覚効果", "Camera and Visual Commands", "camera cameraShakeAdd cameraShakeStop aimAssistSet aimAssistClear aimAssistPreset fog particle"],
     ["RUN - Audio", "RUN · 음향·음악", "RUN · サウンド・音楽", "Audio Commands", "playSound stopSound music"],
-    ["RUN - Scoreboard Tags and Queries", "RUN · 스코어보드·태그·조회", "RUN · スコアボード・タグ・照会", "Scoreboard Tags and Queries", "scoreboard tagAction tagList"],
-    ["RUN - Functions and Automation", "RUN · 함수·자동화", "RUN · 関数・自動化", "Functions and Automation Commands", "mcfunction scriptEvent"],
+    ["RUN - Scoreboard Tags and Queries", "RUN · 스코어보드·태그·조회", "RUN · スコアボード・タグ・照会", "Scoreboard Tags and Queries", "scoreboard tagAction tagList listPlayers testFor"],
+    ["RUN - Functions and Automation", "RUN · 함수·자동화", "RUN · 関数・自動化", "Functions and Automation Commands", "mcfunction scriptEvent scheduleDelayAdd"],
     ["RUN - Education Commands", "RUN · 교육용 명령", "RUN · Education コマンド", "Education Commands", "abilityMayfly worldBuilder immutableWorld removeEntity agentInteract codeBuilderNavigate codeBuilderReset takePicture resourceUriConfigure resourceUriClearTarget resourceUriClear"],
     ["RUN - Raw Command", "RUN · 명령어 직접 입력", "RUN · コマンド直接入力", null, "raw"],
 ];
@@ -45,8 +45,8 @@ function verifyPxtApis(apis) {
     // PXT webapp determines categories from effective blockNamespace and
     // includes a subcategory only when that flyout has visible blocks.
     const commands=visible.filter(b=>previousCategories.has(ns(b)));
-    assert.equal(commands.length,414,'visible command membership');
-    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,414);
+    assert.equal(commands.length,417,'visible command membership');
+    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,417);
     assert(commands.every(b=>ns(b)==='Command'),'old command drawer still visible');
     assert.deepEqual(apis.byQName.Command.attributes.subcategories,plan.map(c=>c[0]));
     const parent=commands.filter(b=>!b.attributes.subcategory);
@@ -68,7 +68,7 @@ function verifyPxtApis(apis) {
     const build=execute.filter(b=>b.attributes.group===buildGroup);
     assert.equal(build.length,17);
     assert(build.every(b=>!b.qName.startsWith('MCFunctionExecuteRun.')));
-    assert.equal(execute.filter(b=>b.qName.startsWith('MCFunctionExecuteRun.')).length,84);
+    assert.equal(execute.filter(b=>b.qName.startsWith('MCFunctionExecuteRun.')).length,87);
     for(const [group,,,category,members] of runGroups) {
         const actual=execute.filter(b=>b.attributes.group===group);
         const expected=members.split(' ').map(n=>'MCFunctionExecuteRun.'+n);
@@ -126,6 +126,6 @@ function verifyPxtApis(apis) {
         }
     }
     global.pxt.Util.setUserLanguage('en');
-    console.log('PASS actual PXT toolbox: 414 command blocks, one parent, 13 children, 2 direct tools, max 118, EXECUTE C-shaped 17 / Single Block build 17 / RUN 84 in 12 semantic groups, KO/JA labels and group headings.');
+    console.log('PASS actual PXT toolbox: 417 command blocks, one parent, 13 children, 2 direct tools, max 121, EXECUTE C-shaped 17 / Single Block build 17 / RUN 87 in 12 semantic groups, KO/JA labels and group headings.');
 }
 module.exports={verifyPxtApis};
