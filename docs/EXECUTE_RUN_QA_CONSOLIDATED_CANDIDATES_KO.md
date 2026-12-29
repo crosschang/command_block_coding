@@ -227,3 +227,39 @@ A 3개를 1차 개발 대상으로 확정한다. B 2개는 중복된 전수 시�
 - Execute/Dialogue 구조 17/17, 기존 initiator binding·snapshot·language·canonical NPC 회귀 PASS.
 - 실제 PXT 탐색 검사 기대값 COMMAND 424, EXECUTE 128, RUN 94로 갱신. TypeScript/PXT 실행 환경 부재로 실제 toolbox 생성, 전체 블록 현지화 검사와 Education RUN TypeScript 검사 미실행(모듈 부재), PowerShell Core 전체 재생성 검사 미실행. 검증된 파일 사본에서 실행한 결과이며 전체 원격 checkout/PXT typecheck를 대체하지 않는다.
 - [3차 인게임 QA 요청서](EXECUTE_RUN_PHASE3_INGAME_QA_REQUEST_KO.md)에서 실제 팩 0.0.28과 현재 확장 적용 여부, 신규 원블록, 선택 취소 실제 효과, 차원별 SESSION_KNOWN/false 조건, 한영일/왕복을 확인한다. 이후 H 후보(SCHEDULE 다른 분기, remove_all, PACKSTACK 등)의 기존 보류를 유지한다. 별도 LANG/DIALOGUE 언어 연결 문제는 이번 변경 범위 밖이며 미해결 원장으로 유지한다.
+
+
+## 11. 3차 인게임 QA 통합 및 후속 검증 범위 (2026-12-29)
+
+근거: 비공개 QA 보관소 커밋 `ad113612ada53824e27720306c2a1401407f81ea`의 `EXECUTE_RUN_PHASE3_INGAME_QA_RESULT_KO.md`와 `EXECUTE_RUN_PHASE3_INGAME_QA_MAIN.ts`. 기존 CBX QA/UsedThis 및 macOS 단일 호스트, Code Builder URL gameVersion=1.26.32, 확장 표시 v0.0.48. 공개 Extension 저장소의 0.0.48 커밋 `2ea0294e6fe5a619a1535d4025785d6957d2f5f4`의 pxt.json 및 3차 구현 포함 여부 확인. 게임이 실제 로드한 파일 해시와 활성 브릿지 팩 버전·해시, 안정/베타 여부는 별도 미확인이다. 이전 제공 행동팩 0.0.28 유지 방침과 실제 설치 확인은 구분한다.
+
+### 11.1 TICKINGAREA 대표 실게임 결과
+
+| ID | 관찰된 결과 및 독립 대조 | 판정 |
+|---|---|---|
+| C01 | 전체 차원 목록 query: ACK 10, 기본 게임 명령 안내 및 확인 기록 없음 표시. 별도 바닐라 전체 목록에서 실제 틱 영역 없음 확인. | PASS. 현재값 조회가 아닌 안내+이력. |
+| C02 | 명시 overworld의 절대 사각형 named ADD preload=true: ACK 2, 바닐라 전체 목록에 QA 영역·좌표·preload 표시. 후속 ACK 10 목록에 추가 요청 ID 및 true 기록 확인. | PASS. |
+| C03 | 명시 차원의 named PRELOAD false→true: 각각 ACK 2, 바닐라 조회에서 사전 불러오기 0→1개 대조. 후속 RUN 조회는 각각 ACK 10 및 정확한 변경 요청 ID/값 표시. | PASS. |
+| C04 | list 및 named preload query 각각 참 조건: ACK 10 및 안내+이력. 거짓 조건: ACK 2, 안내·이력 모두 없음. 4건 모두 poll=1. | PASS. 거짓 DONE을 실제 조회 성공으로 판정하지 않음. |
+| C05 | 같은 이름을 overworld/nether에 각각 추가: ACK 2. 바닐라 목록에서 2개 확인. 네더 조회는 네더 기록만, 전체는 두 차원 레코드 및 각각의 ID 표시. | PASS. |
+| C06 | overworld name REMOVE ACK 2 후 바닐라 및 세션 목록에서 overworld만 제거, nether 레코드 및 기존 ID 유지. 마지막 네더 제거 후 실제 목록 없음. | PASS. |
+| C07 | named ADD의 preload 생략 ACK 2 → 바닐라에서는 사전 불러오기 지정 0, 이력은 unknown. 좌표 기반 preload query는 원래 명령 안내 및 기록 없음, 명시 차원 없는 execute as @s list는 범위 불명 안내. 각 조회 ACK 10. | 실행한 대표 3가지 PASS. 단독 현재 차원, 상대 좌표, 원형, 다중, 중첩, 자동 이름 등은 NOT_RUN. |
+| C08 | 존재하지 않는 이름 REMOVE 및 거짓 조건 named REMOVE 각각 ACK 9 (ZERO_RESULT, cause=UNCONFIRMED). 후속 ACK 10 목록에서 신규 성공 ID는 없고 기존 성공 기록만 불확실(stale) 표시. 바닐라 목록에서 대조 영역 및 preload 유지. | 대표 PASS. 실제 timeout·통신 오류는 관찰되지 않아 NOT_RUN. |
+
+모든 시험 영역은 이름을 지정해 개별 제거했고 각 묶음 뒤 바닐라 전체 차원 목록에서 틱 영역 없음으로 원복 확인. C01/C05 일부 자동 승인 검토 시간 초과 때문에 읽기 전용 채팅 조회만 다시 준비하였으며 브릿지 변경 명령을 재전송하지 않았다. 개체의 tick_world 영역은 시험 영역과 분리하였다.
+
+ACK 2는 해당 변경 응답, ACK 10은 실제값 readback 불가, ACK 9는 성공 수 0이며 원인 미확정이다. 각각 입력 문맥과 바닐라 독립 대조로 판정하였다. 세션 이력과 실제 현재값을 동일 PASS로 합치지 않는다. 이번 구현의 명시 차원+단일 실행+named/절대 사각형 대표 범위 및 보수적 추적을 유지한다. 외부 명령, 다인, 비동기 함수 내부 변경의 전수 관측이나 안정/베타 전체 지원을 주장하지 않는다.
+
+### 11.2 나머지 게이트 및 다음 작업
+
+| 항목 | 3차 증거 | 후속 |
+|---|---|---|
+| A01–A03 | 기존 UsedThis에 시험 코드 추가 후 JS→Blocks→JS. 신규 SCHEDULE 3개 호출 및 TICKINGAREA 12개 호출을 검색 확인, 5종 RUN 연결 및 생략/참/거짓 표현 대표 변환 확인. | 부분 PASS. 직접 toolbox 그룹·선택 입력 조작·왕복 후 각 인수 개별 대조는 미검증. |
+| A04 | 한영일 label/help/Preview 안내의 전수 화면 검증 없음. | NOT_RUN. 에디터 언어와 Preview notice 언어를 분리해서 검증. |
+| A05 | 빈 함수 입력과 정상 함수의 블록 표현 구분은 관찰. 실제 빈 입력의 오류 및 미전송, RUN 값 자체 무실행은 미실행. | NOT_RUN(실행). 우선 후속. |
+| B01 | 2차 C자형 선택 취소의 A/check=0, A/report=1, B/check=1 결과 재사용. | 기존 경로 PASS 유지, 신규 RUN 실행과 합치지 않음. |
+| B02–B04 | 기존 `cbxph3schedule` 이벤트로 정상/참/거짓/빈 함수 입력 준비. 신규 원블록 취소 실제 발화 및 독립 N0/N1 대조 미실행. | NOT_RUN. 새 원블록 및 기존 native 대조를 따로 판정. |
+
+**결정:** TICKINGAREA 4종 RUN 및 SESSION_KNOWN을 위 대표 범위에서 실게임 검증 완료로 채택한다. 기능 실패가 발견되지 않은 상태이므로 행동팩·AST·Compiler·Preview를 재수정하지 않고, 확인된 C01–C08 대표 시험을 반복하지 않는다. 미검증 변형의 표기는 유지한다. 후속 [SCHEDULE·UI 집중 QA 요청서](EXECUTE_RUN_PHASE3_REMAINING_QA_REQUEST_KO.md)에서 A01–A05의 미검증 범위 및 B02–B04를 완료 또는 근거 있게 BLOCKED 처리한 뒤, 나머지 RUN 후보를 기존 문헌/안정·베타 QA 및 실제 지원 범위로 확정한다. 별도 LANG/DIALOGUE 언어 연결 문제 및 Core PowerShell 전체 재생성/PXT 통합 검사는 이후 작업이며 아직 완료로 표시하지 않는다.
+
+이번 갱신은 QA 문서만 수정한다. 사용자 변경 PXT 0.0.48, 94개 공개 RUN 기대값, 기존 확장 소스와 행동팩 유지. 새 실제 QA/컴파일/모의 실행을 수행했다고 기록하지 않는다.
