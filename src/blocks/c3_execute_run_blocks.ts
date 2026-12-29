@@ -414,6 +414,69 @@ namespace MCFunctionExecuteRun {
             functionId, time, unit, mode ? mode.mode : undefined));
     }
 
+    /** Creates a command value to cancel only the specified function scheduled for a named ticking area. Both names are required; connect to RUN or a dialogue command input. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Functions and Automation" weight=104
+    //% blockId=mcfunction_execute_run_group_schedule_area_clear_named
+    //% blockNamespace=Command
+    //% block="run SCHEDULE cancel runs for ticking area $name function $functionId"
+    //% name.shadow="text" name.defl="lesson" functionId.shadow="text" functionId.defl=""
+    export function scheduleAreaClearNamed(name: string, functionId: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createScheduleAreaClearNamedCommand(name, functionId, true));
+    }
+
+    /** Creates a command value to add a rectangular or circular ticking area with an optional name and preload setting. Connect to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Building and Exploration" weight=97
+    //% blockId=mcfunction_execute_run_group_ticking_area_add_region
+    //% blockNamespace=Command
+    //% block="run TICKINGAREA add $area || name $name | $preload"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% area.shadow="mcfunction_schedule_box" name.shadow="text" name.defl="lesson"
+    //% preload.shadow="mcfunction_area_preload_none"
+    export function tickingAreaAddRegion(area: Command.AreaValue, name?: string, preload?: Command.AreaPreloadValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Add,
+            area ? area.area : undefined, name, undefined, preload ? preload.enabled : undefined));
+    }
+
+    /** Creates a command value to remove the referenced ticking area. Connect to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Building and Exploration" weight=96
+    //% blockId=mcfunction_execute_run_group_ticking_area_remove
+    //% blockNamespace=Command
+    //% block="run TICKINGAREA remove $reference"
+    //% reference.shadow="mcfunction_area_reference_name"
+    export function tickingAreaRemove(reference: Command.TickingAreaReferenceValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Remove,
+            undefined, undefined, reference ? reference.reference : undefined));
+    }
+
+    /** Creates a command value to query or change a ticking area's preload setting. Omit the setting to query. Session history in Preview is not a live world reading. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Building and Exploration" weight=95
+    //% blockId=mcfunction_execute_run_group_ticking_area_preload
+    //% blockNamespace=Command
+    //% block="run TICKINGAREA preload $reference || $preload"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    //% reference.shadow="mcfunction_area_reference_name"
+    //% preload.shadow="mcfunction_area_preload_none"
+    export function tickingAreaPreload(reference: Command.TickingAreaReferenceValue, preload?: Command.AreaPreloadValue): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.Preload,
+            undefined, undefined, reference ? reference.reference : undefined, preload ? preload.enabled : undefined));
+    }
+
+    /** Creates a command value to list ticking areas in the current dimension or all dimensions. Preview may show acknowledged session history, not a live world list. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Building and Exploration" weight=94
+    //% blockId=mcfunction_execute_run_group_ticking_area_list
+    //% blockNamespace=Command
+    //% block="run TICKINGAREA list || all dimensions $allDimensions"
+    //% expandableArgumentMode="enabled" inlineInputMode=external
+    export function tickingAreaList(allDimensions?: boolean): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.List,
+            undefined, undefined, undefined, undefined, allDimensions));
+    }
+
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Uses an explicitly entered Minecraft command line. Enter supported syntax without the leading slash. */
     //% subcategory="EXECUTE"
     //% group="RUN - Raw Command" weight=90

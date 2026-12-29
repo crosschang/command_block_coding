@@ -21,11 +21,11 @@ for(const file of dependencies) {
     else other.push(read(file));
 }
 const commands=['src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts','src/blocks/session_command_blocks.ts','src/blocks/world_search_blocks.ts','src/blocks/area_schedule_blocks.ts','src/blocks/simple_command_blocks.ts'].map(f=>body(f,'Command'));
-const expected=['tellRaw','title','titleRaw','replaceItem','listPlayers','testFor','scheduleDelayAdd','inputPermissionQuery','weatherQuery'];
+const expected=['tellRaw','title','titleRaw','replaceItem','listPlayers','testFor','scheduleDelayAdd','inputPermissionQuery','weatherQuery','scheduleAreaClearNamed','tickingAreaAddRegion','tickingAreaRemove','tickingAreaPreload','tickingAreaList'];
 const source=read('src/blocks/c3_execute_run_blocks.ts');
 const visible=[...(source+'\n'+read('src/blocks/c3_tag_list_run_blocks.ts')).matchAll(/((?:    \/\/%[^\n]*\n)+)    export function (\w+)/g)].filter(m=>m[1].includes('group="RUN - ')&&!m[1].includes('blockHidden=true')).map(m=>m[2]);
-assert.equal(visible.length,89);
-assert.equal(new Set(visible).size,89);
+assert.equal(visible.length,94);
+assert.equal(new Set(visible).size,94);
 for (const name of expected) {
     const block=source.match(new RegExp('block="(run [^"]+)"[\\s\\S]*?export function '+name+'\\('));
     // Anchor the annotation immediately before the intended definition.
@@ -81,7 +81,27 @@ const p2={position:A.createAbsolutePosition(2,64,3)};
 const p3={position:A.createAbsolutePosition(5,64,6)};
 const movement=Command.InputPermissionChoice.Movement;
 const self={selector:t.target.selector};
+const box=Command.scheduleBox(p1,p2);
+const circle=Command.scheduleCircle(p1,1);
+const named=Command.areaReferenceName("lesson");
+const located=Command.areaReferencePosition(p1);
+const preloadOn=Command.areaPreloadValue(true),preloadOff=Command.areaPreloadValue(false);
 const cases2=[
+ ["scheduleAreaClearNamed",["lesson","lesson/init"],"schedule on_area_loaded clear tickingarea lesson lesson/init"],
+ ["tickingAreaAddRegion",[box],"tickingarea add 1 64 2 2 64 3"],
+ ["tickingAreaAddRegion",[box,"lesson"],"tickingarea add 1 64 2 2 64 3 lesson"],
+ ["tickingAreaAddRegion",[box,"lesson",preloadOn],"tickingarea add 1 64 2 2 64 3 lesson true"],
+ ["tickingAreaAddRegion",[circle,"lesson",preloadOff],"tickingarea add circle 1 64 2 1 lesson false"],
+ ["tickingAreaRemove",[named],"tickingarea remove lesson"],
+ ["tickingAreaRemove",[located],"tickingarea remove 1 64 2"],
+ ["tickingAreaPreload",[named],"tickingarea preload lesson"],
+ ["tickingAreaPreload",[named,Command.areaPreloadNone()],"tickingarea preload lesson"],
+ ["tickingAreaPreload",[named,preloadOn],"tickingarea preload lesson true"],
+ ["tickingAreaPreload",[named,preloadOff],"tickingarea preload lesson false"],
+ ["tickingAreaPreload",[located],"tickingarea preload 1 64 2"],
+ ["tickingAreaList",[],"tickingarea list"],
+ ["tickingAreaList",[true],"tickingarea list all-dimensions"],
+ ["tickingAreaList",[false],"tickingarea list"],
  ["inputPermissionQuery",[self,movement],"inputpermission query @s movement"],
  ["inputPermissionQuery",[self,movement,Command.InputStateChoice.Enabled],"inputpermission query @s movement enabled"],
  ["inputPermissionQuery",[self,movement,Command.InputStateChoice.Disabled],"inputpermission query @s movement disabled"],
@@ -122,6 +142,16 @@ for (const [key,args,expected] of cases2) {
     const nested=A.createExecuteCommand([{kind:A.ExecuteClauseKind.As,target:t.target}],value.command);
     assert.equal(C.compileCommand(nested),"execute as @s run "+expected);
 }
+// Required RUN cancellation MUST NOT broaden a missing function to name-only.
+for(const missing of [undefined,""," ","/lesson/init"]) {
+    const invalid=MCFunctionExecuteRun.scheduleAreaClearNamed("lesson",missing).command;
+    assert(V.validateCommand(invalid).some(i=>i.code==="SCHEDULE_FUNCTION_INVALID"&&i.level===V.ValidationLevel.Error));
+    assert(V.hasError(V.validateCommand(A.createExecuteCommand([{kind:A.ExecuteClauseKind.As,target:t.target}],invalid))));
+    assert.equal(MCFunctionOrderedPreview.prepareFunctionChunk([invalid]),undefined);
+}
+Command.scheduleAreaClearNamed("lesson","");
+assert.equal(C.compileCommand(captured.at(-1)),"schedule on_area_loaded clear tickingarea lesson");
+assert(!V.hasError(V.validateCommand(captured.at(-1))));
 // The collapsed scan input must preserve the absent suffix. An actual invalid
 // enum (including NaN) must not be silently replaced by all.
 const absent=Command.testForBlocksCheck(p1,p2,p3,undefined);
@@ -140,7 +170,11 @@ for (const leaf of [
  query,
  MCFunctionExecuteRun.inputPermissionQuery(self,movement,Command.InputStateChoice.Enabled).command,
  MCFunctionExecuteRun.inputPermissionQuery(self,movement,Command.InputStateChoice.Disabled).command,
- MCFunctionExecuteRun.weatherQuery().command]) {
+ MCFunctionExecuteRun.weatherQuery().command,
+ MCFunctionExecuteRun.tickingAreaList().command,
+ MCFunctionExecuteRun.tickingAreaList(true).command,
+ MCFunctionExecuteRun.tickingAreaPreload(named).command,
+ MCFunctionExecuteRun.tickingAreaPreload(located).command]) {
     assert(MCFunctionRuntime.isBridgeDisplayQuery(leaf));
     const nested=A.createExecuteCommand([{kind:A.ExecuteClauseKind.As,target:t.target}],leaf);
     assert.equal(MCFunctionRuntime.displayQueryLeaf(nested),leaf);
@@ -156,7 +190,119 @@ assert.deepEqual(C.dialogueInitiatorBinding(whoMessage,line),{line,positions:[8]
 const whoReplace=MCFunctionExecuteRun.replaceItem(Command.replaceItemDestinationEntity(initiator,A.SlotLocation.Hotbar,1),"minecraft:bread").command;
 const replaceLine=C.compileCommand(whoReplace);
 assert.deepEqual(C.dialogueInitiatorBinding(whoReplace,replaceLine),{line:replaceLine,positions:[19]});
-console.log("PASS selector name quoting / validation, 27 direct-vs-RUN AST and nested compiler cases, 8 typed query payloads, initiator positions");
+// Exercise the actual ordered submit -> nonce/status -> cleanup -> history hook.
+// The fake player is a scoreboard/receipt transport only, not a world or Script API.
+const O=MCFunctionOrderedPreview,S=MCFunctionTickingAreaSession;
+const scores=new Map();
+let receiverStatus=2,wrongNonce=false,failCommit=false;
+let commits=0;
+const player={execute(line) {
+    const tokens=line.split(" ");
+    if(tokens[0]==="scoreboard"&&tokens[1]==="players"&&tokens[3]==="@s"){
+        const action=tokens[2],object=tokens[4];
+        if(action==="set"){scores.set(object,Number(tokens[5]));return true;}
+        if(action==="test"){const score=scores.get(object);return score!==undefined&&score>=Number(tokens[5])&&score<=Number(tokens[6]);}
+        if(action==="reset"){scores.delete(object);return true;}
+    }
+    if(line.startsWith("scriptevent cbxp4o2h:commit ")){
+        commits++;
+        if(failCommit)return false;
+        scores.set("cbxo2h",receiverStatus);
+        if(wrongNonce)scores.set("cbxo2hn",-1);
+    }
+    return true;
+}};
+const loops={pause(){}};
+const TimeQuery={GameTime:0},gameplay={timeQuery(){return 1;}};
+O.setAckTransport(O.AckTransport.PlayerScoreboard);
+O.setReceiptMode(true);
+O.setDiagnosticsEnabled(true);
+const inDim=(d,leaf,extra=[])=>A.createExecuteCommand([{kind:A.ExecuteClauseKind.In,dimension:d},...extra],leaf);
+const ow=A.ExecuteDimension.Overworld,nether=A.ExecuteDimension.Nether;
+const run=(d,k,...args)=>inDim(d,MCFunctionExecuteRun[k](...args).command);
+const submit=(node,status=2,route="native_command",fn=false)=>{
+    notices.length=0;receiverStatus=status;
+    O.submit(route,[node],false,fn);
+    assert.equal(O.lastAckStatus(),wrongNonce?O.AckStatus.Error:failCommit?O.AckStatus.SendFailed:status===0?O.AckStatus.Timeout:status);
+    return notices.filter(x=>x.includes("[SESSION_KNOWN]")).join("\n");
+};
+const allList=MCFunctionExecuteRun.tickingAreaList(true).command;
+const list=()=>submit(allList,10,"query");
+assert.match(list(),/No acknowledged record/);
+submit(run(ow,"tickingAreaAddRegion",box,"lesson",preloadOn));
+const addId=O.lastRequestId();
+submit(run(nether,"tickingAreaAddRegion",box,"lesson"));
+let history=list();
+assert.match(history,/overworld \/ lesson \/ preload=true/);
+assert(history.includes("ACK "+addId));
+assert.match(history,/nether \/ lesson \/ preload=unknown/);
+assert.match(history,/not current world state/);
+assert(!history.includes("uncertain"));
+O.setDiagnosticsEnabled(false);
+assert(!list().includes(" · ACK "));
+O.setDiagnosticsEnabled(true);
+assert(!submit(run(ow,"tickingAreaList"),10).includes("nether / lesson"));
+assert.match(submit(MCFunctionExecuteRun.tickingAreaList().command,10,"query"),/Single execution dimension not established/);
+assert.equal(submit(run(ow,"tickingAreaList"),2),"","condition false DONE query must stay silent");
+assert.equal(submit(run(ow,"tickingAreaList"),9),"","ZERO_RESULT query must stay silent");
+submit(run(ow,"tickingAreaPreload",named,preloadOff));
+assert.match(submit(run(ow,"tickingAreaPreload",named),10),/preload=false/);
+assert.match(submit(run(ow,"tickingAreaPreload",located),10),/No acknowledged record/);
+for(const status of [3,9,0]){
+    submit(run(ow,"tickingAreaPreload",named,preloadOn),status);
+    history=submit(run(ow,"tickingAreaPreload",named),10);
+    assert.match(history,/preload=false.*uncertain/);
+}
+wrongNonce=true;
+submit(run(ow,"tickingAreaPreload",named,preloadOn));
+wrongNonce=false;
+assert.match(submit(run(ow,"tickingAreaPreload",named),10),/preload=false.*uncertain/);
+failCommit=true;
+submit(run(ow,"tickingAreaPreload",named,preloadOn));
+failCommit=false;
+assert.match(submit(run(ow,"tickingAreaPreload",named),10),/preload=false.*uncertain/);
+submit(run(ow,"tickingAreaPreload",named,preloadOn));
+assert(!submit(run(ow,"tickingAreaPreload",named),10).includes("uncertain"));
+submit(run(ow,"tickingAreaRemove",named));
+assert.match(submit(run(ow,"tickingAreaList"),10),/No acknowledged record/);
+assert.match(list(),/nether \/ lesson/);
+// Missing dimension, relative geometry, coordinate references, unknown/multi
+// execution scope and batch receipts must not create false per-area records.
+submit(MCFunctionExecuteRun.tickingAreaAddRegion(box,"no_dimension").command);
+const rel=Command.scheduleBox({position:A.createRelativePosition(0,0,0)},p2);
+submit(run(ow,"tickingAreaAddRegion",rel,"relative"));
+submit(run(ow,"tickingAreaAddRegion",box));
+submit(run(ow,"tickingAreaPreload",located,preloadOn));
+const multi=inDim(ow,MCFunctionExecuteRun.tickingAreaAddRegion(box,"multi").command,
+    [{kind:A.ExecuteClauseKind.As,target:{kind:A.PlayerTargetKind.Selector,selector:sel(A.SelectorBase.AllPlayers)}}]);
+submit(multi);
+const afterAt=inDim(ow,MCFunctionExecuteRun.tickingAreaAddRegion(box,"after_at").command,[{kind:A.ExecuteClauseKind.At,target:t.target}]);
+submit(afterAt);
+submit(inDim(ow,run(ow,"tickingAreaAddRegion",box,"nested")));
+submit(run(ow,"tickingAreaAddRegion",box,"function_preview"),2,"native_command",true);
+const noReceipt=run(ow,"tickingAreaAddRegion",box,"wrong_request");
+S.acceptReceipt("native_command",noReceipt,"qgood","qwrong",O.AckStatus.Done,true);
+S.acceptReceipt("native_command",noReceipt,"qgood","qgood",O.AckStatus.Done,false);
+S.acceptReceipt("query",noReceipt,"qgood","qgood",O.AckStatus.Done,true);
+history=list();
+for(const excluded of ["no_dimension","relative","multi","after_at","nested","function_preview","wrong_request"])assert(!history.includes(excluded),excluded);
+assert.match(history,/nether \/ lesson \/ preload=unknown.*uncertain/);
+const batched=run(ow,"tickingAreaAddRegion",box,"prepared");
+receiverStatus=2;
+O.submitPrepared("native_command",O.prepareFunctionChunk([batched]),false);
+assert.equal(O.lastAckStatus(),2);
+assert(!list().includes("prepared"));
+const add=run(ow,"tickingAreaAddRegion",box,"fresh");
+submit(add);
+assert.match(list(),/fresh/);
+S.notePotentialChanges([A.createRawCommand("say unknown")]);
+assert.match(list(),/fresh.*uncertain/);
+const beforeInvalid=commits;
+O.submit("native_command",[run(ow,"scheduleAreaClearNamed","lesson","")]);
+assert.equal(O.lastAckStatus(),O.AckStatus.Rejected);
+assert.equal(commits,beforeInvalid);
+console.log("PASS single nonce-bound TICKINGAREA history: matching ACK, query fallback, stale failures, scope and opaque batch gates");
+console.log("PASS selector name quoting / validation, 42 direct-vs-RUN AST and nested compiler cases, 16 typed query payloads, initiator positions");
 `;
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'cbx-run-name-'));
 try{
@@ -171,9 +317,12 @@ try{
         read('src/compiler/compiler.ts'), read('src/validator/validator.ts'), read('src/fields/value_input.ts'),
         'const captured=[];\nnamespace Command {\nfunction executeAudioCommand(command){ captured.push(command); }\n'+commands.join('\n')+'\n}',
         read('src/blocks/command_adapter.ts'),source,
-        read('src/preview/runtime_dispatcher.ts'),read('src/preview/ordered_preview.ts'),fixture
+        read('src/preview/runtime_dispatcher.ts'),
+        'const notices=[]; namespace MCFunctionNotice { export function text(ko,en,ja){return en;} } namespace MCFunctionPreview { export function previewSay(message){notices.push(message);} export function observeSessionBooleanSetting(command){} }',
+        'Array.prototype.removeAt=function(i){return this.splice(i,1)[0];};',
+        read('src/preview/ticking_area_session.ts'),read('src/preview/ordered_preview.ts'),fixture
     ].join('\n');
     fs.writeFileSync(file,sourceText);
     cp.execFileSync(process.execPath,['--experimental-transform-types',file],{stdio:'inherit'});
 } finally {fs.rmSync(temp,{recursive:true,force:true});}
-console.log('PASS 89 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');
+console.log('PASS 94 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');

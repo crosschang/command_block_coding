@@ -199,3 +199,31 @@ A 3개를 1차 개발 대상으로 확정한다. B 2개는 중복된 전수 시�
 - Execute/Dialogue 구조 17/17 및 initiator 기존 회귀 통과. 새 RUN 값의 단독 무실행 확인. PXT 실제 flyout 기대값 COMMAND 419, EXECUTE 123, RUN 89로 갱신(실제 PXT 컴파일·인게임 미실행). Node 모의 fixture에는 TypeScript namespace enum 연결을 위한 보완이 있으며 실제 게임/Script API의 대체 테스트가 아니다.
 - Core PowerShell과 PXT 전체 검사는 현재 작업 환경에서 해당 런타임·도구를 사용할 수 없어 미실행. 이전 B4/fixture 문제는 해결했다고 주장하지 않는다.
 - 행동팩과 PXT 0.0.46 유지. 다음 단계는 [2차 인게임 QA 요청서](EXECUTE_RUN_PHASE2_INGAME_QA_REQUEST_KO.md)의 시험이다. 기존 예약 취소/SESSION_KNOWN 조건 충족 여부 및 LANG/DIALOGUE는 별도 보존한다.
+
+## 10. 2차 인게임 QA 통합 및 3차 구현 (2026-12-29)
+
+근거: 별도 QA 보관소의 `dc345cdfbac3631a9cfe02344598ce57c8b0107b`, `EXECUTE_RUN_PHASE2_INGAME_QA_RESULT_KO.md`. 기존 CBX QA/UsedThis, 보고된 macOS Code Builder URL gameVersion=1.26.32·확장 0.0.46·단일 호스트. 표시 버전과 실제 로드 SHA, 설치 팩의 해시, 각 실행의 nonce/ACK 원문은 별도 확인되지 않았다. 이전 베타와 안정판의 결과는 각각 보존한다.
+
+| 대상 | 2차 결과와 판정 범위 | 3차 결정 |
+|---|---|---|
+| TESTFORBLOCKS | 상태 인수 생략으로 실제 일치 및 불일치 확인, JS↔Blocks↔JS 성공. 명시 all/masked는 이번 회차 미재시험(과거 증거 유지). | 2차 수정 유지. 전체 조합 PASS로 확대하지 않음. |
+| INPUTPERMISSION query | 활성 movement에 대해 필터 생략/enabled/disabled 대조, 신규 원블록. 거짓 출력의 없음은 해석에 주의. 비활성 및 기타 permission, 다인 미확인. | 기존 RUN 유지, 나머지는 별도 QA. |
+| WEATHER query | 비 상태 실제 확인. 참 조건에서 기존 바닐라 조회 안내 및 readback 실패, 거짓 조건에서 추가 출력 없음. 현재값 반환은 확인하지 못함. | 조회 제한 유지. 이전 베타 CURRENT 사례와 현재 안정판 안내를 혼동하지 않음. |
+| SCHEDULE 이름+함수 취소 | 대기 A/check, A/report, B/check에서 기존 C형 취소 후 A/check=0, A/report=1, B/check=1. 시험 예약 원복. 독립 N0/N1 및 요청 ID·신규 원블록은 미확인. QA-07-029, qa18sch, qa19run 13의 이전 선택 취소 효과와 일치. | 이름·함수를 **모두 명시**하는 RUN 후보 구현. 이름만 취소하거나 다른 SCHEDULE 분기는 추가하지 않음. |
+| TICKINGAREA list | all-dimensions 참에서 기존 안내, 거짓 무표시. BEGIN/RETURN만으로 실제 ACK를 확정하지 못함. | 제한적 RUN 후보 구현. 현재값 조회가 아니라 기존 안내 + ACK로 확인한 세션 기록 표시 단계. |
+| TICKINGAREA add/preload/remove | 이름 지정 영역의 add, preload true/false, remove를 실제 바닐라 대조 명령으로 관찰. RETURN 전에 조회하면 이전 상태가 보일 수 있음. 실제 실행 경로·차원 절·ID·ACK 원문은 미확인. | named 대표 동작은 구현 후보로 채택. 기존 영역·선택 인수 재사용. 좌표·원형·이름 생략 등 다른 RUN 조합은 미검증. |
+
+### 10.1 구현
+
+- `MCFunctionExecuteRun.scheduleAreaClearNamed(name,functionId)` 및 `tickingAreaAddRegion`, `tickingAreaRemove`, `tickingAreaPreload`, `tickingAreaList` 5개. 기존 일반 COMMAND와 공통 AST 생성 경로, 고유한 blockId, 기존 기본 shadow·선택 인수 생략 유지. SCHEDULE RUN만 빈 함수 입력을 canonical Validator의 ERROR로 전달해 넓은 취소를 막는다. 기존 일반 COMMAND의 함수 생략 문법은 보존한다.
+- `src/preview/ticking_area_session.ts` 추가 및 pxt.json.files 등록. PXT 버전은 사용자가 올려 둔 0.0.47 그대로 유지. Compiler·Validator·query wire format·행동팩 변경 없음.
+- 명시 차원+단일 실행 범위의 typed named ADD(절대 좌표)/PRELOAD true/false/REMOVE를 1개 native_command 및 nonce 일치 DONE(2)일 때만 기록/갱신/삭제한다. 차원·이름을 키로 사용하며 생략된 preload는 unknown으로 저장한다. 실행 가능 여부 확인과 실제 영속 상태는 별도다.
+- 단일 typed list/preload 조회의 READBACK_UNAVAILABLE(10)에서만 기존 바닐라 조회 안내 뒤에 SESSION_KNOWN 추가. DONE(거짓 조건 등을 포함), ZERO_RESULT, 오류, timeout 등에 새로운 기록이나 조회 성공을 표시하지 않는다. 현 차원 조회는 명시 차원 필요, 모든 차원 조회는 확인된 기록만 표시. 영역의 현재 존재/개수 또는 현재 preload 값을 단정하지 않는다.
+- 명확하지 않은 변경 시도·legacy/direct 경로·Raw/function/예약/opaque batch는 관련 기록을 불확실로 표시한다. 좌표 참조, 미지 차원, 자동 이름, 다중·중첩 실행/묶음 ACK는 개별 새 기록을 생성하지 않는다. 외부 바닐라 명령, 다른 학생의 명령, 예약/버튼/함수 내부의 지연 변경은 전수 관측하지 못하므로 언제나 실제값이 아닌 기록으로 표기한다. 최대 64개 기억/최근 12개 표시, 진단 모드에서 이전 ACK ID를 확인할 수 있다. 세션 종료 뒤 영구 저장하지 않는다.
+
+### 10.2 검증
+
+- Node 24 `tests/dev/typed_run_name_regression.cjs`: 42개 일반/RUN AST·중첩 문자열 대조, 16개 query payload, 필수 예약 ID 누락 시 Validator 오류 및 미전송, 94개 RUN 공개 함수/신규 한·일 label/help·placeholder, 기존 selector/initiator 회귀 PASS. 실제 ordered submit 코드와 가상 scoreboard 수신기 대조로 동일 nonce/DONE, 불일치, ZERO_RESULT/ERROR/timeout/전송 실패, 거짓 쿼리 DONE 무표시, 차원 분리, 명시값·생략 구분, 불확실 기록, prepared/function preview 배제 검증. 수신기/게임 자체는 모의 대상이다.
+- Execute/Dialogue 구조 17/17, 기존 initiator binding·snapshot·language·canonical NPC 회귀 PASS.
+- 실제 PXT 탐색 검사 기대값 COMMAND 424, EXECUTE 128, RUN 94로 갱신. TypeScript/PXT 실행 환경 부재로 실제 toolbox 생성, 전체 블록 현지화 검사와 Education RUN TypeScript 검사 미실행(모듈 부재), PowerShell Core 전체 재생성 검사 미실행. 검증된 파일 사본에서 실행한 결과이며 전체 원격 checkout/PXT typecheck를 대체하지 않는다.
+- [3차 인게임 QA 요청서](EXECUTE_RUN_PHASE3_INGAME_QA_REQUEST_KO.md)에서 실제 팩 0.0.28과 현재 확장 적용 여부, 신규 원블록, 선택 취소 실제 효과, 차원별 SESSION_KNOWN/false 조건, 한영일/왕복을 확인한다. 이후 H 후보(SCHEDULE 다른 분기, remove_all, PACKSTACK 등)의 기존 보류를 유지한다. 별도 LANG/DIALOGUE 언어 연결 문제는 이번 변경 범위 밖이며 미해결 원장으로 유지한다.

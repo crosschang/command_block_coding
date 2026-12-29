@@ -249,6 +249,7 @@ namespace MCFunctionPreview {
     ): void {
         // Only API-reported successes are remembered, never false results.
         // Neither a true result nor the stored value proves current world state.
+        MCFunctionTickingAreaSession.notePotentialChanges([command]);
         if (success) observeSessionBooleanSetting(command);
         if (command.kind == MCFunctionAST.CommandKind.Gamerule) {
             if (!success) return;

@@ -240,7 +240,6 @@ namespace Command {
     //% expandableArgumentMode="enabled" inlineInputMode=external
     //% name.shadow="text" name.defl="lesson" functionId.shadow="text" functionId.defl=""
     export function scheduleAreaClearNamed(name: string, functionId?: string): void {
-        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaClearNamed, functionId,
-            undefined, undefined, undefined, undefined, name));
+        executeAudioCommand(MCFunctionBlocks.createScheduleAreaClearNamedCommand(name, functionId));
     }
 }

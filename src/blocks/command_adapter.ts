@@ -131,6 +131,17 @@ namespace MCFunctionBlocks {
             time: time, unit: unit, mode: mode, area: area, name: name};
     }
 
+    /** The typed RUN cancellation requires a function; ordinary COMMAND keeps its optional suffix. */
+    export function createScheduleAreaClearNamedCommand(name: string, functionId?: string,
+        requireFunction = false): MCFunctionAST.ScheduleCommand {
+        const command = createScheduleCommand(MCFunctionAST.ScheduleAction.AreaClearNamed, functionId,
+            undefined, undefined, undefined, undefined, name);
+        // Defined empty string is invalid in the canonical Validator. Never turn
+        // an empty required RUN input into the broader name-only cancellation.
+        if (requireFunction && !functionId) command.functionId = "";
+        return command;
+    }
+
     export function createStructureSaveCommand(name: string, from: MCFunctionPositionFields.PositionValue,
         to: MCFunctionPositionFields.PositionValue, options?: MCFunctionAST.StructureSaveOptions): MCFunctionAST.StructureCommand {
         return MCFunctionAST.createStructureCommand(MCFunctionAST.StructureAction.Save, name,

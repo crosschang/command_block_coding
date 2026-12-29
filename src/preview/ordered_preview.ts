@@ -624,6 +624,7 @@ namespace MCFunctionOrderedPreview {
             if (!sendChunkFrame("scriptevent " + CHUNK_PART + " " + id + " " + i + " " + plan.substr(i * CHUNK_CHARS, CHUNK_CHARS))) return;
         }
         recordExecutionStage("COMMIT_BEFORE");
+        MCFunctionTickingAreaSession.notePotentialChanges(nodes);
         if (!sendChunkFrame("scriptevent " + CHUNK_COMMIT + " " + id)) return;
         lastReceipt = AckStatus.Submitted;
         clockMark("TRANSFER_RETURN");
@@ -632,6 +633,8 @@ namespace MCFunctionOrderedPreview {
         lastReceipt = waitReceipt(name, id);
         if (lastReceipt == AckStatus.Done && name == "native_command" && nodes && nodes.length == 1)
             MCFunctionPreview.observeSessionBooleanSetting(nodes[0]);
+        if (!prepared && !functionPreview && nodes && nodes.length === 1 && payload.steps === 1)
+            MCFunctionTickingAreaSession.acceptReceipt(name, nodes[0], id, lastId, lastReceipt, usesChunkTransport());
         recordExecutionStage("ACK_RETURN status=" + lastReceipt);
         clockMark("VERIFY_EXIT");
         inFlight = false;
@@ -771,6 +774,7 @@ namespace MCFunctionOrderedPreview {
             return;
         }
         trace("SEND_BEGIN", requestId);
+        MCFunctionTickingAreaSession.notePotentialChanges(nodes);
         let submitted = player.execute(frame);
         trace(submitted ? "SEND_RETURN_TRUE" : "SEND_RETURN_FALSE", requestId);
         if (!submitted) {

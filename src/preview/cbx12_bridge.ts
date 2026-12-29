@@ -92,6 +92,7 @@ namespace MCFunctionCBX12Bridge {
             return;
         }
         let compiled = MCFunctionCompiler.compileCommand(command);
+        MCFunctionTickingAreaSession.notePotentialChanges([command]);
         sendCompiled(compiled);
     }
 

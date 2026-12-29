@@ -102,6 +102,7 @@
         "src/preview/cbx12_bridge.ts",
         "src/preview/runtime_dispatcher.ts",
         "src/preview/cbx_tag_list_direct.ts",
+        "src/preview/ticking_area_session.ts",
         "src/preview/ordered_preview.ts",
         "src/preview/cbx_live_query.ts",
         "src/preview/cbx_core_reply.ts",
