@@ -93,6 +93,11 @@ namespace MCFunctionBlocks {
         return { kind: MCFunctionAST.CommandKind.ListPlayers };
     }
 
+    export function createPackStackCommand(stackType: MCFunctionAST.PackStackType,
+        details?: MCFunctionAST.PackStackDetails): MCFunctionAST.PackStackCommand {
+        return {kind: MCFunctionAST.CommandKind.PackStack, stackType: stackType, details: details};
+    }
+
     export function createTestForCommand(check: Command.TestForCheckValue): MCFunctionAST.TestForCommand {
         return { kind: MCFunctionAST.CommandKind.TestFor, check: check ? check.check : undefined };
     }
@@ -129,6 +134,14 @@ namespace MCFunctionBlocks {
         if (action === MCFunctionAST.ScheduleAction.AreaClearNamed && functionId === "") functionId = undefined;
         return {kind: MCFunctionAST.CommandKind.Schedule, action: action, functionId: functionId,
             time: time, unit: unit, mode: mode, area: area, name: name};
+    }
+
+    /** Restrict the scope to the three function-specific cancellation actions. */
+    export function createScheduleCancelCommand(scope: Command.ScheduleCancelScope,
+        functionId: string): MCFunctionAST.ScheduleCommand {
+        const action = scope === Command.ScheduleCancelScope.All || scope === Command.ScheduleCancelScope.Delay ||
+            scope === Command.ScheduleCancelScope.Area ? <MCFunctionAST.ScheduleAction><number>scope : <MCFunctionAST.ScheduleAction>-1;
+        return createScheduleCommand(action, functionId);
     }
 
     /** The typed RUN cancellation requires a function; ordinary COMMAND keeps its optional suffix. */

@@ -425,6 +425,29 @@ namespace MCFunctionExecuteRun {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createScheduleAreaClearNamedCommand(name, functionId, true));
     }
 
+    /** Creates a command value to schedule a function when the connected rectangular, circular or named ticking area loads. Connect it to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Functions and Automation" weight=103
+    //% blockId=mcfunction_execute_run_group_schedule_area_add
+    //% blockNamespace=Command
+    //% block="run SCHEDULE run $functionId when area $area loads"
+    //% area.shadow="mcfunction_schedule_named_area" functionId.shadow="text" functionId.defl="lesson/init"
+    export function scheduleAreaAdd(area: Command.AreaValue, functionId: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createScheduleCommand(MCFunctionAST.ScheduleAction.AreaAdd,
+            functionId, undefined, undefined, undefined, area ? area.area : undefined));
+    }
+
+    /** Creates a command value to cancel delayed, area-loaded or all scheduled runs of the specified function. Enter the function ID. Connect it to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Functions and Automation" weight=102
+    //% blockId=mcfunction_execute_run_group_schedule_cancel
+    //% blockNamespace=Command
+    //% block="run SCHEDULE cancel $scope for function $functionId"
+    //% functionId.shadow="text" functionId.defl="lesson/init"
+    export function scheduleCancel(scope: Command.ScheduleCancelScope, functionId: string): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createScheduleCancelCommand(scope, functionId));
+    }
+
     /** Creates a command value to add a rectangular or circular ticking area with an optional name and preload setting. Connect to RUN or a dialogue command input; it does not execute on its own. */
     //% subcategory="EXECUTE"
     //% group="RUN - Building and Exploration" weight=97
@@ -475,6 +498,27 @@ namespace MCFunctionExecuteRun {
     export function tickingAreaList(allDimensions?: boolean): Command.ExecuteRunValue {
         return new Command.ExecuteRunValue(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.List,
             undefined, undefined, undefined, undefined, allDimensions));
+    }
+
+    /** Creates a command value to remove all ticking areas in the executing dimension. Other dimensions are not targeted by this command. Check the scope before running; the value does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Building and Exploration" weight=93
+    //% blockId=mcfunction_execute_run_group_ticking_area_remove_all
+    //% blockNamespace=Command
+    //% block="run TICKINGAREA remove all"
+    export function tickingAreaRemoveAll(): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createTickingAreaCommand(MCFunctionAST.TickingAreaAction.RemoveAll));
+    }
+
+    /** Creates a PACKSTACK command value for server or client packs with optional detail level. In EXECUTE Preview the reported success count is not a pack count. Use game chat for actual packs, names, UUIDs and versions. Connect to RUN or a dialogue command input; it does not execute on its own. */
+    //% subcategory="EXECUTE"
+    //% group="RUN - Server and Administration" weight=110
+    //% blockId=mcfunction_execute_run_group_packstack
+    //% blockNamespace=Command
+    //% block="run PACKSTACK list $stackType packs || $details"
+    //% expandableArgumentMode="enabled"
+    export function packStack(stackType: MCFunctionAST.PackStackType, details?: MCFunctionAST.PackStackDetails): Command.ExecuteRunValue {
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createPackStackCommand(stackType, details));
     }
 
     /** Creates a command value for a RUN or dialogue command input; it does not execute on its own. Uses an explicitly entered Minecraft command line. Enter supported syntax without the leading slash. */

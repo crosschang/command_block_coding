@@ -118,3 +118,9 @@ AGENT 세부 조사: `commands/agent.ts`의 22개 AgentAction.
 - [실행 라우팅·조회·제한](../src/preview/runtime_dispatcher.ts), [조회 회귀](../tests/SESSION_COMMANDS_REGRESSION.cjs), [범위 조회 모의 테스트](../tests/dev/chunk_functionfile_runtime_mock.cjs).
 - 일반 COMMAND: [simple command](../src/blocks/simple_command_blocks.ts), [world search](../src/blocks/world_search_blocks.ts), [session](../src/blocks/session_command_blocks.ts), [area/schedule](../src/blocks/area_schedule_blocks.ts), [Agent](../src/blocks/agent_blocks.ts), [GameTest](../src/blocks/gametest_blocks.ts), [C4](../src/blocks/c4_help_blocks.ts).
 - [실게임 QA 원장](EDUCATION_COMMAND_RUNTIME_QA_CHECKLIST_KO.csv), [교육 명령 RUN 실증 근거](EDUCATION_EXECUTE_RUN_EVIDENCE_KO.md). 기준자료에 존재하는 단독 실행·모의·바닐라 RUN·브릿지 실게임을 서로 같은 판정으로 승격하지 않았다.
+
+## 6. 2026-12-30 진행 상태 갱신
+
+위 전수 조사 수치는 조사 시점(0.0.44)을 보존한다. 최신 통합 원장의 1~4차 QA/구현 기록을 기준으로 일반 후보 14개 중 14개 전용 RUN 구현(84→98). 이번 신규는 PACKSTACK 1개, SCHEDULE 2개, TICKINGAREA 1개다. PACKSTACK의 상세/실제 개수 Preview 제한 유지. 새 4종의 원블록 실게임 및 다국어 확인은 별도 QA 대기이며, 대표 N0/N1 및 기존 C자형 실게임 결과와 구분한다.
+
+함수 생략 이름 전용 취소 RUN은 아직 미검증(기존 일반 COMMAND 문법과 필수 함수 지정 RUN 모두 유지). GAMETEST 개발용 후보와 Education 기존 11개 RUN의 빠진 하위 동작은 별도 후보. 호스트 채팅·내보내기 전용 등 제외된 명령은 검증 없는 신규 RUN으로 추가하지 않는다. LANG/DIALOGUE 언어 연결은 별도 작업이다. 최신 결과와 판정은 [통합 QA 원장](EXECUTE_RUN_QA_CONSOLIDATED_CANDIDATES_KO.md) §13을 참조한다.

@@ -298,3 +298,27 @@ SCHEDULE 이름만 취소(함수 생략) 변형은 일반 COMMAND의 기존 AST�
 - 가상 scoreboard/ACK 수신기를 이용한 remove_all 차원별 stale 처리 및 범위 미확인 시 전체 불확실 처리 PASS. 실제 삭제/현재 세계 상태를 증명하지 않는다. 기존 42개 AST 대조, TICKINGAREA 기록 게이트, 94개 공개 RUN, 한·일 도움말/placeholder, 구조 테스트 17/17, initiator 회귀 PASS.
 - 기존 소스 파일 사본의 해당 소스·fixture blob SHA와 remote manifest를 확인하여 검사했다. PXT 타입 검사/Blockly/실제 게임, Core PowerShell 전체 재생성 미실행. 공개 API·기존 명령 AST/Compiler/Validator·행동팩 및 pxt.json은 변경하지 않는다. 따라서 새 사용자용 RUN은 아직 0개이다.
 - [4차 사전 인게임 QA 요청서](EXECUTE_RUN_PHASE4_PREIMPLEMENTATION_QA_REQUEST_KO.md): 기존 C자형으로 후보를 먼저 확인. PASS가 있는 최소 범위만 이후 전용 RUN으로 추가하고, 판정이 불충분한 나머지를 미검증 또는 제한으로 명시한다. 테스트/문서만 변경하므로 Extension 재릴리즈 및 팩 교체 불필요.
+
+## 13. 4차 인게임 QA 통합 및 일반 RUN 4종 구현 결정 (2026-12-30)
+
+근거: 별도 QA 보관소 `7902a206fb85f3172b1702069d0fd5dbb937c514`의 `EXECUTE_RUN_PHASE4_PACKSTACK_QA_RESULT_KO.md` (blob `7e5a485d9c70ca4f3ccc48ca139696e71c2c4f8e`). 요청서 `cef2b8c`, 기존 CBX QA / UsedThis, macOS, 표시/보고 기준 Extension 0.0.48, Code Builder URL gameVersion=1.26.32. 기본 명령에서 CBX Runtime Unified DEV 0.0.28 및 CBX Classroom Dialogue UI 1.0.4 확인. 실제 로드 SHA, 팩 해시, Beta APIs 및 전체 접속자 수 미확인. 기존 시험 결과와 수집 환경을 유지한다.
+
+| 후보 | 실제 검증 결과 | 구현 확정 범위 |
+|---|---|---|
+| RQ05 PACKSTACK | P01~06, N0/N1 참·거짓/O0/C+/C− 총 36경로. 기본 명령 실제 목록/상세 및 N1 조건 대조 정상. O0 독립 집계 일치: server=14, client=18, server exclude-vanilla=11, client exclude-vanilla=13. verbose의 O0 67/71은 독립 집계하지 않음. C+는 6옵션 모두 ACK=10, 실행 결과 합계 1(팩 수 아님); C− ACK=10, 0 또는 조건 불충족 안내, 새 팩 정보 없음. 전체 P MIXED(조회 상세/개수 제한). | 바닐라 EXECUTE RUN 문법·조건 적용 확인에 근거해 typed RUN 1종(서버/클라이언트, 기본/상세/기본 팩 제외) 추가. Preview는 기존 안내/전송 유지, 실제 팩 수·상세 반환 기능의 성공으로 확대하지 않음. |
+| RS03 SCHEDULE area add | A01~03의 N0/N1/O0/C+/C− 15경로 PASS. 박스와 원형 및 미등록 이름은 실행 전 check/report 0/0, 로드 후 참 1/1, 거짓 0/1. C+ q336481_1/5/8 DONE, C− q336481_2/6/9 ZERO_RESULT. 이름 지정 영역으로 예약 후 생성 시 발화 확인. | 기존 박스·원형·이름 영역 입력과 함수 ID를 재사용한 RUN 1종. 상대 좌표, 다른 반경, 모든 차원/다인은 이번 범위 밖. |
+| RS02 SCHEDULE cancel | S01~03 N0/N1/C+와 S04 각 취소 범위 C−, 12경로 PASS. A(delay)/A(area)/B(delay)/B(area)는 지연 0/1/1/1, 영역 1/0/1/1, 지정 함수 전체 0/0/1/1, 각 거짓 1/1/1/1. 최초 N1 S01/N0 S03 시간 초과 제출 안 됨(NOT_RUN), 별도 재준비 후 PASS. 진단 ACK와 실제 발화 대조. | 일반 COMMAND의 취소 범위와 공통 AST 어댑터를 공유하는 RUN 1종. 취소 범위는 지정 함수에 한정. 함수명 생략/잘못된 값은 차단하며 이름만 취소 RUN으로 확장하지 않음. |
+| RA05 TICKINGAREA remove_all | 별도 승인 후 N0/N1/C+는 오버월드 2→0·네더 1 유지; C−는 2/1 유지. C+ q578305_10 DONE, C− q578305_14 ZERO_RESULT. 매회 시험 영역 원복 0/10. | 명시 실행 문맥의 전체 영역 제거 RUN 1종. 엔티티 tick_world 및 SESSION_KNOWN 실게임은 미검증. 기존 이력의 보수적 불확실 표시 유지(현재 월드 목록으로 단정하지 않음). |
+
+기존 4차 임시 시험 코드의 일부가 UsedThis에 남아 있다는 보고가 있다. P단계 이벤트 제거는 다음 편집기 재진입 시 확인, S단계 기존 일반 블록의 scope/함수명 왕복 확인, A/T 신규 원블록 왕복은 미확인. 원복된 시험 월드 기록을 보존하며 다른 월드/프로젝트의 손실 없는 상태까지 PASS로 확대하지 않는다.
+
+사용자 승인에 따라 위 네 묶음을 구현한다. PACKSTACK은 실제 명령 실행 지원을 기준으로 포함하며, Preview readback 불가를 유지한다. 새 원블록 검증은 기존 사전 C자형/N1 결과와 별개다.
+
+### 13.1 구현 및 사전 검사
+
+- `MCFunctionExecuteRun.packStack(stackType,details?)`, `scheduleAreaAdd(area,functionId)`, `scheduleCancel(scope,functionId)`, `tickingAreaRemoveAll()` 추가. 값 자체는 실행하지 않으며 ExecuteOne 및 기존 대화 명령 입력과 같은 canonical AST 경로를 사용한다.
+- PACKSTACK와 SCHEDULE 함수별 취소의 기존 일반 COMMAND를 공통 `MCFunctionBlocks` 생성 어댑터로 재사용. 기존 enum, blockId, shadow, optional PACKSTACK details 생략, SCHEDULE 필수 함수 ID 및 잘못된 scope 차단 유지. 기존 SCHEDULE 이름+함수 RUN과 일반 COMMAND의 이름만 취소 의미를 보존한다.
+- 기존 12개 RUN 그룹을 유지하고 PACKSTACK용 `RUN - Server and Administration` 그룹 1개를 활성화(일반 COMMAND의 서버·관리와 대응). PXT 상위 카테고리 추가 없음. KO/JA 라벨·도움말·그룹, 영문 원본, 기존 옵션 현지화 재사용. 공개 RUN 94→98, PXT 탐색 검사의 기대 COMMAND 424→428, EXECUTE 128→132 및 RUN 그룹 12→13. 실제 PXT toolbox 생성은 미실행.
+- Node 24 실제 소스 기반 검사: 기존 42개 AST 대조와 16 query payload, 16개 일반 AST·32개 C자형·24개 PACKSTACK query 시나리오 및 5개 C 오류 차단, 신규 15개 일반/RUN AST 대조(기존 이름만 취소는 제외), 30개 원블록/중첩 생성·실행 경계, PACKSTACK 16개 scoped payload 시나리오, 잘못된 취소 scope·함수·영역·팩 옵션 10개 전송 차단 PASS. 실제 게임 대신 dispatch/ACK 경계 모의. remove_all의 차원별/미지 범위 보수적 stale, 기존 SESSION_KNOWN 게이트, 전체 98개 공개 RUN 및 추가 KO/JA placeholder·도움말·그룹 검사 PASS. EXECUTE/DIALOGUE 구조 17/17, initiator 및 LANG snapshot/canonical NPC 회귀 PASS.
+- Compiler·Validator·Preview 프로토콜, 세션 추적, 기존 행동팩 0.0.28 및 `pxt.json` 0.0.48 그대로 유지. 신규 PXT 등록 파일 없음. 해당 파일 단위 원격 SHA를 확인한 사본에서 실행; 전체 체크아웃/실제 PXT 타입검사·도구상자·전체 현지화/PowerShell 재생성 검사는 도구 부재로 미실행.
+- **다음 단계:** [4차 신규 원블록 인게임 QA](EXECUTE_RUN_PHASE4_INGAME_QA_REQUEST_KO.md). 실제 PASS 범위만 신규 원블록에 적용되었는지 확인한다. 전용 RUN 없는 GAMETEST 개발용과 교육 명령 하위 동작, 이름만 취소 및 LANG/DIALOGUE 언어 연결은 별도 후속 작업으로 남긴다.

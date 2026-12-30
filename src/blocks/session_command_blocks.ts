@@ -251,10 +251,7 @@ namespace Command {
     //% block="PACKSTACK list $stackType packs || $details"
     //% expandableArgumentMode="enabled"
     export function packStack(stackType: MCFunctionAST.PackStackType, details?: MCFunctionAST.PackStackDetails): void {
-        let command: MCFunctionAST.PackStackCommand = {
-            kind: MCFunctionAST.CommandKind.PackStack, stackType: stackType, details: details
-        };
-        executeAudioCommand(command);
+        executeAudioCommand(MCFunctionBlocks.createPackStackCommand(stackType, details));
     }
 
     export enum ReloadChoice {

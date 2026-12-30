@@ -21,11 +21,11 @@ for(const file of dependencies) {
     else other.push(read(file));
 }
 const commands=['src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts','src/blocks/session_command_blocks.ts','src/blocks/world_search_blocks.ts','src/blocks/area_schedule_blocks.ts','src/blocks/simple_command_blocks.ts'].map(f=>body(f,'Command'));
-const expected=['tellRaw','title','titleRaw','replaceItem','listPlayers','testFor','scheduleDelayAdd','inputPermissionQuery','weatherQuery','scheduleAreaClearNamed','tickingAreaAddRegion','tickingAreaRemove','tickingAreaPreload','tickingAreaList'];
+const expected=['tellRaw','title','titleRaw','replaceItem','listPlayers','testFor','scheduleDelayAdd','inputPermissionQuery','weatherQuery','scheduleAreaClearNamed','tickingAreaAddRegion','tickingAreaRemove','tickingAreaPreload','tickingAreaList','packStack','scheduleAreaAdd','scheduleCancel','tickingAreaRemoveAll'];
 const source=read('src/blocks/c3_execute_run_blocks.ts');
 const visible=[...(source+'\n'+read('src/blocks/c3_tag_list_run_blocks.ts')).matchAll(/((?:    \/\/%[^\n]*\n)+)    export function (\w+)/g)].filter(m=>m[1].includes('group="RUN - ')&&!m[1].includes('blockHidden=true')).map(m=>m[2]);
-assert.equal(visible.length,94);
-assert.equal(new Set(visible).size,94);
+assert.equal(visible.length,98);
+assert.equal(new Set(visible).size,98);
 for (const name of expected) {
     const block=source.match(new RegExp('block="(run [^"]+)"[\\s\\S]*?export function '+name+'\\('));
     // Anchor the annotation immediately before the intended definition.
@@ -39,6 +39,17 @@ for (const name of expected) {
         assert.deepEqual(labels[key+'|block'].match(/\$\w+/g),label.match(/\$\w+/g),key);
         assert(docs[key].length>20,key+' help');
     }
+}
+// Static metadata gate: the new group is registered once, with both
+// translations. All RUN IDs remain unique within the existing RUN namespaces.
+const runText=source+'\n'+read('src/blocks/c3_tag_list_run_blocks.ts');
+const runIds=[...runText.matchAll(/blockId=(mcfunction_execute_run_\w+)/g)].map(m=>m[1]);
+assert.equal(new Set(runIds).size,runIds.length);
+const groups=JSON.parse(read('custom.ts').match(/groups='(\[[^\n]+\])'/)[1]);
+assert.equal(groups.filter(g=>g==='RUN - Server and Administration').length,1);
+for(const locale of ['ko','ja']){
+    const labels=JSON.parse(read('_locales/'+locale+'/command_block_coding-strings.json'));
+    assert.equal(labels['{id:group}RUN - Server and Administration'],locale==='ko'?'RUN · 서버·관리':'RUN · サーバー・管理');
 }
 const scanHeader=read('src/blocks/world_search_blocks.ts').split('export function testForBlocksCheck(')[0].split('/**').at(-1);
 assert(!scanHeader.includes('scan.defl='),'optional scan must not carry an expression default');
@@ -142,9 +153,9 @@ for (const [key,args,expected] of cases2) {
     const nested=A.createExecuteCommand([{kind:A.ExecuteClauseKind.As,target:t.target}],value.command);
     assert.equal(C.compileCommand(nested),"execute as @s run "+expected);
 }
-// Remaining H candidates: exercise the existing C-shaped capture, not new
-// one-block reporters. Only the dispatch boundary is faked; no game executes.
-const pending=[
+// Phase-four commands: compare direct AST, original C-shaped capture and
+// new one-block reporters. Only the dispatch boundary is faked.
+const phase4=[
  ["scheduleCancel",[Command.ScheduleCancelScope.Delay,"lesson/init"],"schedule delay clear lesson/init"],
  ["scheduleCancel",[Command.ScheduleCancelScope.Area,"lesson/init"],"schedule on_area_loaded clear function lesson/init"],
  ["scheduleCancel",[Command.ScheduleCancelScope.All,"lesson/init"],"schedule clear lesson/init"],
@@ -156,7 +167,7 @@ const pending=[
 ];
 for(const [type,id] of [[A.PackStackType.Server,"server"],[A.PackStackType.Client,"client"]]){
     for(const [details,suffix] of [[undefined,""],[A.PackStackDetails.Default,""],[A.PackStackDetails.Verbose," verbose"],[A.PackStackDetails.VerboseWithoutVanilla," verbose exclude-vanilla"]])
-        pending.push(["packStack",[type,details],"packstack "+id+suffix]);
+        phase4.push(["packStack",[type,details],"packstack "+id+suffix]);
 }
 const runC=(handler,polarity=Command.ExecutePolarity.If)=>ExecuteC.execute(()=>{
     ExecuteC.asEntity(t);
@@ -164,7 +175,7 @@ const runC=(handler,polarity=Command.ExecutePolarity.If)=>ExecuteC.execute(()=>{
     ExecuteC.ifEntity(polarity,t);
     ExecuteC.runC(handler);
 });
-for(const [key,args,expected] of pending){
+for(const [key,args,expected] of phase4){
     Command[key](...args);
     const direct=captured.at(-1);
     assert.equal(C.compileCommand(direct),expected,key);
@@ -186,6 +197,38 @@ for(const [key,args,expected] of pending){
         }
     }
     assert.equal(dispatches.length,sent+2);
+    // Existing ordinary name-only cancellation is intentionally not exposed
+    // via the required-name-and-function RUN. Keep that exception separate.
+    if(key==="scheduleAreaClearNamed")continue;
+    const beforeReport=captured.length, beforeDispatch=dispatches.length;
+    const value=MCFunctionExecuteRun[key](...args);
+    assert(value instanceof Command.ExecuteRunValue,key);
+    assert.equal(captured.length,beforeReport,"reporter does not execute");
+    assert.equal(dispatches.length,beforeDispatch,"reporter does not dispatch");
+    assert.deepEqual(value.command,direct,key+" shared canonical AST");
+    assert(!V.hasError(V.validateCommand(value.command)),key);
+    for(const [polarity,condition] of [[Command.ExecutePolarity.If,"if"],[Command.ExecutePolarity.Unless,"unless"]]){
+        const conditional=Command.executeIfEntity(polarity,t,Command.executeEnd());
+        const scoped=key==="tickingAreaRemoveAll"?Command.executeIn(Command.ExecuteDimensionChoice.Overworld,conditional):conditional;
+        const chain=Command.executeTargetContext(Command.ExecuteTargetContextMode.As,t,
+            Command.executeTargetContext(Command.ExecuteTargetContextMode.At,t,scoped));
+        const nestedValue=ExecuteOne.command(chain,value);
+        const dimension=key==="tickingAreaRemoveAll"?"in overworld ":"";
+        assert.equal(C.compileCommand(nestedValue.command),"execute as @s at @s "+dimension+condition+" entity @s run "+expected,key);
+        assert.equal(dispatches.length,beforeDispatch+(polarity===Command.ExecutePolarity.If?0:1),"nested reporter does not dispatch");
+        ExecuteOne.execute(chain,value);
+        const nested=dispatches.at(-1);
+        assert.deepEqual(nested,nestedValue.command,key+" one-block execute and command reporter equality");
+        assert.equal(captured.length,beforeReport,"leaf must not execute separately");
+        if(key==="packStack"){
+            assert.equal(MCFunctionRuntime.displayQueryLeaf(nested),value.command);
+            assert.equal(MCFunctionOrderedPreview.prepareFunctionChunk([nested]).encoded,
+                MCFunctionOrderedPreview.encodeUtf16("\u0000?"+expected.length+":"+C.compileCommand(nested)));
+        } else {
+            assert.equal(MCFunctionRuntime.displayQueryLeaf(nested),undefined);
+        }
+    }
+    assert.equal(dispatches.length,beforeDispatch+2);
 }
 for(const [key,args] of [
  ["scheduleCancel",[-1,"lesson/init"]],
@@ -199,7 +242,32 @@ for(const [key,args] of [
     assert.equal(dispatches.length,sent,"invalid C RUN must not dispatch");
     assert.equal(structureErrors.length,errors+1);
 }
-console.log("PASS 16 pending ordinary AST cases, 32 actual C-shaped compilation/capture cases, 24 PACKSTACK query payload comparisons, 5 invalid C RUN gates");
+for(const [key,args,code] of [
+ ["scheduleCancel",[undefined,"lesson/init"],"SCHEDULE_ACTION_INVALID"],
+ ["scheduleCancel",[-1,"lesson/init"],"SCHEDULE_ACTION_INVALID"],
+ ["scheduleCancel",[A.ScheduleAction.AreaClearNamed,"lesson/init"],"SCHEDULE_ACTION_INVALID"],
+ ["scheduleCancel",[Command.ScheduleCancelScope.All,undefined],"SCHEDULE_FUNCTION_INVALID"],
+ ["scheduleCancel",[Command.ScheduleCancelScope.Delay,""],"SCHEDULE_FUNCTION_INVALID"],
+ ["scheduleCancel",[Command.ScheduleCancelScope.Area,"/lesson/init"],"SCHEDULE_FUNCTION_INVALID"],
+ ["scheduleAreaAdd",[box,""],"SCHEDULE_FUNCTION_INVALID"],
+ ["scheduleAreaAdd",[undefined,"lesson/init"],undefined],
+ ["packStack",[99],"PACKSTACK_TYPE_INVALID"],
+ ["packStack",[A.PackStackType.Server,99],"PACKSTACK_DETAILS_INVALID"]
+]){
+    const beforeDispatch=dispatches.length,beforeCapture=captured.length;
+    const invalid=MCFunctionExecuteRun[key](...args);
+    const issues=V.validateCommand(invalid.command);
+    assert(V.hasError(issues),key);
+    if(code)assert(issues.some(i=>i.code===code&&i.level===V.ValidationLevel.Error),code);
+    const chain=Command.executeAs(t,Command.executeEnd());
+    const nested=ExecuteOne.command(chain,invalid).command;
+    assert.equal(MCFunctionOrderedPreview.prepareFunctionChunk([nested]),undefined,key);
+    ExecuteOne.execute(chain,invalid);
+    assert.equal(dispatches.length,beforeDispatch,key+" invalid reporter must not dispatch");
+    assert.equal(captured.length,beforeCapture);
+}
+console.log("PASS 16 ordinary AST cases, 32 C-shaped compilation/capture cases, 24 PACKSTACK query payload scenarios, 5 invalid C RUN gates");
+console.log("PASS 15 new RUN AST comparisons, 30 one-block/nested command comparisons, 16 scoped PACKSTACK payload comparisons, 10 invalid one-block RUN gates");
 // Required RUN cancellation MUST NOT broaden a missing function to name-only.
 for(const missing of [undefined,""," ","/lesson/init"]) {
     const invalid=MCFunctionExecuteRun.scheduleAreaClearNamed("lesson",missing).command;
@@ -359,8 +427,7 @@ assert.match(list(),/fresh.*uncertain/);
 // of clearing history or inventing a world count. Fake receipts only.
 submit(run(ow,"tickingAreaAddRegion",box,"whole_remove_probe_ow"));
 submit(run(nether,"tickingAreaAddRegion",box,"whole_remove_probe_nether"));
-Command.tickingAreaRemoveAll();
-const removeAll=captured.at(-1);
+const removeAll=MCFunctionExecuteRun.tickingAreaRemoveAll().command;
 submit(inDim(ow,removeAll));
 history=list();
 assert.match(history,/overworld \/ whole_remove_probe_ow \/ preload=unknown.*uncertain/);
@@ -399,4 +466,4 @@ try{
     fs.writeFileSync(file,sourceText);
     cp.execFileSync(process.execPath,['--experimental-transform-types',file],{stdio:'inherit'});
 } finally {fs.rmSync(temp,{recursive:true,force:true});}
-console.log('PASS 94 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');
+console.log('PASS 98 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');

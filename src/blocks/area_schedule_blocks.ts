@@ -197,9 +197,7 @@ namespace Command {
     //% block="SCHEDULE cancel $scope for function $functionId"
     //% functionId.shadow="text" functionId.defl="lesson/init"
     export function scheduleCancel(scope: ScheduleCancelScope, functionId: string): void {
-        let action = scope === ScheduleCancelScope.All || scope === ScheduleCancelScope.Delay ||
-            scope === ScheduleCancelScope.Area ? <MCFunctionAST.ScheduleAction><number>scope : <MCFunctionAST.ScheduleAction>-1;
-        executeAudioCommand(MCFunctionBlocks.createScheduleCommand(action, functionId));
+        executeAudioCommand(MCFunctionBlocks.createScheduleCancelCommand(scope, functionId));
     }
 
     //% blockId=command_schedule_delay_clear group="SCHEDULE" blockHidden=true
