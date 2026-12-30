@@ -91,7 +91,7 @@ AGENT 세부 조사: `commands/agent.ts`의 22개 AgentAction.
 - 기존 1: Interact (QA-09-005, NPC의 execute as initiator에서 실제 램프 점등).
 - 이동·행동 12개: Move, Turn, Teleport, Attack, Destroy, Place, Till, Collect, Transfer, SetItem, Drop, DropAll. QA-09-002~014의 해당 일반 동작 PASS, RUN은 미확인.
 - 생성 1개: Create (QA-09-001 조건부; Code Builder C 키 및 기본 조회 경로, RUN 직접 생성 미확인).
-- 조회 8개: GetPosition, Detect, DetectRedstone, Inspect, InspectData, GetItemCount, GetItemSpace, GetItemDetail. QA-09-015~022 중 GetPosition/InspectData 조건부, 나머지 조회 실패. 먼저 반환값이나 실제 엔티티 조건을 증명해야 하며 실패 상태를 그대로 RUN에 추가하지 않는다.
+- 조회 8개: GetPosition, Detect, DetectRedstone, Inspect, InspectData, GetItemCount, GetItemSpace, GetItemDetail. QA-09-015~022 최초 기록은 조건부/실패였으나 12-20 후속 실제 단독 Agent API 8종 PASS(통합 원장 §3). 실제 RUN에서 올바른 실행자의 반환값 및 거짓 조건의 미실행은 미확인으로 신규 RUN 추가 보류.
 - 기존 일반 COMMAND의 13개 블록처럼 action 선택기와 공통 입력을 재사용한다. 21개 동작을 21개 블록으로 각각 노출할 필요가 없다. 기존 interact reporter ID는 보존한다.
 
 ## 4. 중복 추가를 피할 공통 옵션/경계
@@ -128,3 +128,8 @@ AGENT 세부 조사: `commands/agent.ts`의 22개 AgentAction.
 ## 7. 4차 최종 QA 및 안내 수정 갱신 (2026-12-30)
 
 사용자 버전 0.0.49의 신규 원블록 4종은 대표 R02/R03 각각 4/4, R04 2/2 PASS, PACKSTACK R01의 실행/조건은 확인됐으나 실제 목록/개수 반환 제한으로 MIXED 유지. 신규 RUN 한영일 도움말 12/12, 값 11개 왕복, 실게임 오류 차단 8/8 PASS. 일반 후보 14개/14개 구현 및 98개 공개 RUN 유지. 일반 PACKSTACK 안내 및 루트 EXECUTE 오류 현지화 후 최소 화면 재확인만 남았다. 전체 98종 조합·화면을 전수 실게임 PASS로 기록하지 않는다. 함수 생략 이름 전용 취소 RUN, GAMETEST 개발용, 교육 명령 하위 동작, LANG/DIALOGUE는 별도 범위다. [통합 원장 §14](EXECUTE_RUN_QA_CONSOLIDATED_CANDIDATES_KO.md) 근거 및 제한 참조.
+
+## 8. 일반 RUN 마무리 및 교육용 하위 동작 결정 (2026-12-30)
+
+- `5eddd7b`의 문구 변경 후 화면 최소 재확인은 사용자가 생략 승인(NOT_RUN / WAIVED). 이전 실게임 결과 및 수정본 정적 검사 유지, 추가 화면 PASS는 기록하지 않음. 일반 RUN 14개 추가 후보 마무리, 전체 98종 및 교육 11종 유지. PACKSTACK MIXED 등 제한 유지.
+- 교육용 나머지 동작은 기존 QA·최신 AST 및 Compiler 대조 결과 신규 RUN 실제 효과 증거가 부족하여 구현 전 HOLD. AGENT 단독 8종 조회는 12-20 보완 PASS로 정정하되 RUN 반환값 PASS는 아님. [집중 QA 요청서](EDUCATION_EXECUTE_RUN_REMAINING_QA_REQUEST_KO.md)의 A(이동·행동/권한)부터 시행하고 B(조회), C(CODEBUILDER)는 분리한다. 실제 검증된 하위 동작만 기존 공통 입력을 재사용해 구현 후보 확정. 행동팩·확장/PXT 버전 미변경.

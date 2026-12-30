@@ -356,3 +356,9 @@ SCHEDULE 이름만 취소(함수 생략) 변형은 일반 COMMAND의 기존 AST�
 - PXT 0.0.49, 행동팩 0.0.28, 기존 블록 ID/등록 파일/AST/Compiler/Validator 유지. 공개 RUN 98개 유지. 별도의 릴리스/배포는 하지 않는다.
 
 **결정:** 14개 일반 추가 후보 모두 구현 완료, 신규 원블록의 요청된 대표 기능·값 보존·도움말 및 입력 차단 QA 완료(known MIXED와 미검증 범위 유지). 남은 작업은 수정한 안내 문구의 [최소 화면 재확인](EXECUTE_RUN_PHASE4_NOTICE_FIX_QA_REQUEST_KO.md)이다. 이미 검증한 예약 및 일괄 제거를 반복하지 않는다. 일반 RUN 단계 종료와 교육용 하위 동작/GAMETEST 조사, LANG/DIALOGUE 후속 작업은 이 최소 확인 결과와 별개로 구분한다.
+
+## 15. 일반 RUN 단계 종료 결정 및 교육용 하위 동작 조사 (2026-12-30)
+
+- 사용자 승인: 최종 수정 `5eddd7b`의 도움말/이름 등 연결 문자열 관련 최소 화면 재확인은 생략한다(실행하지 않음, NOT_RUN / 사용자 승인 WAIVED). §14.3의 정적 검사 및 `f9c3586`의 실제 QA 범위는 유지한다. 수정본 화면 PASS로 변경하지 않는다. 일반 RUN 추가 후보 14/14 구현, 전체 공개 98종(교육 11종 포함) 유지. PACKSTACK 실제 목록/개수 MIXED와 기타 미검증 범위는 유지한다. 이번 일반 RUN 마무리 단계는 종료한다.
+- 교육용 §3과 실게임 QA-09-001~038, 12-20 상세 재시험, 12-26~27 RUN 실증, 최신 AgentAction/Compiler/공개 RUN API를 대조했다. AGENT 나머지 12개 이동·행동은 일반 직접 PASS, CREATE는 조건부, 조회 8종은 단독 Agent API 후속 PASS(초기 실패 보존). 모두 신규 RUN 효과/값 반환으로 승격할 증거는 미확인. ABILITY mute/worldbuilder 설정/조회, IMMUTABLEWORLD 생략 조회, CODEBUILDER 추가 옵션도 기존 실행 경로의 성공과 구분한다.
+- [교육용 추가 전 집중 QA](EDUCATION_EXECUTE_RUN_REMAINING_QA_REQUEST_KO.md) 준비. A: AGENT 실제 동작 및 능력 설정, B: 조회와 학생 소유권, C: CODEBUILDER 옵션. 우선 A단계만 요청하고 가능한 대표 C자형 경로도 구분 확인한다. 실제 효과가 입증된 동작만 다음 구현 후보로 확정한다. 기존 AGENT INTERACT ID, 공개 RUN 11종, RESOURCEURI Show 차단, 행동팩 0.0.28 및 PXT 0.0.49 유지. 신규 소스/블록 구현 없음; 인게임 QA는 미수행이다. GAMETEST 및 LANG/DIALOGUE 후속 작업은 별도 범위다.
