@@ -51,12 +51,27 @@ for(const locale of ['ko','ja']){
     const labels=JSON.parse(read('_locales/'+locale+'/command_block_coding-strings.json'));
     assert.equal(labels['{id:group}RUN - Server and Administration'],locale==='ko'?'RUN · 서버·관리':'RUN · サーバー・管理');
 }
+// The ordinary PACKSTACK help must not promise a verified pack count.
+const packHelp=read('src/blocks/session_command_blocks.ts').split('export function packStack(')[0].split('/**').at(-1);
+assert.match(packHelp,/not a verified pack list or count/);
+assert.match(packHelp,/game chat/);
+for(const [locale,caveat,chat] of [
+    ['ko',/실제 팩 목록이나 개수를 확인한 것은 아닙니다/,/게임 채팅/],
+    ['ja',/実際のパック一覧や数を確認したものではありません/,/ゲーム内チャット/]
+]){
+    const help=JSON.parse(read('_locales/'+locale+'/command_block_coding-jsdoc-strings.json'))['Command.packStack'];
+    assert.match(help,caveat);
+    assert.match(help,chat);
+}
 const scanHeader=read('src/blocks/world_search_blocks.ts').split('export function testForBlocksCheck(')[0].split('/**').at(-1);
 assert(!scanHeader.includes('scan.defl='),'optional scan must not carry an expression default');
 assert(scanHeader.includes('|| scan mode $scan'));
 const fixture=String.raw`
 import assert from "node:assert/strict";
 const A=MCFunctionAST,C=MCFunctionCompiler,V=MCFunctionValidator,R=MCFunctionResource;
+// Keep existing English regression expectations while loading the real
+// language selector. Test all three actual translations below.
+MCFunctionNotice.setLanguage(MCFunctionNotice.Language.English);
 const sel=(base,filters=[])=>({base,filters,scores:[],hasItems:[]});
 const name=(value,inverted=false)=>sel(A.SelectorBase.AllEntities,[{key:"name",value,inverted}]);
 const cases=[
@@ -268,6 +283,33 @@ for(const [key,args,code] of [
 }
 console.log("PASS 16 ordinary AST cases, 32 C-shaped compilation/capture cases, 24 PACKSTACK query payload scenarios, 5 invalid C RUN gates");
 console.log("PASS 15 new RUN AST comparisons, 30 one-block/nested command comparisons, 16 scoped PACKSTACK payload comparisons, 10 invalid one-block RUN gates");
+// Both root EXECUTE error paths retain stable codes and block dispatch.
+for(const [language,validationMessage,cycleMessage] of [
+    [MCFunctionNotice.Language.Korean,
+        "ERROR [EXECUTE_VALIDATION] EXECUTE 정의가 잘못되어 RUN 실행을 차단했습니다.",
+        "ERROR [EXECUTE_CYCLE] EXECUTE 조건 연결이 순환되어 RUN 실행을 차단했습니다."],
+    [MCFunctionNotice.Language.English,
+        "ERROR [EXECUTE_VALIDATION] Invalid EXECUTE definition; RUN blocked.",
+        "ERROR [EXECUTE_CYCLE] Cyclic EXECUTE clauses; RUN blocked."],
+    [MCFunctionNotice.Language.Japanese,
+        "ERROR [EXECUTE_VALIDATION] EXECUTE の定義が無効なため、RUN の実行を中止しました。",
+        "ERROR [EXECUTE_CYCLE] EXECUTE の条件接続が循環しているため、RUN の実行を中止しました。"]
+]){
+    MCFunctionNotice.setLanguage(language);
+    const beforeDispatch=dispatches.length,beforeCapture=captured.length,beforeNotice=notices.length;
+    ExecuteOne.execute(Command.executeAs(t,Command.executeEnd()),
+        MCFunctionExecuteRun.scheduleCancel(Command.ScheduleCancelScope.Delay,""));
+    assert.equal(notices.at(-1),validationMessage);
+    const cyclic=Command.executeAs(t,Command.executeEnd());
+    cyclic.next=cyclic;
+    ExecuteOne.execute(cyclic,MCFunctionExecuteRun.packStack(A.PackStackType.Server));
+    assert.equal(notices.at(-1),cycleMessage);
+    assert.equal(notices.length,beforeNotice+2);
+    assert.equal(dispatches.length,beforeDispatch);
+    assert.equal(captured.length,beforeCapture);
+}
+MCFunctionNotice.setLanguage(MCFunctionNotice.Language.English);
+console.log("PASS ordinary PACKSTACK help KO/EN/JA, EXECUTE_VALIDATION and EXECUTE_CYCLE KO/EN/JA, no dispatch");
 // Required RUN cancellation MUST NOT broaden a missing function to name-only.
 for(const missing of [undefined,""," ","/lesson/init"]) {
     const invalid=MCFunctionExecuteRun.scheduleAreaClearNamed("lesson",missing).command;
@@ -459,7 +501,8 @@ try{
         'namespace FunctionFile { export function allowCommandExecution(){return true;} export function capturePreviewAction(issues,action,command){return ExecuteC.captureRunCommand(issues,command);} export function reportStructureError(code,message){structureErrors.push({code,message});} }',
         'namespace RuntimeBridge { export function initializePreview(){} } namespace MCFunctionTagListDirect {export function tryDisplay(){return false;}} namespace MCFunctionCBX12Bridge {export function isEnabled(){return true;} export function execute(command){dispatches.push(command);}}',
         read('src/preview/runtime_dispatcher.ts'),
-        'const notices=[]; namespace MCFunctionNotice { export function text(ko,en,ja){return en;} } namespace MCFunctionPreview { export function previewSay(message){notices.push(message);} export function observeSessionBooleanSetting(command){} }',
+        read('src/preview/notice_language.ts'),
+        'const notices=[]; namespace MCFunctionPreview { export function previewSay(message){notices.push(message);} export function observeSessionBooleanSetting(command){} }',
         'Array.prototype.removeAt=function(i){return this.splice(i,1)[0];};',
         read('src/preview/ticking_area_session.ts'),read('src/preview/ordered_preview.ts'),fixture
     ].join('\n');

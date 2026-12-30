@@ -322,3 +322,37 @@ SCHEDULE 이름만 취소(함수 생략) 변형은 일반 COMMAND의 기존 AST�
 - Node 24 실제 소스 기반 검사: 기존 42개 AST 대조와 16 query payload, 16개 일반 AST·32개 C자형·24개 PACKSTACK query 시나리오 및 5개 C 오류 차단, 신규 15개 일반/RUN AST 대조(기존 이름만 취소는 제외), 30개 원블록/중첩 생성·실행 경계, PACKSTACK 16개 scoped payload 시나리오, 잘못된 취소 scope·함수·영역·팩 옵션 10개 전송 차단 PASS. 실제 게임 대신 dispatch/ACK 경계 모의. remove_all의 차원별/미지 범위 보수적 stale, 기존 SESSION_KNOWN 게이트, 전체 98개 공개 RUN 및 추가 KO/JA placeholder·도움말·그룹 검사 PASS. EXECUTE/DIALOGUE 구조 17/17, initiator 및 LANG snapshot/canonical NPC 회귀 PASS.
 - Compiler·Validator·Preview 프로토콜, 세션 추적, 기존 행동팩 0.0.28 및 `pxt.json` 0.0.48 그대로 유지. 신규 PXT 등록 파일 없음. 해당 파일 단위 원격 SHA를 확인한 사본에서 실행; 전체 체크아웃/실제 PXT 타입검사·도구상자·전체 현지화/PowerShell 재생성 검사는 도구 부재로 미실행.
 - **다음 단계:** [4차 신규 원블록 인게임 QA](EXECUTE_RUN_PHASE4_INGAME_QA_REQUEST_KO.md). 실제 PASS 범위만 신규 원블록에 적용되었는지 확인한다. 전용 RUN 없는 GAMETEST 개발용과 교육 명령 하위 동작, 이름만 취소 및 LANG/DIALOGUE 언어 연결은 별도 후속 작업으로 남긴다.
+
+## 14. 4차 신규 원블록 및 현지화·입력 차단 최종 QA 통합 (2026-12-30)
+
+근거(별도 QA 보관소):
+- `597aba00b6ea2e6c8778205e1930b70ae69556e0`, `EXECUTE_RUN_PHASE4_INGAME_QA_RESULT_KO.md` (blob `3fae9ee1cb2e6efd458052c8d5d4c25956835777`).
+- `f9c3586967761e0d2a807c21e88c249ef6c32673`, `EXECUTE_RUN_PHASE4_LOCALIZATION_INVALID_INPUT_QA_RESULT_KO.md` (blob `cd729565b05d0276768780bf43fcb7db378427f4`).
+- 구현 `dca657a`, 사용자 버전 변경 커밋 `19c00b6564a0732f167f5e22c79283e99c04f02c` (pxt.json 0.0.49). 기존 macOS CBX QA / UsedThis, 호스트 nl1, Code Builder 게임 버전 표시 1.26.32. 최종 보완 QA에서는 행동팩 수신기 ping에 PONG v0.0.28 확인. 실제 로드 SHA, 설치 팩 해시·안정/베타·전체 접속자 수는 미확인.
+
+### 14.1 실제 신규 원블록 결과
+
+| 항목 | 실게임 증거 및 판정 |
+|---|---|
+| R01 PACKSTACK | 서버/클라이언트 × 기본/verbose/exclude-vanilla 참 6건(q867759_1~6), 기본 서버/클라이언트 거짓 2건(q867759_7~8), READBACK_UNAVAILABLE. 참에서 실행 결과 합계 1 및 상세 게임 채팅 안내, 거짓에서 0 또는 조건 미충족 안내. 팩 수 및 목록 미반환으로 MIXED 유지. 이전 기본 명령 대조와 이번 원블록 경로를 구분. |
+| R02 SCHEDULE 영역 예약 | q445486_37~40: 박스·원형·이름 지정 참에서 로드 전 0/0 → 후 A/B 1/1, 박스 거짓 0/1. 네 대표 원블록 모두 PASS, 원형/이름 거짓 원블록은 이번에 미실행(기존 C자형 증거 유지). |
+| R03 SCHEDULE 함수 예약 취소 | 최종 A(delay)/A(area)/B(delay)/B(area): 지연 0/1/1/1(q445486_26), 영역 1/0/1/1(q445486_21), 지정 함수 전체 0/0/1/1(q445486_31), 지연 거짓 1/1/1/1(q445486_36). 네 사례 PASS. q445486_16의 최초 영역 취소는 Dive 중단 뒤 발화 시점 구별 불가로 보류, 영역/예약 정리 후 별도 재시험 PASS. 영역/전체 거짓 원블록은 미실행. |
+| R04 TICKINGAREA 전체 제거 | 첫 시도 입력 무응답, 이름으로 영역 원복. 재시험 q445486_1 거짓은 오버월드/네더 2/1 유지, q445486_2 참은 0/1, 두 건 PASS. 네더 대조 영역 이름 제거 후 0/10. 엔티티 tick_world 및 세션 기록은 이 실게임 시험에서 미검증. |
+| U01/U02 표시/왕복 | 신규 RUN 4종, 그룹/기존 C자형 표시; cbxph4finalui의 실행 효과 없는 값 11개 왕복. PACKSTACK 옵션 생략/명시 Default·Verbose·VerboseWithoutVanilla, SCHEDULE 세 영역/세 취소 범위/함수 ID, TICKINGAREA 차원 절이 보존. 대표 범위 PASS. 전체 98종 실화면 전수 검사 아님. |
+| U03 현지화 | 별도 기존 Chrome MakeCode 화면의 실제 마우스 오버 신규 RUN 도움말 KO/EN/JA 4종씩 12/12 PASS. 라벨·선택지 기존 편집기 결과 보존, 함수 ID/명령 영문 유지 확인. 영어 건축·탐험 그룹 실표시 및 접기/펼치기 버튼 추가 hover 문구 미확인. 일반 PACKSTACK 일본어 도움말 별도 FAIL(§14.2). |
+| U04 연결 전 값 및 오류 차단 | 597aba0의 미연결 RUN 값 4종 무실행 대표 증거 유지. f9c3586의 I01~I08 모두 실제 ExecuteOne 실행 요청 후 Validator 도달, EXECUTE_VALIDATION 및 세부 코드, 신규 요청 ID·CHUNK_BEGIN/ACCEPT 없음, 시험 함수 실행/예약 추가·취소/관찰된 월드 변화 없음 8/8 PASS. 대기열 독립 조회는 미실행, 틱 영역 전후 등록 없음; 예약 전수 보존으로 확대하지 않음. |
+
+최종 QA에서 시험 코드 제거 및 한국어 복원 확인. UsedThis 1,226줄은 들여쓰기/함수 선언 2곳의 공백 차이를 제외하고 동일하다고 보고됨. 실제 로드 SHA 미확인 및 화면 범위 제한은 유지한다. QA 측의 릴리스 소스 command_navigation_regression, block_localization_regression PASS, Node 26 환경에서 TypeScript 5.9.3 임시 변환으로 typed_run_name_regression PASS 기록을 보존한다. 이번 수정 후 별도 실행 결과는 아래에 구분한다.
+
+### 14.2 발견한 문구 문제와 수정
+
+- 일반 `Command.packStack` 일본어 도움말이 Preview에서 실제 팩 개수를 제공한다고 읽히는 문구로 FAIL. 최신 소스 대조 결과 KO 및 EN JSDoc도 같은 단정이 있었다. 세 언어에서 "제한된 개수/실행 결과이며 실제 목록·개수 확인은 게임 채팅"으로 수정한다. 정상 확인된 `MCFunctionExecuteRun.packStack` 도움말, 쿼리 wire, 실제 팩 개수 반환 경로는 변경하지 않는다.
+- QA에서 한국어 환경의 `EXECUTE_VALIDATION` 설명이 영어 고정임을 확인. 원블록/일반 Command.execute의 루트 오류 두 가지(`EXECUTE_VALIDATION`, `EXECUTE_CYCLE`)를 기존 `MCFunctionNotice.text`로 현지화한다. 오류 코드·영어 원문·검증 순서 및 전송 차단을 유지한다. Preview 안내 언어는 기존 `Preview.setNoticeLanguage(MCFunctionNotice.Language...)` 설정을 따르며 에디터 언어 자동 연동 또는 LANG/DIALOGUE 번역 연결을 새로 구현한 것이 아니다. C자형의 PROJECT 구조 오류 및 개별 Validator 진단 메시지는 이번 변경 범위 밖이며 원본 기록을 유지한다.
+
+### 14.3 수정 후 확인
+
+- Node 24 실제 소스 기반 `typed_run_name_regression.cjs`: 일반 PACKSTACK KO/EN/JA 도움말, 실제 notice_language 구현을 사용한 두 오류 × 세 언어의 정확한 표시와 미전송, 기존 98개 RUN, 42개 AST·16개 일반 query, 4차 15개 AST·30 원블록/중첩·16 scoped payload·10 invalid 게이트, 기존 C자형/SESSION_KNOWN/selector PASS.
+- EXECUTE/DIALOGUE 구조 17/17 및 initiator/언어 snapshot/canonical export 회귀 PASS. 해당 파일별 원격 SHA 확인 사본 기준. 이번 작업환경에서 PXT/TypeScript 전체 검사 및 PowerShell 재생성은 도구 부재로 미실행; 이전 릴리스의 QA 검사를 새 수정본 실제 화면 PASS로 확대하지 않는다.
+- PXT 0.0.49, 행동팩 0.0.28, 기존 블록 ID/등록 파일/AST/Compiler/Validator 유지. 공개 RUN 98개 유지. 별도의 릴리스/배포는 하지 않는다.
+
+**결정:** 14개 일반 추가 후보 모두 구현 완료, 신규 원블록의 요청된 대표 기능·값 보존·도움말 및 입력 차단 QA 완료(known MIXED와 미검증 범위 유지). 남은 작업은 수정한 안내 문구의 [최소 화면 재확인](EXECUTE_RUN_PHASE4_NOTICE_FIX_QA_REQUEST_KO.md)이다. 이미 검증한 예약 및 일괄 제거를 반복하지 않는다. 일반 RUN 단계 종료와 교육용 하위 동작/GAMETEST 조사, LANG/DIALOGUE 후속 작업은 이 최소 확인 결과와 별개로 구분한다.

@@ -245,7 +245,7 @@ namespace Command {
         executeAudioCommand(MCFunctionBlocks.createListPlayersCommand());
     }
 
-    /** Show the pack count in Preview. Use the verbose command in game chat for names, UUIDs and versions. */
+    /** Requests the server or client pack list. Preview may show a limited count or execution result, not a verified pack list or count. Use game chat for the actual list and the verbose command for names, UUIDs and versions. */
     //% subcategory="Server and Administration Commands"
     //% blockId=command_packstack group="PACKSTACK" weight=110
     //% block="PACKSTACK list $stackType packs || $details"

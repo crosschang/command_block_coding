@@ -68,7 +68,10 @@ namespace Command {
             slow = slow.next;
             fast = fast.next.next;
             if (slow == fast) {
-                MCFunctionPreview.previewSay("ERROR [EXECUTE_CYCLE] Cyclic EXECUTE clauses; RUN blocked.");
+                MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                    "ERROR [EXECUTE_CYCLE] EXECUTE 조건 연결이 순환되어 RUN 실행을 차단했습니다.",
+                    "ERROR [EXECUTE_CYCLE] Cyclic EXECUTE clauses; RUN blocked.",
+                    "ERROR [EXECUTE_CYCLE] EXECUTE の条件接続が循環しているため、RUN の実行を中止しました。"));
                 return;
             }
         }
@@ -83,7 +86,10 @@ namespace Command {
             executeC3ThroughRuntime(cmd);
         }, cmd)) return;
         if (MCFunctionValidator.hasError(issues)) {
-            MCFunctionPreview.previewSay("ERROR [EXECUTE_VALIDATION] Invalid EXECUTE definition; RUN blocked.");
+            MCFunctionPreview.previewSay(MCFunctionNotice.text(
+                "ERROR [EXECUTE_VALIDATION] EXECUTE 정의가 잘못되어 RUN 실행을 차단했습니다.",
+                "ERROR [EXECUTE_VALIDATION] Invalid EXECUTE definition; RUN blocked.",
+                "ERROR [EXECUTE_VALIDATION] EXECUTE の定義が無効なため、RUN の実行を中止しました。"));
             return;
         }
         executeC3ThroughRuntime(cmd);

@@ -124,3 +124,7 @@ AGENT 세부 조사: `commands/agent.ts`의 22개 AgentAction.
 위 전수 조사 수치는 조사 시점(0.0.44)을 보존한다. 최신 통합 원장의 1~4차 QA/구현 기록을 기준으로 일반 후보 14개 중 14개 전용 RUN 구현(84→98). 이번 신규는 PACKSTACK 1개, SCHEDULE 2개, TICKINGAREA 1개다. PACKSTACK의 상세/실제 개수 Preview 제한 유지. 새 4종의 원블록 실게임 및 다국어 확인은 별도 QA 대기이며, 대표 N0/N1 및 기존 C자형 실게임 결과와 구분한다.
 
 함수 생략 이름 전용 취소 RUN은 아직 미검증(기존 일반 COMMAND 문법과 필수 함수 지정 RUN 모두 유지). GAMETEST 개발용 후보와 Education 기존 11개 RUN의 빠진 하위 동작은 별도 후보. 호스트 채팅·내보내기 전용 등 제외된 명령은 검증 없는 신규 RUN으로 추가하지 않는다. LANG/DIALOGUE 언어 연결은 별도 작업이다. 최신 결과와 판정은 [통합 QA 원장](EXECUTE_RUN_QA_CONSOLIDATED_CANDIDATES_KO.md) §13을 참조한다.
+
+## 7. 4차 최종 QA 및 안내 수정 갱신 (2026-12-30)
+
+사용자 버전 0.0.49의 신규 원블록 4종은 대표 R02/R03 각각 4/4, R04 2/2 PASS, PACKSTACK R01의 실행/조건은 확인됐으나 실제 목록/개수 반환 제한으로 MIXED 유지. 신규 RUN 한영일 도움말 12/12, 값 11개 왕복, 실게임 오류 차단 8/8 PASS. 일반 후보 14개/14개 구현 및 98개 공개 RUN 유지. 일반 PACKSTACK 안내 및 루트 EXECUTE 오류 현지화 후 최소 화면 재확인만 남았다. 전체 98종 조합·화면을 전수 실게임 PASS로 기록하지 않는다. 함수 생략 이름 전용 취소 RUN, GAMETEST 개발용, 교육 명령 하위 동작, LANG/DIALOGUE는 별도 범위다. [통합 원장 §14](EXECUTE_RUN_QA_CONSOLIDATED_CANDIDATES_KO.md) 근거 및 제한 참조.

@@ -184,7 +184,7 @@
     "Command.musicSetVolumeAction": "音楽の音量を変更する操作を作成します。",
     "Command.musicStopAction": "任意のフェード時間を指定して音楽を停止する操作を作成します。",
     "Command.musicVolumeOption": "音楽再生操作の音量を指定します。",
-    "Command.packStack": "プレビューでパック数を表示します。名前・UUID・バージョンはゲーム内チャットで verbose 付きのコマンドを実行して確認してください。",
+    "Command.packStack": "サーバーまたはクライアントのパック一覧を要求します。プレビューには限定的な件数や実行結果が表示されることがありますが、実際のパック一覧や数を確認したものではありません。実際の一覧はゲーム内チャットで、名前・UUID・バージョンは詳細コマンドで確認してください。",
     "Command.particle": "実行者または指定した位置に Bedrock / Education のパーティクルを表示します。",
     "Command.permissionSet": "プレイヤーの権限レベルを設定する Education コマンドを生成します。出力専用で、プレビュー実行は無効です。",
     "Command.placeFeatureByKind": "登録されたフィーチャーまたはフィーチャールールを ID で配置します。位置を指定できます。",
