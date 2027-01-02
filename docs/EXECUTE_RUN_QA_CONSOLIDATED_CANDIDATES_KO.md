@@ -362,3 +362,30 @@ SCHEDULE 이름만 취소(함수 생략) 변형은 일반 COMMAND의 기존 AST�
 - 사용자 승인: 최종 수정 `5eddd7b`의 도움말/이름 등 연결 문자열 관련 최소 화면 재확인은 생략한다(실행하지 않음, NOT_RUN / 사용자 승인 WAIVED). §14.3의 정적 검사 및 `f9c3586`의 실제 QA 범위는 유지한다. 수정본 화면 PASS로 변경하지 않는다. 일반 RUN 추가 후보 14/14 구현, 전체 공개 98종(교육 11종 포함) 유지. PACKSTACK 실제 목록/개수 MIXED와 기타 미검증 범위는 유지한다. 이번 일반 RUN 마무리 단계는 종료한다.
 - 교육용 §3과 실게임 QA-09-001~038, 12-20 상세 재시험, 12-26~27 RUN 실증, 최신 AgentAction/Compiler/공개 RUN API를 대조했다. AGENT 나머지 12개 이동·행동은 일반 직접 PASS, CREATE는 조건부, 조회 8종은 단독 Agent API 후속 PASS(초기 실패 보존). 모두 신규 RUN 효과/값 반환으로 승격할 증거는 미확인. ABILITY mute/worldbuilder 설정/조회, IMMUTABLEWORLD 생략 조회, CODEBUILDER 추가 옵션도 기존 실행 경로의 성공과 구분한다.
 - [교육용 추가 전 집중 QA](EDUCATION_EXECUTE_RUN_REMAINING_QA_REQUEST_KO.md) 준비. A: AGENT 실제 동작 및 능력 설정, B: 조회와 학생 소유권, C: CODEBUILDER 옵션. 우선 A단계만 요청하고 가능한 대표 C자형 경로도 구분 확인한다. 실제 효과가 입증된 동작만 다음 구현 후보로 확정한다. 기존 AGENT INTERACT ID, 공개 RUN 11종, RESOURCEURI Show 차단, 행동팩 0.0.28 및 PXT 0.0.49 유지. 신규 소스/블록 구현 없음; 인게임 QA는 미수행이다. GAMETEST 및 LANG/DIALOGUE 후속 작업은 별도 범위다.
+
+## 16. Education 후속 QA 통합 (2027-01-02)
+
+[시험 ID와 판정 기준](EDUCATION_EXECUTE_RUN_REMAINING_QA_REQUEST_KO.md) · 확장 기준 789956e, PXT 0.0.49. 이전 §15는 조사 당시 상태다. 아래 결과는 기존 경로의 증거이며 새 원블록의 실게임 결과는 별도 기록한다.
+
+| 시험 | 확인한 경로와 결과 | 공개 RUN 결정 |
+|---|---|---|
+| A00~A05 | NPC에서 실행자를 대화 참여자로 지정. INTERACT, MOVE(두 소유자), TURN 좌우 후 이동, TP, ATTACK, DESTROY 효과 PASS | 기존 INTERACT ID 보존. 나머지 5개 추가 |
+| A06~A12 | NPC에서 PLACE(모드별 소비 차이), TILL, 선택 COLLECT, TRANSFER, SETITEM, DROP, DROPALL PASS | 7개 추가. 0.0.28 C자형 대조는 A09, A10만 PASS. 돌 data=0 필터 일치 및 거짓 조건 미실행 확인 |
+| A13 | 소유 Agent가 없던 참가자의 생성·소유권·정리 후속 PASS | CREATE 추가. 기존 Agent 삭제를 시험 조건으로 삼지 않음 |
+| A14a/b, A15a/b | 채팅에서 수행한 EXECUTE RUN으로 mute 채팅 차단·해제 및 worldbuilder DENY 위 설치·파괴 허용·차단 PASS | 설정만 추가. 기존 mayfly와 WORLDBUILDER 토글 유지 |
+| B01~B11 | 0.0.28의 C자형 경로에서 요청 완료와 실제 조회값 표시가 달랐음. 보충 시험 포함 11종 값 표시 FAIL | 과거 실패 유지. 단독 MakeCode API, 비교 결과와 세션 기록은 별개 |
+| B01, B06, B08 재검증 | 0.0.29 D01~D06, D08 PASS. 기존 블록에서 위치·회전, 슬롯 수량·상세를 요청자 채팅에 표시. 아홉 Agent 요청과 대조 세 건 중 완료 11건, 예상한 거짓 조건 1건. 서로 다른 소유자 결과를 한 요청에서 구분 | EXECUTE용 조회 3종 추가. 변수 반환, 정적 파일, NPC 및 라이브 대화에서의 결과 표시 미검증 |
+| D05, D07 제한 | 두 기기 요청은 5틱 차이. 전 건 수신·완료가 같은 틱이고 첫 확인에서 응답. 전체 대기 시간 미측정으로 D07 MIXED | 동시 처리, 시간 초과·복구 및 비정상 응답은 통합팩 실게임 후속. 진단팩 1.0.2의 27칸·복구 시험은 별도 |
+| B02~05, B07, B09~11 | DETECT, DETECTREDSTONE, INSPECT, INSPECTDATA, GETITEMSPACE, 권한 개별·전체 조회, IMMUTABLEWORLD 현재값 미확보 | 보류. SESSION_KNOWN을 현재값으로 표시하지 않음 |
+| C01~04 | CODEBUILDER 자동 열기, 잠금, 편집기, 언어 옵션의 RUN 비교 미확인 | 기본 NAVIGATE, RESET 유지 |
+
+A단계는 기존 INTERACT와 각 권한의 참·거짓을 포함해 총 18건 PASS. 이번 구현 후보 18개는 AGENT 행동·생성 13개, ABILITY 설정 2개, 조회 3개를 센 값이다.
+
+근거는 별도 QA 보관소의 A/B 결과(d45bd42, 343dca0, 6988a45, 7e0b882), 보충 결과(4979719), 독립 진단(ebfec3d), 통합 결과(a8249dc)다. 마지막 시험은 Education 1.26.32.0의 CBX TEST에서 실행했다. 호스트 UsedThis의 v0.0.49 참조는 확인했지만 양쪽 캐시의 커밋은 미확인이다. 후속 검증은 저장소 규칙의 CBX QA에서 진행한다.
+
+## 17. Education 전용 RUN 구현과 오프라인 확인 (2027-01-02)
+
+- [원블록 13개 및 하위 동작 18개](RUN_BLOCK_AND_SUBACTION_INVENTORY_KO.md) 추가. 기존 PXT 파일에 반영했다. PXT 버전 0.0.49, 행동팩 0.0.29, 일반 COMMAND·C자형, 이전 공개 ID 유지.
+- Node 24의 `node tests/dev/typed_run_name_regression.cjs`에서 일반 명령과 RUN의 AST 24쌍(기존 상호작용 포함), if/unless C자형과 원블록의 전송 데이터 48쌍, 잘못된 입력 20건의 전송 차단, 두 소유자 조회 명령 조립, 그룹과 번역 항목을 확인했다. 기존 대화 회귀 검사도 통과했다.
+- 비공개 0.0.29 배포본의 스크립트로 오프라인 모의 검사 40건 통과. 위치·수량·상세 각각의 참·거짓 원블록 요청 6건은 C자형의 전송 데이터와 일치했다. 나머지 모의 사례는 통합팩 자체 회귀 검사다. 실게임 성능·권한·게임 상태 변화를 측정한 결과가 아니다.
+- [신규 인게임 QA](EDUCATION_RUN_ONE_BLOCK_QA_KO.md) 대기. 실제 PXT 편집기 빌드, 도구상자, JS 왕복 및 새 블록 게임 실행은 NOT_RUN.

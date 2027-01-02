@@ -20,13 +20,27 @@ for(const file of dependencies) {
     if(/(?:^|\n)namespace MCFunctionAST\s*\{/.test(read(file))) ast.push(body(file,'MCFunctionAST'));
     else other.push(read(file));
 }
-const commands=['src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts','src/blocks/session_command_blocks.ts','src/blocks/world_search_blocks.ts','src/blocks/area_schedule_blocks.ts','src/blocks/simple_command_blocks.ts'].map(f=>body(f,'Command'));
+const commands=['src/blocks/agent_blocks.ts','src/blocks/c3_execute_blocks.ts','src/blocks/c4_help_blocks.ts','src/blocks/session_command_blocks.ts','src/blocks/world_search_blocks.ts','src/blocks/area_schedule_blocks.ts','src/blocks/simple_command_blocks.ts'].map(f=>body(f,'Command'));
 const expected=['tellRaw','title','titleRaw','replaceItem','listPlayers','testFor','scheduleDelayAdd','inputPermissionQuery','weatherQuery','scheduleAreaClearNamed','tickingAreaAddRegion','tickingAreaRemove','tickingAreaPreload','tickingAreaList','packStack','scheduleAreaAdd','scheduleCancel','tickingAreaRemoveAll'];
 const source=read('src/blocks/c3_execute_run_blocks.ts');
 const visible=[...(source+'\n'+read('src/blocks/c3_tag_list_run_blocks.ts')).matchAll(/((?:    \/\/%[^\n]*\n)+)    export function (\w+)/g)].filter(m=>m[1].includes('group="RUN - ')&&!m[1].includes('blockHidden=true')).map(m=>m[2]);
-assert.equal(visible.length,98);
-assert.equal(new Set(visible).size,98);
-for (const name of expected) {
+assert.equal(visible.length,111);
+assert.equal(new Set(visible).size,111);
+const education=['agentMoveOrAct','agentTurn','agentTeleport','agentPlace','agentCollect','agentTransfer',
+    'agentSetItem','agentDrop','agentDropAll','agentCreate','abilitySet','agentGetPosition','agentQuerySlot'];
+assert.equal(visible.filter(name=>education.includes(name)).length,13);
+for(const locale of ['ko','ja']){
+    const labels=JSON.parse(read('_locales/'+locale+'/command_block_coding-strings.json'));
+    for(const [key,members] of Object.entries({
+        AgentRunAction:['Move','Attack','Destroy','Till'], RunAbility:['Mute','WorldBuilder'],
+        AgentRunSlotQuery:['GetItemCount','GetItemDetail']
+    })){
+        const options=source.split('export enum '+key+' {')[1].split('}')[0];
+        assert.deepEqual([...options.matchAll(/block="[^"]+"\s+(\w+)/g)].map(m=>m[1]),members);
+        for(const name of members)assert(labels['MCFunctionExecuteRun.'+key+'.'+name+'|block']);
+    }
+}
+for (const name of expected.concat(education)) {
     const block=source.match(new RegExp('block="(run [^"]+)"[\\s\\S]*?export function '+name+'\\('));
     // Anchor the annotation immediately before the intended definition.
     const header=source.split('export function '+name+'(')[0].split('/**').at(-1);
@@ -190,6 +204,100 @@ const runC=(handler,polarity=Command.ExecutePolarity.If)=>ExecuteC.execute(()=>{
     ExecuteC.ifEntity(polarity,t);
     ExecuteC.runC(handler);
 });
+// The ordinary selectors also contain INTERACT and GETITEMSPACE. Match by
+// action name, not by their different numeric indexes in the RUN dropdowns.
+{
+    const E=MCFunctionExecuteRun, forward=A.AgentDirection.Forward;
+    const reads=E.AgentRunSlotQuery, flags=MCFunctionFields.BooleanLiteral;
+    const examples=[
+        ["agentTurn",[A.AgentTurn.Left],"agent turn left"],
+        ["agentTurn",[A.AgentTurn.Right],"agent turn right"],
+        ["agentTeleport",[p1],"agent tp 1 64 2"],
+        ["agentPlace",[1,forward],"agent place 1 forward"],
+        ["agentCollect",[],"agent collect all"],
+        ["agentCollect",["minecraft:stone"],"agent collect minecraft:stone"],
+        ["agentTransfer",[1,1,2],"agent transfer 1 1 2"],
+        ["agentSetItem",[1,"minecraft:stone",3,0],"agent setitem 1 minecraft:stone 3 0"],
+        ["agentSetItem",[27,"lesson:gem",1,2],"agent setitem 27 lesson:gem 1 2"],
+        ["agentDrop",[1,1,forward],"agent drop 1 1 forward"],
+        ["agentDropAll",[forward],"agent dropall forward"],
+        ["agentCreate",[],"agent create"],
+        ["agentInteract",[forward],"agent interact forward"],
+        ["agentGetPosition",[],"agent getposition"],
+        ["agentQuerySlot",[reads.GetItemCount,1],"agent getitemcount 1",
+            ()=>Command.agentQuerySlot(Command.AgentSlotQuery.GetItemCount,1)],
+        ["agentQuerySlot",[reads.GetItemDetail,27],"agent getitemdetail 27",
+            ()=>Command.agentQuerySlot(Command.AgentSlotQuery.GetItemDetail,27)]
+    ];
+    for(const name of ["Move","Attack","Destroy","Till"])
+        examples.push(["agentMoveOrAct",[E.AgentRunAction[name],forward],"agent "+name.toLowerCase()+" forward",
+            ()=>Command.agentMoveOrAct(Command.AgentMovementAction[name],forward)]);
+    for(const name of ["Mute","WorldBuilder"])for(const flag of [flags.True,flags.False]){
+        const id=name.toLowerCase();
+        examples.push(["abilitySet",[t,E.RunAbility[name],flag],"ability @s "+id+" "+(flag===flags.True),
+            ()=>Command.ability(t,Command.abilitySet(id,flag))]);
+    }
+    for(const [key,args,line,action] of examples){
+        const ordinary=action||(()=>Command[key](...args));
+        const sent=dispatches.length, prev=captured.length;
+        const value=E[key](...args);
+        assert(value instanceof Command.ExecuteRunValue);
+        assert.equal(dispatches.length,sent);
+        assert.equal(captured.length,prev);
+        ordinary();
+        assert.deepEqual(value.command,captured.at(-1),key+" ordinary AST");
+        assert(!V.hasError(V.validateCommand(value.command)),line);
+        assert.equal(C.compileCommand(value.command),line);
+        for(const [polarity,condition] of [[Command.ExecutePolarity.If,"if"],[Command.ExecutePolarity.Unless,"unless"]]){
+            const before=dispatches.length;
+            runC(ordinary,polarity);
+            assert.equal(dispatches.length,before+1,line);
+            const cShape=dispatches.at(-1);
+            const chain=Command.executeTargetContext(Command.ExecuteTargetContextMode.As,t,
+                Command.executeTargetContext(Command.ExecuteTargetContextMode.At,t,
+                    Command.executeIfEntity(polarity,t,Command.executeEnd())));
+            const nested=ExecuteOne.command(chain,value).command;
+            assert.equal(dispatches.length,before+1);
+            ExecuteOne.execute(chain,value);
+            assert.equal(dispatches.length,before+2);
+            assert.equal(captured.length,prev+1);
+            assert.deepEqual(nested,dispatches.at(-1));
+            const compiled="execute as @s at @s "+condition+" entity @s run "+line;
+            assert.equal(C.compileCommand(nested),compiled);
+            assert.equal(C.compileCommand(cShape),compiled);
+            const payload=MCFunctionOrderedPreview.prepareFunctionChunk([nested]);
+            assert.equal(payload.encoded,MCFunctionOrderedPreview.encodeUtf16(compiled));
+            assert.equal(payload.encoded,MCFunctionOrderedPreview.prepareFunctionChunk([cShape]).encoded);
+        }
+    }
+    const all={target:{kind:A.PlayerTargetKind.Selector,selector:sel(A.SelectorBase.AllPlayers)}};
+    const pair=Command.executeTargetContext(Command.ExecuteTargetContextMode.As,all,
+        Command.executeTargetContext(Command.ExecuteTargetContextMode.At,t,Command.executeEnd()));
+    const group=ExecuteOne.command(pair,E.agentQuerySlot(reads.GetItemDetail,27)).command;
+    assert.equal(C.compileCommand(group),"execute as @a at @s run agent getitemdetail 27");
+    assert(!V.hasError(V.validateCommand(group)));
+    const invalid=[
+        E.agentMoveOrAct(-1,forward), E.agentMoveOrAct(0,99), E.agentTurn(99), E.agentTeleport(undefined),
+        E.agentPlace(0,forward), E.agentCollect("bad id"), E.agentTransfer(1,1,28), E.agentTransfer(1,0,2),
+        E.agentSetItem(1,"minecraft:stone",1,-1), E.agentSetItem(1,"",1,0), E.agentDrop(1,1.5,forward),
+        E.agentDropAll(99), E.agentQuerySlot(2,1), E.agentQuerySlot(reads.GetItemCount,0),
+        E.agentQuerySlot(reads.GetItemDetail,28), E.agentQuerySlot(reads.GetItemCount,1.5),
+        E.abilitySet(t,99,flags.False), E.abilitySet(t,0,undefined), E.abilitySet(t,1,2),
+        E.abilitySet(undefined,0,flags.True)
+    ];
+    for(const value of invalid){
+        const sent=dispatches.length, prev=captured.length;
+        assert(V.hasError(V.validateCommand(value.command)),JSON.stringify(value.command));
+        const chain=Command.executeAs(t,Command.executeEnd());
+        const nested=ExecuteOne.command(chain,value).command;
+        assert.equal(MCFunctionOrderedPreview.prepareFunctionChunk([nested]),undefined);
+        ExecuteOne.execute(chain,value);
+        assert.equal(dispatches.length,sent);
+        assert.equal(captured.length,prev);
+    }
+    console.log("PASS Education: "+examples.length+" AST pairs, "+examples.length*2+" C/one-block payload pairs, "+invalid.length+" invalid RUN gates");
+}
+
 for(const [key,args,expected] of phase4){
     Command[key](...args);
     const direct=captured.at(-1);
@@ -496,7 +604,7 @@ try{
         read('src/registry/registry_lookup.generated.ts'),
         'namespace MCFunctionMakeCodeNativePilot {\n'+['src/registry/makecode_native_pilot.generated.ts','src/registry/makecode_native_pilot.ts'].map(f=>body(f,'MCFunctionMakeCodeNativePilot')).join('\n')+'\n}',
         read('src/compiler/compiler.ts'), read('src/validator/validator.ts'), read('src/fields/value_input.ts'),
-        'const captured=[],dispatches=[],structureErrors=[];\nnamespace Command {\nfunction executeAudioCommand(command){ if(!ExecuteC.captureRunCommand(MCFunctionValidator.validateCommand(command),command))captured.push(command); }\n'+commands.join('\n')+'\n}',
+        'const captured=[],dispatches=[],structureErrors=[];\nnamespace Command {\nexport function executeAudioCommand(command){ if(!ExecuteC.captureRunCommand(MCFunctionValidator.validateCommand(command),command))captured.push(command); }\n'+commands.join('\n')+'\n}',
         read('src/blocks/command_adapter.ts'),source,read('src/blocks/execute_shape_namespaces.ts'),
         'namespace FunctionFile { export function allowCommandExecution(){return true;} export function capturePreviewAction(issues,action,command){return ExecuteC.captureRunCommand(issues,command);} export function reportStructureError(code,message){structureErrors.push({code,message});} }',
         'namespace RuntimeBridge { export function initializePreview(){} } namespace MCFunctionTagListDirect {export function tryDisplay(){return false;}} namespace MCFunctionCBX12Bridge {export function isEnabled(){return true;} export function execute(command){dispatches.push(command);}}',
@@ -509,4 +617,4 @@ try{
     fs.writeFileSync(file,sourceText);
     cp.execFileSync(process.execPath,['--experimental-transform-types',file],{stdio:'inherit'});
 } finally {fs.rmSync(temp,{recursive:true,force:true});}
-console.log('PASS 98 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');
+console.log('PASS 111 RUN reporters and KO/JA placeholders and help; no PXT or in-game check');

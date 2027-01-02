@@ -133,3 +133,20 @@ AGENT 세부 조사: `commands/agent.ts`의 22개 AgentAction.
 
 - `5eddd7b`의 문구 변경 후 화면 최소 재확인은 사용자가 생략 승인(NOT_RUN / WAIVED). 이전 실게임 결과 및 수정본 정적 검사 유지, 추가 화면 PASS는 기록하지 않음. 일반 RUN 14개 추가 후보 마무리, 전체 98종 및 교육 11종 유지. PACKSTACK MIXED 등 제한 유지.
 - 교육용 나머지 동작은 기존 QA·최신 AST 및 Compiler 대조 결과 신규 RUN 실제 효과 증거가 부족하여 구현 전 HOLD. AGENT 단독 8종 조회는 12-20 보완 PASS로 정정하되 RUN 반환값 PASS는 아님. [집중 QA 요청서](EDUCATION_EXECUTE_RUN_REMAINING_QA_REQUEST_KO.md)의 A(이동·행동/권한)부터 시행하고 B(조회), C(CODEBUILDER)는 분리한다. 실제 검증된 하위 동작만 기존 공통 입력을 재사용해 구현 후보 확정. 행동팩·확장/PXT 버전 미변경.
+
+## 9. Education 원블록 추가 (2027-01-02)
+
+[통합 근거 §16](EXECUTE_RUN_QA_CONSOLIDATED_CANDIDATES_KO.md#16-education-후속-qa-통합-2027-01-02) · [인게임 검증 절차](EDUCATION_RUN_ONE_BLOCK_QA_KO.md)
+
+| 분류 | 새 MCFunctionExecuteRun 함수 | 블록 | 하위 동작 |
+|---|---|---:|---:|
+| 방향 선택 | agentMoveOrAct (이동, 공격, 파괴, 경작) | 1 | 4 |
+| 방향·위치·생성 | agentTurn, agentTeleport, agentCreate | 3 | 3 |
+| 아이템 | agentPlace, agentCollect, agentTransfer, agentSetItem, agentDrop, agentDropAll | 6 | 6 |
+| 권한 설정 | abilitySet (mute, worldbuilder) | 1 | 2 |
+| 채팅 조회 | agentGetPosition, agentQuerySlot (수량, 상세) | 2 | 3 |
+| 합계 | 기존 AGENT INTERACT, ABILITY mayfly와 별도 | 13 | 18 |
+
+- 공개 RUN 98 → 111, 그중 교육용 11 → 24. EXECUTE 하위에는 기존 C자형 17개와 원블록 조립 17개를 포함해 145개를 예상한다. 소스 메타데이터 기준이며 편집기 렌더링은 미검증이다.
+- AGENT 22개 동작 중 17개를 전용 RUN으로 조립할 수 있다. DETECT, DETECTREDSTONE, INSPECT, INSPECTDATA, GETITEMSPACE는 일반 블록에 유지한다. 원블록의 동작 선택기는 이 다섯 항목을 포함하지 않는다.
+- 기존 AST와 검증·컴파일 경로를 사용한다. RUN 값을 만들 때는 실행하지 않는다. 조회는 0.0.29 통합팩의 EXECUTE 미리보기 채팅 기준이며, 일반 명령의 값 반환이나 대화 버튼에서의 조회로 확대하지 않는다.

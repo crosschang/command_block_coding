@@ -17,7 +17,7 @@ const plan=[
     ['Scoreboard Tags and Queries','스코어보드·태그·조회','スコアボード・タグ・照会',20,'SCOREBOARD TAG TESTFOR LIST'],
     ['Functions and Automation Commands','함수·자동화','関数・自動化',22,'FUNCTION SCHEDULE SCRIPT SCRIPTEVENT GAMETEST'],
     ['Server and Administration Commands','서버·관리','サーバー・管理',7,'KICK|OP / DEOP|PERMISSION|SETMAXPLAYERS|WSSERVER|PACKSTACK|RELOAD'],
-    ['EXECUTE','EXECUTE','EXECUTE',132],
+    ['EXECUTE','EXECUTE','EXECUTE',145],
     ['Education Commands','교육용 명령','Education コマンド',31]
 ];
 // Flat PXT group headings within COMMAND > EXECUTE. All dedicated RUN reporters
@@ -35,7 +35,7 @@ const runGroups = [
     ["RUN - Scoreboard Tags and Queries", "RUN · 스코어보드·태그·조회", "RUN · スコアボード・タグ・照会", "Scoreboard Tags and Queries", "scoreboard tagAction tagList listPlayers testFor"],
     ["RUN - Functions and Automation", "RUN · 함수·자동화", "RUN · 関数・自動化", "Functions and Automation Commands", "mcfunction scriptEvent scheduleDelayAdd scheduleAreaClearNamed scheduleAreaAdd scheduleCancel"],
     ["RUN - Server and Administration", "RUN · 서버·관리", "RUN · サーバー・管理", "Server and Administration Commands", "packStack"],
-    ["RUN - Education Commands", "RUN · 교육용 명령", "RUN · Education コマンド", "Education Commands", "abilityMayfly worldBuilder immutableWorld removeEntity agentInteract codeBuilderNavigate codeBuilderReset takePicture resourceUriConfigure resourceUriClearTarget resourceUriClear"],
+    ["RUN - Education Commands", "RUN · 교육용 명령", "RUN · Education コマンド", "Education Commands", "abilityMayfly abilitySet worldBuilder immutableWorld removeEntity agentInteract agentMoveOrAct agentTurn agentTeleport agentPlace agentCollect agentTransfer agentSetItem agentDrop agentDropAll agentCreate agentGetPosition agentQuerySlot codeBuilderNavigate codeBuilderReset takePicture resourceUriConfigure resourceUriClearTarget resourceUriClear"],
     ["RUN - Raw Command", "RUN · 명령어 직접 입력", "RUN · コマンド直接入力", null, "raw"],
 ];
 const ns=b=>(b.attributes.blockNamespace||b.namespace).split('.')[0];
@@ -46,8 +46,8 @@ function verifyPxtApis(apis) {
     // PXT webapp determines categories from effective blockNamespace and
     // includes a subcategory only when that flyout has visible blocks.
     const commands=visible.filter(b=>previousCategories.has(ns(b)));
-    assert.equal(commands.length,428,'visible command membership');
-    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,428);
+    assert.equal(commands.length,441,'visible command membership');
+    assert.equal(new Set(commands.map(b=>b.attributes.blockId)).size,441);
     assert(commands.every(b=>ns(b)==='Command'),'old command drawer still visible');
     assert.deepEqual(apis.byQName.Command.attributes.subcategories,plan.map(c=>c[0]));
     const parent=commands.filter(b=>!b.attributes.subcategory);
@@ -69,7 +69,7 @@ function verifyPxtApis(apis) {
     const build=execute.filter(b=>b.attributes.group===buildGroup);
     assert.equal(build.length,17);
     assert(build.every(b=>!b.qName.startsWith('MCFunctionExecuteRun.')));
-    assert.equal(execute.filter(b=>b.qName.startsWith('MCFunctionExecuteRun.')).length,98);
+    assert.equal(execute.filter(b=>b.qName.startsWith('MCFunctionExecuteRun.')).length,111);
     for(const [group,,,category,members] of runGroups) {
         const actual=execute.filter(b=>b.attributes.group===group);
         const expected=members.split(' ').map(n=>'MCFunctionExecuteRun.'+n);
@@ -127,6 +127,6 @@ function verifyPxtApis(apis) {
         }
     }
     global.pxt.Util.setUserLanguage('en');
-    console.log('PASS actual PXT toolbox: 428 command blocks, one parent, 13 children, 2 direct tools, max 132, EXECUTE C-shaped 17 / Single Block build 17 / RUN 98 in 13 semantic groups, KO/JA labels and group headings.');
+    console.log('PASS actual PXT toolbox: 441 command blocks, one parent, 13 children, 2 direct tools, max 145, EXECUTE C-shaped 17 / Single Block build 17 / RUN 111 in 13 semantic groups, KO/JA labels and group headings.');
 }
 module.exports={verifyPxtApis};

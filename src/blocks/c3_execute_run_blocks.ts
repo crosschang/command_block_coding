@@ -17,6 +17,28 @@ namespace MCFunctionExecuteRun {
             MCFunctionFields.booleanLiteralValue(value)));
     }
 
+    export enum RunAbility {
+        //% block="mute"
+        Mute,
+        //% block="worldbuilder"
+        WorldBuilder
+    }
+
+    /** Set mute to control chat or worldbuilder to control building privileges for the selected player. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_ability_set group="RUN - Education Commands" weight=110
+    //% blockNamespace=Command
+    //% block="run ABILITY player $target ability $ability value $value"
+    //% target.shadow="mcfunction_target_selector"
+    export function abilitySet(target: MCFunctionFields.TargetValue, ability: RunAbility,
+        value: MCFunctionFields.BooleanLiteral): Command.ExecuteRunValue {
+        let names = ["mute", "worldbuilder"];
+        let valid = value === MCFunctionFields.BooleanLiteral.True || value === MCFunctionFields.BooleanLiteral.False;
+        return new Command.ExecuteRunValue(MCFunctionBlocks.createAbilityCommand(
+            target ? target.target : undefined, MCFunctionAST.AbilityAction.Set, names[<number>ability],
+            valid ? MCFunctionFields.booleanLiteralValue(value) : undefined));
+    }
+
     /** Creates a command value to toggle the executing player's World Builder privilege, without executing it. Education only. The chat RUN test confirmed the privilege toggle; DENY placement and the bridge path need separate verification. */
     //% subcategory="EXECUTE"
     //% blockId=mcfunction_execute_run_group_worldbuilder group="RUN - Education Commands" weight=110
@@ -56,12 +78,158 @@ namespace MCFunctionExecuteRun {
     //% block="run AGENT interact $direction"
     //% direction.defl=MCFunctionAST.AgentDirection.Forward
     export function agentInteract(direction: MCFunctionAST.AgentDirection): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.Interact, { direction: direction });
+    }
+
+    // Only expose the actions with verified RUN effects. INTERACT keeps its own block ID.
+    export enum AgentRunAction {
+        //% block="move"
+        Move,
+        //% block="attack"
+        Attack,
+        //% block="destroy block"
+        Destroy,
+        //% block="till"
+        Till
+    }
+
+    function agentValue(action: MCFunctionAST.AgentAction, args: MCFunctionAST.AgentArguments = {}): Command.ExecuteRunValue {
         let command: MCFunctionAST.AgentCommand = {
-            kind: MCFunctionAST.CommandKind.Agent,
-            action: MCFunctionAST.AgentAction.Interact,
-            args: { direction: direction }
+            kind: MCFunctionAST.CommandKind.Agent, action: action, args: args
         };
         return new Command.ExecuteRunValue(command);
+    }
+
+    /** Move the executor's Agent or have it attack, destroy a block or till soil in the selected direction. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_movement group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT action $action direction $direction"
+    //% direction.defl=MCFunctionAST.AgentDirection.Forward
+    export function agentMoveOrAct(action: AgentRunAction, direction: MCFunctionAST.AgentDirection): Command.ExecuteRunValue {
+        let actions = [
+            MCFunctionAST.AgentAction.Move, MCFunctionAST.AgentAction.Attack,
+            MCFunctionAST.AgentAction.Destroy, MCFunctionAST.AgentAction.Till
+        ];
+        return agentValue(actions[<number>action], { direction: direction });
+    }
+
+    /** Turn the executor's Agent left or right in place. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_turn group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT turn $turn"
+    export function agentTurn(turn: MCFunctionAST.AgentTurn): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.Turn, { turn: turn });
+    }
+
+    /** Teleport the executor's Agent to the selected position. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_tp group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT teleport to $position"
+    //% position.shadow="mcfunction_position_relative"
+    export function agentTeleport(position: MCFunctionPositionFields.PositionValue): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.Teleport, { position: position ? position.position : undefined });
+    }
+
+    /** Place an item from the selected Agent slot in the chosen direction. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_place group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT place from slot $slot direction $direction"
+    //% slot.min=1 slot.max=27 slot.defl=1
+    export function agentPlace(slot: number, direction: MCFunctionAST.AgentDirection): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.Place, { slot: slot, direction: direction });
+    }
+
+    /** Collect dropped items. Expand the item input to collect only the specified type. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_collect group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT collect items || item $itemId"
+    //% expandableArgumentMode="enabled" itemId.shadow="mcfunction_item_input_white_wool"
+    export function agentCollect(itemId?: string): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.Collect, { itemId: itemId == undefined ? "all" : itemId });
+    }
+
+    /** Move the specified number of items from one Agent slot to another. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_transfer group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT transfer from slot $slot count $count to slot $destinationSlot"
+    //% slot.min=1 slot.max=27 slot.defl=1 destinationSlot.min=1 destinationSlot.max=27 destinationSlot.defl=2
+    //% count.min=1 count.defl=1 inlineInputMode=external
+    export function agentTransfer(slot: number, count: number, destinationSlot: number): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.Transfer, { slot: slot, destinationSlot: destinationSlot, count: count });
+    }
+
+    /** Replace the contents of an Agent slot with the specified item, count and data value. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_setitem group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT set item in slot $slot | item $itemId | count $count data value $data"
+    //% slot.min=1 slot.max=27 slot.defl=1 count.min=1 count.defl=1 data.min=0 data.defl=0
+    //% itemId.shadow="mcfunction_item_input_orange_wool" inlineInputMode=external
+    export function agentSetItem(slot: number, itemId: string, count: number, data: number): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.SetItem,
+            { slot: slot, itemId: itemId, count: count, data: data });
+    }
+
+    /** Drop the specified number of items from an Agent slot in the selected direction. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_drop group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT drop from slot $slot count $count direction $direction"
+    //% slot.min=1 slot.max=27 slot.defl=1 count.min=1 count.defl=1
+    export function agentDrop(slot: number, count: number, direction: MCFunctionAST.AgentDirection): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.Drop, { slot: slot, count: count, direction: direction });
+    }
+
+    /** Empty all 27 Agent slots by dropping their contents in the selected direction. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_dropall group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT drop all items $direction"
+    //% direction.defl=MCFunctionAST.AgentDirection.Down
+    export function agentDropAll(direction: MCFunctionAST.AgentDirection): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.DropAll, { direction: direction });
+    }
+
+    /** Create an Agent for an executor who does not have one yet. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_create group="RUN - Education Commands" weight=109
+    //% blockNamespace=Command
+    //% block="run AGENT create"
+    export function agentCreate(): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.Create);
+    }
+
+    /** Show the executor's Agent position and rotation in EXECUTE Preview chat with runtime 0.0.29. This command does not return a variable. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_getposition group="RUN - Education Commands" weight=108
+    //% blockNamespace=Command
+    //% block="run AGENT get position"
+    export function agentGetPosition(): Command.ExecuteRunValue {
+        return agentValue(MCFunctionAST.AgentAction.GetPosition);
+    }
+
+    export enum AgentRunSlotQuery {
+        //% block="get item count"
+        GetItemCount,
+        //% block="get item details"
+        GetItemDetail
+    }
+
+    /** Show the count or item details for slot 1–27 in EXECUTE Preview chat with runtime 0.0.29. An empty slot is distinct from a skipped command. */
+    //% subcategory="EXECUTE"
+    //% blockId=mcfunction_execute_run_group_agent_slot_query group="RUN - Education Commands" weight=108
+    //% blockNamespace=Command
+    //% block="run AGENT $action slot $slot"
+    //% slot.min=1 slot.max=27 slot.defl=1
+    export function agentQuerySlot(action: AgentRunSlotQuery, slot: number): Command.ExecuteRunValue {
+        let actions = [MCFunctionAST.AgentAction.GetItemCount, MCFunctionAST.AgentAction.GetItemDetail];
+        return agentValue(actions[<number>action], { slot: slot });
     }
 
     /** Creates a Code Builder tutorial assignment command value, without executing it. Education only. EXECUTE RUN worked in a command block; NPC and function execution have reported failures. Verify the runtime and version. */
