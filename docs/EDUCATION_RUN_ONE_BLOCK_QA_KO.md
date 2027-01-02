@@ -1,6 +1,8 @@
 # Education 원블록 RUN 인게임 QA 요청서
 
-2027-01-02 · 상태 **NOT_RUN** · 신규 13블록, 하위 동작 18개
+2027-01-02 · 요청 당시 **NOT_RUN** · 신규 13블록, 하위 동작 18개
+
+후속 결과는 [통합 원장 §18](EXECUTE_RUN_QA_CONSOLIDATED_CANDIDATES_KO.md#18-education-원블록-실게임-결과-통합-2027-01-02)에 기록했다. 새로 확인할 항목은 [JavaScript 자동완성](MAKECODE_COMPLETION_AUDIT_KO.md#인게임-qa-요청서)이다. 이 요청서의 행동·권한 시험을 반복할 필요는 없다.
 
 ## 우선 확인
 
