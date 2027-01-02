@@ -408,3 +408,24 @@ A단계는 기존 INTERACT와 각 권한의 참·거짓을 포함해 총 18건 P
 본시험 56건(완료 52, 예상한 실행 0건 4), 후속 13건(완료 12, 예상한 실행 0건 1). 실제 효과는 별도 관찰로 판정했다. 후속 종료 시 두 사람의 mute는 false, 두 Agent의 블록 좌표 복귀 및 태그 없음, 호스트 27칸 비움과 코드 복원을 확인했다. 재생성된 Agent의 상하 시선은 달랐다. 참가자 전체 인벤토리·회전은 미측정이다.
 
 **결정** — 하위 동작 18개는 위 경로에서 기능 검증을 마친다. 편집기 자동완성은 [별도 조사 및 QA](MAKECODE_COMPLETION_AUDIT_KO.md)로 추적한다. 과거의 미확인 조건을 일괄 PASS로 변경하지 않는다.
+
+## 19. Agent 조회 5종 실게임 대조 (2027-01-02)
+
+별도 QA 기록 1ab9d50. Education 1.26.32.0, Mac, 기존 CBX TEST(사용자 승인 예외), UsedThis 표시 v0.0.50, Agent Query Lab 1.0.0 단독 및 UI 1.0.4. 실제 확장 SHA는 미확인이다. 두 팩이 응답했던 최초 상태에서는 시험을 보류했다. 단일 응답 확인 후 단독 MakeCode와 C자형 EXECUTE의 요청자 채팅을 비교했다. §16의 기존 통합팩 결과와 구분한다.
+
+| 시험 | 이번 실측 | 적용 판단 |
+|---|---|---|
+| S1~4 / B07 GETITEMSPACE | 1번·27번에서 빈칸 64, 돌 5개 59, 돌 64개 0, 달걀 5개 11, 활 1개 0으로 각각 일치. 거짓 조건은 ACK 9 및 미출력, 참 조건은 ACK 2 및 0 한 건 | 단일 소유자 PASS. 구현 후보. 중간 슬롯과 특수 아이템 전수 검증은 하지 않음 |
+| B02 DETECT | 공기·돌 일치. 꺼진 레버에서 단독 false, Lab nonAir=true | MIXED. 공기 여부만으로 판정 불가 |
+| B03 DETECTREDSTONE | 레드스톤 블록 15, 레버 꺼짐 0·켜짐 15는 단독 불리언과 대응. 공기·돌은 단독 false, Lab NA | MIXED. 수치 없음과 실제 0을 구분 |
+| B04 INSPECT | 공기·돌·흙 식별은 일치. 단독 숫자 0·1·3과 Lab 문자열 ID의 형식이 다름 | MIXED. 숫자 대응은 별도 검증 |
+| B05 INSPECTDATA | 참나무 원목 X/Z/Y 1/2/0 일치. 흙·켜진 레버는 단독 0·8, Lab NA | 요청한 원목 축 범위 PASS. 일반 데이터 대응 미확인 |
+| D1 / M1 | 네 방위의 정면 및 북향 기준 뒤·좌·우·아래 좌표와 대상 일치. 호스트 한 명 | D1 PASS. M1 다중 소유자 및 동시 호출 NOT_RUN |
+
+17개 함수의 JS ↔ Blocks 왕복을 확인했다. 수신·완료가 같은 틱이었고 전체 지연은 미측정이다. 임시 코드·블록과 시험 슬롯 복원, 위치·수평 방향 복귀, 태그 없음 및 0.0.29 단일 응답을 확인했다. 상하 각도는 변동했다. 시험팩 전용 결과로, 신규 RUN 원블록·변수 반환·0.0.29 탑재·다른 버전 호환은 판정하지 않는다.
+
+### 후속 조사와 비교 기준
+
+- [기존 상수 원본](../registry/source/makecode/native_ids_2.2.14.json)과 [생성된 목록](../src/registry/makecode_native_pilot.generated.ts)을 대조했다. MakeCode 2.2.14의 블록 767개 중 매핑된 764개가 일치했고, 칠판 3개는 제외했다. 문자열 ID 761개 중 515개는 단일 숫자 후보(65536 미만), 243개는 더 큰 단일 상수, 3개는 복수 후보다. brown_mushroom_block(99·917603), stonecutter_block(245·708), tall_grass(65567·131247)는 ID만으로 결정하지 않는다. 단일 숫자도 [Agent inspect](https://minecraft.makecode.com/reference/agent/inspect)의 실측 전에는 후보로만 기록한다. 기존 GIVE·SETBLOCK 변환은 그대로 유지한다.
+- [MakeCode detect](https://minecraft.makecode.com/reference/agent/detect)는 파괴 가능한 블록과 레드스톤을 구분한다. 레버 반례로 공기 여부만 사용하는 규칙은 배제했다. [광선 검사](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/dimension?view=minecraft-bedrock-stable#getblockfromray)의 [통과 가능 블록 포함 여부](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/blockraycastoptions?view=minecraft-bedrock-stable)를 바꿔 감지 결과와 대조한다. 중심선이 이웃에 닿는지와 파괴 가능 여부가 같은 규칙인지는 미확인이다.
+- [Block](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/block?view=minecraft-bedrock-stable)의 isSolid는 사전 공개 항목이라 안정판 판정 기준에서 제외했다. getRedstonePower()의 undefined는 수치 미제공으로 기록한다. 전력이 0인 상태 및 읽기 예외와 구분한다. [상태 원문](https://learn.microsoft.com/en-us/minecraft/creator/scriptapi/minecraft/server/blockpermutation?view=minecraft-bedrock-stable#getallstates)의 open_bit·redstone_signal과 실제 단독 감지는 따로 기록한다. 레버의 0·8은 down_east_west 방향만 대조했다. 위 Bedrock API 설명은 Education 실측을 대체하지 않는다.
